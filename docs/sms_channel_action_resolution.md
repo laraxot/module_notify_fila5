@@ -3,7 +3,7 @@ title: "sms channel action resolution"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "sms channel action resolution"
 issues: []
 discussions: []
@@ -30,35 +30,8 @@ $action = match ($driver) {
 
 È stato chiesto se questa logica non sarebbe meglio spostarla all'interno del DTO `SmsData`.
 
----
-
-title: "sms channel action resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "sms channel action resolution"
-issues: []
-discussions: []
 ## Analisi delle due soluzioni
-
 ### 1. Logica nel Canale (`SmsChannel`)
-
-**Vantaggi:**
-- **Responsabilità chiara** (Single Responsibility): il canale si occupa di orchestrare l'invio, non il DTO.
-- **Separation of Concerns**: il DTO resta un puro contenitore di dati, senza logica applicativa.
-- **Testabilità**: più facile testare la logica di risoluzione e mocking delle action.
-- **Estendibilità**: aggiungere nuovi driver o cambiare la logica di risoluzione non impatta la struttura dei dati.
-- **Aderenza alle best practice Laravel**: i canali sono pensati per orchestrare, i DTO per trasportare dati.
-
-**Svantaggi:**
-- La logica di risoluzione è duplicabile se usata in altri punti (ma si può estrarre in un service/factory).
-
-**Percentuali:**
-- **Vantaggi:** 85%
-- **Svantaggi:** 15%
-
----
 
 ### 2. Logica nel DTO (`SmsData`)
 
@@ -98,4 +71,4 @@ discussions: []
 - Logica nel canale/factory: **85% pro, 15% contro**
 - Logica nel DTO: **20% pro, 80% contro**
 
-**Motivazione:** Separation of Concerns, testabilità, estendibilità, aderenza alle best practice Laravel e DDD. 
+**Motivazione:** Separation of Concerns, testabilità, estendibilità, aderenza alle best practice Laravel e DDD.

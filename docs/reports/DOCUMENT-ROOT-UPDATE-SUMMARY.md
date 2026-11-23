@@ -3,7 +3,7 @@ title: "DOCUMENT ROOT UPDATE SUMMARY"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "DOCUMENT ROOT UPDATE SUMMARY"
 issues: []
 discussions: []

@@ -28,27 +28,7 @@ Standard di codifica PHP e naming conventions.
 ### PHPDoc
 - Use **PHPDoc blocks** for class documentation (avoid inline comments)
 
----
-
-title: "agents coding standards"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agents coding standards"
-issues: []
-discussions: []
 ## Naming Conventions
-
-| Element | Convention | Example |
-|---------|------------|---------|
-| Classes/Interfaces | PascalCase | `UserController`, `BlogPost` |
-| Methods/Properties | camelCase | `getUserById`, `createBlogPost` |
-| Database | snake_case | `users`, `blog_posts`, `user_id` |
-| Files | Follow PSR-4 | |
-| Routes | kebab-case | `user.profile`, `blog.create` |
-
----
 
 ## Import Organization
 

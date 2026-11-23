@@ -3,7 +3,7 @@ title: "sync remote repo test plan"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "sync remote repo test plan"
 issues: []
 discussions: []
@@ -16,32 +16,9 @@ discussions: []
 > **Workflow**: `.github/workflows/sync-remote-repo.yml`  
 > **Date**: 2026-03-13
 
----
-
-title: "sync remote repo test plan"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "sync remote repo test plan"
-issues: []
-discussions: []
 ## 🎯 Test Objectives
-
 ### Primary Goal
-Verify that git subtrees sync works **BIDIRECTIONALLY**:
-
-1. **Main Repo → Subtree Repo**: Files added in main repo modules appear in remote repository
-2. **Subtree Repo → Main Repo**: Files added in remote repository appear in main repo modules
-
 ### Secondary Goals
-- ✅ Script syntax is valid
-- ✅ Script runs in CLI mode
-- ✅ Script runs in CI mode (GitHub Actions)
-- ✅ No errors during execution
-- ✅ Files are properly synced
-
----
 
 ## 📋 Test Scenarios
 

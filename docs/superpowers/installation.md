@@ -3,7 +3,7 @@ title: "installation"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "installation"
 issues: []
 discussions: []
@@ -16,32 +16,9 @@ discussions: []
 > **Platform**: Cursor  
 > **Version**: v5.0.6
 
----
-
-title: "installation"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "installation"
-issues: []
-discussions: []
 ## 📋 Prerequisites
-
 ### Required
-
-- ✅ **Cursor IDE** installed
-- ✅ **Git** configured
-- ✅ **PHP 8.1+** (for Laravel projects)
-- ✅ **Node.js 18+** (for frontend tooling)
-
 ### Recommended
-
-- ✅ **Composer** (PHP dependencies)
-- ✅ **Pest PHP** (testing framework)
-- ✅ **PHPStan** (static analysis)
-
----
 
 ## 🚀 Installation Steps
 

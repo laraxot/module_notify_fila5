@@ -83,9 +83,6 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 - [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
 - [Documentazione Generale PTV](../../../../../docs/README.md)
 - [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
-- [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
-- [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
-- [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../docs/collegamenti-documentazione.md)
 - [Standard di Documentazione](../../../../../docs/documentation_standards.md)
 - [Modulo Xot](../../Xot/docs/README.md)
@@ -169,18 +166,6 @@ Implementare una gestione robusta degli errori per gestire i fallimenti nella co
 ## Documentazione e Aggiornamenti
 - Documentare qualsiasi implementazione personalizzata o nuovi canali di notifica nella cartella di documentazione pertinente
 - Aggiornare questo indice se vengono introdotte nuove funzionalità o modifiche significative al modulo Notify
-## Documentazione e Aggiornamenti
-- Documentare qualsiasi implementazione personalizzata o nuovi canali di notifica nella cartella di documentazione pertinente
-- Aggiornare questo indice se vengono introdotte nuove funzionalità o modifiche significative al modulo Notify
-## Documentazione e Aggiornamenti
-- Documentare qualsiasi implementazione personalizzata o nuovi canali di notifica nella cartella di documentazione pertinente
-- Aggiornare questo indice se vengono introdotte nuove funzionalità o modifiche significative al modulo Notify
-## Documentazione e Aggiornamenti
-- Documentare qualsiasi implementazione personalizzata o nuovi canali di notifica nella cartella di documentazione pertinente
-- Aggiornare questo indice se vengono introdotte nuove funzionalità o modifiche significative al modulo Notify
-## Documentazione e Aggiornamenti
-- Documentare qualsiasi implementazione personalizzata o nuovi canali di notifica nella cartella di documentazione pertinente
-- Aggiornare questo indice se vengono introdotte nuove funzionalità o modifiche significative al modulo Notify
 
 ## Sottocartelle
 
@@ -246,7 +231,6 @@ Ultimo aggiornamento: 14 Maggio 2025
 - Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
 
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 *Ultimo aggiornamento: Gennaio 2025*
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 *Ultimo aggiornamento: Gennaio 2025*
@@ -257,22 +241,11 @@ Ultimo aggiornamento: 14 Maggio 2025
 *Ultimo aggiornamento: Gennaio 2025*
 - Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 *Ultimo aggiornamento: Gennaio 2025*
 
 - Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
 - Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
 
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-- Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-*Ultimo aggiornamento: Gennaio 2025*
-
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 *Ultimo aggiornamento: Gennaio 2025*
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
@@ -281,71 +254,6 @@ Ultimo aggiornamento: 14 Maggio 2025
 - Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
 - Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
 
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-
-- Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
 - Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)

@@ -253,8 +253,6 @@ Ogni template accetta le seguenti variabili comuni:
 - [Documentazione MailPace](https://github.com/mailpace/templates)
 - [Struttura Template](./mail_templates_structure.md)
 - [Best Practices](./email_html_best_practices.md)
-- [Struttura Template](./mail_templates_structure.md)
-- [Best Practices](./email_html_best_practices.md)
 
 ## Supporto
 

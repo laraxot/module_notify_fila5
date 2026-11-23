@@ -4,7 +4,7 @@ type: concept
 tags: [notify, docs, best-practices, filament, template, conventions]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione best practices filament template conventions convenzioni per template blade di filament frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"

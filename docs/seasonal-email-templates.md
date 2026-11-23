@@ -3,7 +3,7 @@ title: "seasonal email templates"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "seasonal email templates"
 issues: []
 discussions: []
@@ -25,29 +25,8 @@ discussions: []
 6. [Best Practices](#best-practices)
 7. [Testing](#testing)
 
----
-
-title: "seasonal email templates"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "seasonal email templates"
-issues: []
-discussions: []
 ## Overview
-
-Il sistema di **Seasonal Email Templates** permette di utilizzare layout HTML tematici per email stagionali mantenendo la stessa infrastruttura di `SpatieEmail`.
-
 ### Vantaggi
-
-✅ **Flessibilità**: Cambia il layout senza modificare il contenuto
-✅ **Riusabilità**: Stesso contenuto, diversi layout
-✅ **Manutenibilità**: Layout centralizzati in Themes
-✅ **Personalizzazione**: Ogni tema può avere i suoi layout
-✅ **Compatibilità**: Email-safe CSS animations
-
----
 
 ## Architettura
 

@@ -3,7 +3,7 @@ title: "quality dashboard"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "quality dashboard"
 issues: []
 discussions: []
@@ -15,23 +15,7 @@ discussions: []
 **Last Updated:** 2025-10-01 21:35  
 **Status:** 🟢 Excellent
 
----
-
-title: "quality dashboard"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "quality dashboard"
-issues: []
-discussions: []
 ## 🎯 Overall Quality Score: **94.5%** (A+)
-
-```
-████████████████████████████████████████████████ 94.5%
-```
-
----
 
 ## 📈 Key Metrics
 
@@ -297,7 +281,6 @@ Overall Progress: ████████████████████�
 
 ## 🔗 Related Resources
 
-- [Architecture Documentation](./architecture.md)
 - [Architecture Documentation](./architecture.md)
 - [Contributing Guidelines](../contributing.md)
 - [Testing Strategy](../Modules/Xot/docs/testing/testing-strategy.md)

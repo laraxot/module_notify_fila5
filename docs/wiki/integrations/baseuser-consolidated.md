@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # baseuser — Consolidated Documentation
@@ -456,7 +456,6 @@ Il refactoring di `BaseUser` per rimuovere i metodi duplicati è:
 - ✅ **Veloce** - 30 minuti di lavoro
 
 **Procedere con implementazione!** 🚀
-
 
 ---
 
@@ -919,7 +918,6 @@ Il refactoring di `BaseUser.php` rappresenta un **caso di studio perfetto** di c
 
 *"Prima lo fai funzionare, poi lo fai giusto, poi lo fai veloce."*  
 *Oggi abbiamo fatto tutti e tre!* ✨
-
 
 ---
 

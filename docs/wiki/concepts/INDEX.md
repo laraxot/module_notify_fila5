@@ -6,7 +6,7 @@ title: "concepts index — Notify"
 type: index
 tags: [concepts, Notify]
 created: 2026-05-11
-updated: 2026-06-10
+updated: 2026-11-23
 ---
 
 # concepts Index — Notify

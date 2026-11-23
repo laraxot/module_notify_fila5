@@ -3,7 +3,7 @@ title: "completion summary 2025 10"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "completion summary 2025 10"
 issues: []
 discussions: []
@@ -27,38 +27,9 @@ Diventare la piattaforma civic tech leader in Italia con:
 - **Test coverage >80%** per affidabilità
 - **Filament 4.x** per admin panel moderno
 
----
-
-title: "completion summary 2025 10"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "completion summary 2025 10"
-issues: []
-discussions: []
 ## 📊 Stato Attuale (2025-10-01)
-
 ### Moduli Principali
-
-| Modulo | Completamento | PHPStan | Filament 4.x | Priorità |
-|--------|--------------|---------|--------------|----------|
-| **Fixcity** | 80% | ✅ Level 9 | ✅ Compatible | CRITICAL |
-| **User** | 90% | ✅ Level 9 | ✅ Compatible | HIGH |
-| **Blog** | 85% | ✅ Level 9 | ✅ Compatible | HIGH |
-| **Seo** | 80% | ✅ Level 9 | ✅ Compatible | HIGH |
-| **Geo** | 75% | ✅ Level 9 | ✅ Compatible | MEDIUM |
-| **Notify** | 80% | ✅ Level 9 | ✅ Compatible | HIGH |
-| **AI** | 0% | 🚧 Planning | 🚧 Planning | LOW |
-
 ### Temi Principali
-
-| Tema | Completamento | AGID Compliance | Priorità |
-|------|---------------|-----------------|----------|
-| **Sixteen** | 75% | 90% | CRITICAL |
-| **TwentyOne** | 70% | N/A | MEDIUM |
-
----
 
 ## ✅ Lavoro Completato Oggi
 

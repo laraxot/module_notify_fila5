@@ -2,6 +2,8 @@
 title: "Manuale d'uso per attori - Notify"
 module: Notify
 type: manuale-uso
+created: 2026-11-23
+updated: 2026-11-23
 ---
 
 # Modulo Notify

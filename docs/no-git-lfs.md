@@ -6,7 +6,7 @@ discussions: []
 title: "Git LFS vietato: linea guida e prototipo .gitattributes"
 type: guideline
 module: Notify
-updated: 2026-09-01
+updated: 2026-11-23
 qmd: "git lfs vietato gitattributes prototipo binari blob normali notify puntatori immagini"
 ---
 

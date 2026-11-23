@@ -3,7 +3,7 @@ title: "claude patterns"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "claude patterns"
 issues: []
 discussions: []
@@ -41,34 +41,7 @@ class CreateEventAction
 }
 ```
 
----
-
-title: "claude patterns"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "claude patterns"
-issues: []
-discussions: []
 ## 2. Data Transfer Objects
-
-Use Spatie Laravel Data per DTOs:
-
-```php
-use Spatie\LaravelData\Data;
-
-class EventData extends Data
-{
-    public function __construct(
-        public string $title,
-        public string $description,
-        public ?Carbon $start_datetime = null,
-    ) {}
-}
-```
-
----
 
 ## 3. Strict Typing
 

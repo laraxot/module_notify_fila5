@@ -3,7 +3,7 @@ title: "documentation governance"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "documentation governance"
 issues: []
 discussions: []
@@ -15,21 +15,7 @@ discussions: []
 **Status**: Active  
 **Applies to**: All modules and themes
 
----
-
-title: "documentation governance"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "documentation governance"
-issues: []
-discussions: []
 ## 🎯 Purpose
-
-This document establishes the governance framework for all documentation in the FixCity platform, ensuring consistency, quality, and maintainability across all modules and themes.
-
----
 
 ## 📁 Standard Directory Structure
 
@@ -443,7 +429,6 @@ jobs:
 
 ## 📚 Related Documents
 
-- [AGENTS.md](../../../AGENTS.md) - Agent guidelines
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
 - [DOCUMENTATION_INDEX.md](../../../docs/DOCUMENTATION_INDEX.md) - Master index

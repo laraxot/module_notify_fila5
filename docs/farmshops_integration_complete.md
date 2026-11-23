@@ -3,7 +3,7 @@ title: "farmshops integration complete"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "farmshops integration complete"
 issues: []
 discussions: []
@@ -15,21 +15,7 @@ discussions: []
 **Source**: https://github.com/CodeforKarlsruhe/farmshops.eu  
 **Status**: ✅ INTEGRATION COMPLETE  
 
----
-
-title: "farmshops integration complete"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "farmshops integration complete"
-issues: []
-discussions: []
 ## 🎯 OBIETTIVO RAGGIUNTO
-
-Analizzato il progetto farmshops.eu e integrato le sue migliori pratiche e tecnologie in FixCity per creare una mappa interattiva di livello mondiale per la visualizzazione delle segnalazioni.
-
----
 
 ## 📊 ANALISI FARMSHOPS.EU
 

@@ -164,7 +164,4 @@ L'implementazione dei canali di notifica  segue un'architettura coerente e ben s
 - [Modelli di Email](./email_templates.md)
 - [Implementazione SMS](./sms_implementation.md)
 - [Risoluzione dei Problemi](./troubleshooting.md)
-- [Modelli di Email](./email_templates.md)
-- [Implementazione SMS](./sms_implementation.md)
-- [Risoluzione dei Problemi](./troubleshooting.md)
 

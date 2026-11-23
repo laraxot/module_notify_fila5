@@ -3,7 +3,7 @@ title: "Theme Detection System - Notify Fila5"
 type: concept
 tags: [theme, detection, system]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "theme-detection-system theme detection system - laraxot fila5"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]

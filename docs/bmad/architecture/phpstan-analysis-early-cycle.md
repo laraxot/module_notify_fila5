@@ -1,5 +1,8 @@
 ---
+title: "phpstan analysis early cycle"
 superseded_by: ../../phpstan-analysis.md
+created: 2026-11-23
+updated: 2026-11-23
 ---
 
 # Analisi PHPStan Completa - Gennaio 2025

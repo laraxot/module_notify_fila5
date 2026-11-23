@@ -64,13 +64,6 @@ discussions: []
    - [Convenzioni di Traduzione nel Modulo Notify](./translation_conventions.md)
    - [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
    - [Guida alla Struttura dei File di Traduzione](./translation_file_structure_guide.md)
-   - [Regole Generali per le Traduzioni](../../Lang/docs/translation_keys_rules.md)
-   - [Best Practices per le Traduzioni](../../Lang/docs/translation_keys_best_practices.md)
-
-2. **Guide Specifiche per Notify**
-   - [Convenzioni di Traduzione nel Modulo Notify](./translation_conventions.md)
-   - [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
-   - [Guida alla Struttura dei File di Traduzione](./translation_file_structure_guide.md)
 
 ## Appendice: Elenco Completo dei File Non Conformi
 

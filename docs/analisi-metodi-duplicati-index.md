@@ -164,10 +164,6 @@ status: draft
 2. 📖 [Xot Module](analisi-metodi-duplicati.md) - Capire modulo base
 3. 📖 [Comment Module - METODI_DUPLICATI_ANALISI](../Modules/Comment/docs/metodi_duplicati_analisi.md) - Primo test migration
 3. 📖 [Comment Module - METODI_DUPLICATI_ANALISI](../../Comment/docs/metodi_duplicati_analisi.md) - Primo test migration
-1. 📖 [MASTER EDITION](./analisi-metodi-duplicati-master.md) - Leggere TUTTO (2-3 ore)
-2. 📖 [Xot Module](analisi-metodi-duplicati.md) - Capire modulo base
-3. 📖 [Comment Module - METODI_DUPLICATI_ANALISI](../Modules/Comment/docs/metodi_duplicati_analisi.md) - Primo test migration
-3. 📖 [Comment Module - METODI_DUPLICATI_ANALISI](../../Comment/docs/metodi_duplicati_analisi.md) - Primo test migration
 4. 🚀 Iniziare implementazione seguendo MASTER guide
 
 ### Per Project Manager / Stakeholder

@@ -3,7 +3,7 @@ title: "readme en"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "readme en"
 issues: []
 discussions: []
@@ -23,44 +23,10 @@ discussions: []
 
 > **Citizens know what happens to their report.** Email, templates, channels — enterprise notification orchestration.
 
----
-
-title: "readme en"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "readme en"
-issues: []
-discussions: []
 ## Why it exists
-
-Closes the feedback loop: state changes become traceable messages.
-
 ## Superpowers
-
-- Modular mail templates and layouts
-- Domain ticket event integration
-- Filament configuration UI
-- BMAD skills and AI tooling in-repo
-
 ## Certifications
-
-| Certification | Status |
-|---------------|--------|
-| PHPStan level 10 | Project target |
-| `declare(strict_types=1)` | On new PHP code |
-| Filament 5 + XotBase | Enterprise admin |
-| PHPUnit / Pest tests | Module suite |
-| Wiki documentation | `docs/` folder |
-
 ## Join the team
-
-Reliable **communication** builds institutional trust. Build it here.
-
-Frontoffice stack: **Tailwind · Alpine · Lit · DaisyUI · Flowbite · Filament v5** — see [STORY-133](../../../docs/stories/STORY-133-frontend-stack-religion-tailwind-alpine-lit.md).
-
----
 
 ## Documentation
 

@@ -294,10 +294,6 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 ### Per Sviluppatori
 - **Quick Start**: [QUICK_START.md](./quick_start.md)
 - **Documentation Index**: [DOCUMENTATION_INDEX.md](./documentation_index.md)
-- **Quick Start**: [QUICK_START.md](./quick_start.md)
-- **Documentation Index**: [DOCUMENTATION_INDEX.md](./documentation_index.md)
-- **Quick Start**: [QUICK_START.md](./quick_start.md)
-- **Documentation Index**: [DOCUMENTATION_INDEX.md](./documentation_index.md)
 - **Slack**: #laraxot-dev
 
 ### Per Utenti

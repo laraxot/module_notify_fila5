@@ -3,7 +3,7 @@ title: "semantic css"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "semantic css"
 issues: []
 discussions: []
@@ -16,23 +16,7 @@ discussions: []
 **Status**: ✅ CANONICAL  
 **Version**: 1.0
 
----
-
-title: "semantic css"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "semantic css"
-issues: []
-discussions: []
 ## 🎯 Core Principle
-
-> **"Name classes based on what an element *is*, not what it *looks like*."**
-
-**Source**: [MaintainableCSS Chapter 2 - Semantics](https://maintainablecss.com/chapters/semantics/)
-
----
 
 ## 📋 Quick Reference
 
@@ -117,7 +101,6 @@ class OutcomesTableWidget extends XotBaseTableWidget
 ### Rules & Enforcement
 
 - [Semantic CSS Rule](../../rules/frontend/semantic-css-rule.md) - **MANDATORY** rule
-- [Frontend Rules Index](../../rules/frontend/00-index.md) - All frontend rules
 - [Frontend Rules Index](../../rules/frontend/00-index.md) - All frontend rules
 
 ---

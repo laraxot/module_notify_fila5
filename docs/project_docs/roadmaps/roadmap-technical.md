@@ -3,7 +3,7 @@ title: "roadmap technical"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "roadmap technical"
 issues: []
 discussions: []
@@ -465,25 +465,3 @@ jobs:
 - **Q2**: Advanced features ready
 - **Q3**: Production preparation
 - **Q4**: Scale and optimization
-
----
-
-title: "roadmap technical"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "roadmap technical"
-issues: []
-discussions: []
-**📞 Contatti**
-- **Tech Lead**: Laraxot Development Team
-- **Email**: tech@laraxot.com
-- **Slack**: #fixcity-tech
-- **GitHub**: [FixCity Repository](https://github.com/laraxot/fixcity)
-- **Slack**: #laraxot-tech
-- **GitHub**: [Notify Repository](https://github.com/laraxot/laraxot)
-
-**🔄 Ultimo Aggiornamento**: Gennaio 2025  
-**📊 Progresso**: 40% → 100% (Target Dicembre 2025)  
-**🎯 Prossimo Milestone**: Core Complete (Marzo 2025)

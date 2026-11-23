@@ -3,7 +3,7 @@ title: "action plan immediate"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "action plan immediate"
 issues: []
 discussions: []
@@ -19,51 +19,11 @@ Questo documento identifica le **azioni immediate** da intraprendere per portare
 **Status Attuale**: 60% completo  
 **Target**: Q2 2025 (Aprile-Giugno)
 
----
-
-title: "action plan immediate"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "action plan immediate"
-issues: []
-discussions: []
 ## 🚨 Priorità CRITICHE (Settimana 1-2)
-
 ### 1. ✅ Correzioni Tecniche Base (COMPLETATE)
-- [x] Fix BaseUser.php syntax errors
-- [x] Formattazione con Pint
-- [x] Verifica sintassi PHP
-
 ### 2. 🚧 Risoluzione Conflitti Git
-- [ ] Identificare tutti i conflitti rimasti
-- [ ] Risolverli manualmente uno per uno
-- [ ] Verificare che non ci siano file corrotti
-- [ ] Commit consolidato
-
 ### 3. 🔧 Stabilizzazione Moduli Core
-- [ ] **Modulo User**
-  - [ ] Rimuovere file docs duplicati (300+ files!)
-  - [ ] Consolidare namespace (rimuovere `App`)
-  - [ ] Completare factories per tutti i models
-
-- [ ] **Modulo Fixcity**
-  - [ ] Verificare tutti i metodi incompleti
-  - [ ] Testare workflow completo
-  - [ ] Aggiungere validation rules
-
-- [ ] **Modulo Cms**
-  - [ ] Ottimizzare query N+1
-  - [ ] Implementare caching pagine
-  - [ ] Fix media upload
-
 ### 4. 📦 Build & Deploy Check
-- [ ] Verificare build processo funzionante
-- [ ] Test su ambiente staging
-- [ ] Verificare tutti gli asset compilano correttamente
-
----
 
 ## ⚡ Priorità ALTE (Settimana 3-6)
 
@@ -502,5 +462,3 @@ test('citizen can create ticket via UI', function () {
 **Data Creazione**: 2025-01-01  
 **Maintainer**: Project Lead  
 **Revisione**: Settimanale
-
-

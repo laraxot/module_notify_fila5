@@ -3,7 +3,7 @@ title: "Ollama Optimization Guide - Intel i5-8400 (32GB RAM)"
 type: guide
 tags: [ollama, optimization, guide]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "ollama-optimization-guide ollama optimization guide - intel i5-8400 (32gb ram)"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -14,7 +14,6 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 

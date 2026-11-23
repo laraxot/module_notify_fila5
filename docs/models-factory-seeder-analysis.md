@@ -3,7 +3,7 @@ title: "models factory seeder analysis"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "models factory seeder analysis"
 issues: []
 discussions: []
@@ -63,15 +63,3 @@ discussions: []
 - **Template management** avanzato con log e temi
 
 ## Stato Generale: ✅ COMPLETO
-
----
-title: "models factory seeder analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "models factory seeder analysis"
-issues: []
-discussions: []
-*Ultimo aggiornamento: 2025-01-06*
-

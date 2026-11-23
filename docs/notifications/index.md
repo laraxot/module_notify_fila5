@@ -24,8 +24,6 @@ status: draft
 - [Indice Documentazione Notify](../index.md)
 - [README Modulo Notify](../README.md)
 - [Documentazione Generale <nome progetto>](../../../../../../docs/README.md)
-- [README Modulo Notify](../README.md)
-- [Documentazione Generale <nome progetto>](../../../../../../docs/README.md)
 - [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../../docs/collegamenti-documentazione.md)
 

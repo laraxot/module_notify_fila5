@@ -4,7 +4,7 @@ type: concept
 tags: [notify, docs, best-practices, naming, conventions]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione best practices naming conventions convenzioni di naming frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -15,7 +15,6 @@ related:
   - ../architecture/README.md
   - ../conventions/README.md
   - ../rules/README.md
-  - ../README.md
 ---
 # Convenzioni di Naming
 

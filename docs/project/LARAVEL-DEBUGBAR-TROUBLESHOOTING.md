@@ -3,7 +3,7 @@ title: "LARAVEL DEBUGBAR TROUBLESHOOTING"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "LARAVEL DEBUGBAR TROUBLESHOOTING"
 issues: []
 discussions: []
@@ -312,17 +312,3 @@ For better performance with many queries:
 2. **Environment-specific exclusions**: Always check environment before disabling security features
 3. **Package auto-discovery**: Modern Laravel packages auto-register, but you still need to check configuration
 4. **Documentation is key**: Always document why certain exclusions exist (future maintainers will thank you)
-
----
-
-title: "LARAVEL DEBUGBAR TROUBLESHOOTING"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "LARAVEL DEBUGBAR TROUBLESHOOTING"
-issues: []
-discussions: []
-**Last Updated**: 2026-04-01  
-**Author**: Qwen Code AI Assistant  
-**Status**: ✅ Resolved

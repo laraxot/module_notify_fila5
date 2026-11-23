@@ -5,7 +5,7 @@ discussions: []
 title: "Contracts Naming & Placement"
 type: concept
 created: 2026-07-12
-updated: 2026-07-12
+updated: 2026-11-23
 tags: [contract, naming, architecture, laraxot, notify]
 related:
   - "./00-index-1.md"
@@ -14,7 +14,6 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 

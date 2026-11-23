@@ -460,8 +460,6 @@ public_html/assets/
 
 - **Architecture Diagrams:** [ARCHITECTURE-DIAGRAMS.md](architecture-diagrams.md)
 - **Module Docs Index:** [MODULE_DOCS_INDEX.md](module_docs_index.md)
-- **Architecture Diagrams:** [ARCHITECTURE-DIAGRAMS.md](architecture-diagrams.md)
-- **Module Docs Index:** [MODULE_DOCS_INDEX.md](module_docs_index.md)
 - **Architecture Diagrams:** [architecture-diagrams.md](architecture-diagrams.md)
 - **Module Docs Index:** [MODULE_DOCS_INDEX.md](module_docs_index.md)
 - **Master Index:** [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md)

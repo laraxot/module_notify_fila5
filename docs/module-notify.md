@@ -3,7 +3,7 @@ title: "module notify"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "module notify"
 issues: []
 discussions: []
@@ -129,18 +129,6 @@ Le modifiche vengono tracciate nel repository GitHub.
 * [module_notify.md](docs/module_notify.md)
 * [module_notify.md](../../../notify/docs/module_notify.md)
 
-
 ### Versione Incoming
 
-Le modifiche vengono tracciate nel repository GitHub. 
-
----
-
-title: "module notify"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "module notify"
-issues: []
-discussions: []
+Le modifiche vengono tracciate nel repository GitHub.

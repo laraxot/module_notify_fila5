@@ -17,28 +17,7 @@ discussions: []
 **Priority:** 🔴 **CRITICAL**
 **Method:** BMAD-METHOD + GSD + Ralph Loop
 
----
-
-title: "DESIGN COMUNI BMAD MASTER PLAN"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "DESIGN COMUNI BMAD MASTER PLAN"
-issues: []
-discussions: []
 ## 🎯 Mission Statement
-
-Replicare **ESATTAMENTE** le 38 pagine statiche di Design Comuni Italia utilizzando:
-- ✅ **Tailwind CSS** (NOT Bootstrap Italia)
-- ✅ **Folio + Volt** (single `[slug].blade.php`)
-- ✅ **JSON Content Blocks** (NOT hardcoded HTML)
-- ✅ **Universal Reusable Blocks** (NOT page-specific)
-- ✅ **<x-layouts.app>** (NOT custom layouts)
-- ✅ **<x-section slug="header" />** (NOT inline HTML)
-- ✅ **<x-pub_theme:: namespace** (NOT <x-sixteen::)
-
----
 
 ## 📊 Project Scope
 

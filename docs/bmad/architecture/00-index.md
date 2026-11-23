@@ -5,9 +5,10 @@ status: active
 module: Notify
 scope: documentation
 bmad_version: 1.0
-updated: 2026-10-06
+updated: 2026-11-23
 tags: [docs, notify, bmad]
 qmd: "**indice documentazione modulo notify** notify"
+created: 2026-11-23
 ---
 
 # 📚 **Indice Documentazione Modulo Notify**
@@ -87,5 +88,4 @@ qmd: "**indice documentazione modulo notify** notify"
 
 ## Dependency Intelligence
 
-- [Dependency intelligence](../../dependency-intelligence.md)
 - [Dependency intelligence](../../dependency-intelligence.md)

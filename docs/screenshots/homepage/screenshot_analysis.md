@@ -3,7 +3,7 @@ title: "screenshot analysis"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "screenshot analysis"
 issues: []
 discussions: []
@@ -35,37 +35,7 @@ URL: https://italia.github.io/design-comuni-pagine-statiche/sito/homepage.html
 - Text: `#1A1A1A`
 - Hover: `#0052A3`
 
----
-
-title: "screenshot analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "screenshot analysis"
-issues: []
-discussions: []
 ### 2. Hero Section
-```
-Screenshot: hero_bootstrap_italia.png
-```
-
-**Layout:**
-- Titolo "CONTENUTI IN EVIDENZA" centrato
-- Card singola con immagine a destra (50%)
-- Testo a sinistra (50%)
-- Categoria + data in alto
-- Titolo notizia H3
-- Excerpt testo
-- Tag badge
-- Link "Tutte le novità"
-
-**Dimensioni:**
-- Section padding: `3rem` (py-5)
-- Card max-width: `800px`
-- Image aspect ratio: `4:3`
-
----
 
 ### 3. Governance Cards
 ```

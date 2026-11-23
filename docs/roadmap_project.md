@@ -3,7 +3,7 @@ title: "roadmap project"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "roadmap project"
 issues: []
 discussions: []
@@ -19,52 +19,12 @@ discussions: []
 ### Target Versione: 2.0.0 (Produzione Completa)
 ### Timeline: Q1-Q2 2025
 
----
-
-title: "roadmap project"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "roadmap project"
-issues: []
-discussions: []
 ## 🎯 Obiettivi Strategici
-
 ### 1. Completare le Funzionalità Core (Priorità Alta)
-- ✅ Sistema ticket completo con stati e workflow
-- ✅ Geolocalizzazione e mappe
-- ✅ Upload media (foto/video)
-- ✅ Sistema commenti
-- 🚧 API RESTful pubblica per cittadini
-- 🚧 Notifiche multi-canale complete
-- 🚧 Dashboard analytics tempo reale
-
 ### 2. Migliorare User Experience (Priorità Alta)
-- 🚧 Frontend cittadino ottimizzato (Theme Sixteen)
-- 🚧 Interfaccia mobile-responsive perfetta
-- 🚧 PWA con offline support
-- 📅 Mobile app nativa (iOS/Android)
-
 ### 3. Automazione e Intelligenza (Priorità Media)
-- 🚧 Auto-assegnazione basata su carico lavoro
-- 🚧 Escalation automatica per urgenze
-- 📅 AI per classificazione automatica
-- 📅 Predizione tempi risoluzione
-
 ### 4. Scalabilità e Performance (Priorità Media)
-- 🚧 Cache ottimizzata
-- 🚧 Queue per operazioni pesanti
-- 🚧 CDN per media files
-- 📅 Multi-tenancy per supportare più città
-
 ### 5. Qualità e Sicurezza (Priorità Alta)
-- ✅ PHPStan level 3 (completato)
-- 🚧 PHPStan level 5
-- 🚧 Test coverage > 80%
-- 🚧 Security audit completo
-
----
 
 ## 📊 Stato Attuale Moduli
 
@@ -384,5 +344,3 @@ discussions: []
 **Prossima Revisione**: 2025-02-01  
 **Maintainer**: Development Team  
 **Status**: 🚧 In Progress (40% completato)
-
-

@@ -15,19 +15,8 @@ Benvenuto nel sistema di tracking delle issue per il progetto **Design Comuni Re
 
 ## 📋 Quick Links
 
-<<<<<<< .merge_file_SEfldU
-<<<<<<< .merge_file_ePJ6pc
 - **🗺️ Roadmap**: [View 12-week plan](../.planning/ROADMAP.md)
-=======
 - **🗺️ Roadmap**: [View 12-week plan](../.planning/roadmap.md)
->>>>>>> .merge_file_p9zv4Z
-=======
-<<<<<<< .merge_file_VVab2b
-- **🗺️ Roadmap**: [View 12-week plan](../.planning/ROADMAP.md)
-=======
-- **🗺️ Roadmap**: [View 12-week plan](../.planning/roadmap.md)
->>>>>>> .merge_file_s7aRsb
->>>>>>> .merge_file_ZD45Ca
 - **📊 Project Summary**: [View status](../laravel/Themes/Sixteen/docs/DESIGN_COMUNI_PROJECT_SUMMARY.md)
 - **📚 Team Guide**: [Read guide](../laravel/Themes/Sixteen/docs/DESIGN_COMUNI_TEAM_GUIDE.md)
 - **🏗️ Architecture**: [View decisions](../_bmad-output/design-comuni-architecture.md)
@@ -363,18 +352,7 @@ Maintain professional communication at all times.
 
 - [Back to Project Summary](../laravel/Themes/Sixteen/docs/DESIGN_COMUNI_PROJECT_SUMMARY.md)
 - [Back to Team Guide](../laravel/Themes/Sixteen/docs/DESIGN_COMUNI_TEAM_GUIDE.md)
-<<<<<<< .merge_file_SEfldU
-<<<<<<< .merge_file_ePJ6pc
-=======
-<<<<<<< .merge_file_VVab2b
->>>>>>> .merge_file_ZD45Ca
 - [Back to Master Index](../docs/MODULE_DOCS_INDEX.md)
 - [View Roadmap](../.planning/ROADMAP.md)
-=======
 - [Back to Master Index](../docs/module_docs_index.md)
 - [View Roadmap](../.planning/roadmap.md)
-<<<<<<< .merge_file_SEfldU
->>>>>>> .merge_file_p9zv4Z
-=======
->>>>>>> .merge_file_s7aRsb
->>>>>>> .merge_file_ZD45Ca

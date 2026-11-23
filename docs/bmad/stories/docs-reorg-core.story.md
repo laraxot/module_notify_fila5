@@ -3,6 +3,8 @@ title: "Riorganizzazione docs core Notify"
 type: story
 tags: [docs, bmad, notify, reorganization]
 qmd: "riorganizzazione docs core Notify"
+created: 2026-11-23
+updated: 2026-11-23
 ---
 
 # Story — riorganizzazione docs core: Notify

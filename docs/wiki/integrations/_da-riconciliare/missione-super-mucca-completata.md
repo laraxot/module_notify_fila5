@@ -3,7 +3,7 @@ title: "🐄✨ MISSIONE SUPER MUCCA - COMPLETAMENTO TOTALE ✨🐄"
 type: concept
 tags: [missione, super, mucca, completata]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "missione-super-mucca-completata 🐄✨ missione super mucca - completamento totale ✨🐄"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
@@ -14,7 +14,6 @@ related:
   - "./absolute-completion-notify-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 

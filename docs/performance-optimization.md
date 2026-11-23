@@ -5,7 +5,7 @@ discussions: []
 title: "Performance Optimization — Module Notify"
 type: documentation
 created: 2026-05-11
-updated: 2026-05-11
+updated: 2026-11-23
 tags: [performance, optimization, tokens, context]
 related:
   - ../../docs/wiki/concepts/llm-wiki-operational-discipline.md

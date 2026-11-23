@@ -5,7 +5,7 @@ title: "notify-restore-2026-04-21"
 type: concept
 tags: [deprecated]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "notify-restore-2026-04-21 deprecated"
 status: deprecated
 related:

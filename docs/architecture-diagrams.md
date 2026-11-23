@@ -3,7 +3,7 @@ title: "architecture diagrams"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "architecture diagrams"
 issues: []
 discussions: []
@@ -18,70 +18,7 @@ discussions: []
 - [Theme Architecture](#theme-architecture)
 - [Data Flow](#data-flow)
 
----
-
-title: "architecture diagrams"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "architecture diagrams"
-issues: []
-discussions: []
 ## System Architecture Overview
-
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│                        FixCity Platform v2                          │
-│                    Laravel 12 + Filament 5 + Livewire 3             │
-└─────────────────────────────────────────────────────────────────────┘
-
-┌──────────────────┐         ┌──────────────────┐        ┌──────────────┐
-│   Public Layer   │         │  Admin Panel     │        │   Theme      │
-│                  │         │  (Filament)      │        │  (Volt+Folio)│
-│ - Routes (Folio) │────────→│ - Resources      │───────→│ - Components │
-│ - Pages (Volt)   │         │ - Actions        │        │ - Views      │
-│ - API (REST)     │         │ - Tables         │        │ - Assets     │
-└──────────────────┘         └──────────────────┘        └──────────────┘
-         │                             │                        │
-         └─────────────────┬───────────┴─────────────────┬──────┘
-                           │                             │
-                    ┌──────▼──────────────────┐
-                    │   Core Module (Xot)     │
-                    ├──────────────────────────┤
-                    │ - Base Classes           │
-                    │ - Traits (DRY)           │
-                    │ - Helpers & Utils        │
-                    │ - Action Framework       │
-                    └──────┬──────────────────┘
-                           │
-    ┌──────────────────────┼──────────────────────┐
-    │                      │                      │
-┌───▼─────────┐     ┌──────▼──────┐     ┌────────▼──────┐
-│  Data Layer │     │ Service     │     │  Integration  │
-├─────────────┤     ├─────────────┤     ├───────────────┤
-│ 19 Modules: │     │ - Queueable │     │ - AI Module   │
-│ - Activity  │     │   Actions   │     │ - Job Module  │
-│ - Cms       │     │ - Business  │     │ - Notify      │
-│ - Tenant    │     │   Logic     │     │ - Geo         │
-│ - Media     │     │ - Events    │     │ - Gdpr        │
-│ - User      │     │ - Listeners │     │ - Seo         │
-│ - (+ 13 more)     │             │     │ - Rating      │
-└─────────────┘     └─────────────┘     └───────────────┘
-         │                                      │
-         └──────────────┬───────────────────────┘
-                        │
-         ┌──────────────▼──────────────┐
-         │   Database Layer            │
-         ├─────────────────────────────┤
-         │ - SQLite (dev)              │
-         │ - PostgreSQL (prod)         │
-         │ - Multi-tenant Scoping      │
-         │ - JSON Config Storage       │
-         └─────────────────────────────┘
-```
-
----
 
 ## Module Dependency Graph
 

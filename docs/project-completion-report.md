@@ -3,9 +3,8 @@ title: "Report di Completamento Progetto Fixcity"
 type: concept
 tags: [project, completion, report]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "project-completion-report report di completamento progetto fixcity"
-qmd: "project-completion-report report di completamento progetto ptv"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
@@ -15,7 +14,6 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 

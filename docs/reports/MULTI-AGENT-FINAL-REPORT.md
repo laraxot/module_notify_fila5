@@ -227,8 +227,6 @@ fd4c8475 Add multi-agent collaboration issue template and docs
 - [GitHub Sync Rule](docs/github_sync_rule.md)
 - [Multi-Agent Guide](../multi_agent_collaboration_guide.md)
 - [GitHub Sync Rule](../github_sync_rule.md)
-- [Multi-Agent Guide](../multi_agent_collaboration_guide.md)
-- [GitHub Sync Rule](../github_sync_rule.md)
 - [AI Rules](.qwen/ai_rules_critical.md)
 
 ---

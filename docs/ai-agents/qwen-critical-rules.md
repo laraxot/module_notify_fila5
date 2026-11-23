@@ -14,70 +14,11 @@ discussions: []
 Regole critiche del progetto Base Predict.
 Regole critiche del progetto Base Forecast.
 
----
-
-title: "qwen critical rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "qwen critical rules"
-issues: []
-discussions: []
 ## 🔴 REGOLA 1: FILAMENT WIDGETS FOR LISTS
-
 ### Principio Core
-
-**OGNI pagina lista DEVE usare Filament Table Widgets - NESSUNA ECCEZIONE**
-
 ### ❌ MAI Fare
-
-```blade
-{{-- NO foreach in list blades --}}
-@foreach($items as $item)
-    <div>{{ $item->title }}</div>
-@endforeach
-
-{{-- NO Livewire in Themes/Http/Livewire/ --}}
-Themes/TwentyOne/Http/Livewire/*.php  ← FORBIDDEN!
-
-{{-- NO Controllers for lists --}}
-PredictController@index  ← FORBIDDEN!
-ForecastController@index  ← FORBIDDEN!
-```
-
 ### ✅ SEMPRE Fare
-
-```blade
-{{-- Filament Table Widget --}}
-@livewire(\Modules\Predict\Filament\Widgets\PredictTableWidget::class)
-@livewire(\Modules\Forecast\Filament\Widgets\ForecastTableWidget::class)
-
-{{-- Or via CMS JSON --}}
-{
-    "type": "widget",
-    "data": {
-        "view": "pub_theme::filament.widgets.predict-table",
-        "widget": "Modules\\Predict\\Filament\\Widgets\\PredictTableWidget"
-        "view": "pub_theme::filament.widgets.forecast-table",
-        "widget": "Modules\\Forecast\\Filament\\Widgets\\ForecastTableWidget"
-    }
-}
-```
-
 ### Feature Automatiche
-
-- ✅ Search (debounce 400ms)
-- ✅ Sorting (multi-column)
-- ✅ Filters
-- ✅ Pagination
-- ✅ Bulk Actions
-- ✅ Export
-- ✅ WCAG 2.2 AA
-- ✅ Mobile Responsive
-- ✅ URL Sync
-
----
 
 ## 🔴 REGOLA 2: COMPOSER DEPENDENCY ARCHITECTURE
 

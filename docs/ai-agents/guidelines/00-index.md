@@ -3,7 +3,7 @@ title: "00 index"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "00 index"
 issues: []
 discussions: []
@@ -16,22 +16,7 @@ discussions: []
 **Status**: ✅ Production Ready  
 **Files**: 2 guidelines
 
----
-
-title: "00 index"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "00 index"
-issues: []
-discussions: []
 ## 🎯 Purpose
-
-Guidelines sono **best practices** e **raccomandazioni** per AI agents.  
-A differenza delle rules (obbligatorie), le guidelines sono **consigli** per scrivere codice migliore.
-
----
 
 ## 📁 Guidelines
 

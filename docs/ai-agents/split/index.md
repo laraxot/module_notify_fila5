@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, ai-agents, split]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione ai agents split index ai agents documentation index index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -157,11 +157,9 @@ Split from [`laravel/gemini.md`](../../../../../gemini.md):
 - ← Back to [Project Root](../../)
 - ← Back to [Docs Index](../../docs/README.md)
 - ← Back to [AGENTS.md](../../../../AGENTS.md) (original)
-- ← Back to [AGENTS.md](../../../../AGENTS.md) (original)
 - ← Back to [CLAUDE.md](../../../../docs/CLAUDE.md) (original)
 - ← Back to [gemini.md](../../../../laravel/gemini.md) (original)
 - ← Back to [Docs Index](../../README.md)
-- ← Back to [AGENTS.md](../../../../../AGENTS.md) (original)
 - ← Back to [AGENTS.md](../../../../../AGENTS.md) (original)
 - ← Back to [CLAUDE.md](../../claude.md) (original)
 - ← Back to [gemini.md](../../../../../gemini.md) (original)

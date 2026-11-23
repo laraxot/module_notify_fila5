@@ -22,34 +22,11 @@ Guida alla migrazione da Filament v3/v4 a v5.
 | Livewire v4.0+ | ❌ v3 - DA AGGIORNARE | ✅ |
 | Tailwind CSS v4.0+ | ❌ v3 - DA AGGIORNARE | ✅ |
 
----
-
-title: "agents filament migration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agents filament migration"
-issues: []
-discussions: []
 ## Migration Process
-
-```bash
 # 1. Install upgrade tool
-composer require filament/upgrade:"^5.0" -W --dev
-
 # 2. Run automated upgrade script
-vendor/bin/filament-v5
-
 # 3. Follow script output commands
-composer require filament/filament:"^5.0" -W --no-update
-composer update
-
 # 4. Remove upgrade tool
-composer remove filament/upgrade --dev
-```
-
----
 
 ## Key Areas to Check After Migration
 

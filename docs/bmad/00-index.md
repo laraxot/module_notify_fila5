@@ -2,9 +2,10 @@
 title: "Indice BMAD — Notify"
 type: index
 status: active
-updated: 2026-11-16
+updated: 2026-11-23
 module: Notify
 qmd: "indice BMAD Notify audit purpose piano stories"
+created: 2026-11-23
 ---
 
 # Indice BMAD — Notify

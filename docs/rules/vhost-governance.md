@@ -4,7 +4,7 @@ type: rule
 tags: [notify, docs, rules, vhost, governance]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione rules vhost governance 🌐 vhost governance rules frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -60,11 +60,6 @@ DocumentRoot /var/www/_bases/base_fixcity_fila5/laravel
 ```
 ✅ CORRECT:
 laravel/config/vhost/fixcity.local.conf
-
-❌ WRONG:
-- /etc/apache2/sites-available/fixcity.local.conf (not versioned)
-- docs/vhost.conf (wrong location)
-- config/fixcity.local.conf (wrong directory)
 
 ❌ WRONG:
 - /etc/apache2/sites-available/fixcity.local.conf (not versioned)

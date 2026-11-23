@@ -3,7 +3,7 @@ title: "roadmap "
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "roadmap "
 issues: []
 discussions: []
@@ -23,68 +23,17 @@ Transform communication from a technical challenge into a **business superpower*
 - **Template Mastery**: Beautiful, consistent messaging across all channels
 - **Delivery Assurance**: No message lost, all deliveries tracked and verified
 
----
-
-title: "roadmap "
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "roadmap "
-issues: []
-discussions: []
 ## 📊 Current Architecture Assessment
-
 ### ✅ Architectural Strengths
-
 #### 1. **ChannelEnum Abstraction Pattern**
-- **Innovation**: Enum-driven channel routing with automatic recipient discovery
-- **Channels Supported**: Mail, SMS, WhatsApp, Push, Telegram, Slack
-- **Intelligence**: Auto-detects recipient info (email, phone, etc.) from models
-- **Flexibility**: Easy to add new channels without breaking existing code
-
 #### 2. **Action-Based Business Logic**
-- **SendRecordNotificationAction**: Single record notifications
-- **SendRecordsNotificationAction**: Bulk operations with result tracking
-- **Architecture**: All business logic in dedicated Spatie QueueableActions
-- **Queuing**: Built-in async processing for high-volume scenarios
-
 #### 3. **Multi-Provider SMS Infrastructure**
-- **Providers**: Twilio, Nexmo, PlivoData, SmsFactorData, AgiletelecomData, GammuData
-- **Netfun Integration**: Advanced SMS with delivery tracking
-- **Phone Normalization**: International phone number formatting
-- **Fallback Logic**: Automatic provider switching on failure
-
 #### 4. **Advanced Push Notification System**
-- **Platforms**: FCM (Android), APNS (iOS), Web Push
-- **Features**: Scheduled notifications, topic-based messaging, template system
-- **Targeting**: Advanced audience segmentation and criteria-based sending
-- **Token Management**: Platform detection and grouping
-
 #### 5. **Template Management System**
-- **Mail Templates**: Version control, theme support, multi-language
-- **Dynamic Content**: Variable substitution with Blade-like syntax
-- **Theme Support**: NotifyTheme system for consistent branding
-- **History Tracking**: Complete audit trail of all sent messages
-
 ### 🚨 Critical Issues Identified
-
 #### 1. **Service vs Action Confusion**
-- **Problem**: PushNotificationService violates Laraxot "Actions over Services" principle
-- **Impact**: Inconsistent architecture, harder testing and queueing
-- **Solution**: Convert to Actions with proper separation of concerns
-
 #### 2. **Channel Registration Complexity**
-- **Problem**: Custom channel registration scattered across multiple files
-- **Risk**: Missing channels, configuration errors
-- **Impact**: Silent notification failures
-
 #### 3. **Template Version Management Overhead**
-- **Problem**: Mail template versioning creates storage bloat
-- **Impact**: Database growth, slower queries
-- **Solution**: Automated cleanup and archive strategies
-
----
 
 ## 🎯 2026 Strategic Priorities
 

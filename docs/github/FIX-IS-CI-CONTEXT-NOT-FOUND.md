@@ -16,32 +16,9 @@ discussions: []
 > **Stato**: ✅ RISOLTO  
 > **Priorità**: Critica
 
----
-
-title: "FIX IS CI CONTEXT NOT FOUND"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "FIX IS CI CONTEXT NOT FOUND"
-issues: []
-discussions: []
 ## 🚨 Problema
-
 ### Errori Segnalati
-
-```bash
-bashscripts/git/subtrees/sync_remote_repo.sh: line 46: is_ci_context: command not found
-bashscripts/git/subtrees/sync_remote_repo.sh: line 50: is_interactive_shell: command not found
-```
-
 ### Sintomi
-
-- Lo script fallisce all'avvio
-- Le funzioni non vengono trovate anche se definite in `custom.sh`
-- Errore si verifica sia in CLI che in CI
-
----
 
 ## 🔍 Causa Radice
 

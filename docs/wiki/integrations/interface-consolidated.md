@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 status: draft
 ---
 
@@ -23,7 +23,7 @@ Consolidated from **13** individual files.
 - [Chiarimento sulla Struttura delle Interfacce](#interface-structure-clarification-1)
 - [---](#interface-structure-clarification-2)
 - [Chiarimento sulla Struttura delle Interfacce](#interface-structure-clarification)
-- [<<<<<<< HEAD](#interface_naming_convention)
+- [interface naming convention](#interface_naming_convention)
 - [Chiarimento sulla Struttura delle Interfacce ](#interface_structure_clarification)
 - [Guida all'Implementazione delle Interfacce nel Modulo Notify](#interfaces-implementation-guide-1)
 - [---](#interfaces-implementation-guide-2)
@@ -37,7 +37,6 @@ Consolidated from **13** individual files.
 
 *Consolidated from: `interface-naming-convention.md`*
 *Consolidated from: `interface-naming-convention-deprecated.md`*
-
 
 This file is deprecated.
 
@@ -70,8 +69,6 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -151,7 +148,6 @@ grep -r "interface.*Contract" --include="*.php" /var/www/html/_bases/<nome repos
 
 *Consolidated from: `interface-naming-convention.md`*
 
-
 ## Regola Fondamentale
 
 , tutte le interfacce **DEVONO** utilizzare il suffisso `Contract` e **MAI** il suffisso `Interface`.
@@ -208,13 +204,6 @@ grep -r "interface.*Contract" --include="*.php" Modules
 - [Laravel Contracts Documentation](https://laravel.com/docs/contracts)
 - [PTVX Code Quality Guidelines](../../ai-agents/code-quality.md)
 - [Modulo Xot Contracts](laravel/Modules/Xot/app/Contracts/)
-- [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
-- [Modulo Xot Contracts](Modules/Xot/app/Contracts/)
-- [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
-- [PTVX Code Quality Guidelines](../../ai-agents/code-quality.md)
-- [Modulo Xot Contracts](laravel/Modules/Xot/app/Contracts/)
-- [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
-- [Modulo Xot Contracts](Modules/Xot/app/Contracts/)
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
 - [Modulo Xot Contracts](Modules/Xot/app/Contracts/)
 # Convenzione di Naming per le Interfacce
@@ -286,25 +275,6 @@ grep -r "interface.*Contract" --include="*.php" Modules
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
 - [Modulo Xot Contracts](Modules/Xot/app/Contracts/)
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
-- [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
-- [Modulo Xot Contracts](Modules/Xot/app/Contracts/)
-- [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)- [Laravel Contracts Documentation](https://laravel.com/project_docs/contracts)
-- [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
-- [Laravel Contracts Documentation](https://laravel.com/project_docs/contracts)
-- [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
-- [Modulo Xot Contracts](Modules/Xot/app/Contracts/)
-- [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
-- [PTVX Code Quality Guidelines](../../ai-agents/code-quality.md)
-- [Modulo Xot Contracts](laravel/Modules/Xot/app/Contracts/)
-- [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
-- [Laravel Contracts Documentation](https://laravel.com/project_docs/contracts)
-- [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
-- [Modulo Xot Contracts](Modules/Xot/app/Contracts/)
-- [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)- [Laravel Contracts Documentation](https://laravel.com/project_docs/contracts)
-- [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
-- [Modulo Xot Contracts](Modules/Xot/app/Contracts/)
-- [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
-- [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
 - [Modulo Xot Contracts](Modules/Xot/app/Contracts/)
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)- [Laravel Contracts Documentation](https://laravel.com/project_docs/contracts)
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
@@ -318,7 +288,6 @@ grep -r "interface.*Contract" --include="*.php" Modules
 ## interface-structure-clarification-1
 
 *Consolidated from: `interface-structure-clarification.md`*
-
 
 ## Struttura Corretta per le Interfacce SMS
 
@@ -400,8 +369,6 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -466,7 +433,6 @@ if (!($instance instanceof SmsActionContract)) {
 ## interface-structure-clarification
 
 *Consolidated from: `interface-structure-clarification.md`*
-
 
 ## Struttura Corretta per le Interfacce SMS
 
@@ -661,9 +627,6 @@ grep -r "interface.*Contract" --include="*.php" /var/www/html/_bases/base_techpl
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
 - [Laravel Contracts Documentation](https://laravel.com/project_docs/contracts)
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
-- [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
-- [Laravel Contracts Documentation](https://laravel.com/project_docs/contracts)
-- [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
 - [Modulo Xot Contracts]([project-root]/laravel/Modules/Xot/app/Contracts/)
 - [<nome progetto> Code Quality Guidelines](/var/www/_bases/<nome repository>/laravel/docs/code-quality.md)- [Laravel Contracts Documentation](https://laravel.com/project_docs/contracts)
 - [<nome progetto> Code Quality Guidelines](/var/www/_bases/<nome repository>/laravel/project_docs/code-quality.md)
@@ -681,7 +644,6 @@ grep -r "interface.*Contract" --include="*.php" /var/www/html/_bases/base_techpl
 ## interface_structure_clarification
 
 *Consolidated from: `interface_structure_clarification.md`*
-
 
 ## Struttura Corretta per le Interfacce SMS
 
@@ -744,7 +706,6 @@ if (!($instance instanceof SmsActionContract)) {
 ## interfaces-implementation-guide-1
 
 *Consolidated from: `interfaces-implementation-guide.md`*
-
 
 ## Struttura delle Interfacce
 
@@ -871,8 +832,6 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -974,12 +933,6 @@ Se si verifica l'errore `Interface "Modules\Notify\Contracts\SMS\SmsActionContra
 - [Convenzioni di Naming per le Interfacce](./interface-naming-convention.md)
 - [Chiarimento sulla Struttura delle Interfacce](./interface-structure-clarification.md)
 - [Architettura dei Contratti](./contracts-architecture.md)
-- [Convenzioni di Naming per le Interfacce](./interface-naming-convention.md)
-- [Chiarimento sulla Struttura delle Interfacce](./interface-structure-clarification.md)
-- [Architettura dei Contratti](./contracts-architecture.md)
-- [Convenzioni di Naming per le Interfacce](../../interface-naming-convention.md)
-- [Chiarimento sulla Struttura delle Interfacce](./interface-structure-clarification.md)
-- [Architettura dei Contratti](../../contracts-architecture.md)
 - [Convenzioni di Naming per le Interfacce](../../interface-naming-convention.md)
 - [Chiarimento sulla Struttura delle Interfacce](./interface-structure-clarification.md)
 - [Architettura dei Contratti](../../contracts-architecture.md)
@@ -988,7 +941,6 @@ Se si verifica l'errore `Interface "Modules\Notify\Contracts\SMS\SmsActionContra
 ## interfaces-implementation-guide
 
 *Consolidated from: `interfaces-implementation-guide.md`*
-
 
 ## Struttura delle Interfacce
 
@@ -1197,7 +1149,6 @@ Se si verifica l'errore `Interface "Modules\Notify\Contracts\SMS\SmsActionContra
 
 *Consolidated from: `interfaces-implementation.md`*
 
-
 ## Struttura delle Interfacce
 
 Nel modulo Notify, le interfacce seguono una struttura specifica che è importante rispettare per garantire il corretto funzionamento del sistema.
@@ -1404,7 +1355,6 @@ Se si verifica l'errore `Interface "Modules\Notify\Contracts\SMS\SmsActionContra
 ## interfaces_implementation_guide
 
 *Consolidated from: `interfaces_implementation_guide.md`*
-
 
 ## Struttura delle Interfacce
 

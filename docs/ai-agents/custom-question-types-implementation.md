@@ -3,7 +3,7 @@ title: "custom question types implementation"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "custom question types implementation"
 issues: []
 discussions: []
@@ -382,13 +382,6 @@ return AnswersChartData::from([
 
 ### Fila4 Source
 - `./laravel/Modules/<nome progetto>/app/Actions/QuestionChart/Custom/`
-
-### Fila5 Implementation
-- `Modules/<nome progetto>/app/Actions/QuestionChart/Custom/`
-- `Modules/<nome progetto>/app/Actions/QuestionChart/GetAnswersByQuestionChart.php`
-
-### Tests
-- `Modules/<nome progetto>/tests/Unit/Actions/QuestionChart/CustomQuestionTypesTest.php`
 
 ### Fila5 Implementation
 - `Modules/<nome progetto>/app/Actions/QuestionChart/Custom/`

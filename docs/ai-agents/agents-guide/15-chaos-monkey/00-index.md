@@ -15,25 +15,7 @@ discussions: []
 **Last Updated**: 2026-03-26
 **Status**: ✅ Auto-generated
 
----
-
-title: "00 index"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "00 index"
-issues: []
-discussions: []
 ## 📊 Statistics
-
-| Metric | Count |
-|--------|-------|
-| **Markdown Files** | 1 |
-| **Subdirectories** | 0 |
-| **Total Size** | 12K |
-
----
 
 ## 📁 Files in This Directory
 
@@ -47,11 +29,6 @@ discussions: []
 
 - [📋 Parent Directory](bashscripts/ai/.agents/docs/agents-guide/00-index.md)
 - [📋 Master Index](bashscripts/ai/.agents/00-master-index.md)
-- [📋 Rules Index](../rules/00-index.md)
-- [📋 Skills Index](../skills/00-master-index.md)
-- [📋 Workflows Index](../workflows/00-index.md)
-- [📋 Guidelines Index](../guidelines/00-index.md)
-- [📋 Memories Index](../memories/00-index.md)
 - [📋 Rules Index](../rules/00-index.md)
 - [📋 Skills Index](../skills/00-master-index.md)
 - [📋 Workflows Index](../workflows/00-index.md)

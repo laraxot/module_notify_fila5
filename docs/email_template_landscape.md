@@ -3,7 +3,7 @@ title: "email template landscape"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "email template landscape"
 issues: []
 discussions: []
@@ -13,69 +13,12 @@ discussions: []
 
 Questo documento raggruppa e analizza le principali risorse, pacchetti e tutorial per la gestione dei template email in Laravel, con vantaggi e svantaggi di ciascuna soluzione.
 
----
-title: "email template landscape"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "email template landscape"
-issues: []
-discussions: []
 ## 1. Pacchetti GitHub Principali
-
 ### 1.1 laravel-email-templates (simplepleb)
-Link: https://github.com/simplepleb/laravel-email-templates
-**Vantaggi**:
-- Integrazione nativa con Blade e Laravel Mail
-- Semplice gestione file in `resources/views`
-- Supporto per variabili dinamiche
-**Svantaggi**:
-- Limitata personalizzazione avanzata
-- Nessuna UI per editing visuale
-- Community ridotta
-
 ### 1.2 spatie/laravel-database-mail-templates
-Link: https://github.com/spatie/laravel-database-mail-templates
-**Vantaggi**:
-- Template memorizzati in DB
-- API fluida e Facades
-- Integrazione con Filament per CRUD
-- Supporto multilingua
-**Svantaggi**:
-- Overhead di query e migrazioni
-- Setup iniziale più complesso
-
 ### 1.3 mlanin/laravel-email-templates-optimization
-Link: https://github.com/mlanin/laravel-email-templates-optimization
-**Vantaggi**:
-- Ottimizzazione performance
-- Minificazione asset
-- Caching avanzato
-**Svantaggi**:
-- Richiede configurazione manuale
-- Documentazione limitata
-
 ### 1.4 Qoraiche/laravel-mail-editor
-Link: https://github.com/Qoraiche/laravel-mail-editor
-**Vantaggi**:
-- Editor WYSIWYG in Filament
-- Anteprima in tempo reale
-- Drag-and-drop dei blocchi
-**Svantaggi**:
-- Dipendenze aggiuntive (JS/CSS)
-- Possibili overhead di performance
-
 ### 1.5 filamentphp Visual Builder Email Templates
-Link: https://filamentphp.com/plugins/visual-builder-email-templates
-**Vantaggi**:
-- Builder visuale integrato in Filament
-- Componenti Blade riutilizzabili
-**Svantaggi**:
-- Plugin a pagamento/opzionale
-- Dipendenza da versione Filament core
-
----
 ## 2. Framework e Template Engine
 
 - **Blade + Mailable** (core Laravel): leggero, nativo, ottimo per layout semplici

@@ -13,61 +13,7 @@ discussions: []
 
 **📍 Complete Bidirectional Links & Cross-References**
 
----
-
-title: "documentation ecosystem"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "documentation ecosystem"
-issues: []
-discussions: []
 ## 🗺️ Documentation Ecosystem Overview
-
-```
-┌──────────────────────────────────────────────────────────────────┐
-│            FixCity Fila5 Documentation Ecosystem                 │
-│                   (7,137+ Connected Files)                       │
-└──────────────────────────────────────────────────────────────────┘
-
-                        MASTER HUB
-                            ▲
-          ┌─────────────────┼─────────────────┐
-          │                 │                 │
-          ▼                 ▼                 ▼
-   ┌─────────────┐  ┌──────────────┐  ┌──────────────┐
-   │  Modules    │  │   Themes     │  │  Framework   │
-   │  (19 total) │  │  (2 active)  │  │   Docs       │
-   ├─────────────┤  ├──────────────┤  ├──────────────┤
-   │             │  │              │  │              │
-   │  INDEX      │  │  INDEX       │  │ Copilot      │
-   │  └─ Xot     │  │  └─ Sixteen  │  │ Architecture │
-   │  └─ Cms     │  │  └─ TwentyOne   │ Code Quality │
-   │  └─ Tenant  │  │              │  │ CLAUDE.md    │
-   │  └─ Media   │  │ Design-Comuni   │ Philosophy   │
-   │  └─ User    │  │ Pages (38)   │  │              │
-   │  └─ (14+)   │  │ Blocks (47)  │  │              │
-   │             │  │              │  │              │
-   └──────┬──────┘  └───────┬──────┘  └───────┬──────┘
-          │                 │                 │
-          └─────────────────┼─────────────────┘
-                            │
-        ┌───────────────────┴───────────────────┐
-        │    ARCHITECTURE & DIAGRAMS             │
-        ├───────────────────────────────────────┤
-        │                                       │
-        │  • System Architecture Diagram        │
-        │  • Module Dependency Graph            │
-        │  • Theme Architecture Diagram         │
-        │  • Data Flow Diagram                  │
-        │  • Filament Panel Structure           │
-        │  • Request Lifecycle Diagram          │
-        │                                       │
-        └───────────────────────────────────────┘
-```
-
----
 
 ## 📊 Documentation Hierarchy
 
@@ -483,7 +429,6 @@ laravel/Themes/
    - General? → docs/
 
 2. Follow structure:
-   - 00-index.md (always)
    - 00-index.md (always)
    - architecture/ (how it works)
    - guides/ (how-to)

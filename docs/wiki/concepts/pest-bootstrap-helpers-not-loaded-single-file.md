@@ -7,7 +7,7 @@ type: concept
 module: Notify
 tags: [pest, bootstrap, helpers, second-brain]
 created: 2026-07-06
-updated: 2026-07-06
+updated: 2026-11-23
 related:
   - "./claude-audit-static.md"
   - "./code-redundancy-notify.md"

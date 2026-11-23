@@ -3,7 +3,7 @@ title: "gsd bmad comprehensive guide"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "gsd bmad comprehensive guide"
 issues: []
 discussions: []
@@ -17,28 +17,7 @@ discussions: []
 > **Stato**: ✅ Attivo e verificato  
 > **Versione**: 2.0 (GSD v1.26.0 + BMAD v6)
 
----
-
-title: "gsd bmad comprehensive guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "gsd bmad comprehensive guide"
-issues: []
-discussions: []
 ## 📖 Indice
-
-1. [Introduzione](#introduzione)
-2. [GSD - Get Shit Done](#gsd---get-shit-done)
-3. [BMAD Method](#bmad-method)
-4. [Coordinamento Multi-Agente](#coordinamento-multi-agente)
-5. [Installazione e Setup](#installazione-e-setup)
-6. [Best Practices](#best-practices)
-7. [Troubleshooting](#troubleshooting)
-8. [Risorse](#risorse)
-
----
 
 ## Introduzione
 

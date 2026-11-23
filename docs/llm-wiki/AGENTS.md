@@ -3,7 +3,7 @@ title: "Agents"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "Agents"
 issues: []
 discussions: []
@@ -32,20 +32,6 @@ You are the **Notify Wiki Maintainer**. Your job is to:
 ## Frontmatter Schema
 
 ```yaml
----
-qmd: "AGENTS"
-issues: []
-discussions: []
-title: "Page Title"
-type: concept|entity|source|comparison|decision|troubleshooting
-sources: ["raw/articles/filename.md"]
-confidence: high|medium|low
-created: YYYY-MM-DD
-updated: YYYY-MM-DD
-tags: [tag1, tag2]
-related:
-  - concepts/related.md
----
 ```
 
 ## Naming Conventions

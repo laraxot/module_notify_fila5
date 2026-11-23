@@ -7,7 +7,7 @@ type: comparison
 sources: ["raw/articles/source-1.md", "raw/articles/source-2.md"]
 confidence: medium
 created: {{date}}
-updated: {{date}}
+updated: 2026-11-23
 tags: [comparison, analysis]
 related: []
 ---

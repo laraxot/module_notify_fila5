@@ -3,7 +3,7 @@ title: "superpowers"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "superpowers"
 issues: []
 discussions: []
@@ -32,57 +32,11 @@ Il sistema impone metodologie rigorose:
 - **Subagent-driven development** - Agenti paralleli con revisione a 2 stadi
 - **Code review automatica** - Verifica rispetto al piano
 
----
-
-title: "superpowers"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "superpowers"
-issues: []
-discussions: []
 ## Installazione Effettuata
-
 ### Metodo usato: Claude Code Plugin via Marketplace GitHub
-
-**Prerequisiti soddisfatti:**
-- Claude Code CLI v2.1.88 installato in `/home/zorin/.local/bin/claude`
-- Utente: `zorin` su WSL2/Ubuntu
-
-**Comandi eseguiti:**
-
-```bash
 # 1. Aggiungere il marketplace di superpowers
-claude plugin marketplace add obra/superpowers
-
 # 2. Installare il plugin
-claude plugin install superpowers@superpowers-dev
-```
-
-**Output installazione:**
-```
-Adding marketplace...
-✔ Successfully added marketplace: superpowers-dev (declared in user settings)
-
-Installing plugin "superpowers@superpowers-dev"...
-✔ Successfully installed plugin: superpowers@superpowers-dev (scope: user)
-```
-
 ### File installati
-
-| Percorso | Descrizione |
-|---|---|
-| `/home/zorin/.claude/plugins/installed_plugins.json` | Registro plugins installati |
-| `/home/zorin/.claude/plugins/known_marketplaces.json` | Marketplaces configurati |
-| `/home/zorin/.claude/plugins/cache/superpowers-dev/superpowers/5.0.6/` | File del plugin |
-| `/home/zorin/.claude/plugins/marketplaces/superpowers-dev/` | Cache marketplace |
-
-**Scope:** `user` (disponibile in tutte le sessioni Claude Code dell'utente `zorin`)
-
-**Git commit SHA:** `eafe962b18f6c5dc70fb7c8cc7e83e61f4cdde06`
-
----
 
 ## Skills Disponibili
 

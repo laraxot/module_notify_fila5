@@ -3,7 +3,7 @@ title: "vhost fixcity"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "vhost fixcity"
 issues: []
 discussions: []
@@ -15,28 +15,7 @@ discussions: []
 **Last Updated**: 2026-03-31  
 **Server**: Apache 2.4.64 (Ubuntu)
 
----
-
-title: "vhost fixcity"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "vhost fixcity"
-issues: []
-discussions: []
 ## Configuration Summary
-
-| Parametro | Valore |
-|-----------|--------|
-| **ServerName** | `fixcity.local` |
-| **ServerAlias** | `www.fixcity.local` |
-| **DocumentRoot** | `/var/www/_bases/base_fixcity_fila5/public_html` |
-| **Port** | 80 (HTTP) |
-| **mod_rewrite** | ✅ Enabled |
-| **mod_headers** | ✅ Enabled |
-
----
 
 ## File Locations
 

@@ -16,138 +16,10 @@ Questa guida spiega come integrare il provider Netfun come canale custom per l'i
 
 > **IMPORTANTE**: Prima di procedere, assicurati che la [configurazione richiesta per Netfun](./netfun_config_requirements.md) sia stata completata correttamente nel file `config/sms.php` del modulo Notify.
 
----
-
-title: "sms netfun channel"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "sms netfun channel"
-issues: []
-discussions: []
 ## 1. Creazione del Channel Netfun
-
 ### 1.1. Struttura del Channel
-Crea il file `app/Notifications/Channels/NetfunSmsChannel.php`:
-
-```php
-namespace App\Notifications\Channels;
-
-use Illuminate\Notifications\Notification;
-use Illuminate\Support\Facades\Http;
-
-class NetfunSmsChannel
-{
-    public function send($notifiable, Notification $notification)
-    {
-        $message = $notification->toNetfunSms($notifiable);
-        $to = $notifiable->routeNotificationFor('netfun_sms', $notification);
-
-        // Validazione numero
-        if (!self::isValidNumber($to)) {
-            \Log::warning('Numero non valido per Netfun SMS', ['to' => $to]);
-            return false;
-        }
-
-        // Parametri Netfun
-        $apiKey = config('sms.drivers.netfun.api_key');
-        $sender = config('sms.drivers.netfun.sender');
-        $endpoint = 'https://v2.smsviainternet.it/api/rest/v1/sms-batch.json';
-
-        $payload = [
-            'apiKey' => $apiKey,
-            'messages' => [
-                [
-                    'recipient' => $to,
-                    'text' => $message,
-                    'sender' => $sender,
-                ]
-            ]
-        ];
-
-        $response = Http::post($endpoint, $payload);
-
-        // Logging e gestione errori avanzata
-        if (!$response->successful() || data_get($response->json(), 'status') !== 'OK') {
-            \Log::error('Netfun SMS invio fallito', [
-                'to' => $to,
-                'message' => $message,
-                'payload' => $payload,
-                'response' => $response->body(),
-            ]);
-            // Possibile fallback: invio con altro provider
-            // dispatch(new FallbackSmsJob(...));
-            return false;
-        }
-        \Log::info('Netfun SMS inviato', [
-            'to' => $to,
-            'message' => $message,
-            'response' => $response->json(),
-        ]);
-        return $response->json();
-    }
-
-    public static function isValidNumber($number): bool
-    {
-        // Esempio: formato internazionale obbligatorio
-        return preg_match('/^\+[1-9]\d{7,15}$/', $number);
-    }
-}
-```
-
 #### Invio Batch Multiplo
-Per inviare più SMS in un'unica chiamata:
-
-```php
-$recipients = ['+393331234567', '+393331234568'];
-$messages = array_map(fn($to) => [
-    'recipient' => $to,
-    'text' => 'Messaggio di test',
-    'sender' => $sender,
-], $recipients);
-
-$payload = [
-    'apiKey' => $apiKey,
-    'messages' => $messages,
-];
-$response = Http::post($endpoint, $payload);
-```
-
 ### 1.2. Configurazione
-
-**IMPORTANTE**: Il modulo Notify attualmente utilizza l'autenticazione username/password per Netfun, non l'autenticazione API key descritta qui. Per dettagli sui metodi di autenticazione supportati, consultare la [documentazione sui metodi di autenticazione Netfun](./netfun_authentication_methods.md).
-
-Configurazione con API key in `config/sms.php` (documentata ma non implementata nel modulo):
-
-```php
-'netfun' => [
-    'api_key' => env('NETFUN_API_KEY'),
-    'sender' => env('NETFUN_SENDER'),
-    'endpoint' => env('NETFUN_ENDPOINT', 'https://v2.smsviainternet.it/api/rest/v1/sms-batch.json'),
-],
-```
-
-Configurazione attuale con username/password nel modulo Notify:
-
-```php
-'netfun' => [
-    'username' => env('NETFUN_USERNAME'),
-    'password' => env('NETFUN_PASSWORD'),
-    'sender' => env('NETFUN_SENDER', 'SaluteOra'),
-    'api_url' => env('NETFUN_API_URL', 'https://v2.smsviainternet.it/api/rest/v1/sms-batch.json'),
-    // Parametri avanzati...
-],
-```
-
-Variabili d'ambiente nel `.env` (per la configurazione attuale):
-```
-NETFUN_USERNAME=your_username
-NETFUN_PASSWORD=your_password
-NETFUN_SENDER=YourSender
-```
-
----
 
 ## 2. Creazione della Queueable Action (Spatie)
 
@@ -547,4 +419,4 @@ class NetfunSMSTest extends TestCase
 }
 ```
 
---- 
+---

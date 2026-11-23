@@ -7,7 +7,7 @@ module: Notify
 type: concept
 tags: [redundancy, notify, filament, templates]
 created: "2026-05-26"
-updated: "2026-05-26"
+updated: 2026-11-23
 related:
   - ../../../redundancy-audit-2026-05-21.md
   - ../../redundancy-audit-notify.md

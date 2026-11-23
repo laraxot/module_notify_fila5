@@ -77,21 +77,6 @@ What happens:
 ## Frontmatter Schema
 
 ```yaml
----
-qmd: "QUICK REFERENCE"
-issues: []
-discussions: []
-title: "Page Title"                    # Required
-type: concept|entity|source|comparison|decision|troubleshooting  # Required
-sources: ["raw/articles/file.md"]      # Required (array)
-confidence: high|medium|low            # Required
-created: 2026-04-15                    # Required (ISO date)
-updated: 2026-04-15                    # Required (ISO date)
-tags: [tag1, tag2]                     # Required (array)
-related:                               # Optional (array of paths)
-  - concepts/related.md
-  - entities/entity.md
----
 ```
 
 ## Naming Conventions

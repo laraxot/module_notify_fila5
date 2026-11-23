@@ -16,9 +16,6 @@ related:
   - ../notifications/README.md
   - ../integrations/README.md
   - README.md
-  - ../notifications/README.md
-  - ../integrations/README.md
-  - README.md
 ---
 # Template Email
 
@@ -166,17 +163,3 @@ Per una lista completa di tutti i collegamenti tra i README.md, consultare il fi
 ---
 
 <!-- Merged from README.md, which collided with this file on case-insensitive filesystems. -->
-
----
-title: "Readme"
-type: concept
-tags: [readme]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "readme readme"
-issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
-discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
-related:
-  - "./module-readme-template.md"
----
-

@@ -3,7 +3,7 @@ title: "structure standards 1"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "structure standards 1"
 issues: []
 discussions: []
@@ -92,45 +92,9 @@ Tutte le classi nella cartella `app/Filament/Clusters/*/Pages` **devono terminar
 - In caso di refactoring, aggiornare sia il nome del file che della classe e tutti i riferimenti.
 - Non usare mai nomi generici o ambigui (es. `SendNetfunSMS`), ma sempre `SendNetfunSMSPage`.
 
----
-
-title: "structure standards 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "structure standards 1"
-issues: []
-discussions: []
 ## Esempio
-
-- File: `SendNetfunSMS.php` → `SendNetfunSMSPage.php`
-- Classe: `class SendNetfunSMS extends XotBasePage` → `class SendNetfunSMSPage extends XotBasePage`
-
 # Regola di Estensione delle Pagine Filament
-
 ## Non estendere mai direttamente Filament\Pages\Page
-
-Tutte le pagine custom devono estendere una classe base personalizzata (es. `Modules\Xot\Filament\Pages\XotBasePage`) e **non** direttamente `Filament\Pages\Page`.
-
 ### Motivazione
-- Centralizzazione della logica e delle convenzioni di progetto
-- Facilità di manutenzione e aggiornamento
-- Coerenza tra tutti i moduli
-- Possibilità di override e personalizzazione globale
-- Isolamento da breaking changes di Filament
-
 ### Best Practice
-- Verificare sempre la classe base nelle nuove pagine
-- Aggiornare la documentazione e le regole interne in caso di modifica della base
-- Aggiungere test statici/CI che segnalano errori di estensione diretta
-
 ### Esempio
-
-```php
-// ❌ ERRATO
-class MyPage extends \Filament\Pages\Page {}
-
-// ✅ CORRETTO
-class MyPage extends Modules\Xot\Filament\Pages\XotBasePage {}
-```

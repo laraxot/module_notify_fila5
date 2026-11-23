@@ -36,12 +36,6 @@ updated: 2026-11-23
 
 ### Guide Rapide
 - [Quick Start](./quick_start.md) - Guida avvio rapido
-- [Analisi Super Mucca](./super_mucca_docs_analysis.md) - Report qualità documentazione
-- [Architecture](./architecture_analysis.md) - Analisi architetturale
-- [Roadmap](./master_roadmap_2025.md) - Piano sviluppo 2025
-
-### Guide Rapide
-- [Quick Start](./quick_start.md) - Guida avvio rapido
 - [Contributing](./contributing.md) - Come contribuire
 - [Troubleshooting](./troubleshooting/README.md) - Risoluzione problemi
 

@@ -128,8 +128,6 @@ find Modules -type f -name "*.php" -path "*/Filament/Resources/*/Pages/*" -exec 
 - [Filament Resources Documentation](https://filamentphp.com/docs/3.x/panels/resources/getting-started)
 - [ XotBase Architecture](./filament_xot_architecture.md)
 - [<nome progetto> XotBase Architecture](./filament_xot_architecture.md)
-- [ XotBase Architecture](./filament_xot_architecture.md)
-- [<nome progetto> XotBase Architecture](./filament_xot_architecture.md)
 - [Pattern Architetturali in Laravel](https://laravel.com/docs/architecture)
 # Architettura delle Pagine di Risorse Filament
 

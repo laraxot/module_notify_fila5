@@ -3,7 +3,7 @@ title: "filament widget tables policy"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "filament widget tables policy"
 issues: []
 discussions: []

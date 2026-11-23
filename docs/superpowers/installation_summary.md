@@ -3,7 +3,7 @@ title: "installation summary"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "installation summary"
 issues: []
 discussions: []
@@ -298,12 +298,10 @@ Agent: [Systematic debugging]
 - [Workflow Guide](docs/superpowers/workflow.md)
 - [Skills Reference](docs/superpowers/skills-reference.md)
 - [Quick Index](docs/superpowers/index.md)
-- [Quick Index](docs/superpowers/index.md)
 - [Main README](README.md)
 - [Installation Guide](installation.md)
 - [Workflow Guide](workflow.md)
 - [Skills Reference](skills-reference.md)
-- [Quick Index](index.md)
 - [Quick Index](index.md)
 - [Laravel Integration](laravel/Modules/docs/superpowers.md)
 

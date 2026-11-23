@@ -3,7 +3,7 @@ title: "analisi metodi duplicati master"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "analisi metodi duplicati master"
 issues: []
 discussions: []
@@ -18,72 +18,10 @@ discussions: []
 **Files Analizzati:** 753  
 **Linee di Codice Totali:** ~2,777 (solo Models)  
 
----
-
-title: "analisi metodi duplicati master"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "analisi metodi duplicati master"
-issues: []
-discussions: []
 ## 🎯 Executive Summary Ultra-Preciso
-
 ### Dati Reali dal Codebase
-
-| Metrica | Valore ESATTO | Fonte |
-|---------|---------------|-------|
-| **Moduli Totali** | 18 | `find Modules -maxdepth 1 -type d` |
-| **BaseModel Files** | 16 | `find -name "BaseModel.php"` |
-| **Proprietà Duplicate/BaseModel** | 7-10 ciascuno | Grep analisi diretta |
-| **LOC Models** | 2,777 | Conteggio file reali |
-| **Namespace Unici** | 753 | Grep `namespace Modules\\` |
-| **Modulo GIÀ Corretto** | UI (0 duplicazioni) | Estende XotBaseModel |
-| **Moduli da Refactoring** | 15 (93.75%) | Activity, Blog, Cms, Comment, Fixcity, Gdpr, Geo, Job, Lang, Media, Notify, Rating, Tenant, User, Xot (bootstrap) |
-
 ### Duplicazione QUANTIFICATA
-
-```
-TOTALE PROPRIETÀ DUPLICATE: 15 moduli × 8 proprietà = 120 proprietà
-TOTALE METODI DUPLICATI: 
-  - getTableColumns(): 77 occorrenze
-  - getTableFilters(): 31 occorrenze
-  - getTableActions(): 21 occorrenze  
-  - getTableBulkActions(): 16 occorrenze
-  - getHeaderActions(): 59 occorrenze
-  - getFormSchema(): 39 occorrenze
-  - scopeActive(): 5 occorrenze
-  - getRouteKeyName(): 4 occorrenze
-  
-TOTALE METODI: 252 occorrenze duplicate
-```
-
 ### ROI PRECISISSIMO
-
-**Costo Refactoring:**
-- Analisi: 12h @ €50/h = €600
-- Implementazione BaseModel: 16h @ €50/h = €800  
-- Implementazione Filament Helpers: 24h @ €50/h = €1,200
-- Refactoring per modulo: 4h × 15 = 60h @ €50/h = €3,000
-- Testing: 24h @ €50/h = €1,200
-- Documentazione: 8h @ €50/h = €400
-- **TOTALE: 144h = €7,200**
-
-**Benefici Anno 1:**
-- Manutenibilità: 100h @ €50/h = €5,000
-- Bug fixing: 50h @ €50/h = €2,500
-- Onboarding: 30h @ €50/h = €1,500
-- Development velocità: 80h @ €50/h = €4,000
-- **TOTALE: 260h = €13,000**
-
-**ROI:**
-- Break-Even: 5.5 mesi
-- Anno 1: +80.6% (€5,800 netto)
-- Anno 2: +180.6% (€13,000 netto)
-- Anni 3-5: +265% (€39,000 cumulativo)
-
----
 
 ## 📊 PARTE 1: BASEMODEL - ANALISI DETTAGLIATA
 
@@ -1188,4 +1126,3 @@ Dopo analisi approfondita con **dati REALI dal codebase**, la Super Mucca Divina
 *Versione: 2.0 ULTIMATE*  
 *Data: 2025-10-15*  
 *Status: READY FOR PRODUCTION*
-

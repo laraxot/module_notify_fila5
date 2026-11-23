@@ -3,7 +3,7 @@ title: "conferma classi bootstrap"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "conferma classi bootstrap"
 issues: []
 discussions: []
