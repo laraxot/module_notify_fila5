@@ -35,7 +35,15 @@ Le dipendenze specifiche per notifiche (Firebase, FCM, Telegram, ecc.) vanno in 
 - **Root pulito**: `laravel/composer.json` solo per core (nwidart/laravel-modules)
 - **Merge plugin**: `wikimedia/composer-merge-plugin` unisce `Modules/*/composer.json`
 
+## Mail (Mailjet / Mailtrap / MIME inbound)
+
+Contratti Action e perché i package mail esistono:
+[mail-provider-dependencies.md](./mail-provider-dependencies.md).
+(Non supersede questa pagina: aggiunge il *perché* mail richiesto in
+«Docs: aggiorna laravel/Modules/Notify/docs/ … dipendenze mail … contratto Action».)
+
 ## Riferimenti
 
 - [Composer Module Dependency Management](../../Xot/docs/composer-module-dependency-management.md)
 - [composer-merge-plugin](../../../../docs/composer-merge-plugin.md)
+- [mail-provider-dependencies.md](./mail-provider-dependencies.md)
