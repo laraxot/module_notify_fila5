@@ -13,7 +13,11 @@ discussions:
 related:
   - ../../../README.md
   - ../../../wiki/index.md
+<<<<<<< .merge_file_Zu8nsY
 <<<<<<< .merge_file_NfPLwv
+=======
+<<<<<<< .merge_file_5fTwnf
+>>>>>>> .merge_file_Gh5cJ1
   - ../../../notifications/readme.md
   - ../../../integrations/readme.md
   - ../../../templates/readme.md
@@ -21,6 +25,7 @@ related:
   - ../../../notifications/README.md
   - ../../../integrations/README.md
   - ../../../templates/README.md
+<<<<<<< .merge_file_Zu8nsY
 >>>>>>> .merge_file_w9NGXd
 ---
 # Gemini AI Guidelines (../../../../laravel/gemini.md) Index
@@ -30,6 +35,17 @@ related:
 =======
 **Source**: [`laravel/../../../../laravel/gemini.md`](../../../../../../laravel/../../../../laravel/gemini.md) (581 lines)  
 >>>>>>> .merge_file_w9NGXd
+=======
+>>>>>>> .merge_file_o8G7i2
+---
+# Gemini AI Guidelines (../../../../laravel/gemini.md) Index
+
+<<<<<<< .merge_file_5fTwnf
+**Source**: [`laravel/../../../../laravel/GEMINI.md`](../../../../../../laravel/../../../../laravel/GEMINI.md) (581 lines)  
+=======
+**Source**: [`laravel/../../../../laravel/gemini.md`](../../../../../../laravel/../../../../laravel/gemini.md) (581 lines)  
+>>>>>>> .merge_file_o8G7i2
+>>>>>>> .merge_file_Gh5cJ1
 **Split Into**: 13 focused files  
 **Last Updated**: 2026-04-11  
 
@@ -97,11 +113,19 @@ related:
 
 ## Usage
 
+<<<<<<< .merge_file_Zu8nsY
 <<<<<<< .merge_file_NfPLwv
 These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/../../../../laravel/GEMINI.md`](../../../../../../laravel/../../../../laravel/GEMINI.md).
 =======
 These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/../../../../laravel/gemini.md`](../../../../../../laravel/../../../../laravel/gemini.md).
 >>>>>>> .merge_file_w9NGXd
+=======
+<<<<<<< .merge_file_5fTwnf
+These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/../../../../laravel/GEMINI.md`](../../../../../../laravel/../../../../laravel/GEMINI.md).
+=======
+These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/../../../../laravel/gemini.md`](../../../../../../laravel/../../../../laravel/gemini.md).
+>>>>>>> .merge_file_o8G7i2
+>>>>>>> .merge_file_Gh5cJ1
 
 ---
 

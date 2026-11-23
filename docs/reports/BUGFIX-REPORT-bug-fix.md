@@ -170,11 +170,19 @@ protected function registerObservers(): void
 | `Modules/User/tests/Unit/CurrentTeamInfiniteLoopFixTest.php` | Nuovo | Test Pest (11 test case) |
 | `Modules/User/tests/Unit/HasTeamsTraitCurrentTeamTest.php` | Nuovo | Test PHPUnit (7 test case) |
 | `docs/bugs/user-creation-infinite-loop-fix.md` | Nuovo | Riepilogo fix |
+<<<<<<< .merge_file_PyfV0r
 <<<<<<< .merge_file_Gol3T4
 | `docs/bugs/SUMMARY.md` | Nuovo | Summary generale bug fixes |
 =======
 | `docs/bugs/summary.md` | Nuovo | Summary generale bug fixes |
 >>>>>>> .merge_file_Y8oL42
+=======
+<<<<<<< .merge_file_c08XPU
+| `docs/bugs/SUMMARY.md` | Nuovo | Summary generale bug fixes |
+=======
+| `docs/bugs/summary.md` | Nuovo | Summary generale bug fixes |
+>>>>>>> .merge_file_99fTth
+>>>>>>> .merge_file_z8vpRN
 
 ## Testing
 
@@ -274,11 +282,19 @@ $user->initializeCurrentTeam();
    - Configurazione
    - Testing
 
+<<<<<<< .merge_file_PyfV0r
 <<<<<<< .merge_file_Gol3T4
 3. **Summary Generale**: `docs/bugs/SUMMARY.md`
 =======
 3. **Summary Generale**: `docs/bugs/summary.md`
 >>>>>>> .merge_file_Y8oL42
+=======
+<<<<<<< .merge_file_c08XPU
+3. **Summary Generale**: `docs/bugs/SUMMARY.md`
+=======
+3. **Summary Generale**: `docs/bugs/summary.md`
+>>>>>>> .merge_file_99fTth
+>>>>>>> .merge_file_z8vpRN
    - Lista di tutti i bug fixes
    - Stato di ogni fix
 

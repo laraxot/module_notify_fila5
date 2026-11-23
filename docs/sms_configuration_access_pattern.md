@@ -50,11 +50,19 @@ $timeout = (int) config('sms.timeout', 30);
 1. **Coerenza**: Tutte le configurazioni relative agli SMS devono provenire dal file `config/sms.php`
 2. **Modularità**: Ogni modulo gestisce le proprie configurazioni
 3. **Manutenibilità**: Facilita la manutenzione avendo un'unica fonte di verità per le configurazioni
+<<<<<<< .merge_file_h5NKLt
 <<<<<<< .merge_file_9eiXvg
 4. **Standardizzazione**: Segue la struttura standardizzata documentata in [SMS_CONFIG_STRUCTURE.md](./SMS_CONFIG_STRUCTURE.md)
 =======
 4. **Standardizzazione**: Segue la struttura standardizzata documentata in [SMS_CONFIG_STRUCTURE.md](./sms_config_structure.md)
 >>>>>>> .merge_file_BHoi8t
+=======
+<<<<<<< .merge_file_vmUHU5
+4. **Standardizzazione**: Segue la struttura standardizzata documentata in [SMS_CONFIG_STRUCTURE.md](./SMS_CONFIG_STRUCTURE.md)
+=======
+4. **Standardizzazione**: Segue la struttura standardizzata documentata in [SMS_CONFIG_STRUCTURE.md](./sms_config_structure.md)
+>>>>>>> .merge_file_GgMJvR
+>>>>>>> .merge_file_mcxGBo
 
 ## Checklist di Verifica
 
@@ -68,7 +76,11 @@ Per ogni azione SMS, verificare che:
 
 ## Collegamenti
 
+<<<<<<< .merge_file_h5NKLt
 <<<<<<< .merge_file_9eiXvg
+=======
+<<<<<<< .merge_file_vmUHU5
+>>>>>>> .merge_file_mcxGBo
 - [Struttura della Configurazione SMS](./SMS_CONFIG_STRUCTURE.md)
 - [Requisiti di Configurazione Netfun](./NETFUN_CONFIG_REQUIREMENTS.md)
 - [Pattern Factory per SMS](./SMS_ACTION_FACTORY_ANALYSIS.md)
@@ -76,4 +88,8 @@ Per ogni azione SMS, verificare che:
 - [Struttura della Configurazione SMS](./sms_config_structure.md)
 - [Requisiti di Configurazione Netfun](./netfun_config_requirements.md)
 - [Pattern Factory per SMS](./sms_action_factory_analysis.md)
+<<<<<<< .merge_file_h5NKLt
 >>>>>>> .merge_file_BHoi8t
+=======
+>>>>>>> .merge_file_GgMJvR
+>>>>>>> .merge_file_mcxGBo

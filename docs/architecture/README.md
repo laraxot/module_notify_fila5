@@ -13,7 +13,11 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
+<<<<<<< .merge_file_VkRr9T
 <<<<<<< .merge_file_utVqh5
+=======
+<<<<<<< .merge_file_svhQ7K
+>>>>>>> .merge_file_bylZjw
   - ../notifications/readme.md
   - ../integrations/readme.md
   - ../templates/readme.md
@@ -21,7 +25,11 @@ related:
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
+<<<<<<< .merge_file_VkRr9T
 >>>>>>> .merge_file_ZlF9af
+=======
+>>>>>>> .merge_file_GgSsm3
+>>>>>>> .merge_file_bylZjw
 ---
 # Architettura Progetto - Indice
 

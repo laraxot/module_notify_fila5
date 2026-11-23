@@ -35,7 +35,11 @@ tags: [structure, architecture, module]
 │   │   └── *.md
 │   ├── decisions/                # Architecture decision records
 │   └── troubleshooting/          # Bug fixes, error resolutions
+<<<<<<< .merge_file_m8IBsU
 <<<<<<< .merge_file_nynmoJ
+=======
+<<<<<<< .merge_file_gKm6Po
+>>>>>>> .merge_file_OeMNsh
 ├── ON-DEMAND-PATTERN.md          # 🌟 QUESTO FILE — Pattern on-demand
 ├── QMD-SETUP.md                  # Configurazione QMD
 ├── PERFORMANCE-OPTIMIZATION.md    # Metriche e best practice
@@ -45,7 +49,11 @@ tags: [structure, architecture, module]
 ├── qmd-setup.md                  # Configurazione QMD
 ├── performance-optimization.md    # Metriche e best practice
 ├── architecture.md               # (opzionale) Architettura modulo
+<<<<<<< .merge_file_m8IBsU
 >>>>>>> .merge_file_YFqYRX
+=======
+>>>>>>> .merge_file_jfdaJO
+>>>>>>> .merge_file_OeMNsh
 └── README.md                     # (opzionale) Overview modulo
 \`\`\`
 
@@ -57,11 +65,19 @@ tags: [structure, architecture, module]
 | `wiki/log.md` | Storico attività (ingest/query/lint) |
 | `wiki/rules/` | Regole + trigger map locale |
 | `wiki/concepts/` | Concetti specifici del modulo |
+<<<<<<< .merge_file_m8IBsU
 <<<<<<< .merge_file_nynmoJ
 | `ON-DEMAND-PATTERN.md` | **Leggi prima** — pattern da seguire |
 =======
 | `on-demand-pattern.md` | **Leggi prima** — pattern da seguire |
 >>>>>>> .merge_file_YFqYRX
+=======
+<<<<<<< .merge_file_gKm6Po
+| `ON-DEMAND-PATTERN.md` | **Leggi prima** — pattern da seguire |
+=======
+| `on-demand-pattern.md` | **Leggi prima** — pattern da seguire |
+>>>>>>> .merge_file_jfdaJO
+>>>>>>> .merge_file_OeMNsh
 
 ## Convenzioni
 

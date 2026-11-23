@@ -127,11 +127,19 @@ bmad-verify-work [N]         # Verifica
 - [Indice AGENTS](./agents-split-index.md)
 - [gsd-bmad-comprehensive-guide.md](./gsd-bmad-comprehensive-guide.md)
 - [AGENTS.md originale](../../AGENTS.md)
+<<<<<<< .merge_file_vddwYr
 <<<<<<< .merge_file_C0b4gs
 - [agents.md originale](../../agents.md)
 =======
 - [AGENTS.md originale](../../AGENTS.md)
 >>>>>>> .merge_file_uhHKox
+=======
+<<<<<<< .merge_file_e3N6Bi
+- [agents.md originale](../../agents.md)
+=======
+- [AGENTS.md originale](../../AGENTS.md)
+>>>>>>> .merge_file_jsGQnr
+>>>>>>> .merge_file_BDnLCh
 - [Index principale](./index.md)
 
 ## Differenze vs Originale

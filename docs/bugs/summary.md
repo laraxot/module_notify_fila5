@@ -52,20 +52,36 @@ php artisan tinker --execute="
 
 ---
 
+<<<<<<< .merge_file_d0bLMI
 <<<<<<< .merge_file_fXfd1B
 title: "summary"
 =======
 title: "SUMMARY"
 >>>>>>> .merge_file_VgwQOx
+=======
+<<<<<<< .merge_file_mhDCaf
+title: "summary"
+=======
+title: "SUMMARY"
+>>>>>>> .merge_file_pUNkKv
+>>>>>>> .merge_file_I20Pm2
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
+<<<<<<< .merge_file_d0bLMI
 <<<<<<< .merge_file_fXfd1B
 qmd: "summary"
 =======
 qmd: "SUMMARY"
 >>>>>>> .merge_file_VgwQOx
+=======
+<<<<<<< .merge_file_mhDCaf
+qmd: "summary"
+=======
+qmd: "SUMMARY"
+>>>>>>> .merge_file_pUNkKv
+>>>>>>> .merge_file_I20Pm2
 issues: []
 discussions: []
 ## Prossimi Bug da Analizzare

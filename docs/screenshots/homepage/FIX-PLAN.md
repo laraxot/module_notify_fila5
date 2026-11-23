@@ -162,13 +162,26 @@ discussions: []
 
 ### Documentazione
 - [Bootstrap Italia Docs](https://italia.github.io/design-web-toolkit/)
+<<<<<<< .merge_file_AJ6cRH
 <<<<<<< .merge_file_9vNefa
+=======
+<<<<<<< .merge_file_kW2Yoc
+- [Analisi Visiva](docs/screenshots/homepage/ANALISI_VISIVA.md)
+- [Screenshot Analysis](docs/screenshots/homepage/SCREENSHOT_ANALYSIS.md)
+=======
+<<<<<<< .merge_file_w4f6Cc
+>>>>>>> .merge_file_KwUahS
 - [Analisi Visiva](docs/screenshots/homepage/ANALISI_VISIVA.md)
 - [Screenshot Analysis](docs/screenshots/homepage/SCREENSHOT_ANALYSIS.md)
 =======
 - [Analisi Visiva](docs/screenshots/homepage/analisi_visiva.md)
 - [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
+<<<<<<< .merge_file_AJ6cRH
 >>>>>>> .merge_file_4253Jf
+=======
+>>>>>>> .merge_file_h6aTkS
+>>>>>>> .merge_file_Xf96ns
+>>>>>>> .merge_file_KwUahS
 
 ### File Correlati
 - `Themes/Sixteen/resources/css/bootstrap-italia.css`

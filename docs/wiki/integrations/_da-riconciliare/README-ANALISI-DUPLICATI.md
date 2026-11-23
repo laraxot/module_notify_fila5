@@ -25,7 +25,14 @@ Questo è il documento PRINCIPALE con:
 - ✅ Piano di implementazione dettagliato
 
 ### Copie nei Moduli
+<<<<<<< .merge_file_48DB7c
 <<<<<<< .merge_file_LQ9oqE
+=======
+<<<<<<< .merge_file_tUbZVB
+=======
+<<<<<<< .merge_file_Y4L86h
+>>>>>>> .merge_file_fB8G6m
+>>>>>>> .merge_file_zVRTmQ
 Ogni modulo ha una copia in `Modules/{ModuleName}/docs/METODI_DUPLICATI_ANALISI.md`:
 
 - `Modules/AI/docs/METODI_DUPLICATI_ANALISI.md`
@@ -47,6 +54,11 @@ Ogni modulo ha una copia in `Modules/{ModuleName}/docs/METODI_DUPLICATI_ANALISI.
 - `Modules/UI/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/User/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/Xot/docs/METODI_DUPLICATI_ANALISI.md`
+<<<<<<< .merge_file_48DB7c
+=======
+<<<<<<< .merge_file_tUbZVB
+=======
+>>>>>>> .merge_file_zVRTmQ
 =======
 Ogni modulo ha una copia in `Modules/{ModuleName}/docs/metodi_duplicati_analisi.md`:
 
@@ -69,7 +81,12 @@ Ogni modulo ha una copia in `Modules/{ModuleName}/docs/metodi_duplicati_analisi.
 - `Modules/UI/docs/metodi_duplicati_analisi.md`
 - `Modules/User/docs/metodi_duplicati_analisi.md`
 - `Modules/Xot/docs/metodi_duplicati_analisi.md`
+<<<<<<< .merge_file_48DB7c
 >>>>>>> .merge_file_ldKUB0
+=======
+>>>>>>> .merge_file_hkeXUo
+>>>>>>> .merge_file_fB8G6m
+>>>>>>> .merge_file_zVRTmQ
 
 ### Copie nei Temi
 - `Themes/Sixteen/docs/analisi-metodi-duplicati.md`

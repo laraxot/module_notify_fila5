@@ -173,7 +173,11 @@ issues: []
 discussions: []
 ## Cross-References
 
+<<<<<<< .merge_file_xE169H
 <<<<<<< .merge_file_FXp58o
+=======
+<<<<<<< .merge_file_sKIcVO
+>>>>>>> .merge_file_lO8WJg
 - ← [GEMINI Index](INDEX.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../INDEX.md) — Master index
 - ← [GEMINI Index](index.md) — All Gemini guidelines
@@ -185,5 +189,9 @@ discussions: []
 - ← [GEMINI Index](index.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/gemini.md](../../../../laravel/../../../../laravel/gemini.md) — Original source
+<<<<<<< .merge_file_xE169H
 >>>>>>> .merge_file_uwHHae
+=======
+>>>>>>> .merge_file_VImAbE
+>>>>>>> .merge_file_lO8WJg
 

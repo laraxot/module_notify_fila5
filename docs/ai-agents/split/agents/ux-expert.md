@@ -91,9 +91,17 @@ discussions: []
 - ← [Agents Index](index.md) — All 10 BMad agents
 - ← [Tasks Index](../../tasks/index.md) — 22 reusable tasks
 - ← [Main AI Docs Index](../index.md) — Master index
+<<<<<<< .merge_file_3ssxlu
 <<<<<<< .merge_file_4FXtnH
 - ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
 =======
 - ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
 >>>>>>> .merge_file_iHtyjQ
+=======
+<<<<<<< .merge_file_IBsWbU
+- ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
+=======
+- ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
+>>>>>>> .merge_file_MuQkPL
+>>>>>>> .merge_file_lxa67o
 

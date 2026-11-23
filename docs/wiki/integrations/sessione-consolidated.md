@@ -498,7 +498,11 @@ Themes/Sixteen/resources/views/
 ## 📚 Risorse
 
 ### Documentazione
+<<<<<<< .merge_file_VBwGps
 <<<<<<< .merge_file_ua2bEm
+=======
+<<<<<<< .merge_file_8HdHCm
+>>>>>>> .merge_file_cELDWz
 - [Analisi Visiva](../../screenshots/homepage/analisi-visiva.md)
 - [Screenshot Analysis](docs/screenshots/homepage/SCREENSHOT_analysis.md)
 - [Fix Plan](../../screenshots/homepage/fix-plan.md)
@@ -508,7 +512,11 @@ Themes/Sixteen/resources/views/
 - [Screenshot Analysis](docs/screenshots/homepage/SCREENSHOT_analysis.md)
 - [Fix Plan](../../screenshots/homepage/FIX-PLAN.md)
 - [Analisi Visiva](../../screenshots/homepage/ANALISI-VISIVA.md)
+<<<<<<< .merge_file_VBwGps
 >>>>>>> .merge_file_QnR76m
+=======
+>>>>>>> .merge_file_bXvfAW
+>>>>>>> .merge_file_cELDWz
 - [Screenshot Analysis](docs/screenshots/homepage/SCREENSHOT_analysis.md)
 - [Fix Plan](../../screenshots/homepage/FIX-PLAN.md)
 - [OpenViking Context](.openvikings/homepage_alignment_context.md)

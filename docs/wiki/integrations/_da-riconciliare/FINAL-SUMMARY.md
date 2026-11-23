@@ -47,11 +47,23 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 ### 👥 Modulo User (3)
 11. ✅ **2FA_GUIDE.md** - Implementazione 2FA completa (TOTP, recovery codes, testing)
 12. ✅ **SSO_GUIDE.md** - SAML 2.0 + OIDC completo (Azure AD, Google, Okta)
+<<<<<<< .merge_file_sJYqO5
 <<<<<<< .merge_file_r5rWbz
 13. ✅ **ROADMAP.md** - Aggiornata Q4 2025-Q1 2026
 =======
 13. ✅ **roadmap.md** - Aggiornata Q4 2025-Q1 2026
 >>>>>>> .merge_file_kSY7Xj
+=======
+<<<<<<< .merge_file_XZYF7z
+13. ✅ **ROADMAP.md** - Aggiornata Q4 2025-Q1 2026
+=======
+<<<<<<< .merge_file_kT4IJO
+13. ✅ **ROADMAP.md** - Aggiornata Q4 2025-Q1 2026
+=======
+13. ✅ **roadmap.md** - Aggiornata Q4 2025-Q1 2026
+>>>>>>> .merge_file_OyEwqn
+>>>>>>> .merge_file_wW5FRB
+>>>>>>> .merge_file_O7WiCB
 
 ### 🎨 Tema Sixteen (1)
 14. ✅ **ROADMAP_2025.md** - Aggiornata Q4 2025-Q2 2026
@@ -149,11 +161,23 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
     │
     ├── Modules/User/docs/              ✅ 92% COMPLETO
     │   ├── README.md                   ✅ Completo
+<<<<<<< .merge_file_sJYqO5
 <<<<<<< .merge_file_r5rWbz
     │   ├── ROADMAP.md                  ✅ Aggiornato
 =======
     │   ├── roadmap.md                  ✅ Aggiornato
 >>>>>>> .merge_file_kSY7Xj
+=======
+<<<<<<< .merge_file_XZYF7z
+    │   ├── ROADMAP.md                  ✅ Aggiornato
+=======
+<<<<<<< .merge_file_kT4IJO
+    │   ├── ROADMAP.md                  ✅ Aggiornato
+=======
+    │   ├── roadmap.md                  ✅ Aggiornato
+>>>>>>> .merge_file_OyEwqn
+>>>>>>> .merge_file_wW5FRB
+>>>>>>> .merge_file_O7WiCB
     │   ├── 2FA_GUIDE.md                ✅ NEW - Implementazione completa
     │   ├── SSO_GUIDE.md                ✅ NEW - SAML + OIDC
     │   └── API.md                      📋 TODO
@@ -223,11 +247,23 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 - ✅ **ROADMAP_STATUS_SUMMARY.md** - Master status
 - ✅ **App/ROADMAP_2025.md** - Timeline Q4 2025-Q2 2026
 - ✅ **<nome progetto>/ROADMAP_2025.md** - Timeline Q4 2025-Q2 2026
+<<<<<<< .merge_file_sJYqO5
 <<<<<<< .merge_file_r5rWbz
 - ✅ **User/ROADMAP.md** - Timeline Q4 2025-Q1 2026
 =======
 - ✅ **User/roadmap.md** - Timeline Q4 2025-Q1 2026
 >>>>>>> .merge_file_kSY7Xj
+=======
+<<<<<<< .merge_file_XZYF7z
+- ✅ **User/ROADMAP.md** - Timeline Q4 2025-Q1 2026
+=======
+<<<<<<< .merge_file_kT4IJO
+- ✅ **User/ROADMAP.md** - Timeline Q4 2025-Q1 2026
+=======
+- ✅ **User/roadmap.md** - Timeline Q4 2025-Q1 2026
+>>>>>>> .merge_file_OyEwqn
+>>>>>>> .merge_file_wW5FRB
+>>>>>>> .merge_file_O7WiCB
 - ✅ **Sixteen/ROADMAP_2025.md** - Timeline Q4 2025-Q2 2026
 
 ---
@@ -304,13 +340,26 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 ## 📞 SUPPORTO E COMMUNITY
 
 ### Per Sviluppatori
+<<<<<<< .merge_file_sJYqO5
 <<<<<<< .merge_file_r5rWbz
+=======
+<<<<<<< .merge_file_XZYF7z
+- **Quick Start**: [QUICK_START.md](./QUICK_START.md)
+- **Documentation Index**: [DOCUMENTATION_INDEX.md](./DOCUMENTATION_INDEX.md)
+=======
+<<<<<<< .merge_file_kT4IJO
+>>>>>>> .merge_file_O7WiCB
 - **Quick Start**: [QUICK_START.md](./QUICK_START.md)
 - **Documentation Index**: [DOCUMENTATION_INDEX.md](./DOCUMENTATION_INDEX.md)
 =======
 - **Quick Start**: [QUICK_START.md](./quick_start.md)
 - **Documentation Index**: [DOCUMENTATION_INDEX.md](./documentation_index.md)
+<<<<<<< .merge_file_sJYqO5
 >>>>>>> .merge_file_kSY7Xj
+=======
+>>>>>>> .merge_file_OyEwqn
+>>>>>>> .merge_file_wW5FRB
+>>>>>>> .merge_file_O7WiCB
 - **Slack**: #laraxot-dev
 
 ### Per Utenti
@@ -370,11 +419,23 @@ Il progetto <nome progetto> ha raggiunto un livello di documentazione e organizz
 ### Modulo User
 - [x] 2FA_GUIDE.md creato
 - [x] SSO_GUIDE.md creato
+<<<<<<< .merge_file_sJYqO5
 <<<<<<< .merge_file_r5rWbz
 - [x] ROADMAP.md aggiornato
 =======
 - [x] roadmap.md aggiornato
 >>>>>>> .merge_file_kSY7Xj
+=======
+<<<<<<< .merge_file_XZYF7z
+- [x] ROADMAP.md aggiornato
+=======
+<<<<<<< .merge_file_kT4IJO
+- [x] ROADMAP.md aggiornato
+=======
+- [x] roadmap.md aggiornato
+>>>>>>> .merge_file_OyEwqn
+>>>>>>> .merge_file_wW5FRB
+>>>>>>> .merge_file_O7WiCB
 - [ ] API.md da creare
 
 ### Tema Sixteen

@@ -96,7 +96,11 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 
 ## Riferimenti
 
+<<<<<<< .merge_file_VMFFo8
 <<<<<<< .merge_file_pJwKpq
+=======
+<<<<<<< .merge_file_53ELqp
+>>>>>>> .merge_file_PaX60f
 - [Convenzioni Generali di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Convenzioni Specifiche del Modulo Notify](./TRANSLATION_CONVENTIONS.md)
 - [Regole per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
@@ -104,4 +108,8 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 - [Convenzioni Generali di Traduzione](../../Lang/docs/translation_keys_rules.md)
 - [Convenzioni Specifiche del Modulo Notify](./translation_conventions.md)
 - [Regole per le Chiavi di Traduzione](../../Lang/docs/translation_keys_best_practices.md)
+<<<<<<< .merge_file_VMFFo8
 >>>>>>> .merge_file_uhwWb8
+=======
+>>>>>>> .merge_file_VAtJJK
+>>>>>>> .merge_file_PaX60f

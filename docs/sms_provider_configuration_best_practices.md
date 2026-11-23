@@ -122,7 +122,11 @@ $token = config('services.netfun.token');
 
 ## Documentazione Correlata
 
+<<<<<<< .merge_file_37cl0B
 <<<<<<< .merge_file_70cly0
+=======
+<<<<<<< .merge_file_Y02JgE
+>>>>>>> .merge_file_p73Njs
 - [SMS Provider Architecture](./SMS_PROVIDER_ARCHITECTURE.md)
 - [SMS Implementation](./SMS_IMPLEMENTATION.md)
 - [SMS Best Practices](./SMS_BEST_PRACTICES.md)
@@ -132,4 +136,8 @@ $token = config('services.netfun.token');
 - [SMS Implementation](./sms_implementation.md)
 - [SMS Best Practices](./sms_best_practices.md)
 - [Netfun Authentication Methods](./netfun_authentication_methods.md)
+<<<<<<< .merge_file_37cl0B
 >>>>>>> .merge_file_w9dY7I
+=======
+>>>>>>> .merge_file_SiGIyO
+>>>>>>> .merge_file_p73Njs

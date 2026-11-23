@@ -244,9 +244,17 @@ Usare `cinematic-particles` per background hero:
 
 - [Indice QWEN](./qwen-split-index.md)
 - [memories.md](./memories.md) - Più memorie
+<<<<<<< .merge_file_0eVn2G
 <<<<<<< .merge_file_K1dSN5
 - [QWEN.md originale](../../QWEN.md)
 =======
 - [qwen.md originale](../../qwen.md)
 >>>>>>> .merge_file_zXr10m
+=======
+<<<<<<< .merge_file_6Yt28z
+- [QWEN.md originale](../../QWEN.md)
+=======
+- [qwen.md originale](../../qwen.md)
+>>>>>>> .merge_file_QgHLyO
+>>>>>>> .merge_file_isS1U8
 - [Index principale](./index.md)

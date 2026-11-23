@@ -27,8 +27,16 @@ updated: 2026-08-24
 - [array-keys-mixed-property-exists.mdc](../.cursor/rules/array-keys-mixed-property-exists.mdc)
 - [filament-array-typing.mdc](../.cursor/rules/filament-array-typing.mdc)
 - [critical-rules-and-memories](../laravel/Modules/Xot/docs/critical-rules-and-memories.md)
+<<<<<<< .merge_file_HE1Zvg
 <<<<<<< .merge_file_5sB3zX
 - [agents.md](../agents.md)
 =======
 - [AGENTS.md](../AGENTS.md)
 >>>>>>> .merge_file_VWYGEu
+=======
+<<<<<<< .merge_file_SQHunI
+- [agents.md](../agents.md)
+=======
+- [AGENTS.md](../AGENTS.md)
+>>>>>>> .merge_file_r1Y3E5
+>>>>>>> .merge_file_76zBC5

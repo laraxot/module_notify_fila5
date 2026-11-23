@@ -13,7 +13,11 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
+<<<<<<< .merge_file_m1dk2N
 <<<<<<< .merge_file_hvuaTz
+=======
+<<<<<<< .merge_file_xEvNTM
+>>>>>>> .merge_file_2iSxq1
   - ../notifications/readme.md
   - ../integrations/readme.md
   - ../templates/readme.md
@@ -21,7 +25,11 @@ related:
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
+<<<<<<< .merge_file_m1dk2N
 >>>>>>> .merge_file_BtEfX3
+=======
+>>>>>>> .merge_file_jfm1tq
+>>>>>>> .merge_file_2iSxq1
 ---
 # Documentazione Centralizzata - Rifattorizzazione DRY + KISS
 

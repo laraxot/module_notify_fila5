@@ -55,11 +55,23 @@ FixCity è la piattaforma enterprise leader per la gestione delle segnalazioni u
 ### 👥 Modulo User - ECCELLENZA (92%)
 - ✅ **2FA_GUIDE.md** - Implementazione 2FA completa (NEW)
 - ✅ **SSO_GUIDE.md** - SAML 2.0 + OIDC completo (NEW)
+<<<<<<< .merge_file_Zy1mYJ
 <<<<<<< .merge_file_cIwbSF
 - ✅ **ROADMAP.md** - Timeline Q4 2025-Q1 2026
 =======
 - ✅ **roadmap.md** - Timeline Q4 2025-Q1 2026
 >>>>>>> .merge_file_X5ufq5
+=======
+<<<<<<< .merge_file_ABn6xz
+- ✅ **ROADMAP.md** - Timeline Q4 2025-Q1 2026
+=======
+<<<<<<< .merge_file_NHabsR
+- ✅ **ROADMAP.md** - Timeline Q4 2025-Q1 2026
+=======
+- ✅ **roadmap.md** - Timeline Q4 2025-Q1 2026
+>>>>>>> .merge_file_oy241P
+>>>>>>> .merge_file_jpEB5M
+>>>>>>> .merge_file_kS8vfQ
 - 📋 **API.md** - Authentication API (TODO)
 
 ### 🎨 Tema Sixteen - ECCELLENZA (78%)
@@ -421,7 +433,16 @@ FixCity è orgogliosamente open source:
 ## 📚 RISORSE
 
 ### Documentazione
+<<<<<<< .merge_file_Zy1mYJ
 <<<<<<< .merge_file_cIwbSF
+=======
+<<<<<<< .merge_file_ABn6xz
+- **[DOCUMENTATION_INDEX.md](./DOCUMENTATION_INDEX.md)** - Indice completo
+- **[QUICK_START.md](./QUICK_START.md)** - Guida rapida
+- **[PROJECT_COMPLETION_STATUS.md](./PROJECT_COMPLETION_STATUS.md)** - Status
+=======
+<<<<<<< .merge_file_NHabsR
+>>>>>>> .merge_file_kS8vfQ
 - **[DOCUMENTATION_INDEX.md](./DOCUMENTATION_INDEX.md)** - Indice completo
 - **[QUICK_START.md](./QUICK_START.md)** - Guida rapida
 - **[PROJECT_COMPLETION_STATUS.md](./PROJECT_COMPLETION_STATUS.md)** - Status
@@ -429,7 +450,12 @@ FixCity è orgogliosamente open source:
 - **[DOCUMENTATION_INDEX.md](./documentation_index.md)** - Indice completo
 - **[QUICK_START.md](./quick_start.md)** - Guida rapida
 - **[PROJECT_COMPLETION_STATUS.md](./project_completion_status.md)** - Status
+<<<<<<< .merge_file_Zy1mYJ
 >>>>>>> .merge_file_X5ufq5
+=======
+>>>>>>> .merge_file_oy241P
+>>>>>>> .merge_file_jpEB5M
+>>>>>>> .merge_file_kS8vfQ
 
 ### Moduli Principali
 - **[Fixcity Docs](./laravel/Modules/Fixcity/docs/)** - Core business

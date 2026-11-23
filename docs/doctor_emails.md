@@ -181,11 +181,19 @@ try {
 
 - [Documentazione Root](../../../../docs/README.md)
 - [Documentazione Modulo Notify](./README.md)
+<<<<<<< .merge_file_L0wJgS
 <<<<<<< .merge_file_OViHdm
+=======
+<<<<<<< .merge_file_iEAeWZ
+>>>>>>> .merge_file_MzPLLK
 - [Documentazione Template Email](./EMAIL_TEMPLATES.md)
 - [Guida all'utilizzo di SpatieEmail](./SPATIE_EMAIL_USAGE_GUIDE.md)
 =======
 - [Documentazione Template Email](./email_templates.md)
 - [Guida all'utilizzo di SpatieEmail](./spatie_email_usage_guide.md)
+<<<<<<< .merge_file_L0wJgS
 >>>>>>> .merge_file_Y8yUs7
+=======
+>>>>>>> .merge_file_BrnCiF
+>>>>>>> .merge_file_MzPLLK
 - [Documentazione Filament Resources](./filament-resources.md)

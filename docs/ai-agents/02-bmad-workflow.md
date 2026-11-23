@@ -11,7 +11,11 @@ discussions: []
 
 # 🎨 BMAD Workflow (Breakthrough Method for Agile AI-Driven Development)
 
+<<<<<<< .merge_file_xWLiew
 <<<<<<< .merge_file_PYhKrf
+=======
+<<<<<<< .merge_file_loYVlh
+>>>>>>> .merge_file_l0VRLI
 **Part of**: [00-INDEX.md](00-INDEX.md) — AI Agents Coordination  
 **Related**: [01-GSD-WORKFLOW.md](01-GSD-WORKFLOW.md) — GSD Method
 
@@ -25,16 +29,28 @@ title: "02 bmad workflow"
 ---
 
 title: "02 BMAD WORKFLOW"
+<<<<<<< .merge_file_xWLiew
 >>>>>>> .merge_file_3PT0gh
+=======
+>>>>>>> .merge_file_XzVT26
+>>>>>>> .merge_file_l0VRLI
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
+<<<<<<< .merge_file_xWLiew
 <<<<<<< .merge_file_PYhKrf
 qmd: "02 bmad workflow"
 =======
 qmd: "02 BMAD WORKFLOW"
 >>>>>>> .merge_file_3PT0gh
+=======
+<<<<<<< .merge_file_loYVlh
+qmd: "02 bmad workflow"
+=======
+qmd: "02 BMAD WORKFLOW"
+>>>>>>> .merge_file_XzVT26
+>>>>>>> .merge_file_l0VRLI
 issues: []
 discussions: []
 ## 📋 Overview

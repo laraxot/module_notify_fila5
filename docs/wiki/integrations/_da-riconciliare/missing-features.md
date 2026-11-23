@@ -242,7 +242,11 @@ Nessuna funzionalità critica mancante - il modulo Notify è ben implementato
 
 ## Collegamenti
 
+<<<<<<< .merge_file_39Z65F
 <<<<<<< .merge_file_e3qsmr
+=======
+<<<<<<< .merge_file_Ky6api
+>>>>>>> .merge_file_CqhgTK
 - [Modulo App](../App/docs/readme.md)
 - [Modulo <nome progetto>](../<nome progetto>/docs/readme.md)
 - [Modulo Limesurvey](../limesurvey/docs/readme.md)
@@ -252,7 +256,11 @@ Nessuna funzionalità critica mancante - il modulo Notify è ben implementato
 - [Modulo <nome progetto>](../<nome progetto>/docs/README.md)
 - [Modulo Limesurvey](../limesurvey/docs/README.md)
 - [Notify README](./README.md)
+<<<<<<< .merge_file_39Z65F
 >>>>>>> .merge_file_GJl2QG
+=======
+>>>>>>> .merge_file_yFxUrx
+>>>>>>> .merge_file_CqhgTK
 
 ---
 

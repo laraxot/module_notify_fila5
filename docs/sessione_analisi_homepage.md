@@ -199,7 +199,11 @@ Themes/Sixteen/resources/views/
 ## 📚 Risorse
 
 ### Documentazione
+<<<<<<< .merge_file_vvfXB7
 <<<<<<< .merge_file_YiEwNz
+=======
+<<<<<<< .merge_file_smJcHR
+>>>>>>> .merge_file_8GYNRB
 - [Analisi Visiva](docs/screenshots/homepage/ANALISI_VISIVA.md)
 - [Screenshot Analysis](docs/screenshots/homepage/SCREENSHOT_ANALYSIS.md)
 - [Fix Plan](docs/screenshots/homepage/FIX_PLAN.md)
@@ -207,7 +211,11 @@ Themes/Sixteen/resources/views/
 - [Analisi Visiva](docs/screenshots/homepage/analisi_visiva.md)
 - [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
 - [Fix Plan](docs/screenshots/homepage/fix_plan.md)
+<<<<<<< .merge_file_vvfXB7
 >>>>>>> .merge_file_1Mvifc
+=======
+>>>>>>> .merge_file_23XQvM
+>>>>>>> .merge_file_8GYNRB
 - [OpenViking Context](.openvikings/homepage_alignment_context.md)
 
 ### Link Esterni

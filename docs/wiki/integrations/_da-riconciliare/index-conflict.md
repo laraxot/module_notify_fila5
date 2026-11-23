@@ -136,11 +136,19 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 
 ### Testing e Qualità
 - [PHPStan Level 10](./PHPSTAN_LEVEL10_FIXES.md) - Correzioni per PHPStan Level 10
+<<<<<<< .merge_file_8CPIzw
 <<<<<<< .merge_file_r4nGGT
 - [Testing](./TESTING.md) - Strategie e approcci per il testing
 =======
 - [Testing](./testing.md) - Strategie e approcci per il testing
 >>>>>>> .merge_file_DILkwm
+=======
+<<<<<<< .merge_file_4aZ3ui
+- [Testing](./TESTING.md) - Strategie e approcci per il testing
+=======
+- [Testing](./testing.md) - Strategie e approcci per il testing
+>>>>>>> .merge_file_ha3Wlq
+>>>>>>> .merge_file_9Pidlh
 
 ## Linee Guida per l'Implementazione
 

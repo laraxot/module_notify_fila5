@@ -68,13 +68,21 @@ Documentation for `notify` module categorized as **integrations**.
 - [`FARMSHOPS_INTEGRATION_COMPLETE.md`](./farmshops_integration_complete.md)
 - [`FILAMENT_4_LOGIN_WIDGET_IMPLEMENTATION_SUMMARY.md`](./FILAMENT_4_LOGIN_WIDGET_IMPLEMENTATION_SUMMARY.md)
 - [`FILAMENT_5_OFFICIAL_POLICY.md`](./FILAMENT_5_OFFICIAL_POLICY.md)
+<<<<<<< .merge_file_QvNmOE
 <<<<<<< .merge_file_dOrTbm
+=======
+<<<<<<< .merge_file_Yx0OjB
+>>>>>>> .merge_file_LZa5fa
 - [`FILAMENT_5_UPGRADE_COMPLETE.md`](./FILAMENT_5_UPGRADE_COMPLETE.md)
 - [`FILAMENT_VERSION_POLICY.md`](./FILAMENT_VERSION_POLICY.md)
 =======
 - [`FILAMENT_5_UPGRADE_COMPLETE.md`](./filament_5_upgrade_complete.md)
 - [`FILAMENT_VERSION_POLICY.md`](./filament_version_policy.md)
+<<<<<<< .merge_file_QvNmOE
 >>>>>>> .merge_file_Ogez6l
+=======
+>>>>>>> .merge_file_1peyrY
+>>>>>>> .merge_file_LZa5fa
 - [`FILES-CREATED-SESSION-007.md`](../../../raw/root-import/files-created-session-007.md)
 - [`FILES-CREATED-SESSION-REPLIKATE.md`](./FILES-CREATED-SESSION-REPLIKATE.md)
 - [`FINAL_SUMMARY.md`](./final_summary.md)
@@ -130,7 +138,11 @@ Documentation for `notify` module categorized as **integrations**.
 - [`phpstan_fixes.md`](./phpstan_fixes.md)
 - [`PHPSTAN_FIX_COORDINATION.md`](./PHPSTAN_FIX_COORDINATION.md)
 - [`PHPSTAN_L10.md`](../../../PHPSTAN_L10.md)
+<<<<<<< .merge_file_QvNmOE
 <<<<<<< .merge_file_dOrTbm
+=======
+<<<<<<< .merge_file_Yx0OjB
+>>>>>>> .merge_file_LZa5fa
 - [`PRODUCT_LAUNCH_PLAN.md`](./PRODUCT_LAUNCH_PLAN.md)
 - [`PRODUCT_STRATEGY.md`](./PRODUCT_STRATEGY.md)
 - [`PROGETTO-COMPLETATO-100-PERCENTO.md`](./PROGETTO-COMPLETATO-100-PERCENTO.md)
@@ -142,7 +154,11 @@ Documentation for `notify` module categorized as **integrations**.
 - [`PROGETTO-COMPLETATO-100-PERCENTO.md`](./progetto-completato-100-percento.md)
 - [`project-structure.md`](./project-structure.md)
 - [`PROJECT.md`](./project.md)
+<<<<<<< .merge_file_QvNmOE
 >>>>>>> .merge_file_Ogez6l
+=======
+>>>>>>> .merge_file_1peyrY
+>>>>>>> .merge_file_LZa5fa
 - [`PHASE-1-EXECUTION-DASHBOARD.md`](./phase-1-execution-dashboard.md)
 - [`PHASE-1-RESEARCH-COMPLETE.md`](./phase-1-research-complete.md)
 - [`phpstan_fixes.md`](./phpstan_fixes.md)
@@ -361,11 +377,19 @@ Documentation for `notify` module categorized as **integrations**.
 - [`class-inheritance-principles.md`](./class-inheritance-principles.md)
 - [`class_inheritance_best_practices.md`](./class_inheritance_best_practices.md)
 - [`class_inheritance_principles.md`](./class_inheritance_principles.md)
+<<<<<<< .merge_file_QvNmOE
 <<<<<<< .merge_file_dOrTbm
 - [`claude.md`](./claude.md)
 =======
 - [`CLAUDE.md`](./CLAUDE.md)
 >>>>>>> .merge_file_Ogez6l
+=======
+<<<<<<< .merge_file_Yx0OjB
+- [`claude.md`](./claude.md)
+=======
+- [`CLAUDE.md`](./CLAUDE.md)
+>>>>>>> .merge_file_1peyrY
+>>>>>>> .merge_file_LZa5fa
 - [`code-fixes-.md`](../../../code-fixes-.md)
 - [`code-fixes.md`](./code-fixes.md)
 - [`codebase-overview.md`](../../../codebase-overview.md)
@@ -555,11 +579,19 @@ Documentation for `notify` module categorized as **integrations**.
 - [`contactcolumn-antis-ands.md`](../../../contactcolumn-antis-ands.md)
 - [`contracts-naming.md`](../../../contracts-naming.md)
 - [`contracts.md`](../../../contracts.md)
+<<<<<<< .merge_file_QvNmOE
 <<<<<<< .merge_file_dOrTbm
 - [`contributing.md`](./contributing.md)
 =======
 - [`CONTRIBUTING.md`](./CONTRIBUTING.md)
 >>>>>>> .merge_file_Ogez6l
+=======
+<<<<<<< .merge_file_Yx0OjB
+- [`contributing.md`](./contributing.md)
+=======
+- [`CONTRIBUTING.md`](./CONTRIBUTING.md)
+>>>>>>> .merge_file_1peyrY
+>>>>>>> .merge_file_LZa5fa
 - [`coverage.md`](./coverage.md)
 - [`current-work-status.md`](./current-work-status.md)
 - [`current-work-status.md`](./current-work-status.md)
@@ -967,7 +999,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`json-best-practices.md`](./json-best-practices.md)
 - [`json_best_practices.md`](./json_best_practices.md)
 - [`kdown-linking-conventions.md`](./kdown-linking-conventions.md)
-- [`lang-link-1.md`](./lang-link-1.md)
+- [`lang-link.md`](./lang-link.md)
 - [`lang-link.md`](./lang-link.md)
 - [`lang_link.md`](./lang-link.md)
 - [`laravel-13-upgrade.md`](../../../laravel-13-upgrade.md)
@@ -1022,7 +1054,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`json-best-practices.md`](../../../json-best-practices.md)
 - [`json_best_practices.md`](../../../json_best_practices.md)
 - [`kdown-linking-conventions.md`](./kdown-linking-conventions.md)
-- [`lang-link-1.md`](./lang-link-1.md)
+- [`lang-link.md`](./lang-link.md)
 - [`lang-link.md`](../../../lang-link.md)
 - [`lang_link.md`](../../../lang-link.md)
 - [`laravel-13-upgrade.md`](../../../laravel-13-upgrade.md)
@@ -1388,11 +1420,19 @@ Documentation for `notify` module categorized as **integrations**.
 - [`readme-analisi-duplicati.md`](./readme-analisi-duplicati.md)
 - [`readme-en.md`](./readme-en.md)
 - [`readme-phase-1-execution.md`](./readme-phase-1-execution.md)
+<<<<<<< .merge_file_QvNmOE
 <<<<<<< .merge_file_dOrTbm
 - [`readme.md`](./readme.md)
 =======
 - [`README.md`](./README.md)
 >>>>>>> .merge_file_Ogez6l
+=======
+<<<<<<< .merge_file_Yx0OjB
+- [`readme.md`](./readme.md)
+=======
+- [`README.md`](./README.md)
+>>>>>>> .merge_file_1peyrY
+>>>>>>> .merge_file_LZa5fa
 - [`real-time-messaging.md`](../../../real-time-messaging.md)
 - [`record-notification-constructor-refactoring.md`](./record-notification-constructor-refactoring.md)
 - [`redundancy-analysis.md`](../../../redundancy-analysis.md)

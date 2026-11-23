@@ -352,11 +352,19 @@ class EmailLayoutResource extends XotBaseResource
 
 ### Documentazione Interna
 - [Spatie Database Mail Templates Deep Dive](./spatie-database-mail-templates-deep-dive.md)
+<<<<<<< .merge_file_wfFq7P
 <<<<<<< .merge_file_n4kybr
 - [Mail Layouts README](../resources/mail-layouts/readme.md)
 =======
 - [Mail Layouts README](../resources/mail-layouts/README.md)
 >>>>>>> .merge_file_XD4XTn
+=======
+<<<<<<< .merge_file_c9QIzO
+- [Mail Layouts README](../resources/mail-layouts/readme.md)
+=======
+- [Mail Layouts README](../resources/mail-layouts/README.md)
+>>>>>>> .merge_file_ZCD6P4
+>>>>>>> .merge_file_IFZG38
 - [SpatieEmail Class](../app/Emails/SpatieEmail.php)
 
 ### Esempi Layout

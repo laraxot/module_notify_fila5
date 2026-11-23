@@ -180,7 +180,11 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 
 ## Collegamenti Correlati
 
+<<<<<<< .merge_file_7RbLra
 <<<<<<< .merge_file_h4u3ts
+=======
+<<<<<<< .merge_file_drMpvl
+>>>>>>> .merge_file_tu6KNx
 - [Convenzioni di Traduzione nel Modulo Notify](./TRANSLATION_CONVENTIONS.md)
 - [Chiarimento sulle Convenzioni di Traduzione](./TRANSLATION_CONVENTIONS_CLARIFICATION.md)
 - [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
@@ -192,4 +196,8 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 - [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/translation_keys_rules.md)
 - [Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation_keys_best_practices.md)
 - [Standard per le Traduzioni ](./translation_standards.md)
+<<<<<<< .merge_file_7RbLra
 >>>>>>> .merge_file_AAewQZ
+=======
+>>>>>>> .merge_file_oPfm1q
+>>>>>>> .merge_file_tu6KNx

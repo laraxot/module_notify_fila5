@@ -13,7 +13,11 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
+<<<<<<< .merge_file_50Ox9m
 <<<<<<< .merge_file_yUWWIj
+=======
+<<<<<<< .merge_file_1nWvOT
+>>>>>>> .merge_file_tHn1aR
   - ../notifications/readme.md
   - ../integrations/readme.md
   - ../templates/readme.md
@@ -21,7 +25,11 @@ related:
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
+<<<<<<< .merge_file_50Ox9m
 >>>>>>> .merge_file_48NgZY
+=======
+>>>>>>> .merge_file_glzLj8
+>>>>>>> .merge_file_tHn1aR
 ---
 # 🦸 Superpowers - Agentic Skills Framework
 

@@ -51,9 +51,21 @@ updated: 2026-09-26
 qmd: "dry kiss analysis 2025 10 15"
 issues: []
 discussions: []
+<<<<<<< .merge_file_itagI6
 <<<<<<< .merge_file_uRh2tB
 [DRY/KISS Global](../../docs/DRY_KISS_ANALYSIS_2025-10-15.md)
 =======
 [DRY/KISS Global](../../docs/DRY_KISS_ANALYSIS.md)
 >>>>>>> .merge_file_TlqN2l
+=======
+<<<<<<< .merge_file_sZSBtE
+[DRY/KISS Global](../../docs/DRY_KISS_ANALYSIS_2025-10-15.md)
+=======
+<<<<<<< .merge_file_xyHBRl
+[DRY/KISS Global](../../docs/DRY_KISS_ANALYSIS_2025-10-15.md)
+=======
+[DRY/KISS Global](../../docs/DRY_KISS_ANALYSIS.md)
+>>>>>>> .merge_file_AesREM
+>>>>>>> .merge_file_ObTQP1
+>>>>>>> .merge_file_60boXg
 

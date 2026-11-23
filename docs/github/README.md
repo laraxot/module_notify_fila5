@@ -77,10 +77,17 @@ Alcuni file di documentazione facevano riferimento a directory del database con 
 
 #### References
 - [Database Naming Convention](../conventions/database-naming.md)
+<<<<<<< .merge_file_92glO3
 <<<<<<< .merge_file_zA2B0F
 =======
 - [AGENTS.md](../../AGENTS.md)
 >>>>>>> .merge_file_oGel8r
+=======
+<<<<<<< .merge_file_WvnLZg
+=======
+- [AGENTS.md](../../AGENTS.md)
+>>>>>>> .merge_file_YiMeRC
+>>>>>>> .merge_file_xBQzWB
 - [AGENTS.md](../../AGENTS.md)
 - [Database Naming Convention](../conventions/database-naming.md)
 - [AGENTS.md](../agents.md)

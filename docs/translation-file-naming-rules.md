@@ -45,7 +45,11 @@ Se si identifica un file con naming non conforme:
 3. Rimuovere il file con naming errato
 
 ## Riferimenti
+<<<<<<< .merge_file_SjenRy
 <<<<<<< .merge_file_X66Cfi
+=======
+<<<<<<< .merge_file_Txtbmf
+>>>>>>> .merge_file_otrKBa
 - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Best Practices per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [Convenzioni di Traduzione nel Modulo Notify](./TRANSLATION_CONVENTIONS.md)
@@ -53,4 +57,8 @@ Se si identifica un file con naming non conforme:
 - [Regole Generali per le Traduzioni](../../Lang/docs/translation_keys_rules.md)
 - [Best Practices per le Traduzioni](../../Lang/docs/translation_keys_best_practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](./translation_conventions.md)
+<<<<<<< .merge_file_SjenRy
 >>>>>>> .merge_file_0o03fO
+=======
+>>>>>>> .merge_file_QEgEsW
+>>>>>>> .merge_file_otrKBa

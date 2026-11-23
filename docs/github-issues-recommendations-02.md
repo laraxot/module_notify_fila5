@@ -346,11 +346,23 @@ While PHPStan Level 10 is achieved, there may be legacy code patterns that don't
 - [ ] Prioritize by impact and effort
 - [ ] Track refactoring progress
 - [ ] Update AGENTS.md with new patterns
+<<<<<<< .merge_file_Pu9Xl7
 <<<<<<< .merge_file_ljsIKG
 - [ ] Update agents.md with new patterns
 =======
 - [ ] Update AGENTS.md with new patterns
 >>>>>>> .merge_file_cvazOq
+=======
+<<<<<<< .merge_file_ji8LMC
+- [ ] Update agents.md with new patterns
+=======
+<<<<<<< .merge_file_GJGZr2
+- [ ] Update agents.md with new patterns
+=======
+- [ ] Update AGENTS.md with new patterns
+>>>>>>> .merge_file_M9uYCZ
+>>>>>>> .merge_file_gFJw6w
+>>>>>>> .merge_file_qrNMXr
 
 **Expected Outcome**: Clean codebase following all Laraxot architectural rules.
 
@@ -714,11 +726,23 @@ Discuss CI/CD pipeline improvements. Topics include:
 - `/var/www/_bases/base_fixcity_fila5/AGENTS.md` - Current architectural rules
 - `/var/www/_bases/base_fixcity_fila5/PHPSTAN_FINAL_REPORT.md` - PHPStan achievement
 - `/var/www/_bases/base_fixcity_fila5/laravel/Modules/Xot/docs/LOGGING_BEST_PRACTICES_2026-03-02.md` - Logging patterns
+<<<<<<< .merge_file_Pu9Xl7
 <<<<<<< .merge_file_ljsIKG
 - `/var/www/_bases/base_ptv_fila5/agents.md` - Current architectural rules
 =======
 - `/var/www/_bases/base_ptv_fila5/AGENTS.md` - Current architectural rules
 >>>>>>> .merge_file_cvazOq
+=======
+<<<<<<< .merge_file_ji8LMC
+- `/var/www/_bases/base_ptv_fila5/agents.md` - Current architectural rules
+=======
+<<<<<<< .merge_file_GJGZr2
+- `/var/www/_bases/base_ptv_fila5/agents.md` - Current architectural rules
+=======
+- `/var/www/_bases/base_ptv_fila5/AGENTS.md` - Current architectural rules
+>>>>>>> .merge_file_M9uYCZ
+>>>>>>> .merge_file_gFJw6w
+>>>>>>> .merge_file_qrNMXr
 - `/var/www/_bases/base_ptv_fila5/PHPSTAN_FINAL_REPORT.md` - PHPStan achievement
 - `/var/www/_bases/base_ptv_fila5/laravel/Modules/Xot/docs/LOGGING_BEST_PRACTICES_2026-03-02.md` - Logging patterns
 

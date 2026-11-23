@@ -348,11 +348,19 @@ Typography:
 
 | File | Purpose | View |
 |------|---------|------|
+<<<<<<< .merge_file_mfmjIU
 <<<<<<< .merge_file_e0taL0
 | `guides/getting-started.md` | Theme setup | [View](../../../getting-started.md) |
 =======
 | `guides/getting-started.md` | Theme setup | [View](../../../GETTING-STARTED.md) |
 >>>>>>> .merge_file_IQDmTh
+=======
+<<<<<<< .merge_file_NRY9Dy
+| `guides/getting-started.md` | Theme setup | [View](../../../getting-started.md) |
+=======
+| `guides/getting-started.md` | Theme setup | [View](../../../GETTING-STARTED.md) |
+>>>>>>> .merge_file_zj7VCl
+>>>>>>> .merge_file_joDpTy
 | `guides/adding-components.md` | Create new component | [View](../laravel/Themes/Sixteen/docs/guides/adding-components.md) |
 | `guides/styling-guide.md` | Styling best practices | [View](../laravel/Themes/Sixteen/docs/guides/styling-guide.md) |
 | `guides/responsive-design.md` | Mobile-first approach | [View](../laravel/Themes/Sixteen/docs/guides/responsive-design.md) |

@@ -13,7 +13,11 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
+<<<<<<< .merge_file_Iq9zx7
 <<<<<<< .merge_file_mLUjYE
+=======
+<<<<<<< .merge_file_Q9dn95
+>>>>>>> .merge_file_aea6py
   - ../notifications/readme.md
   - ../integrations/readme.md
   - ../templates/readme.md
@@ -21,7 +25,11 @@ related:
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
+<<<<<<< .merge_file_Iq9zx7
 >>>>>>> .merge_file_m8OIAq
+=======
+>>>>>>> .merge_file_QtHYZh
+>>>>>>> .merge_file_aea6py
 ---
 # MCP (Model Context Protocol) Configuration
 

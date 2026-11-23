@@ -196,10 +196,17 @@ grep -A 5 "autoload" laravel/Modules/*/composer.json | grep -i "database"
 ## 📚 Related Documentation
 
 - [Database Naming Convention](../conventions/database-naming.md)
+<<<<<<< .merge_file_6irvGr
 <<<<<<< .merge_file_tLkCh3
 =======
 - [AGENTS.md](../../AGENTS.md)
 >>>>>>> .merge_file_07pMiE
+=======
+<<<<<<< .merge_file_IuDf9E
+=======
+- [AGENTS.md](../../AGENTS.md)
+>>>>>>> .merge_file_1xZHCM
+>>>>>>> .merge_file_3F8Hll
 - [AGENTS.md](../../AGENTS.md)
 - [Database Naming Convention](../conventions/database-naming.md)
 - [AGENTS.md](../agents.md)

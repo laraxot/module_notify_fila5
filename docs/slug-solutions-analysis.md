@@ -187,11 +187,19 @@ TextInput::make('slug')
 - [Documentazione Package](https://github.com/camya/filament-title-with-slug)
 - [Articolo Laravel News](https://laravel-news.com/generating-slugs-from-a-title-in-filament)
 - [Documentazione Filament](https://filamentphp.com/docs)
+<<<<<<< .merge_file_cjsb9D
 <<<<<<< .merge_file_zpp7bF
 - [Best Practices UI/UX](./BEST-PRACTICES.md)
 =======
 - [Best Practices UI/UX](./best-practices.md)
 >>>>>>> .merge_file_ztaFUd
+=======
+<<<<<<< .merge_file_8JCZSg
+- [Best Practices UI/UX](./BEST-PRACTICES.md)
+=======
+- [Best Practices UI/UX](./best-practices.md)
+>>>>>>> .merge_file_NqUNpf
+>>>>>>> .merge_file_AEtZ8T
 
 ## Note Importanti
 

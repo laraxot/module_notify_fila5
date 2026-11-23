@@ -187,11 +187,19 @@ enum Status: string implements HasLabel, HasColor {
 - [code-style.md](./code-style.md) - Più dettagliato
 - [critical-rules.md](./critical-rules.md) - Regole critiche
 - [AGENTS.md originale](../../AGENTS.md)
+<<<<<<< .merge_file_Qz4e1M
 <<<<<<< .merge_file_dFBH0z
 - [agents.md originale](../../agents.md)
 =======
 - [AGENTS.md originale](../../AGENTS.md)
 >>>>>>> .merge_file_Q7ymiM
+=======
+<<<<<<< .merge_file_o6CPHE
+- [agents.md originale](../../agents.md)
+=======
+- [AGENTS.md originale](../../AGENTS.md)
+>>>>>>> .merge_file_6AJ2mc
+>>>>>>> .merge_file_uO2Omj
 - [Index principale](./index.md)
 
 ## Miglioramenti vs Originale

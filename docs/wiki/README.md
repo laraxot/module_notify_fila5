@@ -15,7 +15,11 @@ discussions:
 related:
   - ../README.md
   - index.md
+<<<<<<< .merge_file_UaCfOo
 <<<<<<< .merge_file_WJb8kd
+=======
+<<<<<<< .merge_file_QQIuQc
+>>>>>>> .merge_file_iHyjHb
   - ../notifications/readme.md
   - ../integrations/readme.md
   - ../templates/readme.md
@@ -23,7 +27,11 @@ related:
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
+<<<<<<< .merge_file_UaCfOo
 >>>>>>> .merge_file_YTPjVS
+=======
+>>>>>>> .merge_file_ehAFGm
+>>>>>>> .merge_file_iHyjHb
 ---
 # FixCity LLM Wiki
 # Notify LLM Wiki

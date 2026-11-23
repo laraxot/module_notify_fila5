@@ -803,11 +803,19 @@ class ConsentLog extends Model
 ## Collegamenti alla Documentazione Correlata
 
 - [MULTI_CHANNEL_NOTIFICATIONS.md](multi_channel_notifications.md)
+<<<<<<< .merge_file_msUgTM
 <<<<<<< .merge_file_si1xjK
 - [SMS_PROVIDER_CONFIGURATION.md](./SMS_PROVIDER_CONFIGURATION.md)
 =======
 - [SMS_PROVIDER_CONFIGURATION.md](./sms_provider_configuration.md)
 >>>>>>> .merge_file_JOlTkr
+=======
+<<<<<<< .merge_file_7Bnpag
+- [SMS_PROVIDER_CONFIGURATION.md](./SMS_PROVIDER_CONFIGURATION.md)
+=======
+- [SMS_PROVIDER_CONFIGURATION.md](./sms_provider_configuration.md)
+>>>>>>> .merge_file_NKIg2R
+>>>>>>> .merge_file_CTxSWx
 - [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](notifications_implementation_guide.md)
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](telegram_notifications_guide.md)
 - [MULTI_CHANNEL_NOTIFICATIONS.md](./multi_channel_notifications.md)

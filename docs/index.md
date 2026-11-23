@@ -13,7 +13,11 @@ discussions:
 related:
   - README.md
   - wiki/index.md
+<<<<<<< .merge_file_QpUnXC
 <<<<<<< .merge_file_BWTkDi
+=======
+<<<<<<< .merge_file_8VhYFX
+>>>>>>> .merge_file_ivqD5t
   - notifications/readme.md
   - integrations/readme.md
   - templates/readme.md
@@ -21,7 +25,11 @@ related:
   - notifications/README.md
   - integrations/README.md
   - templates/README.md
+<<<<<<< .merge_file_QpUnXC
 >>>>>>> .merge_file_a0xhDj
+=======
+>>>>>>> .merge_file_Dw52ec
+>>>>>>> .merge_file_ivqD5t
 ---
 # Notify Module Documentation
 
@@ -71,7 +79,11 @@ This document serves as the central index for the Notify module, providing guida
 - Update this index if new features or significant changes are introduced to the Notify module.
 
 ## Links to Related Documentation
+<<<<<<< .merge_file_QpUnXC
 <<<<<<< .merge_file_BWTkDi
+=======
+<<<<<<< .merge_file_8VhYFX
+>>>>>>> .merge_file_ivqD5t
 - [Architecture Overview](./ARCHITECTURE.md)
 - [Notification Channels Implementation](./NOTIFICATION_CHANNELS_IMPLEMENTATION.md)
 - [Email Templates](./EMAIL_TEMPLATES.md)
@@ -83,7 +95,11 @@ This document serves as the central index for the Notify module, providing guida
 - [Email Templates](./email_templates.md)
 - [SMS Implementation](./sms_implementation.md)
 - [Troubleshooting](./troubleshooting.md)
+<<<<<<< .merge_file_QpUnXC
 >>>>>>> .merge_file_a0xhDj
+=======
+>>>>>>> .merge_file_Dw52ec
+>>>>>>> .merge_file_ivqD5t
 # Indice della Documentazione - Modulo Notify
 
 ## Panoramica
@@ -132,7 +148,11 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 - [Template Responsivi](./RESPONSIVE_EMAIL_TEMPLATES.md) - Implementazione di template email responsivi
 
 ### Canali di Notifica
+<<<<<<< .merge_file_QpUnXC
 <<<<<<< .merge_file_BWTkDi
+=======
+<<<<<<< .merge_file_8VhYFX
+>>>>>>> .merge_file_ivqD5t
 - [Implementazione Canali](./NOTIFICATION_CHANNELS_IMPLEMENTATION.md) - Implementazione dei canali di notifica
 - [SMS](./SMS_IMPLEMENTATION.md) - Implementazione del canale SMS
 - [WhatsApp](./WHATSAPP_CHANNEL.md) - Implementazione del canale WhatsApp
@@ -142,7 +162,11 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 - [SMS](./sms_implementation.md) - Implementazione del canale SMS
 - [WhatsApp](./whatsapp_channel.md) - Implementazione del canale WhatsApp
 - [Telegram](./telegram_channel.md) - Implementazione del canale Telegram
+<<<<<<< .merge_file_QpUnXC
 >>>>>>> .merge_file_a0xhDj
+=======
+>>>>>>> .merge_file_Dw52ec
+>>>>>>> .merge_file_ivqD5t
 
 ### Filament UI
 - [Risorse Filament](./filament-resources.md) - Componenti Filament Resources
@@ -166,11 +190,19 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 
 ### Testing e Qualità
 - [PHPStan Level 10](./PHPSTAN_LEVEL10_FIXES.md) - Correzioni per PHPStan Level 10
+<<<<<<< .merge_file_QpUnXC
 <<<<<<< .merge_file_BWTkDi
 - [Testing](./TESTING.md) - Strategie e approcci per il testing
 =======
 - [Testing](./testing.md) - Strategie e approcci per il testing
 >>>>>>> .merge_file_a0xhDj
+=======
+<<<<<<< .merge_file_8VhYFX
+- [Testing](./TESTING.md) - Strategie e approcci per il testing
+=======
+- [Testing](./testing.md) - Strategie e approcci per il testing
+>>>>>>> .merge_file_Dw52ec
+>>>>>>> .merge_file_ivqD5t
 
 ## Linee Guida per l'Implementazione
 
@@ -223,7 +255,11 @@ Implementare una gestione robusta degli errori per gestire i fallimenti nella co
 - [Implementazione Slug](./mail-templates/MAIL_TEMPLATE_SLUG_IMPLEMENTATION.md) - Implementazione del campo slug
 
 ### Notifications
+<<<<<<< .merge_file_QpUnXC
 <<<<<<< .merge_file_BWTkDi
+=======
+<<<<<<< .merge_file_8VhYFX
+>>>>>>> .merge_file_ivqD5t
 - [Index](./notifications/INDEX.md) - Indice della documentazione sulle notifiche
 
 ## Collegamenti alla Documentazione Correlata
@@ -241,7 +277,11 @@ Implementare una gestione robusta degli errori per gestire i fallimenti nella co
 - [Template Email](./email_templates.md)
 - [Implementazione SMS](./sms_implementation.md)
 - [Troubleshooting](./troubleshooting.md)
+<<<<<<< .merge_file_QpUnXC
 >>>>>>> .merge_file_a0xhDj
+=======
+>>>>>>> .merge_file_Dw52ec
+>>>>>>> .merge_file_ivqD5t
 
 ## Note sulla Manutenzione
 Questa documentazione viene aggiornata regolarmente. Prima di apportare modifiche al codice, consultare la documentazione pertinente e aggiornare i documenti correlati.

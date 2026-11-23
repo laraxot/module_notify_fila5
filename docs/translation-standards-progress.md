@@ -86,7 +86,11 @@ discussions: []
 ## Documentazione di Riferimento
 
 1. **Standard di Traduzione**
+<<<<<<< .merge_file_gxObUR
 <<<<<<< .merge_file_bFxYSX
+=======
+<<<<<<< .merge_file_Qz7ncS
+>>>>>>> .merge_file_vGzLD6
    - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
    - [Best Practices per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 
@@ -102,7 +106,11 @@ discussions: []
    - [Convenzioni di Traduzione nel Modulo Notify](./translation_conventions.md)
    - [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
    - [Guida alla Struttura dei File di Traduzione](./translation_file_structure_guide.md)
+<<<<<<< .merge_file_gxObUR
 >>>>>>> .merge_file_1sQ1Hc
+=======
+>>>>>>> .merge_file_QvIoE6
+>>>>>>> .merge_file_vGzLD6
 
 ## Appendice: Elenco Completo dei File Non Conformi
 
@@ -196,7 +204,11 @@ Modules/Notify/lang/it/create_mail_template.php
 ## Documentazione di Riferimento
 
 1. **Standard di Traduzione**
+<<<<<<< .merge_file_gxObUR
 <<<<<<< .merge_file_bFxYSX
+=======
+<<<<<<< .merge_file_Qz7ncS
+>>>>>>> .merge_file_vGzLD6
    - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
    - [Best Practices per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 
@@ -212,7 +224,11 @@ Modules/Notify/lang/it/create_mail_template.php
    - [Convenzioni di Traduzione nel Modulo Notify](./translation_conventions.md)
    - [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
    - [Guida alla Struttura dei File di Traduzione](./translation_file_structure_guide.md)
+<<<<<<< .merge_file_gxObUR
 >>>>>>> .merge_file_1sQ1Hc
+=======
+>>>>>>> .merge_file_QvIoE6
+>>>>>>> .merge_file_vGzLD6
 
 ## Appendice: Elenco Completo dei File Non Conformi
 

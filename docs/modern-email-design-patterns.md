@@ -358,7 +358,11 @@ return [
 
 ## Riferimenti
 
+<<<<<<< .merge_file_zqW9Tz
 <<<<<<< .merge_file_nVxQ6t
+=======
+<<<<<<< .merge_file_7FBOhk
+>>>>>>> .merge_file_n1EbUB
 - [Responsive Email Templates](./RESPONSIVE_EMAIL_TEMPLATES.md)
 - [Email Best Practices](./mail-templates/EMAIL_BEST_PRACTICES.md)
 - [HTML Email Compatibility](mail-templates/html_email_compatibility.md)
@@ -368,7 +372,11 @@ return [
 - [Email Best Practices](./mail-templates/email_best_practices.md)
 - [HTML Email Compatibility](mail-templates/html_email_compatibility.md)
 - [Spatie Email Integration](./spatie_email_usage_guide.md)
+<<<<<<< .merge_file_zqW9Tz
 >>>>>>> .merge_file_b9adWi
+=======
+>>>>>>> .merge_file_Yo4T7G
+>>>>>>> .merge_file_n1EbUB
 - [Responsive Email Templates](./responsive_email_templates.md)
 - [Email Best Practices](./mail-templates/email_best_practices.md)
 - [HTML Email Compatibility](./mail-templates/html_email_compatibility.md)

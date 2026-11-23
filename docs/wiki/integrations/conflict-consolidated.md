@@ -645,11 +645,19 @@ return $action->execute($smsData);
 - [Root Conflict Resolution Guidelines](../../../project_docs/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
+<<<<<<< .merge_file_R3ztmy
 <<<<<<< .merge_file_VaG8qC
 - [Notify Module Documentation](readme.md)
 =======
 - [Notify Module Documentation](README.md)
 >>>>>>> .merge_file_p9W2wm
+=======
+<<<<<<< .merge_file_KLxulr
+- [Notify Module Documentation](readme.md)
+=======
+- [Notify Module Documentation](README.md)
+>>>>>>> .merge_file_jEDTVu
+>>>>>>> .merge_file_ZwloNC
 - [SMS Channel Architecture](sms-channel-action-resolution-1.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 

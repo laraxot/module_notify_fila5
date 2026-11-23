@@ -100,7 +100,11 @@ discussions: []
 
 ## Collegamenti Correlati
 
+<<<<<<< .merge_file_GOUHTu
 <<<<<<< .merge_file_hkVSBY
+=======
+<<<<<<< .merge_file_A0MCW5
+>>>>>>> .merge_file_QQqFcL
 - [Regole Migrazioni](./MIGRATION_RULES.md)
 - [Documentazione Template](./EMAIL_TEMPLATES.md)
 - [Best Practices Database](../../../docs/best-practices/database.md)
@@ -110,4 +114,8 @@ discussions: []
 - [Documentazione Template](./email_templates.md)
 - [Best Practices Database](../../../docs/best-practices/database.md)
 - [Proposta Slug Template](./email_template_slug_proposal.md) 
+<<<<<<< .merge_file_GOUHTu
 >>>>>>> .merge_file_vGOXfe
+=======
+>>>>>>> .merge_file_yluULU
+>>>>>>> .merge_file_QQqFcL

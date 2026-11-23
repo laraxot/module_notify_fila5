@@ -11,7 +11,11 @@ discussions: []
 
 # 🏛️ Architecture Zen Philosophy
 
+<<<<<<< .merge_file_NMkpWW
 <<<<<<< .merge_file_Ct5WIL
+=======
+<<<<<<< .merge_file_Fv2RxY
+>>>>>>> .merge_file_jvyUZc
 **Part of**: [00-INDEX.md](00-INDEX.md) — AI Agents Coordination  
 **Related**: [04-FILAMENT-PHILOSOPHY.md](04-FILAMENT-PHILOSOPHY.md) — Filament Widgets
 
@@ -25,16 +29,28 @@ title: "03 architecture zen"
 ---
 
 title: "03 ARCHITECTURE ZEN"
+<<<<<<< .merge_file_NMkpWW
 >>>>>>> .merge_file_peV5uN
+=======
+>>>>>>> .merge_file_7NO2ww
+>>>>>>> .merge_file_jvyUZc
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
+<<<<<<< .merge_file_NMkpWW
 <<<<<<< .merge_file_Ct5WIL
 qmd: "03 architecture zen"
 =======
 qmd: "03 ARCHITECTURE ZEN"
 >>>>>>> .merge_file_peV5uN
+=======
+<<<<<<< .merge_file_Fv2RxY
+qmd: "03 architecture zen"
+=======
+qmd: "03 ARCHITECTURE ZEN"
+>>>>>>> .merge_file_7NO2ww
+>>>>>>> .merge_file_jvyUZc
 issues: []
 discussions: []
 ## 🔴 Fundamental Rules

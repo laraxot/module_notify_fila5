@@ -19,7 +19,11 @@ Documentation for `notify` module categorized as **integrations**.
 - [`-repos.md`](./-repos.md)
 - [`-todo.md`](./-todo.md)
 - [`.md`](./.md)
+<<<<<<< .merge_file_Nbb94t
 <<<<<<< .merge_file_tahlz6
+=======
+<<<<<<< .merge_file_36x7Pp
+>>>>>>> .merge_file_Rcc1Qv
 - [`00-INDEX.md`](./00-index.md)
 - [`00-index-1.md`](./00-index-1.md)
 - [`00-index-2.md`](./00-index-2.md)
@@ -183,12 +187,20 @@ Documentation for `notify` module categorized as **integrations**.
 - [`MIGRATION_PLAN.md`](./migration_plan.md)
 - [`MISSIONE_SUPER_MUCCA_COMPLETATA.md`](./missione_super_mucca_completata.md)
 - [`MODULE_DOCS_INDEX.md`](./module_docs_index.md)
+<<<<<<< .merge_file_Nbb94t
 >>>>>>> .merge_file_GUi1kB
+=======
+>>>>>>> .merge_file_nSWHnd
+>>>>>>> .merge_file_Rcc1Qv
 - [`MODULE_STRUCTURE.md`](./MODULE_STRUCTURE.md)
 - [`MULTI_AGENT_COLLABORATION.md`](./MULTI_AGENT_COLLABORATION.md)
 - [`MULTI_AGENT_COLLABORATION_GUIDE.md`](./MULTI_AGENT_COLLABORATION_GUIDE.md)
 - [`MULTI_AGENT_COORDINATION_RULES.md`](./MULTI_AGENT_COORDINATION_RULES.md)
+<<<<<<< .merge_file_Nbb94t
 <<<<<<< .merge_file_tahlz6
+=======
+<<<<<<< .merge_file_36x7Pp
+>>>>>>> .merge_file_Rcc1Qv
 - [`NOTEBOOKLM_INSTALLATION_SUMMARY.md`](./NOTEBOOKLM_INSTALLATION_SUMMARY.md)
 - [`NOTEBOOKLM_INTEGRATION.md`](./NOTEBOOKLM_INTEGRATION.md)
 - [`OLLAMA_OPTIMIZATION_GUIDE.md`](./OLLAMA_OPTIMIZATION_GUIDE.md)
@@ -314,7 +326,11 @@ Documentation for `notify` module categorized as **integrations**.
 - [`XotBasePivot-Executive-Summary.md`](./XotBasePivot-Executive-Summary.md)
 - [`ZEN_OF_APP.md`](./ZEN_OF_APP.md)
 - [`ZEN_OF_DOCUMENTATION.md`](./zen_of_documentation.md)
+<<<<<<< .merge_file_Nbb94t
 >>>>>>> .merge_file_GUi1kB
+=======
+>>>>>>> .merge_file_nSWHnd
+>>>>>>> .merge_file_Rcc1Qv
 - [`ZEN_OF_<nome progetto>.md`](./ZEN_OF_<nome progetto>.md)
 - [`_repos.md`](./-repos.md)
 - [`_todo.md`](./-todo.md)
@@ -330,11 +346,19 @@ Documentation for `notify` module categorized as **integrations**.
 - [`agent-confidence-discipline.md`](./agent-confidence-discipline.md)
 - [`agent-confidence-protocol.md`](./agent-confidence-protocol.md)
 - [`agent-edit-discipline.md`](./agent-edit-discipline.md)
+<<<<<<< .merge_file_Nbb94t
 <<<<<<< .merge_file_tahlz6
 - [`agents.md`](./agents.md)
 =======
 - [`AGENTS.md`](./AGENTS.md)
 >>>>>>> .merge_file_GUi1kB
+=======
+<<<<<<< .merge_file_36x7Pp
+- [`agents.md`](./agents.md)
+=======
+- [`AGENTS.md`](./AGENTS.md)
+>>>>>>> .merge_file_nSWHnd
+>>>>>>> .merge_file_Rcc1Qv
 - [`agnostic-documentation-rule.md`](./agnostic-documentation-rule.md)
 - [`ai-agent-teams.md`](./ai-agent-teams.md)
 - [`ai-methodologies.md`](./ai-methodologies.md)
@@ -366,11 +390,19 @@ Documentation for `notify` module categorized as **integrations**.
 - [`analisi-dettagliata-9.md`](./analisi-dettagliata-9.md)
 - [`analisi-dettagliata.md`](./analisi-dettagliata.md)
 - [`analisi-metodi-duplicati-INDEX.md`](./analisi-metodi-duplicati-INDEX.md)
+<<<<<<< .merge_file_Nbb94t
 <<<<<<< .merge_file_tahlz6
 - [`analisi-metodi-duplicati-MASTER.md`](./analisi-metodi-duplicati-MASTER.md)
 =======
 - [`analisi-metodi-duplicati-MASTER.md`](./analisi-metodi-duplicati-master.md)
 >>>>>>> .merge_file_GUi1kB
+=======
+<<<<<<< .merge_file_36x7Pp
+- [`analisi-metodi-duplicati-MASTER.md`](./analisi-metodi-duplicati-MASTER.md)
+=======
+- [`analisi-metodi-duplicati-MASTER.md`](./analisi-metodi-duplicati-master.md)
+>>>>>>> .merge_file_nSWHnd
+>>>>>>> .merge_file_Rcc1Qv
 - [`analisi-metodi-duplicati-index.md`](./analisi-metodi-duplicati-index.md)
 - [`analisi-metodi-duplicati-master-1.md`](./analisi-metodi-duplicati-master-1.md)
 - [`analisi-metodi-duplicati-master.md`](./analisi-metodi-duplicati-master.md)
@@ -471,11 +503,19 @@ Documentation for `notify` module categorized as **integrations**.
 - [`class-inheritance-principles.md`](./class-inheritance-principles.md)
 - [`class_inheritance_best_practices.md`](./class_inheritance_best_practices.md)
 - [`class_inheritance_principles.md`](./class_inheritance_principles.md)
+<<<<<<< .merge_file_Nbb94t
 <<<<<<< .merge_file_tahlz6
 - [`claude.md`](./claude.md)
 =======
 - [`CLAUDE.md`](./CLAUDE.md)
 >>>>>>> .merge_file_GUi1kB
+=======
+<<<<<<< .merge_file_36x7Pp
+- [`claude.md`](./claude.md)
+=======
+- [`CLAUDE.md`](./CLAUDE.md)
+>>>>>>> .merge_file_nSWHnd
+>>>>>>> .merge_file_Rcc1Qv
 - [`code-fixes-.md`](./code-fixes-.md)
 - [`code-fixes.md`](./code-fixes.md)
 - [`codebase-overview.md`](./codebase-overview.md)
@@ -526,11 +566,19 @@ Documentation for `notify` module categorized as **integrations**.
 - [`contactcolumn-antis-ands.md`](./contactcolumn-antis-ands.md)
 - [`contracts-naming.md`](./contracts-naming.md)
 - [`contracts.md`](./contracts.md)
+<<<<<<< .merge_file_Nbb94t
 <<<<<<< .merge_file_tahlz6
 - [`contributing.md`](./contributing.md)
 =======
 - [`CONTRIBUTING.md`](./CONTRIBUTING.md)
 >>>>>>> .merge_file_GUi1kB
+=======
+<<<<<<< .merge_file_36x7Pp
+- [`contributing.md`](./contributing.md)
+=======
+- [`CONTRIBUTING.md`](./CONTRIBUTING.md)
+>>>>>>> .merge_file_nSWHnd
+>>>>>>> .merge_file_Rcc1Qv
 - [`coverage.md`](./coverage.md)
 - [`current-work-status.md`](./current-work-status.md)
 - [`current-work-status-2.md`](./current-work-status-2.md)
@@ -607,7 +655,11 @@ Documentation for `notify` module categorized as **integrations**.
 - [`eloquent-properties-best-practices.md`](./eloquent-properties-best-practices.md)
 - [`email-analytics-1.md`](./email-analytics-1.md)
 - [`email-analytics.md`](./email-analytics.md)
+<<<<<<< .merge_file_xU3DMQ
+- [`email-backup.md`](./email-backup.md)
+=======
 - [`email-backup-1.md`](./email-backup-1.md)
+>>>>>>> .merge_file_DZWrUx
 - [`email-backup-2.md`](./email-backup-2.md)
 - [`email-backup.md`](./email-backup.md)
 - [`email-best-practices-1.md`](./email-best-practices-1.md)
@@ -699,7 +751,11 @@ Documentation for `notify` module categorized as **integrations**.
 - [`html-parity-rules.md`](./html-parity-rules.md)
 - [`html-structure-comparison.md`](./html-structure-comparison.md)
 - [`immediate-action-plan-30-days.md`](./immediate-action-plan-30-days.md)
+<<<<<<< .merge_file_xU3DMQ
+- [`implementation-guide.md`](./implementation-guide.md)
+=======
 - [`implementation-guide-1.md`](./implementation-guide-1.md)
+>>>>>>> .merge_file_DZWrUx
 - [`implementation-guide.md`](./implementation-guide.md)
 - [`implementation-pratica.md`](./implementation-pratica.md)
 - [`implementation-summary-.md`](./implementation-summary-.md)
@@ -740,7 +796,11 @@ Documentation for `notify` module categorized as **integrations**.
 - [`json-best-practices.md`](./json-best-practices.md)
 - [`json_best_practices.md`](./json_best_practices.md)
 - [`kdown-linking-conventions.md`](./kdown-linking-conventions.md)
+<<<<<<< .merge_file_xU3DMQ
+- [`lang-link.md`](./lang-link.md)
+=======
 - [`lang-link-1.md`](./lang-link-1.md)
+>>>>>>> .merge_file_DZWrUx
 - [`lang-link.md`](./lang-link.md)
 - [`lang_link.md`](./lang-link.md)
 - [`laravel-13-upgrade.md`](./laravel-13-upgrade.md)
@@ -960,11 +1020,19 @@ Documentation for `notify` module categorized as **integrations**.
 - [`readme-analisi-duplicati.md`](./readme-analisi-duplicati.md)
 - [`readme-en.md`](./readme-en.md)
 - [`readme-phase-1-execution.md`](./readme-phase-1-execution.md)
+<<<<<<< .merge_file_Nbb94t
 <<<<<<< .merge_file_tahlz6
 - [`readme.md`](./readme.md)
 =======
 - [`README.md`](./README.md)
 >>>>>>> .merge_file_GUi1kB
+=======
+<<<<<<< .merge_file_36x7Pp
+- [`readme.md`](./readme.md)
+=======
+- [`README.md`](./README.md)
+>>>>>>> .merge_file_nSWHnd
+>>>>>>> .merge_file_Rcc1Qv
 - [`real-time-messaging.md`](./real-time-messaging.md)
 - [`record-notification-constructor-refactoring.md`](./record-notification-constructor-refactoring.md)
 - [`redundancy-analysis.md`](./redundancy-analysis.md)
@@ -996,11 +1064,19 @@ Documentation for `notify` module categorized as **integrations**.
 - [`second-brain.md`](./second-brain.md)
 - [`security-analysis-1.md`](./security-analysis-1.md)
 - [`security-analysis.md`](./security-analysis.md)
+<<<<<<< .merge_file_Nbb94t
 <<<<<<< .merge_file_tahlz6
 - [`security.md`](./security.md)
 =======
 - [`SECURITY.md`](./SECURITY.md)
 >>>>>>> .merge_file_GUi1kB
+=======
+<<<<<<< .merge_file_36x7Pp
+- [`security.md`](./security.md)
+=======
+- [`SECURITY.md`](./SECURITY.md)
+>>>>>>> .merge_file_nSWHnd
+>>>>>>> .merge_file_Rcc1Qv
 - [`security_analysis.md`](./security-analysis.md)
 - [`send-email-fix-1.md`](./send-email-fix-1.md)
 - [`send-email-fix.md`](./send-email-fix.md)

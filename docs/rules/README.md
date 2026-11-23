@@ -13,7 +13,11 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
+<<<<<<< .merge_file_UfoWOa
 <<<<<<< .merge_file_zz2wqP
+=======
+<<<<<<< .merge_file_UQtM8x
+>>>>>>> .merge_file_4Y127X
   - ../notifications/readme.md
   - ../integrations/readme.md
   - ../templates/readme.md
@@ -21,7 +25,11 @@ related:
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
+<<<<<<< .merge_file_UfoWOa
 >>>>>>> .merge_file_KMLr0q
+=======
+>>>>>>> .merge_file_C9BGrW
+>>>>>>> .merge_file_4Y127X
 ---
 # 📜 Project Rules Index
 

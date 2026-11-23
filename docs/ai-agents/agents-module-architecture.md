@@ -154,9 +154,17 @@ git rm path/to/submodule
 - [module-dependencies.md](./module-dependencies.md) - Più dettagliato
 - [git-submodules.md](./git-submodules.md) - Dettagli git
 - [AGENTS.md originale](../../AGENTS.md)
+<<<<<<< .merge_file_8doPxT
 <<<<<<< .merge_file_3krqs0
 - [agents.md originale](../../agents.md)
 =======
 - [AGENTS.md originale](../../AGENTS.md)
 >>>>>>> .merge_file_DYV8fW
+=======
+<<<<<<< .merge_file_fUZfQ8
+- [agents.md originale](../../agents.md)
+=======
+- [AGENTS.md originale](../../AGENTS.md)
+>>>>>>> .merge_file_Wzba6Q
+>>>>>>> .merge_file_saiB8U
 - [Index principale](./index.md)

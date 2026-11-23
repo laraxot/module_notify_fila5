@@ -11,7 +11,11 @@ discussions: []
 
 # 📋 Front Office Pages Audit Checklist
 
+<<<<<<< .merge_file_Rzz5I6
 <<<<<<< .merge_file_7bsL36
+=======
+<<<<<<< .merge_file_hR6NCu
+>>>>>>> .merge_file_rPc7YP
 **Part of**: [00-INDEX.md](00-INDEX.md) — AI Agents Coordination  
 **Related**: [03-ARCHITECTURE-ZEN.md](03-ARCHITECTURE-ZEN.md) — Architecture
 
@@ -25,16 +29,28 @@ title: "05 front office audit"
 ---
 
 title: "05 FRONT OFFICE AUDIT"
+<<<<<<< .merge_file_Rzz5I6
 >>>>>>> .merge_file_P7jSm5
+=======
+>>>>>>> .merge_file_m8wrEl
+>>>>>>> .merge_file_rPc7YP
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
+<<<<<<< .merge_file_Rzz5I6
 <<<<<<< .merge_file_7bsL36
 qmd: "05 front office audit"
 =======
 qmd: "05 FRONT OFFICE AUDIT"
 >>>>>>> .merge_file_P7jSm5
+=======
+<<<<<<< .merge_file_hR6NCu
+qmd: "05 front office audit"
+=======
+qmd: "05 FRONT OFFICE AUDIT"
+>>>>>>> .merge_file_m8wrEl
+>>>>>>> .merge_file_rPc7YP
 issues: []
 discussions: []
 ## 🔍 Mandatory Checklist (Before Commit)

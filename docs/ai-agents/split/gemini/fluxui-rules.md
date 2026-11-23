@@ -30,7 +30,11 @@ issues: []
 discussions: []
 ## Cross-References
 
+<<<<<<< .merge_file_PgEzfU
 <<<<<<< .merge_file_AfGQWG
+=======
+<<<<<<< .merge_file_fN7N8u
+>>>>>>> .merge_file_aP6IG6
 - ← [GEMINI Index](INDEX.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../INDEX.md) — Master index
 - ← [GEMINI Index](index.md) — All Gemini guidelines
@@ -42,5 +46,9 @@ discussions: []
 - ← [GEMINI Index](index.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/gemini.md](../../../../laravel/../../../../laravel/gemini.md) — Original source
+<<<<<<< .merge_file_PgEzfU
 >>>>>>> .merge_file_zCUsY0
+=======
+>>>>>>> .merge_file_nnhrvS
+>>>>>>> .merge_file_aP6IG6
 

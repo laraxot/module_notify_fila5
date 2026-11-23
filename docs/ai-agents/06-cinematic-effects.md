@@ -11,7 +11,11 @@ discussions: []
 
 # 🎨 Cinematic Effects & Particles
 
+<<<<<<< .merge_file_I2TKyU
 <<<<<<< .merge_file_Pf4PeQ
+=======
+<<<<<<< .merge_file_kFpCg1
+>>>>>>> .merge_file_wvppDx
 **Part of**: [00-INDEX.md](00-INDEX.md) — AI Agents Coordination  
 **Related**: [06-CINEMATIC-EFFECTS.md](06-CINEMATIC-EFFECTS.md) — Full guide
 
@@ -25,16 +29,28 @@ title: "06 cinematic effects"
 ---
 
 title: "06 CINEMATIC EFFECTS"
+<<<<<<< .merge_file_I2TKyU
 >>>>>>> .merge_file_19tAT5
+=======
+>>>>>>> .merge_file_z5f4N7
+>>>>>>> .merge_file_wvppDx
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
+<<<<<<< .merge_file_I2TKyU
 <<<<<<< .merge_file_Pf4PeQ
 qmd: "06 cinematic effects"
 =======
 qmd: "06 CINEMATIC EFFECTS"
 >>>>>>> .merge_file_19tAT5
+=======
+<<<<<<< .merge_file_kFpCg1
+qmd: "06 cinematic effects"
+=======
+qmd: "06 CINEMATIC EFFECTS"
+>>>>>>> .merge_file_z5f4N7
+>>>>>>> .merge_file_wvppDx
 issues: []
 discussions: []
 ## 📋 Quick Reference

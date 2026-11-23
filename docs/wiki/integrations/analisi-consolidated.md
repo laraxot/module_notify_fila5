@@ -13234,10 +13234,17 @@ class TemplatePreview extends Component
 
 ### Per Developer che Inizia il Refactoring
 1. 📖 [MASTER EDITION](./analisi-metodi-duplicati-MASTER.md) - Leggere TUTTO (2-3 ore)
+<<<<<<< .merge_file_s7hJ6n
 <<<<<<< .merge_file_xeB4kJ
 2. 📖 [Xot Module](../../analisi-metodi-duplicati.md) - Capire modulo base
 =======
 >>>>>>> .merge_file_My75oP
+=======
+<<<<<<< .merge_file_SDaH15
+2. 📖 [Xot Module](../../analisi-metodi-duplicati.md) - Capire modulo base
+=======
+>>>>>>> .merge_file_2g3FrG
+>>>>>>> .merge_file_0QDcFT
 2. 📖 [Xot Module](../../analisi-metodi-duplicati.md) - Capire modulo base
 2. 📖 [Xot Module](../../analisi-metodi-duplicati.md) - Capire modulo base
 3. 📖 [Comment Module - METODI_DUPLICATI_ANALISI](../Modules/Comment/docs/metodi_duplicati_analisi.md) - Primo test migration
@@ -13252,10 +13259,17 @@ class TemplatePreview extends Component
 ### Per Tech Lead / Architect
 1. 📖 [MASTER EDITION - Implementazioni Concrete](./analisi-metodi-duplicati-MASTER.md#implementazione-concreta-pronta-all-uso) (1 ora)
 2. 📖 [MASTER EDITION - Script Utili](./analisi-metodi-duplicati-MASTER.md#script-utili) (30 min)
+<<<<<<< .merge_file_s7hJ6n
 <<<<<<< .merge_file_xeB4kJ
 3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
 =======
 >>>>>>> .merge_file_My75oP
+=======
+<<<<<<< .merge_file_SDaH15
+3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
+=======
+>>>>>>> .merge_file_2g3FrG
+>>>>>>> .merge_file_0QDcFT
 3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
 3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
 4. 📖 [METODI_DUPLICATI_ANALISI - Filament Details](../Modules/Xot/docs/metodi_duplicati_analisi.md) (1 ora)

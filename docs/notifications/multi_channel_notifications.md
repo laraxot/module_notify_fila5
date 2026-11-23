@@ -805,11 +805,19 @@ TELEGRAM_BOT_TOKEN=12345:ABC...
 ## Collegamenti alla Documentazione Correlata
 
 - [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](notifications_implementation_guide.md)
+<<<<<<< .merge_file_TbZVgb
 <<<<<<< .merge_file_rdUgql
 - [SMS_PROVIDER_CONFIGURATION.md](./SMS_PROVIDER_CONFIGURATION.md)
 =======
 - [SMS_PROVIDER_CONFIGURATION.md](./sms_provider_configuration.md)
 >>>>>>> .merge_file_aggiLq
+=======
+<<<<<<< .merge_file_Sh1eHo
+- [SMS_PROVIDER_CONFIGURATION.md](./SMS_PROVIDER_CONFIGURATION.md)
+=======
+- [SMS_PROVIDER_CONFIGURATION.md](./sms_provider_configuration.md)
+>>>>>>> .merge_file_a7VmfT
+>>>>>>> .merge_file_UUhhMX
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](telegram_notifications_guide.md)
 - [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](./notifications_implementation_guide.md)
 - [SMS_PROVIDER_CONFIGURATION.md](./sms_provider_configuration.md)

@@ -13,7 +13,11 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
+<<<<<<< .merge_file_fZcCbD
 <<<<<<< .merge_file_IDALXt
+=======
+<<<<<<< .merge_file_6QJuUj
+>>>>>>> .merge_file_8j9Bvf
   - ../notifications/readme.md
   - ../integrations/readme.md
   - ../templates/readme.md
@@ -21,7 +25,11 @@ related:
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
+<<<<<<< .merge_file_fZcCbD
 >>>>>>> .merge_file_UC3igT
+=======
+>>>>>>> .merge_file_htuc4j
+>>>>>>> .merge_file_8j9Bvf
 ---
 # Obsidian Setup Guide
 

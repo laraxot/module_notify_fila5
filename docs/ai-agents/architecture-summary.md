@@ -59,10 +59,18 @@ updated: 2026-09-26
 qmd: "architecture summary"
 issues: []
 discussions: []
+<<<<<<< .merge_file_YnFM0p
 <<<<<<< .merge_file_fApedM
+=======
+<<<<<<< .merge_file_5QjuOX
+>>>>>>> .merge_file_DwWf8u
 [Return to Documentation Index](../../AGENTS.md)
 [Return to Documentation Index](../../agents.md)
 =======
 [Return to Documentation Index](../../AGENTS.md)
 [Return to Documentation Index](../../AGENTS.md)
+<<<<<<< .merge_file_YnFM0p
 >>>>>>> .merge_file_6RRvxc
+=======
+>>>>>>> .merge_file_tRf4YF
+>>>>>>> .merge_file_DwWf8u

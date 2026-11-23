@@ -160,7 +160,11 @@ status: draft
 ## 🚀 Percorso di Lettura Consigliato
 
 ### Per Developer che Inizia il Refactoring
+<<<<<<< .merge_file_9l5zvL
 <<<<<<< .merge_file_gpbKdn
+=======
+<<<<<<< .merge_file_KZqGyJ
+>>>>>>> .merge_file_S3MInU
 1. 📖 [MASTER EDITION](./analisi-metodi-duplicati-MASTER.md) - Leggere TUTTO (2-3 ore)
 2. 📖 [Xot Module](analisi-metodi-duplicati.md) - Capire modulo base
 3. 📖 [Comment Module - METODI_DUPLICATI_ANALISI](../Modules/Comment/docs/METODI_DUPLICATI_ANALISI.md) - Primo test migration
@@ -170,7 +174,11 @@ status: draft
 2. 📖 [Xot Module](analisi-metodi-duplicati.md) - Capire modulo base
 3. 📖 [Comment Module - METODI_DUPLICATI_ANALISI](../Modules/Comment/docs/metodi_duplicati_analisi.md) - Primo test migration
 3. 📖 [Comment Module - METODI_DUPLICATI_ANALISI](../../Comment/docs/metodi_duplicati_analisi.md) - Primo test migration
+<<<<<<< .merge_file_9l5zvL
 >>>>>>> .merge_file_QXTT2E
+=======
+>>>>>>> .merge_file_0YVvJO
+>>>>>>> .merge_file_S3MInU
 4. 🚀 Iniziare implementazione seguendo MASTER guide
 
 ### Per Project Manager / Stakeholder
@@ -180,7 +188,11 @@ status: draft
 4. 🎯 Decisione GO/NO-GO
 
 ### Per Tech Lead / Architect
+<<<<<<< .merge_file_9l5zvL
 <<<<<<< .merge_file_gpbKdn
+=======
+<<<<<<< .merge_file_KZqGyJ
+>>>>>>> .merge_file_S3MInU
 1. 📖 [MASTER EDITION - Implementazioni Concrete](./analisi-metodi-duplicati-MASTER.md#implementazione-concreta-pronta-all-uso) (1 ora)
 2. 📖 [MASTER EDITION - Script Utili](./analisi-metodi-duplicati-MASTER.md#script-utili) (30 min)
 3. 📖 [Xot Module - Dettagli](analisi-metodi-duplicati.md) (30 min)
@@ -190,7 +202,11 @@ status: draft
 2. 📖 [MASTER EDITION - Script Utili](./analisi-metodi-duplicati-master.md#script-utili) (30 min)
 3. 📖 [Xot Module - Dettagli](analisi-metodi-duplicati.md) (30 min)
 4. 📖 [METODI_DUPLICATI_ANALISI - Filament Details](../Modules/Xot/docs/metodi_duplicati_analisi.md) (1 ora)
+<<<<<<< .merge_file_9l5zvL
 >>>>>>> .merge_file_QXTT2E
+=======
+>>>>>>> .merge_file_0YVvJO
+>>>>>>> .merge_file_S3MInU
 5. 🎯 Architecture review e planning
 
 ### Per QA / Tester

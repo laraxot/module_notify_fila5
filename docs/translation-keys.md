@@ -56,7 +56,11 @@ return [
 ```
 
 ### Riferimenti
+<<<<<<< .merge_file_ZhI2x3
 <<<<<<< .merge_file_eVEsCy
+=======
+<<<<<<< .merge_file_TjHjls
+>>>>>>> .merge_file_LVuD5i
 - [TRANSLATION_KEYS_RULES.md](../../lang/docs/translation_keys_rules.md)
 - [TRANSLATION_KEYS_BEST_PRACTICES.md](../../lang/docs/translation_keys_best_practices.md) 
 - [TRANSLATION_KEYS_BEST_PRACTICES.md](../../lang/docs/translation-keys-best-practices.md) 
@@ -64,4 +68,8 @@ return [
 - [TRANSLATION_KEYS_RULES.md](../../Lang/docs/translation_keys_rules.md)
 - [TRANSLATION_KEYS_BEST_PRACTICES.md](../../Lang/docs/translation_keys_best_practices.md) 
 - [TRANSLATION_KEYS_BEST_PRACTICES.md](../../Lang/docs/translation-keys-best-practices.md) 
+<<<<<<< .merge_file_ZhI2x3
 >>>>>>> .merge_file_u98avl
+=======
+>>>>>>> .merge_file_iREnUj
+>>>>>>> .merge_file_LVuD5i
