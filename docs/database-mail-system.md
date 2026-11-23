@@ -313,7 +313,11 @@ php artisan notify:mail-template:test
    - Monitorare tempi
 
 ## Collegamenti
+<<<<<<< .merge_file_Z8t8yW
 - [Notify Module](../readme.md)
+=======
+- [Notify Module](../README.md)
+>>>>>>> .merge_file_qieE1l
 - [Email Templates](email-templates.md)
 - [Mail Queue](mail-queue.md)
 

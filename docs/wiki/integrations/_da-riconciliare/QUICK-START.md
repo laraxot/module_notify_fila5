@@ -507,7 +507,11 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 ## 🔗 LINK UTILI
 
 ### Documentazione
+<<<<<<< .merge_file_Gr9ZEg
 - **[Indice Documentazione](./DOCUMENTATION_INDEX.md)**
+=======
+- **[Indice Documentazione](./documentation_index.md)**
+>>>>>>> .merge_file_vV13NI
 - **[Roadmap Status](./ROADMAP_STATUS_SUMMARY.md)**
 - **[Documentation Status](./project_docs/DOCUMENTATION_STATUS.md)**
 

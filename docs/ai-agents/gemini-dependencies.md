@@ -78,5 +78,9 @@ composer run go
 
 - [Indice GEMINI](./gemini-split-index.md)
 - [packages-spatie.md](./packages-spatie.md)
+<<<<<<< .merge_file_7s05RU
 - [GEMINI.md originale](../../GEMINI.md)
+=======
+- [gemini.md originale](../../gemini.md)
+>>>>>>> .merge_file_dHLzYS
 - [Index principale](./index.md)

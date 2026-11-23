@@ -1,10 +1,18 @@
 ---
+<<<<<<< .merge_file_DVzByU
 title: "implementation status 2025 10 02"
+=======
+title: "Implementation Status"
+>>>>>>> .merge_file_cTmowz
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
+<<<<<<< .merge_file_DVzByU
 qmd: "implementation status 2025 10 02"
+=======
+qmd: "Implementation Status"
+>>>>>>> .merge_file_cTmowz
 issues: []
 discussions: []
 ---

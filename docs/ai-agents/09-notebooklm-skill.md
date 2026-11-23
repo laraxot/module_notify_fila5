@@ -1,10 +1,10 @@
 ---
-title: "09 notebooklm skill"
+title: "09 Notebooklm Skill"
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
-qmd: "09 notebooklm skill"
+qmd: "09 Notebooklm Skill"
 issues: []
 discussions: []
 ---
@@ -18,12 +18,20 @@ discussions: []
 
 ---
 
+<<<<<<< .merge_file_9LW8IX
 title: "09 notebooklm skill"
+=======
+title: "09 NOTEBOOKLM SKILL"
+>>>>>>> .merge_file_j5W46d
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
+<<<<<<< .merge_file_9LW8IX
 qmd: "09 notebooklm skill"
+=======
+qmd: "09 NOTEBOOKLM SKILL"
+>>>>>>> .merge_file_j5W46d
 issues: []
 discussions: []
 ## Cosa fa

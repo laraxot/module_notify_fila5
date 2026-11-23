@@ -177,7 +177,11 @@ return [
 
 - [Implementazione del Modello](model_slug_implementation.md)
 - [Struttura della Migrazione](migration_structure.md)
+<<<<<<< .merge_file_Ci8QLq
 - [Guida alla Migrazione](../MAIL_TEMPLATE_MIGRATION_GUIDE.md)
+=======
+- [Guida alla Migrazione](../mail_template_migration_guide.md)
+>>>>>>> .merge_file_FuRiLI
 - [Implementazione del Modello](./model_slug_implementation.md)
 - [Struttura della Migrazione](./migration_structure.md)
 - [Guida alla Migrazione](../mail_template_migration_guide.md)

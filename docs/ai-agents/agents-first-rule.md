@@ -12,7 +12,11 @@ discussions: []
 # Agents first rule: Read → Reason → Study → Update → Improve
 
 > Source: [AGENTS.md](../../AGENTS.md)
+<<<<<<< .merge_file_FtGbTs
 > Source: [agents.md](../../agents.md)
+=======
+> Source: [AGENTS.md](../../AGENTS.md)
+>>>>>>> .merge_file_uLJ2Ti
 > Back: [index](index.md) | [workflow.md](workflow.md)
 
 ## The fundamental rule

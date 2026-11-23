@@ -1,10 +1,10 @@
 ---
-title: "07 mcp tailwind ui"
+title: "07 MCP Tailwind UI"
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
-qmd: "07 mcp tailwind ui"
+qmd: "07 MCP Tailwind UI"
 issues: []
 discussions: []
 ---
@@ -17,12 +17,20 @@ discussions: []
 
 ---
 
+<<<<<<< .merge_file_a7Fglq
 title: "07 mcp tailwind ui"
+=======
+title: "07 MCP TAILWIND UI"
+>>>>>>> .merge_file_gjTbSn
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
+<<<<<<< .merge_file_a7Fglq
 qmd: "07 mcp tailwind ui"
+=======
+qmd: "07 MCP TAILWIND UI"
+>>>>>>> .merge_file_gjTbSn
 issues: []
 discussions: []
 ## 📋 Panoramica

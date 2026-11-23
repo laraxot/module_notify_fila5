@@ -169,7 +169,11 @@ Section::make('Informazioni Template')
 ## Collegamenti Correlati
 
 - [Documentazione Filament](https://filamentphp.com/docs)
+<<<<<<< .merge_file_1wkw0E
 - [Best Practices UI/UX](./BEST-PRACTICES.md)
+=======
+- [Best Practices UI/UX](./best-practices.md)
+>>>>>>> .merge_file_IzpoR6
 - [Componenti Filament](./FILAMENT_COMPONENTS.md)
 
 ## Note Importanti

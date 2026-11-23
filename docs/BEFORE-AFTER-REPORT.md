@@ -9,7 +9,11 @@ updated: 2026-10-06
 # Before/After Report — Notify Module Docs
 
 ## Before
+<<<<<<< .merge_file_g9RP5X
 - docs/ contained: bmad/, legacy/ (447 files), wiki/, rules/, stories/, -integration/, readme.md files, images
+=======
+- docs/ contained: bmad/, legacy/ (447 files), wiki/, rules/, stories/, -integration/, README.md files, images
+>>>>>>> .merge_file_s7sIPY
 - No single docs/README.md with BMAD frontmatter
 - legacy/ mixed with active docs (archive not separated)
 - BMAD frontmatter missing from most .md files

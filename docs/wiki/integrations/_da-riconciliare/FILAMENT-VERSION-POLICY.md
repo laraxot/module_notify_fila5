@@ -243,7 +243,11 @@ composer update "filament/*" -W
 - [GitHub Releases](https://github.com/filamentphp/filament/releases)
 
 ### Project Documentation
+<<<<<<< .merge_file_G601sN
 - [COMPOSER_STRATEGY.md](COMPOSER_STRATEGY.md)
+=======
+- [COMPOSER_STRATEGY.md](composer_strategy.md)
+>>>>>>> .merge_file_Pcg7AS
 - [COMPOSER_UPDATE_REPORT.md](COMPOSER_UPDATE_REPORT.md)
 
 ## ✅ Checklist

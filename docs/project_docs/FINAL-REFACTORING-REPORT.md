@@ -548,7 +548,11 @@ Successfully analyzed and refactored the entire codebase, reducing cyclomatic co
 
 ### Documentation
 
+<<<<<<< .merge_file_6o7Xtq
 - [Complete Refactoring Analysis](./COMPLETE_REFACTORING_ANALYSIS.md)
+=======
+- [Complete Refactoring Analysis](./complete_refactoring_analysis.md)
+>>>>>>> .merge_file_FTqs3B
 - [Xot Module Refactoring Plan](../Modules/Xot/docs/refactoring/cyclomatic-complexity-refactoring-plan.md)
 - [Xot Module Refactoring Report](../Modules/Xot/docs/refactoring/artisan-service-refactoring-report.md)
 - [Cyclomatic Complexity Summary](../docs/cyclomatic-complexity-summary.md)
