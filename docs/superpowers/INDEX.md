@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, superpowers]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione superpowers index 🦸 superpowers framework index index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"

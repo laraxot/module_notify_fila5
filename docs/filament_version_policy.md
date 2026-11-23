@@ -3,7 +3,7 @@ title: "filament version policy"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "filament version policy"
 issues: []
 discussions: []
@@ -266,18 +266,3 @@ composer update "filament/*" -W
 - [ ] Check all modules use ^5.0
 - [ ] No mixed versions
 - [ ] No old versions
-
----
-
-title: "filament version policy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament version policy"
-issues: []
-discussions: []
-**Stato**: ✅ **POLITICA UFFICIALE - SEMPRE FILAMENT 5**  
-**Versione Attuale**: **Filament 5.x**  
-**Prossimo Aggiornamento**: **Quando esce Filament 6**  
-**Regola**: **MAI versioni vecchie, SEMPRE ultima stabile**

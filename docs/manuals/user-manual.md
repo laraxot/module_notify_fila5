@@ -4,6 +4,7 @@ type: user-manual
 status: active
 module: Notify
 updated: 2026-11-23
+created: 2026-11-23
 ---
 
 # Manuale utente Notify

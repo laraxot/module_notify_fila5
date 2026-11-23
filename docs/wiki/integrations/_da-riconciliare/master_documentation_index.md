@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 status: draft
 ---
 
@@ -28,7 +28,6 @@ status: draft
 
 ### Per Sviluppatori
 - [Architecture Overview](./architecture/README.md)
-- [Getting Started](../../../GETTING_STARTED.md)
 - [Getting Started](../../../GETTING_STARTED.md)
 - [Coding Standards](./conventions/README.md)
 
@@ -68,7 +67,6 @@ status: draft
 
 ### 📊 Reports
 - [Status Reports](./reports/README.md)
-- [Quality Reports](../../../roadmap/quality.md)
 - [Quality Reports](../../../roadmap/quality.md)
 - [Performance Reports](./reports/performance.md)
 

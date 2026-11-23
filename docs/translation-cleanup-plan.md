@@ -3,7 +3,7 @@ title: "translation cleanup plan"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-10-23
+updated: 2026-11-23
 qmd: "translation cleanup plan"
 issues: []
 discussions: []

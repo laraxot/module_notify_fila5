@@ -3,23 +3,18 @@ title: "🏆 PROGETTO <nome progetto> - 100% COMPLETATO!"
 type: concept
 tags: [progetto, completato, 100, percento]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "progetto-completato-100-percento 🏆 progetto <nome progetto> - 100% completato!"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
   - "../../../00-index-documentation.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion-notify-completamento-assoluto.md"
   - "../../../acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 status: draft
 ---
@@ -574,7 +569,6 @@ php artisan queue:work --queue=high,notifications,default
 ## 🔗 LINK FINALI
 
 - [← Torna all'Indice](./index.md)
-- [← Master Roadmap](../../../roadmap-master-index.md)
 - [← Master Roadmap](../../../roadmap-master-index.md)
 - [← Analisi Completa](./analisi-completa.md)
 

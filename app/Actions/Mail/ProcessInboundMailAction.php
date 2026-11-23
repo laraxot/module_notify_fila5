@@ -183,9 +183,18 @@ class ProcessInboundMailAction
         $subject = $message->getHeaderValue('subject');
         [$fromEmail, $fromName] = $this->splitAddress(is_string($from) ? $from : '');
 
+        /** @var array<string, string> $headers */
         $headers = [];
         foreach ($message->getAllHeaders() as $header) {
-            $headers[$header->getName()] = $header->getValue();
+            if (! $header instanceof IHeader) {
+                continue;
+            }
+            $name = $header->getName();
+            $value = $header->getValue();
+            if ($name === '' || ! is_string($value)) {
+                continue;
+            }
+            $headers[$name] = $value;
         }
 
         return [
@@ -197,7 +206,10 @@ class ProcessInboundMailAction
             'text_body' => $message->getTextContent(),
             'html_body' => $message->getHtmlContent(),
             'headers' => $headers !== [] ? $headers : null,
-            'payload' => ['provider' => $provider, 'mime_length' => strlen($raw)],
+            'payload' => [
+                'provider' => $provider,
+                'mime_length' => strlen($raw),
+            ],
         ];
     }
 

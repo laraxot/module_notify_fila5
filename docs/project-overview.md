@@ -3,28 +3,18 @@ title: "🏛️ FIXCITY - Civic Engagement Platform"
 type: concept
 tags: [project, overview]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "project-overview 🏛️ fixcity - civic engagement platform"
-qmd: "project-overview 🏛️ ptv - civic engagement platform"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
   - "./00-index-documentation.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./action-plan-immediate.md"
 ---
 
 # 🏛️ FIXCITY - Civic Engagement Platform

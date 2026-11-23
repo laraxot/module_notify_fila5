@@ -3,7 +3,7 @@ title: "commands"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "commands"
 issues: []
 discussions: []
@@ -300,27 +300,7 @@ dev:seed-test-data
 dev:reset-demo
 ```
 
----
-
-title: "commands"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "commands"
-issues: []
-discussions: []
 ## 🚨 REGOLA CRITICA - Frontend
-
-**MAI dimenticare dopo modifiche CSS/JS**:
-```bash
-cd Themes/Sixteen/
-npm run build
 # niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
-```
 
-Senza questi comandi, le modifiche frontend NON saranno visibili agli utenti!
-
----
-
-*Comando più importante: `php artisan` - Il cuore dell'ecosistema Laravel* 
+*Comando più importante: `php artisan` - Il cuore dell'ecosistema Laravel*

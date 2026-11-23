@@ -3,7 +3,7 @@ title: "duplicate methods analysis"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "duplicate methods analysis"
 issues: []
 discussions: []
@@ -62,53 +62,11 @@ public function linkable(): void
 
 **Procedere con refactoring** - Alta confidenza e bassa complessità rendono questa ottimizzazione sicura.
 
----
-
-title: "duplicate methods analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "duplicate methods analysis"
-issues: []
-discussions: []
 ### 2. Metodo: `make`
-
-**Tipo Refactoring**: `Trait` | **Complessità**: 🟢 Low | **Confidenza**: ✅ 100%
-
-**Trovato in  file5 file**:
-
-- `SubtitleService::make` - [Modules/Media/app/Services/SubtitleService.php:52](Modules/Media/app/Services/SubtitleService.php) (Modulo: Media)
-- `SmsService::make` - [Modules/Notify/app/Services/SmsService.php:53](Modules/Notify/app/Services/SmsService.php)
-- `ConfigService::make` - [Modules/Xot/app/Services/ConfigService.php:39](Modules/Xot/app/Services/ConfigService.php) (Modulo: Xot)
-- `ModuleService::make` - [Modules/Xot/app/Services/ModuleService.php:42](Modules/Xot/app/Services/ModuleService.php) (Modulo: Xot)
-- `UrlService::make` - [Modules/Xot/app/Services/UrlService.php:37](Modules/Xot/app/Services/UrlService.php) (Modulo: Xot)
-
-**Signature**:
-```php
-public static function make(): self
-```
-
 #### 📊 Analisi Refactoring
-
 ##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (5 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-- Riuso semplice tramite Trait
-- Nessuna modifica alla gerarchia delle classi
-
 ##### ⚠️ Rischi e Considerazioni
-
-- Rischio basso, monitorare test
-- Verificare compatibilità PHPStan Level Max
-
 ##### 💡 Raccomandazione
-
-**Procedere con refactoring** - Alta confidenza e bassa complessità rendono questa ottimizzazione sicura.
-
----
 
 ### 3. Metodo: `notifiable`
 
@@ -681,7 +639,6 @@ public function execute(string $prompt): CompletionData
 
 ---
 
-
 ---
 
 ## Legenda
@@ -706,4 +663,3 @@ Indica quanto è probabile che il refactoring sia vantaggioso:
 - **70-89%**: Raccomandato
 - **50-69%**: Valutare caso per caso
 - **< 50%**: Richiede analisi dettagliata
-

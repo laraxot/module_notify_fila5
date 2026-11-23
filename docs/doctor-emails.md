@@ -183,6 +183,4 @@ try {
 - [Documentazione Modulo Notify](./README.md)
 - [Documentazione Template Email](./email_templates.md)
 - [Guida all'utilizzo di SpatieEmail](./spatie_email_usage_guide.md)
-- [Documentazione Template Email](./email_templates.md)
-- [Guida all'utilizzo di SpatieEmail](./spatie_email_usage_guide.md)
 - [Documentazione Filament Resources](./filament-resources.md)

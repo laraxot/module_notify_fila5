@@ -3,7 +3,7 @@ title: "✅ Sessione Completata - Fix Homepage Bootstrap Italia"
 type: concept
 tags: [sessione, fix, completata]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "sessione-fix-completata ✅ sessione completata - fix homepage bootstrap italia"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -14,7 +14,6 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 

@@ -50,8 +50,6 @@ related:
   - "./00-index.md"
   - "./absolute-completion-notify-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -311,8 +309,6 @@ related:
   - "./00-index.md"
   - "./absolute-completion-notify-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -501,13 +497,6 @@ Themes/Sixteen/resources/views/
 - [Analisi Visiva](../../screenshots/homepage/analisi-visiva.md)
 - [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
 - [Fix Plan](../../screenshots/homepage/fix-plan.md)
-- [Analisi Visiva](../../screenshots/homepage/analisi-visiva.md)
-- [Analisi Visiva](../../screenshots/homepage/analisi-visiva.md)
-- [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
-- [Fix Plan](../../screenshots/homepage/fix-plan.md)
-- [Analisi Visiva](../../screenshots/homepage/analisi-visiva.md)
-- [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
-- [Fix Plan](../../screenshots/homepage/fix-plan.md)
 - [OpenViking Context](.openvikings/homepage_alignment_context.md)
 
 ### Link Esterni
@@ -560,8 +549,6 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-notify-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -744,8 +731,6 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-notify-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -958,8 +943,6 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-notify-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -1394,7 +1377,6 @@ Per domande su questa sessione:
 
 **Ready for Team Review and Implementation! 🚀**
 
-
 ---
 
 ## sessione-super-mucca
@@ -1419,8 +1401,6 @@ related:
   - "./00-index.md"
   - "./absolute-completion-notify-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -1432,7 +1412,6 @@ related:
 ## sessionesuper-mucca
 
 *Consolidated from: `sessionesuper-mucca.md`*
-
 
 ## 🎯 Obiettivo
 
@@ -1861,7 +1840,6 @@ Per domande su questa sessione:
 3. Contattare team per Q&A session
 
 **Ready for Team Review and Implementation! 🚀**
-
 
 ---
 

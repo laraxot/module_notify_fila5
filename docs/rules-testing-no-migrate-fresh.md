@@ -3,7 +3,7 @@ title: "rules testing no migrate fresh"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "rules testing no migrate fresh"
 issues: []
 discussions: []

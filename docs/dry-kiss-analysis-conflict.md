@@ -42,13 +42,4 @@ abstract class BaseModel extends XotBaseModel implements HasMedia
 - ⏸️ verified_at: Valutare se domain-specific
 - 🔄 ServiceProvider: Auto-detect nome
 
----
-title: "dry kiss analysis conflict"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "dry kiss analysis conflict"
-issues: []
-discussions: []
 [DRY/KISS Global](../../../docs/dry_kiss_analysis.md)

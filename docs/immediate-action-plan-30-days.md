@@ -3,7 +3,7 @@ title: "🚀 IMMEDIATE ACTION PLAN - 30 DAYS"
 type: concept
 tags: [immediate, action, plan, days]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "immediate-action-plan-30-days 🚀 immediate action plan - 30 days"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -14,7 +14,6 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 

@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 status: draft
 ---
 
@@ -50,8 +50,6 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -118,7 +116,6 @@ class WelcomeMail extends TemplateMailable
 ## mail-layouts-guide-1
 
 *Consolidated from: `mail-layouts-guide.md`*
-
 
 ## Introduzione
 
@@ -287,8 +284,6 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -436,7 +431,6 @@ I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templa
 ## mail-layouts-guide
 
 *Consolidated from: `mail-layouts-guide.md`*
-
 
 ## Introduzione
 
@@ -586,7 +580,6 @@ I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templa
 ## mail-layouts-theme-integration
 
 *Consolidated from: `mail-layouts-theme-integration.md`*
-
 
 ## Overview
 
@@ -951,13 +944,11 @@ class EmailLayoutResource extends XotBaseResource
 **Pattern**: Layout per tema con fallback chain  
 **Status**: ✅ IMPLEMENTATO
 
-
 ---
 
 ## mail-layouts
 
 *Consolidated from: `mail-layouts.md`*
-
 
 ## Introduzione
 Il modulo Notify utilizza il pacchetto `spatie/laravel-database-mail-templates` per gestire i template delle email. I layout sono file HTML che forniscono una struttura comune per tutte le email inviate dall'applicazione.
@@ -1020,7 +1011,6 @@ class WelcomeMail extends TemplateMailable
 
 *Consolidated from: `mail_layouts.md`*
 
-
 ## Introduzione
 Il modulo Notify utilizza il pacchetto `spatie/laravel-database-mail-templates` per gestire i template delle email. I layout sono file HTML che forniscono una struttura comune per tutte le email inviate dall'applicazione.
 
@@ -1081,7 +1071,6 @@ class WelcomeMail extends TemplateMailable
 ## mail_layouts_guide
 
 *Consolidated from: `mail_layouts_guide.md`*
-
 
 ## Introduzione
 

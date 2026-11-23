@@ -3,7 +3,7 @@ title: "provider contracts naming"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "provider contracts naming"
 issues: []
 discussions: []

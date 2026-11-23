@@ -3,7 +3,7 @@ title: "database naming verification report"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "database naming verification report"
 issues: []
 discussions: []
@@ -24,7 +24,6 @@ status: draft
 La verifica ha confermato che:
 - ✅ 18/18 moduli hanno directory corrette
 - ✅ Documentazione del modulo Blog corretta
-- ✅ AGENTS.md aggiornato con la rule
 - ✅ AGENTS.md aggiornato con la rule
 - ✅ GitHub Issue #5 creata per tracking
 - ✅ Documentazione di convenzione creata
@@ -164,7 +163,6 @@ Questi sono **accettabili** perché:
 ### 3. ✅ Created Preventive Documentation
 - Guida completa alla convenzione
 - Rule in AGENTS.md
-- Rule in AGENTS.md
 - Esempi e best practices
 
 ### 4. ✅ Established GitHub Workflow
@@ -183,7 +181,6 @@ Questi sono **accettabili** perché:
 
 ### Immediate (Done ✅)
 - ✅ Fix Blog module documentation
-- ✅ Update AGENTS.md
 - ✅ Update AGENTS.md
 - ✅ Create convention documentation
 - ✅ Create GitHub Issue #5

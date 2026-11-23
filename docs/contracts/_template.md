@@ -1,7 +1,10 @@
 ---
+title: " template"
 type: contract
 status: proposed
 action: <FQCN>
+created: 2026-11-23
+updated: 2026-11-23
 ---
 
 # <operazione> — contratto comportamentale

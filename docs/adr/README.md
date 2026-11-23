@@ -3,7 +3,7 @@ title: "Architecture Decision Records"
 type: index
 tags: [adr, decisioni]
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-11-23
 ---
 
 # Architecture Decision Records
@@ -20,14 +20,6 @@ Il nome del file e' l'argomento, senza date ne' numeri (la data sta nella frontm
 ## Formato
 
 ```markdown
----
-title: "ADR — <decisione in una riga>"
-type: decision
-status: accepted | superseded | deprecated
-created: AAAA-MM-GG
-updated: AAAA-MM-GG
-issues: []
----
 
 # ADR: <decisione>
 
@@ -45,7 +37,6 @@ Pro, contro, debito che resta, cosa misurare. Chi cambia la decisione scrive un 
 ```
 
 ## Decisioni
-
 
 ## Decisioni precedenti (formato libero, non ancora ADR)
 

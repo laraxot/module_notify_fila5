@@ -3,7 +3,7 @@ title: "filament composite contacts column"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "filament composite contacts column"
 issues: []
 discussions: []
@@ -235,17 +235,3 @@ Questo pattern può essere applicato a:
 - **Creazione**: Documentazione iniziale del pattern
 - **Standardizzazione**: Pattern derivato da TechPlanner
 - **Best Practices**: Definite regole architetturali
-
----
-
-title: "filament composite contacts column"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament composite contacts column"
-issues: []
-discussions: []
-*Ultimo aggiornamento: [DATE]*  
-*Autore: Sistema Laraxot*  
-*Versione: 1.0*

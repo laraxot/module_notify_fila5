@@ -3,7 +3,7 @@ title: "services"
 type: note
 tags: [documentation, notify, debt]
 created: 2026-09-26
-updated: 2026-11-17
+updated: 2026-11-23
 qmd: "services"
 issues: []
 discussions: []

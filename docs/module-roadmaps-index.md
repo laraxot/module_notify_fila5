@@ -14,7 +14,6 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -275,7 +274,6 @@ This document provides an index of all module roadmaps in the Laraxot ecosystem.
 - [Project Roadmap](./project-roadmap-1.md)
 - [AGENTS.md](./agents.md)
 - [agents.md](./agents.md)
-- [AGENTS.md](./agents.md)
 - [AGENTS.md](./agents.md)
 - [Getting Started](./quick-start.md)
 

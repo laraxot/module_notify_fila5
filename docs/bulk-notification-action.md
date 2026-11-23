@@ -3,7 +3,7 @@ title: "bulk notification action"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "bulk notification action"
 issues: []
 discussions: []
@@ -138,15 +138,3 @@ Full multi-language support with:
 - Spanish (es)
 - French (fr)
 - Polish (pl)
-
----
-
-title: "bulk notification action"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "bulk notification action"
-issues: []
-discussions: []
-*Documentazione conforme agli standard Laraxot - DRY + KISS + SOLID*

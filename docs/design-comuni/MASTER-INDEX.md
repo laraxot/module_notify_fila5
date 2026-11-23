@@ -28,107 +28,12 @@ Replicazione delle 38 pagine statiche del progetto [Design Comuni Italia](https:
 | Argomenti | ⏳ 60% | ⏳ 50% | ⏳ 0% | ⏳ Parziali | ⏳ 37% |
 | Altre 35 pagine | ❌ 0% | ❌ 0% | ❌ 0% | ❌ Assenti | ❌ 0% |
 
----
-
-title: "MASTER INDEX"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "MASTER INDEX"
-issues: []
-discussions: []
 ## 📚 Documentazione per Modulo/Tema
-
 ### 🎨 Tema Sixteen
-
-**Directory**: `laravel/Themes/Sixteen/docs/design-comuni/`
-
-| Documento | File | Descrizione |
-|-----------|------|-------------|
-| **Index** | [00-index.md](../laravel/Themes/Sixteen/docs/design-comuni/00-index.md) | Indice principale Design Comuni |
-| **Analisi HTML** | [DOMANDE_FREQUENTI_HTML_ANALYSIS.md](../laravel/Themes/Sixteen/docs/design-comuni/domande_frequenti_html_analysis.md) | Confronto struttura HTML reference vs local |
-| **Implementazione** | [DOMANDE_FREQUENTI_IMPLEMENTAZIONE.md](../laravel/Themes/Sixteen/docs/design-comuni/domande_frequenti_implementazione.md) | Report implementazione completo |
-| **Analisi Visiva** | [DOMANDE_FREQUENTI_ANALISI_VISIVA.md](../laravel/Themes/Sixteen/docs/design-comuni/domande_frequenti_analisi_visiva.md) | Analisi screenshots comparativi |
-| **Report Finale** | [DOMANDE_FREQUENTI_REPORT_FINALE.md](../laravel/Themes/Sixteen/docs/design-comuni/domande_frequenti_report_finale.md) | Stato finale e prossimi passi |
-| **Stato Attuale** | [STATO_ATTUALE_FAQ.md](../laravel/Themes/Sixteen/docs/design-comuni/stato_attuale_faq.md) | Analisi problemi e piano di fix |
-| **Fix Parity JS** | [FIX_ACCORDION_PARITY_JS.md](../laravel/Themes/Sixteen/docs/design-comuni/fix_accordion_parity_js.md) | Rimozione domande-frequenti-parity.js |
-| **Fix Accordion Finale** | [FIX_ACCORDION_FINALE.md](../laravel/Themes/Sixteen/docs/design-comuni/fix_accordion_finale.md) | Report fix accordion completo |
-| **Analisi Struttura** | [ANALISI_STRUTTURA_HTML_FAQ.md](../laravel/Themes/Sixteen/docs/design-comuni/analisi_struttura_html_faq.md) | Analisi dettagliata struttura HTML |
-| **Alpine.js Accordion** | [ALPINE_JS_ACCORDION_IMPLEMENTAZIONE.md](../laravel/Themes/Sixteen/docs/design-comuni/alpine_js_accordion_implementazione.md) | Implementazione Alpine.js |
-| **Report Fix Completo** | [REPORT_FIX_COMPLETO_FAQ.md](../laravel/Themes/Sixteen/docs/design-comuni/report_fix_completo_faq.md) | Report finale tutti i fix |
-| **Risultati Ricerca Analisi** | [RISULTATI_RICERCA_ANALISI.md](../laravel/Themes/Sixteen/docs/design-comuni/risultati_ricerca_analisi.md) | Analisi struttura risultati ricerca |
-| **Risultati Ricerca Report** | [RISULTATI_RICERCA_REPORT.md](../laravel/Themes/Sixteen/docs/design-comuni/risultati_ricerca_report.md) | Report implementazione risultati ricerca |
-| **Risultati Ricerca Report Finale** | [RISULTATI_RICERCA_REPORT_FINALE.md](../laravel/Themes/Sixteen/docs/design-comuni/risultati_ricerca_report_finale.md) | Report finale completo |
-| **Argomenti Analisi** | [ARGOMENTI_ANALISI.md](../laravel/Themes/Sixteen/docs/design-comuni/argomenti_analisi.md) | Analisi struttura argomenti |
-| **Argomenti Report Finale** | [ARGOMENTI_REPORT_FINALE.md](../laravel/Themes/Sixteen/docs/design-comuni/argomenti_report_finale.md) | Report finale argomenti |
-| **Argomenti Report Aggiornato** | [ARGOMENTI_REPORT_AGGIORNATO.md](../laravel/Themes/Sixteen/docs/design-comuni/argomenti_report_aggiornato.md) | Report aggiornato post-cache clear |
-| **Screenshots FAQ** | [screenshots/](../laravel/Themes/Sixteen/docs/design-comuni/screenshots/) | 150+ files comparativi FAQ |
-| **Screenshots Ricerca** | [screenshots/risultati-ricerca/](../laravel/Themes/Sixteen/docs/design-comuni/screenshots/risultati-ricerca/) | Screenshots risultati ricerca |
-| **Screenshots Argomenti** | [screenshots/argomenti/](../laravel/Themes/Sixteen/docs/design-comuni/screenshots/argomenti/) | Screenshots argomenti |
-| **Screenshots All Pages** | [screenshots/all-pages/](../laravel/Themes/Sixteen/docs/design-comuni/screenshots/all-pages/) | Screenshots tutte 54 pagine |
-| **All Pages Analysis** | [ALL_PAGES_ANALYSIS.md](../laravel/Themes/Sixteen/docs/design-comuni/all_pages_analysis.md) | Analisi completa 54 pagine |
-| **Progress Report** | [PROGRESS_REPORT.md](../laravel/Themes/Sixteen/docs/design-comuni/progress_report.md) | Report progresso aggiornato |
-| **Fail Pages Analysis** | [FAIL_PAGES_ANALYSIS.md](../laravel/Themes/Sixteen/docs/design-comuni/fail_pages_analysis.md) | Analisi pagine fail |
-| **Skills & Rules** | [SKILLS_RULES.md](../laravel/Themes/Sixteen/docs/design-comuni/skills_rules.md) | Skills, rules e best practices |
-| **Segnalazioni Elenco Analisi** | [SEGNALAZIONI_ELENCO_ANALISI.md](../laravel/Themes/Sixteen/docs/design-comuni/segnalazioni_elenco_analisi.md) | Analisi segnalazioni elenco (95.7%) |
-| **Segnalazioni Elenco Report** | [SEGNALAZIONI_ELENCO_REPORT.md](../laravel/Themes/Sixteen/docs/design-comuni/segnalazioni_elenco_report.md) | Report segnalazioni elenco - TARGET RAGGIUNTO |
-| **Segnalazioni Elenco Visual** | [SEGNALAZIONI_ELENCO_VISUAL_ANALYSIS.md](../laravel/Themes/Sixteen/docs/design-comuni/segnalazioni_elenco_visual_analysis.md) | Analisi visiva dettagliata |
-| **Segnalazioni Elenco CSS** | [SEGNALAZIONI_ELENCO_CSS_REPORT.md](../laravel/Themes/Sixteen/docs/design-comuni/segnalazioni_elenco_css_report.md) | Report CSS fix (+327 lines) |
-| **Segnalazioni Elenco Layout Fix** | [SEGNALAZIONI_ELENCO_LAYOUT_FIX.md](../laravel/Themes/Sixteen/docs/design-comuni/segnalazioni_elenco_layout_fix.md) | Fix layout mappa/filtri (101.1%) |
-| **Segnalazioni Elenco Rating Fix** | [SEGNALAZIONI_ELENCO_RATING_FIX.md](../laravel/Themes/Sixteen/docs/design-comuni/segnalazioni_elenco_rating_fix.md) | Fix rating duplicato (99.1%) |
-| **Segnalazioni Elenco Tabs Analysis** | [SEGNALAZIONI_ELENCO_TABS_ANALYSIS.md](../laravel/Themes/Sixteen/docs/design-comuni/segnalazioni_elenco_tabs_analysis.md) | Analisi tabs e bottoni |
-| **Segnalazioni Elenco Elementi Analisi** | [SEGNALAZIONI_ELENCO_ELEMENTI_ANALISI.md](../laravel/Themes/Sixteen/docs/design-comuni/segnalazioni_elenco_elementi_analisi.md) | Analisi completa elementi e fix modal |
-| **Segnalazioni Elenco Fix Completi** | [SEGNALAZIONI_ELENCO_FIX_COMPLETI.md](../laravel/Themes/Sixteen/docs/design-comuni/segnalazioni_elenco_fix_completi.md) | Fix completi e analisi elementi (92.5%) |
-| **Batch Pages Analysis** | [BATCH_PAGES_ANALYSIS.md](../laravel/Themes/Sixteen/docs/design-comuni/batch_pages_analysis.md) | Analisi completa 49 pagine |
-| **Batch Progress Report** | [BATCH_PROGRESS_REPORT.md](../laravel/Themes/Sixteen/docs/design-comuni/batch_progress_report.md) | Report progresso batch |
-| **Fail Pages Detail** | [FAIL_PAGES_DETAIL_REPORT.md](../laravel/Themes/Sixteen/docs/design-comuni/fail_pages_detail_report.md) | Analisi dettagliata 3 pagine fail |
-| **Fail Pages Fix Report** | [FAIL_PAGES_FIX_REPORT.md](../laravel/Themes/Sixteen/docs/design-comuni/fail_pages_fix_report.md) | Report fix pagine fail |
-
 ### 🐙 GitHub Integration
-
-| Documento | File | Descrizione |
-|-----------|------|-------------|
-| **GitHub Issues Docs** | [GITHUB_ISSUES_DISCUSSIONS.md](../bashscripts/docs/github_issues_discussions.md) | Documentazione issues e discussions |
-| **GitHub Issues Template** | [GITHUB_ISSUES_TEMPLATE.md](../bashscripts/docs/github_issues_template.md) | Template completo per 54 issues |
-| **GitHub Issues Batch JSON** | [github-issues-batch.json](../bashscripts/design-comuni/github-issues-batch.json) | 54 issues pre-configurate |
-| **Create Issues Batch** | [create-github-issues-batch.sh](../bashscripts/design-comuni/create-github-issues-batch.sh) | Script batch (CONSIGLIATO) |
-| **Create Issues Script** | [create-github-issues.sh](../bashscripts/design-comuni/create-github-issues.sh) | Script per creare 54 issues |
-| **Create Discussions Script** | [create-github-discussions.sh](../bashscripts/design-comuni/create-github-discussions.sh) | Script per creare discussions |
-
 ### 📦 Modulo Cms
-
-**Directory**: `laravel/Modules/Cms/docs/`
-
-| Documento | File | Descrizione |
-|-----------|------|-------------|
-| **Cms Design Comuni Index** | [DESIGN_COMUNI_INDEX.md](../laravel/Modules/Cms/docs/design_comuni_index.md) | **INDEX COMPLETO** modulo Cms |
-| **FAQ Architecture** | [design-comuni-faq.md](../laravel/Modules/Cms/docs/design-comuni-faq.md) | Architettura pagina FAQ |
-| **Homepage Analysis** | [design-comuni-homepage.md](../laravel/Modules/Cms/docs/design-comuni-homepage.md) | Analisi homepage |
-| **Argomenti** | [design-comuni-argomenti.md](../laravel/Modules/Cms/docs/design-comuni-argomenti.md) | Pagina argomenti |
-| **Risultati Ricerca** | [design-comuni-risultati-ricerca.md](../laravel/Modules/Cms/docs/design-comuni-risultati-ricerca.md) | Pagina ricerca |
-| **Index Modulo** | [00-index.md](../laravel/Modules/Cms/docs/00-index.md) | Indice completo modulo Cms |
-
 ### 🧩 Modulo UI
-
-**Directory**: `laravel/Modules/UI/docs/`
-
-| Documento | File | Descrizione |
-|-----------|------|-------------|
-| **FAQ Components** | [design-comuni-faq-components.md](../laravel/Modules/UI/docs/design-comuni-faq-components.md) | Componenti UI FAQ |
-| **Blocks System** | [blocks-system.md](../laravel/Modules/UI/docs/blocks-system.md) | Sistema blocchi UI |
-| **Design System** | [design-system.md](../laravel/Modules/UI/docs/design-system.md) | Design tokens e pattern |
-| **Index Modulo** | [00-index.md](../laravel/Modules/UI/docs/00-index.md) | Indice completo modulo UI |
-
 ### 🛠️ Scripts & Tools
-
-**Directory**: `bashscripts/`
-
-| Script | File | Documentazione |
-|--------|------|----------------|
-| **Screenshot Capture** | [design-comuni/capture-faq-screenshots.js](../bashscripts/design-comuni/capture-faq-screenshots.js) | [DESIGN_COMUNI_SCREENSHOT_SCRIPT.md](../bashscripts/docs/design_comuni_screenshot_script.md) |
-
----
 
 ## 🔗 Link Bidirezionali Completi
 

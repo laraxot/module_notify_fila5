@@ -3,6 +3,8 @@ title: Notify — indice BMAD
 type: index
 tags: [docs, bmad, notify]
 qmd: "Notify indice BMAD documentazione"
+created: 2026-11-23
+updated: 2026-11-23
 ---
 
 # Notify — indice BMAD

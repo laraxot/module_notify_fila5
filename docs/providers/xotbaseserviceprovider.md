@@ -3,7 +3,7 @@ title: "xotbaseserviceprovider"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "xotbaseserviceprovider"
 issues: []
 discussions: []
@@ -145,15 +145,3 @@ public function boot(): void
 - [Laravel Module Development](https://nwidart.com/laravel-modules/v6/introduction) 
 ## Collegamenti tra versioni di xotbaseserviceprovider.md
 * [xotbaseserviceprovider.md](../../../xot/docs/providers/xotbaseserviceprovider.md)
-
-
----
-
-title: "xotbaseserviceprovider"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "xotbaseserviceprovider"
-issues: []
-discussions: []

@@ -3,7 +3,7 @@ title: "testing"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "testing"
 issues: []
 discussions: []
@@ -512,13 +512,6 @@ Remember: Good tests are the foundation of reliable software development.
 ---
 
 <!-- Merged from testing.md, which collided with this file on case-insensitive filesystems. -->
-
----
-title: "Notify Module Testing"
-type: guide
-tags: [notify, testing, pest]
-created: 2026-07-28
----
 
 # Notify Module: Testing
 

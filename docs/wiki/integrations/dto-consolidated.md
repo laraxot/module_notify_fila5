@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # dto — Consolidated Documentation
@@ -222,7 +222,6 @@ Prima di creare un nuovo DTO, verificare che:
 ## dto-structure-conventions
 
 *Consolidated from: `dto-structure-conventions.md`*
-
 
 ## Introduzione
 
@@ -534,7 +533,6 @@ related:
 
 *Consolidated from: `dto-structure-rules.md`*
 
-
 ## Directory e Namespace
 
 1. **Directory**
@@ -655,7 +653,6 @@ related:
 ## dto-structure
 
 *Consolidated from: `dto-structure.md`*
-
 
 ## Directory e Namespace
 
@@ -987,7 +984,6 @@ Basandoci sull'analisi percentuale:
 
 *Consolidated from: `dto-vs-factory-analysis.md`*
 
-
 Questo documento analizza in dettaglio i vantaggi e gli svantaggi di posizionare la logica di selezione del driver SMS all'interno del DTO `SmsData`, confrontando questo approccio con il pattern Factory implementato e con l'approccio originale (nel canale).
 
 ## Opzione 1: Logica nel DTO (SmsData)
@@ -1175,7 +1171,6 @@ Basandoci sull'analisi percentuale:
 ## dto-vs-factory
 
 *Consolidated from: `dto-vs-factory.md`*
-
 
 Questo documento analizza in dettaglio i vantaggi e gli svantaggi di posizionare la logica di selezione del driver SMS all'interno del DTO `SmsData`, confrontando questo approccio con il pattern Factory implementato e con l'approccio originale (nel canale).
 
@@ -1365,7 +1360,6 @@ Basandoci sull'analisi percentuale:
 
 *Consolidated from: `dto_structure_conventions.md`*
 
-
 ## Introduzione
 
 Questo documento definisce le convenzioni per la struttura e l'organizzazione dei Data Transfer Objects (DTO) nel modulo Notify. Seguire queste convenzioni è essenziale per mantenere coerenza e prevenire errori.
@@ -1534,7 +1528,6 @@ Prima di creare un nuovo DTO, verificare che:
 
 *Consolidated from: `dto_structure_rules.md`*
 
-
 ## Directory e Namespace
 
 1. **Directory**
@@ -1655,7 +1648,6 @@ Prima di creare un nuovo DTO, verificare che:
 ## dto_vs_factory_analysis
 
 *Consolidated from: `dto_vs_factory_analysis.md`*
-
 
 Questo documento analizza in dettaglio i vantaggi e gli svantaggi di posizionare la logica di selezione del driver SMS all'interno del DTO `SmsData`, confrontando questo approccio con il pattern Factory implementato e con l'approccio originale (nel canale).
 

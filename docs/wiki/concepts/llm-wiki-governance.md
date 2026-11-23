@@ -3,7 +3,7 @@ title: "llm wiki governance"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "llm wiki governance"
 issues: []
 discussions: []

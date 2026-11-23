@@ -14,7 +14,6 @@ related:
   - "./absolute-completion-notify-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -72,17 +71,6 @@ related:
 ### Frontmatter Schema
 
 \`\`\`yaml
----
-title: "Page Title"
-type: concept|entity|source|comparison|decision|troubleshooting
-sources: []  # Solo per raw sources
-confidence: high|medium|low
-created: YYYY-MM-DD
-updated: YYYY-MM-DD
-tags: [tag1, tag2]
-related:
-  - ../concepts/related.md
----
 \`\`\`
 
 ### Link Rules
@@ -136,14 +124,6 @@ git commit -m "docs: add wiki structure for Notify"
 ---
 
 <!-- Merged from project-structure.md, which collided with this file on case-insensitive filesystems. -->
-
----
-title: "Project Structure — Module Notify"
-type: documentation
-created: 2026-05-11
-updated: 2026-05-11
-tags: [structure, architecture, module]
----
 
 # Project Structure — Module **Notify**
 
@@ -203,17 +183,6 @@ tags: [structure, architecture, module]
 ### Frontmatter Schema
 
 \`\`\`yaml
----
-title: "Page Title"
-type: concept|entity|source|comparison|decision|troubleshooting
-sources: []  # Solo per raw sources
-confidence: high|medium|low
-created: YYYY-MM-DD
-updated: YYYY-MM-DD
-tags: [tag1, tag2]
-related:
-  - ../concepts/related.md
----
 \`\`\`
 
 ### Link Rules

@@ -3,7 +3,7 @@ title: "Notify: architecture"
 type: architecture
 tags: [notify, architecture, module-boundary, models, resources, channels]
 created: 2026-09-28
-updated: 2026-09-28
+updated: 2026-11-23
 qmd: "Notify architettura componenti modelli risorse canali provider"
 related:
   - ./README.md

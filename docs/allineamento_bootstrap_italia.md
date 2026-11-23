@@ -3,7 +3,7 @@ title: "allineamento bootstrap italia"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "allineamento bootstrap italia"
 issues: []
 discussions: []
@@ -17,70 +17,10 @@ I componenti blade usano classi Tailwind ma Bootstrap Italia richiede classi spe
 ## Soluzione
 Creare componenti compatibili Bootstrap Italia.
 
----
-
-title: "allineamento bootstrap italia"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "allineamento bootstrap italia"
-issues: []
-discussions: []
 ## Componenti da Fixare
-
 ### 1. Hero Homepage
-
-**Attuale (Tailwind):**
-```blade
-<section id="head-section" class="bg-white">
-  <div class="container mx-auto px-4">
-    <div class="flex flex-col-reverse lg:flex-row">
-```
-
-**Bootstrap Italia:**
-```blade
-<section class="hero-section">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-8">
-```
-
 ### 2. Governance Cards
-
-**Attuale (Tailwind):**
-```blade
-<div class="bg-gray-50 py-8">
-  <div class="max-w-6xl mx-auto">
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-```
-
-**Bootstrap Italia:**
-```blade
-<section class="py-5 bg-light">
-  <div class="container">
-    <div class="row g-4">
-      <div class="col-lg-4 col-md-6">
-        <div class="card card-teaser">
-```
-
 ### 3. Events Calendar
-
-**Attuale (Tailwind):**
-```blade
-<section class="bg-white py-10">
-  <div class="hidden md:flex gap-4 overflow-x-auto">
-```
-
-**Bootstrap Italia:**
-```blade
-<section class="py-5">
-  <div class="calendar-list">
-    <div class="calendar-event">
-      <span class="calendar-date">15 LUN</span>
-```
-
----
 
 ## Piano d'Azione
 

@@ -19,30 +19,7 @@ discussions: []
 
 **Tech Stack:** Python 3 (compare-html-body.py), Bash, Laravel Blade, chiavi traduzione Laravel
 
----
-
-title: "2026 04 08 fase1 html parity segnalazioni elenco"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "2026 04 08 fase1 html parity segnalazioni elenco"
-issues: []
-discussions: []
 ## File Map
-
-| File | Azione | Responsabilità |
-|------|--------|----------------|
-| `bashscripts/html/html-structure-compare.sh` | Read-only | Script wrapper agnostico |
-| `bashscripts/html/compare-html-body.py` | Read-only | Engine Python confronto HTML |
-| `laravel/Themes/Sixteen/resources/views/components/blocks/segnalazioni/layout.blade.php` | Modify | Block principale segnalazioni-elenco |
-| `laravel/config/local/fixcity/database/content/pages/tests.segnalazioni-elenco.json` | Modify se necessario | Dati JSON pagina |
-| `laravel/config/local/laraxot/database/content/pages/tests.segnalazioni-elenco.json` | Modify se necessario | Dati JSON pagina |
-| `laravel/Themes/Sixteen/docs/body-structure-comparison/segnalazioni-elenco/report.md` | Generated | Output script (sovrascrittura auto) |
-| `laravel/Themes/Sixteen/docs/body-structure-comparison/segnalazioni-elenco/summary.json` | Generated | Parity score reale |
-| `laravel/Themes/Sixteen/docs/body-structure-comparison/segnalazioni-elenco/FASE1-FINAL-REPORT.md` | Update | Report finale fase |
-
----
 
 ## Task 1: Esegui lo script con URL corretto
 
@@ -281,9 +258,6 @@ Apri `FASE1-FINAL-REPORT.md` e aggiorna:
 - [ ] **Step 5.2: Aggiorna INDEX.md**
 
 In `laravel/Themes/Sixteen/docs/body-structure-comparison/INDEX.md`, aggiorna la riga di `segnalazioni-elenco` con il parity score reale e la data odierna.
-- [ ] **Step 5.2: Aggiorna index.md**
-
-In `laravel/Themes/Sixteen/docs/body-structure-comparison/index.md`, aggiorna la riga di `segnalazioni-elenco` con il parity score reale e la data odierna.
 - [ ] **Step 5.2: Aggiorna index.md**
 
 In `laravel/Themes/Sixteen/docs/body-structure-comparison/index.md`, aggiorna la riga di `segnalazioni-elenco` con il parity score reale e la data odierna.

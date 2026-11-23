@@ -3,7 +3,7 @@ title: "ai skills master index"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "ai skills master index"
 issues: []
 discussions: []
@@ -17,40 +17,8 @@ discussions: []
 
 Questa documentazione elenca tutte le skill AI installate e configurate per il progetto FixCity Fila5. Le skill potenziano gli agenti AI con conoscenze specializzate per UI/UX design, sviluppo, e task specifici.
 
----
-
-title: "ai skills master index"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "ai skills master index"
-issues: []
-discussions: []
 ## 📦 Skill Installate
-
 ### 1. **UI/UX Pro Max Skill** ✨
-
-**Directory**: `skills/ui-ux-pro-max/`  
-**Source**: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill  
-**Status**: ✅ Installed
-
-**Features**:
-- 50 stili di design (Minimalism, Glassmorphism, Brutalism, etc.)
-- 21 palette colori (Ocean Blue, Forest Green, Sunset Orange, etc.)
-- 50 font pairings (Playfair + Inter, Merriweather + Open Sans, etc.)
-- 20 chart types (Bar, Line, Pie, Scatter, Radar, etc.)
-- 9 tech stack (React, Next.js, Vue, Tailwind, shadcn/ui, etc.)
-
-**Usage**:
-```
-"Create a landing page using style #31 (Claymorphism) 
- with palette #2 (Forest Green) and font #19 (Poppins)"
-```
-
-**File**: [ui-ux-pro-max/SKILL.md](./skills/ui-ux-pro-max/SKILL.md)
-
----
 
 ### 2. **Taste Skill** 🎨
 

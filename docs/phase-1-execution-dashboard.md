@@ -3,7 +3,7 @@ title: "phase 1 execution dashboard"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "phase 1 execution dashboard"
 issues: []
 discussions: []
@@ -17,28 +17,7 @@ discussions: []
 **Mode**: BMAD Researcher (Option C)  
 **Scope**: segnalazioni-elenco → 90% HTML Parity
 
----
-
-title: "phase 1 execution dashboard"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "phase 1 execution dashboard"
-issues: []
-discussions: []
 ## 🚨 CURRENT STATUS
-
-| Component | Status | Progress | ETA |
-|-----------|--------|----------|-----|
-| **Subtask 1** | 🟠 RUNNING | 94s elapsed / ~15-20m | 07:55-08:00 UTC |
-| **Subtask 2** | ⏳ READY | Prepared workflow docs | After Subtask 1 |
-| **Subtask 3** | ⏳ READY | Prepared instructions | After Subtask 2 |
-| **Subtask 4** | ⏳ READY | Prepared checklist | After Subtask 2 |
-| **Subtask 5** | ⏳ READY | Script ready to re-run | After Subtask 3 & 4 |
-| **Subtask 6** | ⏳ READY | Template prepared | After Subtask 5 |
-
----
 
 ## 👥 TEAM ASSIGNMENTS & NEXT STEPS
 

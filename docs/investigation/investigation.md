@@ -2,6 +2,8 @@
 type: investigation
 title: "Investigation Email Deliverability"
 links: {github_issue: #XXX}
+created: 2026-11-23
+updated: 2026-11-23
 ---
 # Investigation: Email Deliverability
 

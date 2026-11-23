@@ -67,17 +67,6 @@ tags: [structure, architecture, module]
 ### Frontmatter Schema
 
 \`\`\`yaml
----
-title: "Page Title"
-type: concept|entity|source|comparison|decision|troubleshooting
-sources: []  # Solo per raw sources
-confidence: high|medium|low
-created: YYYY-MM-DD
-updated: YYYY-MM-DD
-tags: [tag1, tag2]
-related:
-  - ../concepts/related.md
----
 \`\`\`
 
 ### Link Rules

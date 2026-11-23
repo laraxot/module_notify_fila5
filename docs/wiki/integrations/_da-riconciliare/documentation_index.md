@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 status: superseded
 superseded_by: documentation-index.md
 ---
@@ -47,7 +47,6 @@ superseded_by: documentation-index.md
 
 ### Documentazione Architetturale
 - [Design Patterns](./architecture.md) - Pattern architetturali
-- [Database Schema](../../schema.md) - Schema database
 - [Database Schema](../../schema.md) - Schema database
 - [API Documentation](./api/README.md) - Documentazione API
 - [Security](./security/README.md) - Sicurezza e conformità
@@ -212,19 +211,11 @@ superseded_by: documentation-index.md
 ### Coding Guidelines
 - [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
 - [Laravel Best Practices](../../../html2pdf/laravel.md) - Best practices Laravel
-- [Environment Setup](../../../ai-agents/setup.md) - Configurazione ambiente
-- [Docker Setup](./development/docker.md) - Configurazione Docker
-- [Database Setup](../../../ai-agents/setup.md) - Setup database
-
-### Coding Guidelines
-- [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
-- [Laravel Best Practices](../../../html2pdf/laravel.md) - Best practices Laravel
 - [Filament Guidelines](./standards/filament.md) - Linee guida Filament
 - [Blade Components](./standards/blade.md) - Componenti Blade
 
 ### Quality Assurance
 - [PHPStan Configuration](./phpstan/README.md) - Analisi statica
-- [Testing Strategy](../../../strategy.md) - Strategia testing
 - [Testing Strategy](../../../strategy.md) - Strategia testing
 - [CI/CD Pipeline](./ci-cd/README.md) - Continuous integration
 
@@ -267,7 +258,6 @@ superseded_by: documentation-index.md
 
 ### Analytics
 - [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
-- [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
 - [Business Metrics](./analytics/business.md) - Metriche business
 
 ---
@@ -275,7 +265,6 @@ superseded_by: documentation-index.md
 ## 🔒 Security
 
 ### Security Documentation
-- [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 - [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 - [GDPR Compliance](./security/gdpr.md) - Conformità GDPR
 - [Authentication](./security/authentication.md) - Sistema autenticazione

@@ -131,9 +131,6 @@ public static function generateUniqueSlug(string $subject): string
 - [Proposta Slug](./spatie_email_slug_proposal.md)
 - [Changelog Migrazioni](./migrations_changelog.md)
 - [Best Practices Email](./email_best_practices.md)
-- [Proposta Slug](./spatie_email_slug_proposal.md)
-- [Changelog Migrazioni](./migrations_changelog.md)
-- [Best Practices Email](./email_best_practices.md)
 
 ## Note di Implementazione
 

@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 status: draft
 ---
 
@@ -41,9 +41,9 @@ Consolidated from **35** individual files.
 - [Guida Completa ai Provider di Notifiche ](#notification-providers)
 - [Notification System](#notification-system)
 - [Notification System Behavior](#notification_behavior)
-- [<<<<<<< HEAD](#notification_channels_implementation)
+- [notification channels implementation](#notification_channels_implementation)
 - [Errori Comuni nelle Notifiche](#notification_errors)
-- [<<<<<<< HEAD](#notification_providers_guide)
+- [notification providers guide](#notification_providers_guide)
 - [Sistema di Notifiche](#notifications-system)
 - [https://medium.com/@peterhrobar/push-notifications-with-laravel-61049ab9aec6](#notifications)
 - [Sistemazione e Miglioramenti File Traduzione send_email.php - Modulo Notify](#notify-send-email-translations-improvements)
@@ -76,7 +76,6 @@ Rimosse in questo modulo: `_docs/`, `scripts/`, `bashscripts/`, `docs/archive|ar
 ## no-hardcoded-language-religion
 
 *Consolidated from: `no-hardcoded-language-religion.md`*
-
 
 **Status**: Active
 **Created**: 2026-04-14
@@ -593,7 +592,6 @@ Amen.
 
 *Consolidated from: `no-http-controllers.md`*
 
-
 ## Rule
 
 No module may contain HTTP controllers. The architecture is Folio + Volt (front office) and Filament (admin) exclusively.
@@ -678,7 +676,6 @@ This keeps the HTTP surface in Folio (the correct location) while the business l
 
 *Consolidated from: `no-notification-tracking-controller-rule.md`*
 
-
 Nel modulo Notify non deve esistere `app/Http/Controllers/NotificationTrackingController.php`.
 
 Motivazione:
@@ -696,7 +693,6 @@ Conseguenza operativa:
 ## no-notification-tracking-controller
 
 *Consolidated from: `no-notification-tracking-controller.md`*
-
 
 ## Regola
 
@@ -724,7 +720,6 @@ La sua ricomparsa va trattata come regressione architetturale, non come semplice
 ## no-orphan-http-controllers
 
 *Consolidated from: `no-orphan-http-controllers.md`*
-
 
 ## Regola
 
@@ -768,8 +763,6 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -1163,8 +1156,6 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -1326,7 +1317,6 @@ pipx run notebooklm-py playwright install chromium
 ## notes
 
 *Consolidated from: `notes.md`*
-
 
 ## Architettura
 
@@ -1495,8 +1485,6 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -1590,7 +1578,6 @@ public function via($notifiable)
 
 *Consolidated from: `notification-behavior.md`*
 
-
 ## Notification Channels Behavior
 
 ### Issue: Unexpected SMS Channel Execution
@@ -1678,7 +1665,6 @@ public function via($notifiable)
 ## notification-bulk-action-implementation
 
 *Consolidated from: `notification-bulk-action-implementation.md`*
-
 
 **Date**: 18 Dicembre 2025
 **Status**: ✅ Completed
@@ -1824,7 +1810,6 @@ After implementation, users can:
 ## notification-channels-implementation-1
 
 *Consolidated from: `notification-channels-implementation.md`*
-
 
 Questo documento descrive l'architettura e l'implementazione dei canali di notifica nel progetto <nome progetto>, con particolare attenzione al pattern Factory utilizzato.
 
@@ -2006,8 +1991,6 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -2159,7 +2142,6 @@ L'architettura implementata facilita la manutenibilità:
 
 L'implementazione dei canali di notifica  segue un'architettura coerente e ben strutturata, basata sul pattern Factory. Questo approccio garantisce separazione delle responsabilità, riutilizzabilità, testabilità e manutenibilità, facilitando l'estensione del sistema con nuovi provider e tipi di comunicazione.
 
-
 ## Collegamenti a Documentazione Correlata
 - [Modulo di Notifica](./index.md)
 - [Panoramica dell'Architettura](./architecture.md)
@@ -2179,7 +2161,6 @@ L'implementazione dei canali di notifica  segue un'architettura coerente e ben s
 ## notification-channels-implementation
 
 *Consolidated from: `notification-channels-implementation.md`*
-
 
 Questo documento descrive l'architettura e l'implementazione dei canali di notifica nel progetto , con particolare attenzione al pattern Factory utilizzato.
 Questo documento descrive l'architettura e l'implementazione dei canali di notifica nel progetto <nome progetto>, con particolare attenzione al pattern Factory utilizzato.
@@ -2328,7 +2309,6 @@ L'architettura implementata facilita la manutenibilità:
 
 L'implementazione dei canali di notifica  segue un'architettura coerente e ben strutturata, basata sul pattern Factory. Questo approccio garantisce separazione delle responsabilità, riutilizzabilità, testabilità e manutenibilità, facilitando l'estensione del sistema con nuovi provider e tipi di comunicazione.
 
-
 ## Collegamenti a Documentazione Correlata
 - [Modulo di Notifica](./index.md)
 - [Panoramica dell'Architettura](./architecture.md)
@@ -2337,7 +2317,6 @@ L'implementazione dei canali di notifica  segue un'architettura coerente e ben s
 - [Modelli di Email](../../email_templates.md)
 - [Implementazione SMS](../../sms_implementation.md)
 - [Risoluzione dei Problemi](./troubleshooting.md)
-
 
 ---
 
@@ -2363,8 +2342,6 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -2539,7 +2516,6 @@ class YourNotification extends Notification
 
 *Consolidated from: `notification-errors.md`*
 
-
 ## 1. Errore Destinatario Mancante
 
 ### Errore
@@ -2708,7 +2684,6 @@ class YourNotification extends Notification
 
 *Consolidated from: `notification-implementation.md`*
 
-
 ## Overview
 We are adding a bulk action to trigger notifications using `RecordNotification`.
 
@@ -2770,13 +2745,11 @@ Vedi: [Contact Extraction Pattern](../../contact-extraction-pattern.md)
 Vedi: [Actions Calling Actions Pattern](./actions-calling-actions-pattern.md)
 Vedi: [Actions Calling Actions Pattern](../../actions-calling-actions-pattern.md)
 
-
 ---
 
 ## notification-providers-guide-1
 
 *Consolidated from: `notification-providers-guide.md`*
-
 
 Questo documento fornisce una panoramica completa dell'architettura standardizzata per tutti i provider di notifiche supportati nel modulo Notify di <nome progetto>.
 
@@ -2941,8 +2914,6 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -3082,12 +3053,6 @@ Per implementazioni specifiche, vedere i documenti:
 - [PROVIDER_ACTIONS_architecture.md](./provider-actions-architecture.md)
 - [SMS_ACTIONS_PATTERN.md](./sms-actions-pattern.md)
 - [WHATSAPP_PROVIDER_architecture.md](./whatsapp-provider-architecture.md)
-- [PROVIDER_ACTIONS_architecture.md](./provider-actions-architecture.md)
-- [SMS_ACTIONS_PATTERN.md](./sms-actions-pattern.md)
-- [WHATSAPP_PROVIDER_architecture.md](./whatsapp-provider-architecture.md)
-- [PROVIDER_ACTIONS_architecture.md](../../provider-actions-architecture.md)
-- [SMS_ACTIONS_PATTERN.md](../../sms-actions-pattern.md)
-- [WHATSAPP_PROVIDER_architecture.md](../../whatsapp-provider-architecture.md)
 - [PROVIDER_ACTIONS_architecture.md](../../provider-actions-architecture.md)
 - [SMS_ACTIONS_PATTERN.md](../../sms-actions-pattern.md)
 - [WHATSAPP_PROVIDER_architecture.md](../../whatsapp-provider-architecture.md)
@@ -3097,7 +3062,6 @@ Per implementazioni specifiche, vedere i documenti:
 ## notification-providers-guide
 
 *Consolidated from: `notification-providers-guide.md`*
-
 
 Questo documento fornisce una panoramica completa dell'architettura standardizzata per tutti i provider di notifiche supportati nel modulo Notify di .
 Questo documento fornisce una panoramica completa dell'architettura standardizzata per tutti i provider di notifiche supportati nel modulo Notify di <nome progetto>.
@@ -3244,7 +3208,6 @@ Per implementazioni specifiche, vedere i documenti:
 
 *Consolidated from: `notification-providers.md`*
 
-
 Questo documento fornisce una panoramica completa dell'architettura standardizzata per tutti i provider di notifiche supportati nel modulo Notify di App.
 Questo documento fornisce una panoramica completa dell'architettura standardizzata per tutti i provider di notifiche supportati nel modulo Notify di <nome progetto>.
 
@@ -3390,13 +3353,11 @@ Per implementazioni specifiche, vedere i documenti:
 
 *Consolidated from: `notification-system.md`*
 
-
 ---
 
 ## notification_behavior
 
 *Consolidated from: `notification_behavior.md`*
-
 
 ## Notification Channels Behavior
 
@@ -3539,7 +3500,6 @@ public function create(?string $driver = null): SmsActionInterface
 {
     $driver = $driver ?? Config::get('sms.default', 'smsfactor');
 
-
     return match ($driver) {
         'smsfactor' => app(SendSmsFactorSMSAction::class),
         'twilio' => app(SendTwilioSMSAction::class),
@@ -3570,7 +3530,6 @@ class AppointmentReminder extends Notification
     {
         return [SmsChannel::class];
     }
-
 
     public function toSms($notifiable)
     {
@@ -3639,7 +3598,6 @@ L'architettura implementata facilita la manutenibilità:
 
 L'implementazione dei canali di notifica  segue un'architettura coerente e ben strutturata, basata sul pattern Factory. Questo approccio garantisce separazione delle responsabilità, riutilizzabilità, testabilità e manutenibilità, facilitando l'estensione del sistema con nuovi provider e tipi di comunicazione.
 
-
 ## Collegamenti a Documentazione Correlata
 - [Modulo di Notifica](./index.md)
 - [Panoramica dell'Architettura](./architecture.md)
@@ -3649,13 +3607,11 @@ L'implementazione dei canali di notifica  segue un'architettura coerente e ben s
 - [Implementazione SMS](../../sms_implementation.md)
 - [Risoluzione dei Problemi](./TROUBLESHOOTING.md)
 
-
 ---
 
 ## notification_errors
 
 *Consolidated from: `notification_errors.md`*
-
 
 ## 1. Errore Destinatario Mancante
 
@@ -3891,7 +3847,6 @@ final class Send{Provider}{Type}Action implements {Type}ProviderActionInterface
 
     // Costruttore con configurazione
 
-
     // Costruttore con configurazione
 
     // Metodo execute standardizzato
@@ -3909,7 +3864,6 @@ final class Send{Provider}{Type}Action implements {Type}ProviderActionInterface
 return [
     'default' => env('{TYPE}_PROVIDER', 'default_provider'),
 
-
     'providers' => [
         'provider1' => [
             // Configurazione specifica
@@ -3918,7 +3872,6 @@ return [
             // Configurazione specifica
         ],
     ],
-
 
     // Parametri globali
     'from' => env('{TYPE}_FROM'),
@@ -3978,7 +3931,6 @@ Per implementazioni specifiche, vedere i documenti:
 ## notifications-system
 
 *Consolidated from: `notifications-system.md`*
-
 
 ## Panoramica
 Il sistema di notifiche utilizza `RecordNotification` come classe base per gestire tutte le notifiche dell'applicazione.
@@ -4130,13 +4082,11 @@ return [
 
 *Consolidated from: `notifications.md`*
 
-
 ---
 
 ## notify-send-email-translations-improvements
 
 *Consolidated from: `notify-send-email-translations-improvements.md`*
-
 
 ## Introduzione
 
@@ -4397,7 +4347,6 @@ La sistemazione del file `send_email.php` ha risolto problemi critici e implemen
 
 *Consolidated from: `notify-translation-guide.md`*
 
-
 ## Introduzione
 
 Questo documento fornisce una guida completa e dettagliata per la gestione delle traduzioni nel modulo Notify di <nome progetto>. Il modulo Notify segue convenzioni specifiche che rappresentano un'eccezione documentata alle convenzioni generali di <nome progetto>.
@@ -4603,8 +4552,6 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -4798,7 +4745,6 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 
 *Consolidated from: `notify-translation-guide.md`*
 
-
 ## Introduzione
 
 Questo documento fornisce una guida completa e dettagliata per la gestione delle traduzioni nel modulo Notify di . Il modulo Notify segue convenzioni specifiche che rappresentano un'eccezione documentata alle convenzioni generali di .
@@ -4987,7 +4933,6 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 
 *Consolidated from: `notify-translation.md`*
 
-
 ## Introduzione
 
 Questo documento fornisce una guida completa e dettagliata per la gestione delle traduzioni nel modulo Notify di . Il modulo Notify segue convenzioni specifiche che rappresentano un'eccezione documentata alle convenzioni generali di .
@@ -5175,7 +5120,6 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 ## notify_translation_guide
 
 *Consolidated from: `notify_translation_guide.md`*
-
 
 ## Introduzione
 

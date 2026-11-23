@@ -78,9 +78,7 @@ Alcuni file di documentazione facevano riferimento a directory del database con 
 #### References
 - [Database Naming Convention](../conventions/database-naming.md)
 - [AGENTS.md](../../agents.md)
-- [AGENTS.md](../../agents.md)
 - [Database Naming Convention](../conventions/database-naming.md)
-- [AGENTS.md](../agents.md)
 - [AGENTS.md](../agents.md)
 
 ---

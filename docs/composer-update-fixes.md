@@ -3,7 +3,7 @@ title: "composer update fixes"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "composer update fixes"
 issues: []
 discussions: []
@@ -42,38 +42,7 @@ $related_model = (new ReflectionClass($related))->getName();
 
 **File Modificato**: `Modules/Xot/helpers/Helper.php:727-728`
 
----
-
-title: "composer update fixes"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "composer update fixes"
-issues: []
-discussions: []
 ### 2. Errore di Sintassi in SendSmsPage.php
-
-**File**: `Modules/Notify/app/Filament/Clusters/Test/Pages/SendSmsPage.php:108`
-
-**Problema**:
-```php
-$notify = new RecordNotification($user, $template_slug)->mergeData($data);
-```
-
-**Errore**: `ParseError: syntax error, unexpected token "->"`
-
-**Causa**: Stesso problema del caso precedente.
-
-**Soluzione**:
-```php
-$recordNotification = new RecordNotification($user, $template_slug);
-$notify = $recordNotification->mergeData($data);
-```
-
-**File Modificato**: `Modules/Notify/app/Filament/Clusters/Test/Pages/SendSmsPage.php:108-109`
-
----
 
 ### 3. Errore di Sintassi in SendSpatieEmailPage.php
 

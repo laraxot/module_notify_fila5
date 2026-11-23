@@ -22,7 +22,6 @@ discussions: []
 ### New Pages & Routes
 - Always create new `folio` pages and routes using `artisan folio:page [name]` following existing naming conventions.
 
-
 <code-snippet name="Example folio:page Commands for Automatic Routing" lang="shell">
     // Creates: resources/views/pages/products.blade.php → /products
     php artisan folio:page 'products'
@@ -31,9 +30,7 @@ discussions: []
     php artisan folio:page 'products/[id]'
 </code-snippet>
 
-
 - Add a 'name' to each new Folio page at the very top of the file so it has a named route available for other parts of the codebase to use.
-
 
 <code-snippet name="Adding named route to Folio page" lang="php">
 use function Laravel\Folio\name;
@@ -41,11 +38,9 @@ use function Laravel\Folio\name;
 name('products.index');
 </code-snippet>
 
-
 ### Support & Documentation
 - Folio supports: middleware, serving pages from multiple paths, subdomain routing, named routes, nested routes, index routes, route parameters, and route model binding.
 - If available, use Boost's `search-docs` tool to use Folio to its full potential and help the user effectively.
-
 
 <code-snippet name="Folio Middleware Example" lang="php">
 use function Laravel\Folio\{name, middleware};
@@ -55,24 +50,4 @@ middleware(['auth', 'verified', 'can:manage-products']);
 ?>
 </code-snippet>
 
-
----
-
-title: "folio rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "folio rules"
-issues: []
-discussions: []
 ## Cross-References
-
-- ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
-- ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
-- ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
-- ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/claude.md) — Original source
-

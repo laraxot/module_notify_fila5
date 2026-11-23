@@ -3,7 +3,7 @@ title: "schema conventions"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "schema conventions"
 issues: []
 discussions: []
@@ -69,20 +69,6 @@ Here's a complete example of a properly formatted schema:
 * [schema-conventions.md](docs/schema-conventions.md)
 * [schema-conventions.md](../../../Notify/docs/schema-conventions.md)
 
-
 ### Versione Incoming
 
-```
-
----
-
-
-title: "schema conventions"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "schema conventions"
-issues: []
-discussions: []
 ```

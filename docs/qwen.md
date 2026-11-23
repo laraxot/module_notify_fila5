@@ -3,7 +3,7 @@ title: "qwen"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "qwen"
 issues: []
 discussions: []
@@ -36,7 +36,6 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 **See also:**
 - [CLAUDE.md](./claude.md)
 - [AGENTS.md](./agents.md)
-- [AGENTS.md](./agents.md)
 - [gemini.md](./gemini.md)
 
 *Ultimo aggiornamento: Aprile 2026*
@@ -63,31 +62,6 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 ---
 
 <!-- Merged from qwen.md, which collided with this file on case-insensitive filesystems. -->
-
----
-title: "Qwen Added Memories (Modular)"
-type: concept
-tags: [qwen]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "qwen qwen added memories (modular)"
-issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
-discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
-related:
-  - "./00-index.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
-  - "./absolute-completion.md"
-  - "./acronym-naming-conventions.md"
-  - "./00-index-documentation.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
-  - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./action-plan-immediate.md"
----
 
 # Qwen Added Memories (Modular)
 

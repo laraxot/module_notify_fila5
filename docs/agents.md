@@ -3,7 +3,7 @@ title: "agents"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "agents"
 issues: []
 discussions: []
@@ -72,35 +72,13 @@ docs/
 - **Query**: Chiedi → consulta wiki → rispondi con citazioni
 - **Lint**: Verifica consistenza e cross-references
 
----
-
-title: "agents"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agents"
-issues: []
-discussions: []
 ## Reusable Tasks
-
-- [Task: validate-next-story](./.agents/docs/main-rules/task-validate-next-story.md)
-- [Task: trace-requirements](./.agents/docs/main-rules/task-trace-requirements.md)
-- [Task: test-design](./.agents/docs/main-rules/task-test-design.md)
-- [Task: shard-doc](./.agents/docs/main-rules/task-shard-doc.md)
-- [Task: risk-profile](./.agents/docs/main-rules/task-risk-profile.md)
-- [Task: review-story](./.agents/docs/main-rules/task-review-story.md)
-- [Task: qa-gate](./.agents/docs/main-rules/task-qa-gate.md)
-- [Task: nfr-assess](./.agents/docs/main-rules/task-nfr-assess.md)
-
----
 **See also:**
 - [CLAUDE.md](./claude.md)
 - [qwen.md](./qwen.md)
 - [gemini.md](./gemini.md)
 
 *Ultimo aggiornamento: Aprile 2026*
-
 
 <claude-mem-context>
 # Memory Context
@@ -198,7 +176,6 @@ docs/
 - [gemini.md](./gemini.md)
 
 *Ultimo aggiornamento: Aprile 2026*
-
 
 <claude-mem-context>
 # Memory Context

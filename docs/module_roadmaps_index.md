@@ -3,7 +3,7 @@ title: "module roadmaps index"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "module roadmaps index"
 issues: []
 discussions: []
@@ -265,7 +265,6 @@ This document provides an index of all module roadmaps in the Laraxot ecosystem.
 - [Laraxot Architecture Rules](./laravel/Modules/Xot/docs/laraxot-architecture-rules.md)
 - [Project Roadmap](./project_roadmap.md)
 - [AGENTS.md](./agents.md)
-- [AGENTS.md](./agents.md)
 - [Getting Started](./quick_start.md)
 
 ## 🤝 Contributing
@@ -285,15 +284,3 @@ For questions about module roadmaps:
 - **Issues**: [GitHub Issues](https://github.com/laraxot/laraxot/issues)
 - **Discord**: [Laraxot Discord](https://discord.gg/laraxot)
 - **Documentation**: [Full Documentation](./)
-
----
-
-title: "module roadmaps index"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "module roadmaps index"
-issues: []
-discussions: []
-**Maintainer**: Laraxot Team

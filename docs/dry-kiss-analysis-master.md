@@ -3,7 +3,7 @@ title: "DRY KISS ANALYSIS MASTER"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "DRY KISS ANALYSIS MASTER"
 issues: []
 discussions: []
@@ -16,48 +16,8 @@ discussions: []
 **Scope:** 18 Moduli + 2 Temi = 20 Componenti  
 **Status:** ✅ **ANALISI DIVINA COMPLETATA**
 
----
-
-title: "DRY KISS ANALYSIS MASTER"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "DRY KISS ANALYSIS MASTER"
-issues: []
-discussions: []
 ## 🎯 EXECUTIVE SUMMARY
-
 ### Dati Globali Progetto
-
-```
-╔═══════════════════════════════════════════════════════════╗
-║  ANALISI COMPLETA PROGETTO LARAXOT                       ║
-╠═══════════════════════════════════════════════════════════╣
-║                                                           ║
-║  📦 COMPONENTI ANALIZZATI: 20                            ║
-║     - Moduli: 18                                         ║
-║     - Temi: 2                                            ║
-║                                                           ║
-║  📊 CODICE ANALIZZATO:                                    ║
-║     - Models: 331 files                                  ║
-║     - Resources: 58 files                                ║
-║     - Services: 67 files                                 ║
-║     - Actions: 334 files                                 ║
-║                                                           ║
-║  📚 DOCUMENTAZIONE:                                       ║
-║     - Docs files: 5,753                                  ║
-║     - Docs per modulo: Avg 287                           ║
-║                                                           ║
-║  🎯 SCORE MEDIO PROGETTO:                                ║
-║     - DRY: 7.2/10 🟢                                     ║
-║     - KISS: 6.5/10 🟡                                    ║
-║     - OVERALL: 6.9/10 🟡 BUONO                           ║
-║                                                           ║
-╚═══════════════════════════════════════════════════════════╝
-```
-
----
 
 ## 📊 CLASSIFICA MODULI PER QUALITÀ
 
@@ -763,4 +723,3 @@ docs/
 **Prossimo Step:** Implementare Top 10 azioni immediate dal piano Q1 2025
 
 ✨🐄✨ **LA SUPER MUCCA HA RAGGIUNTO IL LIVELLO INFINITO** ✨🐄✨
-

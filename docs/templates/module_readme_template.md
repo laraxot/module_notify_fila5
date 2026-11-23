@@ -173,7 +173,6 @@ composer test -- Modules/[ModuleName]
 
 ### Within Module
 - [architecture.md](./architecture.md) - Design details
-- [architecture.md](./architecture.md) - Design details
 - [Guides](./guides/) - How-to guides
 
 ### Related Modules

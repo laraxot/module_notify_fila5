@@ -1,12 +1,10 @@
 ---
 title: "🎯 NOTIFY - PERFECTION PLAN"
-title: "🎯 <nome progetto> - PERFECTION PLAN"
 type: concept
 tags: [perfection, plan]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "perfection-plan 🎯 laraxot - perfection plan"
-qmd: "perfection-plan 🎯 <nome progetto> - perfection plan"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
@@ -16,7 +14,6 @@ related:
   - "./absolute-completion-notify-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 

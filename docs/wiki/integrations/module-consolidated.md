@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 status: draft
 ---
 
@@ -29,7 +29,6 @@ Consolidated from **6** individual files.
 ## module-analysis-complete
 
 *Consolidated from: `module-analysis-complete.md`*
-
 
 ## 📊 Panoramica Generale
 
@@ -298,7 +297,6 @@ Il modulo Notify è il sistema di gestione notifiche e comunicazioni riutilizzab
 
 *Consolidated from: `module-analysis.md`*
 
-
 ## Module Overview
 **Module Name**: Notify
 **Type**: Notification & Communication Module
@@ -413,8 +411,6 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -887,13 +883,11 @@ Main content here.
 
 *Consolidated from: `module-notify-root-symlink.md`*
 
-
 ---
 
 ## module-notify
 
 *Consolidated from: `module-notify.md`*
-
 
 ## Informazioni Generali
 - **Nome**: `laraxot/module_notify_fila5`
@@ -1013,7 +1007,6 @@ Le modifiche vengono tracciate nel repository GitHub.
 * [module_notify.md](docs/module_notify.md)
 * [module_notify.md](../../../notify/docs/module_notify.md)
 
-
 ### Versione Incoming
 
 Le modifiche vengono tracciate nel repository GitHub.
@@ -1023,7 +1016,6 @@ Le modifiche vengono tracciate nel repository GitHub.
 ## module
 
 *Consolidated from: `module.md`*
-
 
 ## Module Overview
 **Module Name**: Notify

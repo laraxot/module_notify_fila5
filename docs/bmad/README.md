@@ -3,7 +3,7 @@ title: "Notify Module Documentation"
 type: documentation
 tags: [module, documentation]
 created: 2026-06-05
-updated: 2026-08-02
+updated: 2026-11-23
 status: draft
 qmd: "documentation notify"
 ---
@@ -77,25 +77,6 @@ Modules\Notify\Models\NotificationTemplateVersion
 
 <!-- Merged from readme.md, which collided with this file on case-insensitive filesystems. -->
 
----
-title: "Modulo Notify - Documentazione"
-type: index
-tags: [notify, docs]
-module: Notify
-created: 2026-07-20
-updated: 2026-07-20
-qmd: "notify documentazione readme modulo notify - documentazione index readme frontmatter qmd search"
-issues:
-  - "https://github.com/laraxot/module_notify_fila5/issues/56"
-discussions:
-  - "https://github.com/laraxot/module_notify_fila5/discussions/57"
-related:
-  - README.md
-  - wiki/index.md
-  - notifications/readme.md
-  - integrations/readme.md
-  - templates/readme.md
----
 # Modulo Notify - Documentazione
 
 ## 📚 Overview

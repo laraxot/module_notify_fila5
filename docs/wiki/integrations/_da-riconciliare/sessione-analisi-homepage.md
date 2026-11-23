@@ -195,9 +195,6 @@ Themes/Sixteen/resources/views/
 - [Analisi Visiva](docs/screenshots/homepage/analisi_visiva.md)
 - [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
 - [Fix Plan](docs/screenshots/homepage/fix_plan.md)
-- [Analisi Visiva](docs/screenshots/homepage/analisi_visiva.md)
-- [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
-- [Fix Plan](docs/screenshots/homepage/fix_plan.md)
 - [OpenViking Context](.openvikings/homepage_alignment_context.md)
 
 ### Link Esterni

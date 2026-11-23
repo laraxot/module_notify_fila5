@@ -7,7 +7,7 @@ type: reference
 status: approved
 tags: [release, semantic-versioning, changelog, readme, marketing]
 created: "2026-05-26"
-updated: "2026-05-26"
+updated: 2026-11-23
 issue: "https://github.com/provtv/base_ptv_fila5/issues/153"
 ---
 
@@ -22,7 +22,6 @@ Ogni modulo/tema deve essere pubblicabile, comprensibile e desiderabile: workflo
 - `../README.md`
 - `../.github/workflows/semantic-release.yml`
 - `../.releaserc.json`
-- `../CHANGELOG.md`
 - `../CHANGELOG.md`
 
 ## Confidenza

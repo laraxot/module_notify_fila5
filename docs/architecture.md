@@ -70,26 +70,7 @@ This document outlines the architectural design of the Notify module, focusing o
 - [Email Templates](./email_templates.md)
 - [SMS Implementation](./sms_implementation.md)
 - [Troubleshooting](./troubleshooting.md)
-- [Troubleshooting](./troubleshooting.md)
-- [Notification Channels Implementation](./notification_channels_implementation.md)
-- [Email Templates](./email_templates.md)
-- [SMS Implementation](./sms_implementation.md)
-- [Troubleshooting](./troubleshooting.md)
-- [Troubleshooting](./troubleshooting.md)
 
----
-
-title: "architecture"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "architecture"
-issues: []
-discussions: []
-<!-- Merged from ARCHITECTURE.md, which collided with this file on case-insensitive filesystems. -->
-
----
 title: "Notify Module Architecture"
 type: architecture
 tags: [module, architecture, notify]

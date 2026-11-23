@@ -37,47 +37,10 @@ Regole generali del progetto.
 - Shared project docs live under `docs/project/`
 - Module/theme docs remain local in each `docs/` directory
 
----
-
-title: "agents project rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agents project rules"
-issues: []
-discussions: []
 ## JSON Page File Naming
-
 ### CRITICAL Rule
-
-All JSON files in `config/local/*/database/content/pages/` MUST follow:
-
-1. **Filename MUST match slug exactly**:
-   - File `about.json` MUST have `"slug": "about"`
-   - File `predicts.json` MUST have `"slug": "predicts"`
-   - File `forecasts.json` MUST have `"slug": "forecasts"`
-
-2. **Empty files forbidden**:
-   - Never create empty JSON files
-   - Always include at least: `id`, `title`, `slug`
-
-3. **No legacy/placeholder files**
-
 ### Validation
-
-```bash
 # Check all JSON files match their slugs
-for f in config/local/*/database/content/pages/*.json; do
-    slug=$(grep -m1 '"slug"' "$f" | sed 's/.*"slug": *"\([^"]*\)".*/\1/')
-    filename=$(basename "$f" .json)
-    if [ "$slug" != "$filename" ]; then
-        echo "MISMATCH: $f has slug '$slug'"
-    fi
-done
-```
-
----
 
 ## Module SVG Rules
 

@@ -3,7 +3,7 @@ title: "🦸 Superpowers Installation Summary"
 type: concept
 tags: [installation, summary]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "installation-summary 🦸 superpowers installation summary"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -305,12 +305,10 @@ Agent: [Systematic debugging]
 - [Workflow Guide](docs/superpowers/workflow.md)
 - [Skills Reference](docs/superpowers/skills-reference.md)
 - [Quick Index](docs/superpowers/index.md)
-- [Quick Index](docs/superpowers/index.md)
 - [Main README](README.md)
 - [Installation Guide](installation.md)
 - [Workflow Guide](workflow.md)
 - [Skills Reference](skills-reference.md)
-- [Quick Index](index.md)
 - [Quick Index](index.md)
 - [Laravel Integration](laravel/Modules/docs/superpowers.md)
 

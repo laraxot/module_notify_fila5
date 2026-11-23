@@ -8,6 +8,7 @@ issues: []
 discussions: []
 related:
   - "./send-test-mail-wrong-location.story.md"
+updated: 2026-11-23
 ---
 
 # Mailtrap SDK Laravel bridge — studio e integrazione

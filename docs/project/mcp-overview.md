@@ -3,7 +3,7 @@ title: "mcp overview"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "mcp overview"
 issues: []
 discussions: []
@@ -21,25 +21,7 @@ discussions: []
 **Last Updated**: 2026-04-09  
 **Status**: Active - Memory and Development Workflow MCP Servers Configured
 
----
-
-title: "mcp overview"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "mcp overview"
-issues: []
-discussions: []
 ## 🎯 Purpose
-
-MCP (Model Context Protocol) servers enhance AI agent capabilities for:
-- **Persistent memory** across development sessions
-- **Code context awareness** for consistent implementations
-- **Browser automation** for visual parity verification
-- **Development workflow** optimization
-
----
 
 ## 📦 Installed MCP Servers
 

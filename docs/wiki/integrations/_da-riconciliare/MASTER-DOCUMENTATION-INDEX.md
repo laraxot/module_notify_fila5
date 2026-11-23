@@ -23,10 +23,6 @@ updated: 2026-11-23
 ### Per Nuovi Arrivati
 1. [Zen of Documentation](./zen_of_documentation.md) - Filosofia e principi
 2. [Documentation Governance](./documentation_governance.md) - Regole e standard
-1. [Zen of Documentation](./zen_of_documentation.md) - Filosofia e principi
-2. [Documentation Governance](./documentation_governance.md) - Regole e standard
-1. [Zen of Documentation](./zen_of_documentation.md) - Filosofia e principi
-2. [Documentation Governance](./documentation_governance.md) - Regole e standard
 3. [Multi-Agent Collaboration](./multi_agent_collaboration.md) - Come lavorare con AI agents
 
 ### Per Sviluppatori

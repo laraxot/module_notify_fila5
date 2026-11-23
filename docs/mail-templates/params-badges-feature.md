@@ -3,7 +3,7 @@ title: "params badges feature"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "params badges feature"
 issues: []
 discussions: []
@@ -177,17 +177,3 @@ Badge: [user_name] [reset_link] [expiry_time]
 - [Mail Templates Index](./index.md)
 - [Filament UI Enhancements](./filament_ui_enhancements.md)
 - [Email Templates Guide](./email_templates_guide.md)
-
----
-
-title: "params badges feature"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "params badges feature"
-issues: []
-discussions: []
-**Ultimo aggiornamento**: Gennaio 2025  
-**Versione**: 1.0  
-**Compatibilità**: Filament 3.x, Laravel 10+ 

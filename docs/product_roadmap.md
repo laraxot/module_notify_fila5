@@ -3,7 +3,7 @@ title: "PRODUCT ROADMAP"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "PRODUCT ROADMAP"
 issues: []
 discussions: []
@@ -17,29 +17,8 @@ discussions: []
 **Owner:** Product Team  
 **Status:** In Development
 
----
-
-title: "PRODUCT ROADMAP"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "PRODUCT ROADMAP"
-issues: []
-discussions: []
 ## Vision Statement
-
-To build a **unified notification system** that delivers the right message to the right user at the right time through their preferred channel, driving engagement while respecting user preferences.
-
 ### Vision Pillars
-
-1. **Multi-Channel:** Email, SMS, push, in-app
-2. **Personalization:** Relevant, timely messages
-3. **Preferences:** User-controlled notification settings
-4. **Reliability:** Guaranteed delivery
-5. **Analytics:** Measure and optimize engagement
-
----
 
 ## Quarterly Timeline (2026)
 

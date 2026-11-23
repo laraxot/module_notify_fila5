@@ -3,7 +3,7 @@ title: "header fix analysis"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "header fix analysis"
 issues: []
 discussions: []
@@ -14,47 +14,12 @@ discussions: []
 ## Data: 2026-03-31
 ## Problema: Header non conforme al reference
 
----
-
-title: "header fix analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "header fix analysis"
-issues: []
-discussions: []
 ## 🔴 Problemi Identificati
-
 ### 1. Logo non visibile ❌
-**Reference**: Logo PA visibile (80x80px)  
-**FixCity**: Logo mancante o non visibile
-
 ### 2. Nome del Comune non leggibile ❌
-**Reference**: "NOME DEL COMUNE" - text-2xl/3xl font-bold  
-**FixCity**: Testo troppo piccolo o colore errato
-
 ### 3. Slogan non leggibile ❌
-**Reference**: "Un comune da vivere" - text-base text-gray-600  
-**FixCity**: Slogan mancante o illeggibile
-
 ### 4. Colori diversi ❌
-**Reference**: 
-- Top bar: `#0066CC` (Primary Blue)
-- Text: `#FFFFFF` (White)
-- Hover: `#0066CC` on gray
-
-**FixCity**: Colori CSS variables non corretti
-
 ### 5. Spaziature diverse ❌
-**Reference**:
-- Top bar: `py-2` (8px)
-- Main header: `py-6` (24px)
-- Nav: `py-3` (12px)
-
-**FixCity**: Spaziature non conformi
-
----
 
 ## ✅ Soluzione Applicata
 

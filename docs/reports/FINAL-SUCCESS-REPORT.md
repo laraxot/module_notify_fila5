@@ -180,9 +180,6 @@ test -f bashscripts/git/subtrees/sync_remote_repo.sh || { echo "sync_remote_repo
 - [Bashscripts Gitignore Workaround](../bashscripts_gitignore_workaround.md)
 - [Multi-Agent Collaboration Guide](../multi_agent_collaboration_guide.md)
 - [GitHub Sync Rule](../github_sync_rule.md)
-- [Bashscripts Gitignore Workaround](../bashscripts_gitignore_workaround.md)
-- [Multi-Agent Collaboration Guide](../multi_agent_collaboration_guide.md)
-- [GitHub Sync Rule](../github_sync_rule.md)
 
 ---
 

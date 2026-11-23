@@ -1,13 +1,11 @@
 ---
 title: "📚 Documentation Index - FixCity Project"
-title: "📚 Documentation Index - Notify Project"
 type: index
 tags: [notify, docs, project_docs]
 module: Notify
 created: 2026-07-20
 updated: 2026-11-23
 qmd: "notify documentazione project_docs index 📚 documentation index - fixcity project index readme frontmatter qmd search"
-qmd: "notify documentazione project_docs index 📚 documentation index - laraxot project index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
 discussions:
@@ -15,9 +13,6 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-  - ../notifications/README.md
-  - ../integrations/README.md
-  - ../templates/README.md
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
@@ -42,11 +37,6 @@ related:
 
 ### 📊 Reports & Analysis
 
-5. [**MISSION_ACCOMPLISHED.md**](./mission_accomplished.md) - ⭐ Mission completion
-6. [**PROJECT_COMPLETION_CERTIFICATE.md**](./project_completion_certificate.md) - Official certificate
-7. [**excellence-achievement-caps.md**](./excellence-achievement-caps.md) - Achievement report
-8. [**FINAL_REFACTORING_REPORT.md**](./final_refactoring_report.md) - Refactoring summary
-9. [**COMPLETE_REFACTORING_ANALYSIS.md**](./complete_refactoring_analysis.md) - Detailed analysis
 5. [**MISSION_ACCOMPLISHED.md**](./mission_accomplished.md) - ⭐ Mission completion
 6. [**PROJECT_COMPLETION_CERTIFICATE.md**](./project_completion_certificate.md) - Official certificate
 7. [**excellence-achievement-caps.md**](./excellence-achievement-caps.md) - Achievement report
@@ -240,7 +230,6 @@ Each module has a `docs/` directory containing:
 - README.md
 - contributing.md
 - architecture.md
-- architecture.md
 - Module documentation
 - Refactoring reports
 
@@ -286,7 +275,6 @@ Each module has a `docs/` directory containing:
 ### By Topic
 
 **Architecture & Design:**
-- architecture.md
 - architecture.md
 - Design patterns section
 - Module structure
@@ -421,13 +409,11 @@ All documents include:
 
 ### 2025-10-01
 - ✅ created index.md
-- ✅ created index.md
 - ✅ completed mission_accomplished.md
 - ✅ finalized project_completion_certificate.md
 - ✅ Updated all module reports
 - ✅ enhanced readme.md
 ### 2025-09-30
-- ✅ created architecture.md
 - ✅ created architecture.md
 - ✅ created quality_dashboard.md
 - ✅ created excellence-achievement-caps.md

@@ -3,7 +3,7 @@ title: "bashscripts gitignore workaround"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "bashscripts gitignore workaround"
 issues: []
 discussions: []
@@ -15,26 +15,7 @@ discussions: []
 > **Status**: ⚠️ **KNOWN LIMITATION**  
 > **Priority**: CRITICAL
 
----
-
-title: "bashscripts gitignore workaround"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "bashscripts gitignore workaround"
-issues: []
-discussions: []
 ## 🎯 Problem
-
-**bashscripts/ è nel .gitignore del repository principale**
-
-Questo significa che:
-- ❌ Le modifiche a `bashscripts/` NON vengono commitate automaticamente
-- ❌ Gli script in `bashscripts/` devono essere gestiti manualmente
-- ❌ I fix agli script NON raggiungono GitHub automaticamente
-
----
 
 ## 🔧 Workaround Attuale
 

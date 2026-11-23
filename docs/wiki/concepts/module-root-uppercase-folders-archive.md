@@ -8,7 +8,7 @@ type: concept
 module: Notify
 status: active
 tags: [module-structure, archive, docs]
-updated: "2026-06-30"
+updated: 2026-11-23
 related:
   - ../../../../../../docs/project/module-root-structure-analysis.md
   - ../../../../../Xot/docs/wiki/concepts/module-root-uppercase-folders-archive.md

@@ -3,7 +3,7 @@ title: "html parity rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "html parity rules"
 issues: []
 discussions: []
@@ -16,35 +16,8 @@ discussions: []
 > **Created**: 2026-04-08  
 > **Purpose**: Prevent architectural and translation errors in HTML parity phases
 
----
-
-title: "html parity rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "html parity rules"
-issues: []
-discussions: []
 ## 🎯 Core Philosophy
-
-**HTML structural parity is ESSENTIAL** - it is the foundation, not optional.
-
-The reference HTML structure (tags, attributes, classes, IDs, nesting) MUST be replicated exactly. This is not negotiable.
-
-**TailwindCSS @apply + Alpine.js** are the tools we use to achieve visual/functional parity while maintaining identical HTML structure.
-
 ### Principles (in order of importance)
-1. **HTML Structure Parity** (ESSENTIAL): Same tags, same attributes, same classes, same IDs, same nesting
-2. **Visual Parity** (via Tailwind @apply): Same appearance using Tailwind utilities
-3. **Functional Parity** (via Alpine.js): Same interactivity using Alpine directives
-4. **Multilingual**: No hardcoded text (all strings from translations)
-5. **TailwindCSS + Alpine ONLY**: Bootstrap is FORBIDDEN
-6. **Folio + Volt + Filament**: Modern Laravel stack, no HTTP controllers
-7. **Agnostic Scripts**: bash/py scripts have no theme references (theme-agnostic)
-8. **Centralized Docs**: Theme-specific docs in `Themes/<ThemeName>/docs/`
-
----
 
 ## 📐 Architecture Patterns
 

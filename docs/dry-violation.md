@@ -3,7 +3,7 @@ title: "dry violation"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "dry violation"
 issues: []
 discussions: []
@@ -14,23 +14,8 @@ discussions: []
 **Status**: ✅ **RISOLTO** - Tutte le "cagate" sistemate
 **Approccio**: **DRY + KISS applicati correttamente**
 
----
-
-title: "dry violation"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "dry violation"
-issues: []
-discussions: []
 ## 📋 Successo: "Fare GetSeasonalEmailLayoutAction e DetermineSeasonalLayoutPathAction era una cagata!"
-
 ### Problema Identificato e Risolto
-
-È stata riconosciuta e sistemata la "cagata" di creare azioni complesse per logiche semplici. Invece di creare azioni separate per la selezione del layout stagionale, la logica è stata integrata direttamente nelle classi che la utilizzano.
-
----
 
 ## 🎯 Approccio Corretto Implementato (KISS + DRY)
 

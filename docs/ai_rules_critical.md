@@ -3,7 +3,7 @@ title: "ai rules critical"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "ai rules critical"
 issues: []
 discussions: []
@@ -15,58 +15,16 @@ discussions: []
 > **Status**: ✅ Active  
 > **Version**: 4.0
 
----
-
-title: "ai rules critical"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "ai rules critical"
-issues: []
-discussions: []
 ## 🚨 CRITICAL RULE #1: GIT COMMIT & PUSH
-
 ### Rule Statement
-
-**QUANDO SEI SICURO CHE TUTTO FUNZIONA → DEVI FARE GIT COMMIT E GIT PUSH**
-
 ### Why
-
-- ✅ Il lavoro non è completo finché non è su GitHub
-- ✅ L'utente deve poter verificare
-- ✅ GitHub Actions non parte senza push
-- ✅ La documentazione deve essere accessibile
-
 ### How
-
-```bash
 # After creating/modifying files
-cd /var/www/_bases/base_fixcity_fila5
-cd /var/www/_bases/base_ptv_fila5
-
 # 1. Add all changes
-git add .
-
 # 2. Check what will be committed
-git status
-
 # 3. Commit with descriptive message
-git commit -m "Add feature X with documentation
-
-- file1.md: Description
-- file2.yml: Description
-- Updated rules and memory"
-
 # 4. Push to remote
-git push origin dev
-
 # 5. Verify on GitHub
-gh run list --repo laraxot/base_fixcity_fila5
-gh run list --repo laraxot/base_ptv_fila5
-```
-
----
 
 ## 🚨 CRITICAL RULE #2: TEST ON GITHUB
 

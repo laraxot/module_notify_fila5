@@ -157,8 +157,6 @@ if ($validRecords !== $totalRecords) {
 
 - [Documentazione Migrazioni](./migration_rules.md)
 - [Best Practices JSON](./json_best_practices.md)
-- [Documentazione Migrazioni](./migration_rules.md)
-- [Best Practices JSON](./json_best_practices.md)
 - [Gestione Errori](./error_handling.md)
 
 ## Note Importanti

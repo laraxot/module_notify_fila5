@@ -1,7 +1,10 @@
 ---
+title: "notify owns delivery contract"
 status: proposed
 date: 2026-11-23
 decision-makers: Notify module owner
+created: 2026-11-23
+updated: 2026-11-23
 ---
 
 # Notify centralizza template e consegna delle notifiche

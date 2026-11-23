@@ -44,9 +44,19 @@ final class CreateMailjetTransportAction
             throw new InvalidArgumentException(\sprintf('Mailjet: schema "%s" non valido, usare "api" o "smtp".', $scheme));
         }
 
-        $options = $scheme === 'api' ? ['sandbox' => $sandbox ? 'true' : 'false'] : [];
+        $options = $scheme === 'api' ? [
+            'sandbox' => $sandbox ? 'true' : 'false',
+        ] : [];
 
-        return (new MailjetTransportFactory(null, $client ?? HttpClient::create()))
-            ->create(new Dsn('mailjet+'.$scheme, 'default', $key, $secret, null, $options));
+        $factory = new MailjetTransportFactory(null, $client ?? HttpClient::create());
+
+        return $factory->create(new Dsn(
+            'mailjet+'.$scheme,
+            'default',
+            $key,
+            $secret,
+            null,
+            $options,
+        ));
     }
 }

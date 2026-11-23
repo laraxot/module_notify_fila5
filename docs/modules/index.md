@@ -16,9 +16,6 @@ related:
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
-  - ../notifications/README.md
-  - ../integrations/README.md
-  - ../templates/README.md
 ---
 # 📦 Moduli del Sistema
 

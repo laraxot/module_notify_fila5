@@ -149,8 +149,6 @@ I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templa
 - [Laravel Mail Documentation](https://laravel.com/docs/mail)
 - [Spatie Email Documentation](./spatie_email_usage_guide.md)
 - [Email Best Practices](./mail-templates/email_best_practices.md)
-- [Spatie Email Documentation](./spatie_email_usage_guide.md)
-- [Email Best Practices](./mail-templates/email_best_practices.md)
 - [HTML Email Compatibility Guide](mail-templates/html_email_compatibility.md)
 - [Spatie Email Documentation](./spatie_email_usage_guide.md)
 - [Email Best Practices](./mail-templates/email_best_practices.md)

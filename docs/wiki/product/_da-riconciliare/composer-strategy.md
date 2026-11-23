@@ -3,7 +3,7 @@ title: "🎯 Laravel-Modules Composer Strategy"
 type: concept
 tags: [composer, strategy]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "composer-strategy 🎯 laravel-modules composer strategy"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
@@ -14,7 +14,6 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 

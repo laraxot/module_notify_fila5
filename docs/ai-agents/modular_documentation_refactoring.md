@@ -3,7 +3,7 @@ title: "modular documentation refactoring"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "modular documentation refactoring"
 issues: []
 discussions: []
@@ -118,7 +118,6 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 ```markdown
 # .agents/docs/overview/agents-overview.md
 ## Riferimenti
-- [AGENTS.md](../../AGENTS.md) - File originale compatto
 - [AGENTS.md](../../AGENTS.md) - File originale compatto
 - [qwen.md](../../qwen.md) - Contesto Qwen Code
 ```

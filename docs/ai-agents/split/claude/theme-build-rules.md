@@ -3,7 +3,7 @@ title: "theme build rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "theme build rules"
 issues: []
 discussions: []
@@ -55,8 +55,6 @@ This is a fundamental rule that must NEVER be forgotten when working with themes
 ---
 ## Cross-References
 
-- ← [CLAUDE Index](index.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](index.md): All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source

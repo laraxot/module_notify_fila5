@@ -2,9 +2,10 @@
 title: "Riepilogo Risoluzione Conflitti – 2025-09-30"
 type: note
 status: draft
-updated: 2026-10-08
+updated: 2026-11-23
 tags: [docs, notify, project_docs]
 qmd: "riepilogo risoluzione conflitti   2025-09-30 notify"
+created: 2026-11-23
 ---
 # Riepilogo Risoluzione Conflitti – 2025-09-30
 

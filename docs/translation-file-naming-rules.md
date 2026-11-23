@@ -48,6 +48,3 @@ Se si identifica un file con naming non conforme:
 - [Regole Generali per le Traduzioni](../../Lang/docs/translation_keys_rules.md)
 - [Best Practices per le Traduzioni](../../Lang/docs/translation_keys_best_practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](./translation_conventions.md)
-- [Regole Generali per le Traduzioni](../../Lang/docs/translation_keys_rules.md)
-- [Best Practices per le Traduzioni](../../Lang/docs/translation_keys_best_practices.md)
-- [Convenzioni di Traduzione nel Modulo Notify](./translation_conventions.md)

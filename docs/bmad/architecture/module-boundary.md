@@ -4,7 +4,7 @@ type: architecture
 status: active
 module: Notify
 created: 2026-09-28
-updated: 2026-09-28
+updated: 2026-11-23
 qmd: "Notify architettura confini componenti PHP Laravel Filament"
 ---
 # Notify — architettura

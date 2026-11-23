@@ -1,7 +1,10 @@
 ---
+title: "0000 template"
 status: proposed
 date: YYYY-MM-DD
 decision-makers:
+created: 2026-11-23
+updated: 2026-11-23
 ---
 
 <!-- MADR breve adattato al modulo. Scrivi un ADR solo per una decisione difficile da invertire, sorprendente e frutto di un trade-off reale. -->

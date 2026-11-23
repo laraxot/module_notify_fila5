@@ -2,9 +2,10 @@
 title: "Audit approfondito modulo Notify"
 type: audit
 status: review
-updated: 2026-11-16
+updated: 2026-11-23
 module: Notify
 qmd: "audit approfondito Notify inventario PHPStan Pest policy NotificationLog webhook inbound canali Filament Actions"
+created: 2026-11-23
 ---
 
 # Audit approfondito — Notify

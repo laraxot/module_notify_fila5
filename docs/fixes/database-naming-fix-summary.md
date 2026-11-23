@@ -174,7 +174,6 @@ grep -A 5 "autoload" laravel/Modules/*/composer.json | grep -i "database"
 ### Immediate (Done)
 - ✅ Fix Blog module docs
 - ✅ update agents.md
-- ✅ update agents.md
 - ✅ Create convention doc
 - ✅ Create GitHub Issue #5
 - ✅ Setup MCP for GitHub
@@ -197,9 +196,7 @@ grep -A 5 "autoload" laravel/Modules/*/composer.json | grep -i "database"
 
 - [Database Naming Convention](../conventions/database-naming.md)
 - [AGENTS.md](../../agents.md)
-- [AGENTS.md](../../agents.md)
 - [Database Naming Convention](../conventions/database-naming.md)
-- [AGENTS.md](../agents.md)
 - [AGENTS.md](../agents.md)
 - [GitHub Issues & Discussions](github/README.md)
 - [MCP Configuration](mcp/README.md)

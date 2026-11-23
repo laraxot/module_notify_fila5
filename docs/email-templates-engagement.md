@@ -235,9 +235,6 @@ Questo documento definisce le best practices per la creazione di template email 
 - [Struttura Template](./mail_templates_structure.md)
 - [Best Practices HTML](./email_html_best_practices.md)
 - [Template Base](./base_templates.md)
-- [Struttura Template](./mail_templates_structure.md)
-- [Best Practices HTML](./email_html_best_practices.md)
-- [Template Base](./base_templates.md)
 
 ## Supporto
 

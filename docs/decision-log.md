@@ -3,9 +3,10 @@ type: decision-log
 title: "Decision Log: Notify"
 links: {github_issue: "#XXX", discussion: "#XXX"}
 status: draft
-updated: 2026-10-08
+updated: 2026-11-23
 tags: [docs, notify]
 qmd: "decision log   notify notify"
+created: 2026-11-23
 ---
 # Decision Log: Notify
 

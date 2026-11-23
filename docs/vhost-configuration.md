@@ -3,7 +3,7 @@ title: "vhost configuration"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "vhost configuration"
 issues: []
 discussions: []
@@ -15,30 +15,8 @@ discussions: []
 > **Status**: ✅ Active  
 > **Environment**: Local Development
 
----
-
-title: "vhost configuration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "vhost configuration"
-issues: []
-discussions: []
 ## 📋 Overview
-
-This guide covers the Apache VirtualHost configuration for FixCity local development environments.
-
 ### Primary Domain
-
-- **Domain**: `fixcity.local`
-- **Alias**: `www.fixcity.local`
-- **Domain**: `ptv.local`
-- **Alias**: `www.ptv.local`
-- **Document Root**: `public_html/`
-- **Port**: 80 (HTTP)
-
----
 
 ## 📁 Configuration Files
 

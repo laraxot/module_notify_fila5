@@ -3,7 +3,7 @@ title: "installazione strumenti"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "installazione strumenti"
 issues: []
 discussions: []
@@ -70,39 +70,9 @@ Aggiungi a `~/.cursor/mcp.json`:
 }
 ```
 
----
-
-title: "installazione strumenti"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "installazione strumenti"
-issues: []
-discussions: []
 ## Documentazione Progetto
-
 ### Struttura
-
-```
-docs/
-├── INSTALLAZIONE_STRUMENTI.md  ← Questo file
-├── SUPERPOWERS_GUIDE.md
-├── BMAD_WORKFLOW.md
-├── GSD_PHASES.md
-├── RALPH_LOOP_USAGE.md
-└── OPENVIKING_CONTEXT.md
-```
-
 ### Skill Installate
-
-- ✅ BMAD: `bmad-*` (15 skills)
-- ✅ GSD: `gsd-*` (50+ skills)
-- ✅ Ralph Loop: `ralph-loop`
-- ✅ UI/UX: `ui-ux-pro-max`, `frontend-design`
-- ✅ Laravel: `laravel-best-practices`, `laravel-folio`
-
----
 
 ## Prossimi Passi
 

@@ -3,7 +3,7 @@ title: "🌐 VHost Configuration Summary"
 type: concept
 tags: [vhost, configuration, summary]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "vhost-configuration-summary 🌐 vhost configuration summary"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -293,7 +293,6 @@ curl -I http://laraxot.local
 
 ### For DevOps
 
-- [Governance Rules](../rules/vhost-governance.md)
 - [Governance Rules](../rules/vhost-governance.md)
 - [Management Skill](.github/skills/vhost-management/SKILL.md)
 - [Configuration File](laravel/config/vhost/laraxot.local.conf)

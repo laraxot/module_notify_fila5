@@ -39,48 +39,11 @@ $gsd-quick "task"
 - [GSD GitHub](https://github.com/gsd-build/get-shit-done)
 - [GSD Docs](https://gsd-build-get-shit-done.mintlify.app/)
 
----
-
-title: "agents gsd bmad"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agents gsd bmad"
-issues: []
-discussions: []
 ## BMAD (Breakthrough Method for Agile AI-Driven Development)
-
-**Path**: `_bmad/` (installato localmente)
-
 ### Moduli BMAD
-
-| Modulo | Descrizione |
-|--------|-------------|
-| **BMM** (Core) | 34+ workflow per AI development |
-| **BMB** | Creazione agenti custom |
-| **CIS** | Innovation/brainstorming |
-| **GDS** | Integrazione GSD |
-| **TEA** | Test architecture |
-| **WDS** | Web design |
-
 ### Comandi
-
-```bash
 # Con bmad-help skill in agente AI
-bmad-help                    # Mostra aiuto contestuale
-bmad-new-project             # Inizializza progetto
-bmad-discuss-phase [N]        # Discussione fase
-bmad-plan-phase [N]          # Pianificazione
-bmad-execute-phase [N]       # Esecuzione
-bmad-verify-work [N]         # Verifica
-```
-
 ### Documentazione
-- [BMAD GitHub](https://github.com/bmad-code-org/BMAD-METHOD)
-- [BMAD Docs](https://docs.bmad-method.org/)
-
----
 
 ## Quando Usare GSD vs BMAD
 

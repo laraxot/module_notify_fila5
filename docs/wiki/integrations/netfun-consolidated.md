@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 status: draft
 ---
 
@@ -62,8 +62,6 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -268,7 +266,6 @@ Queste correzioni garantiscono che l'azione funzioni correttamente con la config
 
 *Consolidated from: `netfun-action-errors.md`*
 
-
 ## Errori Identificati
 
 Nella classe `SendNetfunSMSAction` sono stati identificati diversi errori che non rispettano le best practice e la configurazione standardizzata SMS. Questo documento elenca gli errori e le correzioni apportate.
@@ -467,7 +464,6 @@ Queste correzioni garantiscono che l'azione funzioni correttamente con la config
 ## netfun-action-updates-1
 
 *Consolidated from: `netfun-action-updates.md`*
-
 
 ## Panoramica delle Modifiche
 
@@ -813,8 +809,6 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -1144,7 +1138,6 @@ Questi miglioramenti garantiscono:
 
 *Consolidated from: `netfun-action-updates.md`*
 
-
 ## Panoramica delle Modifiche
 
 La classe `SendNetfunSMSAction` è stata completamente rivista per allinearla con le best practice del progetto  e con il pattern di configurazione standardizzato per i servizi SMS. Inoltre, è stato creato un nuovo DTO `SmsMessageData` per standardizzare la gestione dei dati SMS.
@@ -1472,7 +1465,6 @@ Questi miglioramenti garantiscono:
 
 *Consolidated from: `netfun-actions.md`*
 
-
 ## Errori Identificati
 
 Nella classe `SendNetfunSMSAction` sono stati identificati diversi errori che non rispettano le best practice e la configurazione standardizzata SMS. Questo documento elenca gli errori e le correzioni apportate.
@@ -1667,7 +1659,6 @@ Queste correzioni garantiscono che l'azione funzioni correttamente con la config
 ## netfun-channel-1
 
 *Consolidated from: `netfun-channel.md`*
-
 
 ## 1. Struttura Base
 
@@ -2378,8 +2369,6 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -3074,7 +3063,6 @@ Log::info('SMS inviato', [
 ## netfun-channel
 
 *Consolidated from: `netfun-channel.md`*
-
 
 ## 1. Struttura Base
 
@@ -3786,8 +3774,6 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -3876,8 +3862,6 @@ NETFUN_API_URL=https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
 
 - [Struttura Standardizzata della Configurazione SMS](./standardized-sms-config-structure.md)
 - [Canale SMS Netfun](./sms-netfun-channel.md)
-- [Struttura Standardizzata della Configurazione SMS](./standardized-sms-config-structure.md)
-- [Canale SMS Netfun](./sms-netfun-channel.md)
 
 ## Supporto
 
@@ -3934,8 +3918,6 @@ NETFUN_ENDPOINT=https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
 
 - [Documentazione Completa Netfun Channel](./sms-netfun-channel.md)
 - [Esempi di Utilizzo Netfun](./netfun-examples.md)
-- [Documentazione Completa Netfun Channel](./sms-netfun-channel.md)
-- [Esempi di Utilizzo Netfun](./netfun-examples.md)
 - [Risoluzione Conflitti Netfun](../../netfunchannel-conflict-resolution.md)
 
 ---
@@ -3946,7 +3928,6 @@ NETFUN_ENDPOINT=https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
 ## netfun-config-requirements
 
 *Consolidated from: `netfun-config-requirements.md`*
-
 
 Questa guida descrive la configurazione necessaria per utilizzare il provider Netfun come driver SMS nel modulo Notify.
 
@@ -4103,7 +4084,6 @@ NETFUN_ENDPOINT=https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
 ## netfun-examples-1
 
 *Consolidated from: `netfun-examples.md`*
-
 
 ## 1. Invio SMS OTP
 
@@ -5055,8 +5035,6 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -5753,7 +5731,6 @@ This document provides examples for Netfun integration.
 ## netfun-examples
 
 *Consolidated from: `netfun-examples.md`*
-
 
 ## 1. Invio SMS OTP
 
@@ -6686,7 +6663,6 @@ class NetfunNotificationIntegrationTest extends TestCase
 
 *Consolidated from: `netfun_action_errors.md`*
 
-
 ## Errori Identificati
 
 Nella classe `SendNetfunSMSAction` sono stati identificati diversi errori che non rispettano le best practice e la configurazione standardizzata SMS. Questo documento elenca gli errori e le correzioni apportate.
@@ -6885,7 +6861,6 @@ Queste correzioni garantiscono che l'azione funzioni correttamente con la config
 ## netfun_action_updates
 
 *Consolidated from: `netfun_action_updates.md`*
-
 
 ## Panoramica delle Modifiche
 
@@ -7200,7 +7175,6 @@ Questi miglioramenti garantiscono:
 ## netfun_channel
 
 *Consolidated from: `netfun_channel.md`*
-
 
 ## 1. Struttura Base
 
@@ -7887,7 +7861,6 @@ Log::info('SMS inviato', [
 
 *Consolidated from: `netfun_config_requirements.md`*
 
-
 Questa guida descrive la configurazione necessaria per utilizzare il provider Netfun come driver SMS nel modulo Notify.
 
 ## 1. Parametri Obbligatori
@@ -8043,7 +8016,6 @@ NETFUN_ENDPOINT=https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
 ## netfun_examples
 
 *Consolidated from: `netfun_examples.md`*
-
 
 ## 1. Invio SMS OTP
 
@@ -9003,7 +8975,6 @@ class NetfunNotificationIntegrationTest extends TestCase
 ## netfunchannel-conflict-resolution
 
 *Consolidated from: `netfunchannel-conflict-resolution.md`*
-
 
 ## Motivazione
 Il conflitto era dovuto a merge multipli che hanno duplicato blocchi identici nel metodo send().

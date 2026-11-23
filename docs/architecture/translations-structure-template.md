@@ -4,7 +4,7 @@ type: concept
 tags: [notify, docs, architecture, translations, structure, template]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione architecture translations structure template template di struttura per le traduzioni frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"

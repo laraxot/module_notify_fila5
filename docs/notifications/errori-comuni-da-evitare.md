@@ -3,7 +3,7 @@ title: "errori comuni da evitare"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "errori comuni da evitare"
 issues: []
 discussions: []
@@ -15,10 +15,6 @@ discussions: []
 ## Errori di Struttura Directory e Namespace
 
 1. **Errore di Case nelle Directory**
-   - ❌ ERRATO: `Modules/Notify/App/Actions/`
-   - ✅ CORRETTO: `Modules/Notify/app/Actions/`
-   - ❌ ERRATO: `Modules/Notify/App/Actions/`
-   - ✅ CORRETTO: `Modules/Notify/app/Actions/`
    - ❌ ERRATO: `Modules/Notify/App/Actions/`
    - ✅ CORRETTO: `Modules/Notify/app/Actions/`
 

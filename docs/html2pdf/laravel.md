@@ -6,7 +6,7 @@ issues: []
 discussions: []
 title: "html2pdf laravel: puntatore"
 type: reference
-updated: 2026-05-21
+updated: 2026-11-23
 related:
   - "../../../Media/docs/html2pdf/laravel.md"
 status: draft
