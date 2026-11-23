@@ -1,13 +1,20 @@
-# Notify behavioral contract index
+---
+title: "INDEX — Notify"
+type: index
+status: active
+created: 2026-11-23
+updated: 2026-11-23
+decision-makers: []
+---
 
-This is the machine-readable inventory of behavioral contracts owned by the **Notify** module.
+<!-- File: docs/contracts/INDEX.md · formato MADR breve. -->
 
-A contract describes an existing public operation or boundary. It names the owner, input, output, stable invariants, side effects and their order, errors, and non-goals. Every invariant gets a stable ID and a Pest group when a test exists; missing coverage is recorded as debt instead of being implied away.
+# <!-- Titolo: indice operativo Notify -->
 
-## Contracts
+Elenco operativo dei contract comportamentali del modulo Notify.
 
-- [modelwithstatuscontract](modelwithstatuscontract.md)
+| Operazione | Contract | Classe | Invarianti |
+|---|---|---|---|
+| Gestione stati modello | [modelwithstatuscontract](modelwithstatuscontract.md) | `Modules\Xot\Contracts\ModelWithStatusContract` | NOTIFY-INV-1 |
 
-## Authoring
-
-Use [Xot contract authoring standard](../../Xot/docs/contracts/contract-authoring-standard.md) and the shared template. Legacy behavior is documented as-is and is not a model for new code.
+(End of file - total 16 lines)
