@@ -12,6 +12,7 @@ use Illuminate\Support\Str;
 use Modules\Notify\Models\InboundEmail;
 use Modules\Xot\Actions\Cast\SafeStringCastAction;
 use Symfony\Component\Mime\Address;
+use ZBateson\MailMimeParser\Header\IHeader;
 use ZBateson\MailMimeParser\IMessage;
 use ZBateson\MailMimeParser\MailMimeParser;
 
