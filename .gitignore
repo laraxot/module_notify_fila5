@@ -76,6 +76,9 @@ phpmd*
 phpmd.ruleset.xml
 phpmd.ruleset.xml.bak
 phpstan*
+# BMAD stories/docs named phpstan-* must remain trackable
+!docs/**/phpstan*.md
+!docs/**/phpstan*.story.md
 .phpstorm.meta.php
 .phpunit.result.cache
 phpunit.xml
