@@ -3,7 +3,7 @@ title: "sms provider configuration best practices"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "sms provider configuration best practices"
 issues: []
 discussions: []
@@ -122,22 +122,11 @@ $token = config('services.netfun.token');
 
 ## Documentazione Correlata
 
-<<<<<<< .merge_file_37cl0B
-<<<<<<< .merge_file_70cly0
-=======
-<<<<<<< .merge_file_Y02JgE
->>>>>>> .merge_file_p73Njs
-- [SMS Provider Architecture](./SMS_PROVIDER_ARCHITECTURE.md)
-- [SMS Implementation](./SMS_IMPLEMENTATION.md)
-- [SMS Best Practices](./SMS_BEST_PRACTICES.md)
-- [Netfun Authentication Methods](./NETFUN_AUTHENTICATION_METHODS.md)
-=======
 - [SMS Provider Architecture](./sms_provider_architecture.md)
 - [SMS Implementation](./sms_implementation.md)
 - [SMS Best Practices](./sms_best_practices.md)
 - [Netfun Authentication Methods](./netfun_authentication_methods.md)
-<<<<<<< .merge_file_37cl0B
->>>>>>> .merge_file_w9dY7I
-=======
->>>>>>> .merge_file_SiGIyO
->>>>>>> .merge_file_p73Njs
+- [SMS Provider Architecture](./sms_provider_architecture.md)
+- [SMS Implementation](./sms_implementation.md)
+- [SMS Best Practices](./sms_best_practices.md)
+- [Netfun Authentication Methods](./netfun_authentication_methods.md)

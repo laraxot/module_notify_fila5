@@ -3,7 +3,7 @@ title: "DESIGN COMUNI BMAD MASTER PLAN"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "DESIGN COMUNI BMAD MASTER PLAN"
 issues: []
 discussions: []
@@ -296,23 +296,7 @@ Notify:       http://laraxot.local/it/tests/homepage
 ```
 laravel/Modules/Cms/docs/
 ├── README.md
-<<<<<<< .merge_file_sAcziw
-<<<<<<< .merge_file_BwqDet
 ├── PAGE_COMPONENT_ARCHITECTURE.md    ← Page component logic
-=======
-├── page_component_architecture.md    ← Page component logic
->>>>>>> .merge_file_gUTMk3
-=======
-<<<<<<< .merge_file_TFiFGT
-├── PAGE_COMPONENT_ARCHITECTURE.md    ← Page component logic
-=======
-<<<<<<< .merge_file_WLh0Op
-├── PAGE_COMPONENT_ARCHITECTURE.md    ← Page component logic
-=======
-├── page_component_architecture.md    ← Page component logic
->>>>>>> .merge_file_p6mKBk
->>>>>>> .merge_file_64UX2G
->>>>>>> .merge_file_qJUfI1
 ├── BLOCK_DATA_STRUCTURE.md           ← BlockData structure
 └── JSON_CONTENT_GUIDE.md             ← JSON content guide
 ```
@@ -344,23 +328,7 @@ docs/project/
 
 ```
 _bmad-output/
-<<<<<<< .merge_file_sAcziw
-<<<<<<< .merge_file_BwqDet
 ├── DESIGN_COMUNI_INDEX.md            ← BMad index
-=======
-├── design_comuni_index.md            ← BMad index
->>>>>>> .merge_file_gUTMk3
-=======
-<<<<<<< .merge_file_TFiFGT
-├── DESIGN_COMUNI_INDEX.md            ← BMad index
-=======
-<<<<<<< .merge_file_WLh0Op
-├── DESIGN_COMUNI_INDEX.md            ← BMad index
-=======
-├── design_comuni_index.md            ← BMad index
->>>>>>> .merge_file_p6mKBk
->>>>>>> .merge_file_64UX2G
->>>>>>> .merge_file_qJUfI1
 ├── design-comuni-prd.md              ← PRD
 ├── design-comuni-architecture.md     ← Architecture
 ├── design-comuni-ui-spec.md          ← UI Spec
@@ -379,25 +347,9 @@ _bmad-output/
 ```markdown
 ## Cross-References
 
-- → [Master Index](../../../docs/project/MODULE_DOCS_INDEX.md)
-- → [Theme Detection](../../../docs/project/THEME_DETECTION_SYSTEM.md)
-<<<<<<< .merge_file_sAcziw
-<<<<<<< .merge_file_BwqDet
-- → [Page Component Architecture](PAGE_COMPONENT_ARCHITECTURE.md)
-=======
+- → [Master Index](../../../docs/project/module_docs_index.md)
+- → [Theme Detection](../../../docs/project/theme_detection_system.md)
 - → [Page Component Architecture](page_component_architecture.md)
->>>>>>> .merge_file_gUTMk3
-=======
-<<<<<<< .merge_file_TFiFGT
-- → [Page Component Architecture](PAGE_COMPONENT_ARCHITECTURE.md)
-=======
-<<<<<<< .merge_file_WLh0Op
-- → [Page Component Architecture](PAGE_COMPONENT_ARCHITECTURE.md)
-=======
-- → [Page Component Architecture](page_component_architecture.md)
->>>>>>> .merge_file_p6mKBk
->>>>>>> .merge_file_64UX2G
->>>>>>> .merge_file_qJUfI1
 ```
 
 ### Link Pattern 2: Theme → Master Index
@@ -406,9 +358,9 @@ _bmad-output/
 ```markdown
 ## Cross-References
 
-- → [Master Index](../../../docs/project/MODULE_DOCS_INDEX.md)
-- → [Theme Detection](../../../docs/project/THEME_DETECTION_SYSTEM.md)
-- → [Layout Architecture](LAYOUT_ARCHITECTURE_AND_NAMESPACE.md)
+- → [Master Index](../../../docs/project/module_docs_index.md)
+- → [Theme Detection](../../../docs/project/theme_detection_system.md)
+- → [Layout Architecture](layout_architecture_and_namespace.md)
 ```
 
 ### Link Pattern 3: Master Index → Module/Theme
@@ -422,9 +374,9 @@ _bmad-output/
 - **Files:** 221
 - **Index:** [Sixteen Docs Index](Themes/Sixteen/docs/00-index.md)
 - **Key Topics:**
-  - [Layout Architecture](Themes/Sixteen/docs/LAYOUT_ARCHITECTURE_AND_NAMESPACE.md)
-  - [Theme Detection](docs/project/THEME_DETECTION_SYSTEM.md)
-  - [Design Comuni Replication](Themes/Sixteen/docs/DESIGN_COMUNI_HTML_REPLICATION.md)
+  - [Layout Architecture](Themes/Sixteen/docs/layout_architecture_and_namespace.md)
+  - [Theme Detection](docs/project/theme_detection_system.md)
+  - [Design Comuni Replication](Themes/Sixteen/docs/design_comuni_html_replication.md)
 ```
 
 ---
@@ -641,26 +593,10 @@ pages/tests/argomenti.blade.php     # NO
 
 ### Key Documents
 
-- [Master Index](docs/project/MODULE_DOCS_INDEX.md)
-- [Theme Detection](docs/project/THEME_DETECTION_SYSTEM.md)
-- [Layout Architecture](Themes/Sixteen/docs/LAYOUT_ARCHITECTURE_AND_NAMESPACE.md)
-<<<<<<< .merge_file_sAcziw
-<<<<<<< .merge_file_BwqDet
-- [Page Component](Modules/Cms/docs/PAGE_COMPONENT_ARCHITECTURE.md)
-=======
+- [Master Index](docs/project/module_docs_index.md)
+- [Theme Detection](docs/project/theme_detection_system.md)
+- [Layout Architecture](Themes/Sixteen/docs/layout_architecture_and_namespace.md)
 - [Page Component](Modules/Cms/docs/page_component_architecture.md)
->>>>>>> .merge_file_gUTMk3
-=======
-<<<<<<< .merge_file_TFiFGT
-- [Page Component](Modules/Cms/docs/PAGE_COMPONENT_ARCHITECTURE.md)
-=======
-<<<<<<< .merge_file_WLh0Op
-- [Page Component](Modules/Cms/docs/PAGE_COMPONENT_ARCHITECTURE.md)
-=======
-- [Page Component](Modules/Cms/docs/page_component_architecture.md)
->>>>>>> .merge_file_p6mKBk
->>>>>>> .merge_file_64UX2G
->>>>>>> .merge_file_qJUfI1
 
 ### External Resources
 

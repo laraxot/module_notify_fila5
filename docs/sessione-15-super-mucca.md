@@ -3,7 +3,7 @@ title: "sessione 2025 10 15 super mucca"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "sessione 2025 10 15 super mucca"
 issues: []
 discussions: []
@@ -68,23 +68,7 @@ discussions: []
    - ✅ Next steps e pattern correlati
    - ✅ FAQ per nuovi developer
 
-<<<<<<< .merge_file_AkPZfW
-<<<<<<< .merge_file_25qIJc
-6. **[Executive Summary](./XotBasePivot-Executive-Summary.md)** (2.000+ parole)
-=======
 6. **[Executive Summary](./xotbasepivot-executive-summary.md)** (2.000+ parole)
->>>>>>> .merge_file_l7pvSF
-=======
-<<<<<<< .merge_file_qpQZC6
-6. **[Executive Summary](./XotBasePivot-Executive-Summary.md)** (2.000+ parole)
-=======
-<<<<<<< .merge_file_5FtzfZ
-6. **[Executive Summary](./XotBasePivot-Executive-Summary.md)** (2.000+ parole)
-=======
-6. **[Executive Summary](./xotbasepivot-executive-summary.md)** (2.000+ parole)
->>>>>>> .merge_file_47PH6V
->>>>>>> .merge_file_zTs7xn
->>>>>>> .merge_file_65DaYd
    - ✅ TL;DR per management
    - ✅ Business case con ROI 58.500%
    - ✅ Risk assessment (basso)

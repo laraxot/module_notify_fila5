@@ -4,7 +4,7 @@ type: concept
 tags: [notify, docs, architecture, structure]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione architecture structure modulo notify frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -456,11 +456,6 @@ tests/Unit
 
 ## Collegamenti tra versioni di structure.md
 * [structure.md](bashscripts/docs/structure.md)
-<<<<<<< .merge_file_gat8RC
-<<<<<<< .merge_file_sgATEC
-=======
-<<<<<<< .merge_file_2G5EzQ
->>>>>>> .merge_file_btYkjG
 * [structure.md](../../../gdpr/docs/structure.md)
 * [structure.md](../../../notify/docs/structure.md)
 * [structure.md](../../../xot/docs/structure.md)
@@ -476,7 +471,6 @@ tests/Unit
 * [structure.md](../../../cms/docs/structure.md)
 * [structure.md](../../../cms/docs/themes/structure.md)
 * [structure.md](../../../cms/docs/components/structure.md)
-=======
 * [structure.md](../../../Gdpr/docs/structure.md)
 * [structure.md](../structure.md)
 * [structure.md](../../../xot/docs/structure.md)
@@ -492,11 +486,6 @@ tests/Unit
 * [structure.md](../../../cms/docs/structure.md)
 * [structure.md](../../../Cms/docs/themes/structure.md)
 * [structure.md](../../../Cms/docs/components/structure.md)
-<<<<<<< .merge_file_gat8RC
->>>>>>> .merge_file_eEVoOM
-=======
->>>>>>> .merge_file_zEXMvH
->>>>>>> .merge_file_btYkjG
 
 
 ---

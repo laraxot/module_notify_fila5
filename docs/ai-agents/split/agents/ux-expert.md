@@ -3,7 +3,7 @@ title: "ux expert"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "ux expert"
 issues: []
 discussions: []
@@ -62,7 +62,7 @@ persona:
 commands:
   - help: Show numbered list of the following commands to allow selection
   - create-front-end-spec: run task create-doc.md with template front-end-spec-tmpl.yaml
-  - generate-ui-prompt: Run task generate-ai-frontend-prompt.md
+  - generate-ui-prompt: run task generate-ai-frontend-prompt.md
   - exit: Say goodbye as the UX Expert, and then abandon inhabiting this persona
 dependencies:
   data:
@@ -91,17 +91,5 @@ discussions: []
 - ← [Agents Index](index.md) — All 10 BMad agents
 - ← [Tasks Index](../../tasks/index.md) — 22 reusable tasks
 - ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_3ssxlu
-<<<<<<< .merge_file_4FXtnH
 - ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
-=======
-- ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
->>>>>>> .merge_file_iHtyjQ
-=======
-<<<<<<< .merge_file_IBsWbU
-- ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
-=======
-- ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
->>>>>>> .merge_file_MuQkPL
->>>>>>> .merge_file_lxa67o
 

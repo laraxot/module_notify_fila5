@@ -3,7 +3,7 @@ title: "SQLITE PERMISSION FIX"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "SQLITE PERMISSION FIX"
 issues: []
 discussions: []
@@ -231,24 +231,7 @@ bash bashscripts/fix-permissions.sh
 - [ ] Add permission fix to deployment docs
 - [ ] Create bash script for permissions
 - [ ] Add to pre-deployment checklist
-<<<<<<< .merge_file_NJjwru
-<<<<<<< .merge_file_KXnk67
-- [ ] Document in agents.md
-=======
-- [ ] Document in AGENTS.md
->>>>>>> .merge_file_3nMwZ1
-=======
-<<<<<<< .merge_file_7iXIXu
-- [ ] Document in agents.md
-=======
-<<<<<<< .merge_file_ysIJFI
-- [ ] Document in agents.md
-=======
-- [ ] Document in AGENTS.md
->>>>>>> .merge_file_DzWx0x
->>>>>>> .merge_file_L7enzG
->>>>>>> .merge_file_qdqU2n
-
+- [ ] document in agents.md
 ---
 
 ## 🎯 Next Steps

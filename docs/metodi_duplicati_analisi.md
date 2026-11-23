@@ -2,26 +2,14 @@
 title: "metodi duplicati analisi"
 type: note
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "metodi duplicati analisi"
 issues: []
 discussions: []
 module: Notify
 topic: METODI_DUPLICATI_ANALISI
 tags: [metodi-duplicati, refactoring]
-<<<<<<< .merge_file_RDFHlo
-<<<<<<< .merge_file_PO9Wsq
 canonical: ../../../Themes/One/docs/shared-components/METODI_DUPLICATI_ANALISI.md
-=======
-canonical: ../../../Themes/One/docs/shared-components/metodi_duplicati_analisi.md
->>>>>>> .merge_file_SkX0wx
-=======
-<<<<<<< .merge_file_5UEsvm
-canonical: ../../../Themes/One/docs/shared-components/METODI_DUPLICATI_ANALISI.md
-=======
-canonical: ../../../Themes/One/docs/shared-components/metodi_duplicati_analisi.md
->>>>>>> .merge_file_oW5TMW
->>>>>>> .merge_file_Vdz2EC
 ---
 
 # Metodi Duplicati — Analisi Notify

@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 status: draft
 ---
 
@@ -498,27 +498,16 @@ Themes/Sixteen/resources/views/
 ## 📚 Risorse
 
 ### Documentazione
-<<<<<<< .merge_file_VBwGps
-<<<<<<< .merge_file_ua2bEm
-=======
-<<<<<<< .merge_file_8HdHCm
->>>>>>> .merge_file_cELDWz
 - [Analisi Visiva](../../screenshots/homepage/analisi-visiva.md)
-- [Screenshot Analysis](docs/screenshots/homepage/SCREENSHOT_analysis.md)
+- [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
 - [Fix Plan](../../screenshots/homepage/fix-plan.md)
 - [Analisi Visiva](../../screenshots/homepage/analisi-visiva.md)
-=======
-- [Analisi Visiva](../../screenshots/homepage/ANALISI-VISIVA.md)
-- [Screenshot Analysis](docs/screenshots/homepage/SCREENSHOT_analysis.md)
-- [Fix Plan](../../screenshots/homepage/FIX-PLAN.md)
-- [Analisi Visiva](../../screenshots/homepage/ANALISI-VISIVA.md)
-<<<<<<< .merge_file_VBwGps
->>>>>>> .merge_file_QnR76m
-=======
->>>>>>> .merge_file_bXvfAW
->>>>>>> .merge_file_cELDWz
-- [Screenshot Analysis](docs/screenshots/homepage/SCREENSHOT_analysis.md)
-- [Fix Plan](../../screenshots/homepage/FIX-PLAN.md)
+- [Analisi Visiva](../../screenshots/homepage/analisi-visiva.md)
+- [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
+- [Fix Plan](../../screenshots/homepage/fix-plan.md)
+- [Analisi Visiva](../../screenshots/homepage/analisi-visiva.md)
+- [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
+- [Fix Plan](../../screenshots/homepage/fix-plan.md)
 - [OpenViking Context](.openvikings/homepage_alignment_context.md)
 
 ### Link Esterni
@@ -1495,7 +1484,7 @@ Analizzare e documentare la necessità di creare `XotBasePivot` seguendo princip
    - ✅ Next steps e pattern correlati
    - ✅ FAQ per nuovi developer
 
-6. **[Executive Summary](./XotBasePivot-Executive-Summary.md)** (2.000+ parole)
+6. **[Executive Summary](./xotbasepivot-executive-summary.md)** (2.000+ parole)
    - ✅ TL;DR per management
    - ✅ Business case con ROI 58.500%
    - ✅ Risk assessment (basso)

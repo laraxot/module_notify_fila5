@@ -3,7 +3,7 @@ title: "gemini dependencies"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "gemini dependencies"
 issues: []
 discussions: []
@@ -78,17 +78,5 @@ composer run go
 
 - [Indice GEMINI](./gemini-split-index.md)
 - [packages-spatie.md](./packages-spatie.md)
-<<<<<<< .merge_file_L8Jm0R
-<<<<<<< .merge_file_7s05RU
-- [GEMINI.md originale](../../GEMINI.md)
-=======
-- [gemini.md originale](../../gemini.md)
->>>>>>> .merge_file_dHLzYS
-=======
-<<<<<<< .merge_file_tJC0Sq
-- [GEMINI.md originale](../../GEMINI.md)
-=======
-- [gemini.md originale](../../gemini.md)
->>>>>>> .merge_file_EgQVbX
->>>>>>> .merge_file_USiihz
+- [GEMINI.md originale](../../gemini.md)
 - [Index principale](./index.md)

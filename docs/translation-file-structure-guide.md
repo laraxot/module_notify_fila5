@@ -3,7 +3,7 @@ title: "translation file structure guide"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "translation file structure guide"
 issues: []
 discussions: []
@@ -159,18 +159,7 @@ return [
 ```
 
 ## Riferimenti
-<<<<<<< .merge_file_HAEZOl
-<<<<<<< .merge_file_efbHeH
-=======
-<<<<<<< .merge_file_bsthKS
->>>>>>> .merge_file_NnpPAS
-- [Regole di Naming per i File di Traduzione](./TRANSLATION_FILE_NAMING_RULES.md)
-- [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
-=======
 - [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
 - [Regole Generali per le Traduzioni](../../Lang/docs/translation_keys_rules.md)
-<<<<<<< .merge_file_HAEZOl
->>>>>>> .merge_file_Okm6hI
-=======
->>>>>>> .merge_file_PWGf3Z
->>>>>>> .merge_file_NnpPAS
+- [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
+- [Regole Generali per le Traduzioni](../../Lang/docs/translation_keys_rules.md)

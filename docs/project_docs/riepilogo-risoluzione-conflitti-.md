@@ -5,17 +5,13 @@ title: "riepilogo-risoluzione-conflitti-2025-09-30.deprecated"
 type: concept
 tags: [deprecated]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "riepilogo-risoluzione-conflitti-2025-09-30.deprecated deprecated"
 status: deprecated
 related:
   - "./excellence-achievement.md"
   - "./agid-implementation-guide.md"
-<<<<<<< .merge_file_SliXPj
   - "./ARCHITECTURE.md"
-=======
-  - "./architecture.md"
->>>>>>> .merge_file_61XDQb
   - "./complete-refactoring-analysis.md"
   - "./documentation-status.md"
   - "./final-implementation-report-.md"

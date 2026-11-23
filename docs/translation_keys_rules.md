@@ -4,7 +4,7 @@ title: "translation keys rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "translation keys rules"
 issues: []
 discussions: []
@@ -56,18 +56,7 @@ return [
 ```
 
 ### Riferimenti
-<<<<<<< .merge_file_i3sg7z
-<<<<<<< .merge_file_aaOEgf
-=======
-<<<<<<< .merge_file_MPi0Vx
->>>>>>> .merge_file_HfQA3v
-- [TRANSLATION_KEYS_RULES.md](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
-- [TRANSLATION_KEYS_BEST_PRACTICES.md](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md) 
-=======
 - [TRANSLATION_KEYS_RULES.md](../../Lang/docs/translation_keys_rules.md)
 - [TRANSLATION_KEYS_BEST_PRACTICES.md](../../Lang/docs/translation_keys_best_practices.md) 
-<<<<<<< .merge_file_i3sg7z
->>>>>>> .merge_file_Z8fl4Y
-=======
->>>>>>> .merge_file_ue8JIQ
->>>>>>> .merge_file_HfQA3v
+- [TRANSLATION_KEYS_RULES.md](../../Lang/docs/translation_keys_rules.md)
+- [TRANSLATION_KEYS_BEST_PRACTICES.md](../../Lang/docs/translation_keys_best_practices.md) 

@@ -3,7 +3,7 @@ title: "base templates"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "base templates"
 issues: []
 discussions: []
@@ -251,21 +251,10 @@ Ogni template accetta le seguenti variabili comuni:
 ## Collegamenti Correlati
 
 - [Documentazione MailPace](https://github.com/mailpace/templates)
-<<<<<<< .merge_file_eFjW1s
-<<<<<<< .merge_file_Wed2pj
-=======
-<<<<<<< .merge_file_4HTMtb
->>>>>>> .merge_file_GXgQIa
-- [Struttura Template](./MAIL_TEMPLATES_STRUCTURE.md)
-- [Best Practices](./EMAIL_HTML_BEST_PRACTICES.md)
-=======
 - [Struttura Template](./mail_templates_structure.md)
 - [Best Practices](./email_html_best_practices.md)
-<<<<<<< .merge_file_eFjW1s
->>>>>>> .merge_file_oQmBWt
-=======
->>>>>>> .merge_file_wGyvdZ
->>>>>>> .merge_file_GXgQIa
+- [Struttura Template](./mail_templates_structure.md)
+- [Best Practices](./email_html_best_practices.md)
 
 ## Supporto
 

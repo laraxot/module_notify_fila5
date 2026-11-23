@@ -3,7 +3,7 @@ title: "completamento progetto 2025 10 01"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "completamento progetto 2025 10 01"
 issues: []
 discussions: []
@@ -277,31 +277,15 @@ public function execute(string $prompt, int $cacheDurationMinutes = 60): string
 ## 📚 DOCUMENTAZIONE CREATA (20 documenti!)
 
 ### Root Docs
-<<<<<<< .merge_file_Hhm1Ob
-<<<<<<< .merge_file_EGTIMU
-1. ✅ [LEGGI-QUI-DOMANI.md](./LEGGI-QUI-DOMANI.md) - Piano giornaliero
-=======
 1. ✅ [LEGGI-QUI-DOMANI.md](./leggi-qui-domani.md) - Piano giornaliero
->>>>>>> .merge_file_IdjW2k
-=======
-<<<<<<< .merge_file_aH5JmT
-1. ✅ [LEGGI-QUI-DOMANI.md](./LEGGI-QUI-DOMANI.md) - Piano giornaliero
-=======
-<<<<<<< .merge_file_LM8ijY
-1. ✅ [LEGGI-QUI-DOMANI.md](./LEGGI-QUI-DOMANI.md) - Piano giornaliero
-=======
-1. ✅ [LEGGI-QUI-DOMANI.md](./leggi-qui-domani.md) - Piano giornaliero
->>>>>>> .merge_file_hNypcm
->>>>>>> .merge_file_BaQdkB
->>>>>>> .merge_file_aR3vKf
-2. ✅ [ANALISI-COMPLETA-2025-10-01.md](./ANALISI-COMPLETA-2025-10-01.md) - Executive summary
+2. ✅ [ANALISI-COMPLETA-2025-10-01.md](./analisi-completa-2025-10-01.md) - Executive summary
 3. ✅ [roadmap-master-index.md](./roadmap-master-index.md) - Master index
 4. ✅ [project-analysis-and-roadmap.md](./project-analysis-and-roadmap.md) - Business view
 5. ✅ [phpstan/session-summary-2025-10-01.md](./phpstan/session-summary-2025-10-01.md)
 6. ✅ [phpstan/final-report-session-2025-10-01.md](./phpstan/final-report-session-2025-10-01.md)
 7. ✅ [phpstan/filament-v4-fixes-session.md](./phpstan/filament-v4-fixes-session.md)
 8. ✅ [phpstan/phpstan.md](./phpstan/phpstan.md) - Aggiornato
-9. ✅ [QUESTO DOCUMENTO](./COMPLETAMENTO-PROGETTO-2025-10-01.md)
+9. ✅ [QUESTO DOCUMENTO](./completamento-progetto-2025-10-01.md)
 
 ### Module Roadmaps (9 dettagliate)
 10. ✅ [Xot/docs/roadmap-and-issues.md](../Modules/Xot/docs/roadmap-and-issues.md)
@@ -593,24 +577,8 @@ public function execute(string $prompt, int $cacheDurationMinutes = 60): string
 ## 🔗 LINK UTILI
 
 ### Start Here
-<<<<<<< .merge_file_Hhm1Ob
-<<<<<<< .merge_file_EGTIMU
-- [🌅 Piano Domani](./LEGGI-QUI-DOMANI.md) - Anche se già completato!
-=======
 - [🌅 Piano Domani](./leggi-qui-domani.md) - Anche se già completato!
->>>>>>> .merge_file_IdjW2k
-=======
-<<<<<<< .merge_file_aH5JmT
-- [🌅 Piano Domani](./LEGGI-QUI-DOMANI.md) - Anche se già completato!
-=======
-<<<<<<< .merge_file_LM8ijY
-- [🌅 Piano Domani](./LEGGI-QUI-DOMANI.md) - Anche se già completato!
-=======
-- [🌅 Piano Domani](./leggi-qui-domani.md) - Anche se già completato!
->>>>>>> .merge_file_hNypcm
->>>>>>> .merge_file_BaQdkB
->>>>>>> .merge_file_aR3vKf
-- [📊 Analisi Completa](./ANALISI-COMPLETA-2025-10-01.md) - Executive view
+- [📊 Analisi Completa](./analisi-completa-2025-10-01.md) - Executive view
 - [🗺️ Master Roadmap](./roadmap-master-index.md) - Future planning
 
 ### Technical Docs
@@ -630,6 +598,5 @@ public function execute(string $prompt, int $cacheDurationMinutes = 60): string
 *"Qualità del codice = Qualità del servizio ai cittadini"* 🏙️
 
 **FixCity è ora pronto per cambiare le città italiane!** 🇮🇹🚀
-
 
 

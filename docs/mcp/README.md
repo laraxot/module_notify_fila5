@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, mcp]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione mcp readme mcp (model context protocol) configuration index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,23 +13,12 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_Iq9zx7
-<<<<<<< .merge_file_mLUjYE
-=======
-<<<<<<< .merge_file_Q9dn95
->>>>>>> .merge_file_aea6py
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
-<<<<<<< .merge_file_Iq9zx7
->>>>>>> .merge_file_m8OIAq
-=======
->>>>>>> .merge_file_QtHYZh
->>>>>>> .merge_file_aea6py
+  - ../notifications/README.md
+  - ../integrations/README.md
+  - ../templates/README.md
 ---
 # MCP (Model Context Protocol) Configuration
 

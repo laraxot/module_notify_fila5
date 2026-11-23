@@ -3,7 +3,7 @@ title: "folio rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "folio rules"
 issues: []
 discussions: []
@@ -56,7 +56,6 @@ middleware(['auth', 'verified', 'can:manage-products']);
 </code-snippet>
 
 
-
 ---
 
 title: "folio rules"
@@ -69,22 +68,11 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_ELCjmu
-<<<<<<< .merge_file_CiqN4h
-=======
-<<<<<<< .merge_file_vt72Kc
->>>>>>> .merge_file_e3WK26
-- ← [CLAUDE Index](INDEX.md) — All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md) — Master index
-=======
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_ELCjmu
->>>>>>> .merge_file_0ut7SA
-=======
->>>>>>> .merge_file_v6ueD1
->>>>>>> .merge_file_e3WK26
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
-- ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source
+- ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
+- ← [Main AI Docs Index](../index.md) — Master index
+- ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/claude.md) — Original source
 

@@ -5,7 +5,7 @@ discussions: []
 title: "Project Structure — Module Notify"
 type: documentation
 created: 2026-05-11
-updated: 2026-05-11
+updated: 2026-11-23
 tags: [structure, architecture, module]
 related:
   - "./00-index-1.md"
@@ -65,7 +65,7 @@ related:
 
 ### Naming
 
-- **Filenames**: lowercase-kebab-case.md
+- **filenames**: lowercase-kebab-case.md
 - **Directories**: lowercase
 - **Titles**: Title Case
 
@@ -171,25 +171,14 @@ tags: [structure, architecture, module]
 │   │   └── *.md
 │   ├── decisions/                # Architecture decision records
 │   └── troubleshooting/          # Bug fixes, error resolutions
-<<<<<<< .merge_file_du4KkP
-<<<<<<< .merge_file_xKWvgT
-=======
-<<<<<<< .merge_file_Ljdp7H
->>>>>>> .merge_file_xz5yed
 ├── ON-DEMAND-PATTERN.md          # 🌟 QUESTO FILE — Pattern on-demand
 ├── QMD-SETUP.md                  # Configurazione QMD
 ├── PERFORMANCE-OPTIMIZATION.md    # Metriche e best practice
 ├── ARCHITECTURE.md               # (opzionale) Architettura modulo
-=======
 ├── on-demand-pattern.md          # 🌟 QUESTO FILE — Pattern on-demand
 ├── qmd-setup.md                  # Configurazione QMD
 ├── performance-optimization.md    # Metriche e best practice
 ├── architecture.md               # (opzionale) Architettura modulo
-<<<<<<< .merge_file_du4KkP
->>>>>>> .merge_file_20e7wb
-=======
->>>>>>> .merge_file_H4PK5A
->>>>>>> .merge_file_xz5yed
 └── README.md                     # (opzionale) Overview modulo
 \`\`\`
 
@@ -201,25 +190,13 @@ tags: [structure, architecture, module]
 | `wiki/log.md` | Storico attività (ingest/query/lint) |
 | `wiki/rules/` | Regole + trigger map locale |
 | `wiki/concepts/` | Concetti specifici del modulo |
-<<<<<<< .merge_file_du4KkP
-<<<<<<< .merge_file_xKWvgT
 | `ON-DEMAND-PATTERN.md` | **Leggi prima** — pattern da seguire |
-=======
-| `on-demand-pattern.md` | **Leggi prima** — pattern da seguire |
->>>>>>> .merge_file_20e7wb
-=======
-<<<<<<< .merge_file_Ljdp7H
-| `ON-DEMAND-PATTERN.md` | **Leggi prima** — pattern da seguire |
-=======
-| `on-demand-pattern.md` | **Leggi prima** — pattern da seguire |
->>>>>>> .merge_file_H4PK5A
->>>>>>> .merge_file_xz5yed
 
 ## Convenzioni
 
 ### Naming
 
-- **Filenames**: lowercase-kebab-case.md
+- **filenames**: lowercase-kebab-case.md
 - **Directories**: lowercase
 - **Titles**: Title Case
 

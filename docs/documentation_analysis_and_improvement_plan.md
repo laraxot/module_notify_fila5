@@ -3,7 +3,7 @@ title: "documentation analysis and improvement plan"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "documentation analysis and improvement plan"
 issues: []
 discussions: []
@@ -173,8 +173,8 @@ The FixCity platform has extensive documentation across modules and themes, but 
 
 3. **Update Governance**
    - Finalize documentation governance
-   - Add to AGENTS.md
-   - Add to AGENTS.md
+   - add to agents.md
+   - add to agents.md
    - Add to .windsurfrules
 
 ### Priority 3: Medium (Week 4)
@@ -413,19 +413,9 @@ echo "  snake_case: $(find laravel/Modules/*/docs/ -name '*_*.md' | wc -l)"
 ## 📚 Related Documents
 
 - [DOCUMENTATION_GOVERNANCE.md](documentation_governance.md) - Governance framework
-- [AGENTS.md](../../../AGENTS.md) - Agent guidelines
-- [AGENTS.md](../../../AGENTS.md) - Agent guidelines
-<<<<<<< .merge_file_IeXXMF
-<<<<<<< .merge_file_2akH4d
+- [AGENTS.md](../../../agents.md) - Agent guidelines
+- [AGENTS.md](../../../agents.md) - Agent guidelines
 - [agents.md](../../../agents.md) - Agent guidelines
-=======
->>>>>>> .merge_file_GHdNJ8
-=======
-<<<<<<< .merge_file_wNuKQs
-- [agents.md](../../../agents.md) - Agent guidelines
-=======
->>>>>>> .merge_file_abcIHI
->>>>>>> .merge_file_pK1IwI
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
 
 ---

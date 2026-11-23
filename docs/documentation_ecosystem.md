@@ -3,7 +3,7 @@ title: "documentation ecosystem"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "documentation ecosystem"
 issues: []
 discussions: []
@@ -267,26 +267,14 @@ Xot (Core) ◄──────────────────────
 | Quick start | [Copilot Inst.](../../.github/copilot-instructions.md) | [Architecture](architecture-diagrams.md) | Your task |
 | Module overview | [Module Index](module_docs_index.md) | `Modules/{Name}/docs/00-index.md` | Details |
 | Theme overview | [Theme Index](themes_documentation_index.md) | `Themes/{Name}/docs/00-index.md` | Details |
-| Create content | [Cms Docs](../laravel/Modules/Cms/docs/) | [Block Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md) | Examples |
+| Create content | [Cms Docs](../laravel/Modules/Cms/docs/) | [Block Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md) | Examples |
 | Add component | [Component Guide](../laravel/Themes/Sixteen/docs/guides/adding-components.md) | [Layout Hierarchy](../laravel/Themes/Sixteen/docs/layout-hierarchy.md) | Code |
 | Authentication | [User Docs](../laravel/Modules/User/docs/) | [Auth Guide](../laravel/Modules/User/docs/guides/) | Examples |
 | Handle files | [Media Docs](../laravel/Modules/Media/docs/) | [File Upload](../laravel/Modules/Media/docs/guides/) | Examples |
 | Send notifications | [Notify Docs](../laravel/Modules/Notify/docs/) | [Channels](../laravel/Modules/Notify/docs/guides/) | Examples |
 | Track changes | [Activity Docs](../laravel/Modules/Activity/docs/) | [Audit Trail](../laravel/Modules/Activity/docs/guides/) | Examples |
-| Code standards | [CLAUDE.md](../laravel/CLAUDE.md) | [Copilot Inst.](../../.github/copilot-instructions.md) | Review |
-<<<<<<< .merge_file_jD2cmd
-<<<<<<< .merge_file_AuJB5a
-| Architecture | [Architecture](ARCHITECTURE-DIAGRAMS.md) | [Design Comuni](../laravel/Themes/Sixteen/docs/design-comuni/) | Deep dive |
-=======
+| Code standards | [CLAUDE.md](../laravel/claude.md) | [Copilot Inst.](../../.github/copilot-instructions.md) | Review |
 | Architecture | [Architecture](architecture-diagrams.md) | [Design Comuni](../laravel/Themes/Sixteen/docs/design-comuni/) | Deep dive |
->>>>>>> .merge_file_VR4imC
-=======
-<<<<<<< .merge_file_KdIorY
-| Architecture | [Architecture](ARCHITECTURE-DIAGRAMS.md) | [Design Comuni](../laravel/Themes/Sixteen/docs/design-comuni/) | Deep dive |
-=======
-| Architecture | [Architecture](architecture-diagrams.md) | [Design Comuni](../laravel/Themes/Sixteen/docs/design-comuni/) | Deep dive |
->>>>>>> .merge_file_TVvF4R
->>>>>>> .merge_file_chQhte
 
 ---
 
@@ -456,8 +444,8 @@ laravel/Themes/
 - **System Architecture** → [architecture-diagrams.md](architecture-diagrams.md)
 - **Module Development** → [MODULE_DOCS_INDEX.md](module_docs_index.md)
 - **Theme Development** → [THEMES_DOCUMENTATION_INDEX.md](themes_documentation_index.md)
-- **Code Quality** → [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
-- **Framework Rules** → [laravel/CLAUDE.md](../laravel/CLAUDE.md)
+- **Code Quality** → [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
+- **Framework Rules** → [laravel/CLAUDE.md](../laravel/claude.md)
 - **Copilot Usage** → [.github/copilot-instructions.md](../../.github/copilot-instructions.md)
 - **Design Comuni** → Search for `DESIGN_COMUNI_` files
 
@@ -561,23 +549,12 @@ Connected Via:
 ### For Developers
 
 1. Start: [Copilot Instructions](../../.github/copilot-instructions.md)
-<<<<<<< .merge_file_jD2cmd
-<<<<<<< .merge_file_AuJB5a
-=======
-<<<<<<< .merge_file_KdIorY
->>>>>>> .merge_file_chQhte
-2. Understand: [Architecture Diagrams](ARCHITECTURE-DIAGRAMS.md)
-3. Explore: [Module Index](MODULE_DOCS_INDEX.md) or [Theme Index](THEMES_DOCUMENTATION_INDEX.md)
+2. Understand: [Architecture Diagrams](architecture-diagrams.md)
+3. Explore: [Module Index](module_docs_index.md) or [Theme Index](themes_documentation_index.md)
 4. Deep Dive: Relevant module/theme 00-INDEX.md
-=======
 2. Understand: [Architecture Diagrams](architecture-diagrams.md)
 3. Explore: [Module Index](module_docs_index.md) or [Theme Index](themes_documentation_index.md)
 4. Deep Dive: Relevant module/theme 00-index.md
-<<<<<<< .merge_file_jD2cmd
->>>>>>> .merge_file_VR4imC
-=======
->>>>>>> .merge_file_TVvF4R
->>>>>>> .merge_file_chQhte
 5. Implement: Using guides and examples
 6. Validate: Against CLAUDE.md standards
 
@@ -586,7 +563,7 @@ Connected Via:
 1. Start: [Architecture Diagrams](architecture-diagrams.md)
 2. Understand: [Module Relationships](module_docs_index.md#cross-module-communication)
 3. Design: Using module/theme structure
-4. Review: [Code Quality Standards](CODE_QUALITY_STANDARDS.md)
+4. Review: [Code Quality Standards](code_quality_standards.md)
 5. Validate: Against framework rules in CLAUDE.md
 
 ### For New Project Members

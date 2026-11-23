@@ -3,7 +3,7 @@ title: "mail layouts guide"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "mail layouts guide"
 issues: []
 discussions: []
@@ -148,21 +148,10 @@ I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templa
 ## Riferimenti
 
 - [Laravel Mail Documentation](https://laravel.com/docs/mail)
-<<<<<<< .merge_file_vYKQt8
-<<<<<<< .merge_file_PRidNH
-=======
-<<<<<<< .merge_file_4P22ys
->>>>>>> .merge_file_ntIR7g
-- [Spatie Email Documentation](./SPATIE_EMAIL_USAGE_GUIDE.md)
-- [Email Best Practices](./mail-templates/EMAIL_BEST_PRACTICES.md)
-=======
 - [Spatie Email Documentation](./spatie_email_usage_guide.md)
 - [Email Best Practices](./mail-templates/email_best_practices.md)
-<<<<<<< .merge_file_vYKQt8
->>>>>>> .merge_file_w5GZdH
-=======
->>>>>>> .merge_file_6PMGof
->>>>>>> .merge_file_ntIR7g
+- [Spatie Email Documentation](./spatie_email_usage_guide.md)
+- [Email Best Practices](./mail-templates/email_best_practices.md)
 - [HTML Email Compatibility Guide](mail-templates/html_email_compatibility.md)
 - [Spatie Email Documentation](./spatie_email_usage_guide.md)
 - [Email Best Practices](./mail-templates/email_best_practices.md)

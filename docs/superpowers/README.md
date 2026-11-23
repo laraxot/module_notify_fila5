@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, superpowers]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione superpowers readme 🦸 superpowers - agentic skills framework index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,23 +13,12 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_50Ox9m
-<<<<<<< .merge_file_yUWWIj
-=======
-<<<<<<< .merge_file_1nWvOT
->>>>>>> .merge_file_tHn1aR
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
-<<<<<<< .merge_file_50Ox9m
->>>>>>> .merge_file_48NgZY
-=======
->>>>>>> .merge_file_glzLj8
->>>>>>> .merge_file_tHn1aR
+  - ../notifications/README.md
+  - ../integrations/README.md
+  - ../templates/README.md
 ---
 # 🦸 Superpowers - Agentic Skills Framework
 

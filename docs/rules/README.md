@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, rules]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione rules readme 📜 project rules index index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,23 +13,12 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_UfoWOa
-<<<<<<< .merge_file_zz2wqP
-=======
-<<<<<<< .merge_file_UQtM8x
->>>>>>> .merge_file_4Y127X
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
-<<<<<<< .merge_file_UfoWOa
->>>>>>> .merge_file_KMLr0q
-=======
->>>>>>> .merge_file_C9BGrW
->>>>>>> .merge_file_4Y127X
+  - ../notifications/README.md
+  - ../integrations/README.md
+  - ../templates/README.md
 ---
 # 📜 Project Rules Index
 

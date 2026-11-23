@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, mail-templates]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione mail templates index indice documentazione template email index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,23 +13,12 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_DUbzJt
-<<<<<<< .merge_file_D7LFMu
-=======
-<<<<<<< .merge_file_VdFN9p
->>>>>>> .merge_file_AJOs4v
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
-<<<<<<< .merge_file_DUbzJt
->>>>>>> .merge_file_dCPnaQ
-=======
->>>>>>> .merge_file_tLH11q
->>>>>>> .merge_file_AJOs4v
+  - ../notifications/README.md
+  - ../integrations/README.md
+  - ../templates/README.md
 ---
 # Indice Documentazione Template Email
 
@@ -38,21 +27,10 @@ related:
 - [README Modulo Notify](../README.md)
 - [Sistema Email](../database-mail-system.md)
 - [Template Email](../email_templates.md)
-<<<<<<< .merge_file_DUbzJt
-<<<<<<< .merge_file_D7LFMu
-=======
-<<<<<<< .merge_file_VdFN9p
->>>>>>> .merge_file_AJOs4v
-- [Documentazione Generale ](../../../../../../docs/readme.md)
-- [Documentazione Generale <nome progetto>](../../../../../../docs/readme.md)
-=======
 - [Documentazione Generale ](../../../../../../docs/README.md)
 - [Documentazione Generale <nome progetto>](../../../../../../docs/README.md)
-<<<<<<< .merge_file_DUbzJt
->>>>>>> .merge_file_dCPnaQ
-=======
->>>>>>> .merge_file_tLH11q
->>>>>>> .merge_file_AJOs4v
+- [Documentazione Generale ](../../../../../../docs/README.md)
+- [Documentazione Generale <nome progetto>](../../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../../docs/collegamenti-documentazione.md)
 
 ## Struttura e Architettura

@@ -4,7 +4,7 @@ type: concept
 tags: [notify, docs, conventions, database, naming]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione conventions database naming database directory naming convention frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -305,20 +305,8 @@ find laravel/Modules -type d -name "Seeders"
 - [Laravel Migrations](https://laravel.com/docs/migrations)
 - [Laravel Seeders](https://laravel.com/docs/seeding)
 - [PSR-4 Autoloading](https://www.php-fig.org/psr/psr-4/)
-- [AGENTS.md - Database Naming](../../AGENTS.md)
-<<<<<<< .merge_file_0Pop3e
-<<<<<<< .merge_file_Qqz1Q3
+- [AGENTS.md - Database Naming](../../agents.md)
 - [agents.md - Database Naming](../../agents.md)
-=======
-- [AGENTS.md - Database Naming](../../AGENTS.md)
->>>>>>> .merge_file_esU8ap
-=======
-<<<<<<< .merge_file_rRKq5p
-- [agents.md - Database Naming](../../agents.md)
-=======
-- [AGENTS.md - Database Naming](../../AGENTS.md)
->>>>>>> .merge_file_RUqUQY
->>>>>>> .merge_file_MLfrvO
 
 ---
 

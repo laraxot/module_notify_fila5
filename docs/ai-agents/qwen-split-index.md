@@ -3,7 +3,7 @@ title: "qwen split index"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "qwen split index"
 issues: []
 discussions: []
@@ -25,19 +25,7 @@ discussions: []
 
 ## 🔗 Collegamento
 
-<<<<<<< .merge_file_hIKj9l
-<<<<<<< .merge_file_iiERtf
-- [QWEN.md originale](../../QWEN.md)
-=======
-- [qwen.md originale](../../qwen.md)
->>>>>>> .merge_file_ho8GE6
-=======
-<<<<<<< .merge_file_pxMxU5
-- [QWEN.md originale](../../QWEN.md)
-=======
-- [qwen.md originale](../../qwen.md)
->>>>>>> .merge_file_aqQHMV
->>>>>>> .merge_file_HdJt9d
+- [QWEN.md originale](../../qwen.md)
 - [Index principale](./index.md)
 
 ## Note

@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, ai-agents, split, gemini]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione ai agents split gemini index gemini ai guidelines (../../../../laravel/gemini.md) index index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,39 +13,20 @@ discussions:
 related:
   - ../../../README.md
   - ../../../wiki/index.md
-<<<<<<< .merge_file_Zu8nsY
-<<<<<<< .merge_file_NfPLwv
-=======
-<<<<<<< .merge_file_5fTwnf
->>>>>>> .merge_file_Gh5cJ1
-  - ../../../notifications/readme.md
-  - ../../../integrations/readme.md
-  - ../../../templates/readme.md
-=======
   - ../../../notifications/README.md
   - ../../../integrations/README.md
   - ../../../templates/README.md
-<<<<<<< .merge_file_Zu8nsY
->>>>>>> .merge_file_w9NGXd
+  - ../../../notifications/README.md
+  - ../../../integrations/README.md
+  - ../../../templates/README.md
 ---
 # Gemini AI Guidelines (../../../../laravel/gemini.md) Index
 
-<<<<<<< .merge_file_NfPLwv
-**Source**: [`laravel/../../../../laravel/GEMINI.md`](../../../../../../laravel/../../../../laravel/GEMINI.md) (581 lines)  
-=======
-**Source**: [`laravel/../../../../laravel/gemini.md`](../../../../../../laravel/../../../../laravel/gemini.md) (581 lines)  
->>>>>>> .merge_file_w9NGXd
-=======
->>>>>>> .merge_file_o8G7i2
+**Source**: [`laravel/../../../../laravel/GEMINI.md`](../../../../../../laravel/../../../../laravel/gemini.md) (581 lines)  
 ---
 # Gemini AI Guidelines (../../../../laravel/gemini.md) Index
 
-<<<<<<< .merge_file_5fTwnf
-**Source**: [`laravel/../../../../laravel/GEMINI.md`](../../../../../../laravel/../../../../laravel/GEMINI.md) (581 lines)  
-=======
-**Source**: [`laravel/../../../../laravel/gemini.md`](../../../../../../laravel/../../../../laravel/gemini.md) (581 lines)  
->>>>>>> .merge_file_o8G7i2
->>>>>>> .merge_file_Gh5cJ1
+**Source**: [`laravel/../../../../laravel/GEMINI.md`](../../../../../../laravel/../../../../laravel/gemini.md) (581 lines)  
 **Split Into**: 13 focused files  
 **Last Updated**: 2026-04-11  
 
@@ -113,19 +94,7 @@ related:
 
 ## Usage
 
-<<<<<<< .merge_file_Zu8nsY
-<<<<<<< .merge_file_NfPLwv
-These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/../../../../laravel/GEMINI.md`](../../../../../../laravel/../../../../laravel/GEMINI.md).
-=======
-These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/../../../../laravel/gemini.md`](../../../../../../laravel/../../../../laravel/gemini.md).
->>>>>>> .merge_file_w9NGXd
-=======
-<<<<<<< .merge_file_5fTwnf
-These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/../../../../laravel/GEMINI.md`](../../../../../../laravel/../../../../laravel/GEMINI.md).
-=======
-These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/../../../../laravel/gemini.md`](../../../../../../laravel/../../../../laravel/gemini.md).
->>>>>>> .merge_file_o8G7i2
->>>>>>> .merge_file_Gh5cJ1
+These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/../../../../laravel/GEMINI.md`](../../../../../../laravel/../../../../laravel/gemini.md).
 
 ---
 

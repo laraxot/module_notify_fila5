@@ -3,7 +3,7 @@ title: "laravel v11 rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "laravel v11 rules"
 issues: []
 discussions: []
@@ -37,7 +37,6 @@ discussions: []
     - `php artisan make:interface`
 
 
-
 ---
 
 title: "laravel v11 rules"
@@ -50,22 +49,11 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_E565Rh
-<<<<<<< .merge_file_2Xzm21
-=======
-<<<<<<< .merge_file_TcBPVi
->>>>>>> .merge_file_NzbLiy
-- ← [CLAUDE Index](INDEX.md) — All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md) — Master index
-=======
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_E565Rh
->>>>>>> .merge_file_vKHTCB
-=======
->>>>>>> .merge_file_NK6ZNr
->>>>>>> .merge_file_NzbLiy
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
-- ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source
+- ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
+- ← [Main AI Docs Index](../index.md) — Master index
+- ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/claude.md) — Original source
 

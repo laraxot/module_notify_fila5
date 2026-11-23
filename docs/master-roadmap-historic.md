@@ -1,3 +1,9 @@
+---
+title: "master roadmap historic"
+created: 2026-11-23
+updated: 2026-11-23
+---
+
 ---title: "🗺️ FIXCITY PLATFORM - MASTER ROADMAP 2025"
 type: concept
 tags: [master, roadmap, 2025]
@@ -12,15 +18,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-<<<<<<< .merge_file_QacBRE
-  - "./acronym-naming-conventions.md"
-=======
-<<<<<<< .merge_file_rA1T9Z
   - "./acronym-naming-conventions-1.md"
-=======
-  - "./acronym-naming-conventions.md"
->>>>>>> .merge_file_tBXrOX
->>>>>>> .merge_file_8j0u4k
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"

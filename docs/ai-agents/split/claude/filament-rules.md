@@ -3,7 +3,7 @@ title: "filament rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "filament rules"
 issues: []
 discussions: []
@@ -92,7 +92,6 @@ Forms\Components\Select::make('user_id')
 </code-snippet>
 
 
-
 ---
 
 title: "filament rules"
@@ -105,22 +104,11 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_g7TEdH
-<<<<<<< .merge_file_ZGed8E
-=======
-<<<<<<< .merge_file_jmlRIJ
->>>>>>> .merge_file_IKm8Gn
-- ← [CLAUDE Index](INDEX.md) — All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md) — Master index
-=======
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_g7TEdH
->>>>>>> .merge_file_afya24
-=======
->>>>>>> .merge_file_iivJTV
->>>>>>> .merge_file_IKm8Gn
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
-- ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source
+- ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
+- ← [Main AI Docs Index](../index.md) — Master index
+- ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/claude.md) — Original source
 

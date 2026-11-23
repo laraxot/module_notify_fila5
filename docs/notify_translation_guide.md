@@ -3,7 +3,7 @@ title: "notify translation guide"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "notify translation guide"
 issues: []
 discussions: []
@@ -180,24 +180,13 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 
 ## Collegamenti Correlati
 
-<<<<<<< .merge_file_7RbLra
-<<<<<<< .merge_file_h4u3ts
-=======
-<<<<<<< .merge_file_drMpvl
->>>>>>> .merge_file_tu6KNx
-- [Convenzioni di Traduzione nel Modulo Notify](./TRANSLATION_CONVENTIONS.md)
-- [Chiarimento sulle Convenzioni di Traduzione](./TRANSLATION_CONVENTIONS_CLARIFICATION.md)
-- [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
-- [Best Practices per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
-- [Standard per le Traduzioni ](./TRANSLATION_STANDARDS.md)
-=======
 - [Convenzioni di Traduzione nel Modulo Notify](./translation_conventions.md)
 - [Chiarimento sulle Convenzioni di Traduzione](./translation_conventions_clarification.md)
 - [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/translation_keys_rules.md)
 - [Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation_keys_best_practices.md)
 - [Standard per le Traduzioni ](./translation_standards.md)
-<<<<<<< .merge_file_7RbLra
->>>>>>> .merge_file_AAewQZ
-=======
->>>>>>> .merge_file_oPfm1q
->>>>>>> .merge_file_tu6KNx
+- [Convenzioni di Traduzione nel Modulo Notify](./translation_conventions.md)
+- [Chiarimento sulle Convenzioni di Traduzione](./translation_conventions_clarification.md)
+- [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/translation_keys_rules.md)
+- [Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation_keys_best_practices.md)
+- [Standard per le Traduzioni ](./translation_standards.md)

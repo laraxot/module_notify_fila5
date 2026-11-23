@@ -3,7 +3,7 @@ title: "THEME DETECTION SYSTEM"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "THEME DETECTION SYSTEM"
 issues: []
 discussions: []
@@ -408,26 +408,10 @@ new class extends Component {
 
 ### Internal Documents
 
-- → [Layout Architecture](Themes/Sixteen/docs/LAYOUT_ARCHITECTURE_AND_NAMESPACE.md) - Layout hierarchy
-<<<<<<< .merge_file_kiBdBh
-<<<<<<< .merge_file_Tr2ZJM
-- → [Page Component Architecture](Modules/Cms/docs/PAGE_COMPONENT_ARCHITECTURE.md) - Page component
-=======
+- → [Layout Architecture](Themes/Sixteen/docs/layout_architecture_and_namespace.md) - Layout hierarchy
 - → [Page Component Architecture](Modules/Cms/docs/page_component_architecture.md) - Page component
->>>>>>> .merge_file_DbchIH
-=======
-<<<<<<< .merge_file_kf9Igv
-- → [Page Component Architecture](Modules/Cms/docs/PAGE_COMPONENT_ARCHITECTURE.md) - Page component
-=======
-<<<<<<< .merge_file_MOCFdZ
-- → [Page Component Architecture](Modules/Cms/docs/PAGE_COMPONENT_ARCHITECTURE.md) - Page component
-=======
-- → [Page Component Architecture](Modules/Cms/docs/page_component_architecture.md) - Page component
->>>>>>> .merge_file_P4AnBi
->>>>>>> .merge_file_DH7ogJ
->>>>>>> .merge_file_L4XCq1
-- → [Vite Build System](Themes/Sixteen/docs/VITE_MANIFEST_FIX_COMPLETE.md) - Build process
-- → [Master Index](docs/MODULE_DOCS_INDEX.md) - Central navigation
+- → [Vite Build System](Themes/Sixteen/docs/vite_manifest_fix_complete.md) - Build process
+- → [Master Index](docs/module_docs_index.md) - Central navigation
 
 ### External Resources
 

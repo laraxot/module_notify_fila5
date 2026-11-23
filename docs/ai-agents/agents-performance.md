@@ -3,7 +3,7 @@ title: "agents performance"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "agents performance"
 issues: []
 discussions: []
@@ -62,18 +62,6 @@ discussions: []
 
 - [Indice AGENTS](./agents-split-index.md)
 - [website-checklist.md](./website-checklist.md) - Checklist completa
-- [AGENTS.md originale](../../AGENTS.md)
-<<<<<<< .merge_file_Ls5tiI
-<<<<<<< .merge_file_uH0d0e
+- [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
->>>>>>> .merge_file_idm0ht
-=======
-<<<<<<< .merge_file_DKToNj
-- [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
->>>>>>> .merge_file_NexmAR
->>>>>>> .merge_file_Y7hwWN
 - [Index principale](./index.md)

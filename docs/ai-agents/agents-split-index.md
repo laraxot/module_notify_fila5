@@ -3,7 +3,7 @@ title: "agents split index"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "agents split index"
 issues: []
 discussions: []
@@ -30,20 +30,8 @@ discussions: []
 
 ## 🔗 Collegamento all'Originale
 
-- [AGENTS.md originale](../../AGENTS.md) - File completo (deprecato)
-<<<<<<< .merge_file_JJm3hq
-<<<<<<< .merge_file_me8UEh
+- [AGENTS.md originale](../../agents.md) - File completo (deprecato)
 - [agents.md originale](../../agents.md) - File completo (deprecato)
-=======
-- [AGENTS.md originale](../../AGENTS.md) - File completo (deprecato)
->>>>>>> .merge_file_IjB4XC
-=======
-<<<<<<< .merge_file_sUdfK8
-- [agents.md originale](../../agents.md) - File completo (deprecato)
-=======
-- [AGENTS.md originale](../../AGENTS.md) - File completo (deprecato)
->>>>>>> .merge_file_d33kN2
->>>>>>> .merge_file_nqVABh
 - [Index principale](./index.md) - Torna all'indice
 
 ## 📝 Note

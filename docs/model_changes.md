@@ -3,7 +3,7 @@ title: "model changes"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "model changes"
 issues: []
 discussions: []
@@ -128,23 +128,12 @@ public static function generateUniqueSlug(string $subject): string
 - Facile utilizzo
 
 ## Collegamenti Correlati
-<<<<<<< .merge_file_z7D5Up
-<<<<<<< .merge_file_Ntawdy
-=======
-<<<<<<< .merge_file_wVfEn9
->>>>>>> .merge_file_nPinX4
-- [Proposta Slug](./SPATIE_EMAIL_SLUG_PROPOSAL.md)
-- [Changelog Migrazioni](./MIGRATIONS_CHANGELOG.md)
-- [Best Practices Email](./EMAIL_BEST_PRACTICES.md)
-=======
 - [Proposta Slug](./spatie_email_slug_proposal.md)
 - [Changelog Migrazioni](./migrations_changelog.md)
 - [Best Practices Email](./email_best_practices.md)
-<<<<<<< .merge_file_z7D5Up
->>>>>>> .merge_file_TIBhnr
-=======
->>>>>>> .merge_file_N26wJK
->>>>>>> .merge_file_nPinX4
+- [Proposta Slug](./spatie_email_slug_proposal.md)
+- [Changelog Migrazioni](./migrations_changelog.md)
+- [Best Practices Email](./email_best_practices.md)
 
 ## Note di Implementazione
 

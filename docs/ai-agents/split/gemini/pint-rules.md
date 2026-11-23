@@ -3,7 +3,7 @@ title: "pint rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "pint rules"
 issues: []
 discussions: []
@@ -29,25 +29,14 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_93MmOX
-<<<<<<< .merge_file_6iAP1I
-=======
-<<<<<<< .merge_file_okrSW2
->>>>>>> .merge_file_7YNCN9
-- ← [GEMINI Index](INDEX.md) — All Gemini guidelines
-- ← [Main AI Docs Index](../INDEX.md) — Master index
 - ← [GEMINI Index](index.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
-- ← [../../../../laravel/GEMINI.md](../../../../laravel/../../../../laravel/GEMINI.md) — Original source
-=======
+- ← [GEMINI Index](index.md) — All Gemini guidelines
+- ← [Main AI Docs Index](../index.md) — Master index
+- ← [../../../../laravel/GEMINI.md](../../../../laravel/../../../../laravel/gemini.md) — Original source
 - ← [GEMINI Index](index.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [GEMINI Index](index.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/gemini.md](../../../../laravel/../../../../laravel/gemini.md) — Original source
-<<<<<<< .merge_file_93MmOX
->>>>>>> .merge_file_9BmXW2
-=======
->>>>>>> .merge_file_OUdVTL
->>>>>>> .merge_file_7YNCN9
 

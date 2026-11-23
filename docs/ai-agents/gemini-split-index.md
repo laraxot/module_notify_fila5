@@ -3,7 +3,7 @@ title: "gemini split index"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "gemini split index"
 issues: []
 discussions: []
@@ -25,17 +25,5 @@ discussions: []
 
 ## 🔗 Collegamento
 
-<<<<<<< .merge_file_SBugxt
-<<<<<<< .merge_file_OKflEq
-- [GEMINI.md originale](../../GEMINI.md)
-=======
-- [gemini.md originale](../../gemini.md)
->>>>>>> .merge_file_X9EDuC
-=======
-<<<<<<< .merge_file_JEYEjN
-- [GEMINI.md originale](../../GEMINI.md)
-=======
-- [gemini.md originale](../../gemini.md)
->>>>>>> .merge_file_ds2dl7
->>>>>>> .merge_file_7RqNuw
+- [GEMINI.md originale](../../gemini.md)
 - [Index principale](./index.md)

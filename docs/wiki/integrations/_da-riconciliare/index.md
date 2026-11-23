@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 status: draft
 ---
 
@@ -26,14 +26,14 @@ Documentation for `notify` module categorized as **integrations**.
 - [`00-index-2.md`](./00-index-2.md)
 - [`00-index.md`](./00-index.md)
 - [`ABSOLUTE_COMPLETION_100.md`](./absolute_completion_100.md)
-- [`AGENTS.md`](./AGENTS.md)
+- [`AGENTS.md`](./agents.md)
 - [`AGNOSTIC_DOCUMENTATION_RULE.md`](./agnostic_documentation_rule.md)
 - [`AI_AGENT_TEAMS.md`](./ai_agent_teams.md)
 - [`AI_RULES_CRITICAL.md`](./ai_rules_critical.md)
 - [`AI_SKILLS_MASTER_INDEX.md`](./ai_skills_master_index.md)
 - [`ALLINEAMENTO_BOOTSTRAP_ITALIA.md`](./allineamento_bootstrap_italia.md)
 - [`ANALISI_METODI_DUPLICATI_MASTER.md`](./analisi_metodi_duplicati_master.md)
-- [`API.md`](./API.md)
+- [`API.md`](./api.md)
 - [`architecture-diagrams.md`](./architecture-diagrams.md)
 - [`architecture.md`](./architecture.md)
 - [`ARCHITECTURE_ANALYSIS.md`](./architecture_analysis.md)
@@ -41,59 +41,48 @@ Documentation for `notify` module categorized as **integrations**.
 - [`BOOST_SKILL_INSTALLATION_ERROR.md`](./boost_skill_installation_error.md)
 - [`BOOST_SKILL_INSTALLATION_SUCCESS.md`](./boost_skill_installation_success.md)
 - [`BOOST_SKILL_SOLUTION_PLAN.md`](./boost_skill_solution_plan.md)
-- [`CLAUDE.md`](./CLAUDE.md)
+- [`CLAUDE.md`](./claude.md)
 - [`COMMUNICATION_SYSTEMS_ARCHITECTURE.md`](./communication-systems-architecture.md)
 - [`COMMUNICATION_SYSTEMS_ARCHITECTURE.md`](../../../communication-systems-architecture.md)
 - [`COMPLETE_SUCCESS.md`](./complete_success.md)
-- [`COMPOSER_MODULES_ARCHITECTURE.md`](./COMPOSER_MODULES_ARCHITECTURE.md)
+- [`COMPOSER_MODULES_ARCHITECTURE.md`](./composer_modules_architecture.md)
 - [`COMPOSER_STRATEGY.md`](./composer_strategy.md)
 - [`CONFERMA_CLASSI_BOOTSTRAP.md`](./conferma_classi_bootstrap.md)
-- [`CONTRIBUTING.md`](./CONTRIBUTING.md)
+- [`CONTRIBUTING.md`](./contributing.md)
 - [`CORREZIONI_PHPSTAN_COMPLETATE.md`](./correzioni-phpstan-completate.md)
 - [`CORREZIONI_PHPSTAN_COMPLETATE.md`](../../../correzioni-phpstan-completate.md)
 - [`CSS_ARCHITECTURE.md`](./css_architecture.md)
 - [`database-schema.md`](./database-schema.md)
 - [`DECISIONE_BASEMODEL_REFACTORING.md`](./decisione_basemodel_refactoring.md)
 - [`DESIGN_COMUNI_INTEGRATION_COMPLETE.md`](./design_comuni_integration_complete.md)
-- [`DESIGN_COMUNI_TAILWIND.md`](./DESIGN_COMUNI_TAILWIND.md)
+- [`DESIGN_COMUNI_TAILWIND.md`](./design_comuni_tailwind.md)
 - [`DOCS_MONITORING_SYSTEM.md`](./docs_monitoring_system.md)
 - [`DOCUMENTATION_ANALYSIS_AND_IMPROVEMENT_PLAN.md`](./documentation_analysis_and_improvement_plan.md)
 - [`DOCUMENTATION_ECOSYSTEM.md`](./documentation_ecosystem.md)
 - [`DOCUMENTATION_GOVERNANCE.md`](./documentation_governance.md)
-- [`DOCUMENTATION_IMPROVEMENT_PLAN_MULTI_AGENT.md`](./DOCUMENTATION_IMPROVEMENT_PLAN_MULTI_AGENT.md)
+- [`DOCUMENTATION_IMPROVEMENT_PLAN_MULTI_AGENT.md`](./documentation_improvement_plan_multi_agent.md)
 - [`DOCUMENTATION_INDEX.md`](./documentation_index.md)
 - [`DOCUMENTATION_SYSTEM_UPDATE_COMPLETE.md`](./documentation_system_update_complete.md)
 - [`dry-kiss-analysis-master.md`](./dry-kiss-analysis-master.md)
-- [`DryTraitMethods.md`](./DryTraitMethods.md)
+- [`DryTraitMethods.md`](./drytraitmethods.md)
 - [`FARMSHOPS_INTEGRATION_COMPLETE.md`](./farmshops_integration_complete.md)
-- [`FILAMENT_4_LOGIN_WIDGET_IMPLEMENTATION_SUMMARY.md`](./FILAMENT_4_LOGIN_WIDGET_IMPLEMENTATION_SUMMARY.md)
-- [`FILAMENT_5_OFFICIAL_POLICY.md`](./FILAMENT_5_OFFICIAL_POLICY.md)
-<<<<<<< .merge_file_QvNmOE
-<<<<<<< .merge_file_dOrTbm
-=======
-<<<<<<< .merge_file_Yx0OjB
->>>>>>> .merge_file_LZa5fa
-- [`FILAMENT_5_UPGRADE_COMPLETE.md`](./FILAMENT_5_UPGRADE_COMPLETE.md)
-- [`FILAMENT_VERSION_POLICY.md`](./FILAMENT_VERSION_POLICY.md)
-=======
+- [`FILAMENT_4_LOGIN_WIDGET_IMPLEMENTATION_SUMMARY.md`](./filament_4_login_widget_implementation_summary.md)
+- [`FILAMENT_5_OFFICIAL_POLICY.md`](./filament_5_official_policy.md)
 - [`FILAMENT_5_UPGRADE_COMPLETE.md`](./filament_5_upgrade_complete.md)
 - [`FILAMENT_VERSION_POLICY.md`](./filament_version_policy.md)
-<<<<<<< .merge_file_QvNmOE
->>>>>>> .merge_file_Ogez6l
-=======
->>>>>>> .merge_file_1peyrY
->>>>>>> .merge_file_LZa5fa
+- [`FILAMENT_5_UPGRADE_COMPLETE.md`](./filament_5_upgrade_complete.md)
+- [`FILAMENT_VERSION_POLICY.md`](./filament_version_policy.md)
 - [`FILES-CREATED-SESSION-007.md`](../../../raw/root-import/files-created-session-007.md)
-- [`FILES-CREATED-SESSION-REPLIKATE.md`](./FILES-CREATED-SESSION-REPLIKATE.md)
+- [`FILES-CREATED-SESSION-REPLIKATE.md`](./files-created-session-replikate.md)
 - [`FINAL_SUMMARY.md`](./final_summary.md)
 - [`FIX_COLORI_HEADER_FOOTER.md`](./fix_colori_header_footer.md)
 - [`FIX_TESTS_HOMEPAGE.md`](./fix_tests_homepage.md)
-- [`FOLIO_ROUTING_FIX.md`](./FOLIO_ROUTING_FIX.md)
+- [`FOLIO_ROUTING_FIX.md`](./folio_routing_fix.md)
 - [`GAP_ANALYSIS_IMPLEMENTATION.md`](./gap_analysis_implementation.md)
 - [`gemini.md`](./gemini.md)
 - [`GITHUB_ACTIONS_STATUS.md`](./github_actions_status.md)
 - [`GITHUB_SYNC_RULE.md`](./github_sync_rule.md)
-- [`GIT_COMMIT_PUSH_RULE.md`](./GIT_COMMIT_PUSH_RULE.md)
+- [`GIT_COMMIT_PUSH_RULE.md`](./git_commit_push_rule.md)
 - [`HEADER_FIX_ANALYSIS.md`](./header_fix_analysis.md)
 - [`HEADER_FIX_COMPLETE.md`](./header_fix_complete.md)
 - [`HTML_PARITY_RULES.md`](./html_parity_rules.md)
@@ -105,9 +94,9 @@ Documentation for `notify` module categorized as **integrations**.
 - [`INSTALLAZIONE_STRUMENTI.md`](./installazione_strumenti.md)
 - [`LEGGI-QUI-DOMANI.md`](./leggi-qui-domani.md)
 - [`LEGGI-QUI-DOMANI.md`](./leggi-qui-domani.md)
-- [`LOGGING_BEST_PRACTICES.md`](./LOGGING_BEST_PRACTICES.md)
+- [`LOGGING_BEST_PRACTICES.md`](./logging_best_practices.md)
 - [`LOGIN_PAGE_STATUS.md`](./login_page_status.md)
-- [`LOGIN_PAGE_TRANSLATION_FIX.md`](./LOGIN_PAGE_TRANSLATION_FIX.md)
+- [`LOGIN_PAGE_TRANSLATION_FIX.md`](./login_page_translation_fix.md)
 - [`LOGIN_TIMEOUT_ISSUE.md`](./login_timeout_issue.md)
 - [`MASTER_DOCUMENTATION_INDEX.md`](./master_documentation_index.md)
 - [`MASTER_IMPLEMENTATION_PLAN.md`](./master_implementation_plan.md)
@@ -119,51 +108,40 @@ Documentation for `notify` module categorized as **integrations**.
 - [`MIGRATION_PLAN.md`](./migration_plan.md)
 - [`MISSIONE_SUPER_MUCCA_COMPLETATA.md`](./missione_super_mucca_completata.md)
 - [`MODULE_DOCS_INDEX.md`](./module_docs_index.md)
-- [`MODULE_STRUCTURE.md`](./MODULE_STRUCTURE.md)
-- [`MULTI_AGENT_COLLABORATION.md`](./MULTI_AGENT_COLLABORATION.md)
-- [`MULTI_AGENT_COLLABORATION_GUIDE.md`](./MULTI_AGENT_COLLABORATION_GUIDE.md)
-- [`MULTI_AGENT_COORDINATION_RULES.md`](./MULTI_AGENT_COORDINATION_RULES.md)
+- [`MODULE_STRUCTURE.md`](./module_structure.md)
+- [`MULTI_AGENT_COLLABORATION.md`](./multi_agent_collaboration.md)
+- [`MULTI_AGENT_COLLABORATION_GUIDE.md`](./multi_agent_collaboration_guide.md)
+- [`MULTI_AGENT_COORDINATION_RULES.md`](./multi_agent_coordination_rules.md)
 - [`NOTEBOOKLM_INSTALLATION_SUMMARY.md`](./notebooklm_installation_summary.md)
 - [`NOTEBOOKLM_INTEGRATION.md`](./notebooklm_integration.md)
-- [`OLLAMA_OPTIMIZATION_GUIDE.md`](./OLLAMA_OPTIMIZATION_GUIDE.md)
+- [`OLLAMA_OPTIMIZATION_GUIDE.md`](./ollama_optimization_guide.md)
 - [`on-demand-pattern.md`](./on-demand-pattern.md)
 - [`OPENVIKING_BMAD_GSD_RALPH_COMPLETE.md`](./openviking_bmad_gsd_ralph_complete.md)
 - [`PAGINE_CREATE.md`](./pagine_create.md)
-- [`PATTERNS.md`](./PATTERNS.md)
+- [`PATTERNS.md`](./patterns.md)
 - [`PERFECTION_ACHIEVED.md`](./perfection_achieved.md)
 - [`PERFECTION_PLAN.md`](./perfection_plan.md)
 - [`performance-optimization.md`](./performance-optimization.md)
 - [`PHASE-1-EXECUTION-DASHBOARD.md`](./phase-1-execution-dashboard.md)
 - [`PHASE-1-RESEARCH-COMPLETE.md`](./phase-1-research-complete.md)
 - [`phpstan_fixes.md`](./phpstan_fixes.md)
-- [`PHPSTAN_FIX_COORDINATION.md`](./PHPSTAN_FIX_COORDINATION.md)
-- [`PHPSTAN_L10.md`](../../../PHPSTAN_L10.md)
-<<<<<<< .merge_file_QvNmOE
-<<<<<<< .merge_file_dOrTbm
-=======
-<<<<<<< .merge_file_Yx0OjB
->>>>>>> .merge_file_LZa5fa
-- [`PRODUCT_LAUNCH_PLAN.md`](./PRODUCT_LAUNCH_PLAN.md)
-- [`PRODUCT_STRATEGY.md`](./PRODUCT_STRATEGY.md)
-- [`PROGETTO-COMPLETATO-100-PERCENTO.md`](./PROGETTO-COMPLETATO-100-PERCENTO.md)
-- [`PROJECT-STRUCTURE.md`](./PROJECT-STRUCTURE.md)
-- [`PROJECT.md`](./PROJECT.md)
-=======
+- [`PHPSTAN_FIX_COORDINATION.md`](./phpstan_fix_coordination.md)
+- [`PHPSTAN_L10.md`](../../../phpstan_l10.md)
+- [`PRODUCT_LAUNCH_PLAN.md`](./product_launch_plan.md)
+- [`PRODUCT_STRATEGY.md`](./product_strategy.md)
+- [`PROGETTO-COMPLETATO-100-PERCENTO.md`](./progetto-completato-100-percento.md)
+- [`PROJECT-STRUCTURE.md`](./project-structure.md)
+- [`PROJECT.md`](./project.md)
 - [`product_launch_plan.md`](./product_launch_plan.md)
 - [`product_strategy.md`](./product_strategy.md)
 - [`PROGETTO-COMPLETATO-100-PERCENTO.md`](./progetto-completato-100-percento.md)
 - [`project-structure.md`](./project-structure.md)
 - [`PROJECT.md`](./project.md)
-<<<<<<< .merge_file_QvNmOE
->>>>>>> .merge_file_Ogez6l
-=======
->>>>>>> .merge_file_1peyrY
->>>>>>> .merge_file_LZa5fa
 - [`PHASE-1-EXECUTION-DASHBOARD.md`](./phase-1-execution-dashboard.md)
 - [`PHASE-1-RESEARCH-COMPLETE.md`](./phase-1-research-complete.md)
 - [`phpstan_fixes.md`](./phpstan_fixes.md)
-- [`PHPSTAN_FIX_COORDINATION.md`](./PHPSTAN_FIX_COORDINATION.md)
-- [`PHPSTAN_L10.md`](../../../PHPSTAN_L10.md)
+- [`PHPSTAN_FIX_COORDINATION.md`](./phpstan_fix_coordination.md)
+- [`PHPSTAN_L10.md`](../../../phpstan_l10.md)
 - [`product_launch_plan.md`](./product_launch_plan.md)
 - [`product_strategy.md`](./product_strategy.md)
 - [`PROGETTO-COMPLETATO-100-PERCENTO.md`](./progetto-completato-100-percento.md)
@@ -194,32 +172,32 @@ Documentation for `notify` module categorized as **integrations**.
 - [`SESSIONE_100_PERCENT.md`](./sessione_100_percent.md)
 - [`SESSIONE_ANALISI_HOMEPAGE.md`](./sessione_analisi_homepage.md)
 - [`SESSIONE_COMPLETA.md`](./sessione_completa.md)
-- [`SESSIONE_FIX_COMPLETATA.md`](./SESSIONE_FIX_COMPLETATA.md)
+- [`SESSIONE_FIX_COMPLETATA.md`](./sessione_fix_completata.md)
 - [`sprint_planning.md`](./sprint_planning.md)
 - [`START-HERE-REPLIKATE-PHASE2.md`](./start-here-replikate-phase2.md)
 - [`START-HERE-REPLIKATE-PHASE2.md`](./start-here-replikate-phase2.md)
 - [`SUPERMEMORY_QUICKSTART.md`](./supermemory_quickstart.md)
-- [`SUPER_MUCCA_COMPLETION.md`](./SUPER_MUCCA_COMPLETION.md)
+- [`SUPER_MUCCA_COMPLETION.md`](./super_mucca_completion.md)
 - [`SUPER_MUCCA_DOCS_ANALYSIS.md`](./super_mucca_docs_analysis.md)
 - [`SUPER_MUCCA_FINAL_SUMMARY.md`](./super_mucca_final_summary.md)
-- [`SUPER_MUCCA_LOGIN_COMPLETED.md`](./SUPER_MUCCA_LOGIN_COMPLETED.md)
+- [`SUPER_MUCCA_LOGIN_COMPLETED.md`](./super_mucca_login_completed.md)
 - [`sync_remote_repo_test_plan.md`](./sync_remote_repo_test_plan.md)
-- [`SYNC_TEST_RESULTS.md`](./SYNC_TEST_RESULTS.md)
-- [`TAILWIND_APPLY_BOOTSTRAP_ITALIA.md`](./TAILWIND_APPLY_BOOTSTRAP_ITALIA.md)
+- [`SYNC_TEST_RESULTS.md`](./sync_test_results.md)
+- [`TAILWIND_APPLY_BOOTSTRAP_ITALIA.md`](./tailwind_apply_bootstrap_italia.md)
 - [`TAILWIND_CONVERSION_COMPLETE.md`](./tailwind_conversion_complete.md)
-- [`TAILWIND_CSS_MIGRATION_COMPLETE.md`](./TAILWIND_CSS_MIGRATION_COMPLETE.md)
+- [`TAILWIND_CSS_MIGRATION_COMPLETE.md`](./tailwind_css_migration_complete.md)
 - [`testing.md`](./testing.md)
 - [`THEMES_DOCUMENTATION_INDEX.md`](./themes_documentation_index.md)
 - [`THEME_ARCHITECTURE.md`](./theme_architecture.md)
 - [`THEME_SYSTEM_DYNAMIC.md`](./theme_system_dynamic.md)
-- [`TOKEN-OPTIMIZATION-STRATEGY.md`](./TOKEN-OPTIMIZATION-STRATEGY.md)
+- [`TOKEN-OPTIMIZATION-STRATEGY.md`](./token-optimization-strategy.md)
 - [`UI_UX_PRO_MAX_SKILLS_INTEGRATION.md`](./ui_ux_pro_max_skills_integration.md)
 - [`user_research.md`](./user_research.md)
 - [`VERIFICA_HOMEPAGE.md`](./verifica_homepage.md)
-- [`XotBasePivot-Executive-Summary.md`](./XotBasePivot-Executive-Summary.md)
-- [`ZEN_OF_APP.md`](./ZEN_OF_APP.md)
+- [`XotBasePivot-Executive-Summary.md`](./xotbasepivot-executive-summary.md)
+- [`ZEN_OF_APP.md`](./zen_of_app.md)
 - [`ZEN_OF_DOCUMENTATION.md`](./zen_of_documentation.md)
-- [`ZEN_OF_<nome progetto>.md`](./ZEN_OF_<nome progetto>.md)
+- [`ZEN_OF_<nome progetto>.md`](./zen_of_<nome progetto>.md)
 - [`_repos.md`](./-repos.md)
 - [`_todo.md`](./-todo.md)
 - [`absolute-completion.md`](./absolute-completion.md)
@@ -239,7 +217,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`agent-confidence-discipline.md`](../../../agent-confidence-discipline.md)
 - [`agent-confidence-protocol.md`](../../../agent-confidence-protocol.md)
 - [`agent-edit-discipline.md`](./agent-edit-discipline.md)
-- [`AGENTS.md`](./AGENTS.md)
+- [`AGENTS.md`](./agents.md)
 - [`agnostic-documentation-rule.md`](./agnostic-documentation-rule.md)
 - [`ai-agent-teams.md`](./ai-agent-teams.md)
 - [`ai-methodologies.md`](../../../ai-methodologies.md)
@@ -275,7 +253,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`analisi-dettagliata-finali-parte.md`](../../../analisi-dettagliata-finali-parte.md)
 - [`analisi-dettagliata-modulo-notify.md`](../../../bmad/architecture/analisi-dettagliata-modulo-notify.md)
 - [`analisi-dettagliata.md`](./analisi-dettagliata.md)
-- [`analisi-metodi-duplicati-INDEX.md`](./analisi-metodi-duplicati-INDEX.md)
+- [`analisi-metodi-duplicati-INDEX.md`](./analisi-metodi-duplicati-index.md)
 - [`analisi-metodi-duplicati-MASTER.md`](./analisi-metodi-duplicati-master.md)
 - [`analisi-metodi-duplicati-index.md`](./analisi-metodi-duplicati-index.md)
 - [`analisi-metodi-duplicati-master.md`](./analisi-metodi-duplicati-master.md)
@@ -377,19 +355,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`class-inheritance-principles.md`](./class-inheritance-principles.md)
 - [`class_inheritance_best_practices.md`](./class_inheritance_best_practices.md)
 - [`class_inheritance_principles.md`](./class_inheritance_principles.md)
-<<<<<<< .merge_file_QvNmOE
-<<<<<<< .merge_file_dOrTbm
 - [`claude.md`](./claude.md)
-=======
-- [`CLAUDE.md`](./CLAUDE.md)
->>>>>>> .merge_file_Ogez6l
-=======
-<<<<<<< .merge_file_Yx0OjB
-- [`claude.md`](./claude.md)
-=======
-- [`CLAUDE.md`](./CLAUDE.md)
->>>>>>> .merge_file_1peyrY
->>>>>>> .merge_file_LZa5fa
 - [`code-fixes-.md`](../../../code-fixes-.md)
 - [`code-fixes.md`](./code-fixes.md)
 - [`codebase-overview.md`](../../../codebase-overview.md)
@@ -426,7 +392,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`analisi-dettagliata-modulo-notify-parte-note.md`](../../../bmad/architecture/analisi-dettagliata-modulo-notify-parte-note.md)
 - [`analisi-dettagliata-modulo-notify.md`](../../../bmad/architecture/analisi-dettagliata-modulo-notify.md)
 - [`analisi-dettagliata.md`](../../../analisi-dettagliata.md)
-- [`analisi-metodi-duplicati-INDEX.md`](./analisi-metodi-duplicati-INDEX.md)
+- [`analisi-metodi-duplicati-INDEX.md`](./analisi-metodi-duplicati-index.md)
 - [`analisi-metodi-duplicati-MASTER.md`](./analisi-metodi-duplicati-master.md)
 - [`analisi-metodi-duplicati-index.md`](./analisi-metodi-duplicati-index.md)
 - [`analisi-metodi-duplicati-master.md`](./analisi-metodi-duplicati-master.md)
@@ -528,7 +494,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`class-inheritance-principles.md`](../../../class-inheritance-principles.md)
 - [`class_inheritance_best_practices.md`](../../../class_inheritance_best_practices.md)
 - [`class_inheritance_principles.md`](../../../class_inheritance_principles.md)
-- [`CLAUDE.md`](./CLAUDE.md)
+- [`CLAUDE.md`](./claude.md)
 - [`code-fixes-.md`](../../../code-fixes-.md)
 - [`code-fixes.md`](../../../code-fixes.md)
 - [`codebase-overview.md`](../../../codebase-overview.md)
@@ -579,19 +545,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`contactcolumn-antis-ands.md`](../../../contactcolumn-antis-ands.md)
 - [`contracts-naming.md`](../../../contracts-naming.md)
 - [`contracts.md`](../../../contracts.md)
-<<<<<<< .merge_file_QvNmOE
-<<<<<<< .merge_file_dOrTbm
 - [`contributing.md`](./contributing.md)
-=======
-- [`CONTRIBUTING.md`](./CONTRIBUTING.md)
->>>>>>> .merge_file_Ogez6l
-=======
-<<<<<<< .merge_file_Yx0OjB
-- [`contributing.md`](./contributing.md)
-=======
-- [`CONTRIBUTING.md`](./CONTRIBUTING.md)
->>>>>>> .merge_file_1peyrY
->>>>>>> .merge_file_LZa5fa
 - [`coverage.md`](./coverage.md)
 - [`current-work-status.md`](./current-work-status.md)
 - [`current-work-status.md`](./current-work-status.md)
@@ -675,7 +629,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`contactcolumn-antis-ands.md`](../../../contactcolumn-antis-ands.md)
 - [`contracts-naming.md`](../../../contracts-naming.md)
 - [`contracts.md`](../../../contracts.md)
-- [`CONTRIBUTING.md`](./CONTRIBUTING.md)
+- [`CONTRIBUTING.md`](./contributing.md)
 - [`coverage.md`](./coverage.md)
 - [`current-work-status.md`](../../../current-work-status.md)
 - [`current-work-status.md`](./current-work-status.md)
@@ -1420,19 +1374,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`readme-analisi-duplicati.md`](./readme-analisi-duplicati.md)
 - [`readme-en.md`](./readme-en.md)
 - [`readme-phase-1-execution.md`](./readme-phase-1-execution.md)
-<<<<<<< .merge_file_QvNmOE
-<<<<<<< .merge_file_dOrTbm
-- [`readme.md`](./readme.md)
-=======
-- [`README.md`](./README.md)
->>>>>>> .merge_file_Ogez6l
-=======
-<<<<<<< .merge_file_Yx0OjB
-- [`readme.md`](./readme.md)
-=======
-- [`README.md`](./README.md)
->>>>>>> .merge_file_1peyrY
->>>>>>> .merge_file_LZa5fa
+- [`readme.md`](./README.md)
 - [`real-time-messaging.md`](../../../real-time-messaging.md)
 - [`record-notification-constructor-refactoring.md`](./record-notification-constructor-refactoring.md)
 - [`redundancy-analysis.md`](../../../redundancy-analysis.md)
@@ -1483,7 +1425,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`second-brain.md`](../../../second-brain.md)
 - [`security-analysis.md`](./security-analysis.md)
 - [`security-analysis.md`](./security-analysis.md)
-- [`SECURITY.md`](./SECURITY.md)
+- [`SECURITY.md`](./security.md)
 - [`security_analysis.md`](./security-analysis.md)
 - [`send-email-fix.md`](./send-email-fix.md)
 - [`send-email-fix.md`](./send-email-fix.md)
@@ -1517,7 +1459,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`second-brain.md`](../../../second-brain.md)
 - [`security-analysis.md`](./security-analysis.md)
 - [`security-analysis.md`](../../../security-analysis.md)
-- [`SECURITY.md`](./SECURITY.md)
+- [`SECURITY.md`](./security.md)
 - [`security_analysis.md`](../../../security-analysis.md)
 - [`send-email-fix.md`](./send-email-fix.md)
 - [`send-email-fix.md`](../../../send-email-fix.md)

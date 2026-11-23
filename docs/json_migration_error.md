@@ -3,7 +3,7 @@ title: "json migration error"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "json migration error"
 issues: []
 discussions: []
@@ -155,22 +155,11 @@ if ($validRecords !== $totalRecords) {
 
 ## Collegamenti Correlati
 
-<<<<<<< .merge_file_IjgK6g
-<<<<<<< .merge_file_h3ef8e
-=======
-<<<<<<< .merge_file_aiE1n9
->>>>>>> .merge_file_Zze03L
-- [Documentazione Migrazioni](./MIGRATION_RULES.md)
-- [Best Practices JSON](./JSON_BEST_PRACTICES.md)
-=======
 - [Documentazione Migrazioni](./migration_rules.md)
 - [Best Practices JSON](./json_best_practices.md)
-<<<<<<< .merge_file_IjgK6g
->>>>>>> .merge_file_jOg8V4
-=======
->>>>>>> .merge_file_BoTX52
->>>>>>> .merge_file_Zze03L
-- [Gestione Errori](./ERROR_HANDLING.md)
+- [Documentazione Migrazioni](./migration_rules.md)
+- [Best Practices JSON](./json_best_practices.md)
+- [Gestione Errori](./error_handling.md)
 
 ## Note Importanti
 

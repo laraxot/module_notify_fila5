@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, ai-agents, split, agents]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione ai agents split agents index bmad agents index index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,40 +13,17 @@ discussions:
 related:
   - ../../../README.md
   - ../../../wiki/index.md
-<<<<<<< .merge_file_ZSZa7Y
-<<<<<<< .merge_file_hEf6sx
-=======
-<<<<<<< .merge_file_b2tBYj
->>>>>>> .merge_file_9M6cUN
-  - ../../../notifications/readme.md
-  - ../../../integrations/readme.md
-  - ../../../templates/readme.md
-=======
   - ../../../notifications/README.md
   - ../../../integrations/README.md
   - ../../../templates/README.md
-<<<<<<< .merge_file_ZSZa7Y
->>>>>>> .merge_file_8X3f3u
-=======
->>>>>>> .merge_file_8e01Wd
->>>>>>> .merge_file_9M6cUN
+  - ../../../notifications/README.md
+  - ../../../integrations/README.md
+  - ../../../templates/README.md
 ---
 # BMad Agents Index
 
-**Source**: [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md) (lines 40-904)  
-<<<<<<< .merge_file_ZSZa7Y
-<<<<<<< .merge_file_hEf6sx
+**Source**: [`../../../../AGENTS.md`](../../../../../../../../../../agents.md) (lines 40-904)  
 **Source**: [`../../../../agents.md`](../../../../../../../../../../agents.md) (lines 40-904)  
-=======
-**Source**: [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md) (lines 40-904)  
->>>>>>> .merge_file_8X3f3u
-=======
-<<<<<<< .merge_file_b2tBYj
-**Source**: [`../../../../agents.md`](../../../../../../../../../../agents.md) (lines 40-904)  
-=======
-**Source**: [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md) (lines 40-904)  
->>>>>>> .merge_file_8e01Wd
->>>>>>> .merge_file_9M6cUN
 **Total Agents**: 10  
 **Last Updated**: 2026-04-11  
 
@@ -82,7 +59,7 @@ related:
 
 ### Bidirectional Links
 - ← Back to [Main AI Docs Index](../index.md)
-- ← Back to [../../../../AGENTS.md](../../../../../../../../../../AGENTS.md) (original source)
+- ← Back to [../../../../AGENTS.md](../../../../../../../../../../agents.md) (original source)
 - ← Back to [Project Docs](../../../docs/README.md)
 
 ---
@@ -94,20 +71,8 @@ To activate an agent, mention their ID or name in your request:
 - "Use Product Manager to create a PRD..."
 - "As dev, implement the story..."
 
-For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md).
-<<<<<<< .merge_file_ZSZa7Y
-<<<<<<< .merge_file_hEf6sx
+For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../agents.md).
 For full agent definitions, see the original [`../../../../agents.md`](../../../../../../../../../../agents.md).
-=======
-For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md).
->>>>>>> .merge_file_8X3f3u
-=======
-<<<<<<< .merge_file_b2tBYj
-For full agent definitions, see the original [`../../../../agents.md`](../../../../../../../../../../agents.md).
-=======
-For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md).
->>>>>>> .merge_file_8e01Wd
->>>>>>> .merge_file_9M6cUN
 
 ---
 

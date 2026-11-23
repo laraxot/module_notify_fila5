@@ -2,7 +2,7 @@
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "module readme template"
 issues: []
 discussions: []
@@ -180,18 +180,6 @@ composer test -- Modules/[ModuleName]
 
 ---
 
-<<<<<<< .merge_file_0S4LKP
-<<<<<<< .merge_file_rxHeLI
-Navigation: [Project Home](../../docs/INDEX.md) | [Modules](../../docs/modules/README.md)
-=======
 Navigation: [Project Home](../../docs/index.md) | [Modules](../../docs/modules/README.md)
->>>>>>> .merge_file_FCP1Js
-=======
-<<<<<<< .merge_file_wrbVaE
-Navigation: [Project Home](../../docs/INDEX.md) | [Modules](../../docs/modules/README.md)
-=======
-Navigation: [Project Home](../../docs/index.md) | [Modules](../../docs/modules/README.md)
->>>>>>> .merge_file_qGTANf
->>>>>>> .merge_file_mAD6gj
 Navigation: [Project Home](../../docs/index.md) | [Modules](../../docs/modules/README.md)
 

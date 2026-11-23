@@ -3,7 +3,7 @@ title: "openviking bmad gsd ralph complete"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "openviking bmad gsd ralph complete"
 issues: []
 discussions: []
@@ -371,20 +371,8 @@ cat AGENTS.md
 - [BMAD-GSD-Ralph Integration](./bmad-gsd-ralph-integration.md)
 - [Unified Workflow](./unified-ai-workflow.md)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
-- [AGENTS.md](../AGENTS.md)
-<<<<<<< .merge_file_HvqZJx
-<<<<<<< .merge_file_B5qZJF
+- [AGENTS.md](../agents.md)
 - [agents.md](../agents.md)
-=======
-- [AGENTS.md](../AGENTS.md)
->>>>>>> .merge_file_3TXSzD
-=======
-<<<<<<< .merge_file_Ek6EQW
-- [agents.md](../agents.md)
-=======
-- [AGENTS.md](../AGENTS.md)
->>>>>>> .merge_file_fWGXIA
->>>>>>> .merge_file_igXIxV
 
 ### Scripts
 - OpenViking Init: `bashscripts/ai/openviking-init.sh`

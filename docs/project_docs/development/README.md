@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, project_docs, development]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione project_docs development readme guide di sviluppo index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,23 +13,12 @@ discussions:
 related:
   - ../../README.md
   - ../../wiki/index.md
-<<<<<<< .merge_file_NukmtJ
-<<<<<<< .merge_file_v8LAsg
-=======
-<<<<<<< .merge_file_WaTJka
->>>>>>> .merge_file_hzZcry
-  - ../../notifications/readme.md
-  - ../../integrations/readme.md
-  - ../../templates/readme.md
-=======
   - ../../notifications/README.md
   - ../../integrations/README.md
   - ../../templates/README.md
-<<<<<<< .merge_file_NukmtJ
->>>>>>> .merge_file_p4ffwh
-=======
->>>>>>> .merge_file_vS3IA8
->>>>>>> .merge_file_hzZcry
+  - ../../notifications/README.md
+  - ../../integrations/README.md
+  - ../../templates/README.md
 ---
 # Guide di Sviluppo
 

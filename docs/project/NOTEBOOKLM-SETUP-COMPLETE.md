@@ -3,7 +3,7 @@ title: "NOTEBOOKLM SETUP COMPLETE"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "NOTEBOOKLM SETUP COMPLETE"
 issues: []
 discussions: []
@@ -130,26 +130,12 @@ notebooklm/
 ```
 Notebook Name: "Notify Documentation"
 Sources:
-<<<<<<< .merge_file_tVfZM8
-<<<<<<< .merge_file_bBzVXM
-=======
-<<<<<<< .merge_file_yV5wZT
   - agents.md
   - laravel/agents.md
-=======
-<<<<<<< .merge_file_xudKnh
->>>>>>> .merge_file_vo6tMJ
   - agents.md
   - laravel/agents.md
-=======
-  - AGENTS.md
-  - laravel/AGENTS.md
-<<<<<<< .merge_file_tVfZM8
->>>>>>> .merge_file_aV9kob
-=======
->>>>>>> .merge_file_yy365y
->>>>>>> .merge_file_Bm42zg
->>>>>>> .merge_file_vo6tMJ
+  - agents.md
+  - laravel/agents.md
   - docs/**/*.md
   - .planning/**/*.md
   - laravel/Modules/docs/README.md
@@ -225,29 +211,15 @@ Result: Gemini connects info from multiple docs
 **Notebook 1: Notify Core**
 ```
 Sources:
-<<<<<<< .merge_file_tVfZM8
-<<<<<<< .merge_file_bBzVXM
-=======
-<<<<<<< .merge_file_yV5wZT
   - agents.md
   - laravel/agents.md
-=======
-<<<<<<< .merge_file_xudKnh
->>>>>>> .merge_file_vo6tMJ
   - agents.md
   - laravel/agents.md
-=======
-  - AGENTS.md
-  - laravel/AGENTS.md
-<<<<<<< .merge_file_tVfZM8
->>>>>>> .merge_file_aV9kob
-=======
->>>>>>> .merge_file_yy365y
->>>>>>> .merge_file_Bm42zg
->>>>>>> .merge_file_vo6tMJ
-  - .planning/PROJECT.md
+  - agents.md
+  - laravel/agents.md
+  - .planning/project.md
   - .planning/config.json
-  - NOTIFY_IMPROVEMENT_PLAN.md
+  - notify_improvement_plan.md
 ```
 
 **Notebook 2: Module Documentation**
@@ -265,7 +237,7 @@ Sources:
 Sources:
   - laravel/Themes/docs/README.md
   - laravel/Themes/Sixteen/docs/
-  - .planning/THEME_CONTEXT.md
+  - .planning/theme_context.md
 ```
 
 **Notebook 4: Technical Guides**
@@ -461,23 +433,7 @@ claude
 "Set up NotebookLM authentication"
 
 # 4. Crea notebook su notebooklm.google.com
-<<<<<<< .merge_file_tVfZM8
-<<<<<<< .merge_file_bBzVXM
 #    - Upload agents.md, docs/**/*.md
-=======
-#    - Upload AGENTS.md, docs/**/*.md
->>>>>>> .merge_file_aV9kob
-=======
-<<<<<<< .merge_file_yV5wZT
-#    - Upload agents.md, docs/**/*.md
-=======
-<<<<<<< .merge_file_xudKnh
-#    - Upload agents.md, docs/**/*.md
-=======
-#    - Upload AGENTS.md, docs/**/*.md
->>>>>>> .merge_file_yy365y
->>>>>>> .merge_file_Bm42zg
->>>>>>> .merge_file_vo6tMJ
 #    - Share → Copy link
 
 # 5. Aggiungi a library
@@ -515,23 +471,7 @@ claude
 - [x] Skill installato (`~/.claude/skills/notebooklm/`)
 - [ ] Autenticazione completata
 - [ ] Notebook creato su notebooklm.google.com
-<<<<<<< .merge_file_tVfZM8
-<<<<<<< .merge_file_bBzVXM
 - [ ] Documenti uploadati (agents.md, docs/, etc.)
-=======
-- [ ] Documenti uploadati (AGENTS.md, docs/, etc.)
->>>>>>> .merge_file_aV9kob
-=======
-<<<<<<< .merge_file_yV5wZT
-- [ ] Documenti uploadati (agents.md, docs/, etc.)
-=======
-<<<<<<< .merge_file_xudKnh
-- [ ] Documenti uploadati (agents.md, docs/, etc.)
-=======
-- [ ] Documenti uploadati (AGENTS.md, docs/, etc.)
->>>>>>> .merge_file_yy365y
->>>>>>> .merge_file_Bm42zg
->>>>>>> .merge_file_vo6tMJ
 - [ ] Notebook condiviso pubblicamente
 - [ ] Link aggiunto a Claude library
 - [ ] Prima query testata

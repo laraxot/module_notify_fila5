@@ -3,7 +3,7 @@ title: "QUICK REFERENCE"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "QUICK REFERENCE"
 issues: []
 discussions: []
@@ -96,7 +96,7 @@ related:                               # Optional (array of paths)
 
 ## Naming Conventions
 
-- **Filenames**: lowercase-kebab-case.md
+- **filenames**: lowercase-kebab-case.md
   - ✅ `lmsr-mechanics.md`
   - ❌ `LMSR_Mechanics.md`
 - **Directories**: lowercase
@@ -151,7 +151,7 @@ qmd serve ./docs/wiki
 ### Before Committing
 
 - [ ] Frontmatter schema valid
-- [ ] Filename lowercase-kebab-case.md
+- [ ] filename lowercase-kebab-case.md
 - [ ] Page has 1+ outgoing links
 - [ ] index.md updated (if new page)
 - [ ] log.md updated (if ingestion)
@@ -181,19 +181,7 @@ Templates available:
 ## Related Documentation
 
 - [Complete Integration Guide](wiki/README.md)
-- [Agent Instructions](wiki/AGENTS.md)
+- [Agent Instructions](wiki/agents.md)
 - [Wiki Overview](wiki/overview.md)
-<<<<<<< .merge_file_jUoyXS
-<<<<<<< .merge_file_92XuaG
 - [Obsidian Setup](.obsidian/README.md)
-=======
-- [Obsidian Setup](.obsidian/readme.md)
->>>>>>> .merge_file_tTORSj
-=======
-<<<<<<< .merge_file_AE8bmK
-- [Obsidian Setup](.obsidian/README.md)
-=======
-- [Obsidian Setup](.obsidian/readme.md)
->>>>>>> .merge_file_cDQb5y
->>>>>>> .merge_file_wJ9Tqe
 - [Module Wiki Guide](Modules/Xot/docs/llm-wiki-integration.md)

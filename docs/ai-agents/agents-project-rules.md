@@ -3,7 +3,7 @@ title: "agents project rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "agents project rules"
 issues: []
 discussions: []
@@ -127,18 +127,6 @@ done
 
 - [Indice AGENTS](./agents-split-index.md)
 - [regole-critiche.md](./regole-critiche.md) - Regole critiche
-- [AGENTS.md originale](../../AGENTS.md)
-<<<<<<< .merge_file_juqxpN
-<<<<<<< .merge_file_ztatHO
+- [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
->>>>>>> .merge_file_BB0mS9
-=======
-<<<<<<< .merge_file_LfuDWE
-- [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
->>>>>>> .merge_file_F5CImm
->>>>>>> .merge_file_YSvY0H
 - [Index principale](./index.md)

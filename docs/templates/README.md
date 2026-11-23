@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, templates]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione templates readme template email index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,23 +13,12 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_m4aSdc
-<<<<<<< .merge_file_NqJT2Y
-=======
-<<<<<<< .merge_file_LoqVHk
->>>>>>> .merge_file_ZF6q4e
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - README.md
-<<<<<<< .merge_file_m4aSdc
->>>>>>> .merge_file_3lkA4P
-=======
->>>>>>> .merge_file_ibMtJn
->>>>>>> .merge_file_ZF6q4e
+  - ../notifications/README.md
+  - ../integrations/README.md
+  - README.md
 ---
 # Template Email
 

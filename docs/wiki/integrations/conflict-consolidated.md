@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # conflict — Consolidated Documentation
@@ -645,19 +645,7 @@ return $action->execute($smsData);
 - [Root Conflict Resolution Guidelines](../../../project_docs/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
-<<<<<<< .merge_file_R3ztmy
-<<<<<<< .merge_file_VaG8qC
-- [Notify Module Documentation](readme.md)
-=======
 - [Notify Module Documentation](README.md)
->>>>>>> .merge_file_p9W2wm
-=======
-<<<<<<< .merge_file_KLxulr
-- [Notify Module Documentation](readme.md)
-=======
-- [Notify Module Documentation](README.md)
->>>>>>> .merge_file_jEDTVu
->>>>>>> .merge_file_ZwloNC
 - [SMS Channel Architecture](sms-channel-action-resolution-1.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 
@@ -1342,7 +1330,6 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 - docs/translation-cleanup-plan.md
 - docs/translation-standards.md
 - docs/whatsapp-integration.md
-
 ## Config Files
 - composer.json
 
@@ -1825,7 +1812,6 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 *Consolidated from: `conflicts-analysis.md`*
 
 
-
 ## Obiettivi Funzionali
 
 ## Decisioni Architetturali
@@ -1841,7 +1827,6 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 ## conflicts
 
 *Consolidated from: `conflicts.md`*
-
 
 
 ## File modificati

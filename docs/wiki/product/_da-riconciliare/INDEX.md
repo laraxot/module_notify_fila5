@@ -7,7 +7,7 @@ module: notify
 type: product
 tags: [product, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # notify — product
@@ -16,19 +16,7 @@ Documentation for `notify` module categorized as **product**.
 
 ## Files
 
-<<<<<<< .merge_file_cibsdA
-<<<<<<< .merge_file_qeLD5f
 - [`INDEX.md`](./index.md)
-=======
-- [`index.md`](./index.md)
->>>>>>> .merge_file_mOflVi
-=======
-<<<<<<< .merge_file_CKcnjB
-- [`INDEX.md`](./index.md)
-=======
-- [`index.md`](./index.md)
->>>>>>> .merge_file_1AC71h
->>>>>>> .merge_file_G7KLJj
 - [`composer-strategy.md`](./composer-strategy.md)
 - [`inbound-keting-strategy.md`](./inbound-keting-strategy.md)
 - [`inbound-marketing-strategy.md`](./inbound-marketing-strategy.md)

@@ -3,7 +3,7 @@ title: "email template slug proposal"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "email template slug proposal"
 issues: []
 discussions: []
@@ -246,18 +246,6 @@ MailTemplate::all()->each(function ($template) {
 
 ## Collegamenti Correlati
 
-<<<<<<< .merge_file_KZrtiY
-<<<<<<< .merge_file_xvZRFL
-- [Documentazione Email Template](./EMAIL_TEMPLATES.md)
-=======
 - [Documentazione Email Template](./email_templates.md)
->>>>>>> .merge_file_L9IYiL
-=======
-<<<<<<< .merge_file_JNdjA0
-- [Documentazione Email Template](./EMAIL_TEMPLATES.md)
-=======
-- [Documentazione Email Template](./email_templates.md)
->>>>>>> .merge_file_WGB3Fw
->>>>>>> .merge_file_ZX7phR
-- [Gestione Traduzioni](../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
+- [Gestione Traduzioni](../Lang/docs/translation_keys_best_practices.md)
 - [Configurazione Email](../../../docs/email-configuration.md) 

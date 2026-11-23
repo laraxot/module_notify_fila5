@@ -3,7 +3,7 @@ title: "agents testing standards"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "agents testing standards"
 issues: []
 discussions: []
@@ -99,18 +99,6 @@ Prima di ogni commit:
 - [Indice AGENTS](./agents-split-index.md)
 - [testing.md](./testing.md) - Più dettagliato
 - [pest-testing.md](./pest-testing.md) - Guida Pest
-- [AGENTS.md originale](../../AGENTS.md)
-<<<<<<< .merge_file_cZLMXf
-<<<<<<< .merge_file_YQ3jIr
+- [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
->>>>>>> .merge_file_O2PKF1
-=======
-<<<<<<< .merge_file_2NuYLL
-- [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
->>>>>>> .merge_file_iuKX32
->>>>>>> .merge_file_jv7ZFZ
 - [Index principale](./index.md)

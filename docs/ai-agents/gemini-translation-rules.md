@@ -3,7 +3,7 @@ title: "gemini translation rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "gemini translation rules"
 issues: []
 discussions: []
@@ -93,18 +93,6 @@ namespace::context.collection.element.type
 ## 🔗 Link
 
 - [Indice GEMINI](./gemini-split-index.md)
-- [translation-management skill available](../../.opencode/skills/translation-management/SKILL.md)
-<<<<<<< .merge_file_7kTjzL
-<<<<<<< .merge_file_xkEvCD
-- [GEMINI.md originale](../../GEMINI.md)
-=======
-- [gemini.md originale](../../gemini.md)
->>>>>>> .merge_file_uOHtLv
-=======
-<<<<<<< .merge_file_5Yuqdt
-- [GEMINI.md originale](../../GEMINI.md)
-=======
-- [gemini.md originale](../../gemini.md)
->>>>>>> .merge_file_NW58fd
->>>>>>> .merge_file_qgfBLT
+- [translation-management skill available](../../.opencode/skills/translation-management/skill.md)
+- [GEMINI.md originale](../../gemini.md)
 - [Index principale](./index.md)

@@ -3,7 +3,7 @@ title: "notification channels implementation"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "notification channels implementation"
 issues: []
 discussions: []
@@ -161,21 +161,10 @@ L'implementazione dei canali di notifica  segue un'architettura coerente e ben s
 ## Collegamenti a Documentazione Correlata
 - [Modulo di Notifica](./index.md)
 - [Panoramica dell'Architettura](./architecture.md)
-<<<<<<< .merge_file_SwYR6G
-<<<<<<< .merge_file_0J0uVV
-=======
-<<<<<<< .merge_file_szPcvC
->>>>>>> .merge_file_6uXV5R
-- [Modelli di Email](./EMAIL_TEMPLATES.md)
-- [Implementazione SMS](./SMS_IMPLEMENTATION.md)
-- [Risoluzione dei Problemi](./TROUBLESHOOTING.md)
-=======
 - [Modelli di Email](./email_templates.md)
 - [Implementazione SMS](./sms_implementation.md)
 - [Risoluzione dei Problemi](./troubleshooting.md)
-<<<<<<< .merge_file_SwYR6G
->>>>>>> .merge_file_CvbXkX
-=======
->>>>>>> .merge_file_fsmIBr
->>>>>>> .merge_file_6uXV5R
+- [Modelli di Email](./email_templates.md)
+- [Implementazione SMS](./sms_implementation.md)
+- [Risoluzione dei Problemi](./troubleshooting.md)
 

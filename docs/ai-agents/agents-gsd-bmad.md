@@ -3,7 +3,7 @@ title: "agents gsd bmad"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "agents gsd bmad"
 issues: []
 discussions: []
@@ -126,20 +126,8 @@ bmad-verify-work [N]         # Verifica
 
 - [Indice AGENTS](./agents-split-index.md)
 - [gsd-bmad-comprehensive-guide.md](./gsd-bmad-comprehensive-guide.md)
-- [AGENTS.md originale](../../AGENTS.md)
-<<<<<<< .merge_file_vddwYr
-<<<<<<< .merge_file_C0b4gs
+- [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
->>>>>>> .merge_file_uhHKox
-=======
-<<<<<<< .merge_file_e3N6Bi
-- [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
->>>>>>> .merge_file_jsGQnr
->>>>>>> .merge_file_BDnLCh
 - [Index principale](./index.md)
 
 ## Differenze vs Originale

@@ -3,7 +3,7 @@ title: "tailwind v3 rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "tailwind v3 rules"
 issues: []
 discussions: []
@@ -14,7 +14,6 @@ discussions: []
 ## Tailwind 3
 
 - Always use Tailwind CSS v3 - verify you're using only classes supported by this version.
-
 
 
 ---
@@ -29,22 +28,11 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_p0QSuP
-<<<<<<< .merge_file_syF33T
-=======
-<<<<<<< .merge_file_LMTWUA
->>>>>>> .merge_file_hkaVmr
-- ← [CLAUDE Index](INDEX.md) — All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md) — Master index
-=======
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_p0QSuP
->>>>>>> .merge_file_qFxSgd
-=======
->>>>>>> .merge_file_eKPUyp
->>>>>>> .merge_file_hkaVmr
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
-- ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source
+- ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
+- ← [Main AI Docs Index](../index.md) — Master index
+- ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/claude.md) — Original source
 

@@ -3,7 +3,7 @@ title: "themes documentation index"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "themes documentation index"
 issues: []
 discussions: []
@@ -30,12 +30,12 @@ Connects all theme docs with bidirectional links and visual architecture.
 - [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md) - Start here
 - [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md) - Start here
 - [Design Comuni Integration](../laravel/Themes/Sixteen/docs/design-comuni-integration.md)
-- [Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
+- [Component Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md)
 - [Layout Architecture](../laravel/Themes/Sixteen/docs/layout-hierarchy.md)
 - [00-index.md](../../../Themes/Sixteen/docs/00-index.md) - Start here
 - [00-index.md](../../../Themes/Sixteen/docs/00-index.md) - Start here
 - [Design Comuni Integration](../../../Themes/Sixteen/docs/design-comuni-integration.md)
-- [Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
+- [Component Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md)
 - [Layout Architecture](../../../Themes/Sixteen/docs/layout-hierarchy.md)
 
 **Directory Structure:**
@@ -334,7 +334,7 @@ Typography:
 
 | File | Purpose | View |
 |------|---------|------|
-| `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md) |
+| `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/component_catalog.md) |
 | `components/navigation.md` | Navigation components | [View](../laravel/Themes/Sixteen/docs/components/navigation.md) |
 | `components/forms.md` | Form components | [View](../laravel/Themes/Sixteen/docs/components/forms.md) |
 | `components/blocks.md` | Content blocks | [View](../laravel/Themes/Sixteen/docs/components/blocks.md) |
@@ -353,19 +353,7 @@ Typography:
 
 | File | Purpose | View |
 |------|---------|------|
-<<<<<<< .merge_file_NuE2bC
-<<<<<<< .merge_file_rz2zTH
 | `guides/getting-started.md` | Theme setup | [View](getting-started.md) |
-=======
-| `guides/getting-started.md` | Theme setup | [View](GETTING-STARTED.md) |
->>>>>>> .merge_file_bIKjVr
-=======
-<<<<<<< .merge_file_XPvnev
-| `guides/getting-started.md` | Theme setup | [View](getting-started.md) |
-=======
-| `guides/getting-started.md` | Theme setup | [View](GETTING-STARTED.md) |
->>>>>>> .merge_file_rGzhSd
->>>>>>> .merge_file_HSFn3E
 | `guides/adding-components.md` | Create new component | [View](../laravel/Themes/Sixteen/docs/guides/adding-components.md) |
 | `guides/styling-guide.md` | Styling best practices | [View](../laravel/Themes/Sixteen/docs/guides/styling-guide.md) |
 | `guides/responsive-design.md` | Mobile-first approach | [View](../laravel/Themes/Sixteen/docs/guides/responsive-design.md) |
@@ -479,10 +467,10 @@ public_html/assets/
 - **Architecture Diagrams:** [architecture-diagrams.md](architecture-diagrams.md)
 - **Module Docs Index:** [MODULE_DOCS_INDEX.md](module_docs_index.md)
 - **Master Index:** [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md)
-- **Code Quality:** [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
-- **Framework Rules:** [../laravel/CLAUDE.md](../laravel/CLAUDE.md)
+- **Code Quality:** [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
+- **Framework Rules:** [../laravel/CLAUDE.md](../laravel/claude.md)
 - **Master Index:** [00-index.md](../../../Themes/Sixteen/docs/00-index.md)
-- **Code Quality:** [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
+- **Code Quality:** [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
 - **Framework Rules:** [../laravel/CLAUDE.md](../../../claude.md)
 
 ---

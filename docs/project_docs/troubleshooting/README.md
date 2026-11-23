@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, project_docs, troubleshooting]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione project_docs troubleshooting readme risoluzione problemi index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,23 +13,12 @@ discussions:
 related:
   - ../../README.md
   - ../../wiki/index.md
-<<<<<<< .merge_file_BdZeY7
-<<<<<<< .merge_file_hdn2xb
-=======
-<<<<<<< .merge_file_BQpGNq
->>>>>>> .merge_file_RLv2UF
-  - ../../notifications/readme.md
-  - ../../integrations/readme.md
-  - ../../templates/readme.md
-=======
   - ../../notifications/README.md
   - ../../integrations/README.md
   - ../../templates/README.md
-<<<<<<< .merge_file_BdZeY7
->>>>>>> .merge_file_4hlSGo
-=======
->>>>>>> .merge_file_OjKCvb
->>>>>>> .merge_file_RLv2UF
+  - ../../notifications/README.md
+  - ../../integrations/README.md
+  - ../../templates/README.md
 ---
 # Risoluzione Problemi
 

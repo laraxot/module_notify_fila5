@@ -3,7 +3,7 @@ title: "qwen overview"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "qwen overview"
 issues: []
 discussions: []
@@ -83,17 +83,5 @@ Never: git revert (only forward!)
 ## 🔗 Link
 
 - [Indice QWEN](./qwen-split-index.md)
-<<<<<<< .merge_file_xMQm2m
-<<<<<<< .merge_file_hlAtL3
-- [QWEN.md originale](../../QWEN.md)
-=======
-- [qwen.md originale](../../qwen.md)
->>>>>>> .merge_file_GU9PjW
-=======
-<<<<<<< .merge_file_5nLXU0
-- [QWEN.md originale](../../QWEN.md)
-=======
-- [qwen.md originale](../../qwen.md)
->>>>>>> .merge_file_HlxofN
->>>>>>> .merge_file_hB3VVv
+- [QWEN.md originale](../../qwen.md)
 - [Index principale](./index.md)

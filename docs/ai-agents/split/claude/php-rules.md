@@ -3,7 +3,7 @@ title: "php rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "php rules"
 issues: []
 discussions: []
@@ -41,7 +41,6 @@ protected function isAccessible(User $user, ?string $path = null): bool
 - Typically, keys in an Enum should be TitleCase. For example: `FavoritePerson`, `BestLake`, `Monthly`.
 
 
-
 ---
 
 title: "php rules"
@@ -54,22 +53,11 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_AC8HVM
-<<<<<<< .merge_file_0fRLKY
-=======
-<<<<<<< .merge_file_stsuXO
->>>>>>> .merge_file_1oTlgj
-- ← [CLAUDE Index](INDEX.md) — All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md) — Master index
-=======
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_AC8HVM
->>>>>>> .merge_file_kbPDj5
-=======
->>>>>>> .merge_file_ouMt2X
->>>>>>> .merge_file_1oTlgj
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
-- ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source
+- ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
+- ← [Main AI Docs Index](../index.md) — Master index
+- ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/claude.md) — Original source
 

@@ -3,7 +3,7 @@ title: "pennant rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "pennant rules"
 issues: []
 discussions: []
@@ -30,25 +30,14 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_OgsKn9
-<<<<<<< .merge_file_ndwBEX
-=======
-<<<<<<< .merge_file_anqKEt
->>>>>>> .merge_file_xGBYhm
-- ← [GEMINI Index](INDEX.md) — All Gemini guidelines
-- ← [Main AI Docs Index](../INDEX.md) — Master index
 - ← [GEMINI Index](index.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
-- ← [../../../../laravel/GEMINI.md](../../../../laravel/../../../../laravel/GEMINI.md) — Original source
-=======
+- ← [GEMINI Index](index.md) — All Gemini guidelines
+- ← [Main AI Docs Index](../index.md) — Master index
+- ← [../../../../laravel/GEMINI.md](../../../../laravel/../../../../laravel/gemini.md) — Original source
 - ← [GEMINI Index](index.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [GEMINI Index](index.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/gemini.md](../../../../laravel/../../../../laravel/gemini.md) — Original source
-<<<<<<< .merge_file_OgsKn9
->>>>>>> .merge_file_8CbLEn
-=======
->>>>>>> .merge_file_Ozn4qj
->>>>>>> .merge_file_xGBYhm
 

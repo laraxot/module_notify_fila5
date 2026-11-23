@@ -3,7 +3,7 @@ title: "one migration per model"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "one migration per model"
 issues: []
 discussions: []
@@ -200,17 +200,7 @@ Tutto il resto è **RUMORE**.
 
 ### AI Agents Docs
 - **[Rules Index](00-index.md)** - All rules
-<<<<<<< .merge_file_mFfrIq
-<<<<<<< .merge_file_LlswPT
-=======
 - **[Rules Index](00-index.md)** - All rules
->>>>>>> .merge_file_Roo6vH
-=======
-<<<<<<< .merge_file_QeBdOM
-=======
-- **[Rules Index](00-index.md)** - All rules
->>>>>>> .merge_file_Gdb0jR
->>>>>>> .merge_file_emKt8t
 - **[DRY Principle](../../dry-kiss.md)** - DRY + KISS
 - **[DRY Principle](../../dry-kiss.md)** - DRY + KISS
 - **[Translation Structure](translation-structure-5-levels.md)** - 5 levels rule

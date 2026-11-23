@@ -3,7 +3,7 @@ title: "collegamenti"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "collegamenti"
 issues: []
 discussions: []
@@ -11,19 +11,7 @@ discussions: []
 
 # Collegamenti Documentazione Notify
 
-<<<<<<< .merge_file_kbu4UY
-<<<<<<< .merge_file_2B0M6D
-- [README Notify](readme.md)
-=======
 - [README Notify](README.md)
->>>>>>> .merge_file_jNRPOW
-=======
-<<<<<<< .merge_file_2WaYU7
-- [README Notify](readme.md)
-=======
-- [README Notify](README.md)
->>>>>>> .merge_file_SB4lLR
->>>>>>> .merge_file_zfs45N
 - [Architettura del modulo](architecture.md)
 - [CRUD Template Email Filament](crud-template-email-filament.md)
 - [Panoramica Template Email](email-template-landscape.md)

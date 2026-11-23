@@ -3,7 +3,7 @@ title: "2026 04 08 fase1 html parity segnalazioni elenco"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "2026 04 08 fase1 html parity segnalazioni elenco"
 issues: []
 discussions: []
@@ -266,19 +266,7 @@ Rileggi il nuovo `report.md`, identifica ulteriori diff, correggi, ri-esegui.
 
 **Files:**
 - Modify: `laravel/Themes/Sixteen/docs/body-structure-comparison/segnalazioni-elenco/FASE1-FINAL-REPORT.md`
-<<<<<<< .merge_file_J2kIqy
-<<<<<<< .merge_file_i53uFD
 - Modify: `laravel/Themes/Sixteen/docs/body-structure-comparison/INDEX.md`
-=======
-- Modify: `laravel/Themes/Sixteen/docs/body-structure-comparison/index.md`
->>>>>>> .merge_file_hxLWxj
-=======
-<<<<<<< .merge_file_I8iI7Z
-- Modify: `laravel/Themes/Sixteen/docs/body-structure-comparison/INDEX.md`
-=======
-- Modify: `laravel/Themes/Sixteen/docs/body-structure-comparison/index.md`
->>>>>>> .merge_file_eA1qjN
->>>>>>> .merge_file_9dg9OH
 - Modify: `laravel/Themes/Sixteen/docs/body-structure-comparison/index.md`
 - Read: `laravel/Themes/Sixteen/docs/body-structure-comparison/segnalazioni-elenco/summary.json`
 
@@ -290,23 +278,12 @@ Apri `FASE1-FINAL-REPORT.md` e aggiorna:
 - Le correzioni applicate in questa sessione
 - Checklist completamento
 
-<<<<<<< .merge_file_J2kIqy
-<<<<<<< .merge_file_i53uFD
-=======
-<<<<<<< .merge_file_I8iI7Z
->>>>>>> .merge_file_9dg9OH
 - [ ] **Step 5.2: Aggiorna INDEX.md**
 
 In `laravel/Themes/Sixteen/docs/body-structure-comparison/INDEX.md`, aggiorna la riga di `segnalazioni-elenco` con il parity score reale e la data odierna.
-=======
 - [ ] **Step 5.2: Aggiorna index.md**
 
 In `laravel/Themes/Sixteen/docs/body-structure-comparison/index.md`, aggiorna la riga di `segnalazioni-elenco` con il parity score reale e la data odierna.
-<<<<<<< .merge_file_J2kIqy
->>>>>>> .merge_file_hxLWxj
-=======
->>>>>>> .merge_file_eA1qjN
->>>>>>> .merge_file_9dg9OH
 - [ ] **Step 5.2: Aggiorna index.md**
 
 In `laravel/Themes/Sixteen/docs/body-structure-comparison/index.md`, aggiorna la riga di `segnalazioni-elenco` con il parity score reale e la data odierna.

@@ -3,7 +3,7 @@ title: "migrations changelog"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "migrations changelog"
 issues: []
 discussions: []
@@ -40,20 +40,9 @@ discussions: []
 - Mantenuta compatibilità con codice esistente
 
 ### Collegamenti Correlati
-<<<<<<< .merge_file_n00Leq
-<<<<<<< .merge_file_Y3lw5w
-=======
-<<<<<<< .merge_file_TtChtY
->>>>>>> .merge_file_WOnPlJ
-- [Proposta Slug](./SPATIE_EMAIL_SLUG_PROPOSAL.md)
-- [Sistema Template Email](./EMAIL_TEMPLATES.md)
-- [Email Dottori](./DOCTOR_EMAILS.md) 
-=======
 - [Proposta Slug](./spatie_email_slug_proposal.md)
 - [Sistema Template Email](./email_templates.md)
 - [Email Dottori](./doctor_emails.md) 
-<<<<<<< .merge_file_n00Leq
->>>>>>> .merge_file_GuiiAa
-=======
->>>>>>> .merge_file_hCwDPC
->>>>>>> .merge_file_WOnPlJ
+- [Proposta Slug](./spatie_email_slug_proposal.md)
+- [Sistema Template Email](./email_templates.md)
+- [Email Dottori](./doctor_emails.md) 

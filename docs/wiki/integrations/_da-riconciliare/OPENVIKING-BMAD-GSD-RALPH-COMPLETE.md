@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # OpenViking + BMAD + GSD + Ralph Loop - Setup Complete Report
@@ -359,26 +359,12 @@ cat .ralph/iteration-log.md
 ls -la _bmad/
 ls -la .planning/
 
-<<<<<<< .merge_file_evsIua
-<<<<<<< .merge_file_wHCCYr
-=======
-<<<<<<< .merge_file_tJpaNq
 # Review agents.md
 cat agents.md
-=======
-<<<<<<< .merge_file_oRX5wn
->>>>>>> .merge_file_u5WpgT
 # Review agents.md
 cat agents.md
-=======
 # Review AGENTS.md
 cat AGENTS.md
-<<<<<<< .merge_file_evsIua
->>>>>>> .merge_file_i2hdck
-=======
->>>>>>> .merge_file_iCH0M5
->>>>>>> .merge_file_5AgHPc
->>>>>>> .merge_file_u5WpgT
 ```
 
 ## Resources
@@ -388,23 +374,7 @@ cat AGENTS.md
 - [BMAD-GSD-Ralph Integration](./bmad-gsd-ralph-integration.md)
 - [Unified Workflow](./unified-ai-workflow.md)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
-<<<<<<< .merge_file_evsIua
-<<<<<<< .merge_file_wHCCYr
 - [agents.md](../agents.md)
-=======
-- [AGENTS.md](../AGENTS.md)
->>>>>>> .merge_file_i2hdck
-=======
-<<<<<<< .merge_file_tJpaNq
-- [agents.md](../agents.md)
-=======
-<<<<<<< .merge_file_oRX5wn
-- [agents.md](../agents.md)
-=======
-- [AGENTS.md](../AGENTS.md)
->>>>>>> .merge_file_iCH0M5
->>>>>>> .merge_file_5AgHPc
->>>>>>> .merge_file_u5WpgT
 
 ### Scripts
 - OpenViking Init: `bashscripts/ai/openviking-init.sh`

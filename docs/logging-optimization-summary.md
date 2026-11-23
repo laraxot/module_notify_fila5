@@ -3,17 +3,15 @@ title: "logging optimization summary 2026 03"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "logging optimization summary 2026 03"
 issues: []
 discussions: []
-<<<<<<< .merge_file_BeCN61
-=======
 title: "LOGGING_OPTIMIZATION_SUMMARY_2026-03-02"
 type: concept
 tags: [deprecated]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "logging_optimization_summary_2026-03-02 deprecated"
 status: deprecated
 related:
@@ -25,7 +23,6 @@ related:
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
->>>>>>> .merge_file_wzaNGa
 ---
 
 # Logging Optimization Summary - 2026-03-02

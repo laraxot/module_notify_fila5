@@ -3,7 +3,7 @@ title: "mail template model changes"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "mail template model changes"
 issues: []
 discussions: []
@@ -141,25 +141,14 @@ protected $casts = [
 
 ## Collegamenti Correlati
 
-<<<<<<< .merge_file_ImM186
-<<<<<<< .merge_file_zVFg4U
-=======
-<<<<<<< .merge_file_KGzwAW
->>>>>>> .merge_file_HgwZzJ
-- [Modifiche Migrazione](./MIGRATION_CHANGES.md)
-- [Regole Migrazioni](./MIGRATION_RULES.md)
-- [Documentazione Template](./EMAIL_TEMPLATES.md)
-- [Best Practices](./BEST-PRACTICES.md)
-=======
 - [Modifiche Migrazione](./migration_changes.md)
 - [Regole Migrazioni](./migration_rules.md)
 - [Documentazione Template](./email_templates.md)
 - [Best Practices](./best-practices.md)
-<<<<<<< .merge_file_ImM186
->>>>>>> .merge_file_ksqdRL
-=======
->>>>>>> .merge_file_AmJDjR
->>>>>>> .merge_file_HgwZzJ
+- [Modifiche Migrazione](./migration_changes.md)
+- [Regole Migrazioni](./migration_rules.md)
+- [Documentazione Template](./email_templates.md)
+- [Best Practices](./best-practices.md)
 
 ## Note Importanti
 

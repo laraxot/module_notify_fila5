@@ -3,7 +3,7 @@ title: "00 index"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "00 index"
 issues: []
 discussions: []
@@ -48,28 +48,17 @@ discussions: []
 ## 🔗 Cross-References
 
 - [📋 Parent Directory](bashscripts/ai/.agents/docs/agents-guide/00-index.md)
-- [📋 Master Index](bashscripts/ai/.agents/00-MASTER-INDEX.md)
-<<<<<<< .merge_file_KxOD7v
-<<<<<<< .merge_file_P66Id6
-=======
-<<<<<<< .merge_file_BLm6rU
->>>>>>> .merge_file_AnYUMM
-- [📋 Rules Index](../rules/00-INDEX.md)
-- [📋 Skills Index](../skills/00-MASTER-INDEX.md)
-- [📋 Workflows Index](../workflows/00-INDEX.md)
-- [📋 Guidelines Index](../guidelines/00-INDEX.md)
-- [📋 Memories Index](../memories/00-INDEX.md)
-=======
+- [📋 Master Index](bashscripts/ai/.agents/00-master-index.md)
 - [📋 Rules Index](../rules/00-index.md)
-- [📋 Skills Index](../skills/00-MASTER-INDEX.md)
+- [📋 Skills Index](../skills/00-master-index.md)
 - [📋 Workflows Index](../workflows/00-index.md)
 - [📋 Guidelines Index](../guidelines/00-index.md)
 - [📋 Memories Index](../memories/00-index.md)
-<<<<<<< .merge_file_KxOD7v
->>>>>>> .merge_file_yABM94
-=======
->>>>>>> .merge_file_2BilTR
->>>>>>> .merge_file_AnYUMM
+- [📋 Rules Index](../rules/00-index.md)
+- [📋 Skills Index](../skills/00-master-index.md)
+- [📋 Workflows Index](../workflows/00-index.md)
+- [📋 Guidelines Index](../guidelines/00-index.md)
+- [📋 Memories Index](../memories/00-index.md)
 
 ---
 

@@ -3,7 +3,7 @@ title: "view pattern"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "view pattern"
 issues: []
 discussions: []
@@ -57,17 +57,5 @@ return view((string) $view);
 ## Collegamenti
 
 - [phpstan_critical_rules](../.cursor/rules/phpstan_critical_rules.md)
-- [AGENTS.md](../AGENTS.md)
-<<<<<<< .merge_file_iMxxtC
-<<<<<<< .merge_file_USXNbP
+- [AGENTS.md](../agents.md)
 - [agents.md](../agents.md)
-=======
-- [AGENTS.md](../AGENTS.md)
->>>>>>> .merge_file_0dBHx6
-=======
-<<<<<<< .merge_file_LUCo2t
-- [agents.md](../agents.md)
-=======
-- [AGENTS.md](../AGENTS.md)
->>>>>>> .merge_file_v0asC7
->>>>>>> .merge_file_7ejexw

@@ -3,7 +3,7 @@ title: "dry kiss analysis conflict"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "dry kiss analysis conflict"
 issues: []
 discussions: []
@@ -51,16 +51,4 @@ updated: 2026-09-26
 qmd: "dry kiss analysis conflict"
 issues: []
 discussions: []
-<<<<<<< .merge_file_rYmgbY
-<<<<<<< .merge_file_ah5n4m
-[DRY/KISS Global](../../../docs/DRY_KISS_ANALYSIS_2025-10-15.md)
-=======
-[DRY/KISS Global](../../../docs/DRY_KISS_ANALYSIS.md)
->>>>>>> .merge_file_8vqhjo
-=======
-<<<<<<< .merge_file_JZQX85
-[DRY/KISS Global](../../../docs/DRY_KISS_ANALYSIS_2025-10-15.md)
-=======
-[DRY/KISS Global](../../../docs/DRY_KISS_ANALYSIS.md)
->>>>>>> .merge_file_K9k3id
->>>>>>> .merge_file_aEZbq9
+[DRY/KISS Global](../../../docs/dry_kiss_analysis.md)

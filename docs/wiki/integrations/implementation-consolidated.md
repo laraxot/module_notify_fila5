@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # implementation — Consolidated Documentation
@@ -31,11 +31,7 @@ Consolidated from **10** individual files.
 
 ## implementation-guide-1
 
-<<<<<<< .merge_file_KkdyxS
-*Consolidated from: `implementation-guide.md`*
-=======
 *Consolidated from: `implementation-guide-1.md`*
->>>>>>> .merge_file_KquVOc
 
 title: "Guida all'Implementazione dei Template Email"
 type: guide
@@ -1907,12 +1903,6 @@ L'implementazione del design system per i comuni italiani è stata completata co
 6. **Personalizzazione**: Facile adattamento alle esigenze specifiche
 
 Il progetto è ora pronto per il deployment e l'utilizzo in produzione, con un sistema completo e professionale per la gestione delle segnalazioni comunali.
-
-
-
-
-
-
 
 
 ---

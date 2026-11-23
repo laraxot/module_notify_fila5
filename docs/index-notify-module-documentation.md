@@ -1,3 +1,9 @@
+---
+title: "index notify module documentation"
+created: 2026-11-23
+updated: 2026-11-23
+---
+
 # Notify Module Documentation
 
 ## Overview
@@ -46,27 +52,16 @@ This document serves as the central index for the Notify module, providing guida
 - Update this index if new features or significant changes are introduced to the Notify module.
 
 ## Links to Related Documentation
-<<<<<<< .merge_file_zIZSDN
-<<<<<<< .merge_file_PZHdqR
-=======
-<<<<<<< .merge_file_Yy8mb8
->>>>>>> .merge_file_Fa2hNm
-- [Architecture Overview](./ARCHITECTURE.md)
-- [Notification Channels Implementation](./NOTIFICATION_CHANNELS_IMPLEMENTATION.md)
-- [Email Templates](./EMAIL_TEMPLATES.md)
-- [SMS Implementation](./SMS_IMPLEMENTATION.md)
-- [Troubleshooting](./TROUBLESHOOTING.md)
-=======
 - [Architecture Overview](./architecture.md)
 - [Notification Channels Implementation](./notification_channels_implementation.md)
 - [Email Templates](./email_templates.md)
 - [SMS Implementation](./sms_implementation.md)
 - [Troubleshooting](./troubleshooting.md)
-<<<<<<< .merge_file_zIZSDN
->>>>>>> .merge_file_mcz8yA
-=======
->>>>>>> .merge_file_8DiL0p
->>>>>>> .merge_file_Fa2hNm
+- [Architecture Overview](./architecture.md)
+- [Notification Channels Implementation](./notification_channels_implementation.md)
+- [Email Templates](./email_templates.md)
+- [SMS Implementation](./sms_implementation.md)
+- [Troubleshooting](./troubleshooting.md)
 # Indice della Documentazione - Modulo Notify
 
 ## Panoramica
@@ -85,7 +80,7 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 ## Collegamenti Correlati
 - [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../docs/collegamenti-documentazione.md)
-- [Standard di Documentazione](../../../../../docs/DOCUMENTATION_STANDARDS.md)
+- [Standard di Documentazione](../../../../../docs/documentation_standards.md)
 - [Modulo Xot](../../Xot/docs/README.md)
 - [Modulo Lang](../../Lang/docs/README.md)
 - [Modulo UI](../../UI/docs/README.md)
@@ -93,19 +88,7 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 
 ### Architettura e Struttura
 - [README](./README.md) - Panoramica generale del modulo
-<<<<<<< .merge_file_zIZSDN
-<<<<<<< .merge_file_PZHdqR
-- [Architettura](./ARCHITECTURE.md) - Architettura generale del modulo
-=======
 - [Architettura](./architecture.md) - Architettura generale del modulo
->>>>>>> .merge_file_mcz8yA
-=======
-<<<<<<< .merge_file_Yy8mb8
-- [Architettura](./ARCHITECTURE.md) - Architettura generale del modulo
-=======
-- [Architettura](./architecture.md) - Architettura generale del modulo
->>>>>>> .merge_file_8DiL0p
->>>>>>> .merge_file_Fa2hNm
 - [Struttura](./structure.md) - Struttura delle directory e dei componenti
 - [Modelli](./models.md) - Documentazione dei modelli Eloquent
 - [Eventi](./events.md) - Eventi e listeners
@@ -113,21 +96,6 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 ### Sistema Email
 - [Sistema Email Database](./database-mail-system.md) - Sistema di gestione delle email basato su database
 - [Code Email](./database_mail_queue.md) - Sistema di code per l'invio di email
-<<<<<<< .merge_file_zIZSDN
-<<<<<<< .merge_file_PZHdqR
-=======
-<<<<<<< .merge_file_Yy8mb8
->>>>>>> .merge_file_Fa2hNm
-- [Template Email](./EMAIL_TEMPLATES.md) - Struttura e utilizzo dei template email
-- [Best Practices Email](./EMAIL_BEST_PRACTICES.md) - Linee guida per le email
-- [Template Responsivi](./RESPONSIVE_EMAIL_TEMPLATES.md) - Implementazione di template email responsivi
-
-### Canali di Notifica
-- [Implementazione Canali](./NOTIFICATION_CHANNELS_IMPLEMENTATION.md) - Implementazione dei canali di notifica
-- [SMS](./SMS_IMPLEMENTATION.md) - Implementazione del canale SMS
-- [WhatsApp](./WHATSAPP_CHANNEL.md) - Implementazione del canale WhatsApp
-- [Telegram](./TELEGRAM_CHANNEL.md) - Implementazione del canale Telegram
-=======
 - [Template Email](./email_templates.md) - Struttura e utilizzo dei template email
 - [Best Practices Email](./email_best_practices.md) - Linee guida per le email
 - [Template Responsivi](./responsive_email_templates.md) - Implementazione di template email responsivi
@@ -137,37 +105,19 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 - [SMS](./sms_implementation.md) - Implementazione del canale SMS
 - [WhatsApp](./whatsapp_channel.md) - Implementazione del canale WhatsApp
 - [Telegram](./telegram_channel.md) - Implementazione del canale Telegram
-<<<<<<< .merge_file_zIZSDN
->>>>>>> .merge_file_mcz8yA
-=======
->>>>>>> .merge_file_8DiL0p
->>>>>>> .merge_file_Fa2hNm
+- [Template Email](./email_templates.md) - Struttura e utilizzo dei template email
+- [Best Practices Email](./email_best_practices.md) - Linee guida per le email
+- [Template Responsivi](./responsive_email_templates.md) - Implementazione di template email responsivi
+
+### Canali di Notifica
+- [Implementazione Canali](./notification_channels_implementation.md) - Implementazione dei canali di notifica
+- [SMS](./sms_implementation.md) - Implementazione del canale SMS
+- [WhatsApp](./whatsapp_channel.md) - Implementazione del canale WhatsApp
+- [Telegram](./telegram_channel.md) - Implementazione del canale Telegram
 
 ### Filament UI
 - [Risorse Filament](./filament-resources.md) - Componenti Filament Resources
 - [Pagine Filament](./filament-pages.md) - Componenti Filament Pages
-<<<<<<< .merge_file_zIZSDN
-<<<<<<< .merge_file_PZHdqR
-=======
-<<<<<<< .merge_file_Yy8mb8
->>>>>>> .merge_file_Fa2hNm
-- [Convenzioni Filament](./FILAMENT_EXTENSION_PATTERN.md) - Pattern di estensione per Filament
-
-### Configurazione
-- [Struttura Config](./CONFIG_STRUCTURE.md) - Struttura dei file di configurazione
-- [Configurazione SMS](./SMS_CONFIG_STRUCTURE.md) - Struttura della configurazione SMS
-- [Principi di Configurazione](./CONFIGURATIONS_USAGE_PRINCIPLES.md) - Principi per l'utilizzo delle configurazioni
-
-### Pattern e Architettura
-- [Pattern Factory](./FACTORY_PATTERN_ANALYSIS.md) - Analisi del pattern Factory
-- [Risoluzione Dinamica delle Classi](./DYNAMIC_CLASS_RESOLUTION.md) - Pattern di risoluzione dinamica delle classi
-- [Queueable Actions](./queueable-action.md) - Utilizzo di Spatie Queueable Actions
-
-### Standard e Traduzioni
-- [Convenzioni di Naming](./NAMING_CONVENTIONS.md) - Standard per i nomi di file e classi
-- [Traduzioni](./translations.md) - Sistema di traduzioni
-- [Standard Traduzioni](./TRANSLATION_STANDARDS.md) - Standard per le chiavi di traduzione
-=======
 - [Convenzioni Filament](./filament_extension_pattern.md) - Pattern di estensione per Filament
 
 ### Configurazione
@@ -184,30 +134,29 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 - [Convenzioni di Naming](./naming_conventions.md) - Standard per i nomi di file e classi
 - [Traduzioni](./translations.md) - Sistema di traduzioni
 - [Standard Traduzioni](./translation_standards.md) - Standard per le chiavi di traduzione
-<<<<<<< .merge_file_zIZSDN
->>>>>>> .merge_file_mcz8yA
-=======
->>>>>>> .merge_file_8DiL0p
->>>>>>> .merge_file_Fa2hNm
+- [Convenzioni Filament](./filament_extension_pattern.md) - Pattern di estensione per Filament
+
+### Configurazione
+- [Struttura Config](./config_structure.md) - Struttura dei file di configurazione
+- [Configurazione SMS](./sms_config_structure.md) - Struttura della configurazione SMS
+- [Principi di Configurazione](./configurations_usage_principles.md) - Principi per l'utilizzo delle configurazioni
+
+### Pattern e Architettura
+- [Pattern Factory](./factory_pattern_analysis.md) - Analisi del pattern Factory
+- [Risoluzione Dinamica delle Classi](./dynamic_class_resolution.md) - Pattern di risoluzione dinamica delle classi
+- [Queueable Actions](./queueable-action.md) - Utilizzo di Spatie Queueable Actions
+
+### Standard e Traduzioni
+- [Convenzioni di Naming](./naming_conventions.md) - Standard per i nomi di file e classi
+- [Traduzioni](./translations.md) - Sistema di traduzioni
+- [Standard Traduzioni](./translation_standards.md) - Standard per le chiavi di traduzione
 
 ### Testing e Qualità
 - [PHPStan Level 10](./phpstan-level10-analysis.md) - Analisi e correzioni per PHPStan Level 10
 - [Quality Improvements](./quality-improvements-2025-01-06.md) - Riepilogo miglioramenti qualità codice
 - [Migration Fixes Summary](./migration-fixes-summary.md) - Correzioni migrazioni e server
 - [Troubleshooting](./troubleshooting.md) - Risoluzione problemi comuni (ParseError, PHPStan, etc.)
-<<<<<<< .merge_file_zIZSDN
-<<<<<<< .merge_file_PZHdqR
-- [Testing](./TESTING.md) - Strategie e approcci per il testing
-=======
 - [Testing](./testing.md) - Strategie e approcci per il testing
->>>>>>> .merge_file_mcz8yA
-=======
-<<<<<<< .merge_file_Yy8mb8
-- [Testing](./TESTING.md) - Strategie e approcci per il testing
-=======
-- [Testing](./testing.md) - Strategie e approcci per il testing
->>>>>>> .merge_file_8DiL0p
->>>>>>> .merge_file_Fa2hNm
 
 ## Linee Guida per l'Implementazione
 
@@ -243,27 +192,16 @@ Implementare una gestione robusta degli errori per gestire i fallimenti nella co
 ## Sottocartelle
 
 ### Mail Templates
-<<<<<<< .merge_file_zIZSDN
-<<<<<<< .merge_file_PZHdqR
-=======
-<<<<<<< .merge_file_Yy8mb8
->>>>>>> .merge_file_Fa2hNm
-- [Index](./mail-templates/INDEX.md) - Indice della documentazione sui template email
-- [Implementazione Slug](./mail-templates/MAIL_TEMPLATE_SLUG_IMPLEMENTATION.md) - Implementazione del campo slug
-
-### Notifications
-- [Index](./notifications/INDEX.md) - Indice della documentazione sulle notifiche
-=======
 - [Index](./mail-templates/index.md) - Indice della documentazione sui template email
-- [Implementazione Slug](./mail-templates/MAIL_TEMPLATE_SLUG_IMPLEMENTATION.md) - Implementazione del campo slug
+- [Implementazione Slug](./mail-templates/mail_template_slug_implementation.md) - Implementazione del campo slug
 
 ### Notifications
 - [Index](./notifications/index.md) - Indice della documentazione sulle notifiche
-<<<<<<< .merge_file_zIZSDN
->>>>>>> .merge_file_mcz8yA
-=======
->>>>>>> .merge_file_8DiL0p
->>>>>>> .merge_file_Fa2hNm
+- [Index](./mail-templates/index.md) - Indice della documentazione sui template email
+- [Implementazione Slug](./mail-templates/mail_template_slug_implementation.md) - Implementazione del campo slug
+
+### Notifications
+- [Index](./notifications/index.md) - Indice della documentazione sulle notifiche
 
 ## Note sulla Manutenzione
 Questa documentazione viene aggiornata regolarmente. Prima di apportare modifiche al codice, consultare la documentazione pertinente e aggiornare i documenti correlati.

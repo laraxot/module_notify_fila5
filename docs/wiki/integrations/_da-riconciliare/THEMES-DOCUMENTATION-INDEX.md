@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # Theme Documentation Master Index
@@ -30,7 +30,7 @@ Connects all theme docs with bidirectional links and visual architecture.
 **Core Documentation:**
 - [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md) - Start here
 - [Design Comuni Integration](../laravel/Themes/Sixteen/docs/design-comuni-integration.md)
-- [Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
+- [Component Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md)
 - [Layout Architecture](../laravel/Themes/Sixteen/docs/layout-hierarchy.md)
 
 **Directory Structure:**
@@ -328,7 +328,7 @@ Typography:
 
 | File | Purpose | View |
 |------|---------|------|
-| `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md) |
+| `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/component_catalog.md) |
 | `components/navigation.md` | Navigation components | [View](../laravel/Themes/Sixteen/docs/components/navigation.md) |
 | `components/forms.md` | Form components | [View](../laravel/Themes/Sixteen/docs/components/forms.md) |
 | `components/blocks.md` | Content blocks | [View](../laravel/Themes/Sixteen/docs/components/blocks.md) |
@@ -458,29 +458,15 @@ public_html/assets/
 
 ## See Also
 
-<<<<<<< .merge_file_yHnsS3
-<<<<<<< .merge_file_rKC9pr
-=======
-<<<<<<< .merge_file_XNEn2U
-- **Architecture Diagrams:** [ARCHITECTURE-DIAGRAMS.md](ARCHITECTURE-DIAGRAMS.md)
-- **Module Docs Index:** [MODULE_DOCS_INDEX.md](MODULE_DOCS_INDEX.md)
-=======
-<<<<<<< .merge_file_AqyXse
->>>>>>> .merge_file_g1MTVP
-- **Architecture Diagrams:** [ARCHITECTURE-DIAGRAMS.md](ARCHITECTURE-DIAGRAMS.md)
-- **Module Docs Index:** [MODULE_DOCS_INDEX.md](MODULE_DOCS_INDEX.md)
-=======
+- **Architecture Diagrams:** [ARCHITECTURE-DIAGRAMS.md](architecture-diagrams.md)
+- **Module Docs Index:** [MODULE_DOCS_INDEX.md](module_docs_index.md)
+- **Architecture Diagrams:** [ARCHITECTURE-DIAGRAMS.md](architecture-diagrams.md)
+- **Module Docs Index:** [MODULE_DOCS_INDEX.md](module_docs_index.md)
 - **Architecture Diagrams:** [architecture-diagrams.md](architecture-diagrams.md)
 - **Module Docs Index:** [MODULE_DOCS_INDEX.md](module_docs_index.md)
-<<<<<<< .merge_file_yHnsS3
->>>>>>> .merge_file_ehVmBW
-=======
->>>>>>> .merge_file_XsRdD8
->>>>>>> .merge_file_CpMEQN
->>>>>>> .merge_file_g1MTVP
 - **Master Index:** [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md)
-- **Code Quality:** [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
-- **Framework Rules:** [../laravel/CLAUDE.md](../laravel/CLAUDE.md)
+- **Code Quality:** [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
+- **Framework Rules:** [../laravel/CLAUDE.md](../laravel/claude.md)
 
 ---
 

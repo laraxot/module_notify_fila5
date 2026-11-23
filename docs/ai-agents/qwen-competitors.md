@@ -3,7 +3,7 @@ title: "qwen competitors"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "qwen competitors"
 issues: []
 discussions: []
@@ -98,17 +98,5 @@ discussions: []
 ## 🔗 Link
 
 - [Indice QWEN](./qwen-split-index.md)
-<<<<<<< .merge_file_z9ij68
-<<<<<<< .merge_file_HQi7Sv
-- [QWEN.md originale](../../QWEN.md)
-=======
-- [qwen.md originale](../../qwen.md)
->>>>>>> .merge_file_laWXlU
-=======
-<<<<<<< .merge_file_B6iFNN
-- [QWEN.md originale](../../QWEN.md)
-=======
-- [qwen.md originale](../../qwen.md)
->>>>>>> .merge_file_ZG0Ka1
->>>>>>> .merge_file_DAn82h
+- [QWEN.md originale](../../qwen.md)
 - [Index principale](./index.md)

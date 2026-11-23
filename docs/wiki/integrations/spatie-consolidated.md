@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 status: draft
 ---
 
@@ -596,8 +596,8 @@ Nonostante i potenziali svantaggi, i benefici superano i costi di implementazion
 ## Collegamenti Correlati
 
 - [Documentazione Spatie Mail Templates](https://github.com/spatie/laravel-database-mail-templates)
-- [Sistema di Template Email](./EMAIL_TEMPLATES.md)
-- [Email per i Dottori](./DOCTOR_EMAILS.md)
+- [Sistema di Template Email](./email_templates.md)
+- [Email per i Dottori](./doctor_emails.md)
 - [Filament Resources](./filament-resources.md)
 - [Sistema di Template Email](../../email_templates.md)
 - [Email per i Dottori](../../doctor_emails.md)
@@ -953,8 +953,8 @@ Questa guida illustra come utilizzare la classe `SpatieEmail` per inviare email 
 ## Collegamenti correlati
 
 - [README del modulo Notify](./README.md)
-- [Documentazione Email Templates](./EMAIL_TEMPLATES.md)
-- [Email Specifiche per Dottori](./DOCTOR_EMAILS.md)
+- [Documentazione Email Templates](./email_templates.md)
+- [Email Specifiche per Dottori](./doctor_emails.md)
 - [Implementazione Database Mail](./database-mail.md)
 - [Documentazione Centrale](../../../../docs/collegamenti-documentazione.md)
 - [Modulo Xot](../../../Xot/docs/README.md)
@@ -1764,19 +1764,8 @@ Schema::table('mail_templates', function (Blueprint $table) {
 - [Spatie Laravel Translatable Docs](https://spatie.be/docs/laravel-translatable/v6/introduction)
 
 ### Documentazione Interna
-<<<<<<< .merge_file_js7Vei
-<<<<<<< .merge_file_Fz2Ulf
 - [Errore Plugin Not Registered](../../errori/plugin-spatie-translatable-not-registered.md)
-- [Lang Module README](../../lang/docs/readme.md)
-=======
->>>>>>> .merge_file_kMp1f1
-=======
-<<<<<<< .merge_file_2rPwNe
-- [Errore Plugin Not Registered](../../errori/plugin-spatie-translatable-not-registered.md)
-- [Lang Module README](../../lang/docs/readme.md)
-=======
->>>>>>> .merge_file_UmUtvY
->>>>>>> .merge_file_bhhtco
+- [Lang Module README](../../lang/docs/README.md)
 - [Errore Plugin Not Registered](../../errori/plugin-spatie-translatable-not-registered.md)
 - [Lang Module README](../../lang/docs/README.md)
 - [Errore Plugin Not Registered](../../errori/plugin-spatie-translatable-not-registered.md)
@@ -1788,7 +1777,6 @@ Schema::table('mail_templates', function (Blueprint $table) {
 **Ultimo aggiornamento**: 27 Ottobre 2025  
 **Status**: ✅ PLUGIN REGISTRATO  
 **Compatibilità**: Filament 4.x
-
 
 
 ---
@@ -2042,8 +2030,8 @@ Nonostante i potenziali svantaggi, i benefici superano i costi di implementazion
 ## Collegamenti Correlati
 
 - [Documentazione Spatie Mail Templates](https://github.com/spatie/laravel-database-mail-templates)
-- [Sistema di Template Email](./EMAIL_TEMPLATES.md)
-- [Email per i Dottori](./DOCTOR_EMAILS.md)
+- [Sistema di Template Email](./email_templates.md)
+- [Email per i Dottori](./doctor_emails.md)
 - [Filament Resources](./filament-resources.md)
 - [Sistema di Template Email](../../email_templates.md)
 - [Email per i Dottori](../../doctor_emails.md)
@@ -2096,8 +2084,8 @@ Questa guida illustra come utilizzare la classe `SpatieEmail` per inviare email 
 ## Collegamenti correlati
 
 - [README del modulo Notify](./README.md)
-- [Documentazione Email Templates](./EMAIL_TEMPLATES.md)
-- [Email Specifiche per Dottori](./DOCTOR_EMAILS.md)
+- [Documentazione Email Templates](./email_templates.md)
+- [Email Specifiche per Dottori](./doctor_emails.md)
 - [Implementazione Database Mail](./database-mail.md)
 - [Documentazione Centrale](../../../../docs/collegamenti-documentazione.md)
 - [Modulo Xot](../../../Xot/docs/README.md)

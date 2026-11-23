@@ -3,7 +3,7 @@ title: "conflict resolution smsdriverenum"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "conflict resolution smsdriverenum"
 issues: []
 discussions: []
@@ -226,23 +226,12 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 ## Collegamenti Correlati
 
-<<<<<<< .merge_file_VgF9cu
-<<<<<<< .merge_file_i4eUZj
-=======
-<<<<<<< .merge_file_BTGND5
->>>>>>> .merge_file_0P2xbq
-- [Notify Module](../readme.md)
+- [Notify Module](../README.md)
 - [SMS Configuration](../sms-configuration.md)
 - [Translation Standards](../../lang/docs/translation-standards.md)
-=======
 - [Notify Module](../README.md)
 - [SMS Configuration](../sms-configuration.md)
 - [Translation Standards](../../Lang/docs/translation-standards.md)
-<<<<<<< .merge_file_VgF9cu
->>>>>>> .merge_file_qldDQR
-=======
->>>>>>> .merge_file_8ziHHJ
->>>>>>> .merge_file_0P2xbq
 - [Filament Integration](../../xot/docs/filament-translations.md)
 
 ## Note per Sviluppatori Futuri

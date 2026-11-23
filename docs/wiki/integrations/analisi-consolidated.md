@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 status: draft
 ---
 
@@ -967,8 +967,6 @@ Manutenzione Stradale • Illuminazione • Rifiuti • Verde Pubblico • Fogna
 ---
 
 *"Un progetto solido con fondamenta eccellenti e potenziale straordinario"* 🏆
-
-
 
 
 ---
@@ -13088,7 +13086,7 @@ class TemplatePreview extends Component
 ## 🎯 Documenti Principali (START HERE!)
 
 ### 1. 🏆 MASTER EDITION - Il Documento Definitivo
-📄 **File:** [analisi-metodi-duplicati-MASTER.md](./analisi-metodi-duplicati-MASTER.md)
+📄 **File:** [analisi-metodi-duplicati-MASTER.md](./analisi-metodi-duplicati-master.md)
 
 **Contenuto:**
 - ✅ Dati REALI dal codebase (non stime!)
@@ -13233,18 +13231,8 @@ class TemplatePreview extends Component
 ## 🚀 Percorso di Lettura Consigliato
 
 ### Per Developer che Inizia il Refactoring
-1. 📖 [MASTER EDITION](./analisi-metodi-duplicati-MASTER.md) - Leggere TUTTO (2-3 ore)
-<<<<<<< .merge_file_s7hJ6n
-<<<<<<< .merge_file_xeB4kJ
+1. 📖 [MASTER EDITION](./analisi-metodi-duplicati-master.md) - Leggere TUTTO (2-3 ore)
 2. 📖 [Xot Module](../../analisi-metodi-duplicati.md) - Capire modulo base
-=======
->>>>>>> .merge_file_My75oP
-=======
-<<<<<<< .merge_file_SDaH15
-2. 📖 [Xot Module](../../analisi-metodi-duplicati.md) - Capire modulo base
-=======
->>>>>>> .merge_file_2g3FrG
->>>>>>> .merge_file_0QDcFT
 2. 📖 [Xot Module](../../analisi-metodi-duplicati.md) - Capire modulo base
 2. 📖 [Xot Module](../../analisi-metodi-duplicati.md) - Capire modulo base
 3. 📖 [Comment Module - METODI_DUPLICATI_ANALISI](../Modules/Comment/docs/metodi_duplicati_analisi.md) - Primo test migration
@@ -13259,17 +13247,7 @@ class TemplatePreview extends Component
 ### Per Tech Lead / Architect
 1. 📖 [MASTER EDITION - Implementazioni Concrete](./analisi-metodi-duplicati-MASTER.md#implementazione-concreta-pronta-all-uso) (1 ora)
 2. 📖 [MASTER EDITION - Script Utili](./analisi-metodi-duplicati-MASTER.md#script-utili) (30 min)
-<<<<<<< .merge_file_s7hJ6n
-<<<<<<< .merge_file_xeB4kJ
 3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
-=======
->>>>>>> .merge_file_My75oP
-=======
-<<<<<<< .merge_file_SDaH15
-3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
-=======
->>>>>>> .merge_file_2g3FrG
->>>>>>> .merge_file_0QDcFT
 3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
 3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
 4. 📖 [METODI_DUPLICATI_ANALISI - Filament Details](../Modules/Xot/docs/metodi_duplicati_analisi.md) (1 ora)
@@ -17443,7 +17421,7 @@ class BaseNotification extends Notification
 Per contribuire alla documentazione, seguire le [Linee Guida](../../../../docs/linee-guida-documentazione.md) e le [Regole dei Collegamenti](../../../../docs/regole_collegamenti_documentazione.md).
 
 ## Collegamenti Completi
-Per una lista completa di tutti i collegamenti tra i README.md, consultare il file [README_links.md](../../../../docs/README_links.md).
+Per una lista completa di tutti i collegamenti tra i README.md, consultare il file [README_links.md](../../../../docs/readme_links.md).
 ---
 
 ## analisi-miglioramenti

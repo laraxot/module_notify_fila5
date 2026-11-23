@@ -3,7 +3,7 @@ title: "Laraxot Module Roadmaps - Master Index"
 type: concept
 tags: [module, roadmaps, index]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "module-roadmaps-index laraxot module roadmaps - master index"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -273,21 +273,10 @@ This document provides an index of all module roadmaps in the Laraxot ecosystem.
 
 - [Laraxot Architecture Rules](./laravel/Modules/Xot/docs/laraxot-architecture-rules.md)
 - [Project Roadmap](./project-roadmap-1.md)
-<<<<<<< .merge_file_u6Qiw6
-<<<<<<< .merge_file_CpSMig
-=======
-<<<<<<< .merge_file_GRjeg4
->>>>>>> .merge_file_zaIr9Y
-- [AGENTS.md](./AGENTS.md)
-- [agents.md](./AGENTS.md)
-=======
+- [AGENTS.md](./agents.md)
+- [agents.md](./agents.md)
 - [AGENTS.md](./agents.md)
 - [AGENTS.md](./agents.md)
-<<<<<<< .merge_file_u6Qiw6
->>>>>>> .merge_file_Yc10iU
-=======
->>>>>>> .merge_file_g9SCzz
->>>>>>> .merge_file_zaIr9Y
 - [Getting Started](./quick-start.md)
 
 ## 🤝 Contributing

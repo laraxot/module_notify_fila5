@@ -3,7 +3,7 @@ title: "agents filament migration"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "agents filament migration"
 issues: []
 discussions: []
@@ -84,18 +84,6 @@ composer remove filament/upgrade --dev
 
 - [Indice AGENTS](./agents-split-index.md)
 - [filament-patterns.md](./filament-patterns.md) - Pattern Filament
-- [AGENTS.md originale](../../AGENTS.md)
-<<<<<<< .merge_file_fMJQTL
-<<<<<<< .merge_file_aSg648
+- [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
->>>>>>> .merge_file_beEfwc
-=======
-<<<<<<< .merge_file_vpmsni
-- [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
->>>>>>> .merge_file_iybDsX
->>>>>>> .merge_file_1EqYS6
 - [Index principale](./index.md)

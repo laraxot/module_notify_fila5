@@ -3,7 +3,7 @@ title: "livewire rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "livewire rules"
 issues: []
 discussions: []
@@ -71,22 +71,11 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_CDwOJA
-<<<<<<< .merge_file_kpWwv3
-=======
-<<<<<<< .merge_file_irzTpa
->>>>>>> .merge_file_sfetmJ
-- ← [CLAUDE Index](INDEX.md) — All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md) — Master index
-=======
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_CDwOJA
->>>>>>> .merge_file_Cl0nPa
-=======
->>>>>>> .merge_file_pSnMi6
->>>>>>> .merge_file_sfetmJ
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
-- ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source
+- ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
+- ← [Main AI Docs Index](../index.md) — Master index
+- ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/claude.md) — Original source
 

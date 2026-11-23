@@ -3,7 +3,7 @@ title: "project docs index"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "project docs index"
 issues: []
 discussions: []
@@ -14,7 +14,6 @@ status: draft
 
 Indice generato automaticamente da file markdown in cartelle docs (esclusi vendor/node_modules/archive).
 
-<<<<<<< .merge_file_WZXHNO
 - `.agents/docs/build-and-dev-commands.md` — Build & development commands
 - `.agents/docs/chart-widgets.md` — Chart widgets (Chart.js + Filament v5)
 - `.agents/docs/code-quality-commands.md` — Code quality commands
@@ -33,7 +32,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `.agents/docs/workflow.md` — Development Workflow
 - `.devcontainer/README.md` — README
 - `AGENTS.md` — AGENTS.MD - Development Guidelines
-- `CLAUDE.md` — CLAUDE.md
+- `claude.md` — claude.md
 - `GEMINI.md` — Gemini Project Context: Quaeris Fila4 Mono - Laravel Survey Management System
 - `IFLOW.md` — Quaeris Fila4 Mono - 项目指南
 - `README.md` — Quaeris Fila4 Mono - Laravel Survey Management System
@@ -69,7 +68,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `bashscripts/ai/.agents/` — SSoT condivisa per gli adapter locali. `.cursor`, `.gemini`, `.iflow`, `.windsurf`, `.zai` e gli altri path di root devono puntare qui; non devono esistere cartelle shadow sotto `bashscripts/ai/`.
 - `bashscripts/ai/.phive/README.md` — Phive Configuration
 - `bashscripts/ai/.vscode/README.md` — Visual Studio Code Configuration
-- `bashscripts/ai/CLAUDE.md` — CLAUDE.md
+- `bashscripts/ai/claude.md` — claude.md
 - `bashscripts/ai/IFLOW.md` — Project Overview
 - `bashscripts/analysis/README.md` — Script di Testing
 - `bashscripts/backup/README.md` — Script di Backup
@@ -3093,14 +3092,14 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Lang/docs/conflict-resolution-edittranslationfile-class.md` — Risoluzione Conflitto EditTranslationFile.php (Classe)
 - `laravel/Modules/Lang/docs/conflict-resolution-langserviceprovider.md` — Risoluzione Conflitto LangServiceProvider
 - `laravel/Modules/Lang/docs/conflict-resolution-readtranslationfileaction.md` — Risoluzione Conflitto ReadTranslationFileAction
-- `laravel/Modules/Lang/docs/conflict-resolution-translation-file-syntax-1.md` — Risoluzione Conflitto translation-file-syntax.md
-- `laravel/Modules/Lang/docs/conflict-resolution-translation-file-syntax.md` — Risoluzione Conflitto translation-file-syntax.md
+- `laravel/Modules/Lang/docs/conflict-resolution-translation-file-syntax-1.md` — risoluzione conflitto translation-file-syntax.md
+- `laravel/Modules/Lang/docs/conflict-resolution-translation-file-syntax.md` — risoluzione conflitto translation-file-syntax.md
 - `laravel/Modules/Lang/docs/conflict-resolution-writetranslationfileaction.md` — Risoluzione Conflitto WriteTranslationFileAction
 - `laravel/Modules/Lang/docs/conflicts/php-cs-fixer-dist-resolution.md` — Risoluzione Conflitto in .php-cs-fixer.dist.php
 - `laravel/Modules/Lang/docs/conflicts/php-cs-fixer-resolution.md` — Risoluzione Conflitto in .php-cs-fixer.php
 - `laravel/Modules/Lang/docs/conflicts/translation-model-resolution.md` — Risoluzione Conflitto nel Modello Translation
 - `laravel/Modules/Lang/docs/conflicts/vscode-php-cs-fixer-resolution.md` — Risoluzione Conflitto in .vscode/.php-cs-fixer.php
-- `laravel/Modules/Lang/docs/conflicts-analysis.md` — Analisi Conflitti - README.md
+- `laravel/Modules/Lang/docs/conflicts-analysis.md` — analisi conflitti - readme.md
 - `laravel/Modules/Lang/docs/conflicts.md` — Risoluzione Conflitti - Lang
 - `laravel/Modules/Lang/docs/console-commands.md` — Console Commands - Lang Module
 - `laravel/Modules/Lang/docs/core/architecture.md` — Architettura Modulo Lang
@@ -3641,8 +3640,8 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Media/docs/conflict_resolution_iconmediacolumn.md` — Risoluzione Conflitto IconMediaColumn.php
 - `laravel/Modules/Media/docs/conflict-resolution-convertvideobymediaconvertaction.md` — Risoluzione Conflitti ConvertVideoByMediaConvertAction.php
 - `laravel/Modules/Media/docs/conflict-resolution-iconmediacolumn.md` — Risoluzione Conflitto IconMediaColumn.php
-- `laravel/Modules/Media/docs/conflicts-analysis-1.md` — Analisi Conflitti - README.md
-- `laravel/Modules/Media/docs/conflicts-analysis.md` — Analisi Conflitti - README.md
+- `laravel/Modules/Media/docs/conflicts-analysis-1.md` — analisi conflitti - readme.md
+- `laravel/Modules/Media/docs/conflicts-analysis.md` — analisi conflitti - readme.md
 - `laravel/Modules/Media/docs/conflicts.md` — Risoluzione Conflitti - Media
 - `laravel/Modules/Media/docs/conflitti-merge-risolti-1.md` — Risoluzione dei Conflitti Git nel Modulo Media
 - `laravel/Modules/Media/docs/conflitti-merge-risolti.md` — Risoluzione dei Conflitti Git nel Modulo Media
@@ -4014,7 +4013,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/conflict_resolution_sendsmspage.md` — Risoluzione Conflitti SendSmsPage.php
 - `laravel/Modules/Notify/docs/conflict_resolution_smschannel.md` — Risoluzione Conflitti SmsChannel.php
 - `laravel/Modules/Notify/docs/conflict_resolution_smsdriverenum.md` — Risoluzione Conflitto SmsDriverEnum
-- `laravel/Modules/Notify/docs/conflicts-analysis.md` — Analisi Conflitti - README.md
+- `laravel/Modules/Notify/docs/conflicts-analysis.md` — analisi conflitti - readme.md
 - `laravel/Modules/Notify/docs/conflicts.md` — Risoluzione Conflitti - Notify
 - `laravel/Modules/Notify/docs/conflitti-git.md` — Risoluzione Conflitti Git - Modulo Notify
 - `laravel/Modules/Notify/docs/contact-column-error-fix.md` — Correzione Errori ContactColumn - Modulo Notify
@@ -9459,8 +9458,8 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/templates/base-classes.md` — Template Classi Base - Modulo Xot
 - `laravel/Modules/Xot/docs/templates/git-conflict-composer-json.md` — Template Gestione Conflitti Git - composer.json
 - `laravel/Modules/Xot/docs/templates/git-conflict-package-json.md` — Template Gestione Conflitti Git - package.json
-- `laravel/Modules/Xot/docs/templates/git-conflict-readme-md.md` — Template Gestione Conflitti Git - README.md
-- `laravel/Modules/Xot/docs/templates/git-conflict-subtree-error-resolution.md` — Template Gestione Conflitti Git - git_subtree_error_resolution.md
+- `laravel/Modules/Xot/docs/templates/git-conflict-readme-md.md` — template gestione conflitti git - readme.md
+- `laravel/Modules/Xot/docs/templates/git-conflict-subtree-error-resolution.md` — template gestione conflitti git - git_subtree_error_resolution.md
 - `laravel/Modules/Xot/docs/templates/git-conflict-template.md` — 📝 Documentazione Conflitti Git
 - `laravel/Modules/Xot/docs/tenant.md` — tenant
 - `laravel/Modules/Xot/docs/test-placementlines.md` — Test Placement Guidelines (Xot)
@@ -9900,7 +9899,6 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/docs/troubleshooting.md` — Troubleshooting Guide
 - `laravel/docs/type-contravariance-fixes.md` — Type Contravariance Fixes
 - `laravel/themes/zero/docs/anti-pattern-question-chart-answers-triple-widget.md` — Anti-Pattern: QuestionChartAnswersTripleChartWidget
-=======
 - `.agents/docs/build-and-dev-commands.md`: Build & development commands
 - `.agents/docs/chart-widgets.md`: Chart widgets (Chart.js + Filament v5)
 - `.agents/docs/code-quality-commands.md`: Code quality commands
@@ -9919,26 +9917,15 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `.agents/docs/workflow.md`: Development Workflow
 - `.devcontainer/README.md`: README
 - `AGENTS.md`: AGENTS.MD - Development Guidelines
-- `CLAUDE.md`: CLAUDE.md
-<<<<<<< .merge_file_7lgb9v
-<<<<<<< .merge_file_1sCOY3
-=======
-<<<<<<< .merge_file_mluYQY
->>>>>>> .merge_file_lTLntW
+- `claude.md`: claude.md
 - `GEMINI.md`: Gemini Project Context: <nome progetto> Fila4 Mono - Laravel Survey Management System
 - `IFLOW.md`: <nome progetto> Fila4 Mono - 项目指南
 - `README.md`: <nome progetto> Fila4 Mono - Laravel Survey Management System
 - `GEMINI.md`: Gemini Project Context: App Fila4 Mono - Laravel Survey Management System
-=======
 - `gemini.md`: Gemini Project Context: <nome progetto> Fila4 Mono - Laravel Survey Management System
 - `IFLOW.md`: <nome progetto> Fila4 Mono - 项目指南
 - `README.md`: <nome progetto> Fila4 Mono - Laravel Survey Management System
 - `gemini.md`: Gemini Project Context: App Fila4 Mono - Laravel Survey Management System
-<<<<<<< .merge_file_7lgb9v
->>>>>>> .merge_file_H3ZYxC
-=======
->>>>>>> .merge_file_7s1owv
->>>>>>> .merge_file_lTLntW
 - `IFLOW.md`: App Fila4 Mono - 项目指南
 - `README.md`: App Fila4 Mono - Laravel Survey Management System
 - `bashscripts/README.md`: Git Conflict Resolution Scripts
@@ -9970,7 +9957,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `bashscripts/ai/.agents/`: SSoT condivisa per gli adapter locali. `.cursor`, `.gemini`, `.iflow`, `.windsurf`, `.zai` e gli altri path di root devono puntare qui; non devono esistere cartelle shadow sotto `bashscripts/ai/`.
 - `bashscripts/ai/.phive/README.md`: Phive Configuration
 - `bashscripts/ai/.vscode/README.md`: Visual Studio Code Configuration
-- `bashscripts/ai/CLAUDE.md`: CLAUDE.md
+- `bashscripts/ai/claude.md`: claude.md
 - `bashscripts/ai/IFLOW.md`: Project Overview
 - `bashscripts/analysis/README.md`: Script di Testing
 - `bashscripts/backup/README.md`: Script di Backup
@@ -10246,19 +10233,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `docs/00-modules-coverage-report.md`: Modules Coverage Report
 - `docs/01-documentation-rules.md`: Regole Fondamentali per la Documentazione
 - `docs/AI_CODING_MEMORY.md`: AI Coding Memory - Critical Rules & Patterns
-<<<<<<< .merge_file_7lgb9v
-<<<<<<< .merge_file_1sCOY3
 - `docs/BUGFIX_SUMMARY_2025-10-22_HasXotFactory.md`: 🐛 Bugfix Summary - HasXotFactory Trait Restoration
-=======
-- `docs/BUGFIX_SUMMARY-HasXotFactory.md`: 🐛 Bugfix Summary - HasXotFactory Trait Restoration
->>>>>>> .merge_file_H3ZYxC
-=======
-<<<<<<< .merge_file_mluYQY
-- `docs/BUGFIX_SUMMARY_2025-10-22_HasXotFactory.md`: 🐛 Bugfix Summary - HasXotFactory Trait Restoration
-=======
-- `docs/BUGFIX_SUMMARY-HasXotFactory.md`: 🐛 Bugfix Summary - HasXotFactory Trait Restoration
->>>>>>> .merge_file_7s1owv
->>>>>>> .merge_file_lTLntW
 - `docs/BUGFIX_SUMMARY_2025-10-22_<nome progetto>_Dashboard.md`: 🐛 Bugfix Summary - <nome progetto> Dashboard & Chart Widgets
 - `docs/BUGFIX_SUMMARY_2025-10-22_App_Dashboard.md`: 🐛 Bugfix Summary - App Dashboard & Chart Widgets
 - `docs/DRY-KISS-VIOLATIONS-SUMMARY.md`: DRY and KISS Violations Analysis Report
@@ -10407,19 +10382,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `docs/phpstan-status.md`: Stato Attuale PHPStan - Progetto Laraxot
 - `docs/phpstan_progress_summary.md`: PHPStan Level 10 Enforcement - Complete Session Summary
 - `docs/profile-duplicate-issue-resolution.md`: Profile Duplicate Issue - Risoluzione Completa
-<<<<<<< .merge_file_7lgb9v
-<<<<<<< .merge_file_1sCOY3
 - `docs/progress-report-2025-11-15.md`: Quality Improvement Progress - Session 2 (November 15, 2025)
-=======
-- `docs/progress-report.md`: Quality Improvement Progress - Session 2 (November 15, 2025)
->>>>>>> .merge_file_H3ZYxC
-=======
-<<<<<<< .merge_file_mluYQY
-- `docs/progress-report-2025-11-15.md`: Quality Improvement Progress - Session 2 (November 15, 2025)
-=======
-- `docs/progress-report.md`: Quality Improvement Progress - Session 2 (November 15, 2025)
->>>>>>> .merge_file_7s1owv
->>>>>>> .merge_file_lTLntW
 - `docs/project-overview.md`: 🎯 <nome progetto> Fila4 Mono - Panoramica Progetto
 - `docs/<nome progetto>-widget-week-complete-summary.md`: <nome progetto> Widget Settimana - Implementazione Completa Finale
 - `docs/<nome progetto>-widget-week-final-summary.md`: <nome progetto> - Widget Settimana e Ottimizzazione Query: Implementazione Completa
@@ -13039,14 +13002,14 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Lang/docs/conflict-resolution-edittranslationfile-class.md`: Risoluzione Conflitto EditTranslationFile.php (Classe)
 - `laravel/Modules/Lang/docs/conflict-resolution-langserviceprovider.md`: Risoluzione Conflitto LangServiceProvider
 - `laravel/Modules/Lang/docs/conflict-resolution-readtranslationfileaction.md`: Risoluzione Conflitto ReadTranslationFileAction
-- `laravel/Modules/Lang/docs/conflict-resolution-translation-file-syntax-1.md`: Risoluzione Conflitto translation-file-syntax.md
-- `laravel/Modules/Lang/docs/conflict-resolution-translation-file-syntax.md`: Risoluzione Conflitto translation-file-syntax.md
+- `laravel/Modules/Lang/docs/conflict-resolution-translation-file-syntax-1.md`: risoluzione conflitto translation-file-syntax.md
+- `laravel/Modules/Lang/docs/conflict-resolution-translation-file-syntax.md`: risoluzione conflitto translation-file-syntax.md
 - `laravel/Modules/Lang/docs/conflict-resolution-writetranslationfileaction.md`: Risoluzione Conflitto WriteTranslationFileAction
 - `laravel/Modules/Lang/docs/conflicts/php-cs-fixer-dist-resolution.md`: Risoluzione Conflitto in .php-cs-fixer.dist.php
 - `laravel/Modules/Lang/docs/conflicts/php-cs-fixer-resolution.md`: Risoluzione Conflitto in .php-cs-fixer.php
 - `laravel/Modules/Lang/docs/conflicts/translation-model-resolution.md`: Risoluzione Conflitto nel Modello Translation
 - `laravel/Modules/Lang/docs/conflicts/vscode-php-cs-fixer-resolution.md`: Risoluzione Conflitto in .vscode/.php-cs-fixer.php
-- `laravel/Modules/Lang/docs/conflicts-analysis.md`: Analisi Conflitti - README.md
+- `laravel/Modules/Lang/docs/conflicts-analysis.md`: analisi conflitti - readme.md
 - `laravel/Modules/Lang/docs/conflicts.md`: Risoluzione Conflitti - Lang
 - `laravel/Modules/Lang/docs/console-commands.md`: Console Commands - Lang Module
 - `laravel/Modules/Lang/docs/core/architecture.md`: Architettura Modulo Lang
@@ -13596,8 +13559,8 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Media/docs/conflict_resolution_iconmediacolumn.md`: Risoluzione Conflitto IconMediaColumn.php
 - `laravel/Modules/Media/docs/conflict-resolution-convertvideobymediaconvertaction.md`: Risoluzione Conflitti ConvertVideoByMediaConvertAction.php
 - `laravel/Modules/Media/docs/conflict-resolution-iconmediacolumn.md`: Risoluzione Conflitto IconMediaColumn.php
-- `laravel/Modules/Media/docs/conflicts-analysis-1.md`: Analisi Conflitti - README.md
-- `laravel/Modules/Media/docs/conflicts-analysis.md`: Analisi Conflitti - README.md
+- `laravel/Modules/Media/docs/conflicts-analysis-1.md`: analisi conflitti - readme.md
+- `laravel/Modules/Media/docs/conflicts-analysis.md`: analisi conflitti - readme.md
 - `laravel/Modules/Media/docs/conflicts.md`: Risoluzione Conflitti - Media
 - `laravel/Modules/Media/docs/conflitti-merge-risolti.md`: Risoluzione dei Conflitti Git nel Modulo Media
 - `laravel/Modules/Media/docs/conflitti-merge-risolti.md`: Risoluzione dei Conflitti Git nel Modulo Media
@@ -14009,7 +13972,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/conflict_resolution_sendsmspage.md`: Risoluzione Conflitti SendSmsPage.php
 - `laravel/Modules/Notify/docs/conflict_resolution_smschannel.md`: Risoluzione Conflitti SmsChannel.php
 - `laravel/Modules/Notify/docs/conflict_resolution_smsdriverenum.md`: Risoluzione Conflitto SmsDriverEnum
-- `laravel/Modules/Notify/docs/conflicts-analysis.md`: Analisi Conflitti - README.md
+- `laravel/Modules/Notify/docs/conflicts-analysis.md`: analisi conflitti - readme.md
 - `laravel/Modules/Notify/docs/conflicts.md`: Risoluzione Conflitti - Notify
 - `laravel/Modules/Notify/docs/conflitti-git.md`: Risoluzione Conflitti Git - Modulo Notify
 - `laravel/Modules/Notify/docs/contact-column-error-fix.md`: Correzione Errori ContactColumn - Modulo Notify
@@ -19494,8 +19457,8 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/templates/base-classes.md`: Template Classi Base - Modulo Xot
 - `laravel/Modules/Xot/docs/templates/git-conflict-composer-json.md`: Template Gestione Conflitti Git - composer.json
 - `laravel/Modules/Xot/docs/templates/git-conflict-package-json.md`: Template Gestione Conflitti Git - package.json
-- `laravel/Modules/Xot/docs/templates/git-conflict-readme-md.md`: Template Gestione Conflitti Git - README.md
-- `laravel/Modules/Xot/docs/templates/git-conflict-subtree-error-resolution.md`: Template Gestione Conflitti Git - git_subtree_error_resolution.md
+- `laravel/Modules/Xot/docs/templates/git-conflict-readme-md.md`: template gestione conflitti git - readme.md
+- `laravel/Modules/Xot/docs/templates/git-conflict-subtree-error-resolution.md`: template gestione conflitti git - git_subtree_error_resolution.md
 - `laravel/Modules/Xot/docs/templates/git-conflict-template.md`: 📝 Documentazione Conflitti Git
 - `laravel/Modules/Xot/docs/tenant.md`: tenant
 - `laravel/Modules/Xot/docs/test-placementlines.md`: Test Placement Guidelines (Xot)
@@ -19892,19 +19855,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/docs/readme-pattern-template.md`: 📋 README Pattern Template - MODULO CONVINCENTE E STUPEFACENTE
 - `laravel/docs/roadmap-global-summary.md`: Roadmap Globale - Riepilogo Completo Moduli e Temi
 - `laravel/docs/roadmap-index.md`: Laraxot Framework - Roadmaps Index
-<<<<<<< .merge_file_7lgb9v
-<<<<<<< .merge_file_1sCOY3
 - `laravel/docs/security.md`: Sicurezza nel Progetto <nome progetto>
-=======
-- `laravel/docs/SECURITY.md`: Sicurezza nel Progetto <nome progetto>
->>>>>>> .merge_file_H3ZYxC
-=======
-<<<<<<< .merge_file_mluYQY
-- `laravel/docs/security.md`: Sicurezza nel Progetto <nome progetto>
-=======
-- `laravel/docs/SECURITY.md`: Sicurezza nel Progetto <nome progetto>
->>>>>>> .merge_file_7s1owv
->>>>>>> .merge_file_lTLntW
 - `laravel/docs/simple-chartwidget-dual-labels-fix-completion-summary.md`: SimpleChartWidget Dual Labels Fix - Completion Summary
 - `laravel/docs/simple-chartwidget-dual-labels-pattern.md`: SimpleChartWidget Dual Labels Pattern - Implementation Guide
 - `laravel/docs/skills.md`: Skills e Agent Capabilities - Documentazione Principale
@@ -19917,19 +19868,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/docs/readme-pattern-template.md`: 📋 README Pattern Template - MODULO CONVINCENTE E STUPEFACENTE
 - `laravel/docs/roadmap-global-summary.md`: Roadmap Globale - Riepilogo Completo Moduli e Temi
 - `laravel/docs/roadmap-index.md`: Laraxot Framework - Roadmaps Index
-<<<<<<< .merge_file_7lgb9v
-<<<<<<< .merge_file_1sCOY3
 - `laravel/docs/security.md`: Sicurezza nel Progetto <nome progetto>
-=======
-- `laravel/docs/SECURITY.md`: Sicurezza nel Progetto <nome progetto>
->>>>>>> .merge_file_H3ZYxC
-=======
-<<<<<<< .merge_file_mluYQY
-- `laravel/docs/security.md`: Sicurezza nel Progetto <nome progetto>
-=======
-- `laravel/docs/SECURITY.md`: Sicurezza nel Progetto <nome progetto>
->>>>>>> .merge_file_7s1owv
->>>>>>> .merge_file_lTLntW
 - `laravel/docs/simple-chartwidget-dual-labels-fix-completion-summary.md`: SimpleChartWidget Dual Labels Fix - Completion Summary
 - `laravel/docs/simple-chartwidget-dual-labels-pattern.md`: SimpleChartWidget Dual Labels Pattern - Implementation Guide
 - `laravel/docs/skills.md`: Skills e Agent Capabilities - Documentazione Principale
@@ -19960,7 +19899,3 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/docs/troubleshooting.md`: Troubleshooting Guide
 - `laravel/docs/type-contravariance-fixes.md`: Type Contravariance Fixes
 - `laravel/themes/zero/docs/anti-pattern-question-chart-answers-triple-widget.md`: Anti-Pattern: QuestionChartAnswersTripleChartWidget
-<<<<<<< .merge_file_mluYQY
-=======
->>>>>>> .merge_file_hrNQA0
->>>>>>> .merge_file_7s1owv

@@ -3,7 +3,7 @@ title: "php rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "php rules"
 issues: []
 discussions: []
@@ -59,25 +59,14 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_32JjV3
-<<<<<<< .merge_file_PCJXVK
-=======
-<<<<<<< .merge_file_qe0A03
->>>>>>> .merge_file_J4Cjr8
-- ← [GEMINI Index](INDEX.md) — All Gemini guidelines
-- ← [Main AI Docs Index](../INDEX.md) — Master index
 - ← [GEMINI Index](index.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
-- ← [../../../../laravel/GEMINI.md](../../../../laravel/../../../../laravel/GEMINI.md) — Original source
-=======
+- ← [GEMINI Index](index.md) — All Gemini guidelines
+- ← [Main AI Docs Index](../index.md) — Master index
+- ← [../../../../laravel/GEMINI.md](../../../../laravel/../../../../laravel/gemini.md) — Original source
 - ← [GEMINI Index](index.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [GEMINI Index](index.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/gemini.md](../../../../laravel/../../../../laravel/gemini.md) — Original source
-<<<<<<< .merge_file_32JjV3
->>>>>>> .merge_file_z3l6pL
-=======
->>>>>>> .merge_file_XPpuFz
->>>>>>> .merge_file_J4Cjr8
 

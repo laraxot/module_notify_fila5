@@ -3,7 +3,7 @@ title: "resource slug implementation"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "resource slug implementation"
 issues: []
 discussions: []
@@ -177,21 +177,9 @@ return [
 
 - [Implementazione del Modello](model_slug_implementation.md)
 - [Struttura della Migrazione](migration_structure.md)
-<<<<<<< .merge_file_kqjrNo
-<<<<<<< .merge_file_Ci8QLq
-- [Guida alla Migrazione](../MAIL_TEMPLATE_MIGRATION_GUIDE.md)
-=======
 - [Guida alla Migrazione](../mail_template_migration_guide.md)
->>>>>>> .merge_file_FuRiLI
-=======
-<<<<<<< .merge_file_uXdoDK
-- [Guida alla Migrazione](../MAIL_TEMPLATE_MIGRATION_GUIDE.md)
-=======
-- [Guida alla Migrazione](../mail_template_migration_guide.md)
->>>>>>> .merge_file_QQcPxB
->>>>>>> .merge_file_V70Hh1
 - [Implementazione del Modello](./model_slug_implementation.md)
 - [Struttura della Migrazione](./migration_structure.md)
 - [Guida alla Migrazione](../mail_template_migration_guide.md)
-- [Convenzioni Filament](../../../../docs/FILAMENT_CONVENTIONS.md)
-- [Regole per Filament](../../../../docs/FILAMENT_RULES.md)
+- [Convenzioni Filament](../../../../docs/filament_conventions.md)
+- [Regole per Filament](../../../../docs/filament_rules.md)

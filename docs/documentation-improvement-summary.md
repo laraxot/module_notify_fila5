@@ -3,11 +3,10 @@ title: "documentation improvement summary 2026 03"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "documentation improvement summary 2026 03"
 issues: []
 discussions: []
-<<<<<<< .merge_file_qX2u5L
 ---
 
 # Documentation Improvement Summary - 2026-03-13
@@ -60,19 +59,19 @@ Successfully implemented a comprehensive documentation governance framework and 
 
 ### Core Documentation
 
-1. **[DOCUMENTATION_GOVERNANCE.md](docs/DOCUMENTATION_GOVERNANCE.md)**
+1. **[DOCUMENTATION_GOVERNANCE.md](docs/documentation_governance.md)**
    - Comprehensive governance framework
    - Standards for all documentation
    - Quality metrics and KPIs
    - Maintenance workflows
 
-2. **[MASTER_DOCUMENTATION_INDEX.md](docs/MASTER_DOCUMENTATION_INDEX.md)**
+2. **[MASTER_DOCUMENTATION_INDEX.md](docs/master_documentation_index.md)**
    - Central navigation hub
    - Links to all module docs
    - Links to all theme docs
    - Categorized by topic
 
-3. **[DOCUMENTATION_ANALYSIS_AND_IMPROVEMENT_PLAN.md](docs/DOCUMENTATION_ANALYSIS_AND_IMPROVEMENT_PLAN.md)**
+3. **[DOCUMENTATION_ANALYSIS_AND_IMPROVEMENT_PLAN.md](docs/documentation_analysis_and_improvement_plan.md)**
    - Detailed analysis of current state
    - Identified issues across 3,646 files
    - Implementation plan with timelines
@@ -80,7 +79,7 @@ Successfully implemented a comprehensive documentation governance framework and 
 
 ### Skills
 
-4. **[laravel/.github/skills/documentation-management/SKILL.md](laravel/.github/skills/documentation-management/SKILL.md)**
+4. **[laravel/.github/skills/documentation-management/SKILL.md](laravel/.github/skills/documentation-management/skill.md)**
    - Documentation management skill
    - When to apply
    - Quality checks
@@ -311,9 +310,9 @@ grep -r "Last Updated" laravel/Modules/*/docs/ --include="*.md" | wc -l
 ## 📚 Resources
 
 ### Documentation
-- [Governance Framework](docs/DOCUMENTATION_GOVERNANCE.md)
-- [Master Index](docs/MASTER_DOCUMENTATION_INDEX.md)
-- [Improvement Plan](docs/DOCUMENTATION_ANALYSIS_AND_IMPROVEMENT_PLAN.md)
+- [Governance Framework](docs/documentation_governance.md)
+- [Master Index](docs/master_documentation_index.md)
+- [Improvement Plan](docs/documentation_analysis_and_improvement_plan.md)
 
 ### Rules
 - [AGENTS.md](agents.md) - Full standards
@@ -321,7 +320,7 @@ grep -r "Last Updated" laravel/Modules/*/docs/ --include="*.md" | wc -l
 - [.windsurfrules](.windsurfrules) - IDE rules
 
 ### Skills
-- [Documentation Management](laravel/.github/skills/documentation-management/SKILL.md)
+- [Documentation Management](laravel/.github/skills/documentation-management/skill.md)
 
 ### GitHub
 - Issue #6: Governance Framework
@@ -385,24 +384,3 @@ ls laravel/.github/skills/documentation-management/SKILL.md
 **Priority**: High
 
 *This summary is maintained in git. For latest status, check repository.*
-=======
-title: "DOCUMENTATION_IMPROVEMENT_SUMMARY_2026-03-13"
-type: concept
-tags: [deprecated]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "documentation_improvement_summary_2026-03-13 deprecated"
-status: deprecated
-related:
-  - "./00-index-1.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
-  - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
-  - "./action-plan-immediate.md"
----
-
-> Questo file è stato rinominato in [documentation-improvement-summary.md](documentation-improvement-summary.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
->>>>>>> .merge_file_UevK1R

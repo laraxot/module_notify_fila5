@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, notifications]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione notifications index indice documentazione notifiche index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -22,21 +22,10 @@ status: draft
 
 ## Collegamenti Correlati
 - [Indice Documentazione Notify](../index.md)
-<<<<<<< .merge_file_fLV2VV
-<<<<<<< .merge_file_WneFDe
-=======
-<<<<<<< .merge_file_UWhsJs
->>>>>>> .merge_file_ASvYm4
-- [README Modulo Notify](../readme.md)
-- [Documentazione Generale <nome progetto>](../../../../../../docs/readme.md)
-=======
 - [README Modulo Notify](../README.md)
 - [Documentazione Generale <nome progetto>](../../../../../../docs/README.md)
-<<<<<<< .merge_file_fLV2VV
->>>>>>> .merge_file_pIoklq
-=======
->>>>>>> .merge_file_r6RN7Z
->>>>>>> .merge_file_ASvYm4
+- [README Modulo Notify](../README.md)
+- [Documentazione Generale <nome progetto>](../../../../../../docs/README.md)
 - [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../../docs/collegamenti-documentazione.md)
 

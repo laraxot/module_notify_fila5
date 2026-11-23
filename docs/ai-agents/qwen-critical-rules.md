@@ -3,7 +3,7 @@ title: "qwen critical rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "qwen critical rules"
 issues: []
 discussions: []
@@ -175,17 +175,5 @@ namespace::context.collection.element.type
 
 - [Indice QWEN](./qwen-split-index.md)
 - [critical-rules.md](./critical-rules.md)
-<<<<<<< .merge_file_LhzQiU
-<<<<<<< .merge_file_MslmoS
-- [QWEN.md originale](../../QWEN.md)
-=======
-- [qwen.md originale](../../qwen.md)
->>>>>>> .merge_file_Ehq1sv
-=======
-<<<<<<< .merge_file_bCFzHQ
-- [QWEN.md originale](../../QWEN.md)
-=======
-- [qwen.md originale](../../qwen.md)
->>>>>>> .merge_file_YuS4dH
->>>>>>> .merge_file_YfXsfz
+- [QWEN.md originale](../../qwen.md)
 - [Index principale](./index.md)

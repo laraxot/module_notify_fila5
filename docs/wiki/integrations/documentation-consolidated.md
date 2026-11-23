@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 status: draft
 ---
 
@@ -221,7 +221,7 @@ The <nome progetto> platform has extensive documentation across modules and them
 
 3. **Update Governance**
    - Finalize documentation governance
-   - Add to AGENTS.md
+   - add to agents.md
    - Add to .windsurfrules
 
 ### Priority 3: Medium (Week 4)
@@ -459,7 +459,7 @@ echo "  snake_case: $(find laravel/Modules/*/docs/ -name '*_*.md' | wc -l)"
 ## 📚 Related Documents
 
 - [documentation-governance.md](documentation-governance.md) - Governance framework
-- [AGENTS.md](../../../AGENTS.md) - Agent guidelines
+- [AGENTS.md](../../../agents.md) - Agent guidelines
 - [AGENTS.md](../../agents.md) - Agent guidelines
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
 
@@ -754,15 +754,15 @@ Xot (Core) ◄──────────────────────
 | Quick start | [Copilot Inst.](../../.github/copilot-instructions.md) | [Architecture](architecture-diagrams.md) | Your task |
 | Quick start | [Copilot Inst.](../../../.github/copilot-instructions.md) | [Architecture](architecture-diagrams.md) | Your task |
 | Module overview | [Module Index](module-docs-index.md) | `Modules/{Name}/docs/00-index-1.md` | Details |
-| Theme overview | [Theme Index](THEMES_documentation-index.md) | `Themes/{Name}/docs/00-index-1.md` | Details |
-| Create content | [Cms Docs](../laravel/Modules/Cms/docs/) | [Block Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md) | Examples |
+| Theme overview | [Theme Index](themes_documentation-index.md) | `Themes/{Name}/docs/00-index-1.md` | Details |
+| Create content | [Cms Docs](../laravel/Modules/Cms/docs/) | [Block Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md) | Examples |
 | Add component | [Component Guide](../laravel/Themes/Sixteen/docs/guides/adding-components.md) | [Layout Hierarchy](../laravel/Themes/Sixteen/docs/layout-hierarchy.md) | Code |
 | Authentication | [User Docs](../laravel/Modules/User/docs/) | [Auth Guide](../laravel/Modules/User/docs/guides/) | Examples |
 | Handle files | [Media Docs](../laravel/Modules/Media/docs/) | [File Upload](../laravel/Modules/Media/docs/guides/) | Examples |
 | Send notifications | [Notify Docs](../laravel/Modules/Notify/docs/) | [Channels](../laravel/Modules/Notify/docs/guides/) | Examples |
 | Track changes | [Activity Docs](../laravel/Modules/Activity/docs/) | [Audit Trail](../laravel/Modules/Activity/docs/guides/) | Examples |
-| Code standards | [CLAUDE.md](../laravel/CLAUDE.md) | [Copilot Inst.](../../.github/copilot-instructions.md) | Review |
-| Code standards | [CLAUDE.md](../laravel/CLAUDE.md) | [Copilot Inst.](../../../.github/copilot-instructions.md) | Review |
+| Code standards | [CLAUDE.md](../laravel/claude.md) | [Copilot Inst.](../../.github/copilot-instructions.md) | Review |
+| Code standards | [CLAUDE.md](../laravel/claude.md) | [Copilot Inst.](../../../.github/copilot-instructions.md) | Review |
 | Architecture | [Architecture](architecture-diagrams.md) | [Design Comuni](../laravel/Themes/Sixteen/docs/design-comuni/) | Deep dive |
 
 ---
@@ -925,9 +925,9 @@ laravel/Themes/
 
 - **System Architecture** → [architecture-diagrams.md](architecture-diagrams.md)
 - **Module Development** → [module-docs-index.md](module-docs-index.md)
-- **Theme Development** → [THEMES_documentation-index.md](THEMES_documentation-index.md)
-- **Code Quality** → [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
-- **Framework Rules** → [laravel/CLAUDE.md](../laravel/CLAUDE.md)
+- **Theme Development** → [THEMES_documentation-index.md](themes_documentation-index.md)
+- **Code Quality** → [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
+- **Framework Rules** → [laravel/CLAUDE.md](../laravel/claude.md)
 - **Copilot Usage** → [.github/copilot-instructions.md](../../.github/copilot-instructions.md)
 - **Copilot Usage** → [.github/copilot-instructions.md](../../../.github/copilot-instructions.md)
 - **Design Comuni** → Search for `DESIGN_COMUNI_` files
@@ -1033,7 +1033,7 @@ Connected Via:
 1. Start: [Copilot Instructions](../../.github/copilot-instructions.md)
 1. Start: [Copilot Instructions](../../../.github/copilot-instructions.md)
 2. Understand: [Architecture Diagrams](architecture-diagrams.md)
-3. Explore: [Module Index](module-docs-index.md) or [Theme Index](THEMES_documentation-index.md)
+3. Explore: [Module Index](module-docs-index.md) or [Theme Index](themes_documentation-index.md)
 4. Deep Dive: Relevant module/theme 00-index.md
 5. Implement: Using guides and examples
 6. Validate: Against CLAUDE.md standards
@@ -1043,7 +1043,7 @@ Connected Via:
 1. Start: [Architecture Diagrams](architecture-diagrams.md)
 2. Understand: [Module Relationships](module-docs-index.md#cross-module-communication)
 3. Design: Using module/theme structure
-4. Review: [Code Quality Standards](CODE_QUALITY_STANDARDS.md)
+4. Review: [Code Quality Standards](code_quality_standards.md)
 5. Validate: Against framework rules in CLAUDE.md
 
 ### For New Project Members
@@ -1540,7 +1540,7 @@ jobs:
 
 ## 📚 Related Documents
 
-- [AGENTS.md](../../../AGENTS.md) - Agent guidelines
+- [AGENTS.md](../../../agents.md) - Agent guidelines
 - [AGENTS.md](../../agents.md) - Agent guidelines
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
 - [documentation-index.md](../../../docs/documentation-index.md) - Master index
@@ -2210,7 +2210,7 @@ Successfully implemented a comprehensive documentation governance framework and 
    - Quality metrics and KPIs
    - Maintenance workflows
 
-2. **[MASTER_documentation-index.md](docs/MASTER_documentation-index.md)**
+2. **[MASTER_documentation-index.md](docs/master_documentation-index.md)**
    - Central navigation hub
    - Links to all module docs
    - Links to all theme docs
@@ -2225,7 +2225,7 @@ Successfully implemented a comprehensive documentation governance framework and 
 
 ### Skills
 
-4. **[laravel/.github/skills/documentation-management/SKILL.md](laravel/.github/skills/documentation-management/SKILL.md)**
+4. **[laravel/.github/skills/documentation-management/SKILL.md](laravel/.github/skills/documentation-management/skill.md)**
    - Documentation management skill
    - When to apply
    - Quality checks
@@ -2233,7 +2233,7 @@ Successfully implemented a comprehensive documentation governance framework and 
 
 ### Rules Updates
 
-5. **[AGENTS.md](AGENTS.md)** - Updated
+5. **[AGENTS.md](agents.md)** - Updated
    - Added documentation governance section
    - No temporal strings rule
    - File naming conventions
@@ -2453,18 +2453,18 @@ grep -r "Last Updated" laravel/Modules/*/docs/ --include="*.md" | wc -l
 
 ### Documentation
 - [Governance Framework](docs/documentation-governance.md)
-- [Master Index](docs/MASTER_documentation-index.md)
+- [Master Index](docs/master_documentation-index.md)
 - [Improvement Plan](docs/documentation-analysis-and-improvement-plan.md)
 - [Governance Framework](../../documentation-governance.md)
-- [Master Index](docs/MASTER_documentation-index.md)
+- [Master Index](docs/master_documentation-index.md)
 - [Improvement Plan](../../documentation-analysis-and-improvement-plan.md)
 
 ### Rules
-- [AGENTS.md](AGENTS.md) - Full standards
+- [AGENTS.md](agents.md) - Full standards
 - [.windsurfrules](.windsurfrules) - IDE rules
 
 ### Skills
-- [Documentation Management](laravel/.github/skills/documentation-management/SKILL.md)
+- [Documentation Management](laravel/.github/skills/documentation-management/skill.md)
 
 ### GitHub
 - Issue #6: Governance Framework
@@ -2615,19 +2615,13 @@ related:
 - [README Principale](./README.md) - Panoramica progetto completa
 - [Analisi Super Mucca](./super-mucca-docs-analysis.md) - Report qualità documentazione
 - [Architecture](./architecture-analysis.md) - Analisi architetturale
-<<<<<<< .merge_file_NAq9Nw
-=======
-<<<<<<< .merge_file_2bFLZP
 - [Roadmap](./master-roadmap-historic.md) - Piano sviluppo 2025
-=======
->>>>>>> .merge_file_dlh1H4
 - [Roadmap](../../master-roadmap-2025.md) - Piano sviluppo 2025
 - [Roadmap](../../master-roadmap-2025.md) - Piano sviluppo 2025
->>>>>>> .merge_file_jMVz5D
 
 ### Guide Rapide
 - [Quick Start](./quick-start.md) - Guida avvio rapido
-- [Contributing](./CONTRIBUTING.md) - Come contribuire
+- [Contributing](./contributing.md) - Come contribuire
 - [Troubleshooting](./troubleshooting/README.md) - Risoluzione problemi
 
 ---
@@ -2875,7 +2869,7 @@ related:
 ## 📝 Changelog & Versioning
 
 ### Version History
-- [Changelog](./CHANGELOG.md) - Storico modifiche
+- [Changelog](./changelog.md) - Storico modifiche
 - [Versioning Strategy](./versioning.md) - Strategia versioning
 - [Migration Guides](./migrations/README.md) - Guide migrazione
 
@@ -2884,8 +2878,8 @@ related:
 ## 🤝 Contributing
 
 ### Contribution Guidelines
-- [How to Contribute](./CONTRIBUTING.md) - Come contribuire
-- [Code of Conduct](./CODE_OF_CONDUCT.md) - Codice condotta
+- [How to Contribute](./contributing.md) - Come contribuire
+- [Code of Conduct](./code_of_conduct.md) - Codice condotta
 - [Pull Request Template](./.github/pull_request_template.md) - Template PR
 
 ---
@@ -3374,9 +3368,9 @@ Start at theme index:
 
 - [Master Index](docs/module-docs-index.md) - Central navigation
 - [Master Index](../../module-docs-index.md) - Central navigation
-- [BMad Workflow](_bmad-output/BMAD-WORKFLOW-COMPLETE.md) - BMad summary
+- [BMad Workflow](_bmad-output/bmad-workflow-complete.md) - BMad summary
 - [Layout Architecture](Themes/Sixteen/docs/layout-architecture.md) - Theme layouts
-- [Vite Manifest Fix](Themes/Sixteen/docs/VITE_MANIFEST_FIX_COMPLETE.md) - Build fix
+- [Vite Manifest Fix](Themes/Sixteen/docs/vite_manifest_fix_complete.md) - Build fix
 - [PHPStan + Layout](Themes/Sixteen/docs/phpstan-layout-fix-complete.md) - Combined summary
 
 ---

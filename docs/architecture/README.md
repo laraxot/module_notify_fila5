@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, architecture]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione architecture readme architettura progetto - indice index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,23 +13,12 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_VkRr9T
-<<<<<<< .merge_file_utVqh5
-=======
-<<<<<<< .merge_file_svhQ7K
->>>>>>> .merge_file_bylZjw
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
-<<<<<<< .merge_file_VkRr9T
->>>>>>> .merge_file_ZlF9af
-=======
->>>>>>> .merge_file_GgSsm3
->>>>>>> .merge_file_bylZjw
+  - ../notifications/README.md
+  - ../integrations/README.md
+  - ../templates/README.md
 ---
 # Architettura Progetto - Indice
 

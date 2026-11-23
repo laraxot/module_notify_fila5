@@ -3,7 +3,7 @@ title: "full stack developer"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "full stack developer"
 issues: []
 discussions: []
@@ -103,17 +103,5 @@ discussions: []
 - ← [Agents Index](index.md) — All 10 BMad agents
 - ← [Tasks Index](../../tasks/index.md) — 22 reusable tasks
 - ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_Wu7urq
-<<<<<<< .merge_file_o7UKLZ
 - ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
-=======
-- ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
->>>>>>> .merge_file_2VdNsW
-=======
-<<<<<<< .merge_file_F6BVSa
-- ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
-=======
-- ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
->>>>>>> .merge_file_RKLx78
->>>>>>> .merge_file_qXaSHD
 

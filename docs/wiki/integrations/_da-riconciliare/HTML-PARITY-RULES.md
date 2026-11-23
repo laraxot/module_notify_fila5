@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # HTML Parity Analysis Rules
@@ -398,24 +398,8 @@ trans('<nome progetto>::segnalazione.heading.title.label')
 
 - [Translation Conventions](./translation-conventions.md)
 - [Blade Architecture](../laravel/CLAUDE.md#blade-components)
-<<<<<<< .merge_file_ei7yMy
-<<<<<<< .merge_file_xQmtY3
-- [Agnostic Scripts](./AGNOSTIC_DOCUMENTATION_RULE.md)
-=======
 - [Agnostic Scripts](./agnostic_documentation_rule.md)
->>>>>>> .merge_file_3aEdbD
-=======
-<<<<<<< .merge_file_4Y2Rvo
-- [Agnostic Scripts](./AGNOSTIC_DOCUMENTATION_RULE.md)
-=======
-<<<<<<< .merge_file_RLifSc
-- [Agnostic Scripts](./AGNOSTIC_DOCUMENTATION_RULE.md)
-=======
-- [Agnostic Scripts](./agnostic_documentation_rule.md)
->>>>>>> .merge_file_SG8vOi
->>>>>>> .merge_file_KF5OJF
->>>>>>> .merge_file_uphOi5
-- [Multi-Agent Coordination](./MULTI_AGENT_COORDINATION_RULES.md)
+- [Multi-Agent Coordination](./multi_agent_coordination_rules.md)
 
 ---
 

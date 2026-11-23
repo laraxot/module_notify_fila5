@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione .obsidian readme obsidian setup guide index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,23 +13,12 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_jbzZ2d
-<<<<<<< .merge_file_sPaYce
-=======
-<<<<<<< .merge_file_cfh1uA
->>>>>>> .merge_file_U4wwCd
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
-<<<<<<< .merge_file_jbzZ2d
->>>>>>> .merge_file_8UkRjY
-=======
->>>>>>> .merge_file_WDRZFS
->>>>>>> .merge_file_U4wwCd
+  - ../notifications/README.md
+  - ../integrations/README.md
+  - ../templates/README.md
 ---
 # Obsidian Setup Guide
 
@@ -204,5 +193,5 @@ LIMIT 10
 ## Related Documentation
 
 - [LLM Wiki Integration Guide](../wiki/README.md)
-- [Agent Instructions](../wiki/AGENTS.md)
+- [Agent Instructions](../wiki/agents.md)
 - [Wiki Overview](../wiki/overview.md)

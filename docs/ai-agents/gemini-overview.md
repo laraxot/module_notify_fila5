@@ -3,7 +3,7 @@ title: "gemini overview"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "gemini overview"
 issues: []
 discussions: []
@@ -81,17 +81,5 @@ composer run test
 ## 🔗 Link
 
 - [Indice GEMINI](./gemini-split-index.md)
-<<<<<<< .merge_file_UiIC2T
-<<<<<<< .merge_file_w0Jcze
-- [GEMINI.md originale](../../GEMINI.md)
-=======
-- [gemini.md originale](../../gemini.md)
->>>>>>> .merge_file_rYcBxS
-=======
-<<<<<<< .merge_file_aQqsce
-- [GEMINI.md originale](../../GEMINI.md)
-=======
-- [gemini.md originale](../../gemini.md)
->>>>>>> .merge_file_4bqmia
->>>>>>> .merge_file_B1r78e
+- [GEMINI.md originale](../../gemini.md)
 - [Index principale](./index.md)

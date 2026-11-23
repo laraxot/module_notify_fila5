@@ -3,7 +3,7 @@ title: "spatie email slug proposal"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "spatie email slug proposal"
 issues: []
 discussions: []
@@ -255,21 +255,10 @@ Nonostante i potenziali svantaggi, i benefici superano i costi di implementazion
 ## Collegamenti Correlati
 
 - [Documentazione Spatie Mail Templates](https://github.com/spatie/laravel-database-mail-templates)
-<<<<<<< .merge_file_yBZP00
-<<<<<<< .merge_file_vv3CCA
-=======
-<<<<<<< .merge_file_sxGT18
->>>>>>> .merge_file_KmgDcv
-- [Sistema di Template Email](./EMAIL_TEMPLATES.md)
-- [Email per i Dottori](./DOCTOR_EMAILS.md)
-=======
 - [Sistema di Template Email](./email_templates.md)
 - [Email per i Dottori](./doctor_emails.md)
-<<<<<<< .merge_file_yBZP00
->>>>>>> .merge_file_xXjMEh
-=======
->>>>>>> .merge_file_AgAIgd
->>>>>>> .merge_file_KmgDcv
+- [Sistema di Template Email](./email_templates.md)
+- [Email per i Dottori](./doctor_emails.md)
 - [Filament Resources](./filament-resources.md)
 
 ## Implementazione Migrazione

@@ -4,10 +4,11 @@ type: docs/bmad
 module: Notify
 scope: documentation
 bmad_version: 1.0
-updated: 2026-10-06
+updated: 2026-11-23
 status: stale
 tags: [docs, notify, wiki]
 qmd: "**indice documentazione modulo notify** notify"
+created: 2026-11-23
 ---
 
 > Nota 2026-10-14 (docs-audit): Variante di maiuscole di wiki/00-index.md, stesso testo; l'indice operativo e' ../00-index.md. Contenuto non riscritto, verificare prima di usarlo.
@@ -47,19 +48,7 @@ qmd: "**indice documentazione modulo notify** notify"
 - 🔄 **[Queue Management](../monitoring.md)** - Monitoraggio delle code e dei fallback.
 
 ## 🧪 **Qualità e Sviluppo**
-<<<<<<< .merge_file_RkzYPx
-<<<<<<< .merge_file_PZ3OL5
 - ✅ **[PHPStan Analysis](../phpstan-fixes.md)** - Report di conformità Level 10.
-=======
-- ✅ **[PHPStan Analysis](../PHPSTAN-FIXES.md)** - Report di conformità Level 10.
->>>>>>> .merge_file_TOECyt
-=======
-<<<<<<< .merge_file_n3Vo8J
-- ✅ **[PHPStan Analysis](../phpstan-fixes.md)** - Report di conformità Level 10.
-=======
-- ✅ **[PHPStan Analysis](../PHPSTAN-FIXES.md)** - Report di conformità Level 10.
->>>>>>> .merge_file_WiYfAz
->>>>>>> .merge_file_VcEtpU
 - 🚨 **[PHPStan Cluster 2026-03-10](../phpstan-cluster.md)** - Modelli canonici mancanti per log/canali e impatto su factory/controller.
 - 🧭 **[No Orphan Http Controllers](../no-orphan-http-controllers.md)** - I controller web senza route o boundary chiaro non devono restare nel modulo.
 - 🚫 **[No NotificationTrackingController](../no-notification-tracking-controller.md)** - Il tracking notifiche non deve vivere in un controller HTTP legacy.

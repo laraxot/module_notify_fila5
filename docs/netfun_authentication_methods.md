@@ -3,7 +3,7 @@ title: "netfun authentication methods"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "netfun authentication methods"
 issues: []
 discussions: []
@@ -76,21 +76,10 @@ public function send($notifiable, Notification $notification)
 
 ## Collegamenti
 
-<<<<<<< .merge_file_0DI4Wu
-<<<<<<< .merge_file_cBpG8c
-=======
-<<<<<<< .merge_file_wRzMR9
->>>>>>> .merge_file_BsKgPj
-- [Documentazione Netfun SMS Channel](./SMS_NETFUN_CHANNEL.md)
-- [Requisiti di Configurazione Netfun](./NETFUN_CONFIG_REQUIREMENTS.md)
-=======
 - [Documentazione Netfun SMS Channel](./sms_netfun_channel.md)
 - [Requisiti di Configurazione Netfun](./netfun_config_requirements.md)
-<<<<<<< .merge_file_0DI4Wu
->>>>>>> .merge_file_0Gt5P7
-=======
->>>>>>> .merge_file_ym22go
->>>>>>> .merge_file_BsKgPj
+- [Documentazione Netfun SMS Channel](./sms_netfun_channel.md)
+- [Requisiti di Configurazione Netfun](./netfun_config_requirements.md)
 
 ---
 

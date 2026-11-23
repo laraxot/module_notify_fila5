@@ -3,7 +3,7 @@ title: "module architecture"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "module architecture"
 issues: []
 discussions: []
@@ -72,18 +72,6 @@ class User extends Illuminate\Database\Eloquent\Model
 **Precedente:** [Project Context](project-context.md) | **Successivo:** [Code Style](code-style.md)
 
 **Di ritorno:**
-- [CLAUDE.md - Architecture Section](../../CLAUDE.md)
-- [AGENTS.md - Module Architecture Section](../../AGENTS.md)
-<<<<<<< .merge_file_KFbLhu
-<<<<<<< .merge_file_TfYuLi
+- [CLAUDE.md - Architecture Section](../../claude.md)
+- [AGENTS.md - Module Architecture Section](../../agents.md)
 - [agents.md - Module Architecture Section](../../agents.md)
-=======
-- [AGENTS.md - Module Architecture Section](../../AGENTS.md)
->>>>>>> .merge_file_iknwzy
-=======
-<<<<<<< .merge_file_8rxZqg
-- [agents.md - Module Architecture Section](../../agents.md)
-=======
-- [AGENTS.md - Module Architecture Section](../../AGENTS.md)
->>>>>>> .merge_file_w9z4na
->>>>>>> .merge_file_2pY7Gx

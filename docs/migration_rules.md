@@ -3,7 +3,7 @@ title: "migration rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "migration rules"
 issues: []
 discussions: []
@@ -192,22 +192,10 @@ return new class () extends XotBaseMigration {
 
 ## Collegamenti Correlati
 
-<<<<<<< .merge_file_jVSrXw
-<<<<<<< .merge_file_joxetd
-- [Documentazione XotBaseMigration](../../Xot/docs/rules/LARAXOT-RULES.md)
-=======
 - [Documentazione XotBaseMigration](../../Xot/docs/rules/laraxot-rules.md)
->>>>>>> .merge_file_3rh85x
-=======
-<<<<<<< .merge_file_btlku1
-- [Documentazione XotBaseMigration](../../Xot/docs/rules/LARAXOT-RULES.md)
-=======
-- [Documentazione XotBaseMigration](../../Xot/docs/rules/laraxot-rules.md)
->>>>>>> .merge_file_kcRTat
->>>>>>> .merge_file_elz9Qu
 - [Standard Migrazioni](../../../docs/regole/standard_migrazioni.md)
 - [Best Practices Database](../../../docs/best-practices/database.md)
-- [Gestione Errori](./ERROR_HANDLING.md)
+- [Gestione Errori](./error_handling.md)
 
 ## Supporto
 

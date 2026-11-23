@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, roadmap]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione roadmap readme notify module roadmap index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,23 +13,12 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_Wyijgm
-<<<<<<< .merge_file_oY6cr0
-=======
-<<<<<<< .merge_file_mpnqyj
->>>>>>> .merge_file_ypaKCU
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
-<<<<<<< .merge_file_Wyijgm
->>>>>>> .merge_file_uceTs9
-=======
->>>>>>> .merge_file_O1U3FE
->>>>>>> .merge_file_ypaKCU
+  - ../notifications/README.md
+  - ../integrations/README.md
+  - ../templates/README.md
 ---
 # Notify Module Roadmap
 

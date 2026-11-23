@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, outputs]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione outputs readme llm wiki outputs index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,23 +13,12 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_rZQXql
-<<<<<<< .merge_file_W1EgwJ
-=======
-<<<<<<< .merge_file_VzdFg8
->>>>>>> .merge_file_UU0yr1
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
-<<<<<<< .merge_file_rZQXql
->>>>>>> .merge_file_mjId9v
-=======
->>>>>>> .merge_file_ZZsydM
->>>>>>> .merge_file_UU0yr1
+  - ../notifications/README.md
+  - ../integrations/README.md
+  - ../templates/README.md
 ---
 # LLM Wiki Outputs
 

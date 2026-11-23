@@ -3,7 +3,7 @@ title: "filament resource pages architecture"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "filament resource pages architecture"
 issues: []
 discussions: []
@@ -126,21 +126,10 @@ find Modules -type f -name "*.php" -path "*/Filament/Resources/*/Pages/*" -exec 
 ## Riferimenti
 
 - [Filament Resources Documentation](https://filamentphp.com/docs/3.x/panels/resources/getting-started)
-<<<<<<< .merge_file_IOik3c
-<<<<<<< .merge_file_THs68d
-=======
-<<<<<<< .merge_file_GdHiYo
->>>>>>> .merge_file_bHD040
-- [ XotBase Architecture](./FILAMENT_XOT_ARCHITECTURE.md)
-- [<nome progetto> XotBase Architecture](./FILAMENT_XOT_ARCHITECTURE.md)
-=======
 - [ XotBase Architecture](./filament_xot_architecture.md)
 - [<nome progetto> XotBase Architecture](./filament_xot_architecture.md)
-<<<<<<< .merge_file_IOik3c
->>>>>>> .merge_file_JMIZ1M
-=======
->>>>>>> .merge_file_jUaLSS
->>>>>>> .merge_file_bHD040
+- [ XotBase Architecture](./filament_xot_architecture.md)
+- [<nome progetto> XotBase Architecture](./filament_xot_architecture.md)
 - [Pattern Architetturali in Laravel](https://laravel.com/docs/architecture)
 # Architettura delle Pagine di Risorse Filament
 
@@ -257,17 +246,5 @@ find Modules -type f -name "*.php" -path "*/Filament/Resources/*/Pages/*" -exec 
 ## Riferimenti
 
 - [Filament Resources Documentation](https://filamentphp.com/docs/3.x/panels/resources/getting-started)
-<<<<<<< .merge_file_IOik3c
-<<<<<<< .merge_file_THs68d
-- [<main module> XotBase Architecture](./FILAMENT_XOT_ARCHITECTURE.md)
-=======
 - [<main module> XotBase Architecture](./filament_xot_architecture.md)
->>>>>>> .merge_file_JMIZ1M
-=======
-<<<<<<< .merge_file_GdHiYo
-- [<main module> XotBase Architecture](./FILAMENT_XOT_ARCHITECTURE.md)
-=======
-- [<main module> XotBase Architecture](./filament_xot_architecture.md)
->>>>>>> .merge_file_jUaLSS
->>>>>>> .merge_file_bHD040
 - [Pattern Architetturali in Laravel](https://laravel.com/docs/architecture)

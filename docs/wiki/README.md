@@ -5,7 +5,7 @@ type: index
 tags: [notify, docs, wiki]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione wiki readme fixcity llm wiki index readme frontmatter qmd search"
 qmd: "notify documentazione wiki readme laraxot llm wiki index readme frontmatter qmd search"
 issues:
@@ -15,23 +15,12 @@ discussions:
 related:
   - ../README.md
   - index.md
-<<<<<<< .merge_file_UaCfOo
-<<<<<<< .merge_file_WJb8kd
-=======
-<<<<<<< .merge_file_QQIuQc
->>>>>>> .merge_file_iHyjHb
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
-<<<<<<< .merge_file_UaCfOo
->>>>>>> .merge_file_YTPjVS
-=======
->>>>>>> .merge_file_ehAFGm
->>>>>>> .merge_file_iHyjHb
+  - ../notifications/README.md
+  - ../integrations/README.md
+  - ../templates/README.md
 ---
 # FixCity LLM Wiki
 # Notify LLM Wiki

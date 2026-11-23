@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, spatie-email]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione spatie email index documentazione spatieemail index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,23 +13,12 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_22kKip
-<<<<<<< .merge_file_0dMYD3
-=======
-<<<<<<< .merge_file_2tDOmV
->>>>>>> .merge_file_WOim58
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
-<<<<<<< .merge_file_22kKip
->>>>>>> .merge_file_dCKukI
-=======
->>>>>>> .merge_file_bN9Jn8
->>>>>>> .merge_file_WOim58
+  - ../notifications/README.md
+  - ../integrations/README.md
+  - ../templates/README.md
 ---
 # Documentazione SpatieEmail
 

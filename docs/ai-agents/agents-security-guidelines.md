@@ -3,7 +3,7 @@ title: "agents security guidelines"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "agents security guidelines"
 issues: []
 discussions: []
@@ -60,19 +60,7 @@ discussions: []
 ## 🔗 Link
 
 - [Indice AGENTS](./agents-split-index.md)
-- [laravel-security-audit skill available](../../.opencode/skills/laravel-security-audit/SKILL.md)
-- [AGENTS.md originale](../../AGENTS.md)
-<<<<<<< .merge_file_PZt2H3
-<<<<<<< .merge_file_jgyKUn
+- [laravel-security-audit skill available](../../.opencode/skills/laravel-security-audit/skill.md)
+- [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
->>>>>>> .merge_file_UhJSVZ
-=======
-<<<<<<< .merge_file_eh5G7t
-- [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
->>>>>>> .merge_file_nbh2Y9
->>>>>>> .merge_file_HjfmPY
 - [Index principale](./index.md)

@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # 🚀 NOTIFY - GUIDA RAPIDA SVILUPPATORI
@@ -507,25 +507,9 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 ## 🔗 LINK UTILI
 
 ### Documentazione
-<<<<<<< .merge_file_f3y5cI
-<<<<<<< .merge_file_Gr9ZEg
-- **[Indice Documentazione](./DOCUMENTATION_INDEX.md)**
-=======
 - **[Indice Documentazione](./documentation_index.md)**
->>>>>>> .merge_file_vV13NI
-=======
-<<<<<<< .merge_file_5yiULv
-- **[Indice Documentazione](./DOCUMENTATION_INDEX.md)**
-=======
-<<<<<<< .merge_file_sCN6yj
-- **[Indice Documentazione](./DOCUMENTATION_INDEX.md)**
-=======
-- **[Indice Documentazione](./documentation_index.md)**
->>>>>>> .merge_file_GBNDZw
->>>>>>> .merge_file_EI098s
->>>>>>> .merge_file_ZyfqEJ
-- **[Roadmap Status](./ROADMAP_STATUS_SUMMARY.md)**
-- **[Documentation Status](./project_docs/DOCUMENTATION_STATUS.md)**
+- **[Roadmap Status](./roadmap_status_summary.md)**
+- **[Documentation Status](./project_docs/documentation_status.md)**
 
 ### Framework
 - **[Laravel Docs](https://laravel.com/docs/11.x)**

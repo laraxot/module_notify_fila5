@@ -3,7 +3,7 @@ title: "scrum master"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "scrum master"
 issues: []
 discussions: []
@@ -56,9 +56,9 @@ persona:
 # All commands require * prefix when used (e.g., *help)
 commands:
   - help: Show numbered list of the following commands to allow selection
-  - correct-course: Execute task correct-course.md
-  - draft: Execute task create-next-story.md
-  - story-checklist: Execute task execute-checklist.md with checklist story-draft-checklist.md
+  - correct-course: execute task correct-course.md
+  - draft: execute task create-next-story.md
+  - story-checklist: execute task execute-checklist.md with checklist story-draft-checklist.md
   - exit: Say goodbye as the Scrum Master, and then abandon inhabiting this persona
 dependencies:
   checklists:
@@ -87,17 +87,5 @@ discussions: []
 - ← [Agents Index](index.md) — All 10 BMad agents
 - ← [Tasks Index](../../tasks/index.md) — 22 reusable tasks
 - ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_40yt4w
-<<<<<<< .merge_file_5qbP1V
 - ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
-=======
-- ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
->>>>>>> .merge_file_rYr5G8
-=======
-<<<<<<< .merge_file_gDwQaT
-- ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
-=======
-- ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
->>>>>>> .merge_file_yg8pFZ
->>>>>>> .merge_file_N4SoWX
 

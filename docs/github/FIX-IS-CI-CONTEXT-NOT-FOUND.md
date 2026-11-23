@@ -3,7 +3,7 @@ title: "FIX IS CI CONTEXT NOT FOUND"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "FIX IS CI CONTEXT NOT FOUND"
 issues: []
 discussions: []
@@ -194,32 +194,16 @@ bashscripts/git/subtrees/sync_remote_repo.sh laraxot
 
 | Documento | Scopo |
 |-----------|-------|
-| [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/DIRECTORY_STRUCTURE.md) | Path corretti |
-| [TROUBLESHOOTING.md](bashscripts/docs/git/TROUBLESHOOTING.md) | Risoluzione errori |
+| [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/directory_structure.md) | Path corretti |
+| [TROUBLESHOOTING.md](bashscripts/docs/git/troubleshooting.md) | Risoluzione errori |
 | [README.md](bashscripts/docs/git/README.md) | Index documentazione |
-<<<<<<< .merge_file_R8T9zO
-<<<<<<< .merge_file_759nlQ
-| [SYNC_REMOTE_REPO_COORDINATION.md](bashscripts/docs/git/SYNC_REMOTE_REPO_COORDINATION.md) | Coordineamento agenti |
-=======
-| [sync_remote_repo_coordination.md](bashscripts/docs/git/sync_remote_repo_coordination.md) | Coordineamento agenti |
->>>>>>> .merge_file_kugqCB
-=======
-<<<<<<< .merge_file_9XFcVG
-| [SYNC_REMOTE_REPO_COORDINATION.md](bashscripts/docs/git/SYNC_REMOTE_REPO_COORDINATION.md) | Coordineamento agenti |
-=======
-<<<<<<< .merge_file_vu5fTz
-| [SYNC_REMOTE_REPO_COORDINATION.md](bashscripts/docs/git/SYNC_REMOTE_REPO_COORDINATION.md) | Coordineamento agenti |
-=======
-| [sync_remote_repo_coordination.md](bashscripts/docs/git/sync_remote_repo_coordination.md) | Coordineamento agenti |
->>>>>>> .merge_file_OYKYHJ
->>>>>>> .merge_file_Dx26wm
->>>>>>> .merge_file_YQw2PI
+| [SYNC_REMOTE_REPO_COORDINATION.md](bashscripts/docs/git/sync_remote_repo_coordination.md) | Coordineamento agenti |
 
 ### Se gli Errori Persistono
 
 1. **Verifica path**: Usa solo `bashscripts/git/subtrees/`
 2. **Controlla librerie**: `ls bashscripts/lib/`
-3. **Leggi troubleshooting**: [TROUBLESHOOTING.md](bashscripts/docs/git/TROUBLESHOOTING.md)
+3. **Leggi troubleshooting**: [TROUBLESHOOTING.md](bashscripts/docs/git/troubleshooting.md)
 4. **Apri issue**: [GitHub Issues](https://github.com/laraxot/bashscripts_fila5/issues)
 
 ---
@@ -259,23 +243,7 @@ Creare documenti per:
 
 ### Prima di Lavorare su Questo Script
 
-<<<<<<< .merge_file_R8T9zO
-<<<<<<< .merge_file_759nlQ
 1. ✅ Leggi `SYNC_REMOTE_REPO_COORDINATION.md`
-=======
-1. ✅ Leggi `sync_remote_repo_coordination.md`
->>>>>>> .merge_file_kugqCB
-=======
-<<<<<<< .merge_file_9XFcVG
-1. ✅ Leggi `SYNC_REMOTE_REPO_COORDINATION.md`
-=======
-<<<<<<< .merge_file_vu5fTz
-1. ✅ Leggi `SYNC_REMOTE_REPO_COORDINATION.md`
-=======
-1. ✅ Leggi `sync_remote_repo_coordination.md`
->>>>>>> .merge_file_OYKYHJ
->>>>>>> .merge_file_Dx26wm
->>>>>>> .merge_file_YQw2PI
 2. ✅ Verifica path corretto: `bashscripts/git/subtrees/`
 3. ✅ Controlla che `bashscripts/subtrees/` sia eliminato
 4. ✅ Testa con `bash -n script.sh`
@@ -336,8 +304,8 @@ bashscripts/git/subtrees/sync_remote_repo.sh  # ✅ USE THIS
 ```
 
 ### Documentation
-- [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/DIRECTORY_STRUCTURE.md) - Correct paths
-- [TROUBLESHOOTING.md](bashscripts/docs/git/TROUBLESHOOTING.md) - Error resolution
+- [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/directory_structure.md) - Correct paths
+- [TROUBLESHOOTING.md](bashscripts/docs/git/troubleshooting.md) - Error resolution
 
 **Status**: ✅ RESOLVED  
 **Date**: 2026-03-13  

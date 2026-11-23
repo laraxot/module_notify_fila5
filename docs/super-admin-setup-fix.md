@@ -3,17 +3,15 @@ title: "super admin setup fix 2025 10"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "super admin setup fix 2025 10"
 issues: []
 discussions: []
-<<<<<<< .merge_file_jzc00c
-=======
 title: "super-admin-setup-fix-2025-10-15"
 type: concept
 tags: [deprecated]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "super-admin-setup-fix-2025-10-15 deprecated"
 status: deprecated
 related:
@@ -25,7 +23,6 @@ related:
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
->>>>>>> .merge_file_ty5tWG
 ---
 
 # Fix Super Admin Setup - Tabella Roles Mancante

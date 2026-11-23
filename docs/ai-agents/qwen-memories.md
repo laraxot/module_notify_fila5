@@ -3,7 +3,7 @@ title: "qwen memories"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "qwen memories"
 issues: []
 discussions: []
@@ -244,17 +244,5 @@ Usare `cinematic-particles` per background hero:
 
 - [Indice QWEN](./qwen-split-index.md)
 - [memories.md](./memories.md) - Più memorie
-<<<<<<< .merge_file_0eVn2G
-<<<<<<< .merge_file_K1dSN5
-- [QWEN.md originale](../../QWEN.md)
-=======
-- [qwen.md originale](../../qwen.md)
->>>>>>> .merge_file_zXr10m
-=======
-<<<<<<< .merge_file_6Yt28z
-- [QWEN.md originale](../../QWEN.md)
-=======
-- [qwen.md originale](../../qwen.md)
->>>>>>> .merge_file_QgHLyO
->>>>>>> .merge_file_isS1U8
+- [QWEN.md originale](../../qwen.md)
 - [Index principale](./index.md)

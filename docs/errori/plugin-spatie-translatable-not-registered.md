@@ -3,7 +3,7 @@ title: "plugin spatie translatable not registered"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "plugin spatie translatable not registered"
 issues: []
 discussions: []
@@ -373,19 +373,7 @@ Prima di usare `LangBase*`:
 - [Spatie Laravel Translatable](https://spatie.be/docs/laravel-translatable/v6/introduction)
 
 ### Documentazione Interna
-<<<<<<< .merge_file_DxySJH
-<<<<<<< .merge_file_Xi2gHn
-- [Lang Module README](../../../lang/docs/readme.md)
-=======
-- [Lang Module README](../../../Lang/docs/readme.md)
->>>>>>> .merge_file_yzofvZ
-=======
-<<<<<<< .merge_file_RAxj3O
-- [Lang Module README](../../../lang/docs/readme.md)
-=======
-- [Lang Module README](../../../Lang/docs/readme.md)
->>>>>>> .merge_file_L1sbpu
->>>>>>> .merge_file_rmFY4x
+- [Lang Module README](../../../lang/docs/README.md)
 - [Filament Panel Configuration](../../../xot/docs/filament/panel-configuration.md)
 
 ---

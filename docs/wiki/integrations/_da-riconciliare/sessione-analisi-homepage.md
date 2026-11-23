@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # ✅ Sessione Completata - Homepage Analysis & Documentation
@@ -192,23 +192,12 @@ Themes/Sixteen/resources/views/
 ## 📚 Risorse
 
 ### Documentazione
-<<<<<<< .merge_file_ZfSrZk
-<<<<<<< .merge_file_vF0OtC
-=======
-<<<<<<< .merge_file_SPHihJ
->>>>>>> .merge_file_dun512
-- [Analisi Visiva](docs/screenshots/homepage/ANALISI_VISIVA.md)
-- [Screenshot Analysis](docs/screenshots/homepage/SCREENSHOT_ANALYSIS.md)
-- [Fix Plan](docs/screenshots/homepage/FIX_PLAN.md)
-=======
 - [Analisi Visiva](docs/screenshots/homepage/analisi_visiva.md)
 - [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
 - [Fix Plan](docs/screenshots/homepage/fix_plan.md)
-<<<<<<< .merge_file_ZfSrZk
->>>>>>> .merge_file_rduWfo
-=======
->>>>>>> .merge_file_ZDMEG1
->>>>>>> .merge_file_dun512
+- [Analisi Visiva](docs/screenshots/homepage/analisi_visiva.md)
+- [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
+- [Fix Plan](docs/screenshots/homepage/fix_plan.md)
 - [OpenViking Context](.openvikings/homepage_alignment_context.md)
 
 ### Link Esterni

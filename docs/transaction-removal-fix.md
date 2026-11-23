@@ -3,17 +3,15 @@ title: "transaction removal fix 2025 10"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "transaction removal fix 2025 10"
 issues: []
 discussions: []
-<<<<<<< .merge_file_Zw6N61
-=======
 title: "transaction-removal-fix-2025-10-15"
 type: concept
 tags: [deprecated]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "transaction-removal-fix-2025-10-15 deprecated"
 status: deprecated
 related:
@@ -25,7 +23,6 @@ related:
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
->>>>>>> .merge_file_UDC0sI
 ---
 
 # Fix Transaction Model - Migrate Fresh Error
@@ -265,7 +262,7 @@ Questa è la seconda implementazione della giornata:
 
 ### Root Progetto
 - [View Cache Fix (Sessione 1)](./view-cache-components-fix-2025-10-15.md)
-- [Sessione Super Mucca](./SESSIONE-2025-10-15-SUPER-MUCCA.md)
+- [Sessione Super Mucca](./sessione-2025-10-15-super-mucca.md)
 - [Project Analysis](./project-analysis-and-roadmap.md)
 
 ### Architettura

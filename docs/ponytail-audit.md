@@ -3,17 +3,15 @@ title: "ponytail audit 2026 07"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "ponytail audit 2026 07"
 issues: []
 discussions: []
-<<<<<<< .merge_file_Sgu4vy
-=======
 title: "ponytail-audit-2026-07-02"
 type: concept
 tags: [deprecated]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "ponytail-audit-2026-07-02 deprecated"
 status: deprecated
 related:
@@ -25,7 +23,6 @@ related:
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
->>>>>>> .merge_file_wQ1IoX
 ---
 
 # Ponytail-audit 2026-07-02: Notify module findings
