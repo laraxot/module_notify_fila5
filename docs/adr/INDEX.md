@@ -1,18 +1,18 @@
-# Notify ADR index
+---
+title: "INDEX ADR — Notify"
+type: index
+module: Notify
+status: active
+created: 2026-11-23
+updated: 2026-11-24
+qmd: "Notify adr index stato decisioni"
+---
 
-This is the machine-readable inventory of architecture decisions owned by the **Notify** module.
+# Indice ADR — Notify
 
-An ADR records a difficult-to-reverse or surprising choice with a real trade-off. It states context, decision drivers, considered options, consequences, and a repeatable confirmation. A new decision supersedes an old one; it does not silently rewrite history.
+Stato letto dalla frontmatter di ciascun file. Formato e regole: [README.md](README.md).
 
-## Decisions
-
-- [notify-config-is-centralized](notify-config-is-centralized.md)
-- [notify-owns-delivery-contract](notify-owns-delivery-contract.md)
-
-## Authoring
-
-<<<<<<< .merge_file_RtGYQ4
-Policy trasversale obbligatoria: [dati sacri e test isolati](../../Xot/docs/adr/0013-data-sacred-testing.md).
-=======
->>>>>>> .merge_file_RshudR
-Use the shared template and rules in [Xot ADR standards](../../Xot/docs/adr/README.md). Do not create an ADR for a local implementation detail or an unverified hypothesis.
+| ADR | Stato | Titolo |
+|---|---|---|
+| [notify-config-is-centralized](notify-config-is-centralized.md) | accepted | Configurazione Notify centralizzata |
+| [notify-owns-delivery-contract](notify-owns-delivery-contract.md) | proposed | Notify centralizza template e consegna delle notifiche |
