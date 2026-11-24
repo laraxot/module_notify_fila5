@@ -5,11 +5,8 @@ category: documentation
 module: Notify
 status: active
 updated_at: '2026-11-18'
-<<<<<<< HEAD
-=======
 created: 2026-11-23
 updated: 2026-11-23
->>>>>>> laraxot/dev
 ---
 
 # File parcheggiati
@@ -90,4 +87,3 @@ versione minuscola e' **piu' grande** di quella in CamelCase.
 **Questi non sono stati esaminati riga per riga**, a differenza dei `.wip` qui
 sopra: sono stati spostati, non giudicati. Prima di copiarne uno nel codice
 vivo, confrontalo con quello che c'e' adesso.
-

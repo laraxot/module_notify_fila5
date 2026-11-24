@@ -3,11 +3,7 @@ title: "filament resources"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
 updated: 2026-11-23
->>>>>>> laraxot/dev
 qmd: "filament resources"
 issues: []
 discussions: []
@@ -246,10 +242,7 @@ public static function getTableActions(): array
 
 ### Versione HEAD
 
-<<<<<<< HEAD
 
-=======
->>>>>>> laraxot/dev
 ### Versione Incoming
 
 4. **Validazione JSON**
@@ -262,10 +255,7 @@ public static function getTableActions(): array
    - Struttura gerarchica delle traduzioni
    - Supporto per tooltip e placeholder
 
-<<<<<<< HEAD
 
-=======
->>>>>>> laraxot/dev
 ---
 
 ## Collegamenti Bidirezionali
@@ -301,10 +291,6 @@ public static function getTableActions(): array
 * [filament-resources.md](../../Patient/project_docs/filament-resources.md)
 * [filament-resources.md](../../Cms/project_docs/filament-resources.md)
 
-<<<<<<< HEAD
 
 ---
 
-=======
----
->>>>>>> laraxot/dev

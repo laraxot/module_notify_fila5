@@ -3,11 +3,7 @@ title: "cyclomatic complexity report"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
 updated: 2026-11-23
->>>>>>> laraxot/dev
 qmd: "cyclomatic complexity report"
 issues: []
 discussions: []
@@ -104,10 +100,7 @@ These methods should be considered for refactoring:
 
 ### Priority:
 
-<<<<<<< HEAD
 
-=======
->>>>>>> laraxot/dev
 ---
 
 ## 📚 References

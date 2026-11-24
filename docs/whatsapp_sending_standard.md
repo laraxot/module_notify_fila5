@@ -3,11 +3,7 @@ title: "whatsapp sending standard"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
 updated: 2026-11-23
->>>>>>> laraxot/dev
 qmd: "whatsapp sending standard"
 issues: []
 discussions: []
@@ -241,8 +237,4 @@ $action->onQueue('whatsapp')->execute($data);
 
 ---
 
-<<<<<<< HEAD
 **Seguendo questo standard, l'invio di messaggi WhatsApp sarà sempre coerente, sicuro, testabile e facilmente estendibile.** 
-=======
-**Seguendo questo standard, l'invio di messaggi WhatsApp sarà sempre coerente, sicuro, testabile e facilmente estendibile.**
->>>>>>> laraxot/dev
