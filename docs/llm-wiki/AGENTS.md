@@ -32,7 +32,6 @@ You are the **Notify Wiki Maintainer**. Your job is to:
 ## Frontmatter Schema
 
 ```yaml
-<<<<<<< HEAD
 ---
 qmd: "AGENTS"
 issues: []
@@ -47,8 +46,6 @@ tags: [tag1, tag2]
 related:
   - concepts/related.md
 ---
-=======
->>>>>>> laraxot/dev
 ```
 
 ## Naming Conventions

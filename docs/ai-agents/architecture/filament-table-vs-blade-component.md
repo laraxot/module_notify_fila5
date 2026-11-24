@@ -15,7 +15,6 @@ discussions: []
 **Status**: ✅ MANDATORY ARCHITECTURE RULE  
 **Priority**: 🔴 CRITICAL
 
-<<<<<<< HEAD
 ---
 
 title: "filament table vs blade component"
@@ -33,10 +32,6 @@ discussions: []
 
 ---
 
-=======
-## 🚨 REGOLA FONDAMENTALE
-
->>>>>>> laraxot/dev
 ## 📊 DECISION MATRIX
 
 | Use Case | Component Type | File Pattern | Features |

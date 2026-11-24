@@ -15,7 +15,6 @@ discussions: []
 > **Status**: ✅ Active  
 > **Version**: v5.0.6
 
-<<<<<<< HEAD
 ---
 
 title: "workflow"
@@ -36,10 +35,6 @@ The Superpowers workflow is a structured development process that ensures qualit
 
 ---
 
-=======
-## 📋 Overview
-
->>>>>>> laraxot/dev
 ## 🔄 Complete Workflow
 
 ### Phase 1: Brainstorming

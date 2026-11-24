@@ -3,15 +3,7 @@ title: "agents filament migration"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
 updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
 qmd: "agents filament migration"
 issues: []
 discussions: []
@@ -30,7 +22,6 @@ Guida alla migrazione da Filament v3/v4 a v5.
 | Livewire v4.0+ | ❌ v3 - DA AGGIORNARE | ✅ |
 | Tailwind CSS v4.0+ | ❌ v3 - DA AGGIORNARE | ✅ |
 
-<<<<<<< HEAD
 ---
 
 title: "agents filament migration"
@@ -59,13 +50,6 @@ composer remove filament/upgrade --dev
 ```
 
 ---
-=======
-## Migration Process
-# 1. Install upgrade tool
-# 2. Run automated upgrade script
-# 3. Follow script output commands
-# 4. Remove upgrade tool
->>>>>>> laraxot/dev
 
 ## Key Areas to Check After Migration
 
@@ -100,21 +84,6 @@ composer remove filament/upgrade --dev
 
 - [Indice AGENTS](./agents-split-index.md)
 - [filament-patterns.md](./filament-patterns.md) - Pattern Filament
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
-=======
-<<<<<<< HEAD
-- [AGENTS.md originale](../../agents.md)
-- [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
-- [AGENTS.md originale](../../AGENTS.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [AGENTS.md originale](../../agents.md)
-- [agents.md originale](../../agents.md)
->>>>>>> laraxot/dev
 - [Index principale](./index.md)

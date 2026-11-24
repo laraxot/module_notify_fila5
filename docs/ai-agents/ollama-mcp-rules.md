@@ -16,7 +16,6 @@ discussions: []
 **Versione**: 1.0.0  
 **Status**: Active
 
-<<<<<<< HEAD
 ---
 
 title: "ollama mcp rules"
@@ -81,13 +80,6 @@ Task complexity?
 4. Aggiorna docs con risultati
 
 ---
-=======
-## 🚨 Regole Critiche
-### 1. MCP-First Approach
-### 2. Routing Intelligence
-### 3. Token Efficiency Priority
-### 4. Docs-First Protocol
->>>>>>> laraxot/dev
 
 ## 📋 Regole Tecniche
 

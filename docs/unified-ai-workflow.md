@@ -3,15 +3,7 @@ title: "unified ai workflow"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
 updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
 qmd: "unified ai workflow"
 issues: []
 discussions: []
@@ -589,23 +581,8 @@ cat .ralph/iteration-log.md
 - [OpenViking Integration](./openviking-integration.md)
 - [BMAD-GSD-Ralph Integration](./bmad-gsd-ralph-integration.md)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
-<<<<<<< HEAD
-<<<<<<< HEAD
-- [AGENTS.md](../AGENTS.md)
-- [AGENTS.md](../AGENTS.md)
-=======
-<<<<<<< HEAD
 - [AGENTS.md](../agents.md)
 - [agents.md](../agents.md)
-=======
-- [AGENTS.md](../AGENTS.md)
-- [AGENTS.md](../AGENTS.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [AGENTS.md](../agents.md)
-- [agents.md](../agents.md)
->>>>>>> laraxot/dev
 
 ### Scripts
 - OpenViking Init: `bashscripts/ai/openviking-init.sh`
@@ -670,7 +647,6 @@ After each feature, ask:
 5. ✅ What can be improved next time?
 
 Document answers in retrospectives and store in OpenViking.
-<<<<<<< HEAD
 
 ---
 
@@ -686,5 +662,3 @@ discussions: []
 **Last Updated**: 2026-03-30  
 **Status**: Initial Implementation  
 **Next Review**: After first feature using complete workflow
-=======
->>>>>>> laraxot/dev

@@ -17,7 +17,6 @@ discussions: []
 **PHPStan**: ✅ level 10 (0 errori)
 **Filament**: ✅ 4.x Compatibile
 
-<<<<<<< HEAD
 ---
 
 title: "roadmap conflict"
@@ -61,10 +60,6 @@ Notify Module
 ```
 
 ---
-=======
-## 🎯 MODULE OVERVIEW
-### 🏗️ Architettura Modulo
->>>>>>> laraxot/dev
 
 ## ✅ COMPLETED FEATURES
 

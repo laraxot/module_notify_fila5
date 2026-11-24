@@ -21,7 +21,6 @@ discussions: []
 **Your Job**: Execute Phase 2 - HTML Structure Fixes ⏳  
 **Time Estimate**: ~50 minutes
 
-<<<<<<< HEAD
 ---
 
 title: "start here replikate phase2"
@@ -54,10 +53,6 @@ REPLIKATE Project Lifecycle
 
 ---
 
-=======
-## 📍 You Are Here
-
->>>>>>> laraxot/dev
 ## 📖 What To Read (In Order)
 
 ### 1️⃣ Navigation Hub (5 min read)

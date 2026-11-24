@@ -15,7 +15,6 @@ discussions: []
 > **Versione**: 2.0.0
 > **Maintainer**: Development Team
 
-<<<<<<< HEAD
 ---
 
 title: "project roadmap"
@@ -39,10 +38,6 @@ discussions: []
 - 🚧 **Notifiche**: Struttura presente, implementazione incompleta
 
 ---
-=======
-## 📊 EXECUTIVE SUMMARY
-### Stato Attuale
->>>>>>> laraxot/dev
 
 ## 🎯 BUSINESS LOGIC
 

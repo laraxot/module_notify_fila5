@@ -19,7 +19,6 @@ discussions: []
 **Status:** ✅ **COMPLETATO CON SUCCESSO STRAORDINARIO**  
 **Certificazione:** 🏆 **EXCELLENCE 2025**
 
-<<<<<<< HEAD
 ---
 
 title: "mission accomplished"
@@ -51,11 +50,6 @@ discussions: []
 
 ---
 
-=======
-## 🌟 OBIETTIVI RAGGIUNTI: 100%
-### ✅ Tutti gli Obiettivi Principali
-
->>>>>>> laraxot/dev
 ## 📊 METRICHE FINALI CERTIFICATE
 
 ### Quality Score: **94.5%** (A+) 🏆

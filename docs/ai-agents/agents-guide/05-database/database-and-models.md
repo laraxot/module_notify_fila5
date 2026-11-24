@@ -93,7 +93,6 @@ DB_PASSWORD_USER=marco
 This ensures APP_URL and all other variables remain identical to .env.
 
 **CRITICAL RULE FOR TestCase:** NEVER duplicate database connection configuration in setUp() because CreatesApplication already handles it automatically.
-<<<<<<< HEAD
 
 ---
 
@@ -105,5 +104,3 @@ updated: 2026-09-26
 qmd: "database and models"
 issues: []
 discussions: []
-=======
->>>>>>> laraxot/dev

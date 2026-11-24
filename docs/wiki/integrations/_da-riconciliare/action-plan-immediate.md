@@ -14,10 +14,7 @@ related:
   - "./absolute-completion-notify-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
   - "./actions-calling-actions-pattern.md"
 ---
 

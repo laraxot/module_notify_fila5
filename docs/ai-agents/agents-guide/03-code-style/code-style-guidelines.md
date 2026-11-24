@@ -73,7 +73,6 @@ protected function casts(): array
 - Throw in constructors only if critical
 - Catch specific exceptions
 - Never suppress errors with `@`
-<<<<<<< HEAD
 
 ---
 
@@ -85,5 +84,3 @@ updated: 2026-09-26
 qmd: "code style guidelines"
 issues: []
 discussions: []
-=======
->>>>>>> laraxot/dev

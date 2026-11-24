@@ -147,7 +147,6 @@ class RoadmapMetricsUpdater
 **PHPStan**: [✅/🚧] Level [X] ([X] errori)  
 **Filament**: [✅/🚧] 4.x Compatibile  
 
-<<<<<<< HEAD
 ---
 
 title: "roadmap update system"
@@ -186,17 +185,6 @@ discussions: []
 [Success criteria and goals]
 
 ---
-=======
-## 🎯 MODULE OVERVIEW
-## ✅ COMPLETED FEATURES
-## 🚧 IN PROGRESS FEATURES
-## 📅 PLANNED FEATURES
-## 🛠️ TECHNICAL IMPROVEMENTS
-## 🎯 SUCCESS METRICS
-## 🛠️ IMPLEMENTATION PLAN
-## 🎯 IMMEDIATE NEXT STEPS
-## 🏆 SUCCESS CRITERIA
->>>>>>> laraxot/dev
 
 **Status**: [Status]  
 **Confidence Level**: [X]%  

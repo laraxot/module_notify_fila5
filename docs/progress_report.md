@@ -16,7 +16,6 @@ discussions: []
 **Versione**: 1.0.0-beta  
 **Status Generale**: 🚀 Progresso Eccellente!
 
-<<<<<<< HEAD
 ---
 
 title: "progress report"
@@ -35,6 +34,3 @@ Il progetto **FixCity** ha comple
 
 
 
-=======
-## 🎯 Executive Summary
->>>>>>> laraxot/dev

@@ -15,7 +15,6 @@ discussions: []
 **Mode**: 🐄⚡ SUPER MUCCA POWER  
 **Status**: ✅ **100% OBIETTIVI RAGGIUNTI**
 
-<<<<<<< HEAD
 ---
 
 title: "FINAL COMPLETION REPORT 2025 10 01"
@@ -32,10 +31,6 @@ Il progetto FixCity ha raggiunto **TUTTI GLI OBIETTIVI** per diventare la piatta
 
 ---
 
-=======
-## 🎉 MISSION ACCOMPLISHED
-
->>>>>>> laraxot/dev
 ## 📊 Executive Summary
 
 ### Overall Completion: **95%** ✅

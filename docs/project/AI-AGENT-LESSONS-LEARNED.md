@@ -3,15 +3,7 @@ title: "AI AGENT LESSONS LEARNED"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
 updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
 qmd: "AI AGENT LESSONS LEARNED"
 issues: []
 discussions: []
@@ -23,7 +15,6 @@ discussions: []
 > **Status**: ✅ Learning  
 > **Incident**: GitHub Action Testing Failure
 
-<<<<<<< HEAD
 ---
 
 title: "AI AGENT LESSONS LEARNED"
@@ -58,13 +49,6 @@ Create GitHub Action to sync git subtrees automatically on push to `dev` branch.
 
 ---
 
-=======
-## ❌ What Went Wrong
-### Initial Task
-### What I Did
-### What I Assumed (WRONG)
-
->>>>>>> laraxot/dev
 ## 🔍 What Actually Happened
 
 ### GitHub Action Status
@@ -220,19 +204,7 @@ Documentation should reflect **reality**, not what we wish was true.
 |------|-------|--------|
 | 11:25 | Created workflow | ✅ Done |
 | 11:27 | Created docs | ✅ Done |
-<<<<<<< HEAD
-<<<<<<< HEAD
-| 11:28 | Updated AGENTS.md | ✅ Done |
-=======
-<<<<<<< HEAD
 | 11:28 | Updated agents.md | ✅ Done |
-=======
-| 11:28 | Updated AGENTS.md | ✅ Done |
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-| 11:28 | Updated agents.md | ✅ Done |
->>>>>>> laraxot/dev
 | 11:29 | Pushed to dev | ✅ Done |
 | 11:30 | Said "task complete" | ❌ WRONG |
 | 11:35 | User asked to test | ✅ Right |

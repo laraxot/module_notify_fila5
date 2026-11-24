@@ -35,7 +35,6 @@ URL: https://italia.github.io/design-comuni-pagine-statiche/sito/homepage.html
 - Text: `#1A1A1A`
 - Hover: `#0052A3`
 
-<<<<<<< HEAD
 ---
 
 title: "SCREENSHOT ANALYSIS"
@@ -67,9 +66,6 @@ Screenshot: hero_bootstrap_italia.png
 - Image aspect ratio: `4:3`
 
 ---
-=======
-### 2. Hero Section
->>>>>>> laraxot/dev
 
 ### 3. Governance Cards
 ```

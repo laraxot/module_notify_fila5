@@ -15,7 +15,6 @@ discussions: []
 > **Status**: ✅ Active  
 > **Version**: v5.0.6
 
-<<<<<<< HEAD
 ---
 
 title: "skills reference"
@@ -32,10 +31,6 @@ This document lists all available Superpowers skills with descriptions, triggers
 
 ---
 
-=======
-## 📋 Overview
-
->>>>>>> laraxot/dev
 ## 🎨 Planning & Design Skills
 
 ### brainstorming

@@ -77,7 +77,6 @@ Modules\Notify\Models\NotificationTemplateVersion
 
 <!-- Merged from readme.md, which collided with this file on case-insensitive filesystems. -->
 
-<<<<<<< HEAD
 ---
 title: "Modulo Notify - Documentazione"
 type: index
@@ -97,8 +96,6 @@ related:
   - integrations/readme.md
   - templates/readme.md
 ---
-=======
->>>>>>> laraxot/dev
 # Modulo Notify - Documentazione
 
 ## 📚 Overview

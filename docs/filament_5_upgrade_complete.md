@@ -14,7 +14,6 @@ discussions: []
 **Data**: 2026-03-30  
 **Status**: ✅ **SUCCESSFULLY UPGRADED**
 
-<<<<<<< HEAD
 ---
 
 title: "filament 5 upgrade complete"
@@ -38,11 +37,6 @@ discussions: []
 
 ---
 
-=======
-## 🎉 Upgrade Completato
-### Versioni Installate
-
->>>>>>> laraxot/dev
 ## 🔧 Modifiche Applicate
 
 ### 1. Root composer.json (MINIMALE)

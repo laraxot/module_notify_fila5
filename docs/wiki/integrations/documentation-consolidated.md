@@ -7,15 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
 updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
 status: draft
 ---
 
@@ -66,11 +58,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -232,19 +221,7 @@ The <nome progetto> platform has extensive documentation across modules and them
 
 3. **Update Governance**
    - Finalize documentation governance
-<<<<<<< HEAD
-<<<<<<< HEAD
    - Add to AGENTS.md
-=======
-<<<<<<< HEAD
-   - add to agents.md
-=======
-   - Add to AGENTS.md
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-   - add to agents.md
->>>>>>> laraxot/dev
    - Add to .windsurfrules
 
 ### Priority 3: Medium (Week 4)
@@ -482,19 +459,7 @@ echo "  snake_case: $(find laravel/Modules/*/docs/ -name '*_*.md' | wc -l)"
 ## 📚 Related Documents
 
 - [documentation-governance.md](documentation-governance.md) - Governance framework
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
-=======
-<<<<<<< HEAD
-- [AGENTS.md](../../../agents.md) - Agent guidelines
-=======
-- [AGENTS.md](../../../AGENTS.md) - Agent guidelines
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [AGENTS.md](../../../agents.md) - Agent guidelines
->>>>>>> laraxot/dev
 - [AGENTS.md](../../agents.md) - Agent guidelines
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
 
@@ -532,11 +497,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -792,45 +754,15 @@ Xot (Core) ◄──────────────────────
 | Quick start | [Copilot Inst.](../../.github/copilot-instructions.md) | [Architecture](architecture-diagrams.md) | Your task |
 | Quick start | [Copilot Inst.](../../../.github/copilot-instructions.md) | [Architecture](architecture-diagrams.md) | Your task |
 | Module overview | [Module Index](module-docs-index.md) | `Modules/{Name}/docs/00-index-1.md` | Details |
-<<<<<<< HEAD
-<<<<<<< HEAD
-| Theme overview | [Theme Index](THEMES_documentation-index.md) | `Themes/{Name}/docs/00-index-1.md` | Details |
-| Create content | [Cms Docs](../laravel/Modules/Cms/docs/) | [Block Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md) | Examples |
-=======
-<<<<<<< HEAD
 | Theme overview | [Theme Index](themes_documentation-index.md) | `Themes/{Name}/docs/00-index-1.md` | Details |
 | Create content | [Cms Docs](../laravel/Modules/Cms/docs/) | [Block Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md) | Examples |
-=======
-| Theme overview | [Theme Index](THEMES_documentation-index.md) | `Themes/{Name}/docs/00-index-1.md` | Details |
-| Create content | [Cms Docs](../laravel/Modules/Cms/docs/) | [Block Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md) | Examples |
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-| Theme overview | [Theme Index](themes_documentation-index.md) | `Themes/{Name}/docs/00-index-1.md` | Details |
-| Create content | [Cms Docs](../laravel/Modules/Cms/docs/) | [Block Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md) | Examples |
->>>>>>> laraxot/dev
 | Add component | [Component Guide](../laravel/Themes/Sixteen/docs/guides/adding-components.md) | [Layout Hierarchy](../laravel/Themes/Sixteen/docs/layout-hierarchy.md) | Code |
 | Authentication | [User Docs](../laravel/Modules/User/docs/) | [Auth Guide](../laravel/Modules/User/docs/guides/) | Examples |
 | Handle files | [Media Docs](../laravel/Modules/Media/docs/) | [File Upload](../laravel/Modules/Media/docs/guides/) | Examples |
 | Send notifications | [Notify Docs](../laravel/Modules/Notify/docs/) | [Channels](../laravel/Modules/Notify/docs/guides/) | Examples |
 | Track changes | [Activity Docs](../laravel/Modules/Activity/docs/) | [Audit Trail](../laravel/Modules/Activity/docs/guides/) | Examples |
-<<<<<<< HEAD
-<<<<<<< HEAD
-| Code standards | [CLAUDE.md](../laravel/CLAUDE.md) | [Copilot Inst.](../../.github/copilot-instructions.md) | Review |
-| Code standards | [CLAUDE.md](../laravel/CLAUDE.md) | [Copilot Inst.](../../../.github/copilot-instructions.md) | Review |
-=======
-<<<<<<< HEAD
 | Code standards | [CLAUDE.md](../laravel/claude.md) | [Copilot Inst.](../../.github/copilot-instructions.md) | Review |
 | Code standards | [CLAUDE.md](../laravel/claude.md) | [Copilot Inst.](../../../.github/copilot-instructions.md) | Review |
-=======
-| Code standards | [CLAUDE.md](../laravel/CLAUDE.md) | [Copilot Inst.](../../.github/copilot-instructions.md) | Review |
-| Code standards | [CLAUDE.md](../laravel/CLAUDE.md) | [Copilot Inst.](../../../.github/copilot-instructions.md) | Review |
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-| Code standards | [CLAUDE.md](../laravel/claude.md) | [Copilot Inst.](../../.github/copilot-instructions.md) | Review |
-| Code standards | [CLAUDE.md](../laravel/claude.md) | [Copilot Inst.](../../../.github/copilot-instructions.md) | Review |
->>>>>>> laraxot/dev
 | Architecture | [Architecture](architecture-diagrams.md) | [Design Comuni](../laravel/Themes/Sixteen/docs/design-comuni/) | Deep dive |
 
 ---
@@ -993,27 +925,9 @@ laravel/Themes/
 
 - **System Architecture** → [architecture-diagrams.md](architecture-diagrams.md)
 - **Module Development** → [module-docs-index.md](module-docs-index.md)
-<<<<<<< HEAD
-<<<<<<< HEAD
-- **Theme Development** → [THEMES_documentation-index.md](THEMES_documentation-index.md)
-- **Code Quality** → [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
-- **Framework Rules** → [laravel/CLAUDE.md](../laravel/CLAUDE.md)
-=======
-<<<<<<< HEAD
 - **Theme Development** → [THEMES_documentation-index.md](themes_documentation-index.md)
 - **Code Quality** → [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
 - **Framework Rules** → [laravel/CLAUDE.md](../laravel/claude.md)
-=======
-- **Theme Development** → [THEMES_documentation-index.md](THEMES_documentation-index.md)
-- **Code Quality** → [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
-- **Framework Rules** → [laravel/CLAUDE.md](../laravel/CLAUDE.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- **Theme Development** → [THEMES_documentation-index.md](themes_documentation-index.md)
-- **Code Quality** → [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
-- **Framework Rules** → [laravel/CLAUDE.md](../laravel/claude.md)
->>>>>>> laraxot/dev
 - **Copilot Usage** → [.github/copilot-instructions.md](../../.github/copilot-instructions.md)
 - **Copilot Usage** → [.github/copilot-instructions.md](../../../.github/copilot-instructions.md)
 - **Design Comuni** → Search for `DESIGN_COMUNI_` files
@@ -1119,19 +1033,7 @@ Connected Via:
 1. Start: [Copilot Instructions](../../.github/copilot-instructions.md)
 1. Start: [Copilot Instructions](../../../.github/copilot-instructions.md)
 2. Understand: [Architecture Diagrams](architecture-diagrams.md)
-<<<<<<< HEAD
-<<<<<<< HEAD
-3. Explore: [Module Index](module-docs-index.md) or [Theme Index](THEMES_documentation-index.md)
-=======
-<<<<<<< HEAD
 3. Explore: [Module Index](module-docs-index.md) or [Theme Index](themes_documentation-index.md)
-=======
-3. Explore: [Module Index](module-docs-index.md) or [Theme Index](THEMES_documentation-index.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-3. Explore: [Module Index](module-docs-index.md) or [Theme Index](themes_documentation-index.md)
->>>>>>> laraxot/dev
 4. Deep Dive: Relevant module/theme 00-index.md
 5. Implement: Using guides and examples
 6. Validate: Against CLAUDE.md standards
@@ -1141,19 +1043,7 @@ Connected Via:
 1. Start: [Architecture Diagrams](architecture-diagrams.md)
 2. Understand: [Module Relationships](module-docs-index.md#cross-module-communication)
 3. Design: Using module/theme structure
-<<<<<<< HEAD
-<<<<<<< HEAD
-4. Review: [Code Quality Standards](CODE_QUALITY_STANDARDS.md)
-=======
-<<<<<<< HEAD
 4. Review: [Code Quality Standards](code_quality_standards.md)
-=======
-4. Review: [Code Quality Standards](CODE_QUALITY_STANDARDS.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-4. Review: [Code Quality Standards](code_quality_standards.md)
->>>>>>> laraxot/dev
 5. Validate: Against framework rules in CLAUDE.md
 
 ### For New Project Members
@@ -1219,11 +1109,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1653,19 +1540,7 @@ jobs:
 
 ## 📚 Related Documents
 
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
-=======
-<<<<<<< HEAD
-- [AGENTS.md](../../../agents.md) - Agent guidelines
-=======
-- [AGENTS.md](../../../AGENTS.md) - Agent guidelines
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [AGENTS.md](../../../agents.md) - Agent guidelines
->>>>>>> laraxot/dev
 - [AGENTS.md](../../agents.md) - Agent guidelines
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
 - [documentation-index.md](../../../docs/documentation-index.md) - Master index
@@ -1702,11 +1577,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -2266,11 +2138,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -2301,11 +2170,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -2357,19 +2223,7 @@ Successfully implemented a comprehensive documentation governance framework and 
    - Quality metrics and KPIs
    - Maintenance workflows
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-2. **[MASTER_documentation-index.md](docs/MASTER_documentation-index.md)**
-=======
-<<<<<<< HEAD
 2. **[MASTER_documentation-index.md](docs/master_documentation-index.md)**
-=======
-2. **[MASTER_documentation-index.md](docs/MASTER_documentation-index.md)**
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-2. **[MASTER_documentation-index.md](docs/master_documentation-index.md)**
->>>>>>> laraxot/dev
    - Central navigation hub
    - Links to all module docs
    - Links to all theme docs
@@ -2384,19 +2238,7 @@ Successfully implemented a comprehensive documentation governance framework and 
 
 ### Skills
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-4. **[laravel/.github/skills/documentation-management/SKILL.md](laravel/.github/skills/documentation-management/SKILL.md)**
-=======
-<<<<<<< HEAD
 4. **[laravel/.github/skills/documentation-management/SKILL.md](laravel/.github/skills/documentation-management/skill.md)**
-=======
-4. **[laravel/.github/skills/documentation-management/SKILL.md](laravel/.github/skills/documentation-management/SKILL.md)**
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-4. **[laravel/.github/skills/documentation-management/SKILL.md](laravel/.github/skills/documentation-management/skill.md)**
->>>>>>> laraxot/dev
    - Documentation management skill
    - When to apply
    - Quality checks
@@ -2404,19 +2246,7 @@ Successfully implemented a comprehensive documentation governance framework and 
 
 ### Rules Updates
 
-<<<<<<< HEAD
-<<<<<<< HEAD
 5. **[AGENTS.md](AGENTS.md)** - Updated
-=======
-<<<<<<< HEAD
-5. **[AGENTS.md](agents.md)** - Updated
-=======
-5. **[AGENTS.md](AGENTS.md)** - Updated
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-5. **[AGENTS.md](agents.md)** - Updated
->>>>>>> laraxot/dev
    - Added documentation governance section
    - No temporal strings rule
    - File naming conventions
@@ -2636,12 +2466,6 @@ grep -r "Last Updated" laravel/Modules/*/docs/ --include="*.md" | wc -l
 
 ### Documentation
 - [Governance Framework](docs/documentation-governance.md)
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
 - [Master Index](docs/master_documentation-index.md)
 - [Improvement Plan](docs/documentation-analysis-and-improvement-plan.md)
 - [Governance Framework](../../documentation-governance.md)
@@ -2654,9 +2478,6 @@ grep -r "Last Updated" laravel/Modules/*/docs/ --include="*.md" | wc -l
 
 ### Skills
 - [Documentation Management](laravel/.github/skills/documentation-management/skill.md)
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
 - [Master Index](docs/MASTER_documentation-index.md)
 - [Improvement Plan](docs/documentation-analysis-and-improvement-plan.md)
 - [Governance Framework](../../documentation-governance.md)
@@ -2669,12 +2490,6 @@ grep -r "Last Updated" laravel/Modules/*/docs/ --include="*.md" | wc -l
 
 ### Skills
 - [Documentation Management](laravel/.github/skills/documentation-management/SKILL.md)
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
 
 ### GitHub
 - Issue #6: Governance Framework
@@ -2763,11 +2578,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -2801,11 +2613,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -2832,36 +2641,19 @@ related:
 - [Analisi Super Mucca](./super-mucca-docs-analysis.md) - Report qualità documentazione
 - [Architecture](./architecture-analysis.md) - Analisi architetturale
 <<<<<<< HEAD
-<<<<<<< HEAD
 - [Roadmap](../../master-roadmap-2025.md) - Piano sviluppo 2025
-=======
-<<<<<<< HEAD
-- [Roadmap](./master-roadmap-historic.md) - Piano sviluppo 2025
->>>>>>> laraxot/dev
-=======
-- [Roadmap](./master-roadmap-historic.md) - Piano sviluppo 2025
->>>>>>> laraxot/dev
 - [Roadmap](../../master-roadmap-2025.md) - Piano sviluppo 2025
 
 ### Guide Rapide
 - [Quick Start](./quick-start.md) - Guida avvio rapido
 <<<<<<< HEAD
-<<<<<<< HEAD
-- [Contributing](./CONTRIBUTING.md) - Come contribuire
-=======
 - [Contributing](./contributing.md) - Come contribuire
 =======
-<<<<<<< .merge_file_e9BxUo
 - [Roadmap](./master-roadmap-historic.md) - Piano sviluppo 2025
-=======
-- [Roadmap](../../master-roadmap-2025.md) - Piano sviluppo 2025
-- [Roadmap](../../master-roadmap-2025.md) - Piano sviluppo 2025
->>>>>>> .merge_file_lxcVFl
 
 ### Guide Rapide
 - [Quick Start](./quick-start.md) - Guida avvio rapido
 - [Contributing](./CONTRIBUTING.md) - Come contribuire
->>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
 - [Contributing](./contributing.md) - Come contribuire
@@ -2874,21 +2666,8 @@ related:
 
 ### Documentazione Architetturale
 - [Design Patterns](./architecture.md) - Pattern architetturali
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [Database Schema](../schema.md) - Schema database
 - [Database Schema](../schema.md) - Schema database
-=======
-<<<<<<< .merge_file_e9BxUo
-- [Database Schema](./database/schema.md) - Schema database
-=======
-- [Database Schema](../schema.md) - Schema database
-- [Database Schema](../schema.md) - Schema database
->>>>>>> .merge_file_lxcVFl
->>>>>>> laraxot/dev
-=======
-- [Database Schema](../schema.md) - Schema database
->>>>>>> laraxot/dev
 - [API Documentation](./api/README.md) - Documentazione API
 - [Security](./security/README.md) - Sicurezza e conformità
 
@@ -3051,13 +2830,7 @@ related:
 
 ### Coding Guidelines
 - [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_e9BxUo
 - [Laravel Best Practices](./standards/laravel.md) - Best practices Laravel
-=======
->>>>>>> laraxot/dev
 - [Laravel Best Practices](../../html2pdf/laravel.md) - Best practices Laravel
 - [Environment Setup](../../ai-agents/setup.md) - Configurazione ambiente
 - [Docker Setup](./development/docker.md) - Configurazione Docker
@@ -3066,33 +2839,13 @@ related:
 ### Coding Guidelines
 - [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
 - [Laravel Best Practices](../../html2pdf/laravel.md) - Best practices Laravel
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_lxcVFl
->>>>>>> laraxot/dev
-=======
-- [Laravel Best Practices](../../html2pdf/laravel.md) - Best practices Laravel
->>>>>>> laraxot/dev
 - [Filament Guidelines](./standards/filament.md) - Linee guida Filament
 - [Blade Components](./standards/blade.md) - Componenti Blade
 
 ### Quality Assurance
 - [PHPStan Configuration](./phpstan/README.md) - Analisi statica
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [Testing Strategy](../../strategy.md) - Strategia testing
 - [Testing Strategy](../../strategy.md) - Strategia testing
-=======
-<<<<<<< .merge_file_e9BxUo
-- [Testing Strategy](./testing/strategy.md) - Strategia testing
-=======
-- [Testing Strategy](../../strategy.md) - Strategia testing
-- [Testing Strategy](../../strategy.md) - Strategia testing
->>>>>>> .merge_file_lxcVFl
->>>>>>> laraxot/dev
-=======
-- [Testing Strategy](../../strategy.md) - Strategia testing
->>>>>>> laraxot/dev
 - [CI/CD Pipeline](./ci-cd/README.md) - Continuous integration
 
 ---
@@ -3133,21 +2886,8 @@ related:
 - [Error Tracking](./monitoring/errors.md) - Tracking errori
 
 ### Analytics
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [Usage Analytics](../../html2pdf/usage.md) - Analisi utilizzo
 - [Usage Analytics](../../html2pdf/usage.md) - Analisi utilizzo
-=======
-<<<<<<< .merge_file_e9BxUo
-- [Usage Analytics](./analytics/usage.md) - Analisi utilizzo
-=======
-- [Usage Analytics](../../html2pdf/usage.md) - Analisi utilizzo
-- [Usage Analytics](../../html2pdf/usage.md) - Analisi utilizzo
->>>>>>> .merge_file_lxcVFl
->>>>>>> laraxot/dev
-=======
-- [Usage Analytics](../../html2pdf/usage.md) - Analisi utilizzo
->>>>>>> laraxot/dev
 - [Business Metrics](./analytics/business.md) - Metriche business
 
 ---
@@ -3155,21 +2895,8 @@ related:
 ## 🔒 Security
 
 ### Security Documentation
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [Security Guidelines](../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 - [Security Guidelines](../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
-=======
-<<<<<<< .merge_file_e9BxUo
-- [Security Guidelines](./security/guidelines.md) - Linee guida sicurezza
-=======
-- [Security Guidelines](../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
-- [Security Guidelines](../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
->>>>>>> .merge_file_lxcVFl
->>>>>>> laraxot/dev
-=======
-- [Security Guidelines](../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
->>>>>>> laraxot/dev
 - [GDPR Compliance](./security/gdpr.md) - Conformità GDPR
 - [Authentication](./security/authentication.md) - Sistema autenticazione
 - [Authorization](./security/authorization.md) - Sistema autorizzazioni
@@ -3179,19 +2906,7 @@ related:
 ## 📝 Changelog & Versioning
 
 ### Version History
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [Changelog](./CHANGELOG.md) - Storico modifiche
-=======
-<<<<<<< HEAD
-- [Changelog](./changelog.md) - Storico modifiche
-=======
-- [Changelog](./CHANGELOG.md) - Storico modifiche
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [Changelog](./changelog.md) - Storico modifiche
->>>>>>> laraxot/dev
 - [Versioning Strategy](./versioning.md) - Strategia versioning
 - [Migration Guides](./migrations/README.md) - Guide migrazione
 
@@ -3200,23 +2915,8 @@ related:
 ## 🤝 Contributing
 
 ### Contribution Guidelines
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [How to Contribute](./CONTRIBUTING.md) - Come contribuire
 - [Code of Conduct](./CODE_OF_CONDUCT.md) - Codice condotta
-=======
-<<<<<<< HEAD
-- [How to Contribute](./contributing.md) - Come contribuire
-- [Code of Conduct](./code_of_conduct.md) - Codice condotta
-=======
-- [How to Contribute](./CONTRIBUTING.md) - Come contribuire
-- [Code of Conduct](./CODE_OF_CONDUCT.md) - Codice condotta
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [How to Contribute](./contributing.md) - Come contribuire
-- [Code of Conduct](./code_of_conduct.md) - Codice condotta
->>>>>>> laraxot/dev
 - [Pull Request Template](./.github/pull_request_template.md) - Template PR
 
 ---
@@ -3288,11 +2988,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -3509,41 +3206,15 @@ export default defineConfig({
 **Why This is Correct:**
 
 1. **Build Target:** `./public` (local theme public folder)
-<<<<<<< HEAD
-<<<<<<< HEAD
 2. niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 2. **Nessuna copia:** `public_html/themes/Sixteen` e' un symlink a `laravel/Themes/Sixteen/public`
-=======
-<<<<<<< .merge_file_e9BxUo
-2. **Copy Step:** `symlink public_html/themes (npm run copy obsoleto)` copies to `../../public_html/themes/Sixteen/`
-2. **Nessuna copia:** `public_html/themes/Sixteen` e' un symlink a `laravel/Themes/Sixteen/public`
-=======
-2. niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
->>>>>>> .merge_file_lxcVFl
->>>>>>> laraxot/dev
-=======
-2. niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
->>>>>>> laraxot/dev
 3. **Manifest Location:** Both locations have manifest.json after build
 4. **Laravel Vite:** Reads from `public_html/themes/Sixteen/manifest.json`
 
 **Build Flow:**
 ```
-<<<<<<< HEAD
-<<<<<<< HEAD
 niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 resources/ → Vite Build → public/ ← symlink ← public_html/themes/Sixteen
-=======
-<<<<<<< .merge_file_e9BxUo
-resources/ → Vite Build → public/ → symlink public_html/themes (npm run copy obsoleto) → public_html/themes/Sixteen/
-resources/ → Vite Build → public/ ← symlink ← public_html/themes/Sixteen
-=======
-niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
->>>>>>> .merge_file_lxcVFl
->>>>>>> laraxot/dev
-=======
-niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
->>>>>>> laraxot/dev
 ```
 
 ---
@@ -3736,27 +3407,9 @@ Start at theme index:
 
 - [Master Index](docs/module-docs-index.md) - Central navigation
 - [Master Index](../../module-docs-index.md) - Central navigation
-<<<<<<< HEAD
-<<<<<<< HEAD
-- [BMad Workflow](_bmad-output/BMAD-WORKFLOW-COMPLETE.md) - BMad summary
-- [Layout Architecture](Themes/Sixteen/docs/layout-architecture.md) - Theme layouts
-- [Vite Manifest Fix](Themes/Sixteen/docs/VITE_MANIFEST_FIX_COMPLETE.md) - Build fix
-=======
-<<<<<<< HEAD
 - [BMad Workflow](_bmad-output/bmad-workflow-complete.md) - BMad summary
 - [Layout Architecture](Themes/Sixteen/docs/layout-architecture.md) - Theme layouts
 - [Vite Manifest Fix](Themes/Sixteen/docs/vite_manifest_fix_complete.md) - Build fix
-=======
-- [BMad Workflow](_bmad-output/BMAD-WORKFLOW-COMPLETE.md) - BMad summary
-- [Layout Architecture](Themes/Sixteen/docs/layout-architecture.md) - Theme layouts
-- [Vite Manifest Fix](Themes/Sixteen/docs/VITE_MANIFEST_FIX_COMPLETE.md) - Build fix
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [BMad Workflow](_bmad-output/bmad-workflow-complete.md) - BMad summary
-- [Layout Architecture](Themes/Sixteen/docs/layout-architecture.md) - Theme layouts
-- [Vite Manifest Fix](Themes/Sixteen/docs/vite_manifest_fix_complete.md) - Build fix
->>>>>>> laraxot/dev
 - [PHPStan + Layout](Themes/Sixteen/docs/phpstan-layout-fix-complete.md) - Combined summary
 
 ---

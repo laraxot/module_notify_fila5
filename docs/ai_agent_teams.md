@@ -15,7 +15,6 @@ discussions: []
 **Status**: Active  
 **Purpose**: Coordinate multiple AI agents working on the same codebase
 
-<<<<<<< HEAD
 ---
 
 title: "ai agent teams"
@@ -38,10 +37,6 @@ Multiple AI agents (Qwen, Claude, Cursor, etc.) are working on the same FixCity 
 
 ---
 
-=======
-## 🎯 Why Agent Teams?
-
->>>>>>> laraxot/dev
 ## 👥 Current Agent Teams
 
 ### 1. **Sync Team** 🔄
@@ -89,10 +84,7 @@ Multiple AI agents (Qwen, Claude, Cursor, etc.) are working on the same FixCity 
 **Current Tasks**:
 - ✅ Update `bashscripts/docs/ai/` with sync rules
 - ✅ Update AGENTS.md with commit/push rules
-<<<<<<< HEAD
 - ✅ Update AGENTS.md with commit/push rules
-=======
->>>>>>> laraxot/dev
 - ✅ Update .windsurfrules
 - ⏳ Sync `.github/` with `bashscripts/ai/.github/`
 

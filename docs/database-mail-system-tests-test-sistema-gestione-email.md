@@ -391,7 +391,6 @@ php artisan test --coverage --filter=MailTemplate
 - [PHPUnit Documentation](https://phpunit.de/documentation.html)
 
 - [Pest PHP](https://pestphp.com/docs)
-<<<<<<< HEAD
 
 - [Pest PHP](https://pestphp.com/docs)
 
@@ -490,5 +489,3 @@ php artisan test --coverage --filter=MailTemplate
 - [Pest PHP](https://pestphp.com/docs)
 
 - [Pest PHP](https://pestphp.com/docs)
-=======
->>>>>>> laraxot/dev

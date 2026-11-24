@@ -15,7 +15,6 @@ discussions: []
 **Domanda**: Tutti i BaseModel devono estendere XotBaseModel e rimuovere metodi/parametri duplicati?  
 **Risposta**: **SÌ, MA CON ECCEZIONI DOCUMENTATE** ✅⚠️
 
-<<<<<<< HEAD
 ---
 
 title: "decisione basemodel refactoring"
@@ -54,11 +53,6 @@ discussions: []
 
 ---
 
-=======
-## 📊 Situazione Attuale (VERIFICATA)
-### Stato dei 18 Moduli
-
->>>>>>> laraxot/dev
 ## 🔍 Analisi Dettagliata XotBaseModel
 
 ### Cosa Fornisce XotBaseModel

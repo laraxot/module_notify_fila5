@@ -97,7 +97,6 @@ php artisan optimize:clear
 **Documentazione correlata**:
 - [Xot/docs/module-namespace-path-convention.md](../../xot/docs/module-namespace-path-convention.md)
 - [Xot/docs/modules/structure.md](../../xot/docs/modules/structure.md)
-<<<<<<< HEAD
 
 ---
 
@@ -113,5 +112,3 @@ discussions: []
 **Status**: ✅ File conformi PSR-4  
 **Azione**: Nessuna (già corretti)
 
-=======
->>>>>>> laraxot/dev

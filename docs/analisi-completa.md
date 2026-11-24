@@ -12,7 +12,6 @@ discussions: []
 # 📊 ANALISI COMPLETA PROGETTO FIXCITY
 ## Data: 1 Ottobre 2025
 
-<<<<<<< HEAD
 ---
 
 title: "ANALISI COMPLETA 2025 10 01"
@@ -34,10 +33,6 @@ discussions: []
 
 ---
 
-=======
-## 🎯 EXECUTIVE SUMMARY
-
->>>>>>> laraxot/dev
 ## 📦 COSA È FIXCITY
 
 ### Scopo Principale
@@ -495,9 +490,6 @@ Manutenzione Stradale • Illuminazione • Rifiuti • Verde Pubblico • Fogna
 ---
 
 *"Un progetto solido con fondamenta eccellenti e potenziale straordinario"* 🏆
-<<<<<<< HEAD
 
 
 
-=======
->>>>>>> laraxot/dev

@@ -138,7 +138,6 @@ Full multi-language support with:
 - Spanish (es)
 - French (fr)
 - Polish (pl)
-<<<<<<< HEAD
 
 ---
 
@@ -151,5 +150,3 @@ qmd: "bulk notification action"
 issues: []
 discussions: []
 *Documentazione conforme agli standard Laraxot - DRY + KISS + SOLID*
-=======
->>>>>>> laraxot/dev

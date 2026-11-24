@@ -32,7 +32,6 @@ Il sistema impone metodologie rigorose:
 - **Subagent-driven development** - Agenti paralleli con revisione a 2 stadi
 - **Code review automatica** - Verifica rispetto al piano
 
-<<<<<<< HEAD
 ---
 
 title: "superpowers"
@@ -85,14 +84,6 @@ Installing plugin "superpowers@superpowers-dev"...
 
 ---
 
-=======
-## Installazione Effettuata
-### Metodo usato: Claude Code Plugin via Marketplace GitHub
-# 1. Aggiungere il marketplace di superpowers
-# 2. Installare il plugin
-### File installati
-
->>>>>>> laraxot/dev
 ## Skills Disponibili
 
 Il plugin installa 14 skills nella directory `/home/zorin/.claude/plugins/cache/superpowers-dev/superpowers/5.0.6/skills/`:

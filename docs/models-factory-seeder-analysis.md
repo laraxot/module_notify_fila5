@@ -63,7 +63,6 @@ discussions: []
 - **Template management** avanzato con log e temi
 
 ## Stato Generale: ✅ COMPLETO
-<<<<<<< HEAD
 
 ---
 title: "models factory seeder analysis"
@@ -76,5 +75,3 @@ issues: []
 discussions: []
 *Ultimo aggiornamento: 2025-01-06*
 
-=======
->>>>>>> laraxot/dev

@@ -17,7 +17,6 @@ discussions: []
 **Owner:** Product Team  
 **Status:** In Development
 
-<<<<<<< HEAD
 ---
 
 title: "PRODUCT ROADMAP"
@@ -42,11 +41,6 @@ To build a **unified notification system** that delivers the right message to th
 
 ---
 
-=======
-## Vision Statement
-### Vision Pillars
-
->>>>>>> laraxot/dev
 ## Quarterly Timeline (2026)
 
 ### Q1 2026 - Core Notifications

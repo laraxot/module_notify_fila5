@@ -13,7 +13,6 @@ discussions: []
 
 > **Roadmap strategica completa per il completamento e l'evoluzione della piattaforma**
 
-<<<<<<< HEAD
 ---
 
 title: "master roadmap"
@@ -34,10 +33,6 @@ discussions: []
 
 ---
 
-=======
-## 📊 Executive Summary
-
->>>>>>> laraxot/dev
 ## 🎯 Strategic Phases
 
 ### Phase 0: Foundation (COMPLETATO ✅)

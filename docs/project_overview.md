@@ -19,7 +19,6 @@ discussions: []
 
 > **Piattaforma di segnalazione civica per la gestione intelligente dei disservizi urbani**
 
-<<<<<<< HEAD
 ---
 
 title: "project overview"
@@ -42,10 +41,6 @@ Trasformare il rapporto cittadino-amministrazione attraverso:
 - 🤝 **Partecipazione**: Coinvolgimento attivo della comunità
 
 ---
-=======
-## 🎯 Project Purpose
-### Vision
->>>>>>> laraxot/dev
 
 ## 🏗️ Architecture Overview
 

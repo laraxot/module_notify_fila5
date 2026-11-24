@@ -1,26 +1,11 @@
 ---
 title: "📚 Documentation Index - FixCity Project"
-<<<<<<< HEAD
-title: "📚 Documentation Index - Notify Project"
-=======
->>>>>>> laraxot/dev
 type: index
 tags: [notify, docs, project_docs]
 module: Notify
 created: 2026-07-20
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-07-20
-qmd: "notify documentazione project_docs index 📚 documentation index - fixcity project index readme frontmatter qmd search"
-qmd: "notify documentazione project_docs index 📚 documentation index - laraxot project index readme frontmatter qmd search"
-=======
 updated: 2026-11-23
 qmd: "notify documentazione project_docs index 📚 documentation index - fixcity project index readme frontmatter qmd search"
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
-qmd: "notify documentazione project_docs index 📚 documentation index - fixcity project index readme frontmatter qmd search"
->>>>>>> laraxot/dev
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
 discussions:
@@ -192,33 +177,18 @@ Each module has a `docs/` directory containing:
 ## 🎨 Theme Documentation
 
 ### Sixteen Theme
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
 - [Code Quality Analysis](../Themes/Sixteen/docs/code_quality_analysis.md)
 - [README](../Themes/Sixteen/docs/README.md)
 - [Roadmap 2025](../Themes/Sixteen/docs/roadmap_2025.md)
 
 ### TwentyOne Theme
 - [Code Quality Analysis](../Themes/TwentyOne/docs/code_quality_analysis.md)
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
 - [Code Quality Analysis](../Themes/Sixteen/docs/CODE_QUALITY_ANALYSIS.md)
 - [README](../Themes/Sixteen/docs/README.md)
 - [Roadmap 2025](../Themes/Sixteen/docs/ROADMAP_2025.md)
 
 ### TwentyOne Theme
 - [Code Quality Analysis](../Themes/TwentyOne/docs/CODE_QUALITY_ANALYSIS.md)
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
 
 ---
 
@@ -284,12 +254,6 @@ Each module has a `docs/` directory containing:
 - Refactoring reports
 
 ### For Management
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
 - mission_accomplished.md
 - project_completion_certificate.md
 - excellence-achievement-caps.md
@@ -302,9 +266,6 @@ Each module has a `docs/` directory containing:
 ### For New Contributors
 - README.md
 - contributing.md
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
 - MISSION_ACCOMPLISHED.md
 - PROJECT_COMPLETION_CERTIFICATE.md
 - excellence-achievement-caps.md
@@ -319,12 +280,6 @@ Each module has a `docs/` directory containing:
 ### For New Contributors
 - README.md
 - CONTRIBUTING.md
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
 - Module documentation
 - Code examples
 
@@ -355,65 +310,23 @@ Each module has a `docs/` directory containing:
 
 **Architecture & Design:**
 - architecture.md
-<<<<<<< HEAD
 - architecture.md
-=======
->>>>>>> laraxot/dev
 - Design patterns section
 - Module structure
 
 **Quality & Metrics:**
-<<<<<<< HEAD
-<<<<<<< HEAD
-- QUALITY_DASHBOARD.md
-=======
-<<<<<<< HEAD
 - quality_dashboard.md
-=======
-- QUALITY_DASHBOARD.md
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- quality_dashboard.md
->>>>>>> laraxot/dev
 - Cyclomatic complexity reports
 - Test coverage reports
 
 **Refactoring:**
-<<<<<<< HEAD
-<<<<<<< HEAD
-- FINAL_REFACTORING_REPORT.md
-- COMPLETE_REFACTORING_ANALYSIS.md
-=======
-<<<<<<< HEAD
 - final_refactoring_report.md
 - complete_refactoring_analysis.md
-=======
-- FINAL_REFACTORING_REPORT.md
-- COMPLETE_REFACTORING_ANALYSIS.md
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- final_refactoring_report.md
-- complete_refactoring_analysis.md
->>>>>>> laraxot/dev
 - Module-specific refactoring docs
 
 **Getting Started:**
 - README.md
-<<<<<<< HEAD
-<<<<<<< HEAD
 - CONTRIBUTING.md
-=======
-<<<<<<< HEAD
-- contributing.md
-=======
-- CONTRIBUTING.md
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- contributing.md
->>>>>>> laraxot/dev
 - Quick start guides
 
 **Testing:**
@@ -504,19 +417,7 @@ All documents include:
 - Outdated content
 
 ### Contributing to Docs
-<<<<<<< HEAD
-<<<<<<< HEAD
 - Follow CONTRIBUTING.md
-=======
-<<<<<<< HEAD
-- follow contributing.md
-=======
-- Follow CONTRIBUTING.md
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- follow contributing.md
->>>>>>> laraxot/dev
 - Use proper format
 - Include examples
 - Update index
@@ -542,12 +443,6 @@ All documents include:
 ## 📅 Recent Updates
 
 ### 2025-10-01
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
 - ✅ created index.md
 - ✅ completed mission_accomplished.md
 - ✅ finalized project_completion_certificate.md
@@ -557,9 +452,6 @@ All documents include:
 - ✅ created architecture.md
 - ✅ created quality_dashboard.md
 - ✅ created excellence-achievement-caps.md
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
 - ✅ Created index.md
 - ✅ Created index.md
 - ✅ Completed MISSION_ACCOMPLISHED.md
@@ -573,12 +465,6 @@ All documents include:
 - ✅ Created QUALITY_DASHBOARD.md
 - ✅ Created excellence-achievement-caps.md
 
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
 ---
 
 ## 🔮 Future Documentation

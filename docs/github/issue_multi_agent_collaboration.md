@@ -15,7 +15,6 @@ discussions: []
 > **Initiated By**: Qwen-Code-001  
 > **Status**: ✅ Documentation Created, Pending bashscripts Subtree Sync
 
-<<<<<<< HEAD
 ---
 
 title: "issue multi agent collaboration"
@@ -37,10 +36,6 @@ Create comprehensive documentation for `bashscripts/git/subtrees/sync_remote_rep
 
 ---
 
-=======
-## 🎯 Mission
-
->>>>>>> laraxot/dev
 ## ✅ Completed Work
 
 ### Files Created (in bashscripts/ - gitignored, needs subtree sync)

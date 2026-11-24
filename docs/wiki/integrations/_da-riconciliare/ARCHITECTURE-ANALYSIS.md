@@ -7,15 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
 updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
 ---
 
 # NOTIFY ARCHITECTURE DEEP DIVE ANALYSIS
@@ -1670,19 +1662,7 @@ Tasks:
 
 ### Recommended New Documentation
 ```
-<<<<<<< HEAD
-<<<<<<< HEAD
-1. architecture.md
-=======
-<<<<<<< HEAD
 1. ARCHITECTURE.md
-=======
-1. architecture.md
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-1. ARCHITECTURE.md
->>>>>>> laraxot/dev
    - System architecture diagrams
    - Module dependency graph
    - Database schema diagrams

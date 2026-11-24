@@ -26,7 +26,6 @@ discussions: []
 **Category**: AI Efficiency / System / Religion  
 **Audience**: All AI agents + developers
 
-<<<<<<< HEAD
 ---
 
 title: "token efficiency religion"
@@ -46,10 +45,6 @@ discussions: []
 
 ---
 
-=======
-## LA REGOLA AUREA
-
->>>>>>> laraxot/dev
 ## Perche (Filosofia Profonda)
 
 ### 1. Costo Reale

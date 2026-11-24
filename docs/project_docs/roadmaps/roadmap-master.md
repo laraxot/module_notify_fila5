@@ -384,7 +384,6 @@ Completare il progetto Notify in ogni aspetto seguendo le roadmap specifiche di 
 - **Job**: Job management
 - **AI**: Artificial intelligence
 
-<<<<<<< HEAD
 ---
 
 title: "roadmap master"
@@ -402,6 +401,4 @@ discussions: []
 
 ---
 
-=======
->>>>>>> laraxot/dev
 *Questa Master Roadmap consolida tutte le roadmap specifiche dei moduli e temi, garantendo coerenza architetturale e completamento del progetto in ogni aspetto.*

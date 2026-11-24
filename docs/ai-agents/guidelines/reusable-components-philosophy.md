@@ -15,7 +15,6 @@ discussions: []
 **Date**: 2026-03-26  
 **Status**: ✅ PHILOSOPHY DEFINED
 
-<<<<<<< HEAD
 ---
 
 title: "reusable components philosophy"
@@ -54,11 +53,6 @@ discussions: []
 
 ---
 
-=======
-## 🎯 The Zen of Reusable Components
-### Perché Componenti Riutilizzabili?
-
->>>>>>> laraxot/dev
 ## 🏗️ Architecture Principles
 
 ### Principle 1: Single Responsibility

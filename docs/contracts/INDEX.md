@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 title: "INDEX — Notify"
 type: index
 status: active

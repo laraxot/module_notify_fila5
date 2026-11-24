@@ -15,10 +15,7 @@ related:
   - ../architecture/README.md
   - ../conventions/README.md
   - ../rules/README.md
-<<<<<<< HEAD
   - ../README.md
-=======
->>>>>>> laraxot/dev
 ---
 # Convenzioni di Naming
 

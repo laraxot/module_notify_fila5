@@ -16,7 +16,6 @@ discussions: []
 **Frequenza**: Continuo  
 **Scope**: Tutte le cartelle docs dei moduli e temi  
 
-<<<<<<< HEAD
 ---
 
 title: "DOCS MONITORING SYSTEM"
@@ -37,10 +36,6 @@ Monitorare costantemente tutte le cartelle `docs` dei moduli e temi per:
 
 ---
 
-=======
-## 🎯 OBIETTIVO
-
->>>>>>> laraxot/dev
 ## 📊 STATO ATTUALE DOCUMENTAZIONE
 
 ### 🏗️ **Moduli - Documentazione**
@@ -283,7 +278,6 @@ find . -name "*.md" -exec sed -i 's/Laravel 11/Laravel 12/g' {} \;
 ---
 
 *Questo sistema di monitoraggio garantisce che tutta la documentazione rimanga sempre aggiornata e coerente con lo stato attuale del progetto.*
-<<<<<<< HEAD
 
 
 
@@ -292,5 +286,3 @@ find . -name "*.md" -exec sed -i 's/Laravel 11/Laravel 12/g' {} \;
 
 
 
-=======
->>>>>>> laraxot/dev

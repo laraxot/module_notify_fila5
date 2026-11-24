@@ -14,7 +14,6 @@ discussions: []
 **Generated:** 2025-10-01 19:44:12  
 **Analyzer:** Super Mucca 🐮
 
-<<<<<<< HEAD
 ---
 
 title: "cyclomatic complexity summary"
@@ -38,10 +37,6 @@ discussions: []
 
 ---
 
-=======
-## 📊 Global Statistics
-
->>>>>>> laraxot/dev
 ## 📈 Global Complexity Distribution
 
 | Risk Level | Count | Percentage |

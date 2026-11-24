@@ -3,22 +3,13 @@ title: "🏆 FIXCITY - ULTIMATE FINAL REPORT"
 type: concept
 tags: [ultimate, final, report]
 created: 2026-07-14
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-07-14
-=======
 updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
 qmd: "ultimate-final-report 🏆 ptv - ultimate final report"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
-<<<<<<< HEAD
   - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
@@ -33,13 +24,6 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
-=======
-  - "./absolute-completion.md"
-  - "./acronym-naming-conventions.md"
-  - "./action-plan-immediate.md"
-  - "./00-index-documentation.md"
-  - "./absolute-completion-completamento-assoluto.md"
->>>>>>> laraxot/dev
 status: draft
 ---
 
@@ -70,19 +54,7 @@ Trasformato FixCity da progetto con documentazione parziale a piattaforma enterp
 2. documentation-index.md
 3. quick-start.md
 4. project-completion-status.md
-<<<<<<< HEAD
-<<<<<<< HEAD
-5. excellence-2025.md
-=======
-<<<<<<< HEAD
 5. excellence-year-note-snake.md
-=======
-5. excellence-2025.md
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-5. excellence-year-note-snake.md
->>>>>>> laraxot/dev
 6. final-summary.md
 7. WORK-COMPLETED-.md.md
 8. gap-analysis-implementation.md

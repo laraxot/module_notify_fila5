@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_c4T9f5
 ---
 title: "Notify Module - skills Index"
 type: index
@@ -21,11 +17,6 @@ related:
   - ../../integrations/readme.md
   - ../../templates/readme.md
 ---
-=======
->>>>>>> .merge_file_cg8yIq
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
 # Notify Module - skills Index
 
 ## Purpose

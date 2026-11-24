@@ -99,7 +99,6 @@ This approach aligns with:
 - **Clean Code Principles**: Appropriate tool for the specific use case
 - **DRY + KISS**: Simple and effective implementation
 - **Project Preferences**: Following established patterns in the codebase
-<<<<<<< HEAD
 
 ---
 
@@ -112,5 +111,3 @@ qmd: "dependency injection patterns"
 issues: []
 discussions: []
 *Documento conforme agli standard Laraxot - DRY + KISS + SOLID*
-=======
->>>>>>> laraxot/dev

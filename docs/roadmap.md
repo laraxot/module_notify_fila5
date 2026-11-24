@@ -15,7 +15,6 @@ discussions: []
 > Last Updated: April 3, 2026  
 > Status: 🟢 ACTIVE DEVELOPMENT
 
-<<<<<<< HEAD
 ---
 
 title: "roadmap"
@@ -43,10 +42,6 @@ FixCity is a civic technology platform connecting citizens and municipalities to
 
 ---
 
-=======
-## 📊 Roadmap Overview
-
->>>>>>> laraxot/dev
 ## ✅ Completed Phases (1-10)
 
 ### Phase 0: Foundation Excellence ✅ COMPLETE

@@ -24,7 +24,6 @@ Panoramica del progetto LaravelPizza/Base Forecast Fila5.
 
 **NON** è un progetto e-commerce pizza - è una piattaforma per Laravel developer meetups e tech communities.
 
-<<<<<<< HEAD
 ---
 
 title: "claude overview"
@@ -51,10 +50,6 @@ discussions: []
 
 ---
 
-=======
-## Stack Tecnologico
-
->>>>>>> laraxot/dev
 ## Architettura
 
 ```

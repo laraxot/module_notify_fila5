@@ -145,7 +145,6 @@ public function boot(): void
 - [Laravel Module Development](https://nwidart.com/laravel-modules/v6/introduction) 
 ## Collegamenti tra versioni di xotbaseserviceprovider.md
 * [xotbaseserviceprovider.md](../../../xot/docs/providers/xotbaseserviceprovider.md)
-<<<<<<< HEAD
 
 
 ---
@@ -158,5 +157,3 @@ updated: 2026-09-26
 qmd: "xotbaseserviceprovider"
 issues: []
 discussions: []
-=======
->>>>>>> laraxot/dev

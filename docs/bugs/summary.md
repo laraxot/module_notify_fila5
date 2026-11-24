@@ -50,7 +50,6 @@ php artisan tinker --execute="
 ### Stato
 ✅ **RISOLTO** - Testato e verificato funzionante
 
-<<<<<<< HEAD
 ---
 
 title: "SUMMARY"
@@ -64,6 +63,3 @@ discussions: []
 ## Prossimi Bug da Analizzare
 
 Nessuno al momento.
-=======
-## Prossimi Bug da Analizzare
->>>>>>> laraxot/dev

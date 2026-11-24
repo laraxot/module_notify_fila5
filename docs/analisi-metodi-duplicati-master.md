@@ -18,7 +18,6 @@ discussions: []
 **Files Analizzati:** 753  
 **Linee di Codice Totali:** ~2,777 (solo Models)  
 
-<<<<<<< HEAD
 ---
 
 title: "analisi metodi duplicati master"
@@ -86,13 +85,6 @@ TOTALE METODI: 252 occorrenze duplicate
 
 ---
 
-=======
-## 🎯 Executive Summary Ultra-Preciso
-### Dati Reali dal Codebase
-### Duplicazione QUANTIFICATA
-### ROI PRECISISSIMO
-
->>>>>>> laraxot/dev
 ## 📊 PARTE 1: BASEMODEL - ANALISI DETTAGLIATA
 
 ### 1.1 Proprietà Duplicate - Analisi File per File
@@ -1196,7 +1188,4 @@ Dopo analisi approfondita con **dati REALI dal codebase**, la Super Mucca Divina
 *Versione: 2.0 ULTIMATE*  
 *Data: 2025-10-15*  
 *Status: READY FOR PRODUCTION*
-<<<<<<< HEAD
 
-=======
->>>>>>> laraxot/dev

@@ -69,7 +69,6 @@ Here's a complete example of a properly formatted schema:
 * [schema-conventions.md](docs/schema-conventions.md)
 * [schema-conventions.md](../../../Notify/docs/schema-conventions.md)
 
-<<<<<<< HEAD
 
 ### Versione Incoming
 
@@ -87,8 +86,3 @@ qmd: "schema conventions"
 issues: []
 discussions: []
 ```
-=======
-### Versione Incoming
-
-```
->>>>>>> laraxot/dev

@@ -13,7 +13,6 @@ discussions: []
 
 **📊 Complete Visual Documentation Audit with Diagrams**
 
-<<<<<<< HEAD
 ---
 
 title: "visual analysis report"
@@ -36,10 +35,6 @@ This project now has comprehensive visual documentation with:
 
 ---
 
-=======
-## Executive Summary
-
->>>>>>> laraxot/dev
 ## Visual Documentation Screenshots
 
 ### 1. System Architecture

@@ -24,10 +24,7 @@ discussions: []
     <flux:button variant="primary"/>
 </code-snippet>
 
-<<<<<<< HEAD
 
-=======
->>>>>>> laraxot/dev
 ### Available Components
 This is correct as of Boost installation, but there may be additional components within the codebase.
 
@@ -35,7 +32,6 @@ This is correct as of Boost installation, but there may be additional components
 avatar, badge, brand, breadcrumbs, button, callout, checkbox, dropdown, field, heading, icon, input, modal, navbar, profile, radio, select, separator, switch, text, textarea, tooltip
 </available-flux-components>
 
-<<<<<<< HEAD
 
 
 ---
@@ -56,6 +52,3 @@ discussions: []
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source
 
-=======
-## Cross-References
->>>>>>> laraxot/dev

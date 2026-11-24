@@ -16,7 +16,6 @@ discussions: []
 **Status**: ✅ CANONICAL  
 **Version**: 1.0
 
-<<<<<<< HEAD
 ---
 
 title: "semantic css"
@@ -35,10 +34,6 @@ discussions: []
 
 ---
 
-=======
-## 🎯 Core Principle
-
->>>>>>> laraxot/dev
 ## 📋 Quick Reference
 
 ### ✅ DO - Semantic Classes
@@ -123,10 +118,7 @@ class OutcomesTableWidget extends XotBaseTableWidget
 
 - [Semantic CSS Rule](../../rules/frontend/semantic-css-rule.md) - **MANDATORY** rule
 - [Frontend Rules Index](../../rules/frontend/00-index.md) - All frontend rules
-<<<<<<< HEAD
 - [Frontend Rules Index](../../rules/frontend/00-index.md) - All frontend rules
-=======
->>>>>>> laraxot/dev
 
 ---
 

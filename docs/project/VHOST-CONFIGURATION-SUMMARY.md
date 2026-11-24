@@ -15,7 +15,6 @@ discussions: []
 > **Status**: ✅ Complete  
 > **Domain**: laraxot.local
 
-<<<<<<< HEAD
 ---
 
 title: "VHOST CONFIGURATION SUMMARY"
@@ -32,10 +31,6 @@ This document summarizes the complete VHost configuration implementation for the
 
 ---
 
-=======
-## 📋 Overview
-
->>>>>>> laraxot/dev
 ## ✅ Completed Tasks
 
 ### 1. Configuration File Created

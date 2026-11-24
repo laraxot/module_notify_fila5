@@ -18,7 +18,6 @@ discussions: []
 **Module**: Fixcity  
 **Theme**: Sixteen
 
-<<<<<<< HEAD
 ---
 
 title: "design comuni wizard parity"
@@ -36,10 +35,6 @@ https://italia.github.io/design-comuni-pagine-statiche/sito/segnalazione-02-dati
 
 ---
 
-=======
-## Obiettivo
-
->>>>>>> laraxot/dev
 ## Struttura Reference (Design Comuni)
 
 ```

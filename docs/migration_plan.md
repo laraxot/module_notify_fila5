@@ -17,7 +17,6 @@ discussions: []
 
 **Solution**: Implement governance rules, rename files, and replace content with generic placeholders.
 
-<<<<<<< HEAD
 ---
 
 title: "migration plan"
@@ -48,12 +47,6 @@ discussions: []
 
 ---
 
-=======
-## Impact Analysis
-### Scope
-### Breakdown by Type
-
->>>>>>> laraxot/dev
 ## Completed Work (Phase 1)
 
 ### ✅ 1. Governance Document Created

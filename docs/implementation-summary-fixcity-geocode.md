@@ -13,7 +13,6 @@ discussions: []
 
 > **Sessione di implementazione priorità critiche Fixcity Module**
 
-<<<<<<< HEAD
 ---
 
 title: "implementation summary fixcity geocode"
@@ -65,13 +64,6 @@ discussions: []
 7. ✅ Retry on failure
 
 ---
-=======
-## ✅ COMPLETED TASKS
-### 🎯 Task #1: GeocodeTicketAddressJob + Migration (CRITICAL)
-#### Implementation Details:
-#### Benefits:
-#### Test Coverage:
->>>>>>> laraxot/dev
 
 ### 🎯 Task #2: Eager Loading in ListTickets (CRITICAL)
 **Status**: ✅ COMPLETATO

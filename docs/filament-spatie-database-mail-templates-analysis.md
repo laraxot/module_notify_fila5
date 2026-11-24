@@ -16,7 +16,6 @@ discussions: []
 **Modulo**: Notify  
 **Status**: 📝 **ANALISI COMPLETATA**
 
-<<<<<<< HEAD
 ---
 
 title: "filament spatie database mail templates analysis"
@@ -33,10 +32,6 @@ Analisi del repository `filament-spatie-laravel-database-mail-templates` per ide
 
 ---
 
-=======
-## 📊 Executive Summary
-
->>>>>>> laraxot/dev
 ## 🔍 Caratteristiche del Repository Analizzato
 
 ### Architettura Plugin Filament

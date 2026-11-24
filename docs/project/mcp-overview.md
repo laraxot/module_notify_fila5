@@ -21,7 +21,6 @@ discussions: []
 **Last Updated**: 2026-04-09  
 **Status**: Active - Memory and Development Workflow MCP Servers Configured
 
-<<<<<<< HEAD
 ---
 
 title: "mcp overview"
@@ -42,10 +41,6 @@ MCP (Model Context Protocol) servers enhance AI agent capabilities for:
 
 ---
 
-=======
-## 🎯 Purpose
-
->>>>>>> laraxot/dev
 ## 📦 Installed MCP Servers
 
 ### 1. SuperMemory (✅ Active - Memory)

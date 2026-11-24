@@ -197,7 +197,6 @@ php -l laravel/Modules/Notify/lang/de/sms_driver_enum.php
 - [Documentazione Traduzioni](../../Lang/docs/)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
-<<<<<<< HEAD
 
 ---
 
@@ -209,5 +208,3 @@ updated: 2026-09-26
 qmd: "sms driver enum translations"
 issues: []
 discussions: []
-=======
->>>>>>> laraxot/dev

@@ -14,7 +14,6 @@ discussions: []
 **Status**: ✅ **RISOLTO** - Tutte le "cagate" sistemate
 **Approccio**: **DRY + KISS applicati correttamente**
 
-<<<<<<< HEAD
 ---
 
 title: "dry violation"
@@ -33,11 +32,6 @@ discussions: []
 
 ---
 
-=======
-## 📋 Successo: "Fare GetSeasonalEmailLayoutAction e DetermineSeasonalLayoutPathAction era una cagata!"
-### Problema Identificato e Risolto
-
->>>>>>> laraxot/dev
 ## 🎯 Approccio Corretto Implementato (KISS + DRY)
 
 ### ✅ Approccio CORRETTO (Logica Integrata - Semplice)

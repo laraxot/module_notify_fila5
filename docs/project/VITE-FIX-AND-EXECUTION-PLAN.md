@@ -3,15 +3,7 @@ title: "VITE FIX AND EXECUTION PLAN"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
 updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
 qmd: "VITE FIX AND EXECUTION PLAN"
 issues: []
 discussions: []
@@ -29,7 +21,6 @@ discussions: []
 **Status**: ✅ **READY TO EXECUTE**  
 **AI Tools**: OpenViking + BMAD + GSD + Ralph Loop + NotebookLM + NotebookLM MCP
 
-<<<<<<< HEAD
 ---
 
 title: "VITE FIX AND EXECUTION PLAN"
@@ -56,11 +47,6 @@ discussions: []
 
 ---
 
-=======
-## 🎯 Today's Priorities
-### P0.0: Install NotebookLM MCP ✅ COMPLETE
-
->>>>>>> laraxot/dev
 ### P0.1: Fix Vite Manifest Error 🔴 CRITICAL
 
 **Error**:
@@ -238,19 +224,7 @@ EOF
 # 2. Create notebook
 # Go to notebooklm.google.com
 # Create: "Notify Documentation"
-<<<<<<< HEAD
-<<<<<<< HEAD
-# Upload: AGENTS.md, docs/**/*.md, .planning/**/*.md
-=======
-<<<<<<< HEAD
 # Upload: agents.md, docs/**/*.md, .planning/**/*.md
-=======
-# Upload: AGENTS.md, docs/**/*.md, .planning/**/*.md
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-# Upload: agents.md, docs/**/*.md, .planning/**/*.md
->>>>>>> laraxot/dev
 # Share → Copy link
 
 # 3. Add to library

@@ -177,7 +177,6 @@ Badge: [user_name] [reset_link] [expiry_time]
 - [Mail Templates Index](./index.md)
 - [Filament UI Enhancements](./filament_ui_enhancements.md)
 - [Email Templates Guide](./email_templates_guide.md)
-<<<<<<< HEAD
 
 ---
 
@@ -192,5 +191,3 @@ discussions: []
 **Ultimo aggiornamento**: Gennaio 2025  
 **Versione**: 1.0  
 **Compatibilità**: Filament 3.x, Laravel 10+ 
-=======
->>>>>>> laraxot/dev

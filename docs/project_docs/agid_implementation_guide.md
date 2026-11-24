@@ -16,7 +16,6 @@ discussions: []
 **Difficulty**: Intermediate  
 **Estimated Time**: Follow step-by-step tutorials
 
-<<<<<<< HEAD
 ---
 
 title: "agid implementation guide"
@@ -37,10 +36,6 @@ discussions: []
 
 ---
 
-=======
-## 📚 Table of Contents
-
->>>>>>> laraxot/dev
 ## 1. Multi-Step Form Wizard
 
 ### 🎯 Objective

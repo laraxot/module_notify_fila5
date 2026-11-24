@@ -154,7 +154,6 @@ Creare sistema di navigazione coerente:
 - Navigazione intuitiva
 - Documentazione completa e aggiornata
 - Onboarding sviluppatori semplificato
-<<<<<<< HEAD
 
 ---
 
@@ -170,5 +169,3 @@ discussions: []
 **Priorità**: Alta  
 **Responsabile**: Sistema automatico  
 **Deadline**: Immediata
-=======
->>>>>>> laraxot/dev

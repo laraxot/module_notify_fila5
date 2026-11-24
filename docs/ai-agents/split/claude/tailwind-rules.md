@@ -29,7 +29,6 @@ discussions: []
         </div>
     </code-snippet>
 
-<<<<<<< HEAD
 
 ### Dark Mode
 - If existing pages and components support dark mode, new pages and components must support dark mode in a similar way, typically using `dark:`.
@@ -54,9 +53,3 @@ discussions: []
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source
 
-=======
-### Dark Mode
-- If existing pages and components support dark mode, new pages and components must support dark mode in a similar way, typically using `dark:`.
-
-## Cross-References
->>>>>>> laraxot/dev

@@ -25,7 +25,6 @@ discussions: []
 6. [Best Practices](#best-practices)
 7. [Testing](#testing)
 
-<<<<<<< HEAD
 ---
 
 title: "seasonal email templates"
@@ -50,11 +49,6 @@ Il sistema di **Seasonal Email Templates** permette di utilizzare layout HTML te
 
 ---
 
-=======
-## Overview
-### Vantaggi
-
->>>>>>> laraxot/dev
 ## Architettura
 
 ### Stack Tecnologico

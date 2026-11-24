@@ -235,7 +235,6 @@ Questo pattern può essere applicato a:
 - **Creazione**: Documentazione iniziale del pattern
 - **Standardizzazione**: Pattern derivato da TechPlanner
 - **Best Practices**: Definite regole architetturali
-<<<<<<< HEAD
 
 ---
 
@@ -250,5 +249,3 @@ discussions: []
 *Ultimo aggiornamento: [DATE]*  
 *Autore: Sistema Laraxot*  
 *Versione: 1.0*
-=======
->>>>>>> laraxot/dev

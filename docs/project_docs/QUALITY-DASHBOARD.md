@@ -14,7 +14,6 @@ discussions: []
 **Last Updated:** 2025-10-01 21:35  
 **Status:** 🟢 Excellent
 
-<<<<<<< HEAD
 ---
 
 title: "QUALITY DASHBOARD"
@@ -33,10 +32,6 @@ discussions: []
 
 ---
 
-=======
-## 🎯 Overall Quality Score: **94.5%** (A+)
-
->>>>>>> laraxot/dev
 ## 📈 Key Metrics
 
 ### Code Complexity

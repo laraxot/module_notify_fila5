@@ -431,7 +431,6 @@ return [
 - **2025-01**: Aggiunta traduzioni EN, IT, DE
 - **2025-01**: Implementazione `columns()` metodo unificato CREATE/UPDATE
 - **2025-01**: Pattern DRY + KISS ispirato da AddressItemEnum e workers_table
-<<<<<<< HEAD
 
 ---
 
@@ -445,5 +444,3 @@ issues: []
 discussions: []
 > **Nota**: Questo documento segue la filosofia del progetto: Scopo, Logica, Filosofia, Politica, Religione, Zen.
 > Ogni modifica all'enum DEVE essere documentata e tradotta.
-=======
->>>>>>> laraxot/dev

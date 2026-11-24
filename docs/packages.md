@@ -65,10 +65,7 @@ discussions: []
 - [Integrazioni](packages/integrations.md) 
 ### Versione HEAD
 
-<<<<<<< HEAD
 
-=======
->>>>>>> laraxot/dev
 ## Collegamenti tra versioni di packages.md
 * [packages.md](../../../gdpr/docs/packages.md)
 * [packages.md](../../../notify/docs/packages.md)
@@ -80,7 +77,6 @@ discussions: []
 * [packages.md](../../../media/docs/packages.md)
 * [packages.md](../../../tenant/docs/packages.md)
 
-<<<<<<< HEAD
 
 ### Versione Incoming
 
@@ -95,6 +91,3 @@ updated: 2026-09-26
 qmd: "packages"
 issues: []
 discussions: []
-=======
-### Versione Incoming
->>>>>>> laraxot/dev

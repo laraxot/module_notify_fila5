@@ -15,7 +15,6 @@ discussions: []
 **Last Updated**: 2026-03-31  
 **Server**: Apache 2.4.64 (Ubuntu)
 
-<<<<<<< HEAD
 ---
 
 title: "vhost app"
@@ -39,10 +38,6 @@ discussions: []
 
 ---
 
-=======
-## Configuration Summary
-
->>>>>>> laraxot/dev
 ## File Locations
 
 | File | Path |

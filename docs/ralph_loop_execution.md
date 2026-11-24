@@ -14,7 +14,6 @@ discussions: []
 ## Session: 2026-03-31
 ## Goal: Allineare homepage FixCity a Bootstrap Italia reference
 
-<<<<<<< HEAD
 ---
 
 title: "ralph loop execution"
@@ -78,14 +77,6 @@ Creare componente `header-slim.blade.php` conforme a Bootstrap Italia
 
 ---
 
-=======
-## Iteration 1: Header Slim Component
-### Task
-### Execution
-### Verification
-### Status: ✅ COMPLETED
-
->>>>>>> laraxot/dev
 ## Iteration 2: Update Header Component
 
 ### Task

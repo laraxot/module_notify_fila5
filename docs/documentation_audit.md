@@ -15,7 +15,6 @@ discussions: []
 **Auditor:** Documentation Quality System  
 **Scope:** All modules, themes, and project documentation
 
-<<<<<<< HEAD
 ---
 
 title: "documentation audit"
@@ -49,12 +48,6 @@ discussions: []
 
 ---
 
-=======
-## Executive Summary
-### Key Findings
-### Critical Issues
-
->>>>>>> laraxot/dev
 ## 1. Exact Duplicate Files
 
 ### 1.1 Duplicate Patterns Identified

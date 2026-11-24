@@ -245,7 +245,6 @@ Build a landing page with:
 10. Custom skill creation
 11. Performance optimization
 12. Community contribution
-<<<<<<< HEAD
 
 ---
 
@@ -259,5 +258,3 @@ issues: []
 discussions: []
 **Stato**: ✅ **SKILLS INSTALLATE E CONFIGURATE**  
 **Prossimo**: 🧪 Testing e creazione esempi
-=======
->>>>>>> laraxot/dev

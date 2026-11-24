@@ -19,7 +19,6 @@ discussions: []
 
 Come contribuire al progetto.
 
-<<<<<<< HEAD
 ---
 
 title: "iflow contributing"
@@ -36,10 +35,6 @@ discussions: []
 
 ---
 
-=======
-## 🤝 Come Contribuire
-
->>>>>>> laraxot/dev
 ## Se Am i l Frontend
 
 - Aiuta a rifinire il tema Meetup (`resources/css/app.css`, `resources/js/app.js`)

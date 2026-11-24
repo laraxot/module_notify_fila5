@@ -16,7 +16,6 @@ discussions: []
 **Status**: ✅ CRITICAL RULE  
 **Priority**: BLOCKER
 
-<<<<<<< HEAD
 ---
 
 title: "use models not db table"
@@ -49,10 +48,6 @@ $betHistories = BetHistory::query()
 
 ---
 
-=======
-## 🎯 The Rule
-
->>>>>>> laraxot/dev
 ## 🧠 The WHY (5 Levels)
 
 ### Level 1: Type Safety ❌
@@ -205,10 +200,7 @@ Rating::query()->...
 
 ### AI Agents Docs
 - **[Rules Index](00-index.md)** - All rules
-<<<<<<< HEAD
 - **[Rules Index](00-index.md)** - All rules
-=======
->>>>>>> laraxot/dev
 - **[XotBase Extension Rule](xotbase-extension-rule.md)** - XotBase philosophy
 - **[Reusable Components](../guidelines/reusable-components-philosophy.md)** - DRY+KISS
 

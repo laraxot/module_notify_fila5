@@ -16,7 +16,6 @@ discussions: []
 **Status:** ✅ **Active**  
 **Total Docs:** 7,137+ markdown files  
 
-<<<<<<< HEAD
 ---
 
 title: "module docs index"
@@ -38,10 +37,6 @@ Questo documento crea un **sistema di indicizzazione centrale** con collegamenti
 
 ---
 
-=======
-## 🎯 Purpose
-
->>>>>>> laraxot/dev
 ## 📚 Documentation Hierarchy
 
 ```

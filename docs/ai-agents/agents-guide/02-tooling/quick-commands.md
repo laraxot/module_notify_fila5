@@ -50,7 +50,6 @@ npm run dev && npm run build
 composer go
 ```
 
-<<<<<<< HEAD
 ---
 title: "quick commands"
 type: note
@@ -60,6 +59,4 @@ updated: 2026-09-26
 qmd: "quick commands"
 issues: []
 discussions: []
-=======
->>>>>>> laraxot/dev
 [Back to index](../index.md)

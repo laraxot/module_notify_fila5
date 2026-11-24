@@ -15,7 +15,6 @@ discussions: []
 **Analyzer:** Super Mucca 🐮  
 **Status:** In Progress
 
-<<<<<<< HEAD
 ---
 
 title: "COMPLETE REFACTORING ANALYSIS"
@@ -50,12 +49,6 @@ discussions: []
 
 ---
 
-=======
-## 📊 Executive Summary
-### Global Statistics (After Initial Refactoring)
-### Complexity Distribution
-
->>>>>>> laraxot/dev
 ## 🎯 Refactoring Progress
 
 ### ✅ Completed

@@ -15,7 +15,6 @@ discussions: []
 **Priorita'**: Media
 **Completamento**: 0%
 
-<<<<<<< HEAD
 ---
 
 title: "task ridurre phpstan suppressioni"
@@ -39,7 +38,3 @@ discussions: []
 
 - [ ] Tutte le 4 suppressioni risolte
 - [ ] PHPStan 0 errori mantenuto
-=======
-## File Coinvolti (4 suppressioni)
-## Criteri di Completamento
->>>>>>> laraxot/dev

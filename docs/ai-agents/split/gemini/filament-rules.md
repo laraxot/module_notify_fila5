@@ -161,7 +161,6 @@ livewire(ListUsers::class)
 
 </laravel-boost-guidelines>
 
-<<<<<<< HEAD
 ---
 
 title: "filament rules"
@@ -180,6 +179,3 @@ discussions: []
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/gemini.md](../../../../laravel/../../../../laravel/gemini.md) — Original source
 
-=======
-## Cross-References
->>>>>>> laraxot/dev

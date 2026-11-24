@@ -513,7 +513,6 @@ Remember: Good tests are the foundation of reliable software development.
 
 <!-- Merged from testing.md, which collided with this file on case-insensitive filesystems. -->
 
-<<<<<<< HEAD
 ---
 title: "Notify Module Testing"
 type: guide
@@ -521,8 +520,6 @@ tags: [notify, testing, pest]
 created: 2026-07-28
 ---
 
-=======
->>>>>>> laraxot/dev
 # Notify Module: Testing
 
 ```php

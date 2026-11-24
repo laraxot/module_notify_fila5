@@ -93,7 +93,6 @@ Themes/{Name}/docs/llm-wiki/
 **Required Schema**:
 
 ```yaml
-<<<<<<< HEAD
 ---
 qmd: "agents"
 issues: []
@@ -109,8 +108,6 @@ related:
   - concepts/related-concept.md
   - entities/some-entity.md
 ---
-=======
->>>>>>> laraxot/dev
 ```
 
 **Field Definitions**:
@@ -511,7 +508,6 @@ git merge --no-ff wiki-experiments  # Preserve experiment history
 ### Example: Valid Wiki Page
 
 ```markdown
-<<<<<<< HEAD
 ---
 title: "LMSR Market Mechanics"
 type: concept
@@ -525,8 +521,6 @@ related:
   - entities/forecast-module.md
   - sources/karpathy-llm-wiki.md
 ---
-=======
->>>>>>> laraxot/dev
 
 # LMSR Market Mechanics
 

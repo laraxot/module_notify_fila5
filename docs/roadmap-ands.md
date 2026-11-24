@@ -15,7 +15,6 @@ discussions: []
 **Data Analisi**: 1 Ottobre 2025  
 **Status PHPStan**: ✅ 0 errori (Level 10)
 
-<<<<<<< HEAD
 ---
 
 title: "roadmap ands"
@@ -41,11 +40,6 @@ discussions: []
 
 ---
 
-=======
-## 📊 STATO ATTUALE
-### Completezza Funzionale: 70%
-
->>>>>>> laraxot/dev
 ## 📬 CANALI SUPPORTATI
 
 ### ✅ Implementati
@@ -276,7 +270,4 @@ class TicketDigest extends Notification implements ShouldQueue
 **Status**: ✅ BUONO  
 **PHPStan**: ✅ 0 errori  
 **Focus**: Real-Time + Push + Preferences
-<<<<<<< HEAD
 
-=======
->>>>>>> laraxot/dev

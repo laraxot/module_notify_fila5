@@ -16,7 +16,6 @@ discussions: []
 **Status**: ✅ CRITICAL RULE  
 **Priority**: BLOCKER
 
-<<<<<<< HEAD
 ---
 
 title: "multi outcome no binary fields"
@@ -48,10 +47,6 @@ $pivot->percentage  // Unico campo valido
 
 ---
 
-=======
-## 🎯 The Rule
-
->>>>>>> laraxot/dev
 ## 🧠 The WHY (Philosophy)
 
 ### Level 1: Domain Reality ❌
@@ -218,10 +213,7 @@ $pivot->percentage  // ✅ Unico campo valido
 
 ### AI Agents Docs
 - **[Rules Index](00-index.md)** - All rules
-<<<<<<< HEAD
 - **[Rules Index](00-index.md)** - All rules
-=======
->>>>>>> laraxot/dev
 - **[Multi-Outcome Universal](multi-outcome-universal.md)** - Core principle
 - **[Use Models Not DB::Table](use-models-not-db-table.md)** - Model usage
 

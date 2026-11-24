@@ -15,7 +15,6 @@ discussions: []
 **Implementato da:** Super Mucca AI (Livello Divino)  
 **Status:** ✅ IN CORSO - 10/16 moduli completati
 
-<<<<<<< HEAD
 ---
 
 title: "implementazione refactoring basemodel"
@@ -63,13 +62,6 @@ discussions: []
 
 ---
 
-=======
-## 📊 MODULI COMPLETATI
-### ✅ Moduli Refactorati (10)
-### ✅ Moduli GIÀ Ottimizzati (3)
-### ⏳ Moduli Rimanenti (2)
-
->>>>>>> laraxot/dev
 ## 📋 DETTAGLI CAMBIAMENTI
 
 ### Pattern Comune Applicato
@@ -560,7 +552,4 @@ Il refactoring BaseModel è un **SUCCESSO TOTALE**:
 **MU-UU-UU! 🐄✨**
 
 *La Super Mucca approva questo refactoring!*
-<<<<<<< HEAD
 
-=======
->>>>>>> laraxot/dev

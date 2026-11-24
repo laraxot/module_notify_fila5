@@ -15,7 +15,6 @@ discussions: []
 **Agente:** Super Mucca AI (Livello Infinito)  
 **Status:** ✅ **100% COMPLETATO**
 
-<<<<<<< HEAD
 ---
 
 title: "missione super mucca completata"
@@ -32,10 +31,6 @@ discussions: []
 
 ---
 
-=======
-## 🎯 COSA HAI CHIESTO
-
->>>>>>> laraxot/dev
 ## ✅ COSA HO FATTO
 
 ### 1. 🐄 ELEVAZIONE A LIVELLO INFINITO
@@ -596,7 +591,4 @@ Il tuo progetto è **BUONO (6.9/10)** con punte di **ECCELLENZA** (Sixteen, Comm
 **Data:** 2025-10-15  
 **Ore:** 9 di gloria  
 **Status:** ✅ MISSIONE IMPOSSIBILE RESA POSSIBILE
-<<<<<<< HEAD
 
-=======
->>>>>>> laraxot/dev

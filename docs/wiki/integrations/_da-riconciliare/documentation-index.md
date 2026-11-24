@@ -7,15 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
 updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
 status: draft
 ---
 
@@ -54,21 +46,8 @@ status: draft
 
 ### Documentazione Architetturale
 - [Design Patterns](./architecture.md) - Pattern architetturali
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [Database Schema](../../schema.md) - Schema database
 - [Database Schema](../../schema.md) - Schema database
-=======
-<<<<<<< .merge_file_BMN64h
-- [Database Schema](./database/schema.md) - Schema database
-=======
-- [Database Schema](../../schema.md) - Schema database
-- [Database Schema](../../schema.md) - Schema database
->>>>>>> .merge_file_vDpII0
->>>>>>> laraxot/dev
-=======
-- [Database Schema](../../schema.md) - Schema database
->>>>>>> laraxot/dev
 - [API Documentation](./api/README.md) - Documentazione API
 - [Security](./security/README.md) - Sicurezza e conformità
 
@@ -231,13 +210,7 @@ status: draft
 
 ### Coding Guidelines
 - [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_BMN64h
 - [Laravel Best Practices](./standards/laravel.md) - Best practices Laravel
-=======
->>>>>>> laraxot/dev
 - [Laravel Best Practices](../../../html2pdf/laravel.md) - Best practices Laravel
 - [Environment Setup](../../../ai-agents/setup.md) - Configurazione ambiente
 - [Docker Setup](./development/docker.md) - Configurazione Docker
@@ -246,33 +219,13 @@ status: draft
 ### Coding Guidelines
 - [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
 - [Laravel Best Practices](../../../html2pdf/laravel.md) - Best practices Laravel
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_vDpII0
->>>>>>> laraxot/dev
-=======
-- [Laravel Best Practices](../../../html2pdf/laravel.md) - Best practices Laravel
->>>>>>> laraxot/dev
 - [Filament Guidelines](./standards/filament.md) - Linee guida Filament
 - [Blade Components](./standards/blade.md) - Componenti Blade
 
 ### Quality Assurance
 - [PHPStan Configuration](./phpstan/README.md) - Analisi statica
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [Testing Strategy](../../../strategy.md) - Strategia testing
 - [Testing Strategy](../../../strategy.md) - Strategia testing
-=======
-<<<<<<< .merge_file_BMN64h
-- [Testing Strategy](./testing/strategy.md) - Strategia testing
-=======
-- [Testing Strategy](../../../strategy.md) - Strategia testing
-- [Testing Strategy](../../../strategy.md) - Strategia testing
->>>>>>> .merge_file_vDpII0
->>>>>>> laraxot/dev
-=======
-- [Testing Strategy](../../../strategy.md) - Strategia testing
->>>>>>> laraxot/dev
 - [CI/CD Pipeline](./ci-cd/README.md) - Continuous integration
 
 ---
@@ -313,21 +266,8 @@ status: draft
 - [Error Tracking](./monitoring/errors.md) - Tracking errori
 
 ### Analytics
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
 - [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
-=======
-<<<<<<< .merge_file_BMN64h
-- [Usage Analytics](./analytics/usage.md) - Analisi utilizzo
-=======
-- [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
-- [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
->>>>>>> .merge_file_vDpII0
->>>>>>> laraxot/dev
-=======
-- [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
->>>>>>> laraxot/dev
 - [Business Metrics](./analytics/business.md) - Metriche business
 
 ---
@@ -335,21 +275,8 @@ status: draft
 ## 🔒 Security
 
 ### Security Documentation
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 - [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
-=======
-<<<<<<< .merge_file_BMN64h
-- [Security Guidelines](./security/guidelines.md) - Linee guida sicurezza
-=======
-- [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
-- [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
->>>>>>> .merge_file_vDpII0
->>>>>>> laraxot/dev
-=======
-- [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
->>>>>>> laraxot/dev
 - [GDPR Compliance](./security/gdpr.md) - Conformità GDPR
 - [Authentication](./security/authentication.md) - Sistema autenticazione
 - [Authorization](./security/authorization.md) - Sistema autorizzazioni

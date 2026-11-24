@@ -359,7 +359,6 @@ class EmailLayoutResource extends XotBaseResource
 - [Base Layout](../resources/mail-layouts/base.html)
 - [Default Layout](../resources/mail-layouts/base/default.html)
 - [Responsive Layout](../resources/mail-layouts/base/responsive.html)
-<<<<<<< HEAD
 
 ---
 
@@ -375,5 +374,3 @@ discussions: []
 **Pattern**: Layout per tema con fallback chain  
 **Status**: ✅ IMPLEMENTATO
 
-=======
->>>>>>> laraxot/dev

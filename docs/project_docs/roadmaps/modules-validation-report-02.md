@@ -16,7 +16,6 @@ discussions: []
 **Validation Level**: PHPStan Level 9 (Maximum)  
 **Status**: ✅ **ALL MODULES VALIDATED**
 
-<<<<<<< HEAD
 ---
 
 title: "modules validation report 2025 10 02"
@@ -42,11 +41,6 @@ This report documents the comprehensive validation of multiple Laravel modules a
 
 ---
 
-=======
-## 📊 Executive Summary
-### Overall Results
-
->>>>>>> laraxot/dev
 ## 🎯 Module 1: Fixcity - Civic Reporting System
 
 ### Validation Results ✅

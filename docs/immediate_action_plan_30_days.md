@@ -16,7 +16,6 @@ discussions: []
 **Status**: 🚀 IMPLEMENTAZIONE ATTIVA  
 **Priority**: CRITICAL  
 
-<<<<<<< HEAD
 ---
 
 title: "immediate action plan 30 days"
@@ -38,10 +37,6 @@ Piano di azione immediato per completare le funzionalità core della piattaforma
 - [ ] **Documentation**: 80% documentazione completata
 
 ---
-=======
-## 🎯 EXECUTIVE SUMMARY
-### 📊 Obiettivi Chiave
->>>>>>> laraxot/dev
 
 ## 📅 TIMELINE DETTAGLIATA
 

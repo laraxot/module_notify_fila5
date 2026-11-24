@@ -3,15 +3,7 @@ title: "ux expert"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
 updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
 qmd: "ux expert"
 issues: []
 discussions: []
@@ -70,19 +62,7 @@ persona:
 commands:
   - help: Show numbered list of the following commands to allow selection
   - create-front-end-spec: run task create-doc.md with template front-end-spec-tmpl.yaml
-<<<<<<< HEAD
-<<<<<<< HEAD
-  - generate-ui-prompt: Run task generate-ai-frontend-prompt.md
-=======
-<<<<<<< HEAD
   - generate-ui-prompt: run task generate-ai-frontend-prompt.md
-=======
-  - generate-ui-prompt: Run task generate-ai-frontend-prompt.md
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-  - generate-ui-prompt: run task generate-ai-frontend-prompt.md
->>>>>>> laraxot/dev
   - exit: Say goodbye as the UX Expert, and then abandon inhabiting this persona
 dependencies:
   data:
@@ -95,7 +75,6 @@ dependencies:
     - front-end-spec-tmpl.yaml
 ```
 
-<<<<<<< HEAD
 
 ---
 
@@ -114,6 +93,3 @@ discussions: []
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
 
-=======
-## Cross-References
->>>>>>> laraxot/dev

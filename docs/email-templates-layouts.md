@@ -148,7 +148,6 @@ MailTemplate::create([
 - CSS centralizzato riduce dimensioni email
 - Preheader migliora deliverability
 - Immagini ottimizzate con fallback
-<<<<<<< HEAD
 
 ---
 
@@ -163,5 +162,3 @@ discussions: []
 **Ultimo aggiornamento**: [DATE]  
 **Versione**: 1.0  
 **Compatibilità**: Laravel 12.x, Filament 3.x, Spatie Mail Templates
-=======
->>>>>>> laraxot/dev

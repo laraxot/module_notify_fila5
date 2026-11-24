@@ -42,7 +42,6 @@ document.addEventListener('livewire:init', function () {
 });
 </code-snippet>
 
-<<<<<<< HEAD
 
 
 ---
@@ -63,6 +62,3 @@ discussions: []
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source
 
-=======
-## Cross-References
->>>>>>> laraxot/dev

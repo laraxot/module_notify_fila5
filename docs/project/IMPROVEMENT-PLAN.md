@@ -15,7 +15,6 @@ discussions: []
 **Status**: ✅ **READY TO EXECUTE**  
 **Project**: FixCity Platform Improvement  
 
-<<<<<<< HEAD
 ---
 
 title: "IMPROVEMENT PLAN"
@@ -44,11 +43,6 @@ I've created a comprehensive **16-week improvement plan** for FixCity using the 
 
 ---
 
-=======
-## 🎯 Executive Summary
-### Current State → Target State
-
->>>>>>> laraxot/dev
 ## ✅ What's Been Completed
 
 ### 1. OpenViking Initialization ✅

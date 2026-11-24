@@ -65,14 +65,11 @@ laravel/config/vhost/fixcity.local.conf
 - /etc/apache2/sites-available/fixcity.local.conf (not versioned)
 - docs/vhost.conf (wrong location)
 - config/fixcity.local.conf (wrong directory)
-<<<<<<< HEAD
 
 ❌ WRONG:
 - /etc/apache2/sites-available/fixcity.local.conf (not versioned)
 - docs/vhost.conf (wrong location)
 - config/fixcity.local.conf (wrong directory)
-=======
->>>>>>> laraxot/dev
 ```
 
 **Rationale**:

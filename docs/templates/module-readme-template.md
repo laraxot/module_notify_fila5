@@ -2,15 +2,7 @@
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
 updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
 qmd: "module readme template"
 issues: []
 discussions: []
@@ -18,19 +10,7 @@ title: [Module Name]
 module: [module-slug]
 status: production
 related:
-<<<<<<< HEAD
-<<<<<<< HEAD
   - "./README.md"
-=======
-<<<<<<< HEAD
-  - "./readme.md"
-=======
-  - "./README.md"
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-  - "./readme.md"
->>>>>>> laraxot/dev
 ---
 
 # [Module Name] Module

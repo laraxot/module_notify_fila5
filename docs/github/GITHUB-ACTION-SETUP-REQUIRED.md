@@ -15,7 +15,6 @@ discussions: []
 > **Status**: ⚠️ **REQUIRES MANUAL SETUP**  
 > **Priority**: HIGH
 
-<<<<<<< HEAD
 ---
 
 title: "GITHUB ACTION SETUP REQUIRED"
@@ -34,10 +33,6 @@ discussions: []
 
 ---
 
-=======
-## ❗ Action Status
-
->>>>>>> laraxot/dev
 ## 🔧 What You Need to Do (Manual Steps)
 
 The GitHub Action is **created and pushed**, but **WILL NOT WORK** until you configure the SSH key secret.

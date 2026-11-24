@@ -17,7 +17,6 @@ discussions: []
 
 **Action Required:** Remove all routine logging. Use only for errors/warnings.
 
-<<<<<<< HEAD
 ---
 
 title: "logging best practices"
@@ -45,11 +44,6 @@ With proper logging:          100-150ms per request
 5. **Noise:** Makes actual errors hard to find
 
 ---
-=======
-## The Problem
-### Performance Impact
-### Why It's Slow
->>>>>>> laraxot/dev
 
 ## Rules: What NOT To Do
 

@@ -187,7 +187,6 @@ Log::debug('SMS Debug', [
 - [Laravel Queue](https://laravel.com/docs/queues)
 - [Laravel Logging](https://laravel.com/docs/logging)
 
-<<<<<<< HEAD
 - [Laravel Notifications](https://laravel.com/docs/notifications)
 - [Laravel Queue](https://laravel.com/docs/queues)
 - [Laravel Logging](https://laravel.com/docs/logging)
@@ -284,14 +283,11 @@ Log::debug('SMS Debug', [
 - [Laravel Queue](https://laravel.com/docs/queues)
 - [Laravel Logging](https://laravel.com/docs/logging)
 
-=======
->>>>>>> laraxot/dev
 - [Laravel Notifications](https://laravel.com/project_docs/notifications)
 - [Laravel Logging](https://laravel.com/docs/logging)- [Laravel Notifications](https://laravel.com/project_docs/notifications)
 
 - [Laravel Notifications](https://laravel.com/project_docs/notifications)
 
-<<<<<<< HEAD
 - [Laravel Notifications](https://laravel.com/project_docs/notifications)
 
 - [Laravel Notifications](https://laravel.com/project_docs/notifications)
@@ -320,8 +316,6 @@ Log::debug('SMS Debug', [
 
 - [Laravel Notifications](https://laravel.com/project_docs/notifications)
 
-=======
->>>>>>> laraxot/dev
 - [Laravel Queue](https://laravel.com/project_docs/queues)
 - [Laravel Logging](https://laravel.com/project_docs/logging)
 

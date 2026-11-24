@@ -17,7 +17,6 @@ discussions: []
 **Category**: Architecture / Filament 5.x / Canonical Rule  
 **Audience**: All developers + AI agents
 
-<<<<<<< HEAD
 ---
 
 title: "schemas unified religion"
@@ -43,10 +42,6 @@ Segue invece la semantica del contenuto.
 
 ---
 
-=======
-## Tesi
-
->>>>>>> laraxot/dev
 ## Regola Operativa
 
 | Se il contenuto e... | Usa | Perche |

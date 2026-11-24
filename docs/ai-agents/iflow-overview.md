@@ -13,7 +13,6 @@ discussions: []
 
 Panoramica del progetto LaravelPizza.com.
 
-<<<<<<< HEAD
 ---
 
 title: "iflow overview"
@@ -30,10 +29,6 @@ discussions: []
 
 ---
 
-=======
-## 🍕 LaravelPizza.com
-
->>>>>>> laraxot/dev
 ## 🎯 Missione del Progetto
 
 **Questo è una CONVERSIONE e MIGLIORAMENTO di https://laravelpizza.com/**

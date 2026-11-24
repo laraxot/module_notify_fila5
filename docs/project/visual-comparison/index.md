@@ -13,7 +13,6 @@ discussions: []
 
 **Date**: 2026-04-02
 
-<<<<<<< HEAD
 ---
 
 title: "index"
@@ -30,10 +29,6 @@ Make local homepage (http://127.0.0.1:8000/it/tests/homepage) visually identical
 
 ---
 
-=======
-## Objective
-
->>>>>>> laraxot/dev
 ## Screenshots Summary
 
 ### Header - Sixteen Theme

@@ -3,15 +3,7 @@ title: "mailpace templates analysis"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
 updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
 qmd: "mailpace templates analysis"
 issues: []
 discussions: []
@@ -227,23 +219,9 @@ return [
 
 ## Collegamenti
 - [Mailpace Templates](https://github.com/mailpace/templates)
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_HdUiMQ
 - [Email Best Practices](./EMAIL_BEST_PRACTICES.md)
 - [Template Management](./template-management.md) 
-=======
->>>>>>> laraxot/dev
 - [Email Best Practices](./email_best_practices.md)
 - [Template Management](../template-management.md) 
 - [Email Best Practices](./email_best_practices.md)
 - [Template Management](../template-management.md) 
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_x2xSU5
->>>>>>> laraxot/dev
-=======
-- [Email Best Practices](./email_best_practices.md)
-- [Template Management](../template-management.md) 
->>>>>>> laraxot/dev

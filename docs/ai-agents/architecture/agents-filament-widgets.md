@@ -15,7 +15,6 @@ discussions: []
 **Ultimo Aggiornamento**: 2026-03-20  
 **Stato**: ✅ CRITICAL RULE
 
-<<<<<<< HEAD
 ---
 
 title: "agents filament widgets"
@@ -33,10 +32,6 @@ discussions: []
 
 ---
 
-=======
-## 🔴 REGOLA FONDAMENTALE
-
->>>>>>> laraxot/dev
 ## ❌ SBAGLIATO (VIETATO!)
 
 ### Blade Custom con foreach

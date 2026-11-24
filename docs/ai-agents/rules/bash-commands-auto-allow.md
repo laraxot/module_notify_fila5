@@ -16,7 +16,6 @@ discussions: []
 **Status**: ✅ PERMANENT RULE  
 **Priority**: CRITICAL
 
-<<<<<<< HEAD
 ---
 
 title: "bash commands auto allow"
@@ -34,10 +33,6 @@ discussions: []
 
 ---
 
-=======
-## 🎯 Rule
-
->>>>>>> laraxot/dev
 ## ✅ ALWAYS ALLOW - No Confirmation Required
 
 ### File Operations (Read-Only)
@@ -163,19 +158,13 @@ File: `.qwen-code-rules.md`
 
 ### AI Agents Docs
 - **[Rules Index](00-index.md)** - All rules
-<<<<<<< HEAD
 - **[Rules Index](00-index.md)** - All rules
-=======
->>>>>>> laraxot/dev
 - **[XotBase Extension Rule](xotbase-extension-rule.md)** - XotBase philosophy
 
 ### Project Rules
 - **[Qwen Code Rules](../../.qwen-code-rules.md)** - Project-specific rules
 - **[AGENTS.md](../../agents.md)** - Project agents guide
-<<<<<<< HEAD
 - **[AGENTS.md](../../agents.md)** - Project agents guide
-=======
->>>>>>> laraxot/dev
 
 ---
 

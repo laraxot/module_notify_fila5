@@ -3,22 +3,13 @@ title: "Files Created in Session 007"
 type: concept
 tags: [files, created, session, 007]
 created: 2026-07-14
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-07-14
-=======
 updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
 qmd: "files-created-session-007 files created in session 007"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
-<<<<<<< HEAD
   - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
@@ -33,13 +24,6 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
-=======
-  - "./absolute-completion.md"
-  - "./acronym-naming-conventions.md"
-  - "./action-plan-immediate.md"
-  - "./00-index-documentation.md"
-  - "./absolute-completion-completamento-assoluto.md"
->>>>>>> laraxot/dev
 ---
 
 # Files Created in Session 007
@@ -216,29 +200,14 @@ Project Root/
 ### Usage Recommendations
 
 **For Project Managers**:
-<<<<<<< HEAD
-<<<<<<< HEAD
-- Read: design-conversion-roadmap.md
-=======
-<<<<<<< HEAD
 - read: design-conversion-roadmap.md
-=======
-- Read: design-conversion-roadmap.md
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- read: design-conversion-roadmap.md
->>>>>>> laraxot/dev
 - Reference: PRIORITY-MATRIX.json (for timeline/effort)
 
 **For Developers**:
 - Read: laravel/Themes/Sixteen/docs/index.md
 - Reference: bashscripts/docs/index.md (for tools)
-<<<<<<< HEAD
 - Read: laravel/Themes/Sixteen/docs/index.md
 - Reference: bashscripts/docs/index.md (for tools)
-=======
->>>>>>> laraxot/dev
 - Analyze: pages/<page-name>/DETAILED-analysis.md (per page)
 
 **For DevOps/CI-CD**:

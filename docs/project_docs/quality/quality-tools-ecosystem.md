@@ -714,7 +714,6 @@ jobs:
 - **Security Status**: Stato sicurezza
 - **Documentation Status**: Stato documentazione
 
-<<<<<<< HEAD
 ---
 
 title: "quality tools ecosystem"
@@ -745,7 +744,3 @@ discussions: []
 
 
 
-=======
-*Questo ecosistema garantisce la massima qualità del codice in tutti gli aspetti del progetto FixCity Platform.*
-*Questo ecosistema garantisce la massima qualità del codice in tutti gli aspetti del progetto Notify Platform.*
->>>>>>> laraxot/dev

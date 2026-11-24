@@ -235,7 +235,6 @@ public function template(): BelongsTo
 ## Collegamenti tra versioni di migrations.md
 * [migrations.md](../../Gdpr/docs/migrations.md)
 * [migrations.md](../../Activity/docs/database/migrations.md)
-<<<<<<< HEAD
 
 ---
 title: "migrations"
@@ -246,5 +245,3 @@ updated: 2026-09-26
 qmd: "migrations"
 issues: []
 discussions: []
-=======
->>>>>>> laraxot/dev

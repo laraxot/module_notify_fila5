@@ -181,7 +181,6 @@ discussions: []
 - [ ] WCAG 2.1 AA compliant
 - [ ] SOC 2 Type II (planned)
 - [ ] ISO 27001 (planned)
-<<<<<<< HEAD
 
 ---
 
@@ -198,5 +197,3 @@ discussions: []
 **Contact**: development@fixcity.io
 **Contact**: development@ptv.io
 
-=======
->>>>>>> laraxot/dev

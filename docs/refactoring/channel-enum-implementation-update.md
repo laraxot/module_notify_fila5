@@ -125,7 +125,6 @@ Channel-specific logic can be extended by adding methods to ChannelEnum:
 - New validation rules
 - Additional configuration options
 - Channel-specific processing rules
-<<<<<<< HEAD
 
 ---
 
@@ -140,5 +139,3 @@ discussions: []
 **Implemented by**: iFlow CLI  
 **Pattern**: Enum-driven architecture  
 **Compliance**: DRY + KISS + Type Safety
-=======
->>>>>>> laraxot/dev

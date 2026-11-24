@@ -15,7 +15,6 @@ discussions: []
 **Obiettivo**: Replicare Design Comuni usando Tailwind CSS  
 **Status**: ✅ HOMEPAGE COMPLETA  
 
-<<<<<<< HEAD
 ---
 
 title: "TAILWIND CONVERSION COMPLETE"
@@ -42,11 +41,6 @@ Convertito il design Bootstrap Italia dei Comuni in **Tailwind CSS puro**!
 
 ---
 
-=======
-## 🎯 OBIETTIVO RAGGIUNTO
-### ✅ COMPLETATO
-
->>>>>>> laraxot/dev
 ## 📊 CONVERSIONE
 
 ### Bootstrap Italia → Tailwind CSS

@@ -7,15 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
 updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
 ---
 
 # 🎯 NOTIFY - STATO COMPLETAMENTO PROGETTO
@@ -44,19 +36,7 @@ updated: 2026-11-23
 - ✅ **ADMIN_GUIDE.md** - Guida amministratori completa (NEW)
 
 ### 👥 Modulo User (90% → 92%)
-<<<<<<< HEAD
-<<<<<<< HEAD
-- ✅ **roadmap.md** - Aggiornato Q4 2025-Q1 2026
-=======
-<<<<<<< HEAD
 - ✅ **ROADMAP.md** - Aggiornato Q4 2025-Q1 2026
-=======
-- ✅ **roadmap.md** - Aggiornato Q4 2025-Q1 2026
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- ✅ **ROADMAP.md** - Aggiornato Q4 2025-Q1 2026
->>>>>>> laraxot/dev
 
 ### 🎨 Tema Sixteen (75% → 78%)
 - ✅ **ROADMAP_2025.md** - Aggiornato Q4 2025-Q2 2026
@@ -121,21 +101,7 @@ updated: 2026-11-23
 #### Altri Moduli
 - [ ] Completare README.md di tutti i moduli
 - [ ] Creare API.md per moduli mancanti
-<<<<<<< HEAD
-<<<<<<< HEAD
-- [ ] Aggiornare tutte le ROADMAP_2025.md
-
-=======
-<<<<<<< HEAD
 - [ ] aggiornare tutte le roadmap_2025.md
-=======
-- [ ] Aggiornare tutte le ROADMAP_2025.md
-
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [ ] aggiornare tutte le roadmap_2025.md
->>>>>>> laraxot/dev
 ---
 
 ## 📈 METRICHE PROGETTO
@@ -179,19 +145,7 @@ updated: 2026-11-23
 ### Week 2
 - [ ] Completare docs modulo Geo
 - [ ] Completare docs tema Sixteen
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [ ] Aggiornare tutti i README.md
-=======
-<<<<<<< HEAD
-- [ ] aggiornare tutti i readme.md
-=======
-- [ ] Aggiornare tutti i README.md
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [ ] aggiornare tutti i readme.md
->>>>>>> laraxot/dev
 - [ ] Creare API docs moduli mancanti
 
 ### Week 3
@@ -227,19 +181,7 @@ updated: 2026-11-23
 1. **ROADMAP_STATUS_SUMMARY.md** - Master roadmap
 2. **App/ROADMAP_2025.md** - Roadmap modulo
 2. **<nome progetto>/ROADMAP_2025.md** - Roadmap modulo
-<<<<<<< HEAD
-<<<<<<< HEAD
-3. **User/roadmap.md** - Roadmap modulo
-=======
-<<<<<<< HEAD
 3. **User/ROADMAP.md** - Roadmap modulo
-=======
-3. **User/roadmap.md** - Roadmap modulo
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-3. **User/ROADMAP.md** - Roadmap modulo
->>>>>>> laraxot/dev
 4. **Sixteen/ROADMAP_2025.md** - Roadmap tema
 
 **Totale**: 11 documenti creati/aggiornati
@@ -272,19 +214,7 @@ updated: 2026-11-23
     │   │
     │   ├── User/docs/
     │   │   ├── README.md           # ✅ Completo
-<<<<<<< HEAD
-<<<<<<< HEAD
-    │   │   ├── roadmap.md          # ✅ Aggiornato
-=======
-<<<<<<< HEAD
     │   │   ├── ROADMAP.md          # ✅ Aggiornato
-=======
-    │   │   ├── roadmap.md          # ✅ Aggiornato
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-    │   │   ├── ROADMAP.md          # ✅ Aggiornato
->>>>>>> laraxot/dev
     │   │   ├── 2FA_GUIDE.md        # 📋 TODO
     │   │   ├── SSO_GUIDE.md        # 📋 TODO
     │   │   └── API.md              # 📋 TODO

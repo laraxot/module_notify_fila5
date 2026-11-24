@@ -15,7 +15,6 @@ discussions: []
 **Agente**: Researcher (BMAD Mode C - Opzione C)  
 **Status**: 🟢 **RICERCA E PIANIFICAZIONE COMPLETE** → Pronto per ESECUZIONE
 
-<<<<<<< HEAD
 ---
 
 title: "phase 1 research complete"
@@ -71,11 +70,6 @@ discussions: []
 
 ---
 
-=======
-## 📊 CONSUNTIVO LAVORO SVOLTO
-### Documenti Creati (5 principali)
-
->>>>>>> laraxot/dev
 ## 🎯 COSA È STATO SCOPERTO
 
 ### Design Comuni - Reference (Analizzato in dettaglio)

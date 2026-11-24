@@ -70,7 +70,6 @@ Aggiungi a `~/.cursor/mcp.json`:
 }
 ```
 
-<<<<<<< HEAD
 ---
 
 title: "installazione strumenti"
@@ -105,12 +104,6 @@ docs/
 
 ---
 
-=======
-## Documentazione Progetto
-### Struttura
-### Skill Installate
-
->>>>>>> laraxot/dev
 ## Prossimi Passi
 
 1. Configurare OpenViking context per FixCity

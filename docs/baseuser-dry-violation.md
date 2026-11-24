@@ -1,29 +1,12 @@
 ---
-<<<<<<< HEAD
-<<<<<<< HEAD
 issues: []
 discussions: []
 title: "baseuser-dry-violation-2025-10-15"
 type: concept
 tags: [deprecated]
 created: 2026-07-14
-updated: 2026-07-14
-qmd: "baseuser-dry-violation-2025-10-15 deprecated"
-=======
-=======
->>>>>>> laraxot/dev
-title: "baseuser dry violation 2025 10"
-type: note
-tags: [documentation]
-created: 2026-09-26
 updated: 2026-11-23
-qmd: "baseuser dry violation 2025 10"
-issues: []
-discussions: []
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
+qmd: "baseuser-dry-violation-2025-10-15 deprecated"
 status: deprecated
 related:
   - "./00-index-1.md"
@@ -32,12 +15,6 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -424,17 +401,8 @@ Il refactoring di `BaseUser` per rimuovere i metodi duplicati è:
 
 **Procedere con implementazione!** 🚀
 
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
 > Questo file è stato rinominato in [baseuser-dry-violation.md](baseuser-dry-violation.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev

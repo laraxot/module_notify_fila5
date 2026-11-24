@@ -17,7 +17,6 @@ discussions: []
 **Category**: Architecture / Religion / i18n  
 **Audience**: All developers + AI agents
 
-<<<<<<< HEAD
 ---
 
 title: "no hardcoded language religion"
@@ -42,10 +41,6 @@ discussions: []
 
 ---
 
-=======
-## LA REGOLA AUREA
-
->>>>>>> laraxot/dev
 ## Perche Succede (Il Problema Profondo)
 
 ### 1. Pigrizia dello Sviluppatore
