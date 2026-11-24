@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, ai-agents, split, tasks]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione ai agents split tasks index bmad tasks index index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
