@@ -3,7 +3,7 @@ title: "sqlite permission fix"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "sqlite permission fix"
 issues: []
 discussions: []
@@ -21,38 +21,9 @@ discussions: []
 **Status**: ✅ **FIXED**  
 **Error**: `SQLSTATE[HY000]: General error: 8 attempt to write a readonly database`
 
----
-
-title: "sqlite permission fix"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "sqlite permission fix"
-issues: []
-discussions: []
 ## 🚨 Error Details
-
 ### Original Error
-
-```
-Illuminate\Database\QueryException
-SQLSTATE[HY000]: General error: 8 attempt to write a readonly database
-
-Database: /var/www/_bases/base_fixcity_fila5/laravel/database/fixcity_data.sqlite
-Database: /var/www/_bases/base_ptvx_fila5/laravel/database/notify_data.sqlite
-SQL: insert or ignore into "cache" ("key", "value", "expiration") 
-  values (laravel_cache_livewire-checksum-failures:172.23.16.1:timer, i:1774863199;, 1774863199)
-```
-
 ### Root Cause
-
-Il file del database SQLite aveva permessi errati:
-- **File**: `laravel/database/fixcity_data.sqlite`
-- **File**: `laravel/database/notify_data.sqlite`
-- **Problema**: Il file era scrivibile (`rw-rw-rw-`) ma il processo web non poteva scrivere
-
----
 
 ## ✅ Solution Applied
 
@@ -239,7 +210,6 @@ bash bashscripts/fix-permissions.sh
 - [ ] Create bash script for permissions
 - [ ] Add to pre-deployment checklist
 - [ ] Document in AGENTS.md
-- [ ] Document in agents.md
 
 ---
 

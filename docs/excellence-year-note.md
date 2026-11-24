@@ -1,12 +1,7 @@
----title: "excellence 2025"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "excellence 2025"
-issues: []
-discussions: []
-superseded_by: excellence.md
+---
+title: "excellence year note"
+created: 2026-11-23
+updated: 2026-11-23
 ---
 
 # 🏆 FIXCITY - ECCELLENZA 2025
@@ -15,26 +10,7 @@ superseded_by: excellence.md
 **Status**: 🚀 BEST IN CLASS  
 **Obiettivo**: Piattaforma #1 per gestione segnalazioni urbane in Italia  
 
----
-
-title: "excellence 2025"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "excellence 2025"
-issues: []
-discussions: []
 ## 🎯 VISIONE
-
-FixCity è la piattaforma enterprise leader per la gestione delle segnalazioni urbane, progettata per essere:
-- **La più accessibile**: 100% AGID compliant
-- **La più sicura**: PHPStan Level 9, 2FA, SSO
-- **La più scalabile**: Architettura modulare, API-first
-- **La più documentata**: 90%+ coverage documentazione
-- **La più performante**: < 200ms response time
-
----
 
 ## ✅ LAVORO COMPLETATO (2025-10-01)
 
@@ -417,9 +393,9 @@ FixCity è orgogliosamente open source:
 ## 📚 RISORSE
 
 ### Documentazione
-- **[DOCUMENTATION_INDEX.md](./DOCUMENTATION_INDEX.md)** - Indice completo
-- **[QUICK_START.md](./QUICK_START.md)** - Guida rapida
-- **[PROJECT_COMPLETION_STATUS.md](./PROJECT_COMPLETION_STATUS.md)** - Status
+- **[DOCUMENTATION_INDEX.md](./documentation_index.md)** - Indice completo
+- **[QUICK_START.md](./quick_start.md)** - Guida rapida
+- **[PROJECT_COMPLETION_STATUS.md](./project_completion_status.md)** - Status
 
 ### Moduli Principali
 - **[Fixcity Docs](./laravel/Modules/Fixcity/docs/)** - Core business
@@ -427,9 +403,9 @@ FixCity è orgogliosamente open source:
 - **[Sixteen Docs](./laravel/Themes/Sixteen/docs/)** - Frontend theme
 
 ### API
-- **[Fixcity API](./laravel/Modules/Fixcity/docs/API.md)** - REST API
-- **[User 2FA](./laravel/Modules/User/docs/2FA_GUIDE.md)** - 2FA Guide
-- **[User SSO](./laravel/Modules/User/docs/SSO_GUIDE.md)** - SSO Guide
+- **[Fixcity API](./laravel/Modules/Fixcity/docs/api.md)** - REST API
+- **[User 2FA](./laravel/Modules/User/docs/2fa_guide.md)** - 2FA Guide
+- **[User SSO](./laravel/Modules/User/docs/sso_guide.md)** - SSO Guide
 
 ---
 

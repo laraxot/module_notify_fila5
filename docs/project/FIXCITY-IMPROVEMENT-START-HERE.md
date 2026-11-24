@@ -3,7 +3,7 @@ title: "FIXCITY IMPROVEMENT START HERE"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "FIXCITY IMPROVEMENT START HERE"
 issues: []
 discussions: []
@@ -16,56 +16,17 @@ discussions: []
 **Status**: ✅ **READY TO START**  
 **Timeline**: 17 settimane (4 mesi)
 
----
-
-title: "FIXCITY IMPROVEMENT START HERE"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "FIXCITY IMPROVEMENT START HERE"
-issues: []
-discussions: []
 ## 🎯 Quick Start
-
 ### 1. Leggi i Documenti Principali
-
-```bash
 # Master plan (1,555 righe)
-cat .planning/improvements/FIXCITY_IT_IMPROVEMENT_PLAN.md
-
 # Execution plan (515 righe)
-cat .planning/improvements/EXECUTION_PLAN.md
-
 # Research summary (1 pagina)
-cat .planning/improvements/RESEARCH_SUMMARY.md
-```
-
 ### 2. Inizia Fase 0 (Oggi!)
-
-```bash
 # Inizializza GSD
-/gsd-new-milestone Phase_0_Foundation
-
 # Discuti P0.1
-/gsd-discuss-phase 0.1
-
 # Pianifica P0.1
-/gsd-plan-phase 0.1
-
 # Esegui con Ralph Loop
-cp .planning/improvements/FIXCITY_IT_IMPROVEMENT_PLAN.md .ralph/prd.json
-./.ralph/ralph-loop.sh 10 true
-```
-
 ### 3. Aggiorna OpenViking
-
-```bash
-openviking init
-openviking add-memory "FixCity Improvement Plan started 2026-03-30"
-```
-
----
 
 ## 📊 Priority Summary
 

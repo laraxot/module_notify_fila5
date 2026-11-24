@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # git — Consolidated Documentation
@@ -46,7 +46,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -401,7 +401,6 @@ git push
 
 *Consolidated from: `git-conflicts-inventory.md`*
 
-
 ## File con conflitti di merge non risolti
 
 ### File PHP
@@ -426,7 +425,6 @@ git push
 ## git-conflicts-resolution-summary
 
 *Consolidated from: `git-conflicts-resolution-summary.md`*
-
 
 ## Data Risoluzione
 4 Agosto 2025 - 11:23:35
@@ -518,7 +516,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -720,7 +718,6 @@ git push provtv dev
 ```bash
 ```
 
-
 ---
 
 **Segnale di errore:**
@@ -815,7 +812,6 @@ php ./vendor/bin/phpstan analyse Modules
 - Verificare se il problema è diffuso (colpisce altri moduli?)
 - Soluzione temporanea: escludere laraxot da push automatici finché non risanato
 
-
 ### 3. Larastan Bootstrap Optimization
 - Timeout globale non è colpa di Notify
 - Problema architetturale (cross-module dependencies + Livewire registration in XotBaseServiceProvider)
@@ -863,7 +859,6 @@ Remote sync: ✅ provtv, ❌ laraxot (corrupted)
 ## gitattributes-cleanup
 
 *Consolidated from: `gitattributes-cleanup.md`*
-
 
 > **Date**: 2026-03-13  
 > **Status**: ✅ Complete  
@@ -1046,7 +1041,7 @@ cp /path/to/backup/.gitattributes laravel/Modules/Blog/
 - [x] Remove all `.gitattributes` files
 - [x] Update root `.gitignore`
 - [x] Create module `.gitignore` files
-- [x] Update agents.md
+- [x] Update AGENTS.md
 - [x] Document cleanup
 - [x] Verify with git check-ignore
 
@@ -1090,7 +1085,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -1240,7 +1235,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -1311,10 +1306,10 @@ echo "Synced .github with bashscripts/ai/.github on $(date)" >> bashscripts/ai/.
 | Source | Destination | Purpose |
 |--------|-------------|---------|
 | `.github/workflows/*.yml` | `bashscripts/ai/.github/workflows/` | All workflows |
-| `.github/contributing.md` | `bashscripts/ai/.github/` | Contribution guide |
+| `.github/CONTRIBUTING.md` | `bashscripts/ai/.github/` | Contribution guide |
 | `.github/pull_request_template.md` | `bashscripts/ai/.github/` | PR template |
 | `.github/dependabot.yml` | `bashscripts/ai/.github/` | Dependabot config |
-| `.github/security.md` | `bashscripts/ai/.github/` | Security policy |
+| `.github/SECURITY.md` | `bashscripts/ai/.github/` | Security policy |
 
 ---
 
@@ -1422,7 +1417,6 @@ ls -la bashscripts/ai/.github/workflows/
 ## gits-resolution
 
 *Consolidated from: `gits-resolution.md`*
-
 
 ## Data Risoluzione
 4 Agosto 2025 - 11:23:35

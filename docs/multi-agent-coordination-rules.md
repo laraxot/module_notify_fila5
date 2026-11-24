@@ -3,19 +3,19 @@ title: "🤖 Multi-Agent AI Coordination - Critical Rules"
 type: rule
 tags: [multi, agent, coordination, rules]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "multi-agent-coordination-rules 🤖 multi-agent ai coordination - critical rules"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
-  - "./00-index-1.md"
-  - "./00-index-2.md"
   - "./00-index.md"
-  - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
-  - "./acronym-naming-conventions-2.md"
+  - "./00-index-2.md"
+  - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
+  - "./00-index-documentation.md"
+  - "./absolute-completion-completamento-assoluto.md"
   - "./action-plan-immediate.md"
+status: draft
 ---
 
 # 🤖 Multi-Agent AI Coordination - Critical Rules
@@ -264,10 +264,14 @@ git push origin dev
 
 ## 🔗 Resources
 
-- [Multi-Agent Guide](docs/multi-agent-collaboration-guide.md)
+- [Multi-Agent Guide](multi-agent-collaboration-guide.md)
 - [GitHub Sync Rule](docs/github-sync-rule.md)
 - [AI Rules](../.qwen/ai-rules-critical.md)
 - [AI Memory](../.qwen/AI_MEMORY.md)
+- [Multi-Agent Guide](multi-agent-collaboration-guide.md)
+- [GitHub Sync Rule](github-sync-rule.md)
+- [AI Rules](../.qwen/ai-rules-critical.md)
+- [AI Memory](../../../../.qwen/AI_MEMORY.md)
 
 ---
 

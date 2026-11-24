@@ -3,7 +3,7 @@ title: "PAGINE CREATE"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "PAGINE CREATE"
 issues: []
 discussions: []

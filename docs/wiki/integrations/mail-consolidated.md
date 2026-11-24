@@ -2,15 +2,16 @@
 qmd: "mail consolidated"
 issues: []
 discussions: []
-title: "mail — Consolidated Documentation"
+title: "mail: Consolidated Documentation"
 module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
+status: draft
 ---
 
-# mail — Consolidated Documentation
+# mail: Consolidated Documentation
 
 Consolidated from **8** individual files.
 
@@ -29,7 +30,7 @@ Consolidated from **8** individual files.
 
 ## mail-layouts-1
 
-*Consolidated from: `mail-layouts-1.md`*
+*Consolidated from: `mail-layouts.md`*
 
 title: "Layout delle Email"
 type: concept
@@ -40,12 +41,15 @@ qmd: "mail-layouts-1 layout delle email"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
-  - "./00-index-1.md"
+  - "./00-index.md"
   - "./00-index-2.md"
   - "./00-index.md"
-  - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
-  - "./acronym-naming-conventions-2.md"
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "./00-index-documentation.md"
+  - "./00-index-2.md"
+  - "./00-index.md"
+  - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -111,8 +115,7 @@ class WelcomeMail extends TemplateMailable
 
 ## mail-layouts-guide-1
 
-*Consolidated from: `mail-layouts-guide-1.md`*
-
+*Consolidated from: `mail-layouts-guide.md`*
 
 ## Introduzione
 
@@ -243,20 +246,24 @@ I CSS sono definiti inline all'interno di ciascun layout per massimizzare la com
 
 ## Integrazione con MailPace
 
-I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](./mail-templates/MAILPACE_TEMPLATES_INTEGRATION.md) per dettagli sull'integrazione.
+I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](../../mail-templates/mailpace_templates_integration.md) per dettagli sull'integrazione.
+I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](../../mail-templates/mailpace_templates_integration.md) per dettagli sull'integrazione.
 
 ## Riferimenti
 
 - [Laravel Mail Documentation](https://laravel.com/docs/mail)
 - [Spatie Email Documentation](./SPATIE_EMAIL_USAGE_GUIDE.md)
 - [Email Best Practices](./mail-templates/EMAIL_BEST_PRACTICES.md)
-- [HTML Email Compatibility Guide](./mail-templates/HTML_EMAIL_COMPATIBILITY.md)
+- [HTML Email Compatibility Guide](../../mail-templates/html_email_compatibility.md)
+- [Spatie Email Documentation](../../spatie_email_usage_guide.md)
+- [Email Best Practices](./mail-templates/EMAIL_BEST_PRACTICES.md)
+- [HTML Email Compatibility Guide](../../mail-templates/html_email_compatibility.md)
 
 ---
 
 ## mail-layouts-guide-2
 
-*Consolidated from: `mail-layouts-guide-2.md`*
+*Consolidated from: `mail-layouts-guide.md`*
 
 title: "Guida ai Layout Email nel Modulo Notify"
 type: guide
@@ -267,12 +274,15 @@ qmd: "mail-layouts-guide-2 guida ai layout email nel modulo notify"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
-  - "./00-index-1.md"
+  - "./00-index.md"
   - "./00-index-2.md"
   - "./00-index.md"
-  - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
-  - "./acronym-naming-conventions-2.md"
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "./00-index-documentation.md"
+  - "./00-index-2.md"
+  - "./00-index.md"
+  - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -408,24 +418,19 @@ I CSS sono definiti inline all'interno di ciascun layout per massimizzare la com
 
 ## Integrazione con MailPace
 
-I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](./mail-templates/MAILPACE_TEMPLATES_INTEGRATION.md) per dettagli sull'integrazione.
-I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](./mail-templates/mailpace-templates-integration-1.md) per dettagli sull'integrazione.
+I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](../../mail-templates/mailpace-templates-integration.md) per dettagli sull'integrazione.
 
 ## Riferimenti
 
 - [Laravel Mail Documentation](https://laravel.com/docs/mail)
-- [Spatie Email Documentation](./spatie-email-usage-guide.md)
-- [Email Best Practices](./mail-templates/EMAIL_BEST_PRACTICES.md)
-- [HTML Email Compatibility Guide](./mail-templates/HTML_EMAIL_COMPATIBILITY.md)
-- [Spatie Email Documentation](./spatie-email-usage-guide-1.md)
-- [Email Best Practices](./mail-templates/email-best-practices-1.md)
-- [HTML Email Compatibility Guide](./mail-templates/html-email-compatibility-1.md)
+- [Spatie Email Documentation](../../spatie-email-usage-guide.md)
+- [Email Best Practices](../../mail-templates/email-best-practices.md)
+- [HTML Email Compatibility Guide](../../mail-templates/html-email-compatibility.md)
 ---
 
 ## mail-layouts-guide
 
 *Consolidated from: `mail-layouts-guide.md`*
-
 
 ## Introduzione
 
@@ -557,21 +562,24 @@ I CSS sono definiti inline all'interno di ciascun layout per massimizzare la com
 
 ## Integrazione con MailPace
 
-I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](./mail-templates/MAILPACE_TEMPLATES_INTEGRATION.md) per dettagli sull'integrazione.
+I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](../../mail-templates/mailpace_templates_integration.md) per dettagli sull'integrazione.
+I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](../../mail-templates/mailpace_templates_integration.md) per dettagli sull'integrazione.
 
 ## Riferimenti
 
 - [Laravel Mail Documentation](https://laravel.com/docs/mail)
 - [Spatie Email Documentation](./SPATIE_EMAIL_USAGE_GUIDE.md)
 - [Email Best Practices](./mail-templates/EMAIL_BEST_PRACTICES.md)
-- [HTML Email Compatibility Guide](./mail-templates/HTML_EMAIL_COMPATIBILITY.md)
+- [HTML Email Compatibility Guide](../../mail-templates/html_email_compatibility.md)
+- [Spatie Email Documentation](../../spatie_email_usage_guide.md)
+- [Email Best Practices](./mail-templates/EMAIL_BEST_PRACTICES.md)
+- [HTML Email Compatibility Guide](../../mail-templates/html_email_compatibility.md)
 
 ---
 
 ## mail-layouts-theme-integration
 
 *Consolidated from: `mail-layouts-theme-integration.md`*
-
 
 ## Overview
 
@@ -914,13 +922,21 @@ class EmailLayoutResource extends XotBaseResource
 
 ### Documentazione Interna
 - [Spatie Database Mail Templates Deep Dive](./spatie-database-mail-templates-deep-dive.md)
-- [Mail Layouts README](../resources/mail-layouts/readme.md)
+- [Mail Layouts README](../resources/mail-layouts/README.md)
 - [SpatieEmail Class](../app/Emails/SpatieEmail.php)
 
 ### Esempi Layout
 - [Base Layout](../resources/mail-layouts/base.html)
 - [Default Layout](../resources/mail-layouts/base/default.html)
 - [Responsive Layout](../resources/mail-layouts/base/responsive.html)
+- [Spatie Database Mail Templates Deep Dive](../../spatie-database-mail-templates-deep-dive.md)
+- [Mail Layouts README](../../../resources/mail-layouts/README.md)
+- [SpatieEmail Class](../../../app/Emails/SpatieEmail.php)
+
+### Esempi Layout
+- [Base Layout](../../../resources/mail-layouts/base.html)
+- [Default Layout](../../../resources/mail-layouts/base/default.html)
+- [Responsive Layout](../../../resources/mail-layouts/base/responsive.html)
 
 ---
 
@@ -928,13 +944,11 @@ class EmailLayoutResource extends XotBaseResource
 **Pattern**: Layout per tema con fallback chain  
 **Status**: ✅ IMPLEMENTATO
 
-
 ---
 
 ## mail-layouts
 
 *Consolidated from: `mail-layouts.md`*
-
 
 ## Introduzione
 Il modulo Notify utilizza il pacchetto `spatie/laravel-database-mail-templates` per gestire i template delle email. I layout sono file HTML che forniscono una struttura comune per tutte le email inviate dall'applicazione.
@@ -997,7 +1011,6 @@ class WelcomeMail extends TemplateMailable
 
 *Consolidated from: `mail_layouts.md`*
 
-
 ## Introduzione
 Il modulo Notify utilizza il pacchetto `spatie/laravel-database-mail-templates` per gestire i template delle email. I layout sono file HTML che forniscono una struttura comune per tutte le email inviate dall'applicazione.
 
@@ -1058,7 +1071,6 @@ class WelcomeMail extends TemplateMailable
 ## mail_layouts_guide
 
 *Consolidated from: `mail_layouts_guide.md`*
-
 
 ## Introduzione
 
@@ -1185,14 +1197,18 @@ I CSS sono definiti inline all'interno di ciascun layout per massimizzare la com
 
 ## Integrazione con MailPace
 
-I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](./mail-templates/MAILPACE_TEMPLATES_INTEGRATION.md) per dettagli sull'integrazione.
+I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](../../mail-templates/mailpace_templates_integration.md) per dettagli sull'integrazione.
+I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](../../mail-templates/mailpace_templates_integration.md) per dettagli sull'integrazione.
 
 ## Riferimenti
 
 - [Laravel Mail Documentation](https://laravel.com/docs/mail)
 - [Spatie Email Documentation](./SPATIE_EMAIL_USAGE_GUIDE.md)
 - [Email Best Practices](./mail-templates/EMAIL_BEST_PRACTICES.md)
-- [HTML Email Compatibility Guide](./mail-templates/HTML_EMAIL_COMPATIBILITY.md)
+- [HTML Email Compatibility Guide](../../mail-templates/html_email_compatibility.md)
+- [Spatie Email Documentation](../../spatie_email_usage_guide.md)
+- [Email Best Practices](./mail-templates/EMAIL_BEST_PRACTICES.md)
+- [HTML Email Compatibility Guide](../../mail-templates/html_email_compatibility.md)
 
 ---
 

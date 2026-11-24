@@ -5,11 +5,12 @@ status: active
 module: Notify
 scope: documentation
 bmad_version: 1.0
-updated: 2026-11-16
-<<<<<<< .merge_file_vyng1d
-=======
+updated: 2026-11-23
+tags: [docs, notify, bmad]
 qmd: "Notify decision log ADR NotificationLog policy webhook canali"
->>>>>>> .merge_file_GNumVJ
+related:
+  - ./filament-blueprint.md
+created: 2026-11-23
 ---
 
 # Decision Log - Modulo Notify

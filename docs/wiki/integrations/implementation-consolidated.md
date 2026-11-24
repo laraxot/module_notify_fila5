@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # implementation — Consolidated Documentation
@@ -46,7 +46,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -294,7 +294,6 @@ class TemplateControllerTest extends TestCase
 
 *Consolidated from: `implementation-guide.md`*
 
-
 ## Setup Iniziale
 
 ### 1. Installazione Dipendenze
@@ -534,7 +533,6 @@ class TemplateControllerTest extends TestCase
 ## implementation-pratica
 
 *Consolidated from: `implementation-pratica.md`*
-
 
 ## 1. Setup Iniziale
 
@@ -1334,7 +1332,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -1360,7 +1358,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -1387,7 +1385,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -1674,7 +1672,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -1904,19 +1902,11 @@ L'implementazione del design system per i comuni italiani è stata completata co
 
 Il progetto è ora pronto per il deployment e l'utilizzo in produzione, con un sistema completo e professionale per la gestione delle segnalazioni comunali.
 
-
-
-
-
-
-
-
 ---
 
 ## implementation
 
 *Consolidated from: `implementation.md`*
-
 
 ## Setup Iniziale
 
@@ -2157,7 +2147,6 @@ class TemplateControllerTest extends TestCase
 ## implementation_guide
 
 *Consolidated from: `implementation_guide.md`*
-
 
 ## Setup Iniziale
 
@@ -2414,7 +2403,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"

@@ -3,7 +3,7 @@ title: "agents gsd bmad"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "agents gsd bmad"
 issues: []
 discussions: []
@@ -15,66 +15,21 @@ discussions: []
 **Ultimo Aggiornamento**: 2026-03-20  
 **Stato**: ✅ IMPLEMENTATO
 
----
-
-title: "agents gsd bmad"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agents gsd bmad"
-issues: []
-discussions: []
 ## 🎯 GSD (Get Shit Done)
-
 ### Comandi Principali
-
 #### Inizializzazione
-```bash
-/gsd-new-project             # Inizializza progetto
-```
-
 #### Fasi Workflow
-```bash
-/gsd-discuss-phase [N]       # Cattura decisioni (Fase N)
-/gsd-plan-phase [N]          # Crea piano eseguibile
-/gsd-execute-phase [N]       # Esegue piani in onde
-/gsd-verify-work [N]         # UAT conversazionale
-/gsd-complete-milestone      # Archivia milestone
-```
-
 #### Utils
-```bash
-/gsd-progress                # Dove sono? Cosa next?
-/gsd-settings                # Configura workflow
-/gsd-set-profile <profile>   # quality/balanced/budget
-/gsd-quick "task"            # Task ad-hoc veloce
-```
-
 ### Flusso Tipico
-
-```bash
 # 1. Discuti architettura
-/gsd-discuss-phase 1
 # Output: docs/get-shit-done/phase-1-discussion.md
-
 # 2. Crea piano
-/gsd-plan-phase 1
 # Output: docs/get-shit-done/phase-1-plan.md
-
 # 3. Esegui
-/gsd-execute-phase 1
 # Output: Commit atomici, verificati
-
 # 4. Verifica
-/gsd-verify-work 1
 # Output: docs/get-shit-done/phase-1-verification.md
-
 # 5. Completa
-/gsd-complete-milestone
-```
-
----
 
 ## 🧠 BMAD (Build Measure Analyze Decide)
 
@@ -143,7 +98,7 @@ docs/project/
 - [ ] **1. Leggi Documentazione Esistente**
   - [ ] `docs/project/` per architettura
   - [ ] `.agents/docs/` per regole AI
-  - [ ] `QWEN.md`, `AGENTS.md` per contesto
+  - [ ] `qwen.md`, `AGENTS.md` per contesto
 
 - [ ] **2. Apri GitHub Issue**
   - [ ] Descrivi problema/feature
@@ -251,7 +206,7 @@ jobs:
 - `docs/project/gsd-and-bmad-workflow.md`
 - `docs/project/gsd-agent-coordination.md`
 - `AGENTS.md`
-- `QWEN.md`
+- `qwen.md`
 
 ### Risorse Esterne
 - [GSD GitHub](https://github.com/gsd-build/get-shit-done)

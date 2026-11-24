@@ -3,7 +3,7 @@ title: "filament4 migration complete"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "filament4 migration complete"
 issues: []
 discussions: []

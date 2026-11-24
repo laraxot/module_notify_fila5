@@ -10,6 +10,7 @@ discussions: []
 related:
   - ../mail-deliverability.md
   - mailtrap-sdk-bridge-study.story.md
+updated: 2026-11-23
 ---
 
 # Story: pipeline inbound email

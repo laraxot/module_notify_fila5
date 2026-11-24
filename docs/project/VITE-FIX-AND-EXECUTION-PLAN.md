@@ -3,7 +3,7 @@ title: "VITE FIX AND EXECUTION PLAN"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "VITE FIX AND EXECUTION PLAN"
 issues: []
 discussions: []
@@ -21,31 +21,8 @@ discussions: []
 **Status**: ✅ **READY TO EXECUTE**  
 **AI Tools**: OpenViking + BMAD + GSD + Ralph Loop + NotebookLM + NotebookLM MCP
 
----
-
-title: "VITE FIX AND EXECUTION PLAN"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "VITE FIX AND EXECUTION PLAN"
-issues: []
-discussions: []
 ## 🎯 Today's Priorities
-
 ### P0.0: Install NotebookLM MCP ✅ COMPLETE
-
-**Status**: ✅ Installed for Claude Code  
-**Command Used**: `claude mcp add notebooklm npx notebooklm-mcp@latest`  
-**Config**: `~/.claude.json` (local project config)
-
-**Next Steps**:
-1. Authenticate: "Log me in to NotebookLM"
-2. Create notebook with Notify docs
-3. Share → Copy link
-4. Add to library: "Add [LINK] to my NotebookLM library"
-
----
 
 ### P0.1: Fix Vite Manifest Error 🔴 CRITICAL
 

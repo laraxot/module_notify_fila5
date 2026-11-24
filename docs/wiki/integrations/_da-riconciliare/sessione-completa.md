@@ -1,13 +1,13 @@
 ---
-qmd: "sessione completa"
+qmd: "Sessione Completa"
 issues: []
 discussions: []
-title: "Sessione Completata - Allineamento Bootstrap Italia"
+title: "Sessione Completa"
 module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # ✅ Sessione Completata - Allineamento Bootstrap Italia

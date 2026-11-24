@@ -6,7 +6,7 @@ issues: []
 discussions: []
 title: agent edit discipline — puntatore
 type: reference
-updated: 2026-05-19
+updated: 2026-11-23
 ---
 
 # Disciplina edit e qualità (puntatore)

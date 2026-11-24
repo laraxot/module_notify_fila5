@@ -3,7 +3,7 @@ title: "sms actions pattern"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "sms actions pattern"
 issues: []
 discussions: []
@@ -259,15 +259,3 @@ Seguire questo pattern garantisce:
 2. **Manutenibilità**: Il codice è più facile da mantenere e aggiornare
 3. **Estensibilità**: È facile aggiungere nuovi provider SMS
 4. **Testabilità**: Le azioni sono facilmente testabili grazie all'interfaccia comune
-
----
-
-title: "sms actions pattern"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "sms actions pattern"
-issues: []
-discussions: []
-*Ultimo aggiornamento: [DATE]*

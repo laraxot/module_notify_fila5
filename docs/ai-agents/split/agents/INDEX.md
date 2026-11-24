@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, ai-agents, split, agents]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione ai agents split agents index bmad agents index index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,13 +13,20 @@ discussions:
 related:
   - ../../../README.md
   - ../../../wiki/index.md
-  - ../../../notifications/readme.md
-  - ../../../integrations/readme.md
-  - ../../../templates/readme.md
+  - ../../../notifications/README.md
+  - ../../../integrations/README.md
+  - ../../../templates/README.md
 ---
 # BMad Agents Index
 
 **Source**: [`../../../../agents.md`](../../../../../../../../../../agents.md) (lines 40-904)  
+  - ../../../notifications/README.md
+  - ../../../integrations/README.md
+  - ../../../templates/README.md
+---
+# BMad Agents Index
+
+**Source**: [`../../../../AGENTS.md`](../../../../../../../../../../agents.md) (lines 40-904)  
 **Total Agents**: 10  
 **Last Updated**: 2026-04-11  
 

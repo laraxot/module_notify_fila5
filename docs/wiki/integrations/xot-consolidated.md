@@ -2,15 +2,16 @@
 qmd: "xot consolidated"
 issues: []
 discussions: []
-title: "xot — Consolidated Documentation"
+title: "xot: Consolidated Documentation"
 module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
+status: draft
 ---
 
-# xot — Consolidated Documentation
+# xot: Consolidated Documentation
 
 Consolidated from **11** individual files.
 
@@ -32,7 +33,7 @@ Consolidated from **11** individual files.
 
 ## xot-base-classes-analysis-1
 
-*Consolidated from: `xot-base-classes-analysis-1.md`*
+*Consolidated from: `xot-base-classes-analysis.md`*
 
 title: "Analisi: Utilizzo delle Classi Base Xot"
 type: concept
@@ -43,12 +44,15 @@ qmd: "xot-base-classes-analysis-1 analisi: utilizzo delle classi base xot"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
-  - "./00-index-1.md"
+  - "./00-index.md"
   - "./00-index-2.md"
   - "./00-index.md"
-  - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
-  - "./acronym-naming-conventions-2.md"
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "./00-index-documentation.md"
+  - "./00-index-2.md"
+  - "./00-index.md"
+  - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -216,7 +220,6 @@ Questa convenzione dovrebbe essere seguita rigorosamente in tutto il progetto pe
 
 *Consolidated from: `xot-base-classes-analysis.md`*
 
-
 ## Contesto
 Nel nostro progetto, abbiamo deciso di non estendere direttamente le classi Filament, ma di utilizzare classi base personalizzate nel modulo Xot. Questo approccio ha diverse implicazioni e vantaggi.
 
@@ -376,7 +379,7 @@ Questa convenzione dovrebbe essere seguita rigorosamente in tutto il progetto pe
 
 ## xot-base-classes-checklist-1
 
-*Consolidated from: `xot-base-classes-checklist-1.md`*
+*Consolidated from: `xot-base-classes-checklist.md`*
 
 title: "Checklist: Verifica Classi Base Xot"
 type: concept
@@ -387,12 +390,15 @@ qmd: "xot-base-classes-checklist-1 checklist: verifica classi base xot"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
-  - "./00-index-1.md"
+  - "./00-index.md"
   - "./00-index-2.md"
   - "./00-index.md"
-  - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
-  - "./acronym-naming-conventions-2.md"
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "./00-index-documentation.md"
+  - "./00-index-2.md"
+  - "./00-index.md"
+  - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -483,7 +489,6 @@ Per correggere automaticamente i file che non seguono queste convenzioni:
 
 *Consolidated from: `xot-base-classes-checklist.md`*
 
-
 ## 1. Import
 - [ ] Non importare mai direttamente le classi Filament
 - [ ] Usare sempre l'import da `Modules\Xot\Filament\Pages\XotBasePage`
@@ -566,7 +571,7 @@ Per correggere automaticamente i file che non seguono queste convenzioni:
 
 ## xot-base-classes-convention-1
 
-*Consolidated from: `xot-base-classes-convention-1.md`*
+*Consolidated from: `xot-base-classes-convention.md`*
 
 title: "Convenzioni per le Classi Base Xot"
 type: concept
@@ -577,12 +582,15 @@ qmd: "xot-base-classes-convention-1 convenzioni per le classi base xot"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
-  - "./00-index-1.md"
+  - "./00-index.md"
   - "./00-index-2.md"
   - "./00-index.md"
-  - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
-  - "./acronym-naming-conventions-2.md"
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "./00-index-documentation.md"
+  - "./00-index-2.md"
+  - "./00-index.md"
+  - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -687,7 +695,6 @@ class SendSMSPage extends XotBasePage implements HasForms  // Estensione corrett
 
 *Consolidated from: `xot-base-classes-convention.md`*
 
-
 ## Regola di Estensione
 Tutte le classi che normalmente estenderebbero direttamente una classe Filament devono invece estendere la corrispondente classe base Xot. Questo è un requisito per mantenere la coerenza e la manutenibilità del codice.
 
@@ -787,7 +794,6 @@ class SendSMSPage extends XotBasePage implements HasForms  // Estensione corrett
 ## xot-base-classes
 
 *Consolidated from: `xot-base-classes.md`*
-
 
 ## Contesto
 Nel nostro progetto, abbiamo deciso di non estendere direttamente le classi Filament, ma di utilizzare classi base personalizzate nel modulo Xot. Questo approccio ha diverse implicazioni e vantaggi.
@@ -952,7 +958,6 @@ Questa convenzione dovrebbe essere seguita rigorosamente in tutto il progetto pe
 
 *Consolidated from: `xot_base_classes_analysis.md`*
 
-
 ## Contesto
 Nel nostro progetto, abbiamo deciso di non estendere direttamente le classi Filament, ma di utilizzare classi base personalizzate nel modulo Xot. Questo approccio ha diverse implicazioni e vantaggi.
 
@@ -1114,7 +1119,6 @@ Questa convenzione dovrebbe essere seguita rigorosamente in tutto il progetto pe
 
 *Consolidated from: `xot_base_classes_checklist.md`*
 
-
 ## 1. Import
 - [ ] Non importare mai direttamente le classi Filament
 - [ ] Usare sempre l'import da `Modules\Xot\Filament\Pages\XotBasePage`
@@ -1198,7 +1202,6 @@ Per correggere automaticamente i file che non seguono queste convenzioni:
 ## xot_base_classes_convention
 
 *Consolidated from: `xot_base_classes_convention.md`*
-
 
 ## Regola di Estensione
 Tutte le classi che normalmente estenderebbero direttamente una classe Filament devono invece estendere la corrispondente classe base Xot. Questo è un requisito per mantenere la coerenza e la manutenibilità del codice.
@@ -1307,12 +1310,15 @@ qmd: "xotbasepivot-executive-summary xotbasepivot - executive summary"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
-  - "./00-index-1.md"
+  - "./00-index.md"
   - "./00-index-2.md"
   - "./00-index.md"
-  - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
-  - "./acronym-naming-conventions-2.md"
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "./00-index-documentation.md"
+  - "./00-index-2.md"
+  - "./00-index.md"
+  - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -1464,7 +1470,7 @@ related:
    - Vantaggi/svantaggi dettagliati
    - Alternative considerate
    
-4. **[Strategia Implementazione](./architecture/xotbasepivot-strategy.md)** (3.500+ parole)
+4. **[Strategia Implementazione](../../architecture/xotbasepivot-strategy.md)** (3.500+ parole)
    - Step-by-step guide
    - Script automatici
    - Testing strategy
@@ -1506,7 +1512,7 @@ related:
 ### Implementation (3-4 ore)
 
 4. **[ ] Execute Migration**
-   - Seguire [strategia implementazione](./architecture/xotbasepivot-strategy.md)
+   - Seguire [strategia implementazione](../../architecture/xotbasepivot-strategy.md)
    - Testing continuo
    - Progress updates
 
@@ -1613,7 +1619,7 @@ Se hai domande prima dell'approvazione:
 
 ### During Implementation
 
-Seguire [Strategia Implementazione](./architecture/xotbasepivot-strategy.md) step-by-step.
+Seguire [Strategia Implementazione](../../architecture/xotbasepivot-strategy.md) step-by-step.
 
 ### After Implementation
 
@@ -1674,7 +1680,6 @@ Post-mortem meeting per lessons learned.
 ---
 
 **TL;DR:** Implementare XotBasePivot elimina 2.340+ righe duplicate, migliora manutenibilità 26x, richiede solo 3-4 ore, ROI 58.500% in 1 anno. Pattern già validato (XotBaseModel). Risk basso. **APPROVATO ⭐⭐⭐⭐⭐**
-
 
 ---
 

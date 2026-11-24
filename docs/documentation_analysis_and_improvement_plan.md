@@ -3,7 +3,7 @@ title: "documentation analysis and improvement plan"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "documentation analysis and improvement plan"
 issues: []
 discussions: []
@@ -15,38 +15,9 @@ discussions: []
 **Status**: Active  
 **Owner**: Architecture Team
 
----
-
-title: "documentation analysis and improvement plan"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "documentation analysis and improvement plan"
-issues: []
-discussions: []
 ## 📊 Executive Summary
-
 ### Current State
-
-The FixCity platform has extensive documentation across modules and themes, but suffers from:
-
-1. **Inconsistent Structure**: Different modules use different organization
-2. **Duplicate Content**: Same topics documented multiple times
-3. **Temporal Strings**: Many files include "Last Updated" dates
-4. **Naming Inconsistencies**: Mixed naming conventions
-5. **Orphaned Files**: Many docs not linked from indexes
-
 ### Statistics
-
-| Scope | Markdown Files | Issues Found |
-|-------|---------------|--------------|
-| Blog Module | 54 | 15 temporal strings |
-| Xot Module | 3,256 | High duplication |
-| Themes | 336 | 101 temporal strings |
-| **Total** | **3,646** | **116+ issues** |
-
----
 
 ## 🔍 Detailed Analysis
 
@@ -65,7 +36,7 @@ The FixCity platform has extensive documentation across modules and themes, but 
 ❌ **Problems**:
 - 15 files with temporal strings ("Last Updated: March 12, 2026")
 - Duplicate files: `prd.md`, `PRD.md`, `prd.json`
-- Inconsistent naming: `product-strategy.md` vs `PRODUCT_STRATEGY.md`
+- Inconsistent naming: `product-strategy.md` vs `product_strategy.md`
 - Orphaned files: `to-study.md`, `blocks-react.md`
 
 #### Recommended Actions
@@ -173,8 +144,7 @@ The FixCity platform has extensive documentation across modules and themes, but 
 
 3. **Update Governance**
    - Finalize documentation governance
-   - Add to AGENTS.md
-   - Add to agents.md
+   - add to agents.md
    - Add to .windsurfrules
 
 ### Priority 3: Medium (Week 4)
@@ -263,7 +233,7 @@ done
 #### Day 15-16: Update Rules
 
 1. Update AGENTS.md
-1. Update agents.md
+1. Update AGENTS.md
 2. Update .windsurfrules
 3. Create skills
 
@@ -412,8 +382,8 @@ echo "  snake_case: $(find laravel/Modules/*/docs/ -name '*_*.md' | wc -l)"
 
 ## 📚 Related Documents
 
-- [DOCUMENTATION_GOVERNANCE.md](DOCUMENTATION_GOVERNANCE.md) - Governance framework
-- [AGENTS.md](../../../AGENTS.md) - Agent guidelines
+- [DOCUMENTATION_GOVERNANCE.md](documentation_governance.md) - Governance framework
+- [AGENTS.md](../../../agents.md) - Agent guidelines
 - [agents.md](../../../agents.md) - Agent guidelines
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
 

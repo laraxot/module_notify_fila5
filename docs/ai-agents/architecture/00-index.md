@@ -3,7 +3,7 @@ title: "00 index"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "00 index"
 issues: []
 discussions: []
@@ -24,7 +24,7 @@ discussions: []
 ## Metodologia esecutiva collegata
 
 - [../../../../docs/project/gsd-and-bmad-workflow.md](../../../../docs/project/gsd-and-bmad-workflow.md) — ordine canonico BMAD -> GSD -> Ralph
-- [../../ralph/00-INDEX.md](../../ralph/00-INDEX.md) — albero Ralph locale, senza duplicare template nel root del repository
+- [../../ralph/00-INDEX.md](../../ralph/00-index.md) — albero Ralph locale, senza duplicare template nel root del repository
 
 ## Quick Decision Guide
 
@@ -38,5 +38,5 @@ discussions: []
 
 ## Navigation
 
-- [../00-INDEX.md](../00-INDEX.md)
-- [../../../../AGENTS.md](../../../../AGENTS.md)
+- [../00-index.md](../00-index.md)
+- [../../../../AGENTS.md](../../../../agents.md)

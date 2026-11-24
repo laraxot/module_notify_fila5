@@ -3,7 +3,7 @@ title: "gsd bmad comprehensive guide"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "gsd bmad comprehensive guide"
 issues: []
 discussions: []
@@ -17,28 +17,7 @@ discussions: []
 > **Stato**: ✅ Attivo e verificato  
 > **Versione**: 2.0 (GSD v1.26.0 + BMAD v6)
 
----
-
-title: "gsd bmad comprehensive guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "gsd bmad comprehensive guide"
-issues: []
-discussions: []
 ## 📖 Indice
-
-1. [Introduzione](#introduzione)
-2. [GSD - Get Shit Done](#gsd---get-shit-done)
-3. [BMAD Method](#bmad-method)
-4. [Coordinamento Multi-Agente](#coordinamento-multi-agente)
-5. [Installazione e Setup](#installazione-e-setup)
-6. [Best Practices](#best-practices)
-7. [Troubleshooting](#troubleshooting)
-8. [Risorse](#risorse)
-
----
 
 ## Introduzione
 
@@ -191,12 +170,12 @@ Ogni task: Contesto fresco (200k token) → Qualità costante ✅
 .planning/
 ├── PROJECT.md           # Visione (sempre caricata)
 ├── REQUIREMENTS.md      # Requisiti v1/v2
-├── ROADMAP.md           # Fasi + dipendenze
+├── roadmap.md           # Fasi + dipendenze
 ├── STATE.md             # Decisioni, blocker, memoria
 ├── research/
 │   ├── STACK.md         # Stack tecnologico
 │   ├── FEATURES.md      # Feature research
-│   ├── ARCHITECTURE.md  # Architettura
+│   ├── architecture.md  # Architettura
 │   ├── architecture.md  # Architettura
 │   └── PITFALLS.md      # Pitfalls da evitare
 ├── phase-1-PLAN.md      # Task atomici XML
@@ -476,7 +455,7 @@ STATE.md:
 - Blocker identificati
 - Next steps chiari
 
-SUMMARY.md:
+summary.md:
 - Cosa è successo nella fase
 - Cosa è cambiato
 - Lessons learned

@@ -1,39 +1,20 @@
 ---
-title: "02 bmad workflow"
+title: "02 BMAD Workflow"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
-qmd: "02 bmad workflow"
+updated: 2026-11-23
+qmd: "02 BMAD Workflow"
 issues: []
 discussions: []
 ---
 
 # 🎨 BMAD Workflow (Breakthrough Method for Agile AI-Driven Development)
 
-**Part of**: [00-INDEX.md](00-INDEX.md) — AI Agents Coordination  
-**Related**: [01-GSD-WORKFLOW.md](01-GSD-WORKFLOW.md) — GSD Method
+**Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
+**Related**: [01-GSD-WORKFLOW.md](01-gsd-workflow.md) — GSD Method
 
----
-
-title: "02 bmad workflow"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "02 bmad workflow"
-issues: []
-discussions: []
 ## 📋 Overview
-
-BMAD is an AI-driven agile development framework with 12+ specialized agents.
-
-**Philosophy**:
-- AI agents as **expert collaborators**, not replacements
-- Structured process to bring out **your best thinking**
-- 100% free and open source
-
----
 
 ## 🔧 Installation
 
@@ -127,7 +108,7 @@ Agents discuss together and reach consensus.
 ### DO
 - ✅ Use specialized agents for their domain
 - ✅ Engage in structured discussions
-- ✅ Document decisions in STATE.md
+- ✅ document decisions in state.md
 - ✅ Update requirements as you learn
 
 ### DON'T
@@ -140,8 +121,8 @@ Agents discuss together and reach consensus.
 
 ## 🔗 Related Documentation
 
-- **GSD Method**: [01-GSD-WORKFLOW.md](01-GSD-WORKFLOW.md)
-- **Architecture**: [03-ARCHITECTURE-ZEN.md](03-ARCHITECTURE-ZEN.md)
+- **GSD Method**: [01-gsd-workflow.md](01-gsd-workflow.md)
+- **Architecture**: [03-architecture-zen.md](03-architecture-zen.md)
 - **External**: https://github.com/bmad-code-org/BMAD-METHOD
 - **Docs**: https://docs.bmad-method.org
 

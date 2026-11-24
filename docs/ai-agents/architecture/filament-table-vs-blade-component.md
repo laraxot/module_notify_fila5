@@ -3,7 +3,7 @@ title: "filament table vs blade component"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "filament table vs blade component"
 issues: []
 discussions: []
@@ -15,22 +15,7 @@ discussions: []
 **Status**: ✅ MANDATORY ARCHITECTURE RULE  
 **Priority**: 🔴 CRITICAL
 
----
-
-title: "filament table vs blade component"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament table vs blade component"
-issues: []
-discussions: []
 ## 🚨 REGOLA FONDAMENTALE
-
-> **LIST-like public surface** = Filament Table Widget  
-> **Detail shell, trading, charts, hero** = Blade Component (custom UI)
-
----
 
 ## 📊 DECISION MATRIX
 

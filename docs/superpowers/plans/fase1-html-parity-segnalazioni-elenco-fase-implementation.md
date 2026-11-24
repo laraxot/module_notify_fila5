@@ -3,7 +3,7 @@ title: "2026 04 08 fase1 html parity segnalazioni elenco"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "2026 04 08 fase1 html parity segnalazioni elenco"
 issues: []
 discussions: []

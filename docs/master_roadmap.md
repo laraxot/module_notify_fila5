@@ -3,7 +3,7 @@ title: "master roadmap"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "master roadmap"
 issues: []
 discussions: []
@@ -13,25 +13,7 @@ discussions: []
 
 > **Roadmap strategica completa per il completamento e l'evoluzione della piattaforma**
 
----
-
-title: "master roadmap"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "master roadmap"
-issues: []
-discussions: []
 ## 📊 Executive Summary
-
-**Obiettivo**: Trasformare FixCity da MVP funzionale a piattaforma enterprise-ready per gestione disservizi urbani scalabile a livello nazionale.
-
-**Timeline**: 18 mesi (Ottobre 2025 - Marzo 2027)
-**Budget stimato**: €250k (team di 3 dev full-time)
-**ROI atteso**: Gestione 500k+ ticket/anno, riduzione costi amministrativi 60%
-
----
 
 ## 🎯 Strategic Phases
 

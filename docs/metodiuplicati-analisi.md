@@ -3,7 +3,7 @@ title: "metodiuplicati analisi"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "metodiuplicati analisi"
 issues: []
 discussions: []
@@ -15,34 +15,8 @@ discussions: []
 **Versione**: 2.0 ULTIMATE  
 **Confidenza**: 99.9% (Dati Reali dal Codice)
 
----
-
-title: "metodiuplicati analisi"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "metodiuplicati analisi"
-issues: []
-discussions: []
 ## 🎯 Executive Summary
-
-Analisi **REALE e APPROFONDITA** di **18 moduli** + **2 temi** del framework Laraxot/Filament.
-
 ### Dati Chiave (VERIFICATI)
-
-| Metrica | Valore | Fonte |
-|---------|--------|-------|
-| **Moduli Analizzati** | 18 | Directory scan |
-| **Temi Analizzati** | 2 (Sixteen, TwentyOne) | Directory scan |
-| **BaseModel Totali** | 10 | File count |
-| **LOC BaseModel** | 578 linee | wc -l |
-| **List Pages** | 64 file | find command |
-| **getTableColumns()** | 77 occorrenze | grep analysis |
-| **getTableFilters()** | 31 occorrenze | grep analysis |
-| **getTableActions()** | 21 occorrenze | grep analysis |
-
----
 
 ## 📊 ANALISI QUANTITATIVA REALE
 

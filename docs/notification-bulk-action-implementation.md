@@ -3,7 +3,7 @@ title: "notification bulk action implementation"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "notification bulk action implementation"
 issues: []
 discussions: []
@@ -143,15 +143,3 @@ After implementation, users can:
 - Advanced template personalization options
 - Scheduling capabilities for notifications
 - Enhanced reporting and analytics for sent notifications
-
----
-
-title: "notification bulk action implementation"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "notification bulk action implementation"
-issues: []
-discussions: []
-*Documento conforme agli standard Laraxot - DRY + KISS + SOLID*

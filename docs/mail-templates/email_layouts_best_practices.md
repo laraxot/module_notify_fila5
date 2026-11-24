@@ -3,10 +3,11 @@ title: "email layouts best practices"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "email layouts best practices"
 issues: []
 discussions: []
+status: draft
 ---
 
 # Email Layouts Best Practices
@@ -214,6 +215,9 @@ Il supporto per la Dark Mode migliora l'esperienza utente e riduce l'affaticamen
 ## Riferimenti
 
 - [Documentazione Spatie Laravel Database Mail Templates](https://github.com/spatie/laravel-database-mail-templates)
-- [Email Templates Guide](./EMAIL_TEMPLATES_GUIDE.md)
-- [Spatie Mail Templates Structure](./SPATIE_MAIL_TEMPLATES_STRUCTURE.md)
-- [Template Content Examples](./TEMPLATE_CONTENT_EXAMPLES.md)
+- [Email Templates Guide](email_templates_guide.md)
+- [Spatie Mail Templates Structure](spatie_mail_templates_structure.md)
+- [Template Content Examples](template_content_examples.md)
+- [Email Templates Guide](./email_templates_guide.md)
+- [Spatie Mail Templates Structure](./spatie_mail_templates_structure.md)
+- [Template Content Examples](./template_content_examples.md)

@@ -3,7 +3,7 @@ title: "notebooklm installation summary"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "notebooklm installation summary"
 issues: []
 discussions: []
@@ -38,7 +38,7 @@ ls -la ~/.claude/skills/notebooklm/
 # - data/ (authentication + library)
 # - requirements.txt
 # - README.md, CHANGELOG.md, LICENSE
-# - README.md, changelog.md, LICENSE
+# - README.md, CHANGELOG.md, LICENSE
 ```
 
 ## What is NotebookLM Skill?
@@ -234,7 +234,6 @@ Create these NotebookLM notebooks:
 
 ### 1. Laraxot Framework Docs
 - **Upload**: Laraxot documentation, AGENTS.md, .windsurfrules
-- **Upload**: Laraxot documentation, agents.md, .windsurfrules
 - **Topics**: laravel, architecture, modules, filament, xot
 - **Use**: Technical research, implementation verification
 
@@ -362,17 +361,3 @@ DEFAULT_NOTEBOOK_ID=ptv-project-docs
 - **Integration Guide**: `docs/project/notebooklm-integration.md`
 - **Scripts**: `~/.claude/skills/notebooklm/scripts/`
 - **GitHub**: https://github.com/PleasePrompto/notebooklm-skill
-
----
-
-title: "notebooklm installation summary"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "notebooklm installation summary"
-issues: []
-discussions: []
-**Status**: ✅ Ready for authentication and notebook creation  
-**Last Updated**: 2026-03-30  
-**Integrated By**: AI Agent (BMAD + GSD + Ralph Workflow)

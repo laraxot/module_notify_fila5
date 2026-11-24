@@ -3,7 +3,7 @@ title: "laravel skills installation report"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "laravel skills installation report"
 issues: []
 discussions: []
@@ -141,19 +141,3 @@ To use installed skills, they must be activated in the AI guidelines. Check the 
 2. Test the installed laravel-specialist skill
 3. Explore built-in Boost skills
 4. Consider creating custom skills if needed
-
----
-
-title: "laravel skills installation report"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "laravel skills installation report"
-issues: []
-discussions: []
-**Report Generated**: 2026-03-02  
-**Installation Attempts**: 13 repositories  
-**Successful Installations**: 1 skill  
-**Built-in Skills Available**: 14 skills  
-**Total Skills Available**: 15 skills

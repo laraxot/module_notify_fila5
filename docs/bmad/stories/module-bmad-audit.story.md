@@ -2,10 +2,11 @@
 title: "Module BMAD audit — Notify"
 type: story
 status: review
-updated: 2026-11-16
+updated: 2026-11-23
 module: Notify
 bmad: true
 qmd: "story BMAD audit modulo Notify inventario finding P1 gate PHPStan Pest"
+created: 2026-11-23
 ---
 
 # Story: audit BMAD del modulo Notify

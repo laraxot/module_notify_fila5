@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # 📚 Indice Generale Documentazione - App
@@ -30,13 +30,13 @@ updated: 2026-08-24
 
 ### Documentazione Principale
 - [README Principale](./README.md) - Panoramica progetto completa
-- [Analisi Super Mucca](./SUPER_MUCCA_DOCS_ANALYSIS.md) - Report qualità documentazione
-- [Architecture](./ARCHITECTURE_ANALYSIS.md) - Analisi architetturale
-- [Roadmap](./MASTER_ROADMAP_2025.md) - Piano sviluppo 2025
+- [Analisi Super Mucca](./super_mucca_docs_analysis.md) - Report qualità documentazione
+- [Architecture](./architecture_analysis.md) - Analisi architetturale
+- [Roadmap](./master_roadmap_2025.md) - Piano sviluppo 2025
 
 ### Guide Rapide
-- [Quick Start](./QUICK_START.md) - Guida avvio rapido
-- [Contributing](./CONTRIBUTING.md) - Come contribuire
+- [Quick Start](./quick_start.md) - Guida avvio rapido
+- [Contributing](./contributing.md) - Come contribuire
 - [Troubleshooting](./troubleshooting/README.md) - Risoluzione problemi
 
 ---
@@ -282,8 +282,8 @@ updated: 2026-08-24
 ## 🤝 Contributing
 
 ### Contribution Guidelines
-- [How to Contribute](./CONTRIBUTING.md) - Come contribuire
-- [Code of Conduct](./CODE_OF_CONDUCT.md) - Codice condotta
+- [How to Contribute](./contributing.md) - Come contribuire
+- [Code of Conduct](./code_of_conduct.md) - Codice condotta
 - [Pull Request Template](./.github/pull_request_template.md) - Template PR
 
 ---

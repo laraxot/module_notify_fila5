@@ -3,7 +3,7 @@ title: "telegram sending standard"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "telegram sending standard"
 issues: []
 discussions: []
@@ -14,41 +14,7 @@ discussions: []
 ## Introduzione
 Questa guida definisce lo standard per l'invio di messaggi Telegram all'interno del modulo Notify, seguendo la stessa architettura modulare, configurazione e best practice già adottate per email, SMS e WhatsApp. L'obiettivo è garantire coerenza, riusabilità e facilità di manutenzione, indipendentemente dal provider utilizzato (Bot API ufficiale, pacchetti community, ecc.).
 
----
-
-title: "telegram sending standard"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "telegram sending standard"
-issues: []
-discussions: []
 ## 1. Struttura delle Azioni Telegram
-
-- Ogni provider Telegram deve avere una propria action in `app/Actions/Telegram`.
-- Tutte le azioni devono implementare una interfaccia comune, ad esempio `TelegramActionInterface` (da posizionare in `app/Contracts`).
-- Le azioni devono accettare un DTO standardizzato (es. `TelegramMessageData` in `app/Datas`).
-- La naming convention è: `Send<Provider>TelegramAction.php` (es. `SendBotApiTelegramAction.php`).
-
-**Esempio di interfaccia:**
-```php
-namespace Modules\Notify\Contracts;
-
-use Modules\Notify\Datas\TelegramMessageData;
-
-interface TelegramActionInterface
-{
-    /**
-     * Invia un messaggio Telegram tramite provider specifico.
-     * @param TelegramMessageData $data
-     * @return array
-     */
-    public function execute(TelegramMessageData $data): array;
-}
-```
-
----
 
 ## 2. Configurazione
 
@@ -226,4 +192,4 @@ $action->onQueue('telegram')->execute($data);
 
 ---
 
-**Seguendo questo standard, l'invio di messaggi Telegram sarà sempre coerente, sicuro, testabile e facilmente estendibile.** 
+**Seguendo questo standard, l'invio di messaggi Telegram sarà sempre coerente, sicuro, testabile e facilmente estendibile.**

@@ -3,7 +3,7 @@ title: "dry kiss analysis 2025 10 15"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "dry kiss analysis 2025 10 15"
 issues: []
 discussions: []
@@ -42,14 +42,4 @@ abstract class BaseModel extends XotBaseModel implements HasMedia
 - ⏸️ verified_at: Valutare se domain-specific
 - 🔄 ServiceProvider: Auto-detect nome
 
----
-title: "dry kiss analysis 2025 10 15"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "dry kiss analysis 2025 10 15"
-issues: []
-discussions: []
-[DRY/KISS Global](../../docs/DRY_KISS_ANALYSIS_2025-10-15.md)
-
+[DRY/KISS Global](../../docs/dry_kiss_analysis.md)

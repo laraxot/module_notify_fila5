@@ -3,10 +3,11 @@ title: "cms"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "cms"
 issues: []
 discussions: []
+status: draft
 ---
 
 # Modulo CMS
@@ -35,14 +36,15 @@ Il modulo CMS include funzionalità per la gestione dei temi, inclusi:
 Per risolvere l'errore "Unable to locate file in Vite manifest", eseguire:
 
 ```bash
-cd /var/www/html/_bases/base_fixcity_fila5_mono/laravel/Themes/Sixteen
-cd /var/www/html/_bases/base_ptvx_fila5_mono/laravel/Themes/Sixteen
+cd /var/www/html/_bases/base_fixcity_fila5/laravel/Themes/Sixteen
+cd /var/www/html/_bases/base_ptvx_fila5/laravel/Themes/Sixteen
 # niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
 ```
 
 ### Temi Supportati
 - **Sixteen**: Tema principale dell'applicazione
   - [Guida risoluzione errore Vite manifest](../../../Themes/Sixteen/docs/assets.md)
+  - [Guida risoluzione errore Vite manifest](../../../../Themes/Sixteen/docs/assets.md)
 
 ## Gestione dei Contenuti
 Il modulo CMS offre funzionalità avanzate per la gestione dei contenuti:
@@ -78,4 +80,4 @@ Il modulo CMS si integra con Filament per offrire un'interfaccia di amministrazi
 ## Collegamenti
 - [Indice generale](/docs/index.md)
 - [Documentazione moduli](/docs/modules/index.md)
-- [Gestione Temi](/docs/themes.md) 
+- [Gestione Temi](/docs/themes.md)

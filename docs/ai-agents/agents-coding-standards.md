@@ -3,7 +3,7 @@ title: "agents coding standards"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "agents coding standards"
 issues: []
 discussions: []
@@ -28,27 +28,7 @@ Standard di codifica PHP e naming conventions.
 ### PHPDoc
 - Use **PHPDoc blocks** for class documentation (avoid inline comments)
 
----
-
-title: "agents coding standards"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agents coding standards"
-issues: []
-discussions: []
 ## Naming Conventions
-
-| Element | Convention | Example |
-|---------|------------|---------|
-| Classes/Interfaces | PascalCase | `UserController`, `BlogPost` |
-| Methods/Properties | camelCase | `getUserById`, `createBlogPost` |
-| Database | snake_case | `users`, `blog_posts`, `user_id` |
-| Files | Follow PSR-4 | |
-| Routes | kebab-case | `user.profile`, `blog.create` |
-
----
 
 ## Import Organization
 
@@ -186,7 +166,7 @@ enum Status: string implements HasLabel, HasColor {
 - [Indice AGENTS](./agents-split-index.md)
 - [code-style.md](./code-style.md) - Più dettagliato
 - [critical-rules.md](./critical-rules.md) - Regole critiche
-- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)
 - [Index principale](./index.md)
 

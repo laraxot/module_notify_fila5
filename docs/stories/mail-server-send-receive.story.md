@@ -4,7 +4,7 @@ type: story
 bmad: true
 status: in-progress
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-11-23
 owner: module:Notify
 module: Notify
 related:

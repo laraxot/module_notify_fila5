@@ -3,7 +3,7 @@ title: "cyclomatic complexity summary"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "cyclomatic complexity summary"
 issues: []
 discussions: []
@@ -14,28 +14,7 @@ discussions: []
 **Generated:** 2025-10-01 19:44:12  
 **Analyzer:** Super Mucca 🐮
 
----
-
-title: "cyclomatic complexity summary"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "cyclomatic complexity summary"
-issues: []
-discussions: []
 ## 📊 Global Statistics
-
-| Metric | Value |
-|--------|-------|
-| Total Modules | 18 |
-| Total PHP Files | 5,504 |
-| Total Lines of Code | 410,256 |
-| Total Classes/Traits/Interfaces | 2,941 |
-| Total Methods | 11,114 |
-| High Complexity Methods (>10) | 18 |
-
----
 
 ## 📈 Global Complexity Distribution
 

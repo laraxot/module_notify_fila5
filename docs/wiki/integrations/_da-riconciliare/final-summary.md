@@ -1,22 +1,19 @@
 ---
 title: "📊 NOTIFY - RIEPILOGO FINALE COMPLETAMENTO"
-title: "📊 <nome progetto> - RIEPILOGO FINALE COMPLETAMENTO"
 type: concept
 tags: [final, summary]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "final-summary 📊 laraxot - riepilogo finale completamento"
-qmd: "final-summary 📊 <nome progetto> - riepilogo finale completamento"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-  - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
-  - "./acronym-naming-conventions-2.md"
+  - "./absolute-completion-notify-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
   - "./action-plan-immediate.md"
 ---
 

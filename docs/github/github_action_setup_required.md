@@ -3,7 +3,7 @@ title: "github action setup required"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "github action setup required"
 issues: []
 discussions: []
@@ -15,23 +15,7 @@ discussions: []
 > **Status**: ⚠️ **REQUIRES MANUAL SETUP**  
 > **Priority**: HIGH
 
----
-
-title: "github action setup required"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "github action setup required"
-issues: []
-discussions: []
 ## ❗ Action Status
-
-**Workflow**: 🔄 Sync Subtrees  
-**Status**: ⚠️ **FAILS** - Missing secret configuration  
-**Error**: "The ssh-private-key argument is empty"
-
----
 
 ## 🔧 What You Need to Do (Manual Steps)
 

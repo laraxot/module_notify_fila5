@@ -3,7 +3,7 @@ title: "testing testcase database connection fix"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "testing testcase database connection fix"
 issues: []
 discussions: []
@@ -97,16 +97,3 @@ protected function setUp(): void
 - [Activity TestCase Fix](../../Activity/docs/testing-testcase-database-connection-fix.md)
 - [Geo TestCase Fix](../../Geo/docs/testing-testcase-database-connection-fix.md)
 - [Media TestCase Fix](../../Media/docs/testing-testcase-database-connection-fix.md)
-
----
-
-title: "testing testcase database connection fix"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "testing testcase database connection fix"
-issues: []
-discussions: []
-**Status**: Completed
-**Risultato**: Test Notify ora configurano correttamente le connessioni database

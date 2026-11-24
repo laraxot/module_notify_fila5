@@ -1,52 +1,21 @@
 ---
-title: "03 architecture zen"
+title: "03 Architecture Zen"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
-qmd: "03 architecture zen"
+updated: 2026-11-23
+qmd: "03 Architecture Zen"
 issues: []
 discussions: []
 ---
 
 # 🏛️ Architecture Zen Philosophy
 
-**Part of**: [00-INDEX.md](00-INDEX.md) — AI Agents Coordination  
-**Related**: [04-FILAMENT-PHILOSOPHY.md](04-FILAMENT-PHILOSOPHY.md) — Filament Widgets
+**Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
+**Related**: [04-FILAMENT-PHILOSOPHY.md](04-filament-philosophy.md) — Filament Widgets
 
----
-
-title: "03 architecture zen"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "03 architecture zen"
-issues: []
-discussions: []
 ## 🔴 Fundamental Rules
-
 ### 1. **NO Themes/*/Http/Livewire/**
-
-**Philosophy**: Theme is the DRESS, not the LOGIC.
-
-```
-❌ WRONG
-Themes/TwentyOne/Http/Livewire/
-Themes/Sixteen/Http/Livewire/
-
-✅ CORRECT
-Modules/Predict/app/Filament/Widgets/
-Modules/UI/app/Filament/Widgets/
-```
-
-**Why**:
-- **Modules** = Business logic (agnostic, reusable)
-- **Themes** = Dress (aesthetics, layout, CSS)
-- **Filament Widgets** = UI components (back office + front office)
-- **NO Livewire in theme** = Separation of concerns
-
----
 
 ### 2. **NO laravel/docs/**
 
@@ -61,7 +30,7 @@ laravel/docs/
 ✅ CORRECT
 docs/                          # Only CROSS-MODULE documents
   ├── ARCHITECTURE_ZEN.md
-  └── MULTI_AGENT_COORDINATION.md
+  └── multi_agent_coordination.md
 
 Modules/Predict/docs/          # Predict-specific docs
   ├── PHILOSOPHY.md
@@ -317,8 +286,8 @@ Before committing:
 
 ## 🔗 Related Documentation
 
-- **Filament Philosophy**: [04-FILAMENT-PHILOSOPHY.md](04-FILAMENT-PHILOSOPHY.md)
-- **Front Office Audit**: [05-FRONT-OFFICE-AUDIT.md](05-FRONT-OFFICE-AUDIT.md)
+- **Filament Philosophy**: [04-filament-philosophy.md](04-filament-philosophy.md)
+- **Front Office Audit**: [05-front-office-audit.md](05-front-office-audit.md)
 - **External**: https://github.com/nWidart/laravel-modules
 
 ---

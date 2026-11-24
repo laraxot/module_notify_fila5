@@ -3,7 +3,7 @@ title: "🤖 Multi-Agent Collaboration Guide"
 type: concept
 tags: [multi, agent, collaboration]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "multi-agent-collaboration 🤖 multi-agent collaboration guide"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -12,9 +12,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
-  - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -95,7 +94,7 @@ _bmad/threads/zen-documentation.md
 ```
 .planning/phases/
 ├── 01-doc-audit/
-│   ├── PLAN.md
+│   ├── plan.md
 │   ├── EXECUTION_LOG.md
 │   └── VERIFICATION.md
 ├── 02-deduplication/

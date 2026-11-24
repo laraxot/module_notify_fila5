@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, ai-agents, split]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione ai agents split index ai agents documentation index index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,9 +13,9 @@ discussions:
 related:
   - ../../README.md
   - ../../wiki/index.md
-  - ../../notifications/readme.md
-  - ../../integrations/readme.md
-  - ../../templates/readme.md
+  - ../../notifications/README.md
+  - ../../integrations/README.md
+  - ../../templates/README.md
 ---
 # AI Agents Documentation Index
 
@@ -31,9 +31,13 @@ This directory contains split documentation files for AI assistants used in the 
 
 **Original Files** (kept for backward compatibility):
 - [`AGENTS.md`](../../../../agents.md) — 5349 lines, comprehensive BMad agents + tasks
-- [`docs/CLAUDE.md`](../../../../docs/CLAUDE.md) — 833 lines, Laravel Boost guidelines
-- [`QWEN.md`](../../../../QWEN.md) — 47 lines, Qwen output language rules
-- [`laravel/GEMINI.md`](../../../../laravel/GEMINI.md) — 581 lines, Gemini-specific rules
+- [`docs/CLAUDE.md`](../../../../docs/claude.md) — 833 lines, Laravel Boost guidelines
+- [`QWEN.md`](../../../../qwen.md) — 47 lines, Qwen output language rules
+- [`laravel/GEMINI.md`](../../../../laravel/gemini.md) — 581 lines, Gemini-specific rules
+- [`AGENTS.md`](../../../../agents.md) — 5349 lines, comprehensive BMad agents + tasks
+- [`docs/CLAUDE.md`](../../../../docs/claude.md) — 833 lines, Laravel Boost guidelines
+- [`qwen.md`](../../../../qwen.md) — 47 lines, Qwen output language rules
+- [`laravel/gemini.md`](../../../../laravel/gemini.md) — 581 lines, Gemini-specific rules
 
 ---
 
@@ -90,7 +94,7 @@ This directory contains split documentation files for AI assistants used in the 
 
 ## Laravel Boost (CLAUDE.md)
 
-Split from [`docs/CLAUDE.md`](../../../../docs/CLAUDE.md):
+Split from [`docs/CLAUDE.md`](../../../../docs/claude.md):
 
 | Section | File | Lines |
 |---------|----|----|
@@ -112,7 +116,7 @@ Split from [`docs/CLAUDE.md`](../../../../docs/CLAUDE.md):
 
 ## Gemini Rules
 
-Split from [`laravel/GEMINI.md`](../../../../laravel/GEMINI.md):
+Split from [`laravel/GEMINI.md`](../../../../laravel/gemini.md):
 
 | Section | File | Lines |
 |---------|----|----|
@@ -128,7 +132,7 @@ Split from [`laravel/GEMINI.md`](../../../../laravel/GEMINI.md):
 
 | File | Lines | Notes |
 |----|----|----|
-| [QWEN.md](../../../../QWEN.md) | 47 | Too small to split — kept as single file |
+| [QWEN.md](../../../../qwen.md) | 47 | Too small to split — kept as single file |
 
 ---
 
@@ -145,9 +149,13 @@ Split from [`laravel/GEMINI.md`](../../../../laravel/GEMINI.md):
 - ← Back to [Project Root](../../)
 - ← Back to [Docs Index](../../docs/README.md)
 - ← Back to [agents.md](../../../../agents.md) (original)
-- ← Back to [CLAUDE.md](../../../../docs/CLAUDE.md) (original)
-- ← Back to [GEMINI.md](../../../../laravel/GEMINI.md) (original)
-- ← Back to [QWEN.md](../../../../QWEN.md) (original)
+- ← Back to [CLAUDE.md](../../../../docs/claude.md) (original)
+- ← Back to [GEMINI.md](../../../../laravel/gemini.md) (original)
+- ← Back to [QWEN.md](../../../../qwen.md) (original)
+- ← Back to [AGENTS.md](../../../../agents.md) (original)
+- ← Back to [CLAUDE.md](../../../../docs/claude.md) (original)
+- ← Back to [gemini.md](../../../../laravel/gemini.md) (original)
+- ← Back to [qwen.md](../../../../qwen.md) (original)
 
 ---
 

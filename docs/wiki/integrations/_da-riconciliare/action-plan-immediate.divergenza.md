@@ -1,13 +1,13 @@
 ---
-qmd: "action plan immediate.divergenza"
+qmd: "Action Plan Immediate.divergenza"
 issues: []
 discussions: []
-title: "Divergenza da riconciliare: action-plan-immediate.md"
+title: "Action Plan Immediate.divergenza"
 module: Notify
 type: note
 tags: [xot-5.39, riconciliazione, docs-ownership]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # Divergenza: `action-plan-immediate.md`

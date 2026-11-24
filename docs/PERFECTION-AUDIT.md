@@ -3,7 +3,7 @@ title: "PERFECTION AUDIT"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "PERFECTION AUDIT"
 issues: []
 discussions: []
@@ -15,23 +15,7 @@ discussions: []
 **Scope**: `laravel/Modules/Notify/docs/`
 **Metodo**: BMAD document-project + fix_docs_naming_convention.sh
 
----
-
-title: "PERFECTION AUDIT"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "PERFECTION AUDIT"
-issues: []
-discussions: []
 ## TL;DR
-
-Notify ha **1,516 file .md** (100% uppercase) con **44 stub vuoti**. Secondo modulo più bloat dopo Xot. Tutti i file violano la convenzione `kebab-case.md`. Ogni file è `SOMETHING.md` maiuscolo.
-
-**Stato attuale**: lontano dalla perfezione. Bonifica urgente.
-
----
 
 ## Numeri
 
@@ -52,6 +36,11 @@ Tutti i file in `Notify/docs/` sono maiuscoli. Esempi:
 - `CHANGELOG.md`
 - `INDEX.md`
 - `PROJECT-STRUCTURE.md`
+- `actions.md`
+- `AGENTS.md`
+- `CHANGELOG.md`
+- `index.md`
+- `project-structure.md`
 - `PRD.md`
 
 ### P0.2 — 44 stub vuoti
@@ -96,6 +85,12 @@ find laravel/Modules/Notify/docs -type f -name "*.md" \
 - Merge `CHANGELOG.md` → `changelog.md`
 - Merge `PRD.md` → `prd.md`
 - Merge `PROJECT-STRUCTURE.md` → `project-structure.md`
+- Merge `index.md` → `00-index.md`
+- Merge `AGENTS.md` → `AGENTS.md`
+- Merge `actions.md` → `actions.md`
+- Merge `CHANGELOG.md` → `CHANGELOG.md`
+- Merge `PRD.md` → `prd.md`
+- Merge `project-structure.md` → `project-structure.md`
 
 ---
 

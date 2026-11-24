@@ -3,7 +3,7 @@ title: "claude theme dev"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "claude theme dev"
 issues: []
 discussions: []
@@ -33,30 +33,10 @@ Il Meetup theme è una **VERSIONE MIGLIORATA** di laravelpizza.com usando Tailwi
 
 Il tema deve far dire "WOW!" ai visitatori.
 
----
-
-title: "claude theme dev"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "claude theme dev"
-issues: []
-discussions: []
 ## Setup & Build
-
-```bash
-cd laravel/Theme/Meetup
-
 # Development
-npm run dev
-
 # Production build
-npm run build
 # niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
-```
-
----
 
 ## Key Files
 

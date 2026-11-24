@@ -3,7 +3,7 @@ title: "qwen competitors"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "qwen competitors"
 issues: []
 discussions: []
@@ -14,32 +14,8 @@ discussions: []
 Analisi dei competitor di prediction market.
 Analisi dei competitor di forecast market.
 
----
-
-title: "qwen competitors"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "qwen competitors"
-issues: []
-discussions: []
 ## 🎯 Competitor Analysis
-
 ### Polymarket (Leader)
-
-| Feature | Presente |
-|---------|----------|
-| Hero section con title, image, badges | ✅ |
-| Price display (% probability) | ✅ |
-| Buy/Sell buttons sticky | ✅ |
-| Order book visibile | ✅ |
-| Stats bar (volume, participants) | ✅ |
-| TradingView chart | ✅ |
-| Recent trades feed | ✅ |
-| Comments section | ✅ |
-
----
 
 ### Kalshi
 
@@ -98,5 +74,5 @@ discussions: []
 ## 🔗 Link
 
 - [Indice QWEN](./qwen-split-index.md)
-- [QWEN.md originale](../../QWEN.md)
+- [QWEN.md originale](../../qwen.md)
 - [Index principale](./index.md)

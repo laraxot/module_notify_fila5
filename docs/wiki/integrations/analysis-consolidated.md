@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # analysis — Consolidated Documentation
@@ -51,7 +51,6 @@ Consolidated from **29** individual files.
 ## analysis-completa
 
 *Consolidated from: `analysis-completa.md`*
-
 
 ## Indice
 1. [Architettura e Struttura](#1-architettura-e-struttura)
@@ -330,12 +329,11 @@ class Template extends Model
 
 *Consolidated from: `analysis-complete.md`*
 
-
 ---
 
 ## analysis-detailed-1
 
-*Consolidated from: `analysis-detailed-1.md`*
+*Consolidated from: `analysis-detailed.md`*
 
 title: "Analysis Detailed 1"
 type: concept
@@ -350,55 +348,47 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
-
-
 ---
 
 ## analysis-detailed-3
 
-*Consolidated from: `analysis-detailed-3.md`*
-
+*Consolidated from: `analysis-detailed.md`*
 
 ---
 
 ## analysis-detailed-4
 
-*Consolidated from: `analysis-detailed-4.md`*
-
+*Consolidated from: `analysis-detailed.md`*
 
 ---
 
 ## analysis-detailed-5
 
-*Consolidated from: `analysis-detailed-5.md`*
-
+*Consolidated from: `analysis-detailed.md`*
 
 ---
 
 ## analysis-detailed-6
 
-*Consolidated from: `analysis-detailed-6.md`*
-
+*Consolidated from: `analysis-detailed.md`*
 
 ---
 
 ## analysis-detailed-7
 
-*Consolidated from: `analysis-detailed-7.md`*
-
+*Consolidated from: `analysis-detailed.md`*
 
 ---
 
 ## analysis-detailed-8
 
-*Consolidated from: `analysis-detailed-8.md`*
-
+*Consolidated from: `analysis-detailed.md`*
 
 ---
 
@@ -406,13 +396,11 @@ related:
 
 *Consolidated from: `analysis-detailed.md`*
 
-
 ---
 
 ## analysis-dettagliata-1
 
 *Consolidated from: `analysis-dettagliata-1.md`*
-
 
 ## 1. Architettura del Sistema
 
@@ -935,7 +923,6 @@ return [
 ## analysis-dettagliata-2
 
 *Consolidated from: `analysis-dettagliata-2.md`*
-
 
 ## 2. Modelli e Relazioni
 
@@ -1582,7 +1569,6 @@ Schema::create('template_analytics', function (Blueprint $table) {
 ## analysis-dettagliata-3
 
 *Consolidated from: `analysis-dettagliata-3.md`*
-
 
 ## 3. Servizi Core
 
@@ -2233,7 +2219,6 @@ protected function updateAnalytics(string $messageId, string $event): void
 ## analysis-dettagliata-4
 
 *Consolidated from: `analysis-dettagliata-4.md`*
-
 
 ## 4. Integrazione con Filament
 
@@ -2924,7 +2909,6 @@ class TemplateTestPage extends Page
 ## analysis-dettagliata-5
 
 *Consolidated from: `analysis-dettagliata-5.md`*
-
 
 ## 5. Testing
 
@@ -3745,7 +3729,6 @@ class WebhookControllerTest extends TestCase
 
 *Consolidated from: `analysis-dettagliata-6.md`*
 
-
 ## 6. Monitoraggio e Analytics
 
 ### 6.1 Logging
@@ -4368,7 +4351,6 @@ class AnalyticsExporter
 ## analysis-dettagliata-7
 
 *Consolidated from: `analysis-dettagliata-7.md`*
-
 
 ## 7. Manutenzione e Backup
 
@@ -5018,7 +5000,6 @@ class MaintainTemplatesCommand extends Command
 
 *Consolidated from: `analysis-dettagliata-8.md`*
 
-
 ## 8. Note Finali
 
 ### 8.1 Best Practices
@@ -5243,7 +5224,6 @@ Il modulo è progettato per essere estensibile e personalizzabile, permettendo l
 ## analysis-dettagliata
 
 *Consolidated from: `analysis-dettagliata.md`*
-
 
 ## 1. Analisi delle Soluzioni di Template Email
 
@@ -5862,7 +5842,6 @@ class TemplatePreview extends Component
 
 *Consolidated from: `analysis-improvements.md`*
 
-
 ## Analisi delle Soluzioni Esistenti
 
 ### 1. Editor Visuale
@@ -6161,7 +6140,6 @@ class TemplatePreview extends Component
 
 *Consolidated from: `analysis.md`*
 
-
 ## Overview
 The Notify module provides specialized functionality within the Laravel application.
 
@@ -6222,7 +6200,6 @@ Modules/Notify/
 - Performance testing
 ### Versione HEAD
 
-
 ## Collegamenti tra versioni di analysis.md
 * [analysis.md](../../../notify/docs/analysis.md)
 * [analysis.md](../../../notify/docs/phpstan/analysis.md)
@@ -6238,19 +6215,15 @@ Modules/Notify/
 * [analysis.md](../../../media/docs/phpstan/analysis.md)
 * [analysis.md](../../../../themes/one/docs/analysis.md)
 
-
 ### Versione Incoming
 
-
 ---
-
 
 ---
 
 ## analysisettagliata-2
 
 *Consolidated from: `analysisettagliata-2.md`*
-
 
 ## 2. Modelli e Relazioni
 
@@ -6897,7 +6870,6 @@ Schema::create('template_analytics', function (Blueprint $table) {
 ## analysisettagliata-3
 
 *Consolidated from: `analysisettagliata-3.md`*
-
 
 ## 3. Servizi Core
 
@@ -7548,7 +7520,6 @@ protected function updateAnalytics(string $messageId, string $event): void
 ## analysisettagliata-4
 
 *Consolidated from: `analysisettagliata-4.md`*
-
 
 ## 4. Integrazione con Filament
 
@@ -8239,7 +8210,6 @@ class TemplateTestPage extends Page
 ## analysisettagliata-5
 
 *Consolidated from: `analysisettagliata-5.md`*
-
 
 ## 5. Testing
 
@@ -9060,7 +9030,6 @@ class WebhookControllerTest extends TestCase
 
 *Consolidated from: `analysisettagliata-6.md`*
 
-
 ## 6. Monitoraggio e Analytics
 
 ### 6.1 Logging
@@ -9683,7 +9652,6 @@ class AnalyticsExporter
 ## analysisettagliata-7
 
 *Consolidated from: `analysisettagliata-7.md`*
-
 
 ## 7. Manutenzione e Backup
 
@@ -10333,7 +10301,6 @@ class MaintainTemplatesCommand extends Command
 
 *Consolidated from: `analysisettagliata-8.md`*
 
-
 ## 8. Note Finali
 
 ### 8.1 Best Practices
@@ -10558,7 +10525,6 @@ Il modulo è progettato per essere estensibile e personalizzabile, permettendo l
 ## analysisettagliata
 
 *Consolidated from: `analysisettagliata.md`*
-
 
 ## 1. Analisi delle Soluzioni di Template Email
 

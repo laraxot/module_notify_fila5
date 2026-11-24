@@ -5,7 +5,7 @@ title: "riepilogo-risoluzione-conflitti-2025-09-30.deprecated"
 type: concept
 tags: [deprecated]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "riepilogo-risoluzione-conflitti-2025-09-30.deprecated deprecated"
 status: deprecated
 related:

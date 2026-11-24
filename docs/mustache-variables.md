@@ -3,7 +3,7 @@ title: "mustache variables"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "mustache variables"
 issues: []
 discussions: []
@@ -19,87 +19,13 @@ discussions: []
 
 I template email utilizzano il motore di rendering **Mustache** per sostituire variabili dinamiche nel contenuto HTML. Questo documento elenca tutte le variabili disponibili automaticamente e come aggiungerne di personalizzate.
 
----
-
-title: "mustache variables"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "mustache variables"
-issues: []
-discussions: []
 ## Variabili Automatiche (Sempre Disponibili)
-
-Queste variabili sono automaticamente popolate da `SpatieEmail` durante la costruzione dell'email.
-
 ### Informazioni Email
-
-| Variabile | Tipo | Descrizione | Esempio |
-|-----------|------|-------------|---------|
-| `{{ subject }}` | string | Oggetto dell'email | `"Buone Feste!"` |
-| `{{ preheader_text }}` | string | Testo preheader (opzionale) | `"Le nostre offerte natalizie ti aspettano"` |
-| `{{{ body }}}` | HTML | Contenuto principale dell'email (HTML non escaped) | `<p>Testo del corpo...</p>` |
-
 ### Informazioni Azienda/Organizzazione
-
-| Variabile | Tipo | Descrizione | Esempio |
-|-----------|------|-------------|---------|
-| `{{ company_name }}` | string | Nome dell'azienda/organizzazione | `"Provincia di Treviso"` |
-| `{{ company_address }}` | string | Indirizzo completo (opzionale) | `"Via Roma 1, 31100 Treviso"` |
-| `{{ year }}` | integer | Anno corrente | `2025` |
-
 ### Logo Aziendale
-
-Tre variabili per il logo con fallback automatico:
-
-| Variabile | Tipo | Descrizione | Uso |
-|-----------|------|-------------|-----|
-| `{{ logo_header }}` | string | URL del logo (priorità 1) | `<img src="{{ logo_header }}">` |
-| `{{ logo_header_base64 }}` | string | Logo in base64 (priorità 2) | `<img src="data:image/png;base64,{{ logo_header_base64 }}">` |
-| `{{ logo_svg }}` | string | Logo SVG (priorità 3) | `<img src="{{ logo_svg }}">` |
-
-**Pattern di utilizzo con fallback** (consigliato):
-
-```html
-{{#logo_header}}
-<img src="{{ logo_header }}" alt="{{ company_name }}">
-{{/logo_header}}
-{{^logo_header}}
-{{#logo_header_base64}}
-<img src="data:image/png;base64,{{ logo_header_base64 }}" alt="{{ company_name }}">
-{{/logo_header_base64}}
-{{^logo_header_base64}}
-{{#logo_svg}}
-<img src="{{ logo_svg }}" alt="{{ company_name }}">
-{{/logo_svg}}
-{{/logo_header_base64}}
-{{/logo_header}}
-```
-
 ### Link e URL
-
-| Variabile | Tipo | Descrizione | Esempio |
-|-----------|------|-------------|---------|
-| `{{ site_url }}` | string | URL del sito web | `"https://example.com/it"` |
-| `{{ login_url }}` | string | URL della pagina di login | `"https://example.com/it/auth/login"` |
-| `{{ unsubscribe_url }}` | string | URL per disiscriversi (opzionale) | `"https://example.com/unsubscribe/token"` |
-
 ### Social Media Links
-
-| Variabile | Tipo | Descrizione | Esempio |
-|-----------|------|-------------|---------|
-| `{{ facebook_url }}` | string | Link Facebook (opzionale) | `"https://facebook.com/company"` |
-| `{{ twitter_url }}` | string | Link Twitter/X (opzionale) | `"https://twitter.com/company"` |
-| `{{ linkedin_url }}` | string | Link LinkedIn (opzionale) | `"https://linkedin.com/company/company"` |
-
 ### Lingua
-
-| Variabile | Tipo | Descrizione | Esempio |
-|-----------|------|-------------|---------|
-| `{{ lang }}` | string | Codice lingua corrente | `"it"` |
-
----
 
 ## Variabili dal Record (Modello Eloquent)
 

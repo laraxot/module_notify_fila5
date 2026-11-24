@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # 🎯 NOTIFY - STATO COMPLETAMENTO PROGETTO
@@ -101,8 +101,7 @@ updated: 2026-08-24
 #### Altri Moduli
 - [ ] Completare README.md di tutti i moduli
 - [ ] Creare API.md per moduli mancanti
-- [ ] Aggiornare tutte le ROADMAP_2025.md
-
+- [ ] aggiornare tutte le roadmap_2025.md
 ---
 
 ## 📈 METRICHE PROGETTO
@@ -146,7 +145,7 @@ updated: 2026-08-24
 ### Week 2
 - [ ] Completare docs modulo Geo
 - [ ] Completare docs tema Sixteen
-- [ ] Aggiornare tutti i README.md
+- [ ] aggiornare tutti i readme.md
 - [ ] Creare API docs moduli mancanti
 
 ### Week 3

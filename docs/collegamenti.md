@@ -3,7 +3,7 @@ title: "collegamenti"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "collegamenti"
 issues: []
 discussions: []
@@ -11,7 +11,7 @@ discussions: []
 
 # Collegamenti Documentazione Notify
 
-- [README Notify](readme.md)
+- [README Notify](README.md)
 - [Architettura del modulo](architecture.md)
 - [CRUD Template Email Filament](crud-template-email-filament.md)
 - [Panoramica Template Email](email-template-landscape.md)

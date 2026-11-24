@@ -3,7 +3,7 @@ title: "gemini translation rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "gemini translation rules"
 issues: []
 discussions: []
@@ -13,58 +13,11 @@ discussions: []
 
 Regole gestione traduzioni.
 
----
-
-title: "gemini translation rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "gemini translation rules"
-issues: []
-discussions: []
 ## Regola Critica
-
-Tutti i file di traduzione per i moduli Laraxot (`Modules/{ModuleName}/lang/{locale}/{resource}.php`) DEVONO contenere le seguenti chiavi di primo livello:
-
 ### Chiavi Obbligatorie
-
-- `navigation` (con sotto-chiavi: `label`, `plural_label`, `group`, `icon`, `sort`)
-- `label`
-- `plural_label`
-- `fields` (con chiavi per ogni campo)
-- `actions` (con chiavi per ogni azione)
-
 ### Esempio
-
-```php
-// Modules/User/lang/it/filters.php
-return [
-    'navigation' => [
-        'label' => 'Utenti',
-        'plural_label' => 'Utenti',
-        'group' => 'Gestione',
-    ],
-    'fields' => [
-        'name' => 'Nome',
-        'email' => 'Email',
-    ],
-    // ...
-];
-```
-
 ### Perché Queste Chiavi?
-
-Sono **fondamentali** per:
-- Corretto funzionamento Filament
-- Consistenza nell'interfaccia utente
-- Navigazione del pannello admin
-
 ### Rischio
-
-La loro **assenza o modifica non autorizzata** può causare errori e incoerenze.
-
----
 
 ## Translation Pattern
 
@@ -93,6 +46,6 @@ namespace::context.collection.element.type
 ## 🔗 Link
 
 - [Indice GEMINI](./gemini-split-index.md)
-- [translation-management skill available](../../.opencode/skills/translation-management/SKILL.md)
-- [GEMINI.md originale](../../GEMINI.md)
+- [translation-management skill available](../../.opencode/skills/translation-management/skill.md)
+- [GEMINI.md originale](../../gemini.md)
 - [Index principale](./index.md)

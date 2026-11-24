@@ -3,7 +3,7 @@ title: "ERROR ANALYSIS REPORT"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "ERROR ANALYSIS REPORT"
 issues: []
 discussions: []
@@ -15,35 +15,9 @@ discussions: []
 **Errore Critico**: Type mismatch in Resource classes  
 **Causa**: Violazione regole XotBase + Filament 4  
 
----
-
-title: "ERROR ANALYSIS REPORT"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "ERROR ANALYSIS REPORT"
-issues: []
-discussions: []
 ## 🔴 ERRORE PRINCIPALE
-
-```
-Type of Modules\Fixcity\Filament\Resources\FaqCategoryResource::$navigationGroup 
-must be UnitEnum|string|null (as in class Filament\Resources\Resource)
-```
-
 ### Causa Root
-Il file `FaqCategoryResource.php` usa metodi Filament 3 invece di XotBase pattern:
-- ❌ `public static function form(Form $form): Form`
-- ❌ `public static function table(Table $table): Table`
-- ❌ `public static function getNavigationGroup(): ?string`
-
 ### Dovrebbe Usare
-- ✅ `public function getFormSchema(): array`
-- ✅ NON definire `table()` (gestito da ListPage)
-- ✅ NON definire `$navigationGroup` come proprietà
-
----
 
 ## 📋 FILES CON ERRORI SIMILI
 

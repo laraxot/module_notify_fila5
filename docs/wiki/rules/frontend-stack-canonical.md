@@ -7,7 +7,7 @@ discussions: []
 title: frontend stack canonico — notify module stub
 type: rule
 module: Notify
-updated: 2026-06-03
+updated: 2026-11-23
 ---
 
 # Stack frontend — modulo Notify

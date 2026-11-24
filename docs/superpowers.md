@@ -3,7 +3,7 @@ title: "superpowers"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "superpowers"
 issues: []
 discussions: []
@@ -17,27 +17,7 @@ discussions: []
 **License**: MIT  
 **Status**: ✅ Installed
 
----
-
-title: "superpowers"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "superpowers"
-issues: []
-discussions: []
 ## Cosa è
-
-Superpowers è un framework di skill componibili per coding agent (OpenCode, Claude Code, Cursor, Gemini CLI). Fornisce un workflow completo di sviluppo software autonomo basato su:
-
-- **TDD** (Test-Driven Development) come default
-- **Brainstorming** iterativo prima del codice
-- **Pianificazione granulare** (task da 2-5 minuti)
-- **Subagent-driven development** con review a due stadi
-- **Systematic debugging** con processo a 4 fasi
-
----
 
 ## Installazione
 

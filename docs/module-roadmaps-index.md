@@ -3,7 +3,7 @@ title: "Laraxot Module Roadmaps - Master Index"
 type: concept
 tags: [module, roadmaps, index]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "module-roadmaps-index laraxot module roadmaps - master index"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -12,9 +12,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
-  - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -273,8 +272,9 @@ This document provides an index of all module roadmaps in the Laraxot ecosystem.
 
 - [Laraxot Architecture Rules](./laravel/Modules/Xot/docs/laraxot-architecture-rules.md)
 - [Project Roadmap](./project-roadmap-1.md)
-- [AGENTS.md](./AGENTS.md)
-- [agents.md](./AGENTS.md)
+- [AGENTS.md](./agents.md)
+- [agents.md](./agents.md)
+- [AGENTS.md](./agents.md)
 - [Getting Started](./quick-start.md)
 
 ## 🤝 Contributing

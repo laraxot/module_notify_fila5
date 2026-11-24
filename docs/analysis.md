@@ -3,7 +3,7 @@ title: "analysis"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "analysis"
 issues: []
 discussions: []
@@ -71,7 +71,6 @@ Modules/Notify/
 - Performance testing
 ### Versione HEAD
 
-
 ## Collegamenti tra versioni di analysis.md
 * [analysis.md](../../../notify/docs/analysis.md)
 * [analysis.md](../../../notify/docs/phpstan/analysis.md)
@@ -87,17 +86,4 @@ Modules/Notify/
 * [analysis.md](../../../media/docs/phpstan/analysis.md)
 * [analysis.md](../../../../themes/one/docs/analysis.md)
 
-
 ### Versione Incoming
-
-
----
-
-title: "analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "analysis"
-issues: []
-discussions: []

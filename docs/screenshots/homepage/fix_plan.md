@@ -3,7 +3,7 @@ title: "fix plan"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "fix plan"
 issues: []
 discussions: []
@@ -17,49 +17,9 @@ Allineare la homepage FixCity (`/it/tests/homepage`) al design Bootstrap Italia 
 **Reference**: https://italia.github.io/design-comuni-pagine-statiche/sito/homepage.html  
 **Target**: http://fixcity.local/it/tests/homepage
 
----
-
-title: "fix plan"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "fix plan"
-issues: []
-discussions: []
 ## Fase 1: Header & Hero (Settimana 1)
-
 ### Task 1.1: Header Slim Component
-**File**: `components/layout/header-slim.blade.php`
-
-```blade
-<div class="header-slim bg-primary text-white py-2">
-  <div class="container">
-    <div class="d-flex justify-content-between align-items-center">
-      <span class="header-slim-region">Nome della Regione</span>
-      <div class="header-slim-actions">
-        <a href="#" class="btn btn-sm btn-light">Accedi</a>
-      </div>
-    </div>
-  </div>
-</div>
-```
-
-**Stima**: 1h  
-**Priorità**: 🔴 Alta
-
 ### Task 1.2: Hero Bootstrap Italia
-**File**: `components/blocks/hero/homepage.blade.php`
-
-**Modifiche**:
-- Rimuovere classi Tailwind
-- Aggiungere `card card-teaser`
-- Usare grid Bootstrap (`row`, `col-md-5`, `col-md-7`)
-
-**Stima**: 30min  
-**Priorità**: 🔴 Alta
-
----
 
 ## Fase 2: Governance & Events (Settimana 2)
 
@@ -162,8 +122,8 @@ discussions: []
 
 ### Documentazione
 - [Bootstrap Italia Docs](https://italia.github.io/design-web-toolkit/)
-- [Analisi Visiva](docs/screenshots/homepage/ANALISI_VISIVA.md)
-- [Screenshot Analysis](docs/screenshots/homepage/SCREENSHOT_ANALYSIS.md)
+- [Analisi Visiva](docs/screenshots/homepage/analisi_visiva.md)
+- [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
 
 ### File Correlati
 - `Themes/Sixteen/resources/css/bootstrap-italia.css`

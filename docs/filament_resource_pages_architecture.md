@@ -3,7 +3,7 @@ title: "filament resource pages architecture"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "filament resource pages architecture"
 issues: []
 discussions: []
@@ -124,5 +124,5 @@ find /var/www/html/saluteora/laravel/Modules -type f -name "*.php" -path "*/Fila
 ## Riferimenti
 
 - [Filament Resources Documentation](https://filamentphp.com/docs/3.x/panels/resources/getting-started)
-- [SaluteOra XotBase Architecture](./FILAMENT_XOT_ARCHITECTURE.md)
+- [SaluteOra XotBase Architecture](./filament_xot_architecture.md)
 - [Pattern Architetturali in Laravel](https://laravel.com/docs/architecture)

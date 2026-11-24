@@ -3,7 +3,7 @@ title: "📖 README - PHASE 1 EXECUTION"
 type: concept
 tags: [readme, phase, execution]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "readme-phase-1-execution 📖 readme - phase 1 execution"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
@@ -11,10 +11,9 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-  - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
-  - "./acronym-naming-conventions-2.md"
+  - "./absolute-completion-notify-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -129,7 +128,7 @@ laravel/Themes/Sixteen/docs/
 
 **Subtask 6** (LATER):
 - ⏳ Input: Final comparison results from Subtask 5
-- 📝 Create: PHASE-1-COMPLETION-REPORT.md
+- 📝 create: phase-1-completion-report.md
 - 🔄 Update: 00-index-1.md with Phase 1 status
 
 **Read First**:
@@ -245,8 +244,7 @@ PHASE 1 WORKFLOW (as of 07:50 UTC)
 ### Status Updates (Every Agent)
 - Report progress: ✅ Complete / 🟠 In Progress / ⏳ Blocked
 - Share blockers/questions immediately
-- Update PHASE-1-EXECUTION-STATUS.md
-
+- update phase-1-execution-status.md
 ### Handoffs (Between Subtasks)
 - Previous agent: Notify next agent + share deliverables
 - Next agent: Confirm receipt and ready status
@@ -264,7 +262,7 @@ PHASE 1 WORKFLOW (as of 07:50 UTC)
 Before starting your subtask:
 
 **All Agents**:
-- [ ] Read PHASE-1-EXECUTION-STATUS.md
+- [ ] read phase-1-execution-status.md
 - [ ] Understand the 6 subtasks and dependencies
 - [ ] Know the translation pattern
 - [ ] Have reference URLs bookmarked
@@ -275,12 +273,12 @@ Before starting your subtask:
 - [ ] Know where to save output
 
 **Researcher**:
-- [ ] Read SUBTASK-2-ANALYSIS-WORKFLOW.md
-- [ ] Have template ready: PHASE-1-FINDINGS-TEMPLATE.md
+- [ ] read subtask-2-analysis-workflow.md
+- [ ] have template ready: phase-1-findings-template.md
 - [ ] Understand gap categorization (HIGH/MEDIUM/LOW)
 
 **Executor #2**:
-- [ ] Read EXECUTOR-2-SUBTASKS-3-4.md
+- [ ] read executor-2-subtasks-3-4.md
 - [ ] Understand blade template structure
 - [ ] Know JSON requirements
 - [ ] Have translation keys checklist ready
@@ -290,19 +288,17 @@ Before starting your subtask:
 ## 📞 HELP & SUPPORT
 
 **For questions about**:
-- **Strategy**: PHASE-1-STRATEGY.md
-- **Execution**: GSD-PHASE-1-EXECUTION.md
+- **strategy**: phase-1-strategy.md
+- **execution**: gsd-phase-1-execution.md
 - **Tools**: bashscripts/docs/html/index.md
-- **Blade fixes**: EXECUTOR-2-SUBTASKS-3-4.md
-- **Analysis**: SUBTASK-2-ANALYSIS-WORKFLOW.md
-- **Status**: PHASE-1-EXECUTION-STATUS.md
-
+- **blade fixes**: executor-2-subtasks-3-4.md
+- **analysis**: subtask-2-analysis-workflow.md
+- **status**: phase-1-execution-status.md
 **Common Questions**:
 - "Why this approach?" → PHASE-1-STRATEGY.md § Executive Summary
 - "What's my task?" → Your role guide above
 - "Where's the output?" → Output Locations section
-- "What's the parity score?" → Wait for Subtask 1, then check PHASE-1-EXECUTION-STATUS.md
-
+- "what's the parity score?" → wait for subtask 1, then check phase-1-execution-status.md
 ---
 
 ## 🎓 LEARNING RESOURCES
@@ -505,7 +501,7 @@ laravel/Themes/Sixteen/docs/
 
 **Subtask 6** (LATER):
 - ⏳ Input: Final comparison results from Subtask 5
-- 📝 Create: PHASE-1-COMPLETION-REPORT.md
+- 📝 create: phase-1-completion-report.md
 - 🔄 Update: 00-index.md with Phase 1 status
 
 **Read First**:
@@ -624,8 +620,7 @@ PHASE 1 WORKFLOW (as of 07:50 UTC)
 ### Status Updates (Every Agent)
 - Report progress: ✅ Complete / 🟠 In Progress / ⏳ Blocked
 - Share blockers/questions immediately
-- Update PHASE-1-EXECUTION-STATUS.md
-
+- update phase-1-execution-status.md
 ### Handoffs (Between Subtasks)
 - Previous agent: Notify next agent + share deliverables
 - Next agent: Confirm receipt and ready status
@@ -643,7 +638,7 @@ PHASE 1 WORKFLOW (as of 07:50 UTC)
 Before starting your subtask:
 
 **All Agents**:
-- [ ] Read PHASE-1-EXECUTION-STATUS.md
+- [ ] read phase-1-execution-status.md
 - [ ] Understand the 6 subtasks and dependencies
 - [ ] Know the translation pattern
 - [ ] Have reference URLs bookmarked
@@ -654,12 +649,12 @@ Before starting your subtask:
 - [ ] Know where to save output
 
 **Researcher**:
-- [ ] Read SUBTASK-2-ANALYSIS-WORKFLOW.md
-- [ ] Have template ready: PHASE-1-FINDINGS-TEMPLATE.md
+- [ ] read subtask-2-analysis-workflow.md
+- [ ] have template ready: phase-1-findings-template.md
 - [ ] Understand gap categorization (HIGH/MEDIUM/LOW)
 
 **Executor #2**:
-- [ ] Read EXECUTOR-2-SUBTASKS-3-4.md
+- [ ] read executor-2-subtasks-3-4.md
 - [ ] Understand blade template structure
 - [ ] Know JSON requirements
 - [ ] Have translation keys checklist ready
@@ -669,19 +664,17 @@ Before starting your subtask:
 ## 📞 HELP & SUPPORT
 
 **For questions about**:
-- **Strategy**: PHASE-1-STRATEGY.md
-- **Execution**: GSD-PHASE-1-EXECUTION.md
+- **strategy**: phase-1-strategy.md
+- **execution**: gsd-phase-1-execution.md
 - **Tools**: bashscripts/docs/html/index.md
-- **Blade fixes**: EXECUTOR-2-SUBTASKS-3-4.md
-- **Analysis**: SUBTASK-2-ANALYSIS-WORKFLOW.md
-- **Status**: PHASE-1-EXECUTION-STATUS.md
-
+- **blade fixes**: executor-2-subtasks-3-4.md
+- **analysis**: subtask-2-analysis-workflow.md
+- **status**: phase-1-execution-status.md
 **Common Questions**:
 - "Why this approach?" → PHASE-1-STRATEGY.md § Executive Summary
 - "What's my task?" → Your role guide above
 - "Where's the output?" → Output Locations section
-- "What's the parity score?" → Wait for Subtask 1, then check PHASE-1-EXECUTION-STATUS.md
-
+- "what's the parity score?" → wait for subtask 1, then check phase-1-execution-status.md
 ---
 
 ## 🎓 LEARNING RESOURCES

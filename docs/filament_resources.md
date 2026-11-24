@@ -3,10 +3,11 @@ title: "filament resources"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "filament resources"
 issues: []
 discussions: []
+status: draft
 ---
 
 # Risorse Filament del Modulo Notify
@@ -25,44 +26,9 @@ NotificationTemplateResource gestisce i template delle notifiche nel sistema. Es
 ### Panoramica
 MailTemplateResource gestisce i template delle email nel sistema. Estende `XotBaseResource` e implementa le funzionalità base per la gestione dei template.
 
----
-
-
-title: "filament resources"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament resources"
-issues: []
-discussions: []
 ### Schema del Form
-
-```php
-public static function getFormSchema(): array
-{
-    return [
-        Forms\Components\Card::make()
-            ->schema([
-                Forms\Components\TextInput::make('name')
-                    ->required()
-                    ->maxLength(255),
-
 ### Versione HEAD
-
-
 ### Versione Incoming
-
-                Forms\Components\TextInput::make('code')
-                    ->required()
-                    ->maxLength(255)
-                    ->unique(ignoreRecord: true),
-
-                Forms\Components\Textarea::make('description')
-                    ->maxLength(65535),
-
-
----
 
                 Forms\Components\TextInput::make('subject')
                     ->required()
@@ -241,7 +207,6 @@ public static function getTableActions(): array
 
 ### Versione HEAD
 
-
 ### Versione Incoming
 
 4. **Validazione JSON**
@@ -254,7 +219,6 @@ public static function getTableActions(): array
    - Struttura gerarchica delle traduzioni
    - Supporto per tooltip e placeholder
 
-
 ---
 
 ## Collegamenti Bidirezionali
@@ -265,7 +229,7 @@ public static function getTableActions(): array
 
 ### Collegamenti ai Moduli
 - [XotBaseResource](../../Xot/project_docs/XotBaseResource.md)
-- [Gestione Template](../template-management.md)
+- [Gestione Template](template-management.md)
 
 ## Note Importanti
 
@@ -290,6 +254,4 @@ public static function getTableActions(): array
 * [filament-resources.md](../../Patient/project_docs/filament-resources.md)
 * [filament-resources.md](../../Cms/project_docs/filament-resources.md)
 
-
 ---
-

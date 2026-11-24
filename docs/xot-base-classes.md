@@ -3,7 +3,7 @@ title: "xot base classes"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "xot base classes"
 issues: []
 discussions: []

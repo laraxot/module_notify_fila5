@@ -3,19 +3,20 @@ title: "🚀 <nome progetto> - GUIDA RAPIDA SVILUPPATORI"
 type: concept
 tags: [quick, start]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "quick-start 🚀 <nome progetto> - guida rapida sviluppatori"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
-  - "./00-index-1.md"
-  - "./00-index-2.md"
   - "./00-index.md"
-  - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
-  - "./acronym-naming-conventions-2.md"
+  - "./00-index-2.md"
+  - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
+  - "../../../00-index-documentation.md"
+  - "./absolute-completion-notify-completamento-assoluto.md"
+  - "../../../acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
+status: draft
 ---
 
 # 🚀 <nome progetto> - GUIDA RAPIDA SVILUPPATORI
@@ -496,8 +497,8 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 
 ### Documentazione
 - **[Indice Documentazione](./documentation-index.md)**
-- **[Roadmap Status](./roadmap-status-summary.md)**
-- **[Documentation Status](./project_docs/documentation-status.md)**
+- **[Roadmap Status](../../../roadmap-status-summary.md)**
+- **[Documentation Status](../../../project_docs/documentation-status.md)**
 
 ### Framework
 - **[Laravel Docs](https://laravel.com/docs/11.x)**
@@ -506,7 +507,7 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 
 ### Regole Progetto
 - **[Laraxot Rules](./.windsurf/rules/user_15338591596331277449.md)**
-- **[Code Quality](./.windsurf/rules/code-quality.md)**
+- **[Code Quality](../../../ai-agents/code-quality.md)**
 - **[Project Rules](./.windsurf/rules/project-rules.md)**
 
 ---
@@ -543,7 +544,6 @@ php artisan optimize:clear
 
 ---
 
-
 ---
 
 *Per contribuire al progetto, leggi attentamente questa guida e le regole Laraxot. In caso di dubbi, consulta la
@@ -551,17 +551,9 @@ documentazione del modulo specifico o chiedi supporto al team.*
 
 ---
 
-<!-- Merged from QUICK-START.md, which collided with this file on case-insensitive filesystems. -->
+<!-- Merged from quick-start.md, which collided with this file on case-insensitive filesystems. -->
 
----
-title: "Notify Module Quick Start"
-type: guide
-tags: [notify, notifications]
-created: 2026-07-28
-updated: 2026-07-28
----
-
-# Notify Module — Quick Start
+# Notify Module: Quick Start
 
 ## Send Notification
 

@@ -3,7 +3,7 @@ title: "notebooklm integration"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "notebooklm integration"
 issues: []
 discussions: []
@@ -262,7 +262,7 @@ Create these NotebookLM notebooks for Notify:
    - Use: Admin panel development
 
 4. **Project Documentation**
-   - Upload: Notify docs, agents.md, .windsurfrules
+   - Upload: Notify docs, AGENTS.md, .windsurfrules
    - Topics: laraxot, project, conventions
    - Use: Project-specific queries
 
@@ -403,16 +403,3 @@ python scripts/run.py ask_question.py \
 4. ⏳ Upload project documentation
 5. ⏳ Integrate with BMAD workflow
 6. ⏳ Store insights in OpenViking
-
----
-
-title: "notebooklm integration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "notebooklm integration"
-issues: []
-discussions: []
-**Last Updated**: 2026-03-30  
-**Status**: Ready for authentication and notebook creation

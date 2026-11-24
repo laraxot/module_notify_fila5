@@ -3,7 +3,7 @@ title: "analisi visiva"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "analisi visiva"
 issues: []
 discussions: []
@@ -19,53 +19,10 @@ discussions: []
 - **FixCity**: http://fixcity.local/it/tests/homepage
 - **Notify**: http://laraxot.local/it/tests/homepage
 
----
-
-title: "analisi visiva"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "analisi visiva"
-issues: []
-discussions: []
 ## 1. Header Structure
-
 ### Bootstrap Italia
-```
-┌─────────────────────────────────────────────────────────────┐
-│ [Regione]                              [ITA] [ENG] [Login] │  ← Slim Header
-├─────────────────────────────────────────────────────────────┤
-│ [Logo] Nome del Comune                    [Social] [Cerca] │  ← Main Header
-├─────────────────────────────────────────────────────────────┤
-│ [NAV] Amministrazione | Novità | Servizi | Vivere          │  ← Navigation
-└─────────────────────────────────────────────────────────────┘
-```
-
-**Colori:**
-- Primary Blue: `#0066CC`
-- Background: `#FFFFFF`
-- Text: `#1A1A1A`
-
 ### FixCity (Attuale)
 ### Notify (Attuale)
-```
-┌─────────────────────────────────────────────────────────────┐
-│ [Header Component - XotBase]                                │
-└─────────────────────────────────────────────────────────────┘
-```
-
-**Differenze:**
-- ❌ Manca slim header con regione
-- ❌ Social non allineati correttamente
-- ⚠️ Navigation usa componenti Filament invece di Bootstrap Italia
-
-**Fix Necessari:**
-1. Aggiungere slim header component
-2. Allineare social con icone Bootstrap Italia
-3. Sostituire navigation con Bootstrap Italia navbar
-
----
 
 ## 2. Hero Section
 

@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # 🤖 Multi-Agent Collaboration Guide
@@ -87,7 +87,7 @@ _bmad/threads/zen-documentation.md
 ```
 .planning/phases/
 ├── 01-doc-audit/
-│   ├── PLAN.md
+│   ├── plan.md
 │   ├── EXECUTION_LOG.md
 │   └── VERIFICATION.md
 ├── 02-deduplication/

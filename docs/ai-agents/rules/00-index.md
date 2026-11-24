@@ -3,7 +3,7 @@ title: "00 index"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "00 index"
 issues: []
 discussions: []
@@ -11,71 +11,14 @@ discussions: []
 
 # 🔴 CRITICAL RULES - AI Agents
 
-**Path**: `./.agents/docs/rules/00-INDEX.md`  
+**Path**: `./.agents/docs/rules/00-index.md`  
 **Last Updated**: 2026-03-26  
 **Status**: ✅ ALWAYS ACTIVE  
 **Priority**: BLOCKER (violation = STOP immediately)
 
----
-
-title: "00 index"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "00 index"
-issues: []
-discussions: []
 ## 🎯 Rule #1: Filament Tables for Lists
-
-> **MAI** creare blade personalizzati per liste di outcomes, predict, o dati tabellari.
-> **SEMPRE** usare Filament Table Widget che ha già:
-> - ✅ Search (debounce 400ms)
-> - ✅ Sorting (multi-column)
-> - ✅ Filters (status, category, date, hot)
-> - ✅ Pagination (12/24/48)
-> - ✅ CSS hooks (fi-ta-*)
-> - ✅ Livewire reactivity
-> - ✅ URL synchronization
-> - ✅ Export ready
-> - ✅ Accessibility built-in
-
 ### ✅ CORRECT - Filament Table Widget
-
-```php
-// ✅ CORRETTO - Filament Table Widget
-class PredictTableWidget extends TableWidget
-{
-    public function table(Table $table): Table
-    {
-        return $table
-            ->searchable()      // ← Automatic search
-            ->filters([...])    // ← Automatic filters
-            ->columns([         // ← Automatic sorting
-                TextColumn::make('title')->sortable(),
-                TextColumn::make('probability')->sortable(),
-            ]);
-    }
-}
-```
-
 ### ❌ WRONG - Custom Blade
-
-```blade
-{{-- ❌ SBAGLIATO - Custom blade con loop manuale --}}
-@foreach($outcomes as $outcome)
-    <div class="outcome-card">
-        {{ $outcome['title'] }}
-        {{ $outcome['probability'] }}%
-    </div>
-@endforeach
-
-{{-- ❌ Implementazione manuale di search, sorting, filters --}}
-<input type="text" wire:model.debounce.400ms="search" />
-{{-- MAI FARE QUESTO! Filament lo fa già --}}
-```
-
----
 
 ## 🎯 Rule #2: Multi-Outcome Universal
 
@@ -195,13 +138,13 @@ composer phpstan
 ## 🔗 Related Documentation
 
 ### Project Rules
-- **[00-INDEX.md](00-INDEX.md)** - Master rules index
+- **[00-index.md](00-index.md)** - Master rules index
 - **[multi-outcome-universal.md](multi-outcome-universal.md)** - Multi-outcome principle
 - **[container-agnostic.md](container-agnostic.md)** - Container agnostic rule
 - **[actions-over-services.md](actions-over-services.md)** - Actions over services
 
 ### Guidelines
-- **[../guidelines/00-INDEX.md](../guidelines/00-INDEX.md)** - Guidelines index
+- **[../guidelines/00-index.md](../guidelines/00-index.md)** - Guidelines index
 - **[../guidelines/filament-tables.md](../guidelines/filament-tables.md)** - Filament tables guide
 
 ### Skills

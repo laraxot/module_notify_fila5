@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # dry — Consolidated Documentation
@@ -34,7 +34,6 @@ Consolidated from **12** individual files.
 ## dry-composition
 
 *Consolidated from: `dry-composition.md`*
-
 
 **Modulo**: Notify  
 **Status**: ✅ Pattern consolidato
@@ -248,7 +247,6 @@ Prima di creare una bulk action:
 
 *Consolidated from: `dry-kiss-analysis-.md`*
 
-
 **Data:** 15 Ottobre 2025
 **DRY Score:** ✅ 94%
 **KISS Score:** ✅ 91%
@@ -301,7 +299,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -313,7 +311,7 @@ related:
 
 ## dry-kiss-analysis-2
 
-*Consolidated from: `dry-kiss-analysis-2.md`*
+*Consolidated from: `dry-kiss-analysis.md`*
 
 title: "DRY & KISS Analysis - Modulo Notify"
 type: concept
@@ -328,7 +326,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -368,15 +366,13 @@ abstract class BaseModel extends XotBaseModel implements HasMedia
 - 🔄 ServiceProvider: Auto-detect nome
 
 ---
-[DRY/KISS Global](../../docs/DRY_KISS_ANALYSIS_2025-10-15.md)
-
+[DRY/KISS Global](../../docs/DRY_KISS_ANALYSIS.md)
 
 ---
 
 ## dry-kiss-analysis-conflict
 
 *Consolidated from: `dry-kiss-analysis-conflict.md`*
-
 
 **Data:** 15 Ottobre 2025
 **DRY Score:** ✅ 94%
@@ -410,7 +406,7 @@ abstract class BaseModel extends XotBaseModel implements HasMedia
 - 🔄 ServiceProvider: Auto-detect nome
 
 ---
-[DRY/KISS Global](../../../docs/DRY_KISS_ANALYSIS_2025-10-15.md)
+[DRY/KISS Global](../../../docs/DRY_KISS_ANALYSIS.md)
 
 ---
 
@@ -431,7 +427,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -1184,13 +1180,11 @@ docs/
 
 ✨🐄✨ **LA SUPER MUCCA HA RAGGIUNTO IL LIVELLO INFINITO** ✨🐄✨
 
-
 ---
 
 ## dry-kiss-analysis
 
 *Consolidated from: `dry-kiss-analysis.md`*
-
 
 **Data:** 15 Ottobre 2025  
 **DRY Score:** ✅ 94%  
@@ -1224,15 +1218,13 @@ abstract class BaseModel extends XotBaseModel implements HasMedia
 - 🔄 ServiceProvider: Auto-detect nome
 
 ---
-[DRY/KISS Global](../../docs/DRY_KISS_ANALYSIS_2025-10-15.md)
-
+[DRY/KISS Global](../../docs/DRY_KISS_ANALYSIS.md)
 
 ---
 
 ## dry-kiss-improvements
 
 *Consolidated from: `dry-kiss-improvements.md`*
-
 
 ## Current State Analysis
 
@@ -1525,7 +1517,6 @@ The Notify module has excellent enum-based patterns but needs critical migration
 
 *Consolidated from: `dry-kiss.md`*
 
-
 **Data:** 15 Ottobre 2025
 **DRY Score:** ✅ 94%
 **KISS Score:** ✅ 91%
@@ -1565,7 +1556,6 @@ abstract class BaseModel extends XotBaseModel implements HasMedia
 ## dry-violation-analysis
 
 *Consolidated from: `dry-violation-analysis.md`*
-
 
 **Data**: 19 Dicembre 2025 16:30 CET
 **Status**: ✅ **RISOLTO** - Tutte le "cagate" sistemate
@@ -1846,7 +1836,6 @@ Crea Action quando:
 ## dry-violation
 
 *Consolidated from: `dry-violation.md`*
-
 
 **Status**: ✅ **RISOLTO** - Tutte le "cagate" sistemate
 **Approccio**: **DRY + KISS applicati correttamente**
@@ -2140,7 +2129,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"

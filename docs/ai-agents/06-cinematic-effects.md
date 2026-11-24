@@ -1,44 +1,21 @@
 ---
-title: "06 cinematic effects"
+title: "06 Cinematic Effects"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
-qmd: "06 cinematic effects"
+updated: 2026-11-23
+qmd: "06 Cinematic Effects"
 issues: []
 discussions: []
 ---
 
 # 🎨 Cinematic Effects & Particles
 
-**Part of**: [00-INDEX.md](00-INDEX.md) — AI Agents Coordination  
-**Related**: [06-CINEMATIC-EFFECTS.md](06-CINEMATIC-EFFECTS.md) — Full guide
+**Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
+**Related**: [06-CINEMATIC-EFFECTS.md](06-cinematic-effects.md) — Full guide
 
----
-
-title: "06 cinematic effects"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "06 cinematic effects"
-issues: []
-discussions: []
 ## 📋 Quick Reference
-
 ### CSS-only Particles (Recommended)
-
-```blade
-<x-ui.cinematic-particles count="80" color="rgba(147,51,234,0.5)" size="3px" />
-```
-
-**Benefits**:
-- ✅ Lightweight (no JavaScript)
-- ✅ Accessible (prefers-reduced-motion)
-- ✅ Performance (GPU acceleration)
-- ✅ SEO-friendly
-
----
 
 ## 🎯 Kinetic Web Design Principles
 

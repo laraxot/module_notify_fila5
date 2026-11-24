@@ -3,7 +3,8 @@ title: "Notify Docs Organization — Before/After Report"
 type: report
 status: completed
 module: Notify
-updated: 2026-10-06
+updated: 2026-11-23
+created: 2026-11-23
 ---
 
 # Before/After Report — Notify Module Docs

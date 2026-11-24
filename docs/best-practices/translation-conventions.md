@@ -4,7 +4,7 @@ type: concept
 tags: [notify, docs, best-practices, translation, conventions]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione best practices translation conventions convenzioni per le traduzioni del modulo notify frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"

@@ -3,7 +3,7 @@ title: "architecture diagrams"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "architecture diagrams"
 issues: []
 discussions: []
@@ -12,76 +12,13 @@ discussions: []
 # Architecture Diagrams & Visual Reference
 
 **📍 Cross-References:**
-- [← Back to Master Index](MASTER_DOCUMENTATION_INDEX.md)
+- [← Back to Master Index](master_documentation_index.md)
 - [Code Quality Analysis](CODE_QUALITY_ANALYSIS.md)
 - [Module Dependencies](#module-dependencies)
 - [Theme Architecture](#theme-architecture)
 - [Data Flow](#data-flow)
 
----
-
-title: "architecture diagrams"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "architecture diagrams"
-issues: []
-discussions: []
 ## System Architecture Overview
-
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│                        FixCity Platform v2                          │
-│                    Laravel 12 + Filament 5 + Livewire 3             │
-└─────────────────────────────────────────────────────────────────────┘
-
-┌──────────────────┐         ┌──────────────────┐        ┌──────────────┐
-│   Public Layer   │         │  Admin Panel     │        │   Theme      │
-│                  │         │  (Filament)      │        │  (Volt+Folio)│
-│ - Routes (Folio) │────────→│ - Resources      │───────→│ - Components │
-│ - Pages (Volt)   │         │ - Actions        │        │ - Views      │
-│ - API (REST)     │         │ - Tables         │        │ - Assets     │
-└──────────────────┘         └──────────────────┘        └──────────────┘
-         │                             │                        │
-         └─────────────────┬───────────┴─────────────────┬──────┘
-                           │                             │
-                    ┌──────▼──────────────────┐
-                    │   Core Module (Xot)     │
-                    ├──────────────────────────┤
-                    │ - Base Classes           │
-                    │ - Traits (DRY)           │
-                    │ - Helpers & Utils        │
-                    │ - Action Framework       │
-                    └──────┬──────────────────┘
-                           │
-    ┌──────────────────────┼──────────────────────┐
-    │                      │                      │
-┌───▼─────────┐     ┌──────▼──────┐     ┌────────▼──────┐
-│  Data Layer │     │ Service     │     │  Integration  │
-├─────────────┤     ├─────────────┤     ├───────────────┤
-│ 19 Modules: │     │ - Queueable │     │ - AI Module   │
-│ - Activity  │     │   Actions   │     │ - Job Module  │
-│ - Cms       │     │ - Business  │     │ - Notify      │
-│ - Tenant    │     │   Logic     │     │ - Geo         │
-│ - Media     │     │ - Events    │     │ - Gdpr        │
-│ - User      │     │ - Listeners │     │ - Seo         │
-│ - (+ 13 more)     │             │     │ - Rating      │
-└─────────────┘     └─────────────┘     └───────────────┘
-         │                                      │
-         └──────────────┬───────────────────────┘
-                        │
-         ┌──────────────▼──────────────┐
-         │   Database Layer            │
-         ├─────────────────────────────┤
-         │ - SQLite (dev)              │
-         │ - PostgreSQL (prod)         │
-         │ - Multi-tenant Scoping      │
-         │ - JSON Config Storage       │
-         └─────────────────────────────┘
-```
-
----
 
 ## Module Dependency Graph
 
@@ -141,7 +78,7 @@ themes/
 │
 ├── Sixteen/  ← ACTIVE THEME
 │   ├── docs/
-│   │   ├── 00-INDEX.md ◄────────────────┐
+│   │   ├── 00-index.md ◄────────────────┐
 │   │   ├── architecture/                │
 │   │   │   ├── layout-hierarchy.md      │
 │   │   │   └── component-structure.md   │
@@ -422,7 +359,7 @@ Modules/ModuleName/
 │       └── XxxSeeder.php
 │
 ├── docs/
-│   ├── 00-INDEX.md
+│   ├── 00-index.md
 │   ├── architecture/
 │   ├── guides/
 │   └── reference/
@@ -442,8 +379,8 @@ Modules/ModuleName/
 
 ## See Also
 
-- [→ Module Documentation Index](MODULE_DOCS_INDEX.md)
-- [→ Theme Documentation Index](THEMES_DOCUMENTATION_INDEX.md)
+- [→ Module Documentation Index](module_docs_index.md)
+- [→ Theme Documentation Index](themes_documentation_index.md)
 - [→ Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
 - [→ Filament Integration Guide](../laravel/Themes/Sixteen/docs/filament-integration.md)
 - [→ Data Flow Analysis](COMPREHENSIVE_CODE_ANALYSIS.md#data-flow)

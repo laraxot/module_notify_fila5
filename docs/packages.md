@@ -3,7 +3,7 @@ title: "packages"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "packages"
 issues: []
 discussions: []
@@ -65,7 +65,6 @@ discussions: []
 - [Integrazioni](packages/integrations.md) 
 ### Versione HEAD
 
-
 ## Collegamenti tra versioni di packages.md
 * [packages.md](../../../gdpr/docs/packages.md)
 * [packages.md](../../../notify/docs/packages.md)
@@ -77,17 +76,4 @@ discussions: []
 * [packages.md](../../../media/docs/packages.md)
 * [packages.md](../../../tenant/docs/packages.md)
 
-
 ### Versione Incoming
-
-
----
-
-title: "packages"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "packages"
-issues: []
-discussions: []

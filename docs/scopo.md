@@ -6,7 +6,7 @@ type: concept
 module: Notify
 status: active
 created: 2026-09-02
-updated: 2026-09-02
+updated: 2026-11-23
 tags: [scopo, confini, servizio-trasversale, canali, notifiche, dipendenze]
 qmd: "scopo notify servizio trasversale canali notifiche email sms whatsapp telegram push confini dipendenze ipertrofia documentale"
 ---

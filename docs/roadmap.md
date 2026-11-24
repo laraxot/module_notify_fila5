@@ -3,7 +3,7 @@ title: "roadmap"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "roadmap"
 issues: []
 discussions: []
@@ -15,32 +15,7 @@ discussions: []
 > Last Updated: April 3, 2026  
 > Status: 🟢 ACTIVE DEVELOPMENT
 
----
-
-title: "roadmap"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "roadmap"
-issues: []
-discussions: []
 ## 📊 Roadmap Overview
-
-FixCity is a civic technology platform connecting citizens and municipalities to improve urban services. The project follows a **modular, phased approach** using Laravel + Filament 4.x + Tailwind CSS + Alpine.js.
-
-**Current State**:
-- ✅ **Phase 10**: COMPLETE - Homepage design replica (100% HTML parity with AGID Design Comuni)
-- 🟡 **Phase 11**: IN PROGRESS - Documentation consolidation (Wave 2 in progress)
-- 📅 **Phase 12+**: PLANNED - Future design system expansion
-
-**Key Metrics**:
-- 📦 18 modular Laravel components
-- ✅ PHPStan Level 9 compliance (0 errors)
-- ✅ Filament 4.x fully compatible
-- 📊 60%+ documentation completed
-
----
 
 ## ✅ Completed Phases (1-10)
 
@@ -227,8 +202,8 @@ Level 3: Themes
 **Output**: Analysis in `/docs/archive/roadmaps/ANALYSIS.md`
 
 #### Wave 2: Core Structure 🟡 IN PROGRESS
-- 🟡 Create central ROADMAP.md (THIS FILE)
-- [ ] Create unified INDEX.md
+- 🟡 Create central roadmap.md (THIS FILE)
+- [ ] Create unified index.md
 - [ ] Create MODULE_ROADMAPS.md
 - [ ] Create TIMELINE.md
 - [ ] Archive old roadmap variants
@@ -252,7 +227,7 @@ Level 3: Themes
 **Target Completion**: Week following Wave 3
 
 **Success Criteria**:
-- ✅ Central ROADMAP.md created with all phases
+- ✅ Central roadmap.md created with all phases
 - ✅ Old roadmap files archived (not deleted)
 - ✅ Migration guide documents old locations
 - [ ] All internal links verified (no 404s)
@@ -356,11 +331,11 @@ Each of the 18 modules has its own documentation:
 ### Central Hub (This Location)
 ```
 docs/
-├── ROADMAP.md (THIS FILE) - Central hub, all phases
-├── INDEX.md - Master navigation, updated with links
+├── roadmap.md (THIS FILE) - Central hub, all phases
+├── index.md - Master navigation, updated with links
 ├── PROJECT/ - Project metadata
 │   ├── README.md
-│   ├── ARCHITECTURE.md
+│   ├── architecture.md
 │   └── CHANGELOG.md
 └── archive/
     └── roadmaps/
@@ -436,8 +411,8 @@ Sep 2024          Q4 2025          Q1 2026          Q2 2026          2027+
 **Week of April 3, 2026**:
 
 1. **Phase 11 Wave 2**: Complete core documentation structure
-   - ✅ Create central ROADMAP.md (THIS FILE)
-   - 🟡 Update INDEX.md with navigation
+   - ✅ Create central roadmap.md (THIS FILE)
+   - 🟡 Update index.md with navigation
    - 🟡 Create MODULE_ROADMAPS.md
    - 🟡 Create TIMELINE.md
 
@@ -457,13 +432,13 @@ Sep 2024          Q4 2025          Q1 2026          Q2 2026          2027+
 
 ✅ = Complete | 🟡 = In Progress | 📅 = Pending
 
-- ✅ Central ROADMAP.md created with all phases (1-15+)
+- ✅ Central roadmap.md created with all phases (1-15+)
 - ✅ Phase 10 (Homepage) fully documented with deliverables
 - ✅ Phase 11 (Documentation) broken into 4 waves with clear tasks
 - 🟡 Phase 12+ outlined with objectives and timelines
 - 📅 Old roadmap files archived (not deleted)
 - 📅 Migration guide created for old locations
-- 📅 INDEX.md updated with roadmap link
+- 📅 index.md updated with roadmap link
 - 📅 All internal links verified (no 404s)
 - 📅 Module-specific roadmaps linked from central hub
 
@@ -471,7 +446,7 @@ Sep 2024          Q4 2025          Q1 2026          Q2 2026          2027+
 
 ## 📞 Getting Help
 
-- **Questions about phases?** → Check [ROADMAP.md](./ROADMAP.md)
+- **Questions about phases?** → Check [roadmap.md](./roadmap.md)
 - **Can't find a document?** → See [MIGRATION_GUIDE.md](./archive/roadmaps/MIGRATION_GUIDE.md)
 - **Module specific?** → See [Module-Specific Roadmaps](#-module-specific-roadmaps)
 - **Need history?** → Check [Archive Manifest](./archive/roadmaps/MANIFEST.md)

@@ -3,7 +3,7 @@ title: "work completed 2025 10 01"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "work completed 2025 10 01"
 issues: []
 discussions: []
@@ -15,22 +15,7 @@ discussions: []
 **Tipo**: Aggiornamento Roadmap e Documentazione  
 **Status**: ✅ COMPLETATO  
 
----
-
-title: "work completed 2025 10 01"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "work completed 2025 10 01"
-issues: []
-discussions: []
 ## 🎯 OBIETTIVO
-
-Aggiornare e sincronizzare tutte le roadmap e la documentazione dei moduli e temi del progetto FixCity,
-portandole allo stato attuale (Q4 2025) e allineandole con i progressi effettivi del progetto.
-
----
 
 ## ✅ LAVORO SVOLTO
 
@@ -232,19 +217,26 @@ portandole allo stato attuale (Q4 2025) e allineandole con i progressi effettivi
 ## 🔗 DOCUMENTI PRINCIPALI
 
 ### Roadmap
-- **[ROADMAP_STATUS_SUMMARY.md](./ROADMAP_STATUS_SUMMARY.md)** - Status generale
-- **[MASTER_ROADMAP.md](./laravel/MASTER_ROADMAP.md)** - Roadmap strategica 18 mesi
+- **[ROADMAP_STATUS_SUMMARY.md](./roadmap_status_summary.md)** - Status generale
+- **[MASTER_ROADMAP.md](./laravel/master_roadmap.md)** - Roadmap strategica 18 mesi
 - **[roadmap-master.md](./project_docs/roadmaps/roadmap-master.md)** - Consolidamento moduli
 
 ### Documentazione
-- **[DOCUMENTATION_INDEX.md](./DOCUMENTATION_INDEX.md)** - Indice completo
-- **[DOCUMENTATION_STATUS.md](./project_docs/DOCUMENTATION_STATUS.md)** - Stato documentazione
-- **[QUICK_START.md](./QUICK_START.md)** - Guida rapida sviluppatori
+- **[DOCUMENTATION_INDEX.md](./documentation_index.md)** - Indice completo
+- **[DOCUMENTATION_STATUS.md](./project_docs/documentation_status.md)** - Stato documentazione
+- **[QUICK_START.md](./quick_start.md)** - Guida rapida sviluppatori
 
 ### Moduli Principali
-- **[Fixcity ROADMAP_2025.md](./laravel/Modules/Fixcity/docs/ROADMAP_2025.md)**
-- **[User ROADMAP.md](./laravel/Modules/User/docs/ROADMAP.md)**
-- **[Sixteen ROADMAP_2025.md](./laravel/Themes/Sixteen/docs/ROADMAP_2025.md)**
+- **[Fixcity ROADMAP_2025.md](./laravel/Modules/Fixcity/docs/roadmap_2025.md)**
+- **[User ROADMAP.md](./laravel/Modules/User/docs/roadmap.md)**
+- **[DOCUMENTATION_INDEX.md](./documentation_index.md)** - Indice completo
+- **[DOCUMENTATION_STATUS.md](./project_docs/documentation_status.md)** - Stato documentazione
+- **[QUICK_START.md](./quick_start.md)** - Guida rapida sviluppatori
+
+### Moduli Principali
+- **[Fixcity ROADMAP_2025.md](./laravel/Modules/Fixcity/docs/roadmap_2025.md)**
+- **[User roadmap.md](./laravel/Modules/User/docs/roadmap.md)**
+- **[Sixteen ROADMAP_2025.md](./laravel/Themes/Sixteen/docs/roadmap_2025.md)**
 
 ---
 

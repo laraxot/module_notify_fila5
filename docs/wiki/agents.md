@@ -3,7 +3,7 @@ title: "agents"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "agents"
 issues: []
 discussions: []
@@ -93,21 +93,6 @@ Themes/{Name}/docs/llm-wiki/
 **Required Schema**:
 
 ```yaml
----
-qmd: "agents"
-issues: []
-discussions: []
-title: "Descriptive Title"
-type: concept  # concept | entity | source | comparison | decision | troubleshooting
-sources: ["raw/articles/source-filename.md"]
-confidence: high  # high | medium | low
-created: 2026-04-15
-updated: 2026-04-15
-tags: [tag1, tag2]
-related:
-  - concepts/related-concept.md
-  - entities/some-entity.md
----
 ```
 
 **Field Definitions**:
@@ -508,19 +493,6 @@ git merge --no-ff wiki-experiments  # Preserve experiment history
 ### Example: Valid Wiki Page
 
 ```markdown
----
-title: "LMSR Market Mechanics"
-type: concept
-sources: ["raw/articles/karpathy-llm-wiki.md", "raw/papers/lmsr-original.pdf"]
-confidence: high
-created: 2026-04-15
-updated: 2026-04-15
-tags: [forecast-market, lmsr, market-mechanics, algorithmic-trading]
-related:
-  - concepts/forecast-market-design.md
-  - entities/forecast-module.md
-  - sources/karpathy-llm-wiki.md
----
 
 # LMSR Market Mechanics
 
@@ -602,5 +574,5 @@ Logarithmic Market Scoring Rule (LMSR) is the core pricing mechanism...
 
 - [Token Efficiency Religion](../token-efficiency-religion.md)
 - [Documentation Standards](../rules/docs-standards.md)
-- [Multi-Agent Collaboration](../MULTI_AGENT_COLLABORATION.md)
+- [Multi-Agent Collaboration](../multi_agent_collaboration.md)
 - [Karpathy's Original Gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)

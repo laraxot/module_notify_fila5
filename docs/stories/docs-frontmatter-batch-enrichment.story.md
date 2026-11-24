@@ -1,7 +1,7 @@
 ---
 type: note
 tags: [documentation]
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "docs frontmatter batch enrichment.story"
 issues: []
 discussions: []

@@ -3,7 +3,7 @@ title: "analisi dettagliata 6"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "analisi dettagliata 6"
 issues: []
 discussions: []

@@ -76,6 +76,9 @@ phpmd*
 phpmd.ruleset.xml
 phpmd.ruleset.xml.bak
 phpstan*
+# BMAD stories/docs named phpstan-* must remain trackable
+!docs/**/phpstan*.md
+!docs/**/phpstan*.story.md
 .phpstorm.meta.php
 .phpunit.result.cache
 phpunit.xml
@@ -114,7 +117,16 @@ notify.code-workspace
 
 # module-root-hygiene (story module-root-hygiene)
 /.github/skills/
+/.github/ISSUE_CONTENT/
+/.github/agents/
 docs/graphify
 resources/lang
-.github/ISSUE_CONTENT/
-.github/agents/
+.github/issue_content/
+
+# Tooling/configurazione locale (module-theme-root-hygiene)
+.agents/
+.codex/
+.opencode/
+.qwen/
+.php-cs-fixer.php
+.php-cs-fixer.dist.php

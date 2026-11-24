@@ -3,7 +3,7 @@ title: "2026 04 15 llm wiki layout design"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "2026 04 15 llm wiki layout design"
 issues: []
 discussions: []
@@ -77,14 +77,3 @@ The bullet should be placed under the **“leggi prima”** section or a dedicat
 - All three agents render identical documentation when their stub README is opened.
 - The LLM‑Wiki reminder appears in `CLAUDE.md` and is visible in the project‑wide documentation index.
 - `qmd embed` runs without errors and the new docs are searchable.
-
----
-title: "2026 04 15 llm wiki layout design"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "2026 04 15 llm wiki layout design"
-issues: []
-discussions: []
-*Spec written according to the Superpowers brainstorming workflow. Please review and approve before proceeding to implementation.*

@@ -3,27 +3,18 @@ title: "Files Created in Session 007"
 type: concept
 tags: [files, created, session, 007]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-11-23
 qmd: "files-created-session-007 files created in session 007"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
   - "./00-index-documentation.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./action-plan-immediate.md"
 ---
 
 # Files Created in Session 007
@@ -62,7 +53,7 @@ bashscripts/
 ### Documentation (Theme Level)
 ```
 laravel/Themes/Sixteen/docs/
-├── INDEX.md                                     ✨ NEW (theme index)
+├── index.md                                     ✨ NEW (theme index)
 ├── index.md                                     ✨ NEW (theme index)
 ├── COMPLETE-VISUAL-PARITY-REPORT.md            ✨ NEW (54-page ranking)
 ├── PRIORITY-MATRIX.json                        ✨ NEW (work planning)
@@ -80,7 +71,7 @@ laravel/Themes/Sixteen/docs/
 ### Bash Scripts Documentation
 ```
 bashscripts/docs/
-├── INDEX.md                                     ✨ NEW (tools reference)
+├── index.md                                     ✨ NEW (tools reference)
 ├── index.md                                     ✨ NEW (tools reference)
 ├── github-issues-batch.md                       ✨ NEW (CLI guide)
 └── [future README for other areas]
@@ -177,7 +168,7 @@ Project Root/
    - Phase breakdown (1-3) with timelines
    - Start here if new to the project
 
-2. **laravel/Themes/Sixteen/docs/INDEX.md**
+2. **laravel/Themes/Sixteen/docs/index.md**
 2. **laravel/Themes/Sixteen/docs/index.md**
    - Theme documentation hub
    - Cross-linked to all other docs
@@ -200,12 +191,10 @@ Project Root/
 ### Usage Recommendations
 
 **For Project Managers**:
-- Read: design-conversion-roadmap.md
+- read: design-conversion-roadmap.md
 - Reference: PRIORITY-MATRIX.json (for timeline/effort)
 
 **For Developers**:
-- Read: laravel/Themes/Sixteen/docs/INDEX.md
-- Reference: bashscripts/docs/INDEX.md (for tools)
 - Read: laravel/Themes/Sixteen/docs/index.md
 - Reference: bashscripts/docs/index.md (for tools)
 - Analyze: pages/<page-name>/DETAILED-analysis.md (per page)

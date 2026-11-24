@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # 📚 Master Documentation Index
@@ -21,18 +21,18 @@ updated: 2026-08-24
 ## 🎯 Quick Navigation
 
 ### Per Nuovi Arrivati
-1. [Zen of Documentation](./ZEN_OF_DOCUMENTATION.md) - Filosofia e principi
-2. [Documentation Governance](./DOCUMENTATION_GOVERNANCE.md) - Regole e standard
-3. [Multi-Agent Collaboration](./MULTI_AGENT_COLLABORATION.md) - Come lavorare con AI agents
+1. [Zen of Documentation](./zen_of_documentation.md) - Filosofia e principi
+2. [Documentation Governance](./documentation_governance.md) - Regole e standard
+3. [Multi-Agent Collaboration](./multi_agent_collaboration.md) - Come lavorare con AI agents
 
 ### Per Sviluppatori
 - [Architecture Overview](./architecture/README.md)
-- [Getting Started](./GETTING_STARTED.md)
+- [Getting Started](./getting_started.md)
 - [Coding Standards](./conventions/README.md)
 
 ### Per AI Agents
-- [Project Context](./project/PROJECT.md)
-- [Agent Coordination](./MULTI_AGENT_COLLABORATION.md)
+- [Project Context](./project/project.md)
+- [Agent Coordination](./multi_agent_collaboration.md)
 - [OpenViking Context](../bashscripts/ai/openviking.md)
 
 ---
@@ -53,12 +53,12 @@ updated: 2026-08-24
 
 ### 📋 Standards
 - [Coding Conventions](./conventions/README.md)
-- [Documentation Standards](./DOCUMENTATION_GOVERNANCE.md)
+- [Documentation Standards](./documentation_governance.md)
 - [Git Workflow](./conventions/git-workflow.md)
 - [Naming Conventions](./conventions/naming.md)
 
 ### 🤖 AI Tools
-- [Multi-Agent Guide](./MULTI_AGENT_COLLABORATION.md)
+- [Multi-Agent Guide](./multi_agent_collaboration.md)
 - [BMAD Framework](./bmad/README.md)
 - [GSD Workflow](./gsd/README.md)
 - [NotebookLM](./notebooklm/README.md)
@@ -140,7 +140,7 @@ find docs -name "*.md" | xargs grep -l "keyword"
 ### 1. Zen of Documentation
 - **Goal**: Ridurre duplicazione e migliorare qualità
 - **Status**: 🟡 In Progress
-- **Docs**: [ZEN_OF_DOCUMENTATION.md](./ZEN_OF_DOCUMENTATION.md)
+- **Docs**: [ZEN_OF_DOCUMENTATION.md](./zen_of_documentation.md)
 - **Owner**: Multi-Agent Team
 
 ### 2. Multi-Block JSON Conversion
@@ -192,8 +192,12 @@ openviking get-context --query="documentation"
 4. Coordina tramite BMAD threads
 
 ### Per Contribuire
-1. Leggi [Documentation Governance](./DOCUMENTATION_GOVERNANCE.md)
-2. Segui [Zen of Documentation](./ZEN_OF_DOCUMENTATION.md)
+1. Leggi [Documentation Governance](./documentation_governance.md)
+2. Segui [Zen of Documentation](./zen_of_documentation.md)
+1. Leggi [Documentation Governance](./documentation_governance.md)
+2. Segui [Zen of Documentation](./zen_of_documentation.md)
+1. Leggi [Documentation Governance](./documentation_governance.md)
+2. Segui [Zen of Documentation](./zen_of_documentation.md)
 3. Aggiorna questo indice
 4. Esegui quality checks
 

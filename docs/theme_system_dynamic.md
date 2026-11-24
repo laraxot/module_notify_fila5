@@ -3,7 +3,7 @@ title: "theme system dynamic"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "theme system dynamic"
 issues: []
 discussions: []
@@ -15,82 +15,10 @@ discussions: []
 **Status**: ✅ **CORRECTED**  
 **Principle**: Theme is a "vestito" (outfit) - configurable and swappable!
 
----
-
-title: "theme system dynamic"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "theme system dynamic"
-issues: []
-discussions: []
 ## 🎯 How It Works
-
 ### 1. Theme Configuration
-
-The active theme is configured in:
-```
-config/{environment}/{domain}/xra.php
-```
-
-**Example** (`config/localhost/fixcity/xra.php`):
-**Example** (`config/localhost/ptv/xra.php`):
-```php
-<?php
-return [
-    'pub_theme' => 'Sixteen',           // Active theme
-    'register_pub_theme' => true,       // Auto-register theme
-    'adm_theme' => 'AdminLTE',          // Admin theme (legacy)
-    // ... other config
-];
-```
-
 ### 2. Dynamic Registration
-
-**DO NOT** hardcode theme registration in `AppServiceProvider.php`!
-
-**WRONG** ❌:
-```php
-// app/Providers/AppServiceProvider.php
-public function boot(): void
-{
-    $this->app->register(\Themes\Sixteen\Providers\ThemeServiceProvider::class);
-}
-```
-
-**CORRECT** ✅:
-```php
-// app/Providers/AppServiceProvider.php
-public function boot(): void
-{
-    // Theme registration is handled dynamically by Xot module
-    // No hardcoded theme registration here!
-}
-```
-
 ### 3. Xot Module Auto-Registration
-
-The Xot module reads the configuration and automatically registers the theme:
-
-```php
-// Modules/Xot/Providers/XotServiceProvider.php
-public function boot(): void
-{
-    $config = config('xra');
-    
-    if ($config['register_pub_theme'] ?? false) {
-        $theme = $config['pub_theme'] ?? 'Sixteen';
-        $themeServiceProvider = "\\Themes\\{$theme}\\Providers\\ThemeServiceProvider";
-        
-        if (class_exists($themeServiceProvider)) {
-            $this->app->register($themeServiceProvider);
-        }
-    }
-}
-```
-
----
 
 ## 🎨 Theme Structure
 

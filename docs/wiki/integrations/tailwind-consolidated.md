@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # tailwind — Consolidated Documentation
@@ -64,7 +64,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -281,8 +281,7 @@ Ora i blade file usano le classi Tailwind:
 
 ## tailwind-best-practices-1
 
-*Consolidated from: `tailwind-best-practices-1.md`*
-
+*Consolidated from: `tailwind-best-practices-implementazione-css-modulo-notify.md`*
 
 ## 1. Organizzazione del Codice
 
@@ -618,7 +617,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -947,7 +946,6 @@ Per una lista completa di tutti i collegamenti tra i README.md, consultare il fi
 ## tailwind-best-practices
 
 *Consolidated from: `tailwind-best-practices.md`*
-
 
 ## 1. Organizzazione del Codice
 
@@ -1278,7 +1276,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -1453,7 +1451,6 @@ document.querySelectorAll('.group').forEach(card => {
 
 *Consolidated from: `tailwind-blade-components.md`*
 
-
 Questa guida mostra come creare Blade component riutilizzabili, accessibili e responsive usando pattern Tailwind CSS, secondo le best practice Webcrunch e le regole <nome progetto>.
 
 ---
@@ -1621,7 +1618,6 @@ document.querySelectorAll('.group').forEach(card => {
 ## tailwind-components
 
 *Consolidated from: `tailwind-components.md`*
-
 
 ## Introduzione
 
@@ -1945,7 +1941,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -2207,7 +2203,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -2300,7 +2296,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -2416,7 +2412,6 @@ Tailwind CSS è un framework CSS utility-first che permette di costruire interfa
 
 *Consolidated from: `tailwind-css-webcrunch-approfondimento.md`*
 
-
 Fonte: [Webcrunch Tailwind CSS Collection](https://webcrunch.com/collections/tailwind-css)
 
 ---
@@ -2526,7 +2521,6 @@ Tailwind CSS è un framework CSS utility-first che permette di costruire interfa
 
 *Consolidated from: `tailwind-css-webcrunch.md`*
 
-
 Fonte: https://webcrunch.com/collections/tailwind-css
 
 ## Panoramica
@@ -2598,7 +2592,6 @@ La collezione "Tailwind CSS" di Webcrunch raccoglie tutorial, guide pratiche e a
 ## tailwind-email-system
 
 *Consolidated from: `tailwind-email-system.md`*
-
 
 ## 1. Configurazione Base
 
@@ -2975,7 +2968,6 @@ Per una lista completa di tutti i collegamenti tra i README.md, consultare il fi
 
 *Consolidated from: `tailwind-forms.md`*
 
-
 ## Introduzione
 
 Questo documento descrive l'implementazione dei form nel modulo Notify utilizzando i componenti Filament. I form sono stati migrati da componenti custom a componenti Filament per garantire:
@@ -3248,8 +3240,7 @@ class NotificationForm extends Component implements HasForms
 
 ## tailwind-implementation-1
 
-*Consolidated from: `tailwind-implementation-1.md`*
-
+*Consolidated from: `tailwind-implementation-implementazione-css-modulo-notify.md`*
 
 ## 1. Configurazione Base
 
@@ -3604,7 +3595,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -3953,7 +3944,6 @@ Per una lista completa di tutti i collegamenti tra i README.md, consultare il fi
 
 *Consolidated from: `tailwind-implementation.md`*
 
-
 ## 1. Configurazione Base
 
 ### 1.1 Installazione
@@ -4289,7 +4279,6 @@ Per una lista completa di tutti i collegamenti tra i README.md, consultare il fi
 
 *Consolidated from: `tailwind-layouts.md`*
 
-
 ## Introduzione
 
 Questo documento descrive l'implementazione dei layout nel modulo Notify utilizzando i componenti Filament. I layout sono stati migrati da implementazioni custom a componenti Filament per garantire:
@@ -4580,7 +4569,6 @@ return [
 ## tailwind-notifications
 
 *Consolidated from: `tailwind-notifications.md`*
-
 
 ## Introduzione
 
@@ -4880,7 +4868,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -4984,7 +4972,6 @@ module.exports = {
 
 *Consolidated from: `tailwind-plugin-guide.md`*
 
-
 Questa guida mostra come creare, documentare e integrare plugin custom Tailwind CSS per pattern condivisi (bottoni, alert, badge, ecc.) secondo le best practice Webcrunch e le regole <nome progetto>.
 
 ---
@@ -5083,7 +5070,6 @@ module.exports = {
 
 *Consolidated from: `tailwind-plugin.md`*
 
-
 Questa guida mostra come creare, documentare e integrare plugin custom Tailwind CSS per pattern condivisi (bottoni, alert, badge, ecc.) secondo le best practice Webcrunch e le regole <nome progetto>.
 
 ---
@@ -5179,7 +5165,6 @@ module.exports = {
 ## tailwind_best_practices
 
 *Consolidated from: `tailwind_best_practices.md`*
-
 
 ## 1. Organizzazione del Codice
 
@@ -5498,7 +5483,6 @@ Per una lista completa di tutti i collegamenti tra i README.md, consultare il fi
 
 *Consolidated from: `tailwind_blade_components.md`*
 
-
 Questa guida mostra come creare Blade component riutilizzabili, accessibili e responsive usando pattern Tailwind CSS, secondo le best practice Webcrunch e le regole <nome progetto>.
 
 ---
@@ -5666,7 +5650,6 @@ document.querySelectorAll('.group').forEach(card => {
 
 *Consolidated from: `tailwind_css_webcrunch.md`*
 
-
 Fonte: https://webcrunch.com/collections/tailwind-css
 
 ## Panoramica
@@ -5738,7 +5721,6 @@ La collezione "Tailwind CSS" di Webcrunch raccoglie tutorial, guide pratiche e a
 ## tailwind_css_webcrunch_approfondimento
 
 *Consolidated from: `tailwind_css_webcrunch_approfondimento.md`*
-
 
 Fonte: [Webcrunch Tailwind CSS Collection](https://webcrunch.com/collections/tailwind-css)
 
@@ -5847,7 +5829,6 @@ Tailwind CSS è un framework CSS utility-first che permette di costruire interfa
 ## tailwind_implementation
 
 *Consolidated from: `tailwind_implementation.md`*
-
 
 ## 1. Configurazione Base
 
@@ -6184,7 +6165,6 @@ Per una lista completa di tutti i collegamenti tra i README.md, consultare il fi
 ## tailwind_plugin_guide
 
 *Consolidated from: `tailwind_plugin_guide.md`*
-
 
 Questa guida mostra come creare, documentare e integrare plugin custom Tailwind CSS per pattern condivisi (bottoni, alert, badge, ecc.) secondo le best practice Webcrunch e le regole <nome progetto>.
 

@@ -3,7 +3,7 @@ title: "cursor rules summary"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "cursor rules summary"
 issues: []
 discussions: []
@@ -19,14 +19,3 @@ From `.cursorrules`:
 - **Testing**: Enable test discovery, execution, coverage
 - **Security**: Enable vulnerability scanning, quality checks
 - **Performance**: Enable benchmarking, profiling
-
----
-
-title: "cursor rules summary"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "cursor rules summary"
-issues: []
-discussions: []

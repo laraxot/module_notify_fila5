@@ -3,7 +3,7 @@ title: "psr4 namespace warnings"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "psr4 namespace warnings"
 issues: []
 discussions: []
@@ -97,18 +97,3 @@ php artisan optimize:clear
 **Documentazione correlata**:
 - [Xot/docs/module-namespace-path-convention.md](../../xot/docs/module-namespace-path-convention.md)
 - [Xot/docs/modules/structure.md](../../xot/docs/modules/structure.md)
-
----
-
-title: "psr4 namespace warnings"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "psr4 namespace warnings"
-issues: []
-discussions: []
-**Verifica**: Gennaio 2025  
-**Status**: ✅ File conformi PSR-4  
-**Azione**: Nessuna (già corretti)
-

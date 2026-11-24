@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # OpenViking + BMAD + GSD + Ralph Loop - Setup Complete Report
@@ -361,6 +361,10 @@ ls -la .planning/
 
 # Review agents.md
 cat agents.md
+# Review agents.md
+cat agents.md
+# Review AGENTS.md
+cat AGENTS.md
 ```
 
 ## Resources

@@ -5,15 +5,15 @@ status: active
 created: 2026-09-02
 tags: [notify, purpose, notifiche, template, canali, comunicazione]
 qmd: "notify scopo modulo notifiche template canali email sms comunicazione tracciabilita"
-updated: 2026-09-02
+updated: 2026-11-23
 issues:
-  # DA CREARE — `gh` non autenticato: mai numeri inventati.
-  # gh issue create --repo provtv/module_notify_fila5 --title "<argomento del file>"
   - "https://github.com/provtv/module_notify_fila5/issues/"
 discussions:
-  # DA CREARE — vedi sopra.
   - "https://github.com/provtv/module_notify_fila5/discussions/"
 ---
+  # DA CREARE — `gh` non autenticato: mai numeri inventati.
+  # gh issue create --repo provtv/module_notify_fila5 --title "<argomento del file>"
+  # DA CREARE — vedi sopra.
 
 # Notify — perche' esiste
 
@@ -69,7 +69,7 @@ vale qui: un `index.md` a una schermata, un solo canonico per argomento, il rest
 collegato o marcato superseded.
 
 Questo modulo ospitava anche coppie di file che differivano **solo per maiuscole**
-(`AGENTS.md`/`agents.md`, `QUICK-REFERENCE.md`/`quick-reference.md`,
+(`AGENTS.md`/`AGENTS.md`, `quick-reference.md`/`quick-reference.md`,
 `SESSION-SUMMARY.md`/`session-summary.md`), risolte il 2026-09-02: rompevano il
 checkout su macOS e Windows.
 

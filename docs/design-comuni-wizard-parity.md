@@ -3,7 +3,7 @@ title: "design comuni wizard parity"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "design comuni wizard parity"
 issues: []
 discussions: []
@@ -18,22 +18,7 @@ discussions: []
 **Module**: Fixcity  
 **Theme**: Sixteen
 
----
-
-title: "design comuni wizard parity"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "design comuni wizard parity"
-issues: []
-discussions: []
 ## Obiettivo
-
-Wizard step 2 deve avere **alto HTML parity** e **altissimo visual parity** con:
-https://italia.github.io/design-comuni-pagine-statiche/sito/segnalazione-02-dati.html
-
----
 
 ## Struttura Reference (Design Comuni)
 

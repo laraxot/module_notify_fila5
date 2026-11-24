@@ -3,7 +3,7 @@ title: "super admin setup fix 2025 10 15"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "super admin setup fix 2025 10 15"
 issues: []
 discussions: []

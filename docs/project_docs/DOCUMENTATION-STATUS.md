@@ -3,7 +3,7 @@ title: "DOCUMENTATION STATUS"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "DOCUMENTATION STATUS"
 issues: []
 discussions: []
@@ -15,22 +15,7 @@ discussions: []
 **Status Generale**: 🚧 IN CORSO - 65% completato  
 **Priorità**: ALTA  
 
----
-
-title: "DOCUMENTATION STATUS"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "DOCUMENTATION STATUS"
-issues: []
-discussions: []
 ## 🎯 EXECUTIVE SUMMARY
-
-Stato della documentazione del progetto Notify aggiornato a Ottobre 2025. La documentazione è in fase di
-consolidamento seguendo le roadmap definite. Focus attuale: completamento documentazione moduli e temi.
-
----
 
 ## 📊 STATO DOCUMENTAZIONE PER MODULO
 
@@ -54,10 +39,10 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 #### ✅ App (Core Business) - 85% COMPLETATO
 **Documentazione Presente**:
 - [x] README.md completo
-- [x] ROADMAP.md
+- [x] roadmap.md
 - [x] ROADMAP_2025.md aggiornato
-- [x] BUSINESS_LOGIC_OVERVIEW.md
-- [x] CODE_QUALITY_TOOLS.md
+- [x] business_logic_overview.md
+- [x] code_quality_tools.md
 - [x] Performance issues documentation
 - [x] PHPStan fixes report
 - [x] Filament 4.x upgrade report
@@ -91,7 +76,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 #### 🚧 UI (Component Library) - 70% COMPLETATO
 **Documentazione Presente**:
 - [x] README.md completo
-- [x] ROADMAP_2025.md
+- [x] roadmap_2025.md
 - [x] Architecture rules
 - [x] Components guide
 - [x] Filament integration
@@ -109,8 +94,8 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 #### 🚧 Geo (Geolocation) - 75% COMPLETATO
 **Documentazione Presente**:
 - [x] README.md completo
-- [x] ROADMAP.md
-- [x] ROADMAP_2025.md
+- [x] roadmap.md
+- [x] roadmap_2025.md
 - [x] Architecture documentation
 - [x] Models documentation
 - [x] Filament integration
@@ -128,8 +113,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 #### 🚧 Media (File Management) - 60% COMPLETATO
 **Documentazione Presente**:
 - [x] README.md base
-- [x] ROADMAP_2025.md
-
+- [x] roadmap_2025.md
 **Da Completare**:
 - [ ] Upload guide
 - [ ] CDN integration
@@ -142,8 +126,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 #### 🚧 Notify (Notifications) - 70% COMPLETATO
 **Documentazione Presente**:
 - [x] README.md base
-- [x] ROADMAP_2025.md
-
+- [x] roadmap_2025.md
 **Da Completare**:
 - [ ] Channel configuration
 - [ ] Template system
@@ -158,8 +141,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 #### 🚧 Comment (Comments System) - 50% COMPLETATO
 **Documentazione Presente**:
 - [x] README.md base
-- [x] ROADMAP_2025.md
-
+- [x] roadmap_2025.md
 **Da Completare**:
 - [ ] API documentation
 - [ ] Moderation guide
@@ -171,8 +153,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 #### 🚧 Rating (Rating System) - 40% COMPLETATO
 **Documentazione Presente**:
 - [x] README.md base
-- [x] ROADMAP_2025.md
-
+- [x] roadmap_2025.md
 **Da Completare**:
 - [ ] API documentation
 - [ ] Rating types
@@ -184,8 +165,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 #### 🚧 Activity (Audit Trail) - 60% COMPLETATO
 **Documentazione Presente**:
 - [x] README.md base
-- [x] ROADMAP_2025.md
-
+- [x] roadmap_2025.md
 **Da Completare**:
 - [ ] Event tracking guide
 - [ ] Logging configuration
@@ -197,8 +177,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 #### 🚧 Blog (Content Management) - 45% COMPLETATO
 **Documentazione Presente**:
 - [x] README.md base
-- [x] ROADMAP_2025.md
-
+- [x] roadmap_2025.md
 **Da Completare**:
 - [ ] Editor guide
 - [ ] SEO optimization
@@ -212,8 +191,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 #### 📋 Cms (Advanced CMS) - 35% COMPLETATO
 **Documentazione Presente**:
 - [x] README.md base
-- [x] ROADMAP_2025.md
-
+- [x] roadmap_2025.md
 **Da Completare**:
 - [ ] Page builder guide
 - [ ] Blocks system
@@ -225,8 +203,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 #### 📋 Gdpr (Privacy Compliance) - 50% COMPLETATO
 **Documentazione Presente**:
 - [x] README.md base
-- [x] ROADMAP_2025.md
-
+- [x] roadmap_2025.md
 **Da Completare**:
 - [ ] Consent management
 - [ ] Data export guide
@@ -238,8 +215,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 #### 📋 Tenant (Multi-tenancy) - 30% COMPLETATO
 **Documentazione Presente**:
 - [x] README.md base
-- [x] ROADMAP_2025.md
-
+- [x] roadmap_2025.md
 **Da Completare**:
 - [ ] Tenant isolation guide
 - [ ] Configuration per tenant
@@ -251,8 +227,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 #### 📋 Seo (SEO Optimization) - 45% COMPLETATO
 **Documentazione Presente**:
 - [x] README.md base
-- [x] ROADMAP_2025.md
-
+- [x] roadmap_2025.md
 **Da Completare**:
 - [ ] Meta tags guide
 - [ ] Sitemap generation
@@ -264,8 +239,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 #### 📋 Job (Job Management) - 40% COMPLETATO
 **Documentazione Presente**:
 - [x] README.md base
-- [x] ROADMAP_2025.md
-
+- [x] roadmap_2025.md
 **Da Completare**:
 - [ ] Queue configuration
 - [ ] Job scheduling
@@ -277,8 +251,8 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 #### 📋 AI (Artificial Intelligence) - 30% COMPLETATO
 **Documentazione Presente**:
 - [x] README.md base
-- [x] ROADMAP.md
-- [x] ROADMAP_2025.md
+- [x] roadmap.md
+- [x] roadmap_2025.md
 - [x] MCP integration
 - [x] Fine-tuning guide
 
@@ -296,7 +270,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 **Documentazione Presente**:
 - [x] README.md completo
-- [x] ROADMAP.md
+- [x] roadmap.md
 - [x] ROADMAP_2025.md aggiornato
 - [x] AGID compliance guide
 - [x] Accessibility documentation
@@ -319,8 +293,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 **Documentazione Presente**:
 - [x] README.md base
-- [x] ROADMAP_2025.md
-
+- [x] roadmap_2025.md
 **Da Completare**:
 - [ ] Filament customization guide
 - [ ] Component documentation
@@ -407,8 +380,8 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 ## 🔗 COLLEGAMENTI UTILI
 
 ### Roadmap Principali
-- [Master Roadmap](../laravel/MASTER_ROADMAP.md)
-- [Roadmap Status Summary](../ROADMAP_STATUS_SUMMARY.md)
+- [Master Roadmap](../laravel/master_roadmap.md)
+- [Roadmap Status Summary](../roadmap_status_summary.md)
 - [Roadmap Technical](./roadmaps/roadmap-technical.md)
 - [Roadmap Quality](./roadmaps/roadmap-quality.md)
 - [Roadmap Documentation](./roadmaps/roadmap-documentation.md)

@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, project_docs]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione project_docs index 📚 documentation index - laraxot project index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,9 +13,9 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
+  - ../notifications/README.md
+  - ../integrations/README.md
+  - ../templates/README.md
 ---
 # 📚 Documentation Index - Notify Project
 
@@ -29,17 +29,28 @@ related:
 ### 🏆 Main Documents
 
 1. [**README.md**](../README.md) - Project overview and quick start
-2. [**CONTRIBUTING.md**](../CONTRIBUTING.md) - How to contribute
+2. [**CONTRIBUTING.md**](../contributing.md) - How to contribute
 3. [**ARCHITECTURE.md**](./architecture.md) - System architecture
-4. [**QUALITY_DASHBOARD.md**](./QUALITY_DASHBOARD.md) - Real-time metrics
+4. [**QUALITY_DASHBOARD.md**](./quality_dashboard.md) - Real-time metrics
 
 ### 📊 Reports & Analysis
 
-5. [**MISSION_ACCOMPLISHED.md**](./MISSION_ACCOMPLISHED.md) - ⭐ Mission completion
-6. [**PROJECT_COMPLETION_CERTIFICATE.md**](./PROJECT_COMPLETION_CERTIFICATE.md) - Official certificate
+5. [**MISSION_ACCOMPLISHED.md**](./mission_accomplished.md) - ⭐ Mission completion
+6. [**PROJECT_COMPLETION_CERTIFICATE.md**](./project_completion_certificate.md) - Official certificate
 7. [**excellence-achievement-caps.md**](./excellence-achievement-caps.md) - Achievement report
-8. [**FINAL_REFACTORING_REPORT.md**](./FINAL_REFACTORING_REPORT.md) - Refactoring summary
-9. [**COMPLETE_REFACTORING_ANALYSIS.md**](./COMPLETE_REFACTORING_ANALYSIS.md) - Detailed analysis
+8. [**FINAL_REFACTORING_REPORT.md**](./final_refactoring_report.md) - Refactoring summary
+9. [**COMPLETE_REFACTORING_ANALYSIS.md**](./complete_refactoring_analysis.md) - Detailed analysis
+2. [**CONTRIBUTING.md**](../contributing.md) - How to contribute
+3. [**architecture.md**](./architecture.md) - System architecture
+4. [**QUALITY_DASHBOARD.md**](./quality_dashboard.md) - Real-time metrics
+
+### 📊 Reports & Analysis
+
+5. [**MISSION_ACCOMPLISHED.md**](./mission_accomplished.md) - ⭐ Mission completion
+6. [**PROJECT_COMPLETION_CERTIFICATE.md**](./project_completion_certificate.md) - Official certificate
+7. [**excellence-achievement-caps.md**](./excellence-achievement-caps.md) - Achievement report
+8. [**FINAL_REFACTORING_REPORT.md**](./final_refactoring_report.md) - Refactoring summary
+9. [**COMPLETE_REFACTORING_ANALYSIS.md**](./complete_refactoring_analysis.md) - Detailed analysis
 
 ---
 
@@ -173,12 +184,12 @@ Each module has a `docs/` directory containing:
 ## 🎨 Theme Documentation
 
 ### Sixteen Theme
-- [Code Quality Analysis](../Themes/Sixteen/docs/CODE_QUALITY_ANALYSIS.md)
+- [Code Quality Analysis](../Themes/Sixteen/docs/code_quality_analysis.md)
 - [README](../Themes/Sixteen/docs/README.md)
-- [Roadmap 2025](../Themes/Sixteen/docs/ROADMAP_2025.md)
+- [Roadmap 2025](../Themes/Sixteen/docs/roadmap_2025.md)
 
 ### TwentyOne Theme
-- [Code Quality Analysis](../Themes/TwentyOne/docs/CODE_QUALITY_ANALYSIS.md)
+- [Code Quality Analysis](../Themes/TwentyOne/docs/code_quality_analysis.md)
 
 ---
 
@@ -224,26 +235,24 @@ Each module has a `docs/` directory containing:
 
 ### For Developers
 - README.md
-- CONTRIBUTING.md
+- contributing.md
 - architecture.md
 - Module documentation
 - Refactoring reports
 
 ### For Management
-- MISSION_ACCOMPLISHED.md
-- PROJECT_COMPLETION_CERTIFICATE.md
+- mission_accomplished.md
+- project_completion_certificate.md
 - excellence-achievement-caps.md
-- QUALITY_DASHBOARD.md
-
+- quality_dashboard.md
 ### For Quality Team
-- QUALITY_DASHBOARD.md
+- quality_dashboard.md
 - Cyclomatic Complexity Reports
-- FINAL_REFACTORING_REPORT.md
-- COMPLETE_REFACTORING_ANALYSIS.md
-
+- final_refactoring_report.md
+- complete_refactoring_analysis.md
 ### For New Contributors
 - README.md
-- CONTRIBUTING.md
+- contributing.md
 - Module documentation
 - Code examples
 
@@ -278,18 +287,18 @@ Each module has a `docs/` directory containing:
 - Module structure
 
 **Quality & Metrics:**
-- QUALITY_DASHBOARD.md
+- quality_dashboard.md
 - Cyclomatic complexity reports
 - Test coverage reports
 
 **Refactoring:**
-- FINAL_REFACTORING_REPORT.md
-- COMPLETE_REFACTORING_ANALYSIS.md
+- final_refactoring_report.md
+- complete_refactoring_analysis.md
 - Module-specific refactoring docs
 
 **Getting Started:**
 - README.md
-- CONTRIBUTING.md
+- contributing.md
 - Quick start guides
 
 **Testing:**
@@ -380,7 +389,7 @@ All documents include:
 - Outdated content
 
 ### Contributing to Docs
-- Follow CONTRIBUTING.md
+- follow contributing.md
 - Use proper format
 - Include examples
 - Update index
@@ -406,17 +415,15 @@ All documents include:
 ## 📅 Recent Updates
 
 ### 2025-10-01
-- ✅ Created index.md
-- ✅ Completed MISSION_ACCOMPLISHED.md
-- ✅ Finalized PROJECT_COMPLETION_CERTIFICATE.md
+- ✅ created index.md
+- ✅ completed mission_accomplished.md
+- ✅ finalized project_completion_certificate.md
 - ✅ Updated all module reports
-- ✅ Enhanced README.md
-
+- ✅ enhanced readme.md
 ### 2025-09-30
-- ✅ Created architecture.md
-- ✅ Created QUALITY_DASHBOARD.md
-- ✅ Created excellence-achievement-caps.md
-
+- ✅ created architecture.md
+- ✅ created quality_dashboard.md
+- ✅ created excellence-achievement-caps.md
 ---
 
 ## 🔮 Future Documentation

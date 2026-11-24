@@ -3,7 +3,7 @@ title: "qwen memories"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "qwen memories"
 issues: []
 discussions: []
@@ -13,30 +13,7 @@ discussions: []
 
 Memorie e lesson learned accumulate da Qwen.
 
----
-
-title: "qwen memories"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "qwen memories"
-issues: []
-discussions: []
 ## Error Fix Pattern
-
-Quando si lavora con date in blade:
-- **SEMPRE** usare `Carbon\Carbon::parse($date)->method()`
-- **MAI** usare `instanceof` check
-
-Errori comuni:
-- `diffForHumans()` su stringhe
-- Foreign key migration fallite
-- Traduzioni mancanti
-
-**Workflow**: tail logs → fix error → view:clear → test → commit → push
-
----
 
 ## Seeder Best Practice
 
@@ -244,5 +221,5 @@ Usare `cinematic-particles` per background hero:
 
 - [Indice QWEN](./qwen-split-index.md)
 - [memories.md](./memories.md) - Più memorie
-- [QWEN.md originale](../../QWEN.md)
+- [QWEN.md originale](../../qwen.md)
 - [Index principale](./index.md)

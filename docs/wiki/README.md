@@ -1,13 +1,11 @@
 ---
 title: "FixCity LLM Wiki"
-title: "Notify LLM Wiki"
 type: index
 tags: [notify, docs, wiki]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione wiki readme fixcity llm wiki index readme frontmatter qmd search"
-qmd: "notify documentazione wiki readme laraxot llm wiki index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
 discussions:
@@ -15,9 +13,9 @@ discussions:
 related:
   - ../README.md
   - index.md
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
+  - ../notifications/README.md
+  - ../integrations/README.md
+  - ../templates/README.md
 ---
 # FixCity LLM Wiki
 # Notify LLM Wiki
@@ -28,7 +26,7 @@ This directory is the canonical compiled wiki layer for the Karpathy-style workf
 
 - Raw corpus: `docs/` excluding `docs/wiki/**`
 - Compiled wiki: `docs/wiki/`
-- Schema layer: `AGENTS.md`, `CLAUDE.md`, `QWEN.md`, `GEMINI.md`, `docs/project/docs-governance.md`
+- Schema layer: `AGENTS.md`, `CLAUDE.md`, `qwen.md`, `gemini.md`, `docs/project/docs-governance.md`
 
 ## Operations
 

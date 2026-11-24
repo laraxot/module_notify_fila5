@@ -3,10 +3,11 @@ title: "resource slug implementation"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "resource slug implementation"
 issues: []
 discussions: []
+status: draft
 ---
 
 # Implementazione del Campo `slug` in MailTemplateResource
@@ -174,8 +175,11 @@ return [
 
 ## Riferimenti
 
-- [Implementazione del Modello](./MODEL_SLUG_IMPLEMENTATION.md)
-- [Struttura della Migrazione](./MIGRATION_STRUCTURE.md)
-- [Guida alla Migrazione](../MAIL_TEMPLATE_MIGRATION_GUIDE.md)
-- [Convenzioni Filament](../../../../docs/FILAMENT_CONVENTIONS.md)
-- [Regole per Filament](../../../../docs/FILAMENT_RULES.md)
+- [Implementazione del Modello](model_slug_implementation.md)
+- [Struttura della Migrazione](migration_structure.md)
+- [Guida alla Migrazione](../mail_template_migration_guide.md)
+- [Implementazione del Modello](./model_slug_implementation.md)
+- [Struttura della Migrazione](./migration_structure.md)
+- [Guida alla Migrazione](../mail_template_migration_guide.md)
+- [Convenzioni Filament](../../../../docs/filament_conventions.md)
+- [Regole per Filament](../../../../docs/filament_rules.md)

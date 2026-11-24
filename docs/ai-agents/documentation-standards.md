@@ -3,7 +3,7 @@ title: "documentation standards"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "documentation standards"
 issues: []
 discussions: []
@@ -41,7 +41,7 @@ WRONG:   phpstan-fixes-january-2026.md
 `README.md` is the ONLY file allowed with uppercase:
 ```
 CORRECT: phpstan-fixes.md, README.md
-WRONG:   PHPSTAN_FIXES.md, PHPStan-Fixes.md
+WRONG:   phpstan_fixes.md, PHPStan-Fixes.md
 ```
 
 ### 4. No duplicates

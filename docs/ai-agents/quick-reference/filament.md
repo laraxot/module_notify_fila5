@@ -3,10 +3,11 @@ title: "filament"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "filament"
 issues: []
 discussions: []
+status: draft
 ---
 
 # Quick Reference - Filament
@@ -35,5 +36,5 @@ discussions: []
 ```bash
 cd laravel
 php artisan optimize:clear
-vendor/bin/phpstan analyse Modules/Xot Modules/Quaeris
+vendor/bin/phpstan analyse Modules/Xot Modules/<nome progetto>
 ```

@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # conflict — Consolidated Documentation
@@ -51,7 +51,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -82,7 +82,6 @@ dddx([
     'methods' => get_class_methods($email),
    // 'text' => $email->text(),
    'getHtmlLayout' => $email->getHtmlLayout(),
-
 
 ]);
 */
@@ -140,7 +139,7 @@ Verificare che:
 - [Root Conflict Resolution Guidelines](../../../project_docs/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
-- [Notify Module Documentation](readme.md)
+- [Notify Module Documentation](README.md)
 - [RecordNotification Implementation](notifications/record_notification.md)
 - [SpatieEmail Integration](spatie-email-usage-guide-1.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
@@ -151,7 +150,6 @@ Verificare che:
 ## conflict-resolution-recordnotification
 
 *Consolidated from: `conflict-resolution-recordnotification.md`*
-
 
 ## Contesto del Conflitto
 **File**: `Modules/Notify/app/Notifications/RecordNotification.php`
@@ -335,7 +333,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -411,7 +409,7 @@ Verificare che:
 - [Root Conflict Resolution Guidelines](../../../project_docs/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
-- [Notify Module Documentation](readme.md)
+- [Notify Module Documentation](README.md)
 - [SMS Testing Guide](sms/testing.md)
 - [MailTemplate Integration](mail-templates-structure-1.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
@@ -422,7 +420,6 @@ Verificare che:
 ## conflict-resolution-sendsmspage
 
 *Consolidated from: `conflict-resolution-sendsmspage.md`*
-
 
 ## Contesto del Conflitto
 **File**: `Modules/Notify/app/Filament/Clusters/Test/Pages/SendSmsPage.php`
@@ -582,7 +579,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -645,7 +642,7 @@ return $action->execute($smsData);
 - [Root Conflict Resolution Guidelines](../../../project_docs/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
-- [Notify Module Documentation](readme.md)
+- [Notify Module Documentation](README.md)
 - [SMS Channel Architecture](sms-channel-action-resolution-1.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 
@@ -655,7 +652,6 @@ return $action->execute($smsData);
 ## conflict-resolution-smschannel
 
 *Consolidated from: `conflict-resolution-smschannel.md`*
-
 
 ## Contesto del Conflitto
 **File**: `Modules/Notify/app/Channels/SmsChannel.php`
@@ -707,7 +703,7 @@ return $action->execute($smsData);
 - Solo miglioramento della leggibilità del codice
 
 ## Collegamenti
-- [Notify Module Documentation](readme.md)
+- [Notify Module Documentation](README.md)
 - [SMS Channel Architecture](sms-channel-action-resolution.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 
@@ -789,7 +785,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions-1.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -920,7 +916,6 @@ use Filament\Support\Contracts\HasColor;
 use Filament\Support\Contracts\HasLabel;
 use Modules\Xot\Filament\Traits\TransTrait;
 
-
 // DOPO (risolto)
 use Filament\Support\Contracts\HasIcon;
 use Filament\Support\Contracts\HasColor;
@@ -1037,7 +1032,6 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 *Consolidated from: `conflict-resolution-smsdriverenum.md`*
 
-
 ## Problema Identificato
 
 Il file `Modules/Notify/app/Enums/SmsDriverEnum.php` presenta conflitti Git complessi relativi a:
@@ -1160,7 +1154,6 @@ use Filament\Support\Contracts\HasIcon;
 use Filament\Support\Contracts\HasColor;
 use Filament\Support\Contracts\HasLabel;
 use Modules\Xot\Filament\Traits\TransTrait;
-
 
 // DOPO (risolto)
 use Filament\Support\Contracts\HasIcon;
@@ -1253,7 +1246,7 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 ## Collegamenti Correlati
 
-- [Notify Module](../readme.md)
+- [Notify Module](../README.md)
 - [SMS Configuration](../sms-configuration.md)
 - [Translation Standards](../../lang/docs/translation-standards.md)
 - [Filament Integration](../../xot/docs/filament-translations.md)
@@ -1277,7 +1270,6 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 ## conflict-resolution
 
 *Consolidated from: `conflict-resolution.md`*
-
 
 ## Summary
 - **Files resolved**: 44
@@ -1323,14 +1315,13 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 - docs/notifications/telegram-notifications-guide.md
 - docs/phpstan-fixes-early-cycle.md
 - docs/provider-actions-architecture.md
-- docs/readme.md
+- docs/README.md
 - docs/reusabilitylines.md
 - docs/roadmap.md
 - docs/sms-provider-configuration-best-practices.md
 - docs/translation-cleanup-plan.md
 - docs/translation-standards.md
 - docs/whatsapp-integration.md
-
 ## Config Files
 - composer.json
 
@@ -1342,7 +1333,6 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 ## conflict_resolution_recordnotification
 
 *Consolidated from: `conflict_resolution_recordnotification.md`*
-
 
 ## Contesto del Conflitto
 **File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Notifications/RecordNotification.php`
@@ -1367,7 +1357,6 @@ dddx([
     'methods' => get_class_methods($email),
    // 'text' => $email->text(),
    'getHtmlLayout' => $email->getHtmlLayout(),
-
 
 ]);
 */
@@ -1431,7 +1420,6 @@ Verificare che:
 ## conflict_resolution_sendsmspage
 
 *Consolidated from: `conflict_resolution_sendsmspage.md`*
-
 
 ## Contesto del Conflitto
 **File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendSmsPage.php`
@@ -1508,7 +1496,6 @@ Verificare che:
 
 *Consolidated from: `conflict_resolution_smschannel.md`*
 
-
 ## Contesto del Conflitto
 **File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Channels/SmsChannel.php`
 **Linee**: 55-58
@@ -1570,7 +1557,6 @@ return $action->execute($smsData);
 ## conflict_resolution_smsdriverenum
 
 *Consolidated from: `conflict_resolution_smsdriverenum.md`*
-
 
 ## Problema Identificato
 
@@ -1694,7 +1680,6 @@ use Filament\Support\Contracts\HasIcon;
 use Filament\Support\Contracts\HasColor;
 use Filament\Support\Contracts\HasLabel;
 use Modules\Xot\Filament\Traits\TransTrait;
-
 
 // DOPO (risolto)
 use Filament\Support\Contracts\HasIcon;
@@ -1812,14 +1797,11 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 *Consolidated from: `conflicts-analysis.md`*
 
-
-
 ## Obiettivi Funzionali
 
 ## Decisioni Architetturali
 
 ## Impatto
-
 
 ## Collegamenti correlati
 - [[conflicts_overview]]
@@ -1830,12 +1812,9 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 *Consolidated from: `conflicts.md`*
 
-
-
 ## File modificati
 
 ## Decisioni adottate
-
 
 ---
 

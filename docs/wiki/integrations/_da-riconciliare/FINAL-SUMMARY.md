@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # 📊 NOTIFY - RIEPILOGO FINALE COMPLETAMENTO
@@ -292,28 +292,28 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 ## 📞 SUPPORTO E COMMUNITY
 
 ### Per Sviluppatori
-- **Quick Start**: [QUICK_START.md](./QUICK_START.md)
-- **Documentation Index**: [DOCUMENTATION_INDEX.md](./DOCUMENTATION_INDEX.md)
+- **Quick Start**: [QUICK_START.md](./quick_start.md)
+- **Documentation Index**: [DOCUMENTATION_INDEX.md](./documentation_index.md)
 - **Slack**: #laraxot-dev
 
 ### Per Utenti
-- **User Guide**: [USER_GUIDE.md](./laravel/Modules/App/docs/USER_GUIDE.md)
-- **Admin Guide**: [ADMIN_GUIDE.md](./laravel/Modules/App/docs/ADMIN_GUIDE.md)
+- **User Guide**: [USER_GUIDE.md](./laravel/Modules/App/docs/user_guide.md)
+- **Admin Guide**: [ADMIN_GUIDE.md](./laravel/Modules/App/docs/admin_guide.md)
 - **Support**: support@laraxot.it
 
 ### Per API Developers
-- **API Documentation**: [API.md](./laravel/Modules/App/docs/API.md)
+- **API Documentation**: [API.md](./laravel/Modules/App/docs/api.md)
 - **Slack**: #<nome progetto>-dev
 
 ### Per Utenti
-- **User Guide**: [USER_GUIDE.md](./laravel/Modules/<nome progetto>/docs/USER_GUIDE.md)
-- **Admin Guide**: [ADMIN_GUIDE.md](./laravel/Modules/<nome progetto>/docs/ADMIN_GUIDE.md)
+- **User Guide**: [USER_GUIDE.md](./laravel/Modules/<nome progetto>/docs/user_guide.md)
+- **Admin Guide**: [ADMIN_GUIDE.md](./laravel/Modules/<nome progetto>/docs/admin_guide.md)
 - **Support**: support@<nome progetto>.it
 
 ### Per API Developers
-- **API Documentation**: [API.md](./laravel/Modules/<nome progetto>/docs/API.md)
-- **2FA Guide**: [2FA_GUIDE.md](./laravel/Modules/User/docs/2FA_GUIDE.md)
-- **SSO Guide**: [SSO_GUIDE.md](./laravel/Modules/User/docs/SSO_GUIDE.md)
+- **API Documentation**: [API.md](./laravel/Modules/<nome progetto>/docs/api.md)
+- **2FA Guide**: [2FA_GUIDE.md](./laravel/Modules/User/docs/2fa_guide.md)
+- **SSO Guide**: [SSO_GUIDE.md](./laravel/Modules/User/docs/sso_guide.md)
 
 ---
 

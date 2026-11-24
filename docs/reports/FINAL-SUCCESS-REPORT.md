@@ -3,7 +3,7 @@ title: "FINAL SUCCESS REPORT"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "FINAL SUCCESS REPORT"
 issues: []
 discussions: []
@@ -151,8 +151,7 @@ test -f bashscripts/git/subtrees/sync_remote_repo.sh || { echo "sync_remote_repo
 1. **QUANDO aggiorni .github/ → DEVI sincronizzare bashscripts/ai/.github/**
    - bashscripts/ è nel .gitignore
    - Copia manuale required
-   - Documenta in SYNC_LOG.md
-
+   - documenta in sync_log.md
 2. **MAI dire "task completo" senza**:
    - ✅ Code committed
    - ✅ Pushed to GitHub
@@ -175,12 +174,12 @@ test -f bashscripts/git/subtrees/sync_remote_repo.sh || { echo "sync_remote_repo
 - [Actions Tab](https://github.com/laraxot/base_fixcity_fila5/actions)
 
 ### Documentation
-- [Bashscripts Gitignore Workaround](docs/BASHSCRIPTS_GITIGNORE_WORKAROUND.md)
-- [Multi-Agent Collaboration Guide](docs/MULTI_AGENT_COLLABORATION_GUIDE.md)
-- [GitHub Sync Rule](docs/GITHUB_SYNC_RULE.md)
-- [Bashscripts Gitignore Workaround](../BASHSCRIPTS_GITIGNORE_WORKAROUND.md)
-- [Multi-Agent Collaboration Guide](../MULTI_AGENT_COLLABORATION_GUIDE.md)
-- [GitHub Sync Rule](../GITHUB_SYNC_RULE.md)
+- [Bashscripts Gitignore Workaround](docs/bashscripts_gitignore_workaround.md)
+- [Multi-Agent Collaboration Guide](docs/multi_agent_collaboration_guide.md)
+- [GitHub Sync Rule](docs/github_sync_rule.md)
+- [Bashscripts Gitignore Workaround](../bashscripts_gitignore_workaround.md)
+- [Multi-Agent Collaboration Guide](../multi_agent_collaboration_guide.md)
+- [GitHub Sync Rule](../github_sync_rule.md)
 
 ---
 

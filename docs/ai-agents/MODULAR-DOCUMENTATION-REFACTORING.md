@@ -3,7 +3,7 @@ title: "MODULAR DOCUMENTATION REFACTORING"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "MODULAR DOCUMENTATION REFACTORING"
 issues: []
 discussions: []
@@ -15,21 +15,7 @@ discussions: []
 **Stato**: ✅ COMPLETATO  
 **Principio**: "Boy Scout Rule - Lascia i file migliori di come li hai trovati"
 
----
-
-title: "MODULAR DOCUMENTATION REFACTORING"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "MODULAR DOCUMENTATION REFACTORING"
-issues: []
-discussions: []
 ## 🎯 OBIETTIVO
-
-Organizzare la documentazione AI agents in file modulari più piccoli e gestibili, con collegamenti bidirezionali.
-
----
 
 ## 📊 PRIMA vs DOPO
 
@@ -39,6 +25,9 @@ AGENTS.md      - 104 righe  ❌ Troppo grande
 QWEN.md        - 890 righe  ❌ Enorme
 CLAUDE.md      - 592 righe  ❌ Difficile da navigare
 GEMINI.md      - 369 righe  ❌ Contenuti mischiati
+qwen.md        - 890 righe  ❌ Enorme
+CLAUDE.md      - 592 righe  ❌ Difficile da navigare
+gemini.md      - 369 righe  ❌ Contenuti mischiati
 IFLOW.md       - 312 righe  ❌ Duplicazioni
 ────────────────────────────────────────────
 TOTALE:        2,267 righe  ❌ Difficile da mantenere
@@ -126,7 +115,9 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 # .agents/docs/overview/agents-overview.md
 ## Riferimenti
 - [agents.md](../../agents.md) - File originale compatto
-- [QWEN.md](../../QWEN.md) - Contesto Qwen Code
+- [QWEN.md](../../qwen.md) - Contesto Qwen Code
+- [AGENTS.md](../../agents.md) - File originale compatto
+- [qwen.md](../../qwen.md) - Contesto Qwen Code
 ```
 
 ### Cross-Link tra Moduli
@@ -212,6 +203,9 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 - `QWEN.md` - Contesto Qwen Code
 - `CLAUDE.md` - Claude-specific patterns
 - `GEMINI.md` - Gemini-specific patterns
+- `qwen.md` - Contesto Qwen Code
+- `CLAUDE.md` - Claude-specific patterns
+- `gemini.md` - Gemini-specific patterns
 - `IFLOW.md` - iFlow-specific patterns
 
 ---

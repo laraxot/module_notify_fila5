@@ -3,7 +3,7 @@ title: "translation structure 5 levels"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "translation structure 5 levels"
 issues: []
 discussions: []
@@ -16,35 +16,7 @@ discussions: []
 **Status**: ✅ CRITICAL RULE  
 **Priority**: BLOCKER
 
----
-
-title: "translation structure 5 levels"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "translation structure 5 levels"
-issues: []
-discussions: []
 ## 🎯 The Rule
-
-> **SEMPRE** usare traduzioni a **5 LIVELLI**:
-> `__('namespace::context.collection.element.type')`
-
-**Example**:
-```php
-// ✅ CORRETTO - 5 livelli
-__('forecast::user.fields.first_name.label')
-__('forecast::fields.outcome.title.label')
-__('forecast::labels.market.status.label')
-
-// ❌ SBAGLIATO - MENO di 5 livelli
-__('forecast::titles.outcomes')           // ❌ SOLO 2 livelli!
-__('forecast::labels.volume')             // ❌ SOLO 2 livelli!
-__('forecast::messages.success')          // ❌ SOLO 2 livelli!
-```
-
----
 
 ## 📚 Translation Structure
 
@@ -286,7 +258,6 @@ __('forecast::fields.outcome.title.label')  // aggiunto .label
 ## 🔗 Related Documentation
 
 ### AI Agents Docs
-- **[Rules Index](00-INDEX.md)** - All rules
 - **[Rules Index](00-index.md)** - All rules
 - **[Multi-Outcome Universal](multi-outcome-universal.md)** - Core principle
 - **[Use Models Not DB::Table](use-models-not-db-table.md)** - Model usage

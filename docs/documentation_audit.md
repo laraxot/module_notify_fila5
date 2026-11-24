@@ -3,7 +3,7 @@ title: "documentation audit"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "documentation audit"
 issues: []
 discussions: []
@@ -15,38 +15,9 @@ discussions: []
 **Auditor:** Documentation Quality System  
 **Scope:** All modules, themes, and project documentation
 
----
-
-title: "documentation audit"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "documentation audit"
-issues: []
-discussions: []
 ## Executive Summary
-
 ### Key Findings
-
-| Metric | Count | Percentage |
-|--------|-------|------------|
-| **Total Documentation Files** | 14,198 | 100% |
-| **Module Documentation** | 13,174 | 92.8% |
-| **Theme Documentation** | 745 | 5.2% |
-| **Project Documentation** | 279 | 2.0% |
-| **Exact Duplicates** | 7,230 | **51%** |
-| **Files >1000 lines** | 30+ | 0.2% |
-
 ### Critical Issues
-
-1. **51% duplication rate** - Over half of all documentation files are exact duplicates
-2. **Massive file bloat** - Some files exceed 11,000 lines
-3. **Naming inconsistency** - Multiple naming conventions for same topics
-4. **Archive proliferation** - Excessive use of archive/ directories instead of deletion
-5. **Cross-module redundancy** - Same topics documented in multiple modules
-
----
 
 ## 1. Exact Duplicate Files
 
@@ -108,7 +79,7 @@ DELETE: /var/www/_bases/base_ptv_fila5/laravel/Modules/Cms/docs/migrations/archi
 /var/www/_bases/base_ptv_fila5/laravel/Modules/Xot/docs/00-index.md
 /var/www/_bases/base_ptv_fila5/laravel/Modules/Xot/docs/00-index.md
 /var/www/_bases/base_ptv_fila5/laravel/Modules/Xot/docs/README.md
-/var/www/_bases/base_ptv_fila5/laravel/Modules/Xot/docs/readme.md
+/var/www/_bases/base_ptv_fila5/laravel/Modules/Xot/docs/README.md
 ```
 
 **Recommendation:** Enforce lowercase filenames with hyphens as word separators.
@@ -172,7 +143,7 @@ docs/roadmap/
 **Problem:** Each module has identical structure with minimal content differences.
 
 **Recommendation:** 
-- Create master roadmap in `docs/project/ROADMAP.md`
+- Create master roadmap in `docs/project/roadmap.md`
 - Module-specific roadmaps should only contain module-unique items
 - Use OpenViking URIs for cross-references
 
@@ -230,7 +201,7 @@ Xot/docs/
 
 **Multiple index files serving same purpose:**
 ```
-Xot/docs/00-INDEX.md
+Xot/docs/00-index.md
 Xot/docs/00-index.md
 Xot/docs/00-index.md
 Xot/docs/index.md

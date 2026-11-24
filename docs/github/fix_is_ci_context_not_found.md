@@ -3,7 +3,7 @@ title: "fix is ci context not found"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "fix is ci context not found"
 issues: []
 discussions: []
@@ -16,32 +16,9 @@ discussions: []
 > **Stato**: ✅ RISOLTO  
 > **Priorità**: Critica
 
----
-
-title: "fix is ci context not found"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "fix is ci context not found"
-issues: []
-discussions: []
 ## 🚨 Problema
-
 ### Errori Segnalati
-
-```bash
-bashscripts/git/subtrees/sync_remote_repo.sh: line 46: is_ci_context: command not found
-bashscripts/git/subtrees/sync_remote_repo.sh: line 50: is_interactive_shell: command not found
-```
-
 ### Sintomi
-
-- Lo script fallisce all'avvio
-- Le funzioni non vengono trovate anche se definite in `custom.sh`
-- Errore si verifica sia in CLI che in CI
-
----
 
 ## 🔍 Causa Radice
 
@@ -198,7 +175,7 @@ bashscripts/git/subtrees/sync_remote_repo.sh laraxot
 | [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/DIRECTORY_STRUCTURE.md) | Path corretti |
 | [TROUBLESHOOTING.md](bashscripts/docs/git/TROUBLESHOOTING.md) | Risoluzione errori |
 | [README.md](bashscripts/docs/git/README.md) | Index documentazione |
-| [SYNC_REMOTE_REPO_COORDINATION.md](bashscripts/docs/git/SYNC_REMOTE_REPO_COORDINATION.md) | Coordineamento agenti |
+| [sync_remote_repo_coordination.md](bashscripts/docs/git/sync_remote_repo_coordination.md) | Coordineamento agenti |
 
 ### Se gli Errori Persistono
 
@@ -244,7 +221,7 @@ Creare documenti per:
 
 ### Prima di Lavorare su Questo Script
 
-1. ✅ Leggi `SYNC_REMOTE_REPO_COORDINATION.md`
+1. ✅ Leggi `sync_remote_repo_coordination.md`
 2. ✅ Verifica path corretto: `bashscripts/git/subtrees/`
 3. ✅ Controlla che `bashscripts/subtrees/` sia eliminato
 4. ✅ Testa con `bash -n script.sh`

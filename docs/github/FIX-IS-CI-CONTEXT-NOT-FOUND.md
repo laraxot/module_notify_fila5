@@ -3,7 +3,7 @@ title: "FIX IS CI CONTEXT NOT FOUND"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "FIX IS CI CONTEXT NOT FOUND"
 issues: []
 discussions: []
@@ -16,32 +16,9 @@ discussions: []
 > **Stato**: ✅ RISOLTO  
 > **Priorità**: Critica
 
----
-
-title: "FIX IS CI CONTEXT NOT FOUND"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "FIX IS CI CONTEXT NOT FOUND"
-issues: []
-discussions: []
 ## 🚨 Problema
-
 ### Errori Segnalati
-
-```bash
-bashscripts/git/subtrees/sync_remote_repo.sh: line 46: is_ci_context: command not found
-bashscripts/git/subtrees/sync_remote_repo.sh: line 50: is_interactive_shell: command not found
-```
-
 ### Sintomi
-
-- Lo script fallisce all'avvio
-- Le funzioni non vengono trovate anche se definite in `custom.sh`
-- Errore si verifica sia in CLI che in CI
-
----
 
 ## 🔍 Causa Radice
 
@@ -194,16 +171,16 @@ bashscripts/git/subtrees/sync_remote_repo.sh laraxot
 
 | Documento | Scopo |
 |-----------|-------|
-| [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/DIRECTORY_STRUCTURE.md) | Path corretti |
-| [TROUBLESHOOTING.md](bashscripts/docs/git/TROUBLESHOOTING.md) | Risoluzione errori |
+| [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/directory_structure.md) | Path corretti |
+| [TROUBLESHOOTING.md](bashscripts/docs/git/troubleshooting.md) | Risoluzione errori |
 | [README.md](bashscripts/docs/git/README.md) | Index documentazione |
-| [SYNC_REMOTE_REPO_COORDINATION.md](bashscripts/docs/git/SYNC_REMOTE_REPO_COORDINATION.md) | Coordineamento agenti |
+| [SYNC_REMOTE_REPO_COORDINATION.md](bashscripts/docs/git/sync_remote_repo_coordination.md) | Coordineamento agenti |
 
 ### Se gli Errori Persistono
 
 1. **Verifica path**: Usa solo `bashscripts/git/subtrees/`
 2. **Controlla librerie**: `ls bashscripts/lib/`
-3. **Leggi troubleshooting**: [TROUBLESHOOTING.md](bashscripts/docs/git/TROUBLESHOOTING.md)
+3. **Leggi troubleshooting**: [TROUBLESHOOTING.md](bashscripts/docs/git/troubleshooting.md)
 4. **Apri issue**: [GitHub Issues](https://github.com/laraxot/bashscripts_fila5/issues)
 
 ---
@@ -304,8 +281,8 @@ bashscripts/git/subtrees/sync_remote_repo.sh  # ✅ USE THIS
 ```
 
 ### Documentation
-- [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/DIRECTORY_STRUCTURE.md) - Correct paths
-- [TROUBLESHOOTING.md](bashscripts/docs/git/TROUBLESHOOTING.md) - Error resolution
+- [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/directory_structure.md) - Correct paths
+- [TROUBLESHOOTING.md](bashscripts/docs/git/troubleshooting.md) - Error resolution
 
 **Status**: ✅ RESOLVED  
 **Date**: 2026-03-13  

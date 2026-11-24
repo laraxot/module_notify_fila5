@@ -3,7 +3,7 @@ title: "conflict resolution"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "conflict resolution"
 issues: []
 discussions: []
@@ -55,7 +55,7 @@ discussions: []
 - docs/notifications/telegram-notifications-guide.md
 - docs/phpstan-fixes-early-cycle.md
 - docs/provider-actions-architecture.md
-- docs/readme.md
+- docs/README.md
 - docs/reusabilitylines.md
 - docs/roadmap.md
 - docs/sms-provider-configuration-best-practices.md

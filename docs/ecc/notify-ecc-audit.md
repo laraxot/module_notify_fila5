@@ -2,9 +2,10 @@
 title: "ECC audit operativo — Notify"
 type: ecc-audit
 status: review
-updated: 2026-11-16
+updated: 2026-11-23
 module: Notify
 qmd: "ECC audit Notify security-review laravel-verification verification-loop webhook policy NotificationLog"
+created: 2026-11-23
 ---
 
 # ECC audit operativo — Notify
