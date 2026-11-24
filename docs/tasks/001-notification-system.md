@@ -1,3 +1,8 @@
+---
+title: "Task 001: Implement Multi-Channel Notification System"
+type: note
+qmd: "001 notification system task implement multichannel"
+---
 # Task 001: Implement Multi-Channel Notification System
 
 ## Description

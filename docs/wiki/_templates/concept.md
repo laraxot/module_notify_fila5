@@ -6,25 +6,8 @@ title: "Untitled Concept"
 type: concept
 sources: ["raw/articles/source-filename.md"]
 confidence: medium
-created: {{date}}
-<<<<<<< HEAD
-updated: {{date}}
-=======
-<<<<<<< .merge_file_ES3PB8
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: {{date}}
-=======
+created: "{{date}}"
 updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_tLOphA
 tags: [tag1, tag2]
 related: []
 ---

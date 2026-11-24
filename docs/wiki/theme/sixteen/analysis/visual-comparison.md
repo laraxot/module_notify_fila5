@@ -7,6 +7,7 @@ scope: documentation
 bmad_version: 1.0
 updated: 2026-11-23
 created: 2026-11-23
+qmd: "visual comparison notify document"
 ---
 
 # Homepage Visual Comparison - CSS Fixes Required

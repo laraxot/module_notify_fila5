@@ -4,21 +4,8 @@ module: Notify
 type: decision
 tags: [notify, enum, notification-log, status]
 created: 2026-10-06
-<<<<<<< .merge_file_7jKs7D
-<<<<<<< .merge_file_NgsiA3
 updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_9v80hw
-<<<<<<< HEAD
-updated: 2026-10-06
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_7jKs7D
->>>>>>> .merge_file_0RF9ig
-=======
->>>>>>> .merge_file_9v80hw
+qmd: "notification status enum"
 ---
 
 # Notification status

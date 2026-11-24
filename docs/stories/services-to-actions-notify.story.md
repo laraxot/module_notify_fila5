@@ -21,6 +21,7 @@ related:
   - ./2026-10-06-phpstan-cleanup-notify.dev.md
   - ../wiki/concepts/services-to-actions-migration.md
   - ../../../../../bmad-output/epic-code-standards-services-mixed-const.md
+qmd: "services to actions notify story elimina"
 ---
 
 # [STORY] Notify: niente Services

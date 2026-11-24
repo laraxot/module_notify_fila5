@@ -1,3 +1,8 @@
+---
+title: "Story: PHPStan fix Notify: NotificationsTable columns/filters"
+type: story
+qmd: "phpstan fix notify story notificationstable columnsfilters"
+---
 # Story: PHPStan fix Notify: NotificationsTable columns/filters
 
 ## Status

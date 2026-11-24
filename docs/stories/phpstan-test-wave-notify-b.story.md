@@ -14,6 +14,7 @@ related:
   - ../../../Xot/docs/stories/phpstan-test-wave-regression.story.md
   - ./4.32.notify-phpstan-swarm-internal-errors.story.md
   - ./4.31.phpstan-swarm-already-clean.story.md
+qmd: "phpstan test wave notify b story"
 ---
 
 # PHPStan test wave Notify: lane notify-b

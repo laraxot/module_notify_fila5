@@ -1,3 +1,8 @@
+---
+title: "Task: Notify Docs Cleanup"
+type: note
+qmd: "notify cleanup task"
+---
 # Task: Notify Docs Cleanup
 
 ## 📋 Obiettivo

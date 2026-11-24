@@ -5,17 +5,9 @@ status: active
 module: Notify
 scope: documentation
 bmad_version: 1.0
-<<<<<<< .merge_file_SaitQ7
 updated: 2026-11-23
 created: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-10-06
-=======
-updated: 2026-11-23
-created: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_gCvrXr
+qmd: "document root architecture notify"
 ---
 
 # Document Root Architecture

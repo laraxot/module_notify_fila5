@@ -6,6 +6,7 @@ created: 2026-11-23
 updated: 2026-11-23
 issues: []
 module: Notify
+qmd: "notify config is centralized configurazione centralizzata"
 ---
 
 # ADR — Configurazione Notify centralizzata

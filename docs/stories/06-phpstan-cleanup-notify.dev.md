@@ -16,6 +16,7 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> .merge_file_sel9a2
 tags: [notify, phpstan, enum, push, notification-log]
+qmd: "06 phpstan cleanup notify dev"
 ---
 
 # [DEV] PHPStan cleanup Notify

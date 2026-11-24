@@ -28,6 +28,7 @@ related:
   - ../../../../../docs/wiki/i18n/navigation-translations-inventory-2026-09-29.md
 issues: []
 discussions: []
+qmd: "navigation translations audit story traduzioni notify"
 ---
 
 # Audit traduzioni `.navigation` — modulo Notify

@@ -6,25 +6,8 @@ title: "Comparison Title"
 type: comparison
 sources: ["raw/articles/source-1.md", "raw/articles/source-2.md"]
 confidence: medium
-created: {{date}}
-<<<<<<< HEAD
-updated: {{date}}
-=======
-<<<<<<< .merge_file_9VWUe2
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: {{date}}
-=======
+created: "{{date}}"
 updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_xiPys2
 tags: [comparison, analysis]
 related: []
 ---

@@ -16,6 +16,7 @@
 title: "INDEX"
 created: 2026-11-23
 updated: 2026-11-23
+qmd: "index"
 ---
 
 <<<<<<< .merge_file_kQ7Q6n

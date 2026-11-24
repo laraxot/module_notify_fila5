@@ -1,3 +1,8 @@
+---
+title: "Best Practices Implementazione"
+type: note
+qmd: "best practices implementazione"
+---
 # Best Practices Implementazione
 
 ## Template Email

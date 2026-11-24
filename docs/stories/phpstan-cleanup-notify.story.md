@@ -7,6 +7,7 @@ module: Notify
 created: 2026-10-06
 updated: 2026-10-06
 tags: [notify, phpstan, enum, push, notification-log]
+qmd: "phpstan cleanup notify story scopo codice"
 ---
 
 # [STORY] PHPStan cleanup Notify

@@ -1,3 +1,8 @@
+---
+title: "📧 Email Deliverability – Complete Knowledge Index"
+type: note
+qmd: "deliverability email complete knowledge"
+---
 # 📧 Email Deliverability – Complete Knowledge Index
 
 **Project**: FixCity.eu  

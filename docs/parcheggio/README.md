@@ -7,6 +7,7 @@ status: active
 updated_at: '2026-11-18'
 created: 2026-11-23
 updated: 2026-11-23
+qmd: "parcheggiati notify"
 ---
 
 # File parcheggiati

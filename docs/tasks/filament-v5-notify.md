@@ -1,3 +1,8 @@
+---
+title: "Task: Notify Filament v5 Alignment (Clusters)"
+type: note
+qmd: "filament v5 notify task alignment clusters"
+---
 # Task: Notify Filament v5 Alignment (Clusters)
 
 ## 📋 Obiettivo

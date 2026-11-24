@@ -5,6 +5,7 @@ status: active
 screenshot: assets/front-office-home.png
 created: 2026-11-23
 updated: 2026-11-23
+qmd: "manuale utente notify"
 ---
 
 > Screenshot reale del front office FixCity, verificato il 23 novembre 2026. Per questo modulo è una superficie condivisa: il manuale non attribuisce al modulo una UI propria se non documentata dalle fonti.

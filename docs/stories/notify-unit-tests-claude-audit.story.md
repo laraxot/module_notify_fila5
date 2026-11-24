@@ -24,6 +24,7 @@ related:
   - "docs/stories/geo-unit-tests-claude-audit-100.story.md"
   - "docs/stories/tenant-unit-tests-claude-audit-100.story.md"
   - "../../../docs/wiki/guidelines/claude-audit-static-free-tier.md"
+qmd: "notify unit tests claude audit story"
 ---
 
 # Notify — Unit Tests for claude-audit 100/100
