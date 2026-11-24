@@ -3,15 +3,21 @@ title: "enum config usage"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_8lFpcH
 <<<<<<< .merge_file_2Ok4fX
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_KhAVOv
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_8lFpcH
 >>>>>>> .merge_file_FKkvII
+=======
+>>>>>>> .merge_file_KhAVOv
 qmd: "enum config usage"
 issues: []
 discussions: []

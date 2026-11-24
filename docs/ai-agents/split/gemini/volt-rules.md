@@ -3,15 +3,21 @@ title: "volt rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_Gg9KH2
 <<<<<<< .merge_file_sZN7TH
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_JFfYym
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_Gg9KH2
 >>>>>>> .merge_file_ycI5So
+=======
+>>>>>>> .merge_file_JFfYym
 qmd: "volt rules"
 issues: []
 discussions: []

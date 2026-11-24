@@ -8,18 +8,24 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< .merge_file_whDBIx
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_EwAFR4
 updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_whDBIx
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_EwAFR4
 status: draft
 ---
 
@@ -157,21 +163,29 @@ MCP (Model Context Protocol) servers provide AI assistants with persistent memor
 - **Docs**: [qmd-local-docs-search.md](../../../project/qmd-local-docs-search.md)
 - **Docs**: [qmd-local-docs-search.md](../../../project/qmd-local-docs-search.md)
 =======
+<<<<<<< .merge_file_whDBIx
 <<<<<<< HEAD
 <<<<<<< HEAD
 - **Docs**: [qmd-local-docs-search.md](../../../project/qmd-local-docs-search.md)
 - **Docs**: [qmd-local-docs-search.md](../../../project/qmd-local-docs-search.md)
 =======
+=======
+>>>>>>> .merge_file_EwAFR4
 <<<<<<< .merge_file_j57djO
 - **Docs**: [qmd-local-docs-search.md](./project/qmd-local-docs-search.md)
 =======
 - **Docs**: [qmd-local-docs-search.md](../../../project/qmd-local-docs-search.md)
+<<<<<<< .merge_file_whDBIx
 - **Docs**: [qmd-local-docs-search.md](../../../project/qmd-local-docs-search.md)
 >>>>>>> .merge_file_6wESuZ
 >>>>>>> laraxot/dev
 =======
 - **Docs**: [qmd-local-docs-search.md](../../../project/qmd-local-docs-search.md)
 >>>>>>> laraxot/dev
+=======
+- **Docs**: [qmd-local-docs-search.md](../../../project/qmd-local-docs-search.md)
+>>>>>>> .merge_file_6wESuZ
+>>>>>>> .merge_file_EwAFR4
 >>>>>>> laraxot/dev
 
 ## Configuration

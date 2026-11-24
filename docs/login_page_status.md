@@ -4,24 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
-<<<<<<< .merge_file_xtdIW6
+<<<<<<< .merge_file_tHEojd
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_lQZeoD
+>>>>>>> .merge_file_pLezEu
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_xtdIW6
+<<<<<<< .merge_file_tHEojd
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_lQZeoD
+>>>>>>> .merge_file_pLezEu
 qmd: "login page status"
 issues: []
 discussions: []
@@ -37,7 +37,7 @@ Questo documento descriveva una pagina di login basata su
 
 <<<<<<< HEAD
 =======
-<<<<<<< .merge_file_xtdIW6
+<<<<<<< .merge_file_tHEojd
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
@@ -45,7 +45,7 @@ Questo documento descriveva una pagina di login basata su
 >>>>>>> laraxot/dev
 =======
 <<<<<<< .merge_file_OKKY4Q
->>>>>>> .merge_file_lQZeoD
+>>>>>>> .merge_file_pLezEu
 ---
 
 title: "LOGIN PAGE STATUS"
@@ -374,7 +374,7 @@ Password: password
 **Confidence**: 💯 MASSIMA
 
 
-<<<<<<< .merge_file_xtdIW6
+<<<<<<< .merge_file_tHEojd
 <<<<<<< HEAD
 =======
 =======
@@ -387,7 +387,7 @@ Password: password
 =======
 >>>>>>> .merge_file_NMvlcU
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_lQZeoD
+>>>>>>> .merge_file_pLezEu
 **Non e' pertinente a questo repository.** Questo progetto (`base_<nome progetto>_fila5`)
 usa il tema "Zero", non "Sixteen", e la pagina di login reale e' la classe
 nativa Filament `Filament\Auth\Pages\Login` servita dai panel Filament

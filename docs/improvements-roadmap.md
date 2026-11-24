@@ -3,7 +3,7 @@ title: "improvements roadmap"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_iMitRk
+<<<<<<< .merge_file_AdXYiN
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_y38Jzv
+>>>>>>> .merge_file_HDaHie
 qmd: "improvements roadmap"
 issues: []
 discussions: []

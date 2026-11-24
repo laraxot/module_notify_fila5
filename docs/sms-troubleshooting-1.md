@@ -3,7 +3,15 @@ title: "sms troubleshooting 1"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_nTsvdZ
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_dal0Qb
 qmd: "sms troubleshooting 1"
 issues: []
 discussions: []
@@ -187,10 +195,13 @@ Log::debug('SMS Debug', [
 - [Laravel Queue](https://laravel.com/docs/queues)
 - [Laravel Logging](https://laravel.com/docs/logging)
 
+<<<<<<< .merge_file_nTsvdZ
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_dal0Qb
 - [Laravel Notifications](https://laravel.com/docs/notifications)
 - [Laravel Queue](https://laravel.com/docs/queues)
 - [Laravel Logging](https://laravel.com/docs/logging)
@@ -287,20 +298,26 @@ Log::debug('SMS Debug', [
 - [Laravel Queue](https://laravel.com/docs/queues)
 - [Laravel Logging](https://laravel.com/docs/logging)
 
+<<<<<<< .merge_file_nTsvdZ
 <<<<<<< HEAD
 =======
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_dal0Qb
 - [Laravel Notifications](https://laravel.com/project_docs/notifications)
 - [Laravel Logging](https://laravel.com/docs/logging)- [Laravel Notifications](https://laravel.com/project_docs/notifications)
 
 - [Laravel Notifications](https://laravel.com/project_docs/notifications)
 
+<<<<<<< .merge_file_nTsvdZ
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_dal0Qb
 - [Laravel Notifications](https://laravel.com/project_docs/notifications)
 
 - [Laravel Notifications](https://laravel.com/project_docs/notifications)
@@ -329,11 +346,14 @@ Log::debug('SMS Debug', [
 
 - [Laravel Notifications](https://laravel.com/project_docs/notifications)
 
+<<<<<<< .merge_file_nTsvdZ
 <<<<<<< HEAD
 =======
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_dal0Qb
 - [Laravel Queue](https://laravel.com/project_docs/queues)
 - [Laravel Logging](https://laravel.com/project_docs/logging)
 

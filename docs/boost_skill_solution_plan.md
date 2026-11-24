@@ -3,15 +3,21 @@ title: "boost skill solution plan"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_zNSp2i
 <<<<<<< .merge_file_lQIbdW
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_tNHRwo
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_zNSp2i
 >>>>>>> .merge_file_vLdqZf
+=======
+>>>>>>> .merge_file_tNHRwo
 qmd: "boost skill solution plan"
 issues: []
 discussions: []

@@ -3,7 +3,15 @@ title: "svg structure"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_rxipbY
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_X7wHtG
 qmd: "svg structure"
 issues: []
 discussions: []
@@ -206,8 +214,11 @@ issues: []
 discussions: []
 *Struttura SVG creata: Agosto 2025*
 *Responsabile: DRY + KISS SVG Structure* 
+<<<<<<< .merge_file_rxipbY
 <<<<<<< HEAD
 =======
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_X7wHtG

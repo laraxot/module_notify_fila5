@@ -3,15 +3,21 @@ title: "decisione basemodel refactoring"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_vVl5mO
 <<<<<<< .merge_file_Cwd11C
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_b1pm3z
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_vVl5mO
 >>>>>>> .merge_file_FsRfp5
+=======
+>>>>>>> .merge_file_b1pm3z
 qmd: "decisione basemodel refactoring"
 issues: []
 discussions: []

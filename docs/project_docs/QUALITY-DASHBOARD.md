@@ -3,7 +3,15 @@ title: "QUALITY DASHBOARD"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_v5mDQn
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_Wy34m0
 qmd: "QUALITY DASHBOARD"
 issues: []
 discussions: []
@@ -14,10 +22,13 @@ discussions: []
 **Last Updated:** 2025-10-01 21:35  
 **Status:** 🟢 Excellent
 
+<<<<<<< .merge_file_v5mDQn
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_Wy34m0
 ---
 
 title: "QUALITY DASHBOARD"
@@ -36,6 +47,7 @@ discussions: []
 
 ---
 
+<<<<<<< .merge_file_v5mDQn
 <<<<<<< HEAD
 =======
 =======
@@ -43,6 +55,8 @@ discussions: []
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_Wy34m0
 ## 📈 Key Metrics
 
 ### Code Complexity

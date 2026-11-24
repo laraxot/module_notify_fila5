@@ -3,15 +3,21 @@ title: "boost rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_KZqoWK
 <<<<<<< .merge_file_wmEfzS
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_b94kzF
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_KZqoWK
 >>>>>>> .merge_file_87LlBW
+=======
+>>>>>>> .merge_file_b94kzF
 qmd: "boost rules"
 issues: []
 discussions: []

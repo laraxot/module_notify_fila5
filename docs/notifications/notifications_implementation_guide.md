@@ -4,24 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
-<<<<<<< .merge_file_OabTGg
+<<<<<<< .merge_file_B1BCYm
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_qmisOC
+>>>>>>> .merge_file_PvPYwa
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_OabTGg
+<<<<<<< .merge_file_B1BCYm
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_qmisOC
+>>>>>>> .merge_file_PvPYwa
 qmd: "notifications implementation guide"
 issues: []
 discussions: []
@@ -189,16 +189,16 @@ public function toMail(object $notifiable): \Illuminate\Mail\Mailable
 ## Collegamenti alla Documentazione Correlata
 
 <<<<<<< HEAD
-<<<<<<< .merge_file_OabTGg
+<<<<<<< .merge_file_B1BCYm
 =======
 =======
 <<<<<<< .merge_file_8srs3s
->>>>>>> .merge_file_qmisOC
+>>>>>>> .merge_file_PvPYwa
 - [ATTACHMENTS_USAGE.md](../email-sending/ATTACHMENTS_USAGE.md)
 - [EMAIL_LAYOUTS_BEST_PRACTICES.md](../mail-templates/EMAIL_LAYOUTS_BEST_PRACTICES.md)
 - [EMAIL_TROUBLESHOOTING.md](../email-sending/EMAIL_TROUBLESHOOTING.md)
 =======
-<<<<<<< .merge_file_OabTGg
+<<<<<<< .merge_file_B1BCYm
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
@@ -237,5 +237,5 @@ public function toMail(object $notifiable): \Illuminate\Mail\Mailable
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_AaTkGF
->>>>>>> .merge_file_qmisOC
+>>>>>>> .merge_file_PvPYwa
 >>>>>>> laraxot/dev

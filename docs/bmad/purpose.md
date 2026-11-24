@@ -8,6 +8,7 @@ qmd: "notify scopo modulo notifiche template canali email sms comunicazione trac
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_xlYNfj
 <<<<<<< .merge_file_r36gtl
 <<<<<<< HEAD
 =======
@@ -17,6 +18,8 @@ qmd: "notify scopo modulo notifiche template canali email sms comunicazione trac
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_Pyiljt
+=======
+>>>>>>> .merge_file_sUKo2Y
 updated: 2026-11-23
 issues:
   - "https://github.com/provtv/module_notify_fila5/issues/"
@@ -26,6 +29,7 @@ discussions:
   # DA CREARE — `gh` non autenticato: mai numeri inventati.
   # gh issue create --repo provtv/module_notify_fila5 --title "<argomento del file>"
   # DA CREARE — vedi sopra.
+<<<<<<< .merge_file_xlYNfj
 <<<<<<< .merge_file_r36gtl
 <<<<<<< HEAD
 =======
@@ -35,6 +39,9 @@ discussions:
 =======
 =======
 >>>>>>> .merge_file_Pyiljt
+=======
+=======
+>>>>>>> .merge_file_sUKo2Y
 >>>>>>> laraxot/dev
 updated: 2026-09-02
 issues:
@@ -47,6 +54,7 @@ discussions:
 ---
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_xlYNfj
 <<<<<<< .merge_file_r36gtl
 <<<<<<< HEAD
 =======
@@ -55,6 +63,8 @@ discussions:
 =======
 =======
 >>>>>>> .merge_file_Pyiljt
+=======
+>>>>>>> .merge_file_sUKo2Y
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 

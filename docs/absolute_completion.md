@@ -3,15 +3,21 @@ title: "absolute completion 100"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_PicpnM
 <<<<<<< .merge_file_3m2jk5
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_PbxwQ6
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PicpnM
 >>>>>>> .merge_file_JUkXlT
+=======
+>>>>>>> .merge_file_PbxwQ6
 qmd: "absolute completion 100"
 issues: []
 discussions: []

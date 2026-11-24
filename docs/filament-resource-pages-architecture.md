@@ -3,7 +3,7 @@ title: "filament resource pages architecture"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_HNdPMq
+<<<<<<< .merge_file_NdVOKy
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_fC68ZD
+>>>>>>> .merge_file_5cCbT8
 qmd: "filament resource pages architecture"
 issues: []
 discussions: []

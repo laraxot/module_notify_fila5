@@ -3,15 +3,21 @@ title: "appointment notifications"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_b6lgIG
 <<<<<<< .merge_file_mnNVbk
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_DjacNd
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_b6lgIG
 >>>>>>> .merge_file_oG4xiQ
+=======
+>>>>>>> .merge_file_DjacNd
 qmd: "appointment notifications"
 issues: []
 discussions: []

@@ -5,18 +5,24 @@ tags: [notify, docs, architecture]
 module: Notify
 created: 2026-07-20
 <<<<<<< HEAD
+<<<<<<< .merge_file_9vPMDW
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_7TfbeS
 updated: 2026-07-20
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_9vPMDW
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_7TfbeS
 qmd: "notify documentazione architecture readme architettura progetto - indice index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -62,11 +68,14 @@ e
 2. **[Strategia di Implementazione](../../architecture/xotbasepivot-strategy.md)** 📋
 2. **[Strategia di Implementazione](../../architecture/xotbasepivot-strategy.md)** 📋
 =======
+<<<<<<< .merge_file_9vPMDW
 <<<<<<< HEAD
 <<<<<<< HEAD
 2. **[Strategia di Implementazione](../../architecture/xotbasepivot-strategy.md)** 📋
 2. **[Strategia di Implementazione](../../architecture/xotbasepivot-strategy.md)** 📋
 =======
+=======
+>>>>>>> .merge_file_7TfbeS
 <<<<<<< .merge_file_w9p4vU
 2. **[Strategia di Implementazione](./xotbasepivot-strategy.md)** 📋
 =======
@@ -74,11 +83,14 @@ e
 2. **[Strategia di Implementazione](../../architecture/xotbasepivot-strategy.md)** 📋
 >>>>>>> .merge_file_mIknqO
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_9vPMDW
 =======
 2. **[Strategia di Implementazione](../../architecture/xotbasepivot-strategy.md)** 📋
 2. **[Strategia di Implementazione](../../architecture/xotbasepivot-strategy.md)** 📋
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_7TfbeS
    - Piano step-by-step (3-4 ore)
    - Moduli impattati (13 moduli, 26 file)
    - Script di migration automatici
@@ -166,15 +178,19 @@ Leggere in ordine:
 Seguire [xotbasepivot-strategy.md](../../architecture/xotbasepivot-strategy.md) step-by-step:
 Seguire [xotbasepivot-strategy.md](../../architecture/xotbasepivot-strategy.md) step-by-step:
 =======
+<<<<<<< .merge_file_9vPMDW
 <<<<<<< HEAD
 <<<<<<< HEAD
 Seguire [xotbasepivot-strategy.md](../../architecture/xotbasepivot-strategy.md) step-by-step:
 Seguire [xotbasepivot-strategy.md](../../architecture/xotbasepivot-strategy.md) step-by-step:
 =======
+=======
+>>>>>>> .merge_file_7TfbeS
 <<<<<<< .merge_file_w9p4vU
 Seguire [xotbasepivot-strategy.md](./xotbasepivot-strategy.md) step-by-step:
 =======
 Seguire [xotbasepivot-strategy.md](../../architecture/xotbasepivot-strategy.md) step-by-step:
+<<<<<<< .merge_file_9vPMDW
 Seguire [xotbasepivot-strategy.md](../../architecture/xotbasepivot-strategy.md) step-by-step:
 >>>>>>> .merge_file_mIknqO
 >>>>>>> laraxot/dev
@@ -182,6 +198,10 @@ Seguire [xotbasepivot-strategy.md](../../architecture/xotbasepivot-strategy.md) 
 Seguire [xotbasepivot-strategy.md](../../architecture/xotbasepivot-strategy.md) step-by-step:
 Seguire [xotbasepivot-strategy.md](../../architecture/xotbasepivot-strategy.md) step-by-step:
 >>>>>>> laraxot/dev
+=======
+Seguire [xotbasepivot-strategy.md](../../architecture/xotbasepivot-strategy.md) step-by-step:
+>>>>>>> .merge_file_mIknqO
+>>>>>>> .merge_file_7TfbeS
 >>>>>>> laraxot/dev
 
 1. ✅ Creare XotBasePivot (30 min)

@@ -3,15 +3,21 @@ title: "correzioni phpstan completate"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_jNNQII
 <<<<<<< .merge_file_cqQzPE
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_ff7GB7
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_jNNQII
 >>>>>>> .merge_file_POnv3b
+=======
+>>>>>>> .merge_file_ff7GB7
 qmd: "correzioni phpstan completate"
 issues: []
 discussions: []

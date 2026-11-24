@@ -4,24 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
-<<<<<<< .merge_file_QZLxnh
+<<<<<<< .merge_file_SQmDK0
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_n7by6K
+>>>>>>> .merge_file_j5yc57
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_QZLxnh
+<<<<<<< .merge_file_SQmDK0
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_n7by6K
+>>>>>>> .merge_file_j5yc57
 qmd: "master documentation index"
 issues: []
 discussions: []
@@ -87,19 +87,19 @@ status: draft
 - [Quality Reports](roadmap/quality.md)
 - [Quality Reports](./roadmap/quality.md)
 =======
-<<<<<<< .merge_file_QZLxnh
+<<<<<<< .merge_file_SQmDK0
 <<<<<<< HEAD
 <<<<<<< HEAD
 - [Quality Reports](roadmap/quality.md)
 - [Quality Reports](./roadmap/quality.md)
 =======
 =======
->>>>>>> .merge_file_n7by6K
+>>>>>>> .merge_file_j5yc57
 <<<<<<< .merge_file_ok6BMV
 - [Quality Reports](./reports/quality.md)
 =======
 - [Quality Reports](roadmap/quality.md)
-<<<<<<< .merge_file_QZLxnh
+<<<<<<< .merge_file_SQmDK0
 - [Quality Reports](./roadmap/quality.md)
 >>>>>>> .merge_file_44X0Lb
 >>>>>>> laraxot/dev
@@ -110,7 +110,7 @@ status: draft
 =======
 - [Quality Reports](./roadmap/quality.md)
 >>>>>>> .merge_file_44X0Lb
->>>>>>> .merge_file_n7by6K
+>>>>>>> .merge_file_j5yc57
 >>>>>>> laraxot/dev
 - [Performance Reports](./reports/performance.md)
 

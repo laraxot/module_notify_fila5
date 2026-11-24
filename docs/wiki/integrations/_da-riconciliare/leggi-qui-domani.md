@@ -4,18 +4,24 @@ type: concept
 tags: [leggi, qui, domani]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< .merge_file_Ph3EAZ
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_CTR6oF
 updated: 2026-07-14
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_Ph3EAZ
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_CTR6oF
 qmd: "leggi-qui-domani 📖 leggi qui domani mattina - 2 ottobre 2025"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
@@ -189,6 +195,7 @@ cd /var/www/_bases/<nome repitory>_mono/laravel
 
 ### Fine Giornata (update)
 <<<<<<< HEAD
+<<<<<<< .merge_file_Ph3EAZ
 <<<<<<< HEAD
 4. **[Master Roadmap](./roadmap-master-index.md)** - Aggiornare status
 =======
@@ -201,6 +208,12 @@ cd /var/www/_bases/<nome repitory>_mono/laravel
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+<<<<<<< .merge_file_sEDPAF
+4. **[Master Roadmap](./roadmap-master-index.md)** - Aggiornare status
+=======
+>>>>>>> .merge_file_CTR6oF
 >>>>>>> laraxot/dev
 4. **[Master Roadmap](../../../roadmap-master-index.md)** - Aggiornare status
 2. **[Xot Roadmap](../../../roadmap-and-issues.md)** - Errori dettagliati Xot
@@ -210,6 +223,7 @@ cd /var/www/_bases/<nome repitory>_mono/laravel
 4. **[Master Roadmap](../../../roadmap-master-index.md)** - Aggiornare status
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_Ph3EAZ
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
@@ -218,6 +232,10 @@ cd /var/www/_bases/<nome repitory>_mono/laravel
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_mCCltw
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_CTR6oF
 5. **[Analisi Completa](./analisi-completa.md)** - Executive summary
 
 ---
@@ -477,6 +495,7 @@ cd /var/www/_bases/<nome repitory>_mono/laravel
 
 ### Fine Giornata (update)
 <<<<<<< HEAD
+<<<<<<< .merge_file_Ph3EAZ
 <<<<<<< HEAD
 4. **[Master Roadmap](./roadmap-master-index.md)** - Aggiornare status
 5. **[Analisi Completa](./ANALISI-COMPLETA-2025-10-01.md)** - Executive summary
@@ -491,6 +510,13 @@ cd /var/www/_bases/<nome repitory>_mono/laravel
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+<<<<<<< .merge_file_sEDPAF
+4. **[Master Roadmap](./roadmap-master-index.md)** - Aggiornare status
+5. **[Analisi Completa](./ANALISI-COMPLETA-2025-10-01.md)** - Executive summary
+=======
+>>>>>>> .merge_file_CTR6oF
 >>>>>>> laraxot/dev
 4. **[Master Roadmap](../../../roadmap-master-index.md)** - Aggiornare status
 5. **[Analisi Completa](./ANALISI-COMPLETA.md)** - Executive summary
@@ -502,6 +528,7 @@ cd /var/www/_bases/<nome repitory>_mono/laravel
 5. **[Analisi Completa](../../../analisi-completa-ottobre-data.md)** - Executive summary
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_Ph3EAZ
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
@@ -510,6 +537,10 @@ cd /var/www/_bases/<nome repitory>_mono/laravel
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_mCCltw
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_CTR6oF
 
 ---
 

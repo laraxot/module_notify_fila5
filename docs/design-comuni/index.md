@@ -61,6 +61,7 @@ docs/
 - [Theme Analysis](./docs/theme/sixteen/analysis/)
 - [Homepage Results](./docs/theme/sixteen/analysis/results.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_zLGcLN
 <<<<<<< .merge_file_3TID8z
 - [Argomenti Analysis](./docs/design-comuni/pages/argomenti.md)
 =======
@@ -77,6 +78,12 @@ docs/
 - [Argomenti Analysis](./docs/design-comuni/pages/argomenti.md)
 =======
 >>>>>>> .merge_file_2rvOJw
+=======
+=======
+<<<<<<< .merge_file_LarcB7
+- [Argomenti Analysis](./docs/design-comuni/pages/argomenti.md)
+=======
+>>>>>>> .merge_file_rD66xy
 >>>>>>> laraxot/dev
 - [Argomenti Analysis](pages/argomenti.md)
 - [Theme Analysis](../theme/sixteen/analysis)
@@ -84,6 +91,7 @@ docs/
 - [Argomenti Analysis](./pages/argomenti.md)
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_zLGcLN
 <<<<<<< .merge_file_3TID8z
 <<<<<<< HEAD
 =======
@@ -97,6 +105,10 @@ docs/
 >>>>>>> .merge_file_gwl0NT
 >>>>>>> laraxot/dev
 >>>>>>> .merge_file_2rvOJw
+=======
+>>>>>>> .merge_file_gwl0NT
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_rD66xy
 
 ---
 

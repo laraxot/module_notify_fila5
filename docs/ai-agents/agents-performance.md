@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_0H8DMO
 <<<<<<< .merge_file_BJuVnW
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_wuovYq
+=======
+>>>>>>> .merge_file_eSCGrL
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_0H8DMO
 <<<<<<< .merge_file_BJuVnW
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_wuovYq
+=======
+>>>>>>> .merge_file_eSCGrL
 qmd: "agents performance"
 issues: []
 discussions: []
@@ -92,11 +98,15 @@ discussions: []
 - [Indice AGENTS](./agents-split-index.md)
 - [website-checklist.md](./website-checklist.md) - Checklist completa
 <<<<<<< HEAD
+<<<<<<< .merge_file_0H8DMO
 <<<<<<< .merge_file_BJuVnW
+=======
+>>>>>>> .merge_file_eSCGrL
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_0H8DMO
 <<<<<<< HEAD
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
@@ -110,11 +120,14 @@ discussions: []
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_eSCGrL
 - [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)
 =======
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
+<<<<<<< .merge_file_0H8DMO
 =======
 <<<<<<< HEAD
 - [AGENTS.md originale](../../agents.md)
@@ -123,6 +136,8 @@ discussions: []
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 >>>>>>> .merge_file_wuovYq
+=======
+>>>>>>> .merge_file_eSCGrL
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)

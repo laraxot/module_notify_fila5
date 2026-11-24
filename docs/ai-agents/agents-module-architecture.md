@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_ENoLKc
 <<<<<<< .merge_file_5vfBwM
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_q2Kp8r
+=======
+>>>>>>> .merge_file_Kg9eNC
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_ENoLKc
 <<<<<<< .merge_file_5vfBwM
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_q2Kp8r
+=======
+>>>>>>> .merge_file_Kg9eNC
 qmd: "agents module architecture"
 issues: []
 discussions: []
@@ -183,11 +189,15 @@ git rm path/to/submodule
 - [module-dependencies.md](./module-dependencies.md) - Più dettagliato
 - [git-submodules.md](./git-submodules.md) - Dettagli git
 <<<<<<< HEAD
+<<<<<<< .merge_file_ENoLKc
 <<<<<<< .merge_file_5vfBwM
+=======
+>>>>>>> .merge_file_Kg9eNC
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_ENoLKc
 <<<<<<< HEAD
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
@@ -201,11 +211,14 @@ git rm path/to/submodule
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_Kg9eNC
 - [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)
 =======
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
+<<<<<<< .merge_file_ENoLKc
 =======
 <<<<<<< HEAD
 - [AGENTS.md originale](../../agents.md)
@@ -214,6 +227,8 @@ git rm path/to/submodule
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 >>>>>>> .merge_file_q2Kp8r
+=======
+>>>>>>> .merge_file_Kg9eNC
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)

@@ -5,7 +5,15 @@ title: "immediate-actions-2025-01-27.deprecated"
 type: concept
 tags: [deprecated]
 created: 2026-07-14
+<<<<<<< .merge_file_t8VrxY
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_dPvh3c
 qmd: "immediate-actions-2025-01-27.deprecated deprecated"
 status: deprecated
 related:

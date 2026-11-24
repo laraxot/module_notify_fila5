@@ -4,18 +4,24 @@ type: concept
 tags: [master, documentation, index]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< .merge_file_yJcofu
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_V4WWbZ
 updated: 2026-07-14
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_yJcofu
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_V4WWbZ
 qmd: "master-documentation-index 📚 master documentation index"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
@@ -68,16 +74,22 @@ status: draft
 ### Per Sviluppatori
 - [Architecture Overview](./architecture/README.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_yJcofu
 - [Getting Started](./GETTING_STARTED.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_V4WWbZ
 =======
 <<<<<<< .merge_file_sgGvbU
 - [Getting Started](./GETTING_STARTED.md)
 =======
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_yJcofu
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_V4WWbZ
 - [Getting Started](../../../GETTING_STARTED.md)
 3. [Multi-Agent Collaboration](../../../multi-agent-collaboration.md) - Come lavorare con AI agents
 
@@ -86,6 +98,7 @@ status: draft
 - [Getting Started](../../../GETTING_STARTED.md)
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_yJcofu
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_rGUzFu
@@ -94,6 +107,10 @@ status: draft
 - [Getting Started](../../../GETTING_STARTED.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_rGUzFu
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_V4WWbZ
 - [Coding Standards](./conventions/README.md)
 
 ### Per AI Agents
@@ -102,11 +119,14 @@ status: draft
 - [Agent Coordination](../../../multi-agent-collaboration.md)
 - [Agent Coordination](../../../multi-agent-collaboration.md)
 =======
+<<<<<<< .merge_file_yJcofu
 <<<<<<< HEAD
 <<<<<<< HEAD
 - [Agent Coordination](../../../multi-agent-collaboration.md)
 - [Agent Coordination](../../../multi-agent-collaboration.md)
 =======
+=======
+>>>>>>> .merge_file_V4WWbZ
 <<<<<<< .merge_file_sgGvbU
 - [Agent Coordination](./multi-agent-collaboration.md)
 =======
@@ -114,10 +134,13 @@ status: draft
 - [Agent Coordination](../../../multi-agent-collaboration.md)
 >>>>>>> .merge_file_rGUzFu
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_yJcofu
 =======
 - [Agent Coordination](../../../multi-agent-collaboration.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_V4WWbZ
 - [OpenViking Context](../bashscripts/ai/openviking.md)
 
 ---
@@ -147,21 +170,29 @@ status: draft
 - [Multi-Agent Guide](../../../multi-agent-collaboration.md)
 - [Multi-Agent Guide](../../../multi-agent-collaboration.md)
 =======
+<<<<<<< .merge_file_yJcofu
 <<<<<<< HEAD
 <<<<<<< HEAD
 - [Multi-Agent Guide](../../../multi-agent-collaboration.md)
 - [Multi-Agent Guide](../../../multi-agent-collaboration.md)
 =======
+=======
+>>>>>>> .merge_file_V4WWbZ
 <<<<<<< .merge_file_sgGvbU
 - [Multi-Agent Guide](./multi-agent-collaboration.md)
 =======
 - [Multi-Agent Guide](../../../multi-agent-collaboration.md)
+<<<<<<< .merge_file_yJcofu
 - [Multi-Agent Guide](../../../multi-agent-collaboration.md)
 >>>>>>> .merge_file_rGUzFu
 >>>>>>> laraxot/dev
 =======
 - [Multi-Agent Guide](../../../multi-agent-collaboration.md)
 >>>>>>> laraxot/dev
+=======
+- [Multi-Agent Guide](../../../multi-agent-collaboration.md)
+>>>>>>> .merge_file_rGUzFu
+>>>>>>> .merge_file_V4WWbZ
 >>>>>>> laraxot/dev
 - [BMAD Framework](./bmad/README.md)
 - [GSD Workflow](./gsd/README.md)
@@ -174,21 +205,29 @@ status: draft
 - [Quality Reports](../../../roadmap/quality.md)
 - [Quality Reports](../../../roadmap/quality.md)
 =======
+<<<<<<< .merge_file_yJcofu
 <<<<<<< HEAD
 <<<<<<< HEAD
 - [Quality Reports](../../../roadmap/quality.md)
 - [Quality Reports](../../../roadmap/quality.md)
 =======
+=======
+>>>>>>> .merge_file_V4WWbZ
 <<<<<<< .merge_file_sgGvbU
 - [Quality Reports](./reports/quality.md)
 =======
 - [Quality Reports](../../../roadmap/quality.md)
+<<<<<<< .merge_file_yJcofu
 - [Quality Reports](../../../roadmap/quality.md)
 >>>>>>> .merge_file_rGUzFu
 >>>>>>> laraxot/dev
 =======
 - [Quality Reports](../../../roadmap/quality.md)
 >>>>>>> laraxot/dev
+=======
+- [Quality Reports](../../../roadmap/quality.md)
+>>>>>>> .merge_file_rGUzFu
+>>>>>>> .merge_file_V4WWbZ
 >>>>>>> laraxot/dev
 - [Performance Reports](./reports/performance.md)
 

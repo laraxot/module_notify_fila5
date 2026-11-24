@@ -3,7 +3,7 @@ title: "Database Directory Naming Convention Fix"
 type: concept
 tags: [database, directory, naming, fix]
 created: 2026-07-14
-<<<<<<< .merge_file_qLGVsD
+<<<<<<< .merge_file_6rTuWU
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-07-14
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_q5FgGk
+>>>>>>> .merge_file_BWJTAF
 qmd: "database-directory-naming-fix database directory naming convention fix"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]

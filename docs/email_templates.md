@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_QlSncU
 <<<<<<< .merge_file_OuxgAW
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_PgyHWd
+=======
+>>>>>>> .merge_file_wCJV4J
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_QlSncU
 <<<<<<< .merge_file_OuxgAW
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_PgyHWd
+=======
+>>>>>>> .merge_file_wCJV4J
 qmd: "email templates"
 issues: []
 discussions: []
@@ -341,6 +347,7 @@ php artisan tinker
 ### **Documentazione Tecnica**
 - [Documentazione Spatie Mail Templates](https://github.com/spatie/laravel-database-mail-templates)
 <<<<<<< HEAD
+<<<<<<< .merge_file_QlSncU
 <<<<<<< .merge_file_OuxgAW
 - [Gestione Traduzioni](../Lang/docs/translation_keys_best_practices.md)
 =======
@@ -348,6 +355,8 @@ php artisan tinker
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_PgyHWd
+=======
+>>>>>>> .merge_file_wCJV4J
 - [Gestione Traduzioni](../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 =======
 <<<<<<< HEAD
@@ -356,6 +365,7 @@ php artisan tinker
 - [Gestione Traduzioni](../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_QlSncU
 <<<<<<< .merge_file_OuxgAW
 =======
 - [Gestione Traduzioni](../Lang/docs/translation_keys_best_practices.md)
@@ -363,6 +373,8 @@ php artisan tinker
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_PgyHWd
+=======
+>>>>>>> .merge_file_wCJV4J
 - [Configurazione Email](../../../docs/email-configuration.md)
 - [SaluteOra: Missing Mail Template Error](../../SaluteOra/project_docs/errori/missing-mail-template-spatiemail.md) - **URGENT**
 - [Configurazione Email](../../../docs/email-configuration.md)- [SaluteOra: Missing Mail Template Error](../../SaluteOra/project_docs/errori/missing-mail-template-spatiemail.md) - **URGENT**
@@ -372,6 +384,7 @@ php artisan tinker
 ### **Documentazione Tecnica**
 - [Documentazione Spatie Mail Templates](https://github.com/spatie/laravel-database-mail-templates)
 <<<<<<< HEAD
+<<<<<<< .merge_file_QlSncU
 <<<<<<< .merge_file_OuxgAW
 - [Gestione Traduzioni](../Lang/project_docs/translation_keys_best_practices.md)
 =======
@@ -379,6 +392,8 @@ php artisan tinker
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_PgyHWd
+=======
+>>>>>>> .merge_file_wCJV4J
 - [Gestione Traduzioni](../Lang/project_docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 =======
 <<<<<<< HEAD
@@ -387,6 +402,7 @@ php artisan tinker
 - [Gestione Traduzioni](../Lang/project_docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_QlSncU
 <<<<<<< .merge_file_OuxgAW
 =======
 - [Gestione Traduzioni](../Lang/project_docs/translation_keys_best_practices.md)
@@ -394,6 +410,8 @@ php artisan tinker
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_PgyHWd
+=======
+>>>>>>> .merge_file_wCJV4J
 - [Configurazione Email](../../../project_docs/email-configuration.md)
 - [Documentazione Traduzioni](./translations.md)
 - [Proposta Slug Template](./email_template_slug_proposal.md)

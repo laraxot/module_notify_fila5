@@ -8,18 +8,24 @@ type: concept
 tags: [redundancy, notify, filament, templates]
 created: "2026-05-26"
 <<<<<<< HEAD
+<<<<<<< .merge_file_ZYaJ2W
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_9bT7e2
 updated: "2026-05-26"
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_ZYaJ2W
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_9bT7e2
 related:
   - ../../../redundancy-audit-2026-05-21.md
   - ../../redundancy-audit-notify.md
@@ -69,11 +75,14 @@ Nove file `*.php.up`: backup pre-migrazione Filament 3/5, **duplicano** classi e
 - [redundancy-audit-2026-05-21.md](../../redundancy-audit-2026-05-21.md): fragment email case, config annidate.
 - [redundancy-audit-2026-05-21.md](../../redundancy-audit-notify.md): fragment email case, config annidate.
 =======
+<<<<<<< .merge_file_ZYaJ2W
 <<<<<<< HEAD
 <<<<<<< HEAD
 - [redundancy-audit-2026-05-21.md](../../redundancy-audit-2026-05-21.md): fragment email case, config annidate.
 - [redundancy-audit-2026-05-21.md](../../redundancy-audit-notify.md): fragment email case, config annidate.
 =======
+=======
+>>>>>>> .merge_file_9bT7e2
 <<<<<<< .merge_file_TdywiV
 - [redundancy-audit-2026-05-21.md](../../../redundancy-audit-2026-05-21.md) — fragment email case, config annidate.
 =======
@@ -81,11 +90,14 @@ Nove file `*.php.up`: backup pre-migrazione Filament 3/5, **duplicano** classi e
 - [redundancy-audit-2026-05-21.md](../../redundancy-audit-notify.md): fragment email case, config annidate.
 >>>>>>> .merge_file_OPOubQ
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_ZYaJ2W
 =======
 - [redundancy-audit-2026-05-21.md](../../redundancy-audit-2026-05-21.md): fragment email case, config annidate.
 - [redundancy-audit-2026-05-21.md](../../redundancy-audit-notify.md): fragment email case, config annidate.
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_9bT7e2
 
 ## Collegamenti
 

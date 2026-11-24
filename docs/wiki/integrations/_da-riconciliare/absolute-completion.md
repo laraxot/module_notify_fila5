@@ -1,10 +1,28 @@
 ---
 title: "🏆 NOTIFY - COMPLETAMENTO ASSOLUTO 100%"
+<<<<<<< .merge_file_wHVPZu
 type: concept
 tags: [absolute, completion, 100]
 created: 2026-07-14
 updated: 2026-11-23
 qmd: "absolute-completion-100 🏆 laraxot - completamento assoluto 100%"
+=======
+<<<<<<< HEAD
+title: "🏆 <nome progetto> - COMPLETAMENTO ASSOLUTO 100%"
+type: concept
+tags: [absolute, completion, 100]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "absolute-completion-100 🏆 laraxot - completamento assoluto 100%"
+qmd: "absolute-completion-100 🏆 <nome progetto> - completamento assoluto 100%"
+=======
+type: concept
+tags: [absolute, completion, 100]
+created: 2026-07-14
+updated: 2026-11-23
+qmd: "absolute-completion-100 🏆 laraxot - completamento assoluto 100%"
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_CtiwfN
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
@@ -13,10 +31,13 @@ related:
   - "./00-index.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+<<<<<<< .merge_file_wHVPZu
 <<<<<<< HEAD
   - "./acronym-naming-conventions.md"
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_CtiwfN
   - "./acronym-naming-conventions.md"
 =======
 >>>>>>> laraxot/dev

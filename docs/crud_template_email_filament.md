@@ -3,15 +3,21 @@ title: "crud template email filament"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_Bb5OYm
 <<<<<<< .merge_file_tpyU4l
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_0rht1A
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_Bb5OYm
 >>>>>>> .merge_file_nbzM2K
+=======
+>>>>>>> .merge_file_0rht1A
 qmd: "crud template email filament"
 issues: []
 discussions: []

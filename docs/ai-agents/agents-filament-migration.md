@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_FRabQc
 <<<<<<< .merge_file_VDWdqE
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_STs1VJ
+=======
+>>>>>>> .merge_file_6kMC66
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_FRabQc
 <<<<<<< .merge_file_VDWdqE
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_STs1VJ
+=======
+>>>>>>> .merge_file_6kMC66
 qmd: "agents filament migration"
 issues: []
 discussions: []
@@ -117,6 +123,7 @@ composer remove filament/upgrade --dev
 - [Indice AGENTS](./agents-split-index.md)
 - [filament-patterns.md](./filament-patterns.md) - Pattern Filament
 <<<<<<< HEAD
+<<<<<<< .merge_file_FRabQc
 <<<<<<< .merge_file_VDWdqE
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
@@ -141,13 +148,20 @@ composer remove filament/upgrade --dev
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 =======
+- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](../../AGENTS.md)
+>>>>>>> .merge_file_6kMC66
+=======
 <<<<<<< HEAD
 - [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)
 =======
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
+<<<<<<< .merge_file_FRabQc
 >>>>>>> .merge_file_STs1VJ
+=======
+>>>>>>> .merge_file_6kMC66
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)

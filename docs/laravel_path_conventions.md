@@ -3,7 +3,7 @@ title: "laravel path conventions"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_NBsEOT
+<<<<<<< .merge_file_X4bQPK
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_JhVoao
+>>>>>>> .merge_file_5yO7Ii
 qmd: "laravel path conventions"
 issues: []
 discussions: []

@@ -8,18 +8,24 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< .merge_file_12A4Ul
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_aJhbd3
 updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_12A4Ul
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_aJhbd3
 ---
 
 # 📊 Status Pagina Login - Verifica Tecnica
@@ -311,10 +317,13 @@ Password: password
 ## 📚 Documentazione Correlata
 
 <<<<<<< HEAD
+<<<<<<< .merge_file_12A4Ul
 1. **[Widget Rendering Analysis](../laravel/Modules/User/docs/widget_rendering_analysis.md)**
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_aJhbd3
 1. **[Widget Rendering Analysis](../laravel/Modules/User/docs/WIDGET_RENDERING_ANALYSIS.md)**
 =======
 <<<<<<< HEAD
@@ -323,10 +332,13 @@ Password: password
 1. **[Widget Rendering Analysis](../laravel/Modules/User/docs/WIDGET_RENDERING_ANALYSIS.md)**
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_12A4Ul
 =======
 1. **[Widget Rendering Analysis](../laravel/Modules/User/docs/widget_rendering_analysis.md)**
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_aJhbd3
    - Analisi completa architettura LoginWidget
    - Diagrammi flusso
    - Best practices
@@ -368,6 +380,7 @@ Password: password
 
 
 =======
+<<<<<<< .merge_file_12A4Ul
 <<<<<<< HEAD
 <<<<<<< HEAD
 
@@ -376,4 +389,6 @@ Password: password
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_aJhbd3
 >>>>>>> laraxot/dev

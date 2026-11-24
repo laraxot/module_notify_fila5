@@ -3,7 +3,7 @@ title: "integrazioni"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_CFpyc3
+<<<<<<< .merge_file_Jn1UWx
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_Tn9Ay1
+>>>>>>> .merge_file_lxLMkc
 qmd: "integrazioni"
 issues: []
 discussions: []

@@ -3,7 +3,7 @@ title: "🔧 Fix Traduzioni Pagina Login"
 type: concept
 tags: [login, page, translation, fix]
 created: 2026-07-14
-<<<<<<< .merge_file_RlW8rV
+<<<<<<< .merge_file_9aybdq
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-07-14
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_N23qQz
+>>>>>>> .merge_file_13Dy2y
 qmd: "login-page-translation-fix 🔧 fix traduzioni pagina login"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -20,7 +20,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-<<<<<<< .merge_file_RlW8rV
+<<<<<<< .merge_file_9aybdq
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
 <<<<<<< HEAD
@@ -30,7 +30,7 @@ related:
 =======
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
->>>>>>> .merge_file_N23qQz
+>>>>>>> .merge_file_13Dy2y
   - "./acronym-naming-conventions.md"
 =======
 >>>>>>> laraxot/dev

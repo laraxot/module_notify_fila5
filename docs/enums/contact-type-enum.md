@@ -3,15 +3,21 @@ title: "contact type enum"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_eeP0wA
 <<<<<<< .merge_file_QHE8CN
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_OmLZE5
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_eeP0wA
 >>>>>>> .merge_file_z3cljI
+=======
+>>>>>>> .merge_file_OmLZE5
 qmd: "contact type enum"
 issues: []
 discussions: []

@@ -3,15 +3,21 @@ title: "dto structure conventions"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_tXQ0LW
 <<<<<<< .merge_file_XnW9eY
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_k11K96
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_tXQ0LW
 >>>>>>> .merge_file_dqS78l
+=======
+>>>>>>> .merge_file_k11K96
 qmd: "dto structure conventions"
 issues: []
 discussions: []

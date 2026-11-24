@@ -3,7 +3,15 @@ title: "MODULES VALIDATION REPORT 2025 10 02"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_McZo2n
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_846HBg
 qmd: "MODULES VALIDATION REPORT 2025 10 02"
 issues: []
 discussions: []
@@ -16,10 +24,13 @@ discussions: []
 **Validation Level**: PHPStan Level 9 (Maximum)  
 **Status**: ✅ **ALL MODULES VALIDATED**
 
+<<<<<<< .merge_file_McZo2n
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_846HBg
 ---
 
 title: "MODULES VALIDATION REPORT 2025 10 02"
@@ -45,6 +56,7 @@ This report documents the comprehensive validation of multiple Laravel modules a
 
 ---
 
+<<<<<<< .merge_file_McZo2n
 <<<<<<< HEAD
 =======
 =======
@@ -53,6 +65,8 @@ This report documents the comprehensive validation of multiple Laravel modules a
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_846HBg
 ## 🎯 Module 1: Fixcity - Civic Reporting System
 
 ### Validation Results ✅

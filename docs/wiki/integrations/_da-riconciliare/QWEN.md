@@ -8,18 +8,24 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< .merge_file_YGYHzt
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_TeXfU9
 updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_YGYHzt
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_TeXfU9
 status: superseded
 superseded_by: qwen.md
 ---
@@ -36,6 +42,7 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [Tema & Vite](./.agents/docs/main-rules/qwen-theme-vite.md)
 - [Architettura](./.agents/docs/main-rules/qwen-architecture.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_YGYHzt
 - [Regole Critiche](../../../ai-agents/qwen-critical-rules.md): body plain, header parity, stepper responsive, multilingual
 - [Filament Wizard Rule](./laravel/Modules/<nome progetto>/docs/filament-wizard-rule.md): NO Blade step management, use Filament Wizard Schema
 - [Module Boundary Philosophy](./laravel/Modules/<nome progetto>/docs/MODULE-BOUNDARY-PHILOSOPHY.md): Geo OWNS geolocation, NO Blade::render hacks, use AddressInput
@@ -44,6 +51,8 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_TeXfU9
 =======
 <<<<<<< .merge_file_oYEhP5
 - [Regole Critiche](./.agents/docs/main-rules/qwen-critical-rules.md) — body plain, header parity, stepper responsive, multilingual
@@ -56,8 +65,11 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 =======
 >>>>>>> laraxot/dev
 - [Regole Critiche](../../../ai-agents/qwen-critical-rules.md): body plain, header parity, stepper responsive, multilingual
+<<<<<<< .merge_file_YGYHzt
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_TeXfU9
 - [Regole Critiche](../../../ai-agents/qwen-critical-rules.md): body plain, header parity, stepper responsive, multilingual
 - [Filament Wizard Rule](./laravel/Modules/App/docs/filament-wizard-rule.md): NO Blade step management, use Filament Wizard Schema
 - [Module Boundary Philosophy](./laravel/Modules/App/docs/MODULE-BOUNDARY-PHILOSOPHY.md): Geo OWNS geolocation, NO Blade::render hacks, use AddressInput
@@ -68,6 +80,7 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [Token Efficiency](../../../token-efficiency-religion.md): Reduce tokens 50-90% via grep-first, diffs, scoping, tables, batch
 - [LLM Wiki Pattern](../../README.md): Karpathy-style persistent knowledge base with raw/wiki/AGENTS architecture
 <<<<<<< HEAD
+<<<<<<< .merge_file_YGYHzt
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_ir5vwN
@@ -75,6 +88,11 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_ir5vwN
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_TeXfU9
 
 ---
 **See also:**
@@ -157,9 +175,12 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [Architettura](./.agents/docs/main-rules/qwen-architecture.md)
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_YGYHzt
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
+=======
+>>>>>>> .merge_file_TeXfU9
 <<<<<<< .merge_file_oYEhP5
 - [Regole Critiche](./.agents/docs/main-rules/qwen-critical-rules.md) — body plain, header parity, stepper responsive, multilingual
 - [Filament Wizard Rule](./laravel/Modules/<nome progetto>/docs/filament-wizard-rule.md) — NO Blade step management, use Filament Wizard Schema
@@ -168,8 +189,11 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [LLM Wiki Pattern](./docs/wiki/README.md) — Karpathy-style persistent knowledge base with raw/wiki/AGENTS architecture
 =======
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_YGYHzt
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_TeXfU9
 - [Regole Critiche](../../../ai-agents/qwen-critical-rules.md): body plain, header parity, stepper responsive, multilingual
 - [Filament Wizard Rule](./laravel/Modules/<nome progetto>/docs/filament-wizard-rule.md): NO Blade step management, use Filament Wizard Schema
 - [Module Boundary Philosophy](./laravel/Modules/<nome progetto>/docs/MODULE-BOUNDARY-PHILOSOPHY.md): Geo OWNS geolocation, NO Blade::render hacks, use AddressInput
@@ -183,6 +207,7 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [LLM Wiki Pattern](../../README.md): Karpathy-style persistent knowledge base with raw/wiki/AGENTS architecture
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_YGYHzt
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
@@ -191,6 +216,10 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_ir5vwN
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_TeXfU9
 
 ---
 **See also:**

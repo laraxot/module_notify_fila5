@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_FE7AX0
 <<<<<<< .merge_file_QHVhYt
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_o0ISzI
+=======
+>>>>>>> .merge_file_PtmK6b
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_FE7AX0
 <<<<<<< .merge_file_QHVhYt
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_o0ISzI
+=======
+>>>>>>> .merge_file_PtmK6b
 qmd: "MODULAR DOCUMENTATION REFACTORING"
 issues: []
 discussions: []
@@ -33,6 +39,7 @@ discussions: []
 **Stato**: ✅ COMPLETATO  
 **Principio**: "Boy Scout Rule - Lascia i file migliori di come li hai trovati"
 
+<<<<<<< .merge_file_FE7AX0
 <<<<<<< .merge_file_QHVhYt
 <<<<<<< HEAD
 =======
@@ -40,6 +47,8 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_o0ISzI
+=======
+>>>>>>> .merge_file_PtmK6b
 ---
 
 title: "MODULAR DOCUMENTATION REFACTORING"
@@ -56,6 +65,7 @@ Organizzare la documentazione AI agents in file modulari più piccoli e gestibil
 
 ---
 
+<<<<<<< .merge_file_FE7AX0
 <<<<<<< .merge_file_QHVhYt
 <<<<<<< HEAD
 =======
@@ -66,12 +76,15 @@ Organizzare la documentazione AI agents in file modulari più piccoli e gestibil
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_o0ISzI
+=======
+>>>>>>> .merge_file_PtmK6b
 ## 📊 PRIMA vs DOPO
 
 ### Prima (File Grandi)
 ```
 AGENTS.md      - 104 righe  ❌ Troppo grande
 <<<<<<< HEAD
+<<<<<<< .merge_file_FE7AX0
 <<<<<<< .merge_file_QHVhYt
 QWEN.md        - 890 righe  ❌ Enorme
 CLAUDE.md      - 592 righe  ❌ Difficile da navigare
@@ -80,10 +93,13 @@ GEMINI.md      - 369 righe  ❌ Contenuti mischiati
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
+>>>>>>> .merge_file_PtmK6b
+=======
 QWEN.md        - 890 righe  ❌ Enorme
 CLAUDE.md      - 592 righe  ❌ Difficile da navigare
 GEMINI.md      - 369 righe  ❌ Contenuti mischiati
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_FE7AX0
 =======
 >>>>>>> .merge_file_o0ISzI
 =======
@@ -95,6 +111,8 @@ GEMINI.md      - 369 righe  ❌ Contenuti mischiati
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_o0ISzI
+=======
+>>>>>>> .merge_file_PtmK6b
 qwen.md        - 890 righe  ❌ Enorme
 CLAUDE.md      - 592 righe  ❌ Difficile da navigare
 gemini.md      - 369 righe  ❌ Contenuti mischiati
@@ -175,6 +193,7 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 # AGENTS.md (compatto)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_FE7AX0
 <<<<<<< .merge_file_QHVhYt
 <<<<<<< HEAD
 # AGENTS.md (compatto)
@@ -182,11 +201,14 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_o0ISzI
+=======
+>>>>>>> .merge_file_PtmK6b
 # agents.md (compatto)
 =======
 # AGENTS.md (compatto)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_FE7AX0
 <<<<<<< .merge_file_QHVhYt
 =======
 # agents.md (compatto)
@@ -194,6 +216,8 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_o0ISzI
+=======
+>>>>>>> .merge_file_PtmK6b
 ## Contenuto Diviso
 | Sezione | File |
 |---------|------|
@@ -207,6 +231,7 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 # .agents/docs/overview/agents-overview.md
 ## Riferimenti
 <<<<<<< HEAD
+<<<<<<< .merge_file_FE7AX0
 <<<<<<< .merge_file_QHVhYt
 - [agents.md](../../agents.md) - File originale compatto
 - [QWEN.md](../../qwen.md) - Contesto Qwen Code
@@ -216,6 +241,8 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_o0ISzI
+=======
+>>>>>>> .merge_file_PtmK6b
 - [AGENTS.md](../../AGENTS.md) - File originale compatto
 =======
 <<<<<<< HEAD
@@ -226,6 +253,7 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 - [AGENTS.md](../../AGENTS.md) - File originale compatto
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_FE7AX0
 <<<<<<< .merge_file_QHVhYt
 =======
 - [agents.md](../../agents.md) - File originale compatto
@@ -235,6 +263,8 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_o0ISzI
+=======
+>>>>>>> .merge_file_PtmK6b
 - [qwen.md](../../qwen.md) - Contesto Qwen Code
 ```
 
@@ -319,6 +349,7 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 ### File Originali (Compatti)
 - `AGENTS.md` - Link a tutti i moduli
 <<<<<<< HEAD
+<<<<<<< .merge_file_FE7AX0
 <<<<<<< .merge_file_QHVhYt
 - `QWEN.md` - Contesto Qwen Code
 - `CLAUDE.md` - Claude-specific patterns
@@ -329,10 +360,13 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 =======
 >>>>>>> .merge_file_o0ISzI
 =======
+>>>>>>> .merge_file_PtmK6b
+=======
 - `QWEN.md` - Contesto Qwen Code
 - `CLAUDE.md` - Claude-specific patterns
 - `GEMINI.md` - Gemini-specific patterns
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_FE7AX0
 <<<<<<< .merge_file_QHVhYt
 =======
 - `QWEN.md` - Contesto Qwen Code
@@ -342,6 +376,8 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_o0ISzI
+=======
+>>>>>>> .merge_file_PtmK6b
 - `qwen.md` - Contesto Qwen Code
 - `CLAUDE.md` - Claude-specific patterns
 - `gemini.md` - Gemini-specific patterns

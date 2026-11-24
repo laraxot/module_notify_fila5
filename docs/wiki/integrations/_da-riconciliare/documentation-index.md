@@ -8,18 +8,24 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< .merge_file_cUkXTK
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_S68HLd
 updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_cUkXTK
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_S68HLd
 status: draft
 ---
 
@@ -62,11 +68,14 @@ status: draft
 - [Database Schema](../../schema.md) - Schema database
 - [Database Schema](../../schema.md) - Schema database
 =======
+<<<<<<< .merge_file_cUkXTK
 <<<<<<< HEAD
 <<<<<<< HEAD
 - [Database Schema](../../schema.md) - Schema database
 - [Database Schema](../../schema.md) - Schema database
 =======
+=======
+>>>>>>> .merge_file_S68HLd
 <<<<<<< .merge_file_BMN64h
 - [Database Schema](./database/schema.md) - Schema database
 =======
@@ -74,10 +83,13 @@ status: draft
 - [Database Schema](../../schema.md) - Schema database
 >>>>>>> .merge_file_vDpII0
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_cUkXTK
 =======
 - [Database Schema](../../schema.md) - Schema database
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_S68HLd
 - [API Documentation](./api/README.md) - Documentazione API
 - [Security](./security/README.md) - Sicurezza e conformità
 
@@ -241,6 +253,7 @@ status: draft
 ### Coding Guidelines
 - [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
 <<<<<<< HEAD
+<<<<<<< .merge_file_cUkXTK
 - [Laravel Best Practices](./standards/laravel.md) - Best practices Laravel
 =======
 <<<<<<< HEAD
@@ -250,6 +263,12 @@ status: draft
 - [Laravel Best Practices](./standards/laravel.md) - Best practices Laravel
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+<<<<<<< .merge_file_BMN64h
+- [Laravel Best Practices](./standards/laravel.md) - Best practices Laravel
+=======
+>>>>>>> .merge_file_S68HLd
 >>>>>>> laraxot/dev
 - [Laravel Best Practices](../../../html2pdf/laravel.md) - Best practices Laravel
 - [Environment Setup](../../../ai-agents/setup.md) - Configurazione ambiente
@@ -261,6 +280,7 @@ status: draft
 - [Laravel Best Practices](../../../html2pdf/laravel.md) - Best practices Laravel
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_cUkXTK
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_vDpII0
@@ -269,6 +289,10 @@ status: draft
 - [Laravel Best Practices](../../../html2pdf/laravel.md) - Best practices Laravel
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_vDpII0
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_S68HLd
 - [Filament Guidelines](./standards/filament.md) - Linee guida Filament
 - [Blade Components](./standards/blade.md) - Componenti Blade
 
@@ -278,11 +302,14 @@ status: draft
 - [Testing Strategy](../../../strategy.md) - Strategia testing
 - [Testing Strategy](../../../strategy.md) - Strategia testing
 =======
+<<<<<<< .merge_file_cUkXTK
 <<<<<<< HEAD
 <<<<<<< HEAD
 - [Testing Strategy](../../../strategy.md) - Strategia testing
 - [Testing Strategy](../../../strategy.md) - Strategia testing
 =======
+=======
+>>>>>>> .merge_file_S68HLd
 <<<<<<< .merge_file_BMN64h
 - [Testing Strategy](./testing/strategy.md) - Strategia testing
 =======
@@ -290,10 +317,13 @@ status: draft
 - [Testing Strategy](../../../strategy.md) - Strategia testing
 >>>>>>> .merge_file_vDpII0
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_cUkXTK
 =======
 - [Testing Strategy](../../../strategy.md) - Strategia testing
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_S68HLd
 - [CI/CD Pipeline](./ci-cd/README.md) - Continuous integration
 
 ---
@@ -338,11 +368,14 @@ status: draft
 - [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
 - [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
 =======
+<<<<<<< .merge_file_cUkXTK
 <<<<<<< HEAD
 <<<<<<< HEAD
 - [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
 - [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
 =======
+=======
+>>>>>>> .merge_file_S68HLd
 <<<<<<< .merge_file_BMN64h
 - [Usage Analytics](./analytics/usage.md) - Analisi utilizzo
 =======
@@ -350,10 +383,13 @@ status: draft
 - [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
 >>>>>>> .merge_file_vDpII0
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_cUkXTK
 =======
 - [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_S68HLd
 - [Business Metrics](./analytics/business.md) - Metriche business
 
 ---
@@ -365,21 +401,29 @@ status: draft
 - [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 - [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 =======
+<<<<<<< .merge_file_cUkXTK
 <<<<<<< HEAD
 <<<<<<< HEAD
 - [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 - [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 =======
+=======
+>>>>>>> .merge_file_S68HLd
 <<<<<<< .merge_file_BMN64h
 - [Security Guidelines](./security/guidelines.md) - Linee guida sicurezza
 =======
 - [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
+<<<<<<< .merge_file_cUkXTK
 - [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 >>>>>>> .merge_file_vDpII0
 >>>>>>> laraxot/dev
 =======
 - [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 >>>>>>> laraxot/dev
+=======
+- [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
+>>>>>>> .merge_file_vDpII0
+>>>>>>> .merge_file_S68HLd
 >>>>>>> laraxot/dev
 - [GDPR Compliance](./security/gdpr.md) - Conformità GDPR
 - [Authentication](./security/authentication.md) - Sistema autenticazione

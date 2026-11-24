@@ -3,15 +3,21 @@ title: "dry composition"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_8uMa63
 <<<<<<< .merge_file_V1Lsit
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_K5EleP
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_8uMa63
 >>>>>>> .merge_file_UeVpgr
+=======
+>>>>>>> .merge_file_K5EleP
 qmd: "dry composition"
 issues: []
 discussions: []
@@ -218,6 +224,7 @@ Prima di creare una bulk action:
 - [Actions Calling Actions Pattern](./actions-calling-actions-pattern.md) - Pattern per chiamare Actions con `app()`
 - [SendNotificationBulkAction](./send-notification-bulk-action.md) - Implementazione completa
 - [Geo Module Architectural Philosophy](../geo/docs/architectural-philosophy.md) - Filosofia architetturale modulare
+<<<<<<< .merge_file_8uMa63
 <<<<<<< .merge_file_V1Lsit
 <<<<<<< HEAD
 =======
@@ -225,6 +232,8 @@ Prima di creare una bulk action:
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_UeVpgr
+=======
+>>>>>>> .merge_file_K5EleP
 
 ---
 

@@ -3,15 +3,21 @@ title: "filament extension rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_pprpYL
+<<<<<<< .merge_file_p1SX5u
+<<<<<<< .merge_file_gof3Ii
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_d8SXQr
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_e7k8Or
+<<<<<<< .merge_file_p1SX5u
+>>>>>>> .merge_file_eiKeIy
+=======
+>>>>>>> .merge_file_d8SXQr
 qmd: "filament extension rules"
 issues: []
 discussions: []

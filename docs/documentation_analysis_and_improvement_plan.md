@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_zMCoAP
 <<<<<<< .merge_file_46VDLk
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_L7N41W
+=======
+>>>>>>> .merge_file_XeWgWu
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_zMCoAP
 <<<<<<< .merge_file_46VDLk
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_L7N41W
+=======
+>>>>>>> .merge_file_XeWgWu
 qmd: "documentation analysis and improvement plan"
 issues: []
 discussions: []
@@ -205,6 +211,7 @@ The FixCity platform has extensive documentation across modules and themes, but 
 3. **Update Governance**
    - Finalize documentation governance
 <<<<<<< HEAD
+<<<<<<< .merge_file_zMCoAP
 <<<<<<< .merge_file_46VDLk
    - add to agents.md
 =======
@@ -212,12 +219,15 @@ The FixCity platform has extensive documentation across modules and themes, but 
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_L7N41W
+=======
+>>>>>>> .merge_file_XeWgWu
    - Add to AGENTS.md
    - Add to AGENTS.md
 =======
 <<<<<<< HEAD
    - add to agents.md
 =======
+<<<<<<< .merge_file_zMCoAP
 <<<<<<< .merge_file_46VDLk
    - Add to AGENTS.md
    - Add to AGENTS.md
@@ -229,6 +239,10 @@ The FixCity platform has extensive documentation across modules and themes, but 
    - Add to AGENTS.md
    - Add to AGENTS.md
 >>>>>>> .merge_file_L7N41W
+=======
+   - Add to AGENTS.md
+   - Add to AGENTS.md
+>>>>>>> .merge_file_XeWgWu
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
    - Add to .windsurfrules
@@ -471,12 +485,15 @@ echo "  snake_case: $(find laravel/Modules/*/docs/ -name '*_*.md' | wc -l)"
 - [DOCUMENTATION_GOVERNANCE.md](documentation_governance.md) - Governance framework
 <<<<<<< HEAD
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
+<<<<<<< .merge_file_zMCoAP
 <<<<<<< .merge_file_46VDLk
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
+=======
+>>>>>>> .merge_file_XeWgWu
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
 =======
 <<<<<<< HEAD
@@ -487,6 +504,7 @@ echo "  snake_case: $(find laravel/Modules/*/docs/ -name '*_*.md' | wc -l)"
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_zMCoAP
 =======
 - [AGENTS.md](../../../agents.md) - Agent guidelines
 - [agents.md](../../../agents.md) - Agent guidelines
@@ -502,6 +520,8 @@ echo "  snake_case: $(find laravel/Modules/*/docs/ -name '*_*.md' | wc -l)"
 >>>>>>> .merge_file_L7N41W
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_XeWgWu
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
 
 ---

@@ -3,15 +3,21 @@ title: "contact extraction pattern"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_FnK7Wq
 <<<<<<< .merge_file_XJG5c3
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_l7CATy
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_FnK7Wq
 >>>>>>> .merge_file_vyvaMv
+=======
+>>>>>>> .merge_file_l7CATy
 qmd: "contact extraction pattern"
 issues: []
 discussions: []

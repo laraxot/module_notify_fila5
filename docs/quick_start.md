@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_kEuXLM
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_TcjOJA
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_kEuXLM
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_TcjOJA
 qmd: "quick start"
 issues: []
 discussions: []
@@ -514,7 +520,10 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 ### Regole Progetto
 - **[Laraxot Rules](./.windsurf/rules/user_15338591596331277449.md)**
 <<<<<<< HEAD
+<<<<<<< .merge_file_kEuXLM
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_TcjOJA
 - **[Code Quality](ai-agents/code-quality.md)**
 - **[Code Quality](./ai-agents/code-quality.md)**
 =======
@@ -522,12 +531,17 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 - **[Code Quality](./.windsurf/rules/code-quality.md)**
 =======
 - **[Code Quality](ai-agents/code-quality.md)**
+<<<<<<< .merge_file_kEuXLM
 - **[Code Quality](./ai-agents/code-quality.md)**
 >>>>>>> .merge_file_be5yxr
 >>>>>>> laraxot/dev
 =======
 - **[Code Quality](ai-agents/code-quality.md)**
 - **[Code Quality](./ai-agents/code-quality.md)**
+=======
+- **[Code Quality](./ai-agents/code-quality.md)**
+>>>>>>> .merge_file_be5yxr
+>>>>>>> .merge_file_TcjOJA
 >>>>>>> laraxot/dev
 - **[Project Rules](./.windsurf/rules/project-rules.md)**
 

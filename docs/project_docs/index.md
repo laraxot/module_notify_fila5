@@ -1,8 +1,11 @@
 ---
 title: "📚 Documentation Index - FixCity Project"
+<<<<<<< .merge_file_uxZbEm
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_fmAaca
 title: "📚 Documentation Index - Notify Project"
 =======
 >>>>>>> laraxot/dev
@@ -12,11 +15,14 @@ tags: [notify, docs, project_docs]
 module: Notify
 created: 2026-07-20
 <<<<<<< HEAD
+<<<<<<< .merge_file_uxZbEm
 updated: 2026-11-23
 qmd: "notify documentazione project_docs index 📚 documentation index - fixcity project index readme frontmatter qmd search"
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_fmAaca
 updated: 2026-07-20
 qmd: "notify documentazione project_docs index 📚 documentation index - fixcity project index readme frontmatter qmd search"
 qmd: "notify documentazione project_docs index 📚 documentation index - laraxot project index readme frontmatter qmd search"
@@ -24,11 +30,14 @@ qmd: "notify documentazione project_docs index 📚 documentation index - laraxo
 updated: 2026-11-23
 qmd: "notify documentazione project_docs index 📚 documentation index - fixcity project index readme frontmatter qmd search"
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_uxZbEm
 =======
 updated: 2026-11-23
 qmd: "notify documentazione project_docs index 📚 documentation index - fixcity project index readme frontmatter qmd search"
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_fmAaca
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
 discussions:
@@ -203,23 +212,30 @@ Each module has a `docs/` directory containing:
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_uxZbEm
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_fmAaca
 - [Code Quality Analysis](../Themes/Sixteen/docs/code_quality_analysis.md)
 - [README](../Themes/Sixteen/docs/README.md)
 - [Roadmap 2025](../Themes/Sixteen/docs/roadmap_2025.md)
 
 ### TwentyOne Theme
 - [Code Quality Analysis](../Themes/TwentyOne/docs/code_quality_analysis.md)
+<<<<<<< .merge_file_uxZbEm
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_fmAaca
 >>>>>>> laraxot/dev
 - [Code Quality Analysis](../Themes/Sixteen/docs/CODE_QUALITY_ANALYSIS.md)
 - [README](../Themes/Sixteen/docs/README.md)
@@ -229,11 +245,14 @@ Each module has a `docs/` directory containing:
 - [Code Quality Analysis](../Themes/TwentyOne/docs/CODE_QUALITY_ANALYSIS.md)
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_uxZbEm
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_fmAaca
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 
@@ -282,6 +301,7 @@ Each module has a `docs/` directory containing:
 ### For Developers
 - README.md
 <<<<<<< HEAD
+<<<<<<< .merge_file_uxZbEm
 <<<<<<< HEAD
 - CONTRIBUTING.md
 - architecture.md
@@ -295,6 +315,17 @@ Each module has a `docs/` directory containing:
 >>>>>>> laraxot/dev
 =======
 - contributing.md
+=======
+- CONTRIBUTING.md
+- architecture.md
+=======
+<<<<<<< HEAD
+- contributing.md
+=======
+- CONTRIBUTING.md
+- architecture.md
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_fmAaca
 >>>>>>> laraxot/dev
 - architecture.md
 - Module documentation
@@ -304,12 +335,15 @@ Each module has a `docs/` directory containing:
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_uxZbEm
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_fmAaca
 - mission_accomplished.md
 - project_completion_certificate.md
 - excellence-achievement-caps.md
@@ -322,11 +356,15 @@ Each module has a `docs/` directory containing:
 ### For New Contributors
 - README.md
 - contributing.md
+<<<<<<< .merge_file_uxZbEm
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_fmAaca
 >>>>>>> laraxot/dev
 - MISSION_ACCOMPLISHED.md
 - PROJECT_COMPLETION_CERTIFICATE.md
@@ -344,11 +382,14 @@ Each module has a `docs/` directory containing:
 - CONTRIBUTING.md
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_uxZbEm
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_fmAaca
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - Module documentation
@@ -380,6 +421,10 @@ Each module has a `docs/` directory containing:
 ### By Topic
 
 **Architecture & Design:**
+<<<<<<< .merge_file_uxZbEm
+=======
+- architecture.md
+>>>>>>> .merge_file_fmAaca
 - architecture.md
 <<<<<<< HEAD
 - architecture.md
@@ -394,10 +439,13 @@ Each module has a `docs/` directory containing:
 
 **Quality & Metrics:**
 <<<<<<< HEAD
+<<<<<<< .merge_file_uxZbEm
 - quality_dashboard.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_fmAaca
 - QUALITY_DASHBOARD.md
 =======
 <<<<<<< HEAD
@@ -406,15 +454,19 @@ Each module has a `docs/` directory containing:
 - QUALITY_DASHBOARD.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_uxZbEm
 =======
 - quality_dashboard.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_fmAaca
 - Cyclomatic complexity reports
 - Test coverage reports
 
 **Refactoring:**
 <<<<<<< HEAD
+<<<<<<< .merge_file_uxZbEm
 - final_refactoring_report.md
 - complete_refactoring_analysis.md
 =======
@@ -434,6 +486,17 @@ Each module has a `docs/` directory containing:
 =======
 - final_refactoring_report.md
 - complete_refactoring_analysis.md
+=======
+- FINAL_REFACTORING_REPORT.md
+- COMPLETE_REFACTORING_ANALYSIS.md
+=======
+<<<<<<< HEAD
+- final_refactoring_report.md
+- complete_refactoring_analysis.md
+=======
+- FINAL_REFACTORING_REPORT.md
+- COMPLETE_REFACTORING_ANALYSIS.md
+>>>>>>> .merge_file_fmAaca
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - Module-specific refactoring docs
@@ -441,6 +504,7 @@ Each module has a `docs/` directory containing:
 **Getting Started:**
 - README.md
 <<<<<<< HEAD
+<<<<<<< .merge_file_uxZbEm
 - CONTRIBUTING.md
 =======
 <<<<<<< HEAD
@@ -455,6 +519,14 @@ Each module has a `docs/` directory containing:
 >>>>>>> laraxot/dev
 =======
 - contributing.md
+=======
+- CONTRIBUTING.md
+=======
+<<<<<<< HEAD
+- contributing.md
+=======
+- CONTRIBUTING.md
+>>>>>>> .merge_file_fmAaca
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - Quick start guides
@@ -548,6 +620,7 @@ All documents include:
 
 ### Contributing to Docs
 <<<<<<< HEAD
+<<<<<<< .merge_file_uxZbEm
 - Follow CONTRIBUTING.md
 =======
 <<<<<<< HEAD
@@ -562,6 +635,14 @@ All documents include:
 >>>>>>> laraxot/dev
 =======
 - follow contributing.md
+=======
+- Follow CONTRIBUTING.md
+=======
+<<<<<<< HEAD
+- follow contributing.md
+=======
+- Follow CONTRIBUTING.md
+>>>>>>> .merge_file_fmAaca
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - Use proper format
@@ -592,12 +673,15 @@ All documents include:
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_uxZbEm
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_fmAaca
 - ✅ created index.md
 - ✅ completed mission_accomplished.md
 - ✅ finalized project_completion_certificate.md
@@ -607,11 +691,15 @@ All documents include:
 - ✅ created architecture.md
 - ✅ created quality_dashboard.md
 - ✅ created excellence-achievement-caps.md
+<<<<<<< .merge_file_uxZbEm
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_fmAaca
 >>>>>>> laraxot/dev
 - ✅ Created index.md
 - ✅ Created index.md
@@ -628,11 +716,14 @@ All documents include:
 
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_uxZbEm
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_fmAaca
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 ---

@@ -1,5 +1,6 @@
 ---
 <<<<<<< HEAD
+<<<<<<< .merge_file_uW6JJH
 title: "modules validation report 2025 10 02"
 =======
 <<<<<<< HEAD
@@ -8,11 +9,25 @@ title: "Modules Validation Report"
 title: "modules validation report 2025 10 02"
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+title: "Modules Validation Report"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "Modules Validation Report"
+=======
+title: "modules validation report 2025 10 02"
+>>>>>>> .merge_file_HyV5zh
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
 qmd: "modules validation report 2025 10 02"
+<<<<<<< .merge_file_uW6JJH
+=======
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_HyV5zh
 issues: []
 discussions: []
 ---
@@ -24,10 +39,13 @@ discussions: []
 **Validation Level**: PHPStan Level 9 (Maximum)  
 **Status**: ✅ **ALL MODULES VALIDATED**
 
+<<<<<<< .merge_file_uW6JJH
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_HyV5zh
 ---
 
 title: "MODULES VALIDATION REPORT 2025 10 02"
@@ -53,6 +71,7 @@ This report documents the comprehensive validation of multiple Laravel modules a
 
 ---
 
+<<<<<<< .merge_file_uW6JJH
 <<<<<<< HEAD
 =======
 =======
@@ -61,6 +80,8 @@ This report documents the comprehensive validation of multiple Laravel modules a
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_HyV5zh
 ## 🎯 Module 1: Fixcity - Civic Reporting System
 
 ### Validation Results ✅

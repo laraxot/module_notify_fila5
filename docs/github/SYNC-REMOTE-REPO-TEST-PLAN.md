@@ -3,7 +3,7 @@ title: "SYNC REMOTE REPO TEST PLAN"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_0qjQNX
+<<<<<<< .merge_file_m9bg0n
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_WJho7W
+>>>>>>> .merge_file_K9ZB8Y
 qmd: "SYNC REMOTE REPO TEST PLAN"
 issues: []
 discussions: []
@@ -24,13 +24,13 @@ discussions: []
 > **Workflow**: `.github/workflows/sync-remote-repo.yml`  
 > **Date**: 2026-03-13
 
-<<<<<<< .merge_file_0qjQNX
+<<<<<<< .merge_file_m9bg0n
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_WJho7W
+>>>>>>> .merge_file_K9ZB8Y
 ---
 
 title: "SYNC REMOTE REPO TEST PLAN"
@@ -57,7 +57,7 @@ Verify that git subtrees sync works **BIDIRECTIONALLY**:
 - ✅ Files are properly synced
 
 ---
-<<<<<<< .merge_file_0qjQNX
+<<<<<<< .merge_file_m9bg0n
 <<<<<<< HEAD
 =======
 =======
@@ -67,7 +67,7 @@ Verify that git subtrees sync works **BIDIRECTIONALLY**:
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_WJho7W
+>>>>>>> .merge_file_K9ZB8Y
 
 ## 📋 Test Scenarios
 

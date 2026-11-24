@@ -3,7 +3,7 @@ title: "laravel skills installation report"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_GazRfa
+<<<<<<< .merge_file_wsM3gr
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_AuEI4Y
+>>>>>>> .merge_file_h3Huwr
 qmd: "laravel skills installation report"
 issues: []
 discussions: []
@@ -169,11 +169,11 @@ discussions: []
 **Successful Installations**: 1 skill  
 **Built-in Skills Available**: 14 skills  
 **Total Skills Available**: 15 skills
-<<<<<<< .merge_file_GazRfa
+<<<<<<< .merge_file_wsM3gr
 <<<<<<< HEAD
 =======
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_AuEI4Y
+>>>>>>> .merge_file_h3Huwr

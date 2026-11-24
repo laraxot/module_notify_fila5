@@ -3,7 +3,7 @@ title: "implementation"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_zDHEIK
+<<<<<<< .merge_file_84VFvp
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_lCsKjx
+>>>>>>> .merge_file_8AULpj
 qmd: "implementation"
 issues: []
 discussions: []

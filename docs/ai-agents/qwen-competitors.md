@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_tUWZGH
 <<<<<<< .merge_file_jyvKia
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_R5HQEI
+=======
+>>>>>>> .merge_file_GAbWj3
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_tUWZGH
 <<<<<<< .merge_file_jyvKia
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_R5HQEI
+=======
+>>>>>>> .merge_file_GAbWj3
 qmd: "qwen competitors"
 issues: []
 discussions: []
@@ -129,6 +135,7 @@ discussions: []
 
 - [Indice QWEN](./qwen-split-index.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_tUWZGH
 <<<<<<< .merge_file_jyvKia
 - [QWEN.md originale](../../qwen.md)
 =======
@@ -136,6 +143,8 @@ discussions: []
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_R5HQEI
+=======
+>>>>>>> .merge_file_GAbWj3
 - [qwen.md originale](../../qwen.md)
 =======
 <<<<<<< HEAD
@@ -144,6 +153,7 @@ discussions: []
 - [qwen.md originale](../../qwen.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_tUWZGH
 <<<<<<< .merge_file_jyvKia
 =======
 - [QWEN.md originale](../../qwen.md)
@@ -151,4 +161,6 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_R5HQEI
+=======
+>>>>>>> .merge_file_GAbWj3
 - [Index principale](./index.md)

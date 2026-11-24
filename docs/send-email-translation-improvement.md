@@ -3,7 +3,15 @@ title: "send email translation improvement"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_nY7Eqq
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_YB2B6k
 qmd: "send email translation improvement"
 issues: []
 discussions: []

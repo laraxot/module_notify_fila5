@@ -391,6 +391,7 @@ php artisan test --coverage --filter=MailTemplate
 - [PHPUnit Documentation](https://phpunit.de/documentation.html)
 
 - [Pest PHP](https://pestphp.com/docs)
+<<<<<<< .merge_file_BBcwjL
 <<<<<<< .merge_file_7i3lws
 <<<<<<< HEAD
 =======
@@ -398,6 +399,8 @@ php artisan test --coverage --filter=MailTemplate
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_UNV7jC
+=======
+>>>>>>> .merge_file_k8TThR
 
 - [Pest PHP](https://pestphp.com/docs)
 
@@ -496,6 +499,7 @@ php artisan test --coverage --filter=MailTemplate
 - [Pest PHP](https://pestphp.com/docs)
 
 - [Pest PHP](https://pestphp.com/docs)
+<<<<<<< .merge_file_BBcwjL
 <<<<<<< .merge_file_7i3lws
 <<<<<<< HEAD
 =======
@@ -504,3 +508,5 @@ php artisan test --coverage --filter=MailTemplate
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_UNV7jC
+=======
+>>>>>>> .merge_file_k8TThR

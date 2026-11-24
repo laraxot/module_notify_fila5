@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_N6zkWt
 <<<<<<< .merge_file_9VY3uN
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_HemL9t
+=======
+>>>>>>> .merge_file_SwVpxe
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_N6zkWt
 <<<<<<< .merge_file_9VY3uN
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_HemL9t
+=======
+>>>>>>> .merge_file_SwVpxe
 qmd: "qwen overview"
 issues: []
 discussions: []
@@ -114,6 +120,7 @@ Never: git revert (only forward!)
 
 - [Indice QWEN](./qwen-split-index.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_N6zkWt
 <<<<<<< .merge_file_9VY3uN
 - [QWEN.md originale](../../qwen.md)
 =======
@@ -121,6 +128,8 @@ Never: git revert (only forward!)
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_HemL9t
+=======
+>>>>>>> .merge_file_SwVpxe
 - [qwen.md originale](../../qwen.md)
 =======
 <<<<<<< HEAD
@@ -129,6 +138,7 @@ Never: git revert (only forward!)
 - [qwen.md originale](../../qwen.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_N6zkWt
 <<<<<<< .merge_file_9VY3uN
 =======
 - [QWEN.md originale](../../qwen.md)
@@ -136,4 +146,6 @@ Never: git revert (only forward!)
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_HemL9t
+=======
+>>>>>>> .merge_file_SwVpxe
 - [Index principale](./index.md)

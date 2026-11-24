@@ -3,15 +3,21 @@ title: "livewire v3 rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_r2v5l2
 <<<<<<< .merge_file_uNrwd1
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_ENVZnb
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_r2v5l2
 >>>>>>> .merge_file_o4PdDV
+=======
+>>>>>>> .merge_file_ENVZnb
 qmd: "livewire v3 rules"
 issues: []
 discussions: []

@@ -3,15 +3,21 @@ title: "filament rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_A8JhpQ
 <<<<<<< .merge_file_bn9DlY
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_FufozD
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_A8JhpQ
 >>>>>>> .merge_file_QuwJyq
+=======
+>>>>>>> .merge_file_FufozD
 qmd: "filament rules"
 issues: []
 discussions: []

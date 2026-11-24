@@ -10,7 +10,7 @@ created: {{date}}
 <<<<<<< HEAD
 updated: {{date}}
 =======
-<<<<<<< .merge_file_OKCgje
+<<<<<<< .merge_file_Y2xHsf
 <<<<<<< HEAD
 <<<<<<< HEAD
 updated: {{date}}
@@ -24,7 +24,7 @@ updated: 2026-11-23
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_m16J1f
+>>>>>>> .merge_file_jVrAWE
 tags: [article, paper, documentation]
 related: []
 ---

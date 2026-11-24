@@ -3,7 +3,15 @@ title: "test smtp page"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_tGBqQB
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_s9Uv0D
 qmd: "test smtp page"
 issues: []
 discussions: []
@@ -45,6 +53,7 @@ updated: 2026-09-26
 qmd: "test smtp page"
 issues: []
 discussions: []
+<<<<<<< .merge_file_tGBqQB
 <<<<<<< HEAD
 =======
 =======
@@ -53,3 +62,5 @@ discussions: []
 Inseriti le varie impostazioni, si potrà verificare il funzionamento di una determinata configurazione email.
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_s9Uv0D

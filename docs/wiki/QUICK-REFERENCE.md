@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_hr4i6s
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_519NY8
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_hr4i6s
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_519NY8
 qmd: "QUICK REFERENCE"
 issues: []
 discussions: []
@@ -118,10 +124,13 @@ related:                               # Optional (array of paths)
 ## Naming Conventions
 
 <<<<<<< HEAD
+<<<<<<< .merge_file_hr4i6s
 - **filenames**: lowercase-kebab-case.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_519NY8
 - **Filenames**: lowercase-kebab-case.md
 =======
 <<<<<<< HEAD
@@ -130,10 +139,13 @@ related:                               # Optional (array of paths)
 - **Filenames**: lowercase-kebab-case.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_hr4i6s
 =======
 - **filenames**: lowercase-kebab-case.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_519NY8
   - ✅ `lmsr-mechanics.md`
   - ❌ `LMSR_Mechanics.md`
 - **Directories**: lowercase
@@ -189,10 +201,13 @@ qmd serve ./docs/wiki
 
 - [ ] Frontmatter schema valid
 <<<<<<< HEAD
+<<<<<<< .merge_file_hr4i6s
 - [ ] filename lowercase-kebab-case.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_519NY8
 - [ ] Filename lowercase-kebab-case.md
 =======
 <<<<<<< HEAD
@@ -201,10 +216,13 @@ qmd serve ./docs/wiki
 - [ ] Filename lowercase-kebab-case.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_hr4i6s
 =======
 - [ ] filename lowercase-kebab-case.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_519NY8
 - [ ] Page has 1+ outgoing links
 - [ ] index.md updated (if new page)
 - [ ] log.md updated (if ingestion)
@@ -235,12 +253,15 @@ Templates available:
 
 - [Complete Integration Guide](wiki/README.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_hr4i6s
 - [Agent Instructions](wiki/AGENTS.md)
 - [Wiki Overview](wiki/overview.md)
 - [Obsidian Setup](.obsidian/readme.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_519NY8
 - [Agent Instructions](wiki/AGENTS.md)
 - [Wiki Overview](wiki/overview.md)
 - [Obsidian Setup](.obsidian/readme.md)
@@ -255,10 +276,13 @@ Templates available:
 - [Obsidian Setup](.obsidian/readme.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_hr4i6s
 =======
 - [Agent Instructions](wiki/agents.md)
 - [Wiki Overview](wiki/overview.md)
 - [Obsidian Setup](.obsidian/README.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_519NY8
 - [Module Wiki Guide](Modules/Xot/docs/llm-wiki-integration.md)

@@ -3,7 +3,7 @@ title: "implementazione completa finale"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_vQUgiU
+<<<<<<< .merge_file_t5Bhqf
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_peliTV
+>>>>>>> .merge_file_VbxW8d
 qmd: "implementazione completa finale"
 issues: []
 discussions: []

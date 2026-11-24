@@ -3,7 +3,7 @@ title: "title with slug component"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_4uwIds
+<<<<<<< .merge_file_ua4PSm
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_ZQjLrl
+>>>>>>> .merge_file_mmCn0R
 qmd: "title with slug component"
 issues: []
 discussions: []

@@ -4,7 +4,15 @@ type: story
 bmad: true
 status: in-progress
 created: 2026-11-12
+<<<<<<< .merge_file_mHs40V
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-11-12
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_8Yo9yY
 owner: module:Notify
 module: Notify
 related:

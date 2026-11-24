@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_xelsRo
 <<<<<<< .merge_file_loEymP
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_gQrV5y
+=======
+>>>>>>> .merge_file_w0DSmQ
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_xelsRo
 <<<<<<< .merge_file_loEymP
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_gQrV5y
+=======
+>>>>>>> .merge_file_w0DSmQ
 qmd: "analisi metodi duplicati index"
 issues: []
 discussions: []
@@ -82,10 +88,13 @@ status: draft
 
 #### User (Autenticazione & Autorizzazione)
 <<<<<<< HEAD
+<<<<<<< .merge_file_xelsRo
 <<<<<<< .merge_file_loEymP
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_gQrV5y
+=======
+>>>>>>> .merge_file_w0DSmQ
 📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](analisi-metodi-duplicati.md)  
 📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](../../User/docs/analisi-metodi-duplicati.md)  
 =======
@@ -93,6 +102,7 @@ status: draft
 📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](../Modules/User/docs/analisi-metodi-duplicati.md)  
 =======
 📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](analisi-metodi-duplicati.md)  
+<<<<<<< .merge_file_xelsRo
 <<<<<<< .merge_file_loEymP
 📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](../../User/docs/analisi-metodi-duplicati.md)  
 >>>>>>> .merge_file_zKbbvY
@@ -104,6 +114,10 @@ status: draft
 📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](../../User/docs/analisi-metodi-duplicati.md)  
 >>>>>>> .merge_file_zKbbvY
 >>>>>>> .merge_file_gQrV5y
+=======
+📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](../../User/docs/analisi-metodi-duplicati.md)  
+>>>>>>> .merge_file_zKbbvY
+>>>>>>> .merge_file_w0DSmQ
 >>>>>>> laraxot/dev
 📊 **Dati:** 9 proprietà duplicate, 74 LOC, 87% riduzione  
 🎯 **Priorità:** ALTA - Modulo critico  
@@ -183,10 +197,13 @@ status: draft
 
 ### Theme Sixteen (AGID Compliant)
 <<<<<<< HEAD
+<<<<<<< .merge_file_xelsRo
 <<<<<<< .merge_file_loEymP
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_gQrV5y
+=======
+>>>>>>> .merge_file_w0DSmQ
 📄 **File:** [../Themes/Sixteen/docs/analisi-metodi-duplicati.md](analisi-metodi-duplicati.md)  
 📄 **File:** [../Themes/Sixteen/docs/analisi-metodi-duplicati.md](../../../Themes/Sixteen/docs/analisi-metodi-duplicati.md)  
 =======
@@ -197,6 +214,7 @@ status: draft
 📄 **File:** [../Themes/Sixteen/docs/analisi-metodi-duplicati.md](../../../Themes/Sixteen/docs/analisi-metodi-duplicati.md)  
 >>>>>>> .merge_file_zKbbvY
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_xelsRo
 <<<<<<< .merge_file_loEymP
 =======
 📄 **File:** [../Themes/Sixteen/docs/analisi-metodi-duplicati.md](analisi-metodi-duplicati.md)  
@@ -204,16 +222,21 @@ status: draft
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_gQrV5y
+=======
+>>>>>>> .merge_file_w0DSmQ
 ⭐ **Valutazione:** ⭐⭐⭐⭐⭐ ECCELLENTE  
 🎯 **Priorità:** BASSA (già ottimizzato)  
 📝 **Focus:** Testing e documentazione, NO refactoring necessario
 
 ### Theme TwentyOne (Semplice)
 <<<<<<< HEAD
+<<<<<<< .merge_file_xelsRo
 <<<<<<< .merge_file_loEymP
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_gQrV5y
+=======
+>>>>>>> .merge_file_w0DSmQ
 📄 **File:** [../Themes/TwentyOne/docs/analisi-metodi-duplicati.md](analisi-metodi-duplicati.md)  
 📄 **File:** [../Themes/TwentyOne/docs/analisi-metodi-duplicati.md](../../../Themes/TwentyOne/docs/analisi-metodi-duplicati.md)  
 =======
@@ -221,6 +244,7 @@ status: draft
 📄 **File:** [../Themes/TwentyOne/docs/analisi-metodi-duplicati.md](../Themes/TwentyOne/docs/analisi-metodi-duplicati.md)  
 =======
 📄 **File:** [../Themes/TwentyOne/docs/analisi-metodi-duplicati.md](analisi-metodi-duplicati.md)  
+<<<<<<< .merge_file_xelsRo
 <<<<<<< .merge_file_loEymP
 📄 **File:** [../Themes/TwentyOne/docs/analisi-metodi-duplicati.md](../../../Themes/TwentyOne/docs/analisi-metodi-duplicati.md)  
 >>>>>>> .merge_file_zKbbvY
@@ -232,6 +256,10 @@ status: draft
 📄 **File:** [../Themes/TwentyOne/docs/analisi-metodi-duplicati.md](../../../Themes/TwentyOne/docs/analisi-metodi-duplicati.md)  
 >>>>>>> .merge_file_zKbbvY
 >>>>>>> .merge_file_gQrV5y
+=======
+📄 **File:** [../Themes/TwentyOne/docs/analisi-metodi-duplicati.md](../../../Themes/TwentyOne/docs/analisi-metodi-duplicati.md)  
+>>>>>>> .merge_file_zKbbvY
+>>>>>>> .merge_file_w0DSmQ
 >>>>>>> laraxot/dev
 ⭐ **Valutazione:** ⭐⭐⭐ BUONO  
 🎯 **Priorità:** MEDIA (opzionale ServiceProvider)  
@@ -257,6 +285,7 @@ status: draft
 ### Per Tech Lead / Architect
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_xelsRo
 <<<<<<< .merge_file_loEymP
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -266,10 +295,13 @@ status: draft
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_gQrV5y
+=======
+>>>>>>> .merge_file_w0DSmQ
 1. 📖 [MASTER EDITION - Implementazioni Concrete](./analisi-metodi-duplicati-MASTER.md#implementazione-concreta-pronta-all-uso) (1 ora)
 2. 📖 [MASTER EDITION - Script Utili](./analisi-metodi-duplicati-MASTER.md#script-utili) (30 min)
 3. 📖 [Xot Module - Dettagli](analisi-metodi-duplicati.md) (30 min)
 4. 📖 [METODI_DUPLICATI_ANALISI - Filament Details](../Modules/Xot/docs/metodi_duplicati_analisi.md) (1 ora)
+<<<<<<< .merge_file_xelsRo
 <<<<<<< .merge_file_loEymP
 <<<<<<< HEAD
 =======
@@ -279,6 +311,8 @@ status: draft
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_gQrV5y
+=======
+>>>>>>> .merge_file_w0DSmQ
 >>>>>>> laraxot/dev
 1. 📖 [MASTER EDITION - Implementazioni Concrete](./analisi-metodi-duplicati-master.md#implementazione-concreta-pronta-all-uso) (1 ora)
 2. 📖 [MASTER EDITION - Script Utili](./analisi-metodi-duplicati-master.md#script-utili) (30 min)

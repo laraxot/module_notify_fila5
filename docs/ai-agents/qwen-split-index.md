@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_UurqPW
 <<<<<<< .merge_file_Sfcu84
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_NyU0uG
+=======
+>>>>>>> .merge_file_KYRZAu
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_UurqPW
 <<<<<<< .merge_file_Sfcu84
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_NyU0uG
+=======
+>>>>>>> .merge_file_KYRZAu
 qmd: "qwen split index"
 issues: []
 discussions: []
@@ -44,6 +50,7 @@ discussions: []
 ## 🔗 Collegamento
 
 <<<<<<< HEAD
+<<<<<<< .merge_file_UurqPW
 <<<<<<< .merge_file_Sfcu84
 - [QWEN.md originale](../../qwen.md)
 =======
@@ -51,6 +58,8 @@ discussions: []
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_NyU0uG
+=======
+>>>>>>> .merge_file_KYRZAu
 - [qwen.md originale](../../qwen.md)
 =======
 <<<<<<< HEAD
@@ -59,6 +68,7 @@ discussions: []
 - [qwen.md originale](../../qwen.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_UurqPW
 <<<<<<< .merge_file_Sfcu84
 =======
 - [QWEN.md originale](../../qwen.md)
@@ -66,6 +76,8 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_NyU0uG
+=======
+>>>>>>> .merge_file_KYRZAu
 - [Index principale](./index.md)
 
 ## Note

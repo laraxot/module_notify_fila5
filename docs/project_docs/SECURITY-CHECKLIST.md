@@ -3,7 +3,15 @@ title: "SECURITY CHECKLIST"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_NeYFWQ
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_bZu6Zu
 qmd: "SECURITY CHECKLIST"
 issues: []
 discussions: []
@@ -13,10 +21,13 @@ discussions: []
 
 **Status**: Production Ready
 
+<<<<<<< .merge_file_NeYFWQ
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_bZu6Zu
 ---
 
 title: "SECURITY CHECKLIST"
@@ -36,6 +47,7 @@ discussions: []
 
 ---
 
+<<<<<<< .merge_file_NeYFWQ
 <<<<<<< HEAD
 =======
 =======
@@ -43,6 +55,8 @@ discussions: []
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_bZu6Zu
 ## 1. Authentication & Authorization
 
 ### ✅ Implemented

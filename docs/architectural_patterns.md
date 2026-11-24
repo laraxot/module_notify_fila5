@@ -3,15 +3,21 @@ title: "architectural patterns"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_ErML7K
 <<<<<<< .merge_file_V9gJl1
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_563L3k
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_ErML7K
 >>>>>>> .merge_file_iTNedP
+=======
+>>>>>>> .merge_file_563L3k
 qmd: "architectural patterns"
 issues: []
 discussions: []

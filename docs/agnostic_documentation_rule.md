@@ -3,15 +3,21 @@ title: "agnostic documentation rule"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_NROuYW
 <<<<<<< .merge_file_GKYvfb
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_FayD3p
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_NROuYW
 >>>>>>> .merge_file_UuaqGr
+=======
+>>>>>>> .merge_file_FayD3p
 qmd: "agnostic documentation rule"
 issues: []
 discussions: []

@@ -3,15 +3,21 @@ title: "analisi dettagliata 8"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_XIcvDq
 <<<<<<< .merge_file_3uGAnO
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_74ZpJE
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_XIcvDq
 >>>>>>> .merge_file_WQORn3
+=======
+>>>>>>> .merge_file_74ZpJE
 qmd: "analisi dettagliata 8"
 issues: []
 discussions: []

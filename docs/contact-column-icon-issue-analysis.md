@@ -3,15 +3,21 @@ title: "contact column icon issue analysis"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_qD2OxF
 <<<<<<< .merge_file_pV3LQz
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_GS0U11
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_qD2OxF
 >>>>>>> .merge_file_2hiuC7
+=======
+>>>>>>> .merge_file_GS0U11
 qmd: "contact column icon issue analysis"
 issues: []
 discussions: []

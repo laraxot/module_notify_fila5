@@ -8,18 +8,24 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< .merge_file_s0g8pg
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_C8392X
 updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_s0g8pg
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_C8392X
 status: draft
 ---
 
@@ -71,7 +77,10 @@ Supporta template dinamici, allegati binari, multi-canale e integrazione complet
   Sistema template email database
 
 <<<<<<< HEAD
+<<<<<<< .merge_file_s0g8pg
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_C8392X
 - **[Email Layouts Best Practices](mail-templates/email_layouts_best_practices.md)**  
 - **[Email Layouts Best Practices](./mail-templates/email_layouts_best_practices.md)**  
 =======
@@ -79,12 +88,17 @@ Supporta template dinamici, allegati binari, multi-canale e integrazione complet
 - **[Email Layouts Best Practices](./mail-templates/EMAIL_LAYOUTS_BEST_PRACTICES.md)**  
 =======
 - **[Email Layouts Best Practices](mail-templates/email_layouts_best_practices.md)**  
+<<<<<<< .merge_file_s0g8pg
 - **[Email Layouts Best Practices](./mail-templates/email_layouts_best_practices.md)**  
 >>>>>>> .merge_file_3naZmG
 >>>>>>> laraxot/dev
 =======
 - **[Email Layouts Best Practices](mail-templates/email_layouts_best_practices.md)**  
 - **[Email Layouts Best Practices](./mail-templates/email_layouts_best_practices.md)**  
+=======
+- **[Email Layouts Best Practices](./mail-templates/email_layouts_best_practices.md)**  
+>>>>>>> .merge_file_3naZmG
+>>>>>>> .merge_file_C8392X
 >>>>>>> laraxot/dev
   Best practices layout email
 
@@ -301,12 +315,15 @@ Notification::route('mail', 'to@example.com')->notify($notify);
 
 #### Email System
 <<<<<<< HEAD
+<<<<<<< .merge_file_s0g8pg
 - [Email Layouts Best Practices](./mail-templates/email_layouts_best_practices.md)
 - [Spatie Mail Templates Structure](./mail-templates/spatie_mail_templates_structure.md)
 - [Email Troubleshooting](./email-sending/email_troubleshooting.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_C8392X
 =======
 <<<<<<< .merge_file_S1yKcA
 - [Email Layouts Best Practices](./mail-templates/EMAIL_LAYOUTS_BEST_PRACTICES.md)
@@ -314,8 +331,11 @@ Notification::route('mail', 'to@example.com')->notify($notify);
 - [Email Troubleshooting](./email-sending/EMAIL_TROUBLESHOOTING.md)
 =======
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_s0g8pg
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_C8392X
 - [Email Layouts Best Practices](mail-templates/email_layouts_best_practices.md)
 - [Spatie Mail Templates Structure](mail-templates/spatie_mail_templates_structure.md)
 - [Email Troubleshooting](email-sending/email_troubleshooting.md)
@@ -323,6 +343,7 @@ Notification::route('mail', 'to@example.com')->notify($notify);
 - [Spatie Mail Templates Structure](./mail-templates/spatie_mail_templates_structure.md)
 - [Email Troubleshooting](./email-sending/email_troubleshooting.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_s0g8pg
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_3naZmG
@@ -330,6 +351,11 @@ Notification::route('mail', 'to@example.com')->notify($notify);
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_3naZmG
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_C8392X
 
 #### Notifications
 - [Notifications Implementation Guide](./notifications/notifications_implementation_guide.md)

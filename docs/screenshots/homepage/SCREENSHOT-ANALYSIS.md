@@ -3,7 +3,15 @@ title: "SCREENSHOT ANALYSIS"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_3Qx1Ae
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_un1REx
 qmd: "SCREENSHOT ANALYSIS"
 issues: []
 discussions: []
@@ -35,10 +43,13 @@ URL: https://italia.github.io/design-comuni-pagine-statiche/sito/homepage.html
 - Text: `#1A1A1A`
 - Hover: `#0052A3`
 
+<<<<<<< .merge_file_3Qx1Ae
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_un1REx
 ---
 
 title: "SCREENSHOT ANALYSIS"
@@ -70,12 +81,15 @@ Screenshot: hero_bootstrap_italia.png
 - Image aspect ratio: `4:3`
 
 ---
+<<<<<<< .merge_file_3Qx1Ae
 <<<<<<< HEAD
 =======
 =======
 ### 2. Hero Section
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_un1REx
 
 ### 3. Governance Cards
 ```

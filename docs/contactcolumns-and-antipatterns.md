@@ -3,15 +3,21 @@ title: "contactcolumns and antipatterns"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_CdDGmT
 <<<<<<< .merge_file_Mfe1OT
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_RF716j
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_CdDGmT
 >>>>>>> .merge_file_LHqF3y
+=======
+>>>>>>> .merge_file_RF716j
 qmd: "contactcolumns and antipatterns"
 issues: []
 discussions: []

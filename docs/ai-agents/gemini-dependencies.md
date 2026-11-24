@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_JYM6mF
 <<<<<<< .merge_file_owG9Lw
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_NLHTWu
+=======
+>>>>>>> .merge_file_leqbA6
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_JYM6mF
 <<<<<<< .merge_file_owG9Lw
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_NLHTWu
+=======
+>>>>>>> .merge_file_leqbA6
 qmd: "gemini dependencies"
 issues: []
 discussions: []
@@ -108,6 +114,7 @@ composer run go
 - [Indice GEMINI](./gemini-split-index.md)
 - [packages-spatie.md](./packages-spatie.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_JYM6mF
 <<<<<<< .merge_file_owG9Lw
 - [GEMINI.md originale](../../gemini.md)
 =======
@@ -115,6 +122,8 @@ composer run go
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_NLHTWu
+=======
+>>>>>>> .merge_file_leqbA6
 - [gemini.md originale](../../gemini.md)
 =======
 <<<<<<< HEAD
@@ -123,6 +132,7 @@ composer run go
 - [gemini.md originale](../../gemini.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_JYM6mF
 <<<<<<< .merge_file_owG9Lw
 =======
 - [GEMINI.md originale](../../gemini.md)
@@ -130,4 +140,6 @@ composer run go
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_NLHTWu
+=======
+>>>>>>> .merge_file_leqbA6
 - [Index principale](./index.md)

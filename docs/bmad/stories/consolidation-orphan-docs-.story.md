@@ -5,17 +5,23 @@ status: active
 module: Notify
 scope: documentation
 bmad_version: 1.0
+<<<<<<< .merge_file_JMbd9h
 <<<<<<< .merge_file_kzyEs6
 updated: 2026-11-23
 created: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_NxbMqc
 <<<<<<< HEAD
 updated: 2026-10-06
 =======
 updated: 2026-11-23
 created: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_JMbd9h
 >>>>>>> .merge_file_jL0XfG
+=======
+>>>>>>> .merge_file_NxbMqc
 ---
 
 # BMAD Story: Consolidate Orphan .md Files in Notify Docs

@@ -1,7 +1,7 @@
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
-<<<<<<< .merge_file_QK4fon
+<<<<<<< .merge_file_KZ0WJc
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
@@ -9,12 +9,12 @@
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_fgccMr
+>>>>>>> .merge_file_dYy4JB
 ---
 title: "master roadmap historic"
 created: 2026-11-23
 updated: 2026-11-23
-<<<<<<< .merge_file_QK4fon
+<<<<<<< .merge_file_KZ0WJc
 <<<<<<< HEAD
 ---title: "🗺️ FIXCITY PLATFORM - MASTER ROADMAP 2025"
 type: concept
@@ -23,7 +23,7 @@ qmd: "master-roadmap-2025 🗺️ fixcity platform - master roadmap 2025"
 =======
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_fgccMr
+>>>>>>> .merge_file_dYy4JB
 =======
 >>>>>>> laraxot/dev
 ---title: "🗺️ FIXCITY PLATFORM - MASTER ROADMAP 2025"
@@ -33,10 +33,10 @@ created: 2026-07-14
 updated: 2026-07-14
 qmd: "master-roadmap-2025 🗺️ fixcity platform - master roadmap 2025"
 qmd: "master-roadmap-2025 🗺️ ptv platform - master roadmap 2025"
-<<<<<<< .merge_file_QK4fon
+<<<<<<< .merge_file_KZ0WJc
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_fgccMr
+>>>>>>> .merge_file_dYy4JB
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
@@ -51,14 +51,14 @@ related:
 superseded_by: master-roadmap.md
 <<<<<<< HEAD
 =======
-<<<<<<< .merge_file_QK4fon
+<<<<<<< .merge_file_KZ0WJc
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
 =======
->>>>>>> .merge_file_fgccMr
+>>>>>>> .merge_file_dYy4JB
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 ---

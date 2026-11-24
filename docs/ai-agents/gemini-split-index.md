@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_vpwbl7
 <<<<<<< .merge_file_iuCoUf
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_R300rw
+=======
+>>>>>>> .merge_file_SuuFrq
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_vpwbl7
 <<<<<<< .merge_file_iuCoUf
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_R300rw
+=======
+>>>>>>> .merge_file_SuuFrq
 qmd: "gemini split index"
 issues: []
 discussions: []
@@ -44,6 +50,7 @@ discussions: []
 ## 🔗 Collegamento
 
 <<<<<<< HEAD
+<<<<<<< .merge_file_vpwbl7
 <<<<<<< .merge_file_iuCoUf
 - [GEMINI.md originale](../../gemini.md)
 =======
@@ -51,6 +58,8 @@ discussions: []
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_R300rw
+=======
+>>>>>>> .merge_file_SuuFrq
 - [gemini.md originale](../../gemini.md)
 =======
 <<<<<<< HEAD
@@ -59,6 +68,7 @@ discussions: []
 - [gemini.md originale](../../gemini.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_vpwbl7
 <<<<<<< .merge_file_iuCoUf
 =======
 - [GEMINI.md originale](../../gemini.md)
@@ -66,4 +76,6 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_R300rw
+=======
+>>>>>>> .merge_file_SuuFrq
 - [Index principale](./index.md)

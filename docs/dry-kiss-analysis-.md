@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_D2mzQ2
 <<<<<<< .merge_file_XB1OTA
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_bzZVLa
+=======
+>>>>>>> .merge_file_jMiPi1
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_D2mzQ2
 <<<<<<< .merge_file_XB1OTA
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_bzZVLa
+=======
+>>>>>>> .merge_file_jMiPi1
 qmd: "dry kiss analysis 2025 10 15"
 issues: []
 discussions: []
@@ -61,6 +67,7 @@ abstract class BaseModel extends XotBaseModel implements HasMedia
 - 🔄 ServiceProvider: Auto-detect nome
 
 <<<<<<< HEAD
+<<<<<<< .merge_file_D2mzQ2
 <<<<<<< .merge_file_XB1OTA
 [DRY/KISS Global](../../docs/dry_kiss_analysis.md)
 =======
@@ -69,14 +76,19 @@ abstract class BaseModel extends XotBaseModel implements HasMedia
 =======
 >>>>>>> .merge_file_bzZVLa
 =======
+>>>>>>> .merge_file_jMiPi1
+=======
 <<<<<<< HEAD
 [DRY/KISS Global](../../docs/dry_kiss_analysis.md)
 =======
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_D2mzQ2
 <<<<<<< .merge_file_XB1OTA
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_bzZVLa
+=======
+>>>>>>> .merge_file_jMiPi1
 ---
 title: "dry kiss analysis 2025 10 15"
 type: note
@@ -90,6 +102,7 @@ discussions: []
 
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_D2mzQ2
 <<<<<<< .merge_file_XB1OTA
 <<<<<<< HEAD
 =======
@@ -99,5 +112,7 @@ discussions: []
 [DRY/KISS Global](../../docs/dry_kiss_analysis.md)
 =======
 >>>>>>> .merge_file_bzZVLa
+=======
+>>>>>>> .merge_file_jMiPi1
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev

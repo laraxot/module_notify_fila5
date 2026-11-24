@@ -3,15 +3,21 @@ title: "DRY KISS ANALYSIS MASTER"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_zzwa6P
 <<<<<<< .merge_file_mJomGh
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_Ek1r2T
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_zzwa6P
 >>>>>>> .merge_file_YQOlTx
+=======
+>>>>>>> .merge_file_Ek1r2T
 qmd: "DRY KISS ANALYSIS MASTER"
 issues: []
 discussions: []

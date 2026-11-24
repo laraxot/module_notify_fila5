@@ -4,18 +4,24 @@ type: concept
 tags: [design, comuni, bmad, master]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< .merge_file_OPnvBo
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_Rx2uRN
 updated: 2026-07-14
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_OPnvBo
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_Rx2uRN
 qmd: "design-comuni-bmad-master-plan design comuni italia - bmad master plan"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -393,12 +399,15 @@ _bmad-output/
   - [Theme Detection](theme-detection-system.md)
   - [Design Comuni Replication](Themes/Sixteen/docs/design-comuni-html-replication.md)
 =======
+<<<<<<< .merge_file_OPnvBo
 <<<<<<< HEAD
 <<<<<<< HEAD
   - [Layout Architecture](Themes/Sixteen/docs/layout-architecture-and-namespace.md)
   - [Theme Detection](theme-detection-system.md)
   - [Design Comuni Replication](Themes/Sixteen/docs/design-comuni-html-replication.md)
 =======
+=======
+>>>>>>> .merge_file_Rx2uRN
 <<<<<<< .merge_file_zeX0Gv
   - [Layout Architecture](Themes/Sixteen/docs/LAYOUT_ARCHITECTURE_AND_NAMESPACE.md)
   - [Theme Detection](docs/project/theme-detection-system.md)
@@ -409,12 +418,15 @@ _bmad-output/
   - [Design Comuni Replication](Themes/Sixteen/docs/design-comuni-html-replication.md)
 >>>>>>> .merge_file_ezMR16
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_OPnvBo
 =======
   - [Layout Architecture](Themes/Sixteen/docs/layout-architecture-and-namespace.md)
   - [Theme Detection](theme-detection-system.md)
   - [Design Comuni Replication](Themes/Sixteen/docs/design-comuni-html-replication.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_Rx2uRN
 ```
 
 ---
@@ -637,17 +649,21 @@ pages/tests/argomenti.blade.php     # NO
 - [Theme Detection](theme-detection-system.md)
 - [Layout Architecture](Themes/Sixteen/docs/layout-architecture-and-namespace.md)
 =======
+<<<<<<< .merge_file_OPnvBo
 <<<<<<< HEAD
 <<<<<<< HEAD
 - [Theme Detection](theme-detection-system.md)
 - [Theme Detection](theme-detection-system.md)
 - [Layout Architecture](Themes/Sixteen/docs/layout-architecture-and-namespace.md)
 =======
+=======
+>>>>>>> .merge_file_Rx2uRN
 <<<<<<< .merge_file_zeX0Gv
 - [Theme Detection](docs/project/theme-detection-system.md)
 - [Layout Architecture](Themes/Sixteen/docs/LAYOUT_ARCHITECTURE_AND_NAMESPACE.md)
 =======
 - [Theme Detection](theme-detection-system.md)
+<<<<<<< .merge_file_OPnvBo
 - [Theme Detection](theme-detection-system.md)
 - [Layout Architecture](Themes/Sixteen/docs/layout-architecture-and-namespace.md)
 >>>>>>> .merge_file_ezMR16
@@ -656,6 +672,11 @@ pages/tests/argomenti.blade.php     # NO
 - [Theme Detection](theme-detection-system.md)
 - [Layout Architecture](Themes/Sixteen/docs/layout-architecture-and-namespace.md)
 >>>>>>> laraxot/dev
+=======
+- [Theme Detection](theme-detection-system.md)
+- [Layout Architecture](Themes/Sixteen/docs/layout-architecture-and-namespace.md)
+>>>>>>> .merge_file_ezMR16
+>>>>>>> .merge_file_Rx2uRN
 >>>>>>> laraxot/dev
 - [Page Component](Modules/Cms/docs/PAGE_COMPONENT_architecture.md)
 

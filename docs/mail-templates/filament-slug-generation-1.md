@@ -3,7 +3,7 @@ title: "filament slug generation 1"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_ILa2Ex
+<<<<<<< .merge_file_59tOnM
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_iIlDdf
+>>>>>>> .merge_file_kzOrJy
 qmd: "filament slug generation 1"
 issues: []
 discussions: []

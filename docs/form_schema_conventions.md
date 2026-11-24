@@ -3,7 +3,7 @@ title: "form schema conventions"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_3HHuiK
+<<<<<<< .merge_file_89arpK
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_yjxy9n
+>>>>>>> .merge_file_S8jPuK
 qmd: "form schema conventions"
 issues: []
 discussions: []

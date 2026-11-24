@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< .merge_file_1YbwDm
+<<<<<<< .merge_file_AK9a9n
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -15,7 +15,7 @@ updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_MSJlAx
+>>>>>>> .merge_file_MYK4ON
 ---
 
 # 🔧 Fix Routing Folio per Login Page

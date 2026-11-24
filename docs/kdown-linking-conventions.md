@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< .merge_file_9yhOuG
+<<<<<<< .merge_file_78xoFd
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -15,7 +15,7 @@ updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_QDlo2g
+>>>>>>> .merge_file_0WLJPO
 ---
 
 # Convenzioni per i Collegamenti nei File Markdown

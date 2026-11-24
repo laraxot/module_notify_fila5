@@ -3,15 +3,21 @@ title: "folio rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_xsn4du
 <<<<<<< .merge_file_gkPzah
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_NPd45A
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_xsn4du
 >>>>>>> .merge_file_SD5u47
+=======
+>>>>>>> .merge_file_NPd45A
 qmd: "folio rules"
 issues: []
 discussions: []

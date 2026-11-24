@@ -5,11 +5,14 @@ module: Notify
 tags: [notify, wiki, index, qmd]
 created: 2026-04-15
 <<<<<<< HEAD
+<<<<<<< .merge_file_aC1bHR
 updated: 2026-11-23
 qmd: "notify module wiki index notifications qmd second brain"
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_DAykrH
 =======
 <<<<<<< HEAD
 updated: 2026-11-23
@@ -18,13 +21,17 @@ qmd: "notify module wiki index notifications qmd second brain"
 >>>>>>> laraxot/dev
 updated: 2026-06-05
 qmd: "notify module wiki index notifications qmd second brain"
+<<<<<<< .merge_file_aC1bHR
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_DAykrH
 # Da popolare con thread reali di git@github.com:laraxot/module_notify_fila5.git
 # (repo owner del modulo, vedi `git remote -v`). Le due voci precedenti puntavano
 # a `laraxot/platform` (repo inesistente) e a `laraxot/base_fixcity_fila5`
 # (progetto diverso): entrambe vietate dalla regola wiki-markdown-frontmatter-mandatory.
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_aC1bHR
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
@@ -32,6 +39,8 @@ qmd: "notify module wiki index notifications qmd second brain"
 =======
 updated: 2026-11-23
 qmd: "notify module wiki index notifications qmd second brain"
+=======
+>>>>>>> .merge_file_DAykrH
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 issues: []
@@ -44,22 +53,28 @@ related:
 ---
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_aC1bHR
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_DAykrH
 # Da popolare con thread reali di git@github.com:laraxot/module_notify_fila5.git
 # (repo owner del modulo, vedi `git remote -v`). Le due voci precedenti puntavano
 # a `laraxot/platform` (repo inesistente) e a `laraxot/base_fixcity_fila5`
 # (progetto diverso): entrambe vietate dalla regola wiki-markdown-frontmatter-mandatory.
+<<<<<<< .merge_file_aC1bHR
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_DAykrH
 >>>>>>> laraxot/dev
 
 # Knowledge Base Index

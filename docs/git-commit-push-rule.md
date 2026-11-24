@@ -3,7 +3,7 @@ title: "Git Commit & Push Workflow - AI Agent Rules"
 type: rule
 tags: [git, commit, push, rule]
 created: 2026-07-14
-<<<<<<< .merge_file_7zjdhJ
+<<<<<<< .merge_file_zn0VRM
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-07-14
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_0Ed7FC
+>>>>>>> .merge_file_nj0dgU
 qmd: "git-commit-push-rule git commit & push workflow - ai agent rules"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -20,7 +20,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-<<<<<<< .merge_file_7zjdhJ
+<<<<<<< .merge_file_zn0VRM
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
 <<<<<<< HEAD
@@ -30,7 +30,7 @@ related:
 =======
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
->>>>>>> .merge_file_0Ed7FC
+>>>>>>> .merge_file_nj0dgU
   - "./acronym-naming-conventions.md"
 =======
 >>>>>>> laraxot/dev

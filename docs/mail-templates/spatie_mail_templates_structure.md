@@ -3,7 +3,7 @@ title: "spatie mail templates structure"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_ITa4qq
+<<<<<<< .merge_file_fBxCzT
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_UqBDHw
+>>>>>>> .merge_file_ywm227
 qmd: "spatie mail templates structure"
 issues: []
 discussions: []

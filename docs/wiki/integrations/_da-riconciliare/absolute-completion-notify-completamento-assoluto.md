@@ -7,7 +7,15 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
+<<<<<<< .merge_file_6h7WVy
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_4rYD4j
 ---
 
 # 🏆 NOTIFY - COMPLETAMENTO ASSOLUTO 100%

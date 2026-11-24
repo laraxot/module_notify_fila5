@@ -8,18 +8,24 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< .merge_file_kyj9E6
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_bGJ6JJ
 updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_kyj9E6
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_bGJ6JJ
 ---
 
 # 🚀 NOTIFY - GUIDA RAPIDA SVILUPPATORI
@@ -521,11 +527,14 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 ### Documentazione
 - **[Indice Documentazione](./documentation_index.md)**
 <<<<<<< HEAD
+<<<<<<< .merge_file_kyj9E6
 - **[Roadmap Status](./roadmap_status_summary.md)**
 - **[Documentation Status](./project_docs/documentation_status.md)**
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_bGJ6JJ
 - **[Roadmap Status](./ROADMAP_STATUS_SUMMARY.md)**
 - **[Documentation Status](./project_docs/DOCUMENTATION_STATUS.md)**
 =======
@@ -537,11 +546,14 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 - **[Documentation Status](./project_docs/DOCUMENTATION_STATUS.md)**
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_kyj9E6
 =======
 - **[Roadmap Status](./roadmap_status_summary.md)**
 - **[Documentation Status](./project_docs/documentation_status.md)**
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_bGJ6JJ
 
 ### Framework
 - **[Laravel Docs](https://laravel.com/docs/11.x)**

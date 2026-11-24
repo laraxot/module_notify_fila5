@@ -3,15 +3,21 @@ title: "email templates deep dive"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_8r3nDm
 <<<<<<< .merge_file_8o5H9d
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_OGwrb2
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_8r3nDm
 >>>>>>> .merge_file_Pk2QGy
+=======
+>>>>>>> .merge_file_OGwrb2
 qmd: "email templates deep dive"
 issues: []
 discussions: []

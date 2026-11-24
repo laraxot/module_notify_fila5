@@ -1,9 +1,12 @@
 ---
 <<<<<<< HEAD
+<<<<<<< .merge_file_YoQgqq
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_VERSe8
 issues: []
 discussions: []
 title: "transaction-removal-fix-2025-10-15"
@@ -17,8 +20,11 @@ qmd: "transaction-removal-fix-2025-10-15 deprecated"
 updated: 2026-07-14
 qmd: "transaction-removal-fix-2025-10-15 deprecated"
 =======
+<<<<<<< .merge_file_YoQgqq
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_VERSe8
 title: "transaction removal fix 2025 10"
 type: note
 tags: [documentation]
@@ -27,10 +33,13 @@ updated: 2026-11-23
 qmd: "transaction removal fix 2025 10"
 issues: []
 discussions: []
+<<<<<<< .merge_file_YoQgqq
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_VERSe8
 >>>>>>> laraxot/dev
 status: deprecated
 related:
@@ -43,12 +52,15 @@ related:
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_YoQgqq
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_VERSe8
   - "./action-plan-immediate.md"
 ---
 
@@ -334,11 +346,15 @@ Il progetto è ora pronto per migrazioni pulite e deploy production-ready! 🚀
 2. 💡 Archiviazione file `.old` dopo 6 mesi
 3. 💡 Documentazione pattern architetturali emersi
 
+<<<<<<< .merge_file_YoQgqq
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_VERSe8
 >>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -347,10 +363,13 @@ Il progetto è ora pronto per migrazioni pulite e deploy production-ready! 🚀
 > Questo file è stato rinominato in [transaction-removal-fix.md](transaction-removal-fix.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_YoQgqq
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_VERSe8
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev

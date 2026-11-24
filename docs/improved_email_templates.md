@@ -3,7 +3,7 @@ title: "improved email templates"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_ZfHVXv
+<<<<<<< .merge_file_fT5qhl
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_mi3fkF
+>>>>>>> .merge_file_QcFmdD
 qmd: "improved email templates"
 issues: []
 discussions: []

@@ -169,6 +169,7 @@ Durante la risoluzione:
 ## Collegamenti
 
 - [Git Conflicts Guide](../../Geo/docs_project/git-conflicts-resolution-guide.md)
+<<<<<<< .merge_file_W4qyBL
 <<<<<<< .merge_file_gbCt3U
 <<<<<<< HEAD
 - [Git Conflicts Guide](../../Geo/docs_project/git-conflicts-resolution-guide.md)
@@ -181,6 +182,9 @@ Durante la risoluzione:
 =======
 - [Git Conflicts Guide](../../Geo/docs_project/git-conflicts-resolution-guide.md)
 >>>>>>> .merge_file_a2YRb6
+=======
+- [Git Conflicts Guide](../../Geo/docs_project/git-conflicts-resolution-guide.md)
+>>>>>>> .merge_file_XMJzy1
 - [Notify Best Practices](best-practices.md)
 - [PHPStan Configuration](../../phpstan.neon)
 - [PHPStan User Guide](https://phpstan.org/user-guide/getting-started)

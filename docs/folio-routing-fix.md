@@ -3,7 +3,7 @@ title: "🔧 Fix Routing Folio per Login Page"
 type: concept
 tags: [folio, routing, fix]
 created: 2026-07-14
-<<<<<<< .merge_file_2TRRsQ
+<<<<<<< .merge_file_reALBd
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-07-14
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_dtAbSm
+>>>>>>> .merge_file_Fo1POr
 qmd: "folio-routing-fix 🔧 fix routing folio per login page"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -20,7 +20,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-<<<<<<< .merge_file_2TRRsQ
+<<<<<<< .merge_file_reALBd
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
 <<<<<<< HEAD
@@ -30,7 +30,7 @@ related:
 =======
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
->>>>>>> .merge_file_dtAbSm
+>>>>>>> .merge_file_Fo1POr
   - "./acronym-naming-conventions.md"
 =======
 >>>>>>> laraxot/dev

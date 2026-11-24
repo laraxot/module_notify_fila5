@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_At63RB
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_KJop9Z
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_At63RB
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_KJop9Z
 qmd: "DESIGN COMUNI BMAD MASTER PLAN"
 issues: []
 discussions: []
@@ -29,10 +35,13 @@ discussions: []
 **Priority:** 🔴 **CRITICAL**
 **Method:** BMAD-METHOD + GSD + Ralph Loop
 
+<<<<<<< .merge_file_At63RB
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_KJop9Z
 ---
 
 title: "DESIGN COMUNI BMAD MASTER PLAN"
@@ -56,6 +65,7 @@ Replicare **ESATTAMENTE** le 38 pagine statiche di Design Comuni Italia utilizza
 
 ---
 
+<<<<<<< .merge_file_At63RB
 <<<<<<< HEAD
 =======
 =======
@@ -63,6 +73,8 @@ Replicare **ESATTAMENTE** le 38 pagine statiche di Design Comuni Italia utilizza
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_KJop9Z
 ## 📊 Project Scope
 
 ### 38 Pagine da Replicare
@@ -320,10 +332,13 @@ Notify:       http://laraxot.local/it/tests/homepage
 laravel/Modules/Cms/docs/
 ├── README.md
 <<<<<<< HEAD
+<<<<<<< .merge_file_At63RB
 ├── PAGE_COMPONENT_ARCHITECTURE.md    ← Page component logic
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_KJop9Z
 ├── page_component_architecture.md    ← Page component logic
 =======
 <<<<<<< HEAD
@@ -332,10 +347,13 @@ laravel/Modules/Cms/docs/
 ├── page_component_architecture.md    ← Page component logic
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_At63RB
 =======
 ├── PAGE_COMPONENT_ARCHITECTURE.md    ← Page component logic
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_KJop9Z
 ├── BLOCK_DATA_STRUCTURE.md           ← BlockData structure
 └── JSON_CONTENT_GUIDE.md             ← JSON content guide
 ```
@@ -368,10 +386,13 @@ docs/project/
 ```
 _bmad-output/
 <<<<<<< HEAD
+<<<<<<< .merge_file_At63RB
 ├── DESIGN_COMUNI_INDEX.md            ← BMad index
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_KJop9Z
 ├── design_comuni_index.md            ← BMad index
 =======
 <<<<<<< HEAD
@@ -380,10 +401,13 @@ _bmad-output/
 ├── design_comuni_index.md            ← BMad index
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_At63RB
 =======
 ├── DESIGN_COMUNI_INDEX.md            ← BMad index
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_KJop9Z
 ├── design-comuni-prd.md              ← PRD
 ├── design-comuni-architecture.md     ← Architecture
 ├── design-comuni-ui-spec.md          ← UI Spec
@@ -403,11 +427,14 @@ _bmad-output/
 ## Cross-References
 
 <<<<<<< HEAD
+<<<<<<< .merge_file_At63RB
 - → [Master Index](../../../docs/project/module_docs_index.md)
 - → [Theme Detection](../../../docs/project/theme_detection_system.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_KJop9Z
 - → [Master Index](../../../docs/project/MODULE_DOCS_INDEX.md)
 - → [Theme Detection](../../../docs/project/THEME_DETECTION_SYSTEM.md)
 =======
@@ -419,11 +446,14 @@ _bmad-output/
 - → [Theme Detection](../../../docs/project/THEME_DETECTION_SYSTEM.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_At63RB
 =======
 - → [Master Index](../../../docs/project/module_docs_index.md)
 - → [Theme Detection](../../../docs/project/theme_detection_system.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_KJop9Z
 - → [Page Component Architecture](page_component_architecture.md)
 ```
 
@@ -434,12 +464,15 @@ _bmad-output/
 ## Cross-References
 
 <<<<<<< HEAD
+<<<<<<< .merge_file_At63RB
 - → [Master Index](../../../docs/project/module_docs_index.md)
 - → [Theme Detection](../../../docs/project/theme_detection_system.md)
 - → [Layout Architecture](layout_architecture_and_namespace.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_KJop9Z
 - → [Master Index](../../../docs/project/MODULE_DOCS_INDEX.md)
 - → [Theme Detection](../../../docs/project/THEME_DETECTION_SYSTEM.md)
 - → [Layout Architecture](LAYOUT_ARCHITECTURE_AND_NAMESPACE.md)
@@ -454,12 +487,15 @@ _bmad-output/
 - → [Layout Architecture](LAYOUT_ARCHITECTURE_AND_NAMESPACE.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_At63RB
 =======
 - → [Master Index](../../../docs/project/module_docs_index.md)
 - → [Theme Detection](../../../docs/project/theme_detection_system.md)
 - → [Layout Architecture](layout_architecture_and_namespace.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_KJop9Z
 ```
 
 ### Link Pattern 3: Master Index → Module/Theme
@@ -479,12 +515,15 @@ _bmad-output/
   - [Design Comuni Replication](Themes/Sixteen/docs/DESIGN_COMUNI_HTML_REPLICATION.md)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_At63RB
 <<<<<<< HEAD
   - [Layout Architecture](Themes/Sixteen/docs/LAYOUT_ARCHITECTURE_AND_NAMESPACE.md)
   - [Theme Detection](docs/project/THEME_DETECTION_SYSTEM.md)
   - [Design Comuni Replication](Themes/Sixteen/docs/DESIGN_COMUNI_HTML_REPLICATION.md)
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_KJop9Z
   - [Layout Architecture](Themes/Sixteen/docs/layout_architecture_and_namespace.md)
   - [Theme Detection](docs/project/theme_detection_system.md)
   - [Design Comuni Replication](Themes/Sixteen/docs/design_comuni_html_replication.md)
@@ -494,12 +533,15 @@ _bmad-output/
   - [Design Comuni Replication](Themes/Sixteen/docs/DESIGN_COMUNI_HTML_REPLICATION.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_At63RB
 =======
   - [Layout Architecture](Themes/Sixteen/docs/layout_architecture_and_namespace.md)
   - [Theme Detection](docs/project/theme_detection_system.md)
   - [Design Comuni Replication](Themes/Sixteen/docs/design_comuni_html_replication.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_KJop9Z
 ```
 
 ---
@@ -722,12 +764,15 @@ pages/tests/argomenti.blade.php     # NO
 - [Layout Architecture](Themes/Sixteen/docs/LAYOUT_ARCHITECTURE_AND_NAMESPACE.md)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_At63RB
 <<<<<<< HEAD
 - [Master Index](docs/project/MODULE_DOCS_INDEX.md)
 - [Theme Detection](docs/project/THEME_DETECTION_SYSTEM.md)
 - [Layout Architecture](Themes/Sixteen/docs/LAYOUT_ARCHITECTURE_AND_NAMESPACE.md)
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_KJop9Z
 - [Master Index](docs/project/module_docs_index.md)
 - [Theme Detection](docs/project/theme_detection_system.md)
 - [Layout Architecture](Themes/Sixteen/docs/layout_architecture_and_namespace.md)
@@ -737,12 +782,15 @@ pages/tests/argomenti.blade.php     # NO
 - [Layout Architecture](Themes/Sixteen/docs/LAYOUT_ARCHITECTURE_AND_NAMESPACE.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_At63RB
 =======
 - [Master Index](docs/project/module_docs_index.md)
 - [Theme Detection](docs/project/theme_detection_system.md)
 - [Layout Architecture](Themes/Sixteen/docs/layout_architecture_and_namespace.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_KJop9Z
 - [Page Component](Modules/Cms/docs/page_component_architecture.md)
 
 ### External Resources

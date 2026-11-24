@@ -5,17 +5,23 @@ status: active
 module: Notify
 scope: documentation
 bmad_version: 1.0
+<<<<<<< .merge_file_t7maN4
 <<<<<<< .merge_file_bZK13S
 updated: 2026-11-23
 created: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_KRvRCT
 <<<<<<< HEAD
 updated: 2026-10-06
 =======
 updated: 2026-11-23
 created: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_t7maN4
 >>>>>>> .merge_file_VfpHIu
+=======
+>>>>>>> .merge_file_KRvRCT
 ---
 
 # 🐄 Analisi Metodi Duplicati - Guida Rapida

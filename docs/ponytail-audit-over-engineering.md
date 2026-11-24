@@ -3,7 +3,15 @@ title: "ponytail audit over engineering"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_y5IeJW
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_bOls2g
 qmd: "ponytail audit over engineering"
 issues: []
 discussions: []

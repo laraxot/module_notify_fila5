@@ -1,5 +1,13 @@
 ---
+<<<<<<< .merge_file_MklQuY
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_PnRaUH
 qmd: "PHILOSOPHY"
 issues: []
 discussions: []

@@ -5,7 +5,15 @@ discussions: []
 title: "Performance Optimization — Module Notify"
 type: documentation
 created: 2026-05-11
+<<<<<<< .merge_file_E5nFf0
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-05-11
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_h72VQe
 tags: [performance, optimization, tokens, context]
 related:
   - ../../docs/wiki/concepts/llm-wiki-operational-discipline.md

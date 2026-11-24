@@ -6,18 +6,24 @@ title: "Project Structure — Module Notify"
 type: documentation
 created: 2026-05-11
 <<<<<<< HEAD
+<<<<<<< .merge_file_rKiznc
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_k3sMYk
 updated: 2026-05-11
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_rKiznc
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_k3sMYk
 tags: [structure, architecture, module]
 ---
 
@@ -49,22 +55,28 @@ tags: [structure, architecture, module]
 │   └── troubleshooting/          # Bug fixes, error resolutions
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_rKiznc
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_k3sMYk
 ├── ON-DEMAND-PATTERN.md          # 🌟 QUESTO FILE — Pattern on-demand
 ├── QMD-SETUP.md                  # Configurazione QMD
 ├── PERFORMANCE-OPTIMIZATION.md    # Metriche e best practice
 ├── ARCHITECTURE.md               # (opzionale) Architettura modulo
+<<<<<<< .merge_file_rKiznc
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_k3sMYk
 >>>>>>> laraxot/dev
 ├── on-demand-pattern.md          # 🌟 QUESTO FILE — Pattern on-demand
 ├── qmd-setup.md                  # Configurazione QMD
@@ -85,29 +97,38 @@ tags: [structure, architecture, module]
 | `on-demand-pattern.md` | **Leggi prima** — pattern da seguire |
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_rKiznc
 <<<<<<< HEAD
 | `on-demand-pattern.md` | **Leggi prima** — pattern da seguire |
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_k3sMYk
 | `ON-DEMAND-PATTERN.md` | **Leggi prima** — pattern da seguire |
 =======
 | `on-demand-pattern.md` | **Leggi prima** — pattern da seguire |
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_rKiznc
 =======
 | `ON-DEMAND-PATTERN.md` | **Leggi prima** — pattern da seguire |
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_k3sMYk
 
 ## Convenzioni
 
 ### Naming
 
 <<<<<<< HEAD
+<<<<<<< .merge_file_rKiznc
 - **filenames**: lowercase-kebab-case.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_k3sMYk
 - **Filenames**: lowercase-kebab-case.md
 =======
 <<<<<<< HEAD
@@ -116,10 +137,13 @@ tags: [structure, architecture, module]
 - **Filenames**: lowercase-kebab-case.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_rKiznc
 =======
 - **filenames**: lowercase-kebab-case.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_k3sMYk
 - **Directories**: lowercase
 - **Titles**: Title Case
 

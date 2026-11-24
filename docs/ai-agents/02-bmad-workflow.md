@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_lPHAi5
 <<<<<<< .merge_file_L5NTxF
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_4gv8oO
+=======
+>>>>>>> .merge_file_yix7VP
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_lPHAi5
 <<<<<<< .merge_file_L5NTxF
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_4gv8oO
+=======
+>>>>>>> .merge_file_yix7VP
 qmd: "02 BMAD Workflow"
 issues: []
 discussions: []
@@ -32,6 +38,7 @@ discussions: []
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_lPHAi5
 <<<<<<< .merge_file_L5NTxF
 <<<<<<< HEAD
 =======
@@ -41,11 +48,14 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_4gv8oO
+=======
+>>>>>>> .merge_file_yix7VP
 **Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
 **Related**: [01-GSD-WORKFLOW.md](01-gsd-workflow.md) — GSD Method
 
 ## 📋 Overview
 
+<<<<<<< .merge_file_lPHAi5
 <<<<<<< .merge_file_L5NTxF
 <<<<<<< HEAD
 =======
@@ -55,6 +65,9 @@ discussions: []
 =======
 =======
 >>>>>>> .merge_file_4gv8oO
+=======
+=======
+>>>>>>> .merge_file_yix7VP
 >>>>>>> laraxot/dev
 **Part of**: [00-index.md](00-index.md) — AI Agents Coordination  
 **Related**: [01-gsd-workflow.md](01-gsd-workflow.md) — GSD Method
@@ -82,6 +95,7 @@ BMAD is an AI-driven agile development framework with 12+ specialized agents.
 
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_lPHAi5
 <<<<<<< .merge_file_L5NTxF
 <<<<<<< HEAD
 =======
@@ -90,6 +104,8 @@ BMAD is an AI-driven agile development framework with 12+ specialized agents.
 =======
 =======
 >>>>>>> .merge_file_4gv8oO
+=======
+>>>>>>> .merge_file_yix7VP
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 ## 🔧 Installation
@@ -185,6 +201,7 @@ Agents discuss together and reach consensus.
 - ✅ Use specialized agents for their domain
 - ✅ Engage in structured discussions
 <<<<<<< HEAD
+<<<<<<< .merge_file_lPHAi5
 <<<<<<< .merge_file_L5NTxF
 - ✅ document decisions in state.md
 =======
@@ -192,6 +209,8 @@ Agents discuss together and reach consensus.
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_4gv8oO
+=======
+>>>>>>> .merge_file_yix7VP
 - ✅ Document decisions in STATE.md
 =======
 <<<<<<< HEAD
@@ -200,6 +219,7 @@ Agents discuss together and reach consensus.
 - ✅ Document decisions in STATE.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_lPHAi5
 <<<<<<< .merge_file_L5NTxF
 =======
 - ✅ document decisions in state.md
@@ -207,6 +227,8 @@ Agents discuss together and reach consensus.
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_4gv8oO
+=======
+>>>>>>> .merge_file_yix7VP
 - ✅ Update requirements as you learn
 
 ### DON'T

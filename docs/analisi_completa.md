@@ -3,15 +3,21 @@ title: "analisi completa"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_9ZC0MO
 <<<<<<< .merge_file_NSpHRr
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_vDOJz7
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_9ZC0MO
 >>>>>>> .merge_file_WT8CrV
+=======
+>>>>>>> .merge_file_vDOJz7
 qmd: "analisi completa"
 issues: []
 discussions: []

@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_aDI4RE
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_P5D9zw
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_aDI4RE
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_P5D9zw
 qmd: "claude boost snapshot"
 issues: []
 discussions: []
@@ -727,19 +733,25 @@ npm run build
 <<<<<<< HEAD
 - Without `symlink public_html/themes (npm run copy obsoleto)`, the changes won't be available to the main Laravel application
 =======
+<<<<<<< .merge_file_aDI4RE
 <<<<<<< HEAD
 <<<<<<< HEAD
 - Without `symlink public_html/themes (npm run copy obsoleto)`, the changes won't be available to the main Laravel application
 =======
+=======
+>>>>>>> .merge_file_P5D9zw
 <<<<<<< .merge_file_YkJVPr
 
 - Without `symlink public_html/themes (npm run copy obsoleto)`, the changes won't be available to the main Laravel application
 =======
 >>>>>>> .merge_file_rsSwKq
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_aDI4RE
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_P5D9zw
 - Users will NOT see any frontend changes without these steps
 
 ### Remember:

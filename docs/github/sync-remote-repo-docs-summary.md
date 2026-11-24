@@ -3,7 +3,7 @@ title: "Sync Remote Repo Documentation - Creation Summary"
 type: concept
 tags: [sync, remote, repo, docs]
 created: 2026-07-14
-<<<<<<< .merge_file_uLF9Tg
+<<<<<<< .merge_file_WvGvrw
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-07-14
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_Xdy0a2
+>>>>>>> .merge_file_iSzeul
 qmd: "sync-remote-repo-docs-summary sync remote repo documentation - creation summary"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -151,7 +151,7 @@ All documents are cross-referenced:
 - Issue Template → Guide + Coordination Log
 - Discussion Template → Coordination Log
 - AGENTS.md → All docs
-<<<<<<< .merge_file_uLF9Tg
+<<<<<<< .merge_file_WvGvrw
 <<<<<<< HEAD
 - AGENTS.md → All docs
 =======
@@ -162,7 +162,7 @@ All documents are cross-referenced:
 >>>>>>> laraxot/dev
 =======
 - AGENTS.md → All docs
->>>>>>> .merge_file_Xdy0a2
+>>>>>>> .merge_file_iSzeul
 
 ### External Links
 
@@ -215,7 +215,7 @@ All documents are cross-referenced:
 - Created README.md (docs index)
 - Created GitHub Issue/Discussion templates
 - Updated AGENTS.md with coordination guidelines
-<<<<<<< .merge_file_uLF9Tg
+<<<<<<< .merge_file_WvGvrw
 <<<<<<< HEAD
 - Updated AGENTS.md with coordination guidelines
 =======
@@ -226,7 +226,7 @@ All documents are cross-referenced:
 >>>>>>> laraxot/dev
 =======
 - Updated AGENTS.md with coordination guidelines
->>>>>>> .merge_file_Xdy0a2
+>>>>>>> .merge_file_iSzeul
 
 **Testing**:
 - ✅ CLI mode verified

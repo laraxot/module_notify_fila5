@@ -3,7 +3,7 @@ title: "filament4 migration"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_7xXg54
+<<<<<<< .merge_file_b113nN
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_Q3NW1O
+>>>>>>> .merge_file_AIsZBr
 qmd: "filament4 migration"
 issues: []
 discussions: []

@@ -3,15 +3,21 @@ title: "pennant rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_g57U8J
 <<<<<<< .merge_file_BYU09D
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_4VdHlV
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_g57U8J
 >>>>>>> .merge_file_yjXSWU
+=======
+>>>>>>> .merge_file_4VdHlV
 qmd: "pennant rules"
 issues: []
 discussions: []

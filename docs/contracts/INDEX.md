@@ -1,4 +1,5 @@
 ---
+<<<<<<< .merge_file_WPAB3R
 <<<<<<< .merge_file_f3iyDn
 <<<<<<< HEAD
 =======
@@ -6,6 +7,8 @@
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_7gsd2F
+=======
+>>>>>>> .merge_file_JM8yyg
 title: "INDEX — Notify"
 type: index
 status: active
@@ -24,6 +27,7 @@ Elenco operativo dei contract comportamentali del modulo Notify.
 |---|---|---|---|
 | Gestione stati modello | [modelwithstatuscontract](modelwithstatuscontract.md) | `Modules\Xot\Contracts\ModelWithStatusContract` | NOTIFY-INV-1 |
 
+<<<<<<< .merge_file_WPAB3R
 <<<<<<< .merge_file_f3iyDn
 (End of file - total 16 lines)
 =======
@@ -63,3 +67,6 @@ Totale Action nel modulo: 54 file in `app/Actions` (`find app/Actions -name '*.p
 =======
 (End of file - total 16 lines)
 >>>>>>> .merge_file_7gsd2F
+=======
+(End of file - total 16 lines)
+>>>>>>> .merge_file_JM8yyg

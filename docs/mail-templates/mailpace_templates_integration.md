@@ -4,24 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
-<<<<<<< .merge_file_lvXx7Q
+<<<<<<< .merge_file_FP5Xu7
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_PpnznE
+>>>>>>> .merge_file_jSo5RI
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_lvXx7Q
+<<<<<<< .merge_file_FP5Xu7
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_PpnznE
+>>>>>>> .merge_file_jSo5RI
 qmd: "mailpace templates integration"
 issues: []
 discussions: []
@@ -126,31 +126,31 @@ $mailTemplate->send($user->email, [
 - [Documentazione Maizzle](https://maizzle.com/docs/)
 - [Repository MailPace Templates](https://github.com/mailpace/templates)
 <<<<<<< HEAD
-<<<<<<< .merge_file_lvXx7Q
+<<<<<<< .merge_file_FP5Xu7
 - [Guida Spatie Email](../spatie_email_usage_guide.md)
 - [Implementazione Slug Field](./slug_field_implementation.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_PpnznE
+>>>>>>> .merge_file_jSo5RI
 =======
 <<<<<<< .merge_file_s2m3y0
 - [Guida Spatie Email](../SPATIE_EMAIL_USAGE_GUIDE.md)
 - [Implementazione Slug Field](./SLUG_FIELD_IMPLEMENTATION.md)
 =======
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_lvXx7Q
+<<<<<<< .merge_file_FP5Xu7
 =======
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_PpnznE
+>>>>>>> .merge_file_jSo5RI
 - [Guida Spatie Email](../spatie_email_usage_guide.md)
 - [Implementazione Slug Field](slug_field_implementation.md)
 - [Guida Spatie Email](../spatie_email_usage_guide.md)
 - [Implementazione Slug Field](./slug_field_implementation.md)
 <<<<<<< HEAD
-<<<<<<< .merge_file_lvXx7Q
+<<<<<<< .merge_file_FP5Xu7
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_MtHr7M
@@ -162,4 +162,4 @@ $mailTemplate->send($user->email, [
 =======
 >>>>>>> .merge_file_MtHr7M
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_PpnznE
+>>>>>>> .merge_file_jSo5RI

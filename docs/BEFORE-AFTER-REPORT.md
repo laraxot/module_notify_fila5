@@ -4,6 +4,7 @@ type: report
 status: completed
 module: Notify
 <<<<<<< HEAD
+<<<<<<< .merge_file_DFUrCA
 <<<<<<< .merge_file_WAOO9W
 updated: 2026-11-23
 created: 2026-11-23
@@ -12,11 +13,14 @@ created: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_V1mS1E
+=======
+>>>>>>> .merge_file_iTQjcs
 updated: 2026-10-06
 =======
 updated: 2026-11-23
 created: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_DFUrCA
 <<<<<<< .merge_file_WAOO9W
 =======
 updated: 2026-11-23
@@ -25,6 +29,8 @@ created: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_V1mS1E
+=======
+>>>>>>> .merge_file_iTQjcs
 ---
 
 # Before/After Report — Notify Module Docs
@@ -34,6 +40,7 @@ created: 2026-11-23
 - docs/ contained: bmad/, legacy/ (447 files), wiki/, rules/, stories/, -integration/, README.md files, images
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_DFUrCA
 <<<<<<< .merge_file_WAOO9W
 <<<<<<< HEAD
 - docs/ contained: bmad/, legacy/ (447 files), wiki/, rules/, stories/, -integration/, README.md files, images
@@ -41,11 +48,14 @@ created: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_V1mS1E
+=======
+>>>>>>> .merge_file_iTQjcs
 - docs/ contained: bmad/, legacy/ (447 files), wiki/, rules/, stories/, -integration/, readme.md files, images
 =======
 - docs/ contained: bmad/, legacy/ (447 files), wiki/, rules/, stories/, -integration/, README.md files, images
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_DFUrCA
 <<<<<<< .merge_file_WAOO9W
 =======
 - docs/ contained: bmad/, legacy/ (447 files), wiki/, rules/, stories/, -integration/, readme.md files, images
@@ -53,6 +63,8 @@ created: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_V1mS1E
+=======
+>>>>>>> .merge_file_iTQjcs
 - No single docs/README.md with BMAD frontmatter
 - legacy/ mixed with active docs (archive not separated)
 - BMAD frontmatter missing from most .md files

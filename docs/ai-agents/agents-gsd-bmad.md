@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_ph5MI5
 <<<<<<< .merge_file_8ZWKKr
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_39XlYh
+=======
+>>>>>>> .merge_file_PxJRsb
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_ph5MI5
 <<<<<<< .merge_file_8ZWKKr
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_39XlYh
+=======
+>>>>>>> .merge_file_PxJRsb
 qmd: "agents gsd bmad"
 issues: []
 discussions: []
@@ -159,6 +165,7 @@ bmad-verify-work [N]         # Verifica
 - [Indice AGENTS](./agents-split-index.md)
 - [gsd-bmad-comprehensive-guide.md](./gsd-bmad-comprehensive-guide.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_ph5MI5
 <<<<<<< .merge_file_8ZWKKr
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
@@ -183,13 +190,20 @@ bmad-verify-work [N]         # Verifica
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 =======
+- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](../../AGENTS.md)
+>>>>>>> .merge_file_PxJRsb
+=======
 <<<<<<< HEAD
 - [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)
 =======
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
+<<<<<<< .merge_file_ph5MI5
 >>>>>>> .merge_file_39XlYh
+=======
+>>>>>>> .merge_file_PxJRsb
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)

@@ -3,15 +3,21 @@ title: "agents error handling"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_zJfqUB
 <<<<<<< .merge_file_6FnyG3
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_LzBh8S
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_zJfqUB
 >>>>>>> .merge_file_WM0lNq
+=======
+>>>>>>> .merge_file_LzBh8S
 qmd: "agents error handling"
 issues: []
 discussions: []
@@ -101,6 +107,7 @@ try {
 - [Indice AGENTS](./agents-split-index.md)
 - [phpstan.md](../phpstan.md) - Analisi statica
 - [AGENTS.md originale](../../AGENTS.md)
+<<<<<<< .merge_file_zJfqUB
 <<<<<<< .merge_file_6FnyG3
 <<<<<<< HEAD
 - [AGENTS.md originale](../../AGENTS.md)
@@ -116,5 +123,9 @@ try {
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../agents.md)
 >>>>>>> .merge_file_WM0lNq
+=======
+- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](../agents.md)
+>>>>>>> .merge_file_LzBh8S
 - [AGENTS.md originale](../agents.md)
 - [Index principale](./index.md)

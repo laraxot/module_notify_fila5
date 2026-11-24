@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_PSsmZl
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_y2bdPP
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PSsmZl
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_y2bdPP
 qmd: "readme phase 1 execution"
 issues: []
 discussions: []
@@ -84,6 +90,7 @@ discussions: []
 | **00-index.md** | Master documentation index | 10 min |
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_PSsmZl
 <<<<<<< HEAD
 | **00-index.md** | Master documentation index | 10 min |
 =======
@@ -95,6 +102,11 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 | **00-INDEX.md** | Master documentation index | 10 min |
+=======
+| **00-INDEX.md** | Master documentation index | 10 min |
+=======
+| **00-index.md** | Master documentation index | 10 min |
+>>>>>>> .merge_file_y2bdPP
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 
@@ -119,19 +131,25 @@ laravel/Themes/Sixteen/docs/
 ├─ 00-index.md                            (master index)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_PSsmZl
 <<<<<<< HEAD
 ├─ 00-index.md                            (master index)
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_y2bdPP
 ├─ 00-INDEX.md                            (master index)
 =======
 ├─ 00-index.md                            (master index)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PSsmZl
 =======
 ├─ 00-INDEX.md                            (master index)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_y2bdPP
 ├─ PHASE-1-EXECUTION-STATUS.md            (progress tracking)
 ├─ body-structure-comparison/
 │  └─ segnalazioni-elenco/
@@ -184,10 +202,13 @@ laravel/Themes/Sixteen/docs/
 **Subtask 6** (LATER):
 - ⏳ Input: Final comparison results from Subtask 5
 <<<<<<< HEAD
+<<<<<<< .merge_file_PSsmZl
 - 📝 create: phase-1-completion-report.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_y2bdPP
 - 📝 Create: PHASE-1-COMPLETION-REPORT.md
 =======
 <<<<<<< HEAD
@@ -196,10 +217,13 @@ laravel/Themes/Sixteen/docs/
 - 📝 Create: PHASE-1-COMPLETION-REPORT.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PSsmZl
 =======
 - 📝 create: phase-1-completion-report.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_y2bdPP
 - 🔄 Update: 00-index.md with Phase 1 status
 
 **Read First**:
@@ -316,10 +340,13 @@ PHASE 1 WORKFLOW (as of 07:50 UTC)
 - Report progress: ✅ Complete / 🟠 In Progress / ⏳ Blocked
 - Share blockers/questions immediately
 <<<<<<< HEAD
+<<<<<<< .merge_file_PSsmZl
 - update phase-1-execution-status.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_y2bdPP
 - Update PHASE-1-EXECUTION-STATUS.md
 
 =======
@@ -330,10 +357,13 @@ PHASE 1 WORKFLOW (as of 07:50 UTC)
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PSsmZl
 =======
 - update phase-1-execution-status.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_y2bdPP
 ### Handoffs (Between Subtasks)
 - Previous agent: Notify next agent + share deliverables
 - Next agent: Confirm receipt and ready status
@@ -352,10 +382,13 @@ Before starting your subtask:
 
 **All Agents**:
 <<<<<<< HEAD
+<<<<<<< .merge_file_PSsmZl
 - [ ] read phase-1-execution-status.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_y2bdPP
 - [ ] Read PHASE-1-EXECUTION-STATUS.md
 =======
 <<<<<<< HEAD
@@ -364,10 +397,13 @@ Before starting your subtask:
 - [ ] Read PHASE-1-EXECUTION-STATUS.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PSsmZl
 =======
 - [ ] read phase-1-execution-status.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_y2bdPP
 - [ ] Understand the 6 subtasks and dependencies
 - [ ] Know the translation pattern
 - [ ] Have reference URLs bookmarked
@@ -381,23 +417,30 @@ Before starting your subtask:
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_PSsmZl
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_y2bdPP
 - [ ] read subtask-2-analysis-workflow.md
 - [ ] have template ready: phase-1-findings-template.md
 - [ ] Understand gap categorization (HIGH/MEDIUM/LOW)
 
 **Executor #2**:
 - [ ] read executor-2-subtasks-3-4.md
+<<<<<<< .merge_file_PSsmZl
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_y2bdPP
 >>>>>>> laraxot/dev
 - [ ] Read SUBTASK-2-ANALYSIS-WORKFLOW.md
 - [ ] Have template ready: PHASE-1-FINDINGS-TEMPLATE.md
@@ -407,11 +450,14 @@ Before starting your subtask:
 - [ ] Read EXECUTOR-2-SUBTASKS-3-4.md
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_PSsmZl
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_y2bdPP
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [ ] Understand blade template structure
@@ -426,23 +472,30 @@ Before starting your subtask:
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_PSsmZl
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_y2bdPP
 - **strategy**: phase-1-strategy.md
 - **execution**: gsd-phase-1-execution.md
 - **Tools**: bashscripts/docs/html/index.md
 - **blade fixes**: executor-2-subtasks-3-4.md
 - **analysis**: subtask-2-analysis-workflow.md
 - **status**: phase-1-execution-status.md
+<<<<<<< .merge_file_PSsmZl
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_y2bdPP
 >>>>>>> laraxot/dev
 - **Strategy**: PHASE-1-STRATEGY.md
 - **Execution**: GSD-PHASE-1-EXECUTION.md
@@ -453,11 +506,14 @@ Before starting your subtask:
 
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_PSsmZl
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_y2bdPP
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 **Common Questions**:
@@ -465,10 +521,13 @@ Before starting your subtask:
 - "What's my task?" → Your role guide above
 - "Where's the output?" → Output Locations section
 <<<<<<< HEAD
+<<<<<<< .merge_file_PSsmZl
 - "what's the parity score?" → wait for subtask 1, then check phase-1-execution-status.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_y2bdPP
 - "What's the parity score?" → Wait for Subtask 1, then check PHASE-1-EXECUTION-STATUS.md
 
 =======
@@ -479,10 +538,13 @@ Before starting your subtask:
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PSsmZl
 =======
 - "what's the parity score?" → wait for subtask 1, then check phase-1-execution-status.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_y2bdPP
 ---
 
 ## 🎓 LEARNING RESOURCES
@@ -548,6 +610,7 @@ Before starting your subtask:
 | Strategy | PHASE-1-STRATEGY.md | laravel/Themes/Sixteen/docs/ | ✅ DONE |
 | Execution Plan | GSD-PHASE-1-EXECUTION.md | laravel/Themes/Sixteen/docs/ | ✅ DONE |
 <<<<<<< HEAD
+<<<<<<< .merge_file_PSsmZl
 | Master Index | 00-INDEX.md | laravel/Themes/Sixteen/docs/ | ✅ DONE |
 | Tool Docs | bashscripts/docs/html/INDEX.md | bashscripts/docs/html/ | ✅ DONE |
 =======
@@ -558,10 +621,15 @@ Before starting your subtask:
 | Tool Docs | bashscripts/docs/html/INDEX.md | bashscripts/docs/html/ | ✅ DONE |
 >>>>>>> laraxot/dev
 =======
+>>>>>>> .merge_file_y2bdPP
+=======
 | Master Index | 00-INDEX.md | laravel/Themes/Sixteen/docs/ | ✅ DONE |
 | Tool Docs | bashscripts/docs/html/INDEX.md | bashscripts/docs/html/ | ✅ DONE |
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PSsmZl
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_y2bdPP
 | Master Index | 00-index.md | laravel/Themes/Sixteen/docs/ | ✅ DONE |
 | Tool Docs | bashscripts/docs/html/index.md | bashscripts/docs/html/ | ✅ DONE |
 | Comparison Script | html-structure-compare.sh | bashscripts/body/ | ✅ READY |

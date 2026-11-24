@@ -3,7 +3,15 @@ title: "agid implementation guide"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_zF9eT2
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_8p1kev
 qmd: "agid implementation guide"
 issues: []
 discussions: []

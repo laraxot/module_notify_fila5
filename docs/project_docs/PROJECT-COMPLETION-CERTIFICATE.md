@@ -3,7 +3,15 @@ title: "PROJECT COMPLETION CERTIFICATE"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_WPFJrh
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_wvUPA8
 qmd: "PROJECT COMPLETION CERTIFICATE"
 issues: []
 discussions: []
@@ -15,10 +23,13 @@ discussions: []
 
 **Certificate of Excellence 2025**
 
+<<<<<<< .merge_file_WPFJrh
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_wvUPA8
 ---
 
 title: "PROJECT COMPLETION CERTIFICATE"
@@ -39,6 +50,7 @@ This document certifies that the project **Notify - Base Fila4 Mono** has succes
 
 ---
 
+<<<<<<< .merge_file_WPFJrh
 <<<<<<< HEAD
 =======
 =======
@@ -46,6 +58,8 @@ This document certifies that the project **Notify - Base Fila4 Mono** has succes
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_wvUPA8
 ## ✅ Certification Criteria Met
 
 ### 1. Code Quality Standards ✅

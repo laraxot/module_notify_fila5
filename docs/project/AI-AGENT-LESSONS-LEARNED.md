@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_IRT5Jv
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_X0amLN
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_IRT5Jv
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_X0amLN
 qmd: "AI AGENT LESSONS LEARNED"
 issues: []
 discussions: []
@@ -27,10 +33,13 @@ discussions: []
 > **Status**: ✅ Learning  
 > **Incident**: GitHub Action Testing Failure
 
+<<<<<<< .merge_file_IRT5Jv
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_X0amLN
 ---
 
 title: "AI AGENT LESSONS LEARNED"
@@ -65,6 +74,7 @@ Create GitHub Action to sync git subtrees automatically on push to `dev` branch.
 
 ---
 
+<<<<<<< .merge_file_IRT5Jv
 <<<<<<< HEAD
 =======
 =======
@@ -75,6 +85,8 @@ Create GitHub Action to sync git subtrees automatically on push to `dev` branch.
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_X0amLN
 ## 🔍 What Actually Happened
 
 ### GitHub Action Status
@@ -231,10 +243,13 @@ Documentation should reflect **reality**, not what we wish was true.
 | 11:25 | Created workflow | ✅ Done |
 | 11:27 | Created docs | ✅ Done |
 <<<<<<< HEAD
+<<<<<<< .merge_file_IRT5Jv
 | 11:28 | Updated agents.md | ✅ Done |
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_X0amLN
 | 11:28 | Updated AGENTS.md | ✅ Done |
 =======
 <<<<<<< HEAD
@@ -243,10 +258,13 @@ Documentation should reflect **reality**, not what we wish was true.
 | 11:28 | Updated AGENTS.md | ✅ Done |
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_IRT5Jv
 =======
 | 11:28 | Updated agents.md | ✅ Done |
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_X0amLN
 | 11:29 | Pushed to dev | ✅ Done |
 | 11:30 | Said "task complete" | ❌ WRONG |
 | 11:35 | User asked to test | ✅ Right |

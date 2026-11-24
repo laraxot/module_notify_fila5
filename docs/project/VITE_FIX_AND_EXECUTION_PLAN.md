@@ -84,6 +84,7 @@ ls -la public_html/themes/Sixteen/manifest.json
 - `npm install`: Installs correct Node packages from package.json
 - `npm run build`: Vite builds assets → generates manifest.json
 - niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+<<<<<<< .merge_file_zFFp0f
 <<<<<<< HEAD
 - `public_html/themes/<Tema>` e' un symlink a `laravel/Themes/<Tema>/public` (`npm run copy` dismesso): asset serviti via symlink, nessuna copia.
 =======
@@ -92,6 +93,9 @@ ls -la public_html/themes/Sixteen/manifest.json
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+- `public_html/themes/<Tema>` e' un symlink a `laravel/Themes/<Tema>/public` (`npm run copy` dismesso): asset serviti via symlink, nessuna copia.
+>>>>>>> .merge_file_UcgSte
 
 **AI Tool Assignment**:
 - **Ralph Loop**: Autonomous execution for both themes

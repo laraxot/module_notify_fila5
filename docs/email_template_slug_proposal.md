@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_bkfyxP
 <<<<<<< .merge_file_GPsCmh
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_XT5Y2w
+=======
+>>>>>>> .merge_file_5qrRRK
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_bkfyxP
 <<<<<<< .merge_file_GPsCmh
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_XT5Y2w
+=======
+>>>>>>> .merge_file_5qrRRK
 qmd: "email template slug proposal"
 issues: []
 discussions: []
@@ -266,6 +272,7 @@ MailTemplate::all()->each(function ($template) {
 
 - [Documentazione Email Template](./email_templates.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_bkfyxP
 <<<<<<< .merge_file_GPsCmh
 - [Gestione Traduzioni](../Lang/docs/translation_keys_best_practices.md)
 =======
@@ -273,6 +280,8 @@ MailTemplate::all()->each(function ($template) {
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_XT5Y2w
+=======
+>>>>>>> .merge_file_5qrRRK
 - [Gestione Traduzioni](../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 =======
 <<<<<<< HEAD
@@ -281,6 +290,7 @@ MailTemplate::all()->each(function ($template) {
 - [Gestione Traduzioni](../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_bkfyxP
 <<<<<<< .merge_file_GPsCmh
 =======
 - [Gestione Traduzioni](../Lang/docs/translation_keys_best_practices.md)
@@ -288,4 +298,6 @@ MailTemplate::all()->each(function ($template) {
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_XT5Y2w
+=======
+>>>>>>> .merge_file_5qrRRK
 - [Configurazione Email](../../../docs/email-configuration.md) 

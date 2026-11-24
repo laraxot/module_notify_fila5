@@ -3,15 +3,21 @@ title: "documentazione report finale"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_WyoE3W
 <<<<<<< .merge_file_DL8BwP
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_bWmHC3
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_WyoE3W
 >>>>>>> .merge_file_918UXT
+=======
+>>>>>>> .merge_file_bWmHC3
 qmd: "documentazione report finale"
 issues: []
 discussions: []

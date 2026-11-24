@@ -3,15 +3,21 @@ title: "analysis"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_kEB2Th
 <<<<<<< .merge_file_xdAXeY
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_afPf9Q
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_kEB2Th
 >>>>>>> .merge_file_dc3UMu
+=======
+>>>>>>> .merge_file_afPf9Q
 qmd: "analysis"
 issues: []
 discussions: []
@@ -120,6 +126,7 @@ updated: 2026-09-26
 qmd: "analysis"
 issues: []
 discussions: []
+<<<<<<< .merge_file_kEB2Th
 <<<<<<< .merge_file_xdAXeY
 <<<<<<< HEAD
 =======
@@ -129,3 +136,5 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_dc3UMu
+=======
+>>>>>>> .merge_file_afPf9Q

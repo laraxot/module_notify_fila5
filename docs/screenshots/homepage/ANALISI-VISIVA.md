@@ -3,7 +3,15 @@ title: "ANALISI VISIVA"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_PezaPH
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_ZrIaGV
 qmd: "ANALISI VISIVA"
 issues: []
 discussions: []
@@ -19,10 +27,13 @@ discussions: []
 - **FixCity**: http://fixcity.local/it/tests/homepage
 - **Notify**: http://laraxot.local/it/tests/homepage
 
+<<<<<<< .merge_file_PezaPH
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_ZrIaGV
 ---
 
 title: "ANALISI VISIVA"
@@ -70,6 +81,7 @@ discussions: []
 3. Sostituire navigation con Bootstrap Italia navbar
 
 ---
+<<<<<<< .merge_file_PezaPH
 <<<<<<< HEAD
 =======
 =======
@@ -79,6 +91,8 @@ discussions: []
 ### Notify (Attuale)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_ZrIaGV
 
 ## 2. Hero Section
 

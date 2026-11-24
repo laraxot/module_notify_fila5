@@ -3,15 +3,21 @@ title: "ai rules critical"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_Q7XoEC
 <<<<<<< .merge_file_sjTr0f
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_ag0Fks
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_Q7XoEC
 >>>>>>> .merge_file_mzWLgz
+=======
+>>>>>>> .merge_file_ag0Fks
 qmd: "ai rules critical"
 issues: []
 discussions: []

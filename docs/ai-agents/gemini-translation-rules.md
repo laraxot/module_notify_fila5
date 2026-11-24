@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_dnRB4n
 <<<<<<< .merge_file_BAGdGc
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_vVXgqz
+=======
+>>>>>>> .merge_file_p8E4xP
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_dnRB4n
 <<<<<<< .merge_file_BAGdGc
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_vVXgqz
+=======
+>>>>>>> .merge_file_p8E4xP
 qmd: "gemini translation rules"
 issues: []
 discussions: []
@@ -127,6 +133,7 @@ namespace::context.collection.element.type
 
 - [Indice GEMINI](./gemini-split-index.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_dnRB4n
 <<<<<<< .merge_file_BAGdGc
 - [translation-management skill available](../../.opencode/skills/translation-management/skill.md)
 - [GEMINI.md originale](../../gemini.md)
@@ -135,6 +142,8 @@ namespace::context.collection.element.type
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_vVXgqz
+=======
+>>>>>>> .merge_file_p8E4xP
 - [translation-management skill available](../../.opencode/skills/translation-management/SKILL.md)
 - [gemini.md originale](../../gemini.md)
 =======
@@ -146,6 +155,7 @@ namespace::context.collection.element.type
 - [gemini.md originale](../../gemini.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_dnRB4n
 <<<<<<< .merge_file_BAGdGc
 =======
 - [translation-management skill available](../../.opencode/skills/translation-management/skill.md)
@@ -154,4 +164,6 @@ namespace::context.collection.element.type
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_vVXgqz
+=======
+>>>>>>> .merge_file_p8E4xP
 - [Index principale](./index.md)

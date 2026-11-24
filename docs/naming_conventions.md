@@ -3,7 +3,7 @@ title: "naming conventions"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_kQh39G
+<<<<<<< .merge_file_PLtNSk
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_pqT3l9
+>>>>>>> .merge_file_cYBO7q
 qmd: "naming conventions"
 issues: []
 discussions: []

@@ -3,7 +3,15 @@ title: "replikate phase 1 complete"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_ErAHnZ
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_szNMpo
 qmd: "replikate phase 1 complete"
 issues: []
 discussions: []
@@ -289,6 +297,10 @@ Next AI agent can immediately:
 
 - **Protocol**: `laravel/Themes/Sixteen/docs/prompts/replikate.txt`
 - **Analysis**: `laravel/Themes/Sixteen/docs/design-comuni/pages/homepage-structure-diff.md`
+<<<<<<< .merge_file_ErAHnZ
+=======
+- **Navigation**: `laravel/Themes/Sixteen/docs/design-comuni/00-index.md`
+>>>>>>> .merge_file_szNMpo
 - **Navigation**: `laravel/Themes/Sixteen/docs/design-comuni/00-index.md`
 <<<<<<< HEAD
 - **Navigation**: `laravel/Themes/Sixteen/docs/design-comuni/00-index.md`

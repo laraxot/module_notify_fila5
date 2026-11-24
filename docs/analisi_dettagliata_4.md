@@ -3,15 +3,21 @@ title: "analisi dettagliata 4"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_2Sd6Gh
 <<<<<<< .merge_file_73EhYu
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_1xQHMd
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_2Sd6Gh
 >>>>>>> .merge_file_tq8rVT
+=======
+>>>>>>> .merge_file_1xQHMd
 qmd: "analisi dettagliata 4"
 issues: []
 discussions: []

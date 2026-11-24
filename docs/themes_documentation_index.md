@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_RfLa7L
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_rGEE98
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_RfLa7L
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_rGEE98
 qmd: "themes documentation index"
 issues: []
 discussions: []
@@ -43,23 +49,30 @@ Connects all theme docs with bidirectional links and visual architecture.
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_RfLa7L
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_rGEE98
 - [Design Comuni Integration](../laravel/Themes/Sixteen/docs/design-comuni-integration.md)
 - [Component Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md)
 - [Layout Architecture](../laravel/Themes/Sixteen/docs/layout-hierarchy.md)
 - [00-index.md](../../../Themes/Sixteen/docs/00-index.md) - Start here
 - [Design Comuni Integration](../../../Themes/Sixteen/docs/design-comuni-integration.md)
 - [Component Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md)
+<<<<<<< .merge_file_RfLa7L
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_rGEE98
 >>>>>>> laraxot/dev
 - [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md) - Start here
 - [Design Comuni Integration](../laravel/Themes/Sixteen/docs/design-comuni-integration.md)
@@ -71,11 +84,14 @@ Connects all theme docs with bidirectional links and visual architecture.
 - [Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_RfLa7L
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_rGEE98
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [Layout Architecture](../../../Themes/Sixteen/docs/layout-hierarchy.md)
@@ -377,10 +393,13 @@ Typography:
 | File | Purpose | View |
 |------|---------|------|
 <<<<<<< HEAD
+<<<<<<< .merge_file_RfLa7L
 | `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/component_catalog.md) |
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_rGEE98
 | `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md) |
 =======
 <<<<<<< HEAD
@@ -389,10 +408,13 @@ Typography:
 | `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md) |
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_RfLa7L
 =======
 | `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/component_catalog.md) |
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_rGEE98
 | `components/navigation.md` | Navigation components | [View](../laravel/Themes/Sixteen/docs/components/navigation.md) |
 | `components/forms.md` | Form components | [View](../laravel/Themes/Sixteen/docs/components/forms.md) |
 | `components/blocks.md` | Content blocks | [View](../laravel/Themes/Sixteen/docs/components/blocks.md) |
@@ -415,19 +437,25 @@ Typography:
 | `guides/getting-started.md` | Theme setup | [View](GETTING-STARTED.md) |
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_RfLa7L
 <<<<<<< HEAD
 | `guides/getting-started.md` | Theme setup | [View](GETTING-STARTED.md) |
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_rGEE98
 | `guides/getting-started.md` | Theme setup | [View](getting-started.md) |
 =======
 | `guides/getting-started.md` | Theme setup | [View](GETTING-STARTED.md) |
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_RfLa7L
 =======
 | `guides/getting-started.md` | Theme setup | [View](getting-started.md) |
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_rGEE98
 | `guides/adding-components.md` | Create new component | [View](../laravel/Themes/Sixteen/docs/guides/adding-components.md) |
 | `guides/styling-guide.md` | Styling best practices | [View](../laravel/Themes/Sixteen/docs/guides/styling-guide.md) |
 | `guides/responsive-design.md` | Mobile-first approach | [View](../laravel/Themes/Sixteen/docs/guides/responsive-design.md) |
@@ -544,21 +572,28 @@ public_html/assets/
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_RfLa7L
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_rGEE98
 - **Code Quality:** [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
 - **Framework Rules:** [../laravel/CLAUDE.md](../laravel/claude.md)
 - **Master Index:** [00-index.md](../../../Themes/Sixteen/docs/00-index.md)
 - **Code Quality:** [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
+<<<<<<< .merge_file_RfLa7L
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_rGEE98
 >>>>>>> laraxot/dev
 - **Code Quality:** [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
 - **Framework Rules:** [../laravel/CLAUDE.md](../laravel/CLAUDE.md)
@@ -566,11 +601,14 @@ public_html/assets/
 - **Code Quality:** [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_RfLa7L
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_rGEE98
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - **Framework Rules:** [../laravel/CLAUDE.md](../../../claude.md)

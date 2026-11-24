@@ -8,18 +8,24 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< .merge_file_6JqH1d
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_2mrF2o
 updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_6JqH1d
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_2mrF2o
 ---
 
 # 🎯 Filament Version Policy - ALWAYS LATEST
@@ -257,10 +263,13 @@ composer update "filament/*" -W
 ### Project Documentation
 - [COMPOSER_STRATEGY.md](composer_strategy.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_6JqH1d
 - [COMPOSER_UPDATE_REPORT.md](composer_update_report.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_2mrF2o
 - [COMPOSER_UPDATE_REPORT.md](COMPOSER_UPDATE_REPORT.md)
 =======
 <<<<<<< HEAD
@@ -269,10 +278,13 @@ composer update "filament/*" -W
 - [COMPOSER_UPDATE_REPORT.md](COMPOSER_UPDATE_REPORT.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_6JqH1d
 =======
 - [COMPOSER_UPDATE_REPORT.md](composer_update_report.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_2mrF2o
 
 ## ✅ Checklist
 

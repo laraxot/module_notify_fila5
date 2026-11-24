@@ -3,7 +3,15 @@ title: "vhost configuration"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_aNMD5F
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_SHENSt
 qmd: "vhost configuration"
 issues: []
 discussions: []

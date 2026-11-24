@@ -2,17 +2,23 @@
 title: "Mailtrap production DNS — fixcity.eu"
 type: bmad-production-runbook
 status: verified-dns-gap
+<<<<<<< .merge_file_WjQrcR
 <<<<<<< .merge_file_7UrD1q
 updated: 2026-11-23
 created: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_EqwZxe
 <<<<<<< HEAD
 updated: 2026-11-12
 =======
 updated: 2026-11-23
 created: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_WjQrcR
 >>>>>>> .merge_file_peuib6
+=======
+>>>>>>> .merge_file_EqwZxe
 ---
 
 # Stato verificato

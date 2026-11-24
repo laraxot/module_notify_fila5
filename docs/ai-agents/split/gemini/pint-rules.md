@@ -3,15 +3,21 @@ title: "pint rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_ZGmkGj
 <<<<<<< .merge_file_i23VKq
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_NXda8w
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_ZGmkGj
 >>>>>>> .merge_file_TWCHfh
+=======
+>>>>>>> .merge_file_NXda8w
 qmd: "pint rules"
 issues: []
 discussions: []

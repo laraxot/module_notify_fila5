@@ -3,15 +3,21 @@ title: "DOCUMENT ROOT ARCHITECTURE"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_SA7rOX
 <<<<<<< .merge_file_j7BccZ
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_JefHY8
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_SA7rOX
 >>>>>>> .merge_file_OQC1wb
+=======
+>>>>>>> .merge_file_JefHY8
 qmd: "DOCUMENT ROOT ARCHITECTURE"
 issues: []
 discussions: []

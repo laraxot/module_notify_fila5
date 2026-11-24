@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_aWmhwg
 <<<<<<< .merge_file_vJ8Mkq
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_TzCmAK
+=======
+>>>>>>> .merge_file_deBKnz
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_aWmhwg
 <<<<<<< .merge_file_vJ8Mkq
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_TzCmAK
+=======
+>>>>>>> .merge_file_deBKnz
 qmd: "gemini action patterns"
 issues: []
 discussions: []
@@ -176,6 +182,7 @@ Alcune eccezioni sono pragmaticamente accettabili:
 - [Indice GEMINI](./gemini-split-index.md)
 - [queueable-actions.md](./queueable-actions.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_aWmhwg
 <<<<<<< .merge_file_vJ8Mkq
 - [GEMINI.md originale](../../gemini.md)
 =======
@@ -183,6 +190,8 @@ Alcune eccezioni sono pragmaticamente accettabili:
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_TzCmAK
+=======
+>>>>>>> .merge_file_deBKnz
 - [gemini.md originale](../../gemini.md)
 =======
 <<<<<<< HEAD
@@ -191,6 +200,7 @@ Alcune eccezioni sono pragmaticamente accettabili:
 - [gemini.md originale](../../gemini.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_aWmhwg
 <<<<<<< .merge_file_vJ8Mkq
 =======
 - [GEMINI.md originale](../../gemini.md)
@@ -198,4 +208,6 @@ Alcune eccezioni sono pragmaticamente accettabili:
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_TzCmAK
+=======
+>>>>>>> .merge_file_deBKnz
 - [Index principale](./index.md)

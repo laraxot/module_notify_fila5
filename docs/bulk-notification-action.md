@@ -3,15 +3,21 @@ title: "bulk notification action"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_XhBDSc
 <<<<<<< .merge_file_3DpCL6
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_JVwSP0
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_XhBDSc
 >>>>>>> .merge_file_LpuoO9
+=======
+>>>>>>> .merge_file_JVwSP0
 qmd: "bulk notification action"
 issues: []
 discussions: []
@@ -162,6 +168,7 @@ qmd: "bulk notification action"
 issues: []
 discussions: []
 *Documentazione conforme agli standard Laraxot - DRY + KISS + SOLID*
+<<<<<<< .merge_file_XhBDSc
 <<<<<<< .merge_file_3DpCL6
 <<<<<<< HEAD
 =======
@@ -170,3 +177,5 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_LpuoO9
+=======
+>>>>>>> .merge_file_JVwSP0

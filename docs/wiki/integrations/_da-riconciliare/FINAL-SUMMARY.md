@@ -8,18 +8,24 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< .merge_file_OH8LDj
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_KtIJ68
 updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_OH8LDj
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_KtIJ68
 ---
 
 # 📊 NOTIFY - RIEPILOGO FINALE COMPLETAMENTO
@@ -60,10 +66,13 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 11. ✅ **2FA_GUIDE.md** - Implementazione 2FA completa (TOTP, recovery codes, testing)
 12. ✅ **SSO_GUIDE.md** - SAML 2.0 + OIDC completo (Azure AD, Google, Okta)
 <<<<<<< HEAD
+<<<<<<< .merge_file_OH8LDj
 13. ✅ **ROADMAP.md** - Aggiornata Q4 2025-Q1 2026
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_KtIJ68
 13. ✅ **roadmap.md** - Aggiornata Q4 2025-Q1 2026
 =======
 <<<<<<< HEAD
@@ -72,10 +81,13 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 13. ✅ **roadmap.md** - Aggiornata Q4 2025-Q1 2026
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_OH8LDj
 =======
 13. ✅ **ROADMAP.md** - Aggiornata Q4 2025-Q1 2026
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_KtIJ68
 
 ### 🎨 Tema Sixteen (1)
 14. ✅ **ROADMAP_2025.md** - Aggiornata Q4 2025-Q2 2026
@@ -174,10 +186,13 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
     ├── Modules/User/docs/              ✅ 92% COMPLETO
     │   ├── README.md                   ✅ Completo
 <<<<<<< HEAD
+<<<<<<< .merge_file_OH8LDj
     │   ├── ROADMAP.md                  ✅ Aggiornato
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_KtIJ68
     │   ├── roadmap.md                  ✅ Aggiornato
 =======
 <<<<<<< HEAD
@@ -186,10 +201,13 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
     │   ├── roadmap.md                  ✅ Aggiornato
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_OH8LDj
 =======
     │   ├── ROADMAP.md                  ✅ Aggiornato
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_KtIJ68
     │   ├── 2FA_GUIDE.md                ✅ NEW - Implementazione completa
     │   ├── SSO_GUIDE.md                ✅ NEW - SAML + OIDC
     │   └── API.md                      📋 TODO
@@ -260,10 +278,13 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 - ✅ **App/ROADMAP_2025.md** - Timeline Q4 2025-Q2 2026
 - ✅ **<nome progetto>/ROADMAP_2025.md** - Timeline Q4 2025-Q2 2026
 <<<<<<< HEAD
+<<<<<<< .merge_file_OH8LDj
 - ✅ **User/ROADMAP.md** - Timeline Q4 2025-Q1 2026
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_KtIJ68
 - ✅ **User/roadmap.md** - Timeline Q4 2025-Q1 2026
 =======
 <<<<<<< HEAD
@@ -272,10 +293,13 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 - ✅ **User/roadmap.md** - Timeline Q4 2025-Q1 2026
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_OH8LDj
 =======
 - ✅ **User/ROADMAP.md** - Timeline Q4 2025-Q1 2026
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_KtIJ68
 - ✅ **Sixteen/ROADMAP_2025.md** - Timeline Q4 2025-Q2 2026
 
 ---
@@ -360,12 +384,15 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_OH8LDj
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_KtIJ68
 - **User Guide**: [USER_GUIDE.md](./laravel/Modules/App/docs/user_guide.md)
 - **Admin Guide**: [ADMIN_GUIDE.md](./laravel/Modules/App/docs/admin_guide.md)
 - **Support**: support@laraxot.it
@@ -383,11 +410,15 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 - **API Documentation**: [API.md](./laravel/Modules/<nome progetto>/docs/api.md)
 - **2FA Guide**: [2FA_GUIDE.md](./laravel/Modules/User/docs/2fa_guide.md)
 - **SSO Guide**: [SSO_GUIDE.md](./laravel/Modules/User/docs/sso_guide.md)
+<<<<<<< .merge_file_OH8LDj
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_KtIJ68
 >>>>>>> laraxot/dev
 - **User Guide**: [USER_GUIDE.md](./laravel/Modules/App/docs/USER_GUIDE.md)
 - **Admin Guide**: [ADMIN_GUIDE.md](./laravel/Modules/App/docs/ADMIN_GUIDE.md)
@@ -408,11 +439,14 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 - **SSO Guide**: [SSO_GUIDE.md](./laravel/Modules/User/docs/SSO_GUIDE.md)
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_OH8LDj
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_KtIJ68
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 
@@ -455,10 +489,13 @@ Il progetto <nome progetto> ha raggiunto un livello di documentazione e organizz
 - [x] 2FA_GUIDE.md creato
 - [x] SSO_GUIDE.md creato
 <<<<<<< HEAD
+<<<<<<< .merge_file_OH8LDj
 - [x] ROADMAP.md aggiornato
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_KtIJ68
 - [x] roadmap.md aggiornato
 =======
 <<<<<<< HEAD
@@ -467,10 +504,13 @@ Il progetto <nome progetto> ha raggiunto un livello di documentazione e organizz
 - [x] roadmap.md aggiornato
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_OH8LDj
 =======
 - [x] ROADMAP.md aggiornato
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_KtIJ68
 - [ ] API.md da creare
 
 ### Tema Sixteen

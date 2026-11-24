@@ -3,15 +3,21 @@ title: "boost integration"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_j6Qgsr
 <<<<<<< .merge_file_86M6dT
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_JwRNoE
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_j6Qgsr
 >>>>>>> .merge_file_DY7zbv
+=======
+>>>>>>> .merge_file_JwRNoE
 qmd: "boost integration"
 issues: []
 discussions: []

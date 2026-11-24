@@ -3,7 +3,15 @@ title: "quality dashboard"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_fB7coZ
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_7f2PNk
 qmd: "quality dashboard"
 issues: []
 discussions: []
@@ -309,6 +317,7 @@ Overall Progress: ████████████████████�
 ## 🔗 Related Resources
 
 - [Architecture Documentation](./architecture.md)
+<<<<<<< .merge_file_fB7coZ
 <<<<<<< HEAD
 - [Architecture Documentation](./architecture.md)
 =======
@@ -317,6 +326,9 @@ Overall Progress: ████████████████████�
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+- [Architecture Documentation](./architecture.md)
+>>>>>>> .merge_file_7f2PNk
 - [Contributing Guidelines](../contributing.md)
 - [Testing Strategy](../Modules/Xot/docs/testing/testing-strategy.md)
 - [Refactoring Reports](./final_refactoring_report.md)

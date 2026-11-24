@@ -2,12 +2,15 @@
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_DaKhPS
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_wXOAkg
 title: "modules validation report 2025 10"
 type: note
 tags: [documentation]
@@ -743,11 +746,15 @@ We have successfully validated **2 major Laravel modules** at **PHPStan Level 9*
 *Status: ✅ **PERFECT - TOP 5% QUALITY***
 
 **END OF VALIDATION REPORT** 🏆
+<<<<<<< .merge_file_DaKhPS
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_wXOAkg
 >>>>>>> laraxot/dev
 issues: []
 discussions: []
@@ -772,10 +779,13 @@ related:
 > Questo file è stato rinominato in [modules-validation-report.md](modules-validation-report.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_DaKhPS
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_wXOAkg
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev

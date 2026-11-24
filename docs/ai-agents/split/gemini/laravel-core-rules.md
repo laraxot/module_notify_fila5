@@ -3,15 +3,21 @@ title: "laravel core rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_SvMUty
 <<<<<<< .merge_file_K0YekB
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_OgZ23y
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_SvMUty
 >>>>>>> .merge_file_wriZZF
+=======
+>>>>>>> .merge_file_OgZ23y
 qmd: "laravel core rules"
 issues: []
 discussions: []

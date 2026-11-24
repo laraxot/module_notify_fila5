@@ -8,18 +8,24 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_PuuZpv
 updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_h7TNTO
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 ---
 
 # notify — integrations
@@ -32,10 +38,13 @@ Documentation for `notify` module categorized as **integrations**.
 - [`-todo.md`](./-todo.md)
 - [`.md`](./.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 - [`00-INDEX.md`](./00-index.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`00-index.md`](./00-index.md)
 =======
 <<<<<<< HEAD
@@ -44,19 +53,25 @@ Documentation for `notify` module categorized as **integrations**.
 - [`00-index.md`](./00-index.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_h7TNTO
 =======
 - [`00-INDEX.md`](./00-index.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`00-index-1.md`](./00-index-1.md)
 - [`00-index-2.md`](./00-index-2.md)
 - [`00-index.md`](./00-index.md)
 - [`ABSOLUTE_COMPLETION_100.md`](./absolute_completion_100.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 - [`AGENTS.md`](./agents.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`AGENTS.md`](./AGENTS.md)
 =======
 <<<<<<< HEAD
@@ -65,10 +80,13 @@ Documentation for `notify` module categorized as **integrations**.
 - [`AGENTS.md`](./AGENTS.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_h7TNTO
 =======
 - [`AGENTS.md`](./agents.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`AGNOSTIC_DOCUMENTATION_RULE.md`](./agnostic_documentation_rule.md)
 - [`AI_AGENT_TEAMS.md`](./ai_agent_teams.md)
 - [`AI_RULES_CRITICAL.md`](./ai_rules_critical.md)
@@ -76,6 +94,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`ALLINEAMENTO_BOOTSTRAP_ITALIA.md`](./allineamento_bootstrap_italia.md)
 - [`ANALISI_METODI_DUPLICATI_MASTER.md`](./analisi_metodi_duplicati_master.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -85,6 +104,11 @@ Documentation for `notify` module categorized as **integrations**.
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+- [`API.md`](./API.md)
+=======
+<<<<<<< HEAD
+>>>>>>> .merge_file_PuuZpv
 - [`API.md`](./api.md)
 - [`ARCHITECTURE-DIAGRAMS.md`](./architecture-diagrams.md)
 - [`ARCHITECTURE.md`](./architecture.md)
@@ -167,17 +191,23 @@ Documentation for `notify` module categorized as **integrations**.
 - [`ALLINEAMENTO_BOOTSTRAP_ITALIA.md`](./allineamento_bootstrap_italia.md)
 - [`ANALISI_METODI_DUPLICATI_MASTER.md`](./analisi_metodi_duplicati_master.md)
 - [`API.md`](./api.md)
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 - [`API.md`](./API.md)
 =======
 <<<<<<< HEAD
 =======
+>>>>>>> .merge_file_PuuZpv
+=======
 - [`API.md`](./API.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_h7TNTO
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`architecture-diagrams.md`](./architecture-diagrams.md)
 - [`architecture.md`](./architecture.md)
 - [`ARCHITECTURE_ANALYSIS.md`](./architecture_analysis.md)
@@ -188,12 +218,15 @@ Documentation for `notify` module categorized as **integrations**.
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`CLAUDE.md`](./claude.md)
 - [`COMMUNICATION_SYSTEMS_ARCHITECTURE.md`](./communication-systems-architecture.md)
 - [`COMPLETE_SUCCESS.md`](./complete_success.md)
@@ -201,12 +234,17 @@ Documentation for `notify` module categorized as **integrations**.
 - [`COMPOSER_STRATEGY.md`](./composer_strategy.md)
 - [`CONFERMA_CLASSI_BOOTSTRAP.md`](./conferma_classi_bootstrap.md)
 - [`CONTRIBUTING.md`](./contributing.md)
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_PuuZpv
 - [`CLAUDE.md`](./CLAUDE.md)
 - [`COMMUNICATION_SYSTEMS_ARCHITECTURE.md`](./communication-systems-architecture.md)
 - [`COMPLETE_SUCCESS.md`](./complete_success.md)
@@ -216,11 +254,14 @@ Documentation for `notify` module categorized as **integrations**.
 - [`CONTRIBUTING.md`](./CONTRIBUTING.md)
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_PuuZpv
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [`CORREZIONI_PHPSTAN_COMPLETATE.md`](./correzioni-phpstan-completate.md)
@@ -229,10 +270,13 @@ Documentation for `notify` module categorized as **integrations**.
 - [`DECISIONE_BASEMODEL_REFACTORING.md`](./decisione_basemodel_refactoring.md)
 - [`DESIGN_COMUNI_INTEGRATION_COMPLETE.md`](./design_comuni_integration_complete.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 - [`DESIGN_COMUNI_TAILWIND.md`](./design_comuni_tailwind.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`DESIGN_COMUNI_TAILWIND.md`](./DESIGN_COMUNI_TAILWIND.md)
 =======
 <<<<<<< HEAD
@@ -241,10 +285,13 @@ Documentation for `notify` module categorized as **integrations**.
 - [`DESIGN_COMUNI_TAILWIND.md`](./DESIGN_COMUNI_TAILWIND.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_h7TNTO
 =======
 - [`DESIGN_COMUNI_TAILWIND.md`](./design_comuni_tailwind.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`DOCS_MONITORING_SYSTEM.md`](./docs_monitoring_system.md)
 - [`DOCUMENTATION_ANALYSIS_AND_IMPROVEMENT_PLAN.md`](./documentation_analysis_and_improvement_plan.md)
 - [`DOCUMENTATION_ECOSYSTEM.md`](./documentation_ecosystem.md)
@@ -252,12 +299,15 @@ Documentation for `notify` module categorized as **integrations**.
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`DOCUMENTATION_IMPROVEMENT_PLAN_MULTI_AGENT.md`](./documentation_improvement_plan_multi_agent.md)
 - [`DOCUMENTATION_INDEX.md`](./documentation_index.md)
 - [`DOCUMENTATION_SYSTEM_UPDATE_COMPLETE.md`](./documentation_system_update_complete.md)
@@ -274,12 +324,17 @@ Documentation for `notify` module categorized as **integrations**.
 - [`FIX_COLORI_HEADER_FOOTER.md`](./fix_colori_header_footer.md)
 - [`FIX_TESTS_HOMEPAGE.md`](./fix_tests_homepage.md)
 - [`FOLIO_ROUTING_FIX.md`](./folio_routing_fix.md)
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_PuuZpv
 - [`DOCUMENTATION_IMPROVEMENT_PLAN_MULTI_AGENT.md`](./DOCUMENTATION_IMPROVEMENT_PLAN_MULTI_AGENT.md)
 - [`DOCUMENTATION_INDEX.md`](./documentation_index.md)
 - [`DOCUMENTATION_SYSTEM_UPDATE_COMPLETE.md`](./documentation_system_update_complete.md)
@@ -298,11 +353,14 @@ Documentation for `notify` module categorized as **integrations**.
 - [`FOLIO_ROUTING_FIX.md`](./FOLIO_ROUTING_FIX.md)
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_PuuZpv
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [`GAP_ANALYSIS_IMPLEMENTATION.md`](./gap_analysis_implementation.md)
@@ -310,10 +368,13 @@ Documentation for `notify` module categorized as **integrations**.
 - [`GITHUB_ACTIONS_STATUS.md`](./github_actions_status.md)
 - [`GITHUB_SYNC_RULE.md`](./github_sync_rule.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 - [`GIT_COMMIT_PUSH_RULE.md`](./git_commit_push_rule.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`GIT_COMMIT_PUSH_RULE.md`](./GIT_COMMIT_PUSH_RULE.md)
 =======
 <<<<<<< HEAD
@@ -322,10 +383,13 @@ Documentation for `notify` module categorized as **integrations**.
 - [`GIT_COMMIT_PUSH_RULE.md`](./GIT_COMMIT_PUSH_RULE.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_h7TNTO
 =======
 - [`GIT_COMMIT_PUSH_RULE.md`](./git_commit_push_rule.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`HEADER_FIX_ANALYSIS.md`](./header_fix_analysis.md)
 - [`HEADER_FIX_COMPLETE.md`](./header_fix_complete.md)
 - [`HTML_PARITY_RULES.md`](./html_parity_rules.md)
@@ -337,12 +401,15 @@ Documentation for `notify` module categorized as **integrations**.
 - [`INSTALLAZIONE_STRUMENTI.md`](./installazione_strumenti.md)
 - [`LEGGI-QUI-DOMANI.md`](./leggi-qui-domani.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 - [`LOGGING_BEST_PRACTICES.md`](./logging_best_practices.md)
 - [`LOGIN_PAGE_STATUS.md`](./login_page_status.md)
 - [`LOGIN_PAGE_TRANSLATION_FIX.md`](./login_page_translation_fix.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`LOGGING_BEST_PRACTICES.md`](./LOGGING_BEST_PRACTICES.md)
 - [`LOGIN_PAGE_STATUS.md`](./login_page_status.md)
 - [`LOGIN_PAGE_TRANSLATION_FIX.md`](./LOGIN_PAGE_TRANSLATION_FIX.md)
@@ -357,12 +424,15 @@ Documentation for `notify` module categorized as **integrations**.
 - [`LOGIN_PAGE_TRANSLATION_FIX.md`](./LOGIN_PAGE_TRANSLATION_FIX.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_h7TNTO
 =======
 - [`LOGGING_BEST_PRACTICES.md`](./logging_best_practices.md)
 - [`LOGIN_PAGE_STATUS.md`](./login_page_status.md)
 - [`LOGIN_PAGE_TRANSLATION_FIX.md`](./login_page_translation_fix.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`LOGIN_TIMEOUT_ISSUE.md`](./login_timeout_issue.md)
 - [`MASTER_DOCUMENTATION_INDEX.md`](./master_documentation_index.md)
 - [`MASTER_IMPLEMENTATION_PLAN.md`](./master_implementation_plan.md)
@@ -376,12 +446,15 @@ Documentation for `notify` module categorized as **integrations**.
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`MODULE_STRUCTURE.md`](./module_structure.md)
 - [`MULTI_AGENT_COLLABORATION.md`](./multi_agent_collaboration.md)
 - [`MULTI_AGENT_COLLABORATION_GUIDE.md`](./multi_agent_collaboration_guide.md)
@@ -455,12 +528,17 @@ Documentation for `notify` module categorized as **integrations**.
 - [`OPENVIKING_BMAD_GSD_RALPH_COMPLETE.md`](./openviking_bmad_gsd_ralph_complete.md)
 - [`PAGINE_CREATE.md`](./pagine_create.md)
 - [`PATTERNS.md`](./patterns.md)
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_PuuZpv
 - [`MODULE_STRUCTURE.md`](./MODULE_STRUCTURE.md)
 - [`MULTI_AGENT_COLLABORATION.md`](./MULTI_AGENT_COLLABORATION.md)
 - [`MULTI_AGENT_COLLABORATION_GUIDE.md`](./MULTI_AGENT_COLLABORATION_GUIDE.md)
@@ -474,11 +552,14 @@ Documentation for `notify` module categorized as **integrations**.
 - [`PATTERNS.md`](./PATTERNS.md)
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_PuuZpv
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [`PERFECTION_ACHIEVED.md`](./perfection_achieved.md)
@@ -488,11 +569,14 @@ Documentation for `notify` module categorized as **integrations**.
 - [`PHASE-1-RESEARCH-COMPLETE.md`](./phase-1-research-complete.md)
 - [`phpstan_fixes.md`](./phpstan_fixes.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 - [`PHPSTAN_FIX_COORDINATION.md`](./phpstan_fix_coordination.md)
 - [`PHPSTAN_L10.md`](./phpstan_l10.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`PHPSTAN_FIX_COORDINATION.md`](./PHPSTAN_FIX_COORDINATION.md)
 - [`PHPSTAN_L10.md`](./PHPSTAN_L10.md)
 =======
@@ -504,11 +588,14 @@ Documentation for `notify` module categorized as **integrations**.
 - [`PHPSTAN_L10.md`](./PHPSTAN_L10.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_h7TNTO
 =======
 - [`PHPSTAN_FIX_COORDINATION.md`](./phpstan_fix_coordination.md)
 - [`PHPSTAN_L10.md`](./phpstan_l10.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`product_launch_plan.md`](./product_launch_plan.md)
 - [`product_strategy.md`](./product_strategy.md)
 - [`PROGETTO-COMPLETATO-100-PERCENTO.md`](./progetto-completato-100-percento.md)
@@ -535,12 +622,15 @@ Documentation for `notify` module categorized as **integrations**.
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`SESSIONE_FIX_COMPLETATA.md`](./sessione_fix_completata.md)
 - [`sprint_planning.md`](./sprint_planning.md)
 - [`START-HERE-REPLIKATE-PHASE2.md`](./start-here-replikate-phase2.md)
@@ -554,11 +644,15 @@ Documentation for `notify` module categorized as **integrations**.
 - [`TAILWIND_APPLY_BOOTSTRAP_ITALIA.md`](./tailwind_apply_bootstrap_italia.md)
 - [`TAILWIND_CONVERSION_COMPLETE.md`](./tailwind_conversion_complete.md)
 - [`TAILWIND_CSS_MIGRATION_COMPLETE.md`](./tailwind_css_migration_complete.md)
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_PuuZpv
 >>>>>>> laraxot/dev
 - [`SESSIONE_FIX_COMPLETATA.md`](./SESSIONE_FIX_COMPLETATA.md)
 - [`sprint_planning.md`](./sprint_planning.md)
@@ -575,11 +669,14 @@ Documentation for `notify` module categorized as **integrations**.
 - [`TAILWIND_CSS_MIGRATION_COMPLETE.md`](./TAILWIND_CSS_MIGRATION_COMPLETE.md)
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_PuuZpv
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [`testing.md`](./testing.md)
@@ -589,12 +686,15 @@ Documentation for `notify` module categorized as **integrations**.
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`TOKEN-OPTIMIZATION-STRATEGY.md`](./token-optimization-strategy.md)
 - [`UI_UX_PRO_MAX_SKILLS_INTEGRATION.md`](./ui_ux_pro_max_skills_integration.md)
 - [`user_research.md`](./user_research.md)
@@ -603,12 +703,17 @@ Documentation for `notify` module categorized as **integrations**.
 - [`ZEN_OF_APP.md`](./zen_of_app.md)
 - [`ZEN_OF_DOCUMENTATION.md`](./zen_of_documentation.md)
 - [`ZEN_OF_<nome progetto>.md`](./zen_of_<nome progetto>.md)
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_PuuZpv
 - [`TOKEN-OPTIMIZATION-STRATEGY.md`](./TOKEN-OPTIMIZATION-STRATEGY.md)
 - [`UI_UX_PRO_MAX_SKILLS_INTEGRATION.md`](./ui_ux_pro_max_skills_integration.md)
 - [`user_research.md`](./user_research.md)
@@ -619,11 +724,14 @@ Documentation for `notify` module categorized as **integrations**.
 - [`ZEN_OF_<nome progetto>.md`](./ZEN_OF_<nome progetto>.md)
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_PuuZpv
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [`_repos.md`](./-repos.md)
@@ -641,10 +749,13 @@ Documentation for `notify` module categorized as **integrations**.
 - [`agent-confidence-protocol.md`](./agent-confidence-protocol.md)
 - [`agent-edit-discipline.md`](./agent-edit-discipline.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 - [`agents.md`](./agents.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`AGENTS.md`](./AGENTS.md)
 =======
 <<<<<<< HEAD
@@ -653,10 +764,13 @@ Documentation for `notify` module categorized as **integrations**.
 - [`AGENTS.md`](./AGENTS.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_h7TNTO
 =======
 - [`agents.md`](./agents.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`agnostic-documentation-rule.md`](./agnostic-documentation-rule.md)
 - [`ai-agent-teams.md`](./ai-agent-teams.md)
 - [`ai-methodologies.md`](./ai-methodologies.md)
@@ -688,10 +802,13 @@ Documentation for `notify` module categorized as **integrations**.
 - [`analisi-dettagliata-9.md`](./analisi-dettagliata-9.md)
 - [`analisi-dettagliata.md`](./analisi-dettagliata.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 - [`analisi-metodi-duplicati-INDEX.md`](./analisi-metodi-duplicati-index.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`analisi-metodi-duplicati-INDEX.md`](./analisi-metodi-duplicati-INDEX.md)
 =======
 <<<<<<< HEAD
@@ -700,10 +817,13 @@ Documentation for `notify` module categorized as **integrations**.
 - [`analisi-metodi-duplicati-INDEX.md`](./analisi-metodi-duplicati-INDEX.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_h7TNTO
 =======
 - [`analisi-metodi-duplicati-INDEX.md`](./analisi-metodi-duplicati-index.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`analisi-metodi-duplicati-MASTER.md`](./analisi-metodi-duplicati-master.md)
 - [`analisi-metodi-duplicati-index.md`](./analisi-metodi-duplicati-index.md)
 - [`analisi-metodi-duplicati-master-1.md`](./analisi-metodi-duplicati-master-1.md)
@@ -732,10 +852,13 @@ Documentation for `notify` module categorized as **integrations**.
 - [`analysis-completa.md`](./analysis-completa.md)
 - [`analysis-complete.md`](./analysis-complete.md)
 - [`analysis-detailed.md`](./analysis-detailed.md)
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`analysis-detailed.md`](./analysis-detailed.md)
 - [`analysis-detailed.md`](./analysis-detailed.md)
 - [`analysis-detailed.md`](./analysis-detailed.md)
@@ -743,11 +866,14 @@ Documentation for `notify` module categorized as **integrations**.
 - [`analysis-detailed.md`](./analysis-detailed.md)
 - [`analysis-detailed.md`](./analysis-detailed.md)
 - [`analysis-detailed.md`](./analysis-detailed.md)
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 =======
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`analysis-dettagliata-1.md`](./analysis-dettagliata-1.md)
 - [`analysis-dettagliata-2.md`](./analysis-dettagliata-2.md)
 - [`analysis-dettagliata-3.md`](./analysis-dettagliata-3.md)
@@ -818,19 +944,25 @@ Documentation for `notify` module categorized as **integrations**.
 - [`CLAUDE.md`](./CLAUDE.md)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 - [`CLAUDE.md`](./CLAUDE.md)
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`claude.md`](./claude.md)
 =======
 - [`CLAUDE.md`](./CLAUDE.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_h7TNTO
 =======
 - [`claude.md`](./claude.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`code-fixes-.md`](./code-fixes-.md)
 - [`code-fixes.md`](./code-fixes.md)
 - [`codebase-overview.md`](./codebase-overview.md)
@@ -882,10 +1014,13 @@ Documentation for `notify` module categorized as **integrations**.
 - [`contracts-naming.md`](./contracts-naming.md)
 - [`contracts.md`](./contracts.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 - [`contributing.md`](./contributing.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`CONTRIBUTING.md`](./CONTRIBUTING.md)
 =======
 <<<<<<< HEAD
@@ -894,10 +1029,13 @@ Documentation for `notify` module categorized as **integrations**.
 - [`CONTRIBUTING.md`](./CONTRIBUTING.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_h7TNTO
 =======
 - [`contributing.md`](./contributing.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`coverage.md`](./coverage.md)
 - [`current-work-status.md`](./current-work-status.md)
 - [`current-work-status-2.md`](./current-work-status-2.md)
@@ -1331,19 +1469,25 @@ Documentation for `notify` module categorized as **integrations**.
 - [`README.md`](./README.md)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 - [`README.md`](./README.md)
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`readme.md`](./README.md)
 =======
 - [`README.md`](./README.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_h7TNTO
 =======
 - [`readme.md`](./README.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`real-time-messaging.md`](./real-time-messaging.md)
 - [`record-notification-constructor-refactoring.md`](./record-notification-constructor-refactoring.md)
 - [`redundancy-analysis.md`](./redundancy-analysis.md)
@@ -1379,19 +1523,25 @@ Documentation for `notify` module categorized as **integrations**.
 - [`SECURITY.md`](./SECURITY.md)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_h7TNTO
 <<<<<<< HEAD
 - [`SECURITY.md`](./SECURITY.md)
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`security.md`](./security.md)
 =======
 - [`SECURITY.md`](./SECURITY.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_h7TNTO
 =======
 - [`security.md`](./security.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PuuZpv
 - [`security_analysis.md`](./security-analysis.md)
 - [`send-email-fix-1.md`](./send-email-fix-1.md)
 - [`send-email-fix.md`](./send-email-fix.md)

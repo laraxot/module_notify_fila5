@@ -3,7 +3,15 @@ title: "final completion report 2025 10 01"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_xyGsVM
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_ebbzDz
 qmd: "final completion report 2025 10 01"
 issues: []
 discussions: []
@@ -15,10 +23,13 @@ discussions: []
 **Mode**: 🐄⚡ SUPER MUCCA POWER  
 **Status**: ✅ **100% OBIETTIVI RAGGIUNTI**
 
+<<<<<<< .merge_file_xyGsVM
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_ebbzDz
 ---
 
 title: "final completion report 2025 10 01"
@@ -35,6 +46,7 @@ Il progetto FixCity ha raggiunto **TUTTI GLI OBIETTIVI** per diventare la piatta
 
 ---
 
+<<<<<<< .merge_file_xyGsVM
 <<<<<<< HEAD
 =======
 =======
@@ -42,6 +54,8 @@ Il progetto FixCity ha raggiunto **TUTTI GLI OBIETTIVI** per diventare la piatta
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_ebbzDz
 ## 📊 Executive Summary
 
 ### Overall Completion: **95%** ✅

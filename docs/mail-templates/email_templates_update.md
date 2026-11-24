@@ -4,24 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
-<<<<<<< .merge_file_9gG9hI
+<<<<<<< .merge_file_94e15n
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_WyfBkT
+>>>>>>> .merge_file_OyHH15
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_9gG9hI
+<<<<<<< .merge_file_94e15n
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_WyfBkT
+>>>>>>> .merge_file_OyHH15
 qmd: "email templates update"
 issues: []
 discussions: []
@@ -113,14 +113,14 @@ I modelli base si trovano in:
 ## Documentazione Correlata
 
 <<<<<<< HEAD
-<<<<<<< .merge_file_9gG9hI
+<<<<<<< .merge_file_94e15n
 - [Email Templates Structure](./email_templates_structure.md)
 - [Responsive Email Design](./responsive_email_templates.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_WyfBkT
+>>>>>>> .merge_file_OyHH15
 - [Email Templates Structure](./EMAIL_TEMPLATES_STRUCTURE.md)
 - [Responsive Email Design](./RESPONSIVE_EMAIL_TEMPLATES.md)
 =======
@@ -132,13 +132,13 @@ I modelli base si trovano in:
 - [Responsive Email Design](./RESPONSIVE_EMAIL_TEMPLATES.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_9gG9hI
+<<<<<<< .merge_file_94e15n
 =======
 - [Email Templates Structure](./email_templates_structure.md)
 - [Responsive Email Design](./responsive_email_templates.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_WyfBkT
+>>>>>>> .merge_file_OyHH15
 - [Email HTML Best Practices](../email_html_best_practices.md)
 - [Email Templates Implementation](../email_templates.md)

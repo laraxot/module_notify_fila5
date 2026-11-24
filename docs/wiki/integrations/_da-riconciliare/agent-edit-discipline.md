@@ -6,7 +6,15 @@ issues: []
 discussions: []
 title: agent edit discipline — puntatore
 type: reference
+<<<<<<< .merge_file_W3aw1b
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-05-19
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_IFlzp4
 ---
 
 # Disciplina edit e qualità (puntatore)

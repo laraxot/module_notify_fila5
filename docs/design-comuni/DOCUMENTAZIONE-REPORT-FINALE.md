@@ -3,15 +3,21 @@ title: "DOCUMENTAZIONE REPORT FINALE"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_3c1sbo
 <<<<<<< .merge_file_4TxdzB
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_qhEtAe
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_3c1sbo
 >>>>>>> .merge_file_XA7w5L
+=======
+>>>>>>> .merge_file_qhEtAe
 qmd: "DOCUMENTAZIONE REPORT FINALE"
 issues: []
 discussions: []
@@ -27,6 +33,7 @@ Aggiornamento completo della documentazione per la pagina FAQ del progetto Desig
 - **Responsabile**: AI Agent Team
 - **Stato**: ✅ COMPLETATO
 
+<<<<<<< .merge_file_3c1sbo
 <<<<<<< .merge_file_4TxdzB
 <<<<<<< HEAD
 =======
@@ -34,6 +41,8 @@ Aggiornamento completo della documentazione per la pagina FAQ del progetto Desig
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_XA7w5L
+=======
+>>>>>>> .merge_file_qhEtAe
 ---
 
 title: "DOCUMENTAZIONE REPORT FINALE"
@@ -64,6 +73,7 @@ discussions: []
 
 ---
 
+<<<<<<< .merge_file_3c1sbo
 <<<<<<< .merge_file_4TxdzB
 <<<<<<< HEAD
 =======
@@ -75,6 +85,8 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_XA7w5L
+=======
+>>>>>>> .merge_file_qhEtAe
 ### 2. Modulo UI
 
 **File**: `laravel/Modules/UI/docs/design-comuni-faq-components.md`

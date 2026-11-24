@@ -3,7 +3,7 @@ title: "git conflicts inventory"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_WAcYsp
+<<<<<<< .merge_file_Y9Fxsp
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_wUTeuP
+>>>>>>> .merge_file_UkZw1w
 qmd: "git conflicts inventory"
 issues: []
 discussions: []

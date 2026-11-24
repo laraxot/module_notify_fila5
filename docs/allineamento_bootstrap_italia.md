@@ -3,15 +3,21 @@ title: "allineamento bootstrap italia"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_IkkB3L
 <<<<<<< .merge_file_UqWVjY
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_EnPB1C
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_IkkB3L
 >>>>>>> .merge_file_a0AUyW
+=======
+>>>>>>> .merge_file_EnPB1C
 qmd: "allineamento bootstrap italia"
 issues: []
 discussions: []

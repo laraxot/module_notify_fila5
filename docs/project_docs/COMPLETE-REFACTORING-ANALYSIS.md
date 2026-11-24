@@ -3,7 +3,15 @@ title: "COMPLETE REFACTORING ANALYSIS"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_kHLZ7g
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_bJaFs3
 qmd: "COMPLETE REFACTORING ANALYSIS"
 issues: []
 discussions: []
@@ -15,10 +23,13 @@ discussions: []
 **Analyzer:** Super Mucca 🐮  
 **Status:** In Progress
 
+<<<<<<< .merge_file_kHLZ7g
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_bJaFs3
 ---
 
 title: "COMPLETE REFACTORING ANALYSIS"
@@ -53,6 +64,7 @@ discussions: []
 
 ---
 
+<<<<<<< .merge_file_kHLZ7g
 <<<<<<< HEAD
 =======
 =======
@@ -62,6 +74,8 @@ discussions: []
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_bJaFs3
 ## 🎯 Refactoring Progress
 
 ### ✅ Completed

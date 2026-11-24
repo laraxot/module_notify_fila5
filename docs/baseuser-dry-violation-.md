@@ -3,15 +3,21 @@ title: "baseuser dry violation 2025 10 15"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_UuP8cu
 <<<<<<< .merge_file_oJCZFq
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_PYLiR5
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_UuP8cu
 >>>>>>> .merge_file_j3yJKk
+=======
+>>>>>>> .merge_file_PYLiR5
 qmd: "baseuser dry violation 2025 10 15"
 issues: []
 discussions: []

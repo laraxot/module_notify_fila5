@@ -3,7 +3,7 @@ title: "sqlite permission fix"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_lAI0lO
+<<<<<<< .merge_file_ZROpIo
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_lHfErI
+>>>>>>> .merge_file_VJCpO8
 qmd: "sqlite permission fix"
 issues: []
 discussions: []
@@ -260,7 +260,7 @@ bash bashscripts/fix-permissions.sh
 - [ ] Create bash script for permissions
 - [ ] Add to pre-deployment checklist
 - [ ] Document in AGENTS.md
-<<<<<<< .merge_file_lAI0lO
+<<<<<<< .merge_file_ZROpIo
 <<<<<<< HEAD
 - [ ] Document in AGENTS.md
 =======
@@ -271,7 +271,7 @@ bash bashscripts/fix-permissions.sh
 >>>>>>> laraxot/dev
 =======
 - [ ] Document in AGENTS.md
->>>>>>> .merge_file_lHfErI
+>>>>>>> .merge_file_VJCpO8
 
 ---
 

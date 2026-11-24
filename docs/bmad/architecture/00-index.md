@@ -5,12 +5,15 @@ status: active
 module: Notify
 scope: documentation
 bmad_version: 1.0
+<<<<<<< .merge_file_0DZ3nB
 <<<<<<< .merge_file_BIF7rL
 updated: 2026-11-23
 tags: [docs, notify, bmad]
 qmd: "**indice documentazione modulo notify** notify"
 created: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_J6GEyE
 <<<<<<< HEAD
 updated: 2026-10-06
 tags: [docs, notify, bmad]
@@ -21,7 +24,10 @@ tags: [docs, notify, bmad]
 qmd: "**indice documentazione modulo notify** notify"
 created: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_0DZ3nB
 >>>>>>> .merge_file_3NC4dy
+=======
+>>>>>>> .merge_file_J6GEyE
 ---
 
 # 📚 **Indice Documentazione Modulo Notify**
@@ -60,7 +66,10 @@ created: 2026-11-23
 =======
 >>>>>>> laraxot/dev
 - 🔄 **[Queue Management](../../monitoring.md)** - Monitoraggio delle code e dei fallback.
+<<<<<<< .merge_file_0DZ3nB
 >>>>>>> .merge_file_3NC4dy
+=======
+>>>>>>> .merge_file_J6GEyE
 - 📧 **[Email System](../../email-templates.md)** - Gestione template dinamici e stagionali (Spatie integration).
 - 💬 **[SMS & WhatsApp](../../whatsapp-integration.md)** - Integrazione con NetFun e altri provider.
 - 🚀 **[Bulk Notifications](../../send-notification-bulk-action.md)** - Azioni massive per migliaia di utenti.
@@ -76,8 +85,11 @@ created: 2026-11-23
 ## 🧪 **Qualità e Sviluppo**
 - ✅ **[PHPStan Analysis](../../phpstan-fixes.md)** - Report di conformità Level 10.
 - 🚨 **[PHPStan Cluster 2026-03-10](../../phpstan-cluster.md)** - Modelli canonici mancanti per log/canali e impatto su factory/controller.
+<<<<<<< .merge_file_0DZ3nB
 <<<<<<< .merge_file_BIF7rL
 =======
+=======
+>>>>>>> .merge_file_J6GEyE
 - 🧭 **[No Orphan Http Controllers](../../no-orphan-http-controllers.md)** - I controller web senza route o boundary chiaro non devono restare nel modulo.
 - 🚫 **[No NotificationTrackingController](../../no-notification-tracking-controller.md)** - Il tracking notifiche non deve vivere in un controller HTTP legacy.
 <<<<<<< HEAD
@@ -123,9 +135,12 @@ created: 2026-11-23
 
 ## Dependency Intelligence
 
+<<<<<<< .merge_file_0DZ3nB
 <<<<<<< .merge_file_BIF7rL
 - [Dependency intelligence](../../dependency-intelligence.md)
 =======
+=======
+>>>>>>> .merge_file_J6GEyE
 <<<<<<< HEAD
 - [Dependency intelligence](../../dependency-intelligence.md)
 - [Dependency intelligence](../../dependency-intelligence.md)
@@ -137,4 +152,7 @@ created: 2026-11-23
 - [Dependency intelligence](../../dependency-intelligence.md)
 >>>>>>> .merge_file_5ZhVKt
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_0DZ3nB
 >>>>>>> .merge_file_3NC4dy
+=======
+>>>>>>> .merge_file_J6GEyE

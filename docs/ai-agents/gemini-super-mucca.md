@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_r4ipvS
 <<<<<<< .merge_file_ymYfxM
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_uJcYvl
+=======
+>>>>>>> .merge_file_gP6axP
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_r4ipvS
 <<<<<<< .merge_file_ymYfxM
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_uJcYvl
+=======
+>>>>>>> .merge_file_gP6axP
 qmd: "gemini super mucca"
 issues: []
 discussions: []
@@ -152,6 +158,7 @@ Prima di toccare **qualsiasi** codice, devi comprendere:
 - [Indice GEMINI](./gemini-split-index.md)
 - [memories.md](./memories.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_r4ipvS
 <<<<<<< .merge_file_ymYfxM
 - [GEMINI.md originale](../../gemini.md)
 =======
@@ -159,6 +166,8 @@ Prima di toccare **qualsiasi** codice, devi comprendere:
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_uJcYvl
+=======
+>>>>>>> .merge_file_gP6axP
 - [gemini.md originale](../../gemini.md)
 =======
 <<<<<<< HEAD
@@ -167,6 +176,7 @@ Prima di toccare **qualsiasi** codice, devi comprendere:
 - [gemini.md originale](../../gemini.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_r4ipvS
 <<<<<<< .merge_file_ymYfxM
 =======
 - [GEMINI.md originale](../../gemini.md)
@@ -174,4 +184,6 @@ Prima di toccare **qualsiasi** codice, devi comprendere:
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_uJcYvl
+=======
+>>>>>>> .merge_file_gP6axP
 - [Index principale](./index.md)

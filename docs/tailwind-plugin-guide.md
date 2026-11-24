@@ -3,7 +3,15 @@ title: "tailwind plugin guide"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_QjVcQ1
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_3EbmKL
 qmd: "tailwind plugin guide"
 issues: []
 discussions: []

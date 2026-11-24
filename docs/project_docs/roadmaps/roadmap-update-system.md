@@ -3,7 +3,15 @@ title: "roadmap update system"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_FP5pKZ
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_UottiQ
 qmd: "roadmap update system"
 issues: []
 discussions: []

@@ -3,15 +3,21 @@ title: "dependency injection patterns"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_3JbTLc
 <<<<<<< .merge_file_NC48XN
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_Qvcl4E
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_3JbTLc
 >>>>>>> .merge_file_86mUcW
+=======
+>>>>>>> .merge_file_Qvcl4E
 qmd: "dependency injection patterns"
 issues: []
 discussions: []
@@ -123,6 +129,7 @@ qmd: "dependency injection patterns"
 issues: []
 discussions: []
 *Documento conforme agli standard Laraxot - DRY + KISS + SOLID*
+<<<<<<< .merge_file_3JbTLc
 <<<<<<< .merge_file_NC48XN
 <<<<<<< HEAD
 =======
@@ -131,3 +138,5 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_86mUcW
+=======
+>>>>>>> .merge_file_Qvcl4E

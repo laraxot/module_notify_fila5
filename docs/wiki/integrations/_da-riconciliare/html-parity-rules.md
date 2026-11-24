@@ -4,18 +4,24 @@ type: rule
 tags: [html, parity, rules]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< .merge_file_cQCVLr
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_9QAssa
 updated: 2026-07-14
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_cQCVLr
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_9QAssa
 qmd: "html-parity-rules html parity analysis rules"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
@@ -443,21 +449,29 @@ trans('<nome progetto>::segnalazione.heading.title.label')
 - [Multi-Agent Coordination](../../../multi-agent-coordination-rules.md)
 - [Multi-Agent Coordination](../../../multi-agent-coordination-rules.md)
 =======
+<<<<<<< .merge_file_cQCVLr
 <<<<<<< HEAD
 <<<<<<< HEAD
 - [Multi-Agent Coordination](../../../multi-agent-coordination-rules.md)
 - [Multi-Agent Coordination](../../../multi-agent-coordination-rules.md)
 =======
+=======
+>>>>>>> .merge_file_9QAssa
 <<<<<<< .merge_file_f0djDb
 - [Multi-Agent Coordination](./multi-agent-coordination-rules.md)
 =======
 - [Multi-Agent Coordination](../../../multi-agent-coordination-rules.md)
+<<<<<<< .merge_file_cQCVLr
 - [Multi-Agent Coordination](../../../multi-agent-coordination-rules.md)
 >>>>>>> .merge_file_dVyEHD
 >>>>>>> laraxot/dev
 =======
 - [Multi-Agent Coordination](../../../multi-agent-coordination-rules.md)
 >>>>>>> laraxot/dev
+=======
+- [Multi-Agent Coordination](../../../multi-agent-coordination-rules.md)
+>>>>>>> .merge_file_dVyEHD
+>>>>>>> .merge_file_9QAssa
 >>>>>>> laraxot/dev
 
 ---

@@ -5,6 +5,7 @@ tags: [notify, docs, ai-agents, split, agents]
 module: Notify
 created: 2026-07-20
 <<<<<<< HEAD
+<<<<<<< .merge_file_6LcSoi
 <<<<<<< .merge_file_RkV5Jk
 updated: 2026-11-23
 =======
@@ -12,10 +13,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_2E2gTW
+=======
+>>>>>>> .merge_file_9u0nOZ
 updated: 2026-07-20
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_6LcSoi
 <<<<<<< .merge_file_RkV5Jk
 =======
 updated: 2026-11-23
@@ -23,6 +27,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_2E2gTW
+=======
+>>>>>>> .merge_file_9u0nOZ
 qmd: "notify documentazione ai agents split agents index bmad agents index index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -38,6 +44,7 @@ related:
 # BMad Agents Index
 
 <<<<<<< HEAD
+<<<<<<< .merge_file_6LcSoi
 <<<<<<< .merge_file_RkV5Jk
 =======
 <<<<<<< HEAD
@@ -53,6 +60,11 @@ related:
 =======
 <<<<<<< HEAD
 >>>>>>> .merge_file_2E2gTW
+=======
+**Source**: [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md) (lines 40-904)  
+=======
+<<<<<<< HEAD
+>>>>>>> .merge_file_9u0nOZ
 **Source**: [`../../../../agents.md`](../../../../../../../../../../agents.md) (lines 40-904)  
   - ../../../notifications/README.md
   - ../../../integrations/README.md
@@ -61,6 +73,7 @@ related:
 # BMad Agents Index
 
 **Source**: [`../../../../AGENTS.md`](../../../../../../../../../../agents.md) (lines 40-904)  
+<<<<<<< .merge_file_6LcSoi
 <<<<<<< .merge_file_RkV5Jk
 <<<<<<< HEAD
 **Source**: [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md) (lines 40-904)  
@@ -69,15 +82,20 @@ related:
 =======
 >>>>>>> .merge_file_2E2gTW
 =======
+>>>>>>> .merge_file_9u0nOZ
+=======
 **Source**: [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md) (lines 40-904)  
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_6LcSoi
 <<<<<<< .merge_file_RkV5Jk
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_2E2gTW
+=======
+>>>>>>> .merge_file_9u0nOZ
 **Total Agents**: 10  
 **Last Updated**: 2026-04-11  
 
@@ -99,6 +117,7 @@ related:
 | 10 | Business Analyst | analyst | [business-analyst.md](business-analyst.md) | 85 | Market research, competitive analysis |
 
 <<<<<<< HEAD
+<<<<<<< .merge_file_6LcSoi
 <<<<<<< .merge_file_RkV5Jk
 **Total Lines**: ~865 (split from ../../../../agents.md lines 40-904)
 =======
@@ -106,6 +125,8 @@ related:
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_2E2gTW
+=======
+>>>>>>> .merge_file_9u0nOZ
 **Total Lines**: ~865 (split from ../../../../AGENTS.md lines 40-904)
 =======
 <<<<<<< HEAD
@@ -114,6 +135,7 @@ related:
 **Total Lines**: ~865 (split from ../../../../AGENTS.md lines 40-904)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_6LcSoi
 <<<<<<< .merge_file_RkV5Jk
 =======
 **Total Lines**: ~865 (split from ../../../../agents.md lines 40-904)
@@ -121,6 +143,8 @@ related:
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_2E2gTW
+=======
+>>>>>>> .merge_file_9u0nOZ
 
 ---
 
@@ -135,6 +159,7 @@ related:
 ### Bidirectional Links
 - ← Back to [Main AI Docs Index](../index.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_6LcSoi
 <<<<<<< .merge_file_RkV5Jk
 - ← Back to [../../../../agents.md](../../../../../../../../../../agents.md) (original source)
 =======
@@ -142,6 +167,8 @@ related:
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_2E2gTW
+=======
+>>>>>>> .merge_file_9u0nOZ
 - ← Back to [../../../../AGENTS.md](../../../../../../../../../../AGENTS.md) (original source)
 =======
 <<<<<<< HEAD
@@ -150,6 +177,7 @@ related:
 - ← Back to [../../../../AGENTS.md](../../../../../../../../../../AGENTS.md) (original source)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_6LcSoi
 <<<<<<< .merge_file_RkV5Jk
 =======
 - ← Back to [../../../../agents.md](../../../../../../../../../../agents.md) (original source)
@@ -157,6 +185,8 @@ related:
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_2E2gTW
+=======
+>>>>>>> .merge_file_9u0nOZ
 - ← Back to [Project Docs](../../../docs/README.md)
 
 ---
@@ -169,6 +199,7 @@ To activate an agent, mention their ID or name in your request:
 - "As dev, implement the story..."
 
 <<<<<<< HEAD
+<<<<<<< .merge_file_6LcSoi
 <<<<<<< .merge_file_RkV5Jk
 For full agent definitions, see the original [`../../../../agents.md`](../../../../../../../../../../agents.md).
 =======
@@ -176,6 +207,8 @@ For full agent definitions, see the original [`../../../../agents.md`](../../../
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_2E2gTW
+=======
+>>>>>>> .merge_file_9u0nOZ
 For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md).
 =======
 <<<<<<< HEAD
@@ -184,6 +217,7 @@ For full agent definitions, see the original [`../../../../agents.md`](../../../
 For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md).
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_6LcSoi
 <<<<<<< .merge_file_RkV5Jk
 =======
 For full agent definitions, see the original [`../../../../agents.md`](../../../../../../../../../../agents.md).
@@ -191,6 +225,8 @@ For full agent definitions, see the original [`../../../../agents.md`](../../../
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_2E2gTW
+=======
+>>>>>>> .merge_file_9u0nOZ
 
 ---
 

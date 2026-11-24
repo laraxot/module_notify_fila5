@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_0z1Dge
 <<<<<<< .merge_file_t8EDN4
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_wDrY7n
+=======
+>>>>>>> .merge_file_MvqqWn
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_0z1Dge
 <<<<<<< .merge_file_t8EDN4
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_wDrY7n
+=======
+>>>>>>> .merge_file_MvqqWn
 qmd: "dry kiss analysis"
 issues: []
 discussions: []
@@ -61,6 +67,7 @@ abstract class BaseModel extends XotBaseModel implements HasMedia
 - 🔄 ServiceProvider: Auto-detect nome
 
 <<<<<<< HEAD
+<<<<<<< .merge_file_0z1Dge
 <<<<<<< .merge_file_t8EDN4
 [DRY/KISS Global](../../docs/dry_kiss_analysis.md)
 =======
@@ -69,14 +76,19 @@ abstract class BaseModel extends XotBaseModel implements HasMedia
 =======
 >>>>>>> .merge_file_wDrY7n
 =======
+>>>>>>> .merge_file_MvqqWn
+=======
 <<<<<<< HEAD
 [DRY/KISS Global](../../docs/dry_kiss_analysis.md)
 =======
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_0z1Dge
 <<<<<<< .merge_file_t8EDN4
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_wDrY7n
+=======
+>>>>>>> .merge_file_MvqqWn
 ---
 title: "dry kiss analysis"
 type: note
@@ -90,6 +102,7 @@ discussions: []
 
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_0z1Dge
 <<<<<<< .merge_file_t8EDN4
 <<<<<<< HEAD
 =======
@@ -99,5 +112,7 @@ discussions: []
 [DRY/KISS Global](../../docs/dry_kiss_analysis.md)
 =======
 >>>>>>> .merge_file_wDrY7n
+=======
+>>>>>>> .merge_file_MvqqWn
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev

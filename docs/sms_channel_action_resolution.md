@@ -3,7 +3,15 @@ title: "sms channel action resolution"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_W7V0V2
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_0x3asG
 qmd: "sms channel action resolution"
 issues: []
 discussions: []

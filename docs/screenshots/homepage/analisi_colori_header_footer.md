@@ -3,7 +3,15 @@ title: "analisi colori header footer"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_Ftb2pd
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_PkbT16
 qmd: "analisi colori header footer"
 issues: []
 discussions: []

@@ -1,5 +1,6 @@
 ---
 title: "notify owns delivery contract"
+<<<<<<< .merge_file_ubUC10
 <<<<<<< .merge_file_oseXAF
 <<<<<<< HEAD
 status: proposed
@@ -16,6 +17,10 @@ status: proposed
 type: decision
 status: accepted
 >>>>>>> .merge_file_rVt2cX
+=======
+type: decision
+status: accepted
+>>>>>>> .merge_file_nr8ocX
 date: 2026-11-23
 decision-makers: Notify module owner
 created: 2026-11-23
@@ -69,6 +74,7 @@ eventi inbound e callback dei provider.
 - Invio a destinatario: [`SendNotificationToRecipientAction`](../../app/Actions/SendNotificationToRecipientAction.php).
 - Confine HTTP: [`routes/web.php`](../../routes/web.php) e [`routes/api.php`](../../routes/api.php).
 - Riferimento: [`docs/architecture.md`](../architecture.md).
+<<<<<<< .merge_file_ubUC10
 <<<<<<< .merge_file_oseXAF
 <<<<<<< HEAD
 =======
@@ -76,6 +82,8 @@ eventi inbound e callback dei provider.
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_rVt2cX
+=======
+>>>>>>> .merge_file_nr8ocX
 
 ## Verifica
 
@@ -86,6 +94,7 @@ eventi inbound e callback dei provider.
 - Confine HTTP, revisione ripetibile: `rg -n '^Route::' laravel/Modules/Notify/routes/web.php` non deve trovare nulla; in
   `Modules/Notify/routes/api.php` restano solo le due rotte tecniche dei fornitori (`/inbound/{provider}/{token}`,
   `/notify/mailjet/events/{token}`).
+<<<<<<< .merge_file_ubUC10
 <<<<<<< .merge_file_oseXAF
 <<<<<<< HEAD
 =======
@@ -94,3 +103,5 @@ eventi inbound e callback dei provider.
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_rVt2cX
+=======
+>>>>>>> .merge_file_nr8ocX

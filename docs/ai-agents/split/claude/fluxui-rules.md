@@ -3,15 +3,21 @@ title: "fluxui rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_JovddQ
 <<<<<<< .merge_file_evD1gO
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_iBEPAw
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_JovddQ
 >>>>>>> .merge_file_SBPv24
+=======
+>>>>>>> .merge_file_iBEPAw
 qmd: "fluxui rules"
 issues: []
 discussions: []

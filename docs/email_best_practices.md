@@ -3,15 +3,21 @@ title: "email best practices"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_H1jYmy
 <<<<<<< .merge_file_J8KgEC
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_dNQENZ
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_H1jYmy
 >>>>>>> .merge_file_n0DfQf
+=======
+>>>>>>> .merge_file_dNQENZ
 qmd: "email best practices"
 issues: []
 discussions: []

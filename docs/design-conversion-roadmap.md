@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_gecNqH
 <<<<<<< .merge_file_0I0M5U
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_aJ4oCZ
+=======
+>>>>>>> .merge_file_waHzXm
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_gecNqH
 <<<<<<< .merge_file_0I0M5U
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_aJ4oCZ
+=======
+>>>>>>> .merge_file_waHzXm
 qmd: "DESIGN CONVERSION ROADMAP"
 issues: []
 discussions: []
@@ -182,6 +188,7 @@ laravel/Themes/Sixteen/docs/pages/<page-name>/
 ```
 laravel/Themes/Sixteen/docs/
 <<<<<<< HEAD
+<<<<<<< .merge_file_gecNqH
 <<<<<<< .merge_file_0I0M5U
 ├── INDEX.md                                    # Main index
 =======
@@ -205,6 +212,14 @@ laravel/Themes/Sixteen/docs/
 =======
 ├── index.md                                    # Main index
 >>>>>>> .merge_file_aJ4oCZ
+=======
+├── index.md                                    # Main index
+=======
+<<<<<<< HEAD
+├── INDEX.md                                    # Main index
+=======
+├── index.md                                    # Main index
+>>>>>>> .merge_file_waHzXm
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 ├── COMPLETE-VISUAL-PARITY-REPORT.md          # All 54 pages
@@ -420,6 +435,7 @@ node bashscripts/github/create-design-issues.mjs
 
 Then pick issue #1 and get coding! 🚀
 <<<<<<< HEAD
+<<<<<<< .merge_file_gecNqH
 <<<<<<< .merge_file_0I0M5U
 
 =======
@@ -436,3 +452,8 @@ Then pick issue #1 and get coding! 🚀
 =======
 >>>>>>> laraxot/dev
 >>>>>>> .merge_file_aJ4oCZ
+=======
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_waHzXm

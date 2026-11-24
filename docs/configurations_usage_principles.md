@@ -3,15 +3,21 @@ title: "configurations usage principles"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_HIKvPk
 <<<<<<< .merge_file_IPmOxx
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_OIpXtp
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_HIKvPk
 >>>>>>> .merge_file_ciFBlC
+=======
+>>>>>>> .merge_file_OIpXtp
 qmd: "configurations usage principles"
 issues: []
 discussions: []

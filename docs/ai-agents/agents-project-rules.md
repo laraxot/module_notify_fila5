@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_LHsq1G
 <<<<<<< .merge_file_CbcuxI
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_TIeoDi
+=======
+>>>>>>> .merge_file_1FA9ZP
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_LHsq1G
 <<<<<<< .merge_file_CbcuxI
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_TIeoDi
+=======
+>>>>>>> .merge_file_1FA9ZP
 qmd: "agents project rules"
 issues: []
 discussions: []
@@ -159,6 +165,7 @@ done
 - [Indice AGENTS](./agents-split-index.md)
 - [regole-critiche.md](./regole-critiche.md) - Regole critiche
 <<<<<<< HEAD
+<<<<<<< .merge_file_LHsq1G
 <<<<<<< .merge_file_CbcuxI
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
@@ -183,13 +190,20 @@ done
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 =======
+- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](../../AGENTS.md)
+>>>>>>> .merge_file_1FA9ZP
+=======
 <<<<<<< HEAD
 - [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)
 =======
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
+<<<<<<< .merge_file_LHsq1G
 >>>>>>> .merge_file_TIeoDi
+=======
+>>>>>>> .merge_file_1FA9ZP
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)

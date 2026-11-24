@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_39qHVu
 <<<<<<< .merge_file_1Pryx4
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_GtjvwJ
+=======
+>>>>>>> .merge_file_W50C2P
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_39qHVu
 <<<<<<< .merge_file_1Pryx4
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_GtjvwJ
+=======
+>>>>>>> .merge_file_W50C2P
 qmd: "agents security guidelines"
 issues: []
 discussions: []
@@ -95,6 +101,7 @@ discussions: []
 - [AGENTS.md originale](../../AGENTS.md)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_39qHVu
 <<<<<<< .merge_file_1Pryx4
 <<<<<<< HEAD
 - [laravel-security-audit skill available](../../.opencode/skills/laravel-security-audit/SKILL.md)
@@ -102,6 +109,8 @@ discussions: []
 - [AGENTS.md originale](../../AGENTS.md)
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_W50C2P
 - [laravel-security-audit skill available](../../.opencode/skills/laravel-security-audit/skill.md)
 - [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)
@@ -111,6 +120,7 @@ discussions: []
 - [AGENTS.md originale](../../AGENTS.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_39qHVu
 =======
 - [laravel-security-audit skill available](../../.opencode/skills/laravel-security-audit/skill.md)
 - [AGENTS.md originale](../../agents.md)
@@ -126,4 +136,6 @@ discussions: []
 >>>>>>> .merge_file_GtjvwJ
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_W50C2P
 - [Index principale](./index.md)

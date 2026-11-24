@@ -3,7 +3,7 @@ title: "filament naming conventions"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_TEicjR
+<<<<<<< .merge_file_ZCiuzn
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_tP1bHO
+>>>>>>> .merge_file_S78VG3
 qmd: "filament naming conventions"
 issues: []
 discussions: []

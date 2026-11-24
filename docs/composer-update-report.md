@@ -3,15 +3,21 @@ title: "✅ Composer Update - COMPLETATO"
 type: concept
 tags: [composer, update, report]
 created: 2026-07-14
+<<<<<<< .merge_file_gYcv1p
 <<<<<<< .merge_file_bhDnBp
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_G33B62
 <<<<<<< HEAD
 updated: 2026-07-14
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_gYcv1p
 >>>>>>> .merge_file_dDGES0
+=======
+>>>>>>> .merge_file_G33B62
 qmd: "composer-update-report ✅ composer update - completato"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -20,6 +26,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
+<<<<<<< .merge_file_gYcv1p
 <<<<<<< .merge_file_bhDnBp
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
@@ -31,6 +38,10 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
 >>>>>>> .merge_file_dDGES0
+=======
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
+>>>>>>> .merge_file_G33B62
   - "./acronym-naming-conventions.md"
 =======
 >>>>>>> laraxot/dev

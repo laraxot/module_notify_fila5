@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_JNaB4t
 <<<<<<< .merge_file_iQMkPB
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_uM4HBs
+=======
+>>>>>>> .merge_file_XBLjka
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_JNaB4t
 <<<<<<< .merge_file_iQMkPB
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_uM4HBs
+=======
+>>>>>>> .merge_file_XBLjka
 qmd: "qwen memories"
 issues: []
 discussions: []
@@ -274,6 +280,7 @@ Usare `cinematic-particles` per background hero:
 - [Indice QWEN](./qwen-split-index.md)
 - [memories.md](./memories.md) - Più memorie
 <<<<<<< HEAD
+<<<<<<< .merge_file_JNaB4t
 <<<<<<< .merge_file_iQMkPB
 - [QWEN.md originale](../../qwen.md)
 =======
@@ -281,6 +288,8 @@ Usare `cinematic-particles` per background hero:
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_uM4HBs
+=======
+>>>>>>> .merge_file_XBLjka
 - [qwen.md originale](../../qwen.md)
 =======
 <<<<<<< HEAD
@@ -289,6 +298,7 @@ Usare `cinematic-particles` per background hero:
 - [qwen.md originale](../../qwen.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_JNaB4t
 <<<<<<< .merge_file_iQMkPB
 =======
 - [QWEN.md originale](../../qwen.md)
@@ -296,4 +306,6 @@ Usare `cinematic-particles` per background hero:
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_uM4HBs
+=======
+>>>>>>> .merge_file_XBLjka
 - [Index principale](./index.md)

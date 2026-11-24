@@ -8,18 +8,24 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< .merge_file_iiMnls
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_4GbcEV
 updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_iiMnls
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_4GbcEV
 status: superseded
 superseded_by: ai-skills-master-index.md
 ---
@@ -145,15 +151,19 @@ Questa documentazione elenca tutte le skill AI installate e configurate per il p
 **File**: [superpowers/installazione.md](../../../superpowers/installazione.md)
 **File**: [superpowers/installazione.md](../../../superpowers/installazione.md)
 =======
+<<<<<<< .merge_file_iiMnls
 <<<<<<< HEAD
 <<<<<<< HEAD
 **File**: [superpowers/installazione.md](../../../superpowers/installazione.md)
 **File**: [superpowers/installazione.md](../../../superpowers/installazione.md)
 =======
+=======
+>>>>>>> .merge_file_4GbcEV
 <<<<<<< .merge_file_XxtyYp
 **File**: [superpowers/installazione.md](./superpowers/installazione.md)
 =======
 **File**: [superpowers/installazione.md](../../../superpowers/installazione.md)
+<<<<<<< .merge_file_iiMnls
 **File**: [superpowers/installazione.md](../../../superpowers/installazione.md)
 >>>>>>> .merge_file_58dQrv
 >>>>>>> laraxot/dev
@@ -161,6 +171,10 @@ Questa documentazione elenca tutte le skill AI installate e configurate per il p
 **File**: [superpowers/installazione.md](../../../superpowers/installazione.md)
 **File**: [superpowers/installazione.md](../../../superpowers/installazione.md)
 >>>>>>> laraxot/dev
+=======
+**File**: [superpowers/installazione.md](../../../superpowers/installazione.md)
+>>>>>>> .merge_file_58dQrv
+>>>>>>> .merge_file_4GbcEV
 >>>>>>> laraxot/dev
 
 ---

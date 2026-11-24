@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_et1G20
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_5HrWSR
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_et1G20
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_5HrWSR
 qmd: "openviking bmad gsd ralph complete"
 issues: []
 discussions: []
@@ -384,6 +390,7 @@ cat AGENTS.md
 - [Unified Workflow](./unified-ai-workflow.md)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_et1G20
 - [AGENTS.md](../agents.md)
 - [agents.md](../agents.md)
 =======
@@ -392,6 +399,10 @@ cat AGENTS.md
 - [AGENTS.md](../AGENTS.md)
 - [AGENTS.md](../AGENTS.md)
 =======
+- [AGENTS.md](../AGENTS.md)
+- [AGENTS.md](../AGENTS.md)
+>>>>>>> .merge_file_5HrWSR
+=======
 <<<<<<< HEAD
 - [AGENTS.md](../agents.md)
 - [agents.md](../agents.md)
@@ -400,11 +411,14 @@ cat AGENTS.md
 - [AGENTS.md](../AGENTS.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_et1G20
 =======
 - [AGENTS.md](../agents.md)
 - [agents.md](../agents.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_5HrWSR
 
 ### Scripts
 - OpenViking Init: `bashscripts/ai/openviking-init.sh`

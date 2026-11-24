@@ -3,15 +3,21 @@ title: "database mail"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_Sc49ir
 <<<<<<< .merge_file_VIVXZB
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_7skyMb
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_Sc49ir
 >>>>>>> .merge_file_6zVYXy
+=======
+>>>>>>> .merge_file_7skyMb
 qmd: "database mail"
 issues: []
 discussions: []

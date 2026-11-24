@@ -8,18 +8,24 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< .merge_file_bril67
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_NpYrKw
 updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_bril67
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_NpYrKw
 ---
 
 # HTML Parity Analysis Rules
@@ -412,10 +418,13 @@ trans('<nome progetto>::segnalazione.heading.title.label')
 - [Blade Architecture](../laravel/CLAUDE.md#blade-components)
 - [Agnostic Scripts](./agnostic_documentation_rule.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_bril67
 - [Multi-Agent Coordination](./multi_agent_coordination_rules.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_NpYrKw
 - [Multi-Agent Coordination](./MULTI_AGENT_COORDINATION_RULES.md)
 =======
 <<<<<<< HEAD
@@ -424,10 +433,13 @@ trans('<nome progetto>::segnalazione.heading.title.label')
 - [Multi-Agent Coordination](./MULTI_AGENT_COORDINATION_RULES.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_bril67
 =======
 - [Multi-Agent Coordination](./multi_agent_coordination_rules.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_NpYrKw
 
 ---
 

@@ -3,7 +3,7 @@ title: "notification providers guide"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_7YrP3y
+<<<<<<< .merge_file_VqNtKi
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_sNnXGM
+>>>>>>> .merge_file_pRJSqK
 qmd: "notification providers guide"
 issues: []
 discussions: []

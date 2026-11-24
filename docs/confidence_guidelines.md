@@ -3,15 +3,21 @@ title: "confidence guidelines"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_TfGHrq
 <<<<<<< .merge_file_6NCzjc
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_QXSqRk
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_TfGHrq
 >>>>>>> .merge_file_HjpCYE
+=======
+>>>>>>> .merge_file_QXSqRk
 qmd: "confidence guidelines"
 issues: []
 discussions: []

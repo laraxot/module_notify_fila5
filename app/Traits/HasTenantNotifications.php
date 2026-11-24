@@ -14,6 +14,7 @@ use Webmozart\Assert\Assert;
 /**
  * Trait HasTenantNotifications.
  *
+<<<<<<< .merge_file_9lqehx
 <<<<<<< .merge_file_f9lqmZ
 <<<<<<< HEAD
 =======
@@ -21,6 +22,8 @@ use Webmozart\Assert\Assert;
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_nF23Ad
+=======
+>>>>>>> .merge_file_0z74lI
  * Log di notifica multi-tenant (NotificationLog), non le database notifications Laravel.
  * Evitare di combinarlo con Illuminate\Notifications\Notifiable sullo stesso modello
  * (collisioni su notifications() / unreadNotifications()).
@@ -31,6 +34,7 @@ use Webmozart\Assert\Assert;
  * @property string|int|null $tenant_id
  *
  * @see Modules/Notify/docs/contracts/has-tenant-notifications.md
+<<<<<<< .merge_file_9lqehx
 <<<<<<< .merge_file_f9lqmZ
 <<<<<<< HEAD
 =======
@@ -42,6 +46,8 @@ use Webmozart\Assert\Assert;
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_nF23Ad
+=======
+>>>>>>> .merge_file_0z74lI
  */
 trait HasTenantNotifications
 {
@@ -70,6 +76,7 @@ trait HasTenantNotifications
     }
 
     /**
+<<<<<<< .merge_file_9lqehx
 <<<<<<< .merge_file_f9lqmZ
 <<<<<<< HEAD
      * @param  Builder<$this>  $query
@@ -87,6 +94,10 @@ trait HasTenantNotifications
      * @param  Builder<$this>  $query
      * @return Builder<$this>
 >>>>>>> .merge_file_nF23Ad
+=======
+     * @param  Builder<$this>  $query
+     * @return Builder<$this>
+>>>>>>> .merge_file_0z74lI
      */
     public function scopeForTenant(Builder $query, ?string $tenantId = null): Builder
     {
@@ -100,6 +111,7 @@ trait HasTenantNotifications
      */
     public function belongsToTenant(string $tenantId): bool
     {
+<<<<<<< .merge_file_9lqehx
 <<<<<<< .merge_file_f9lqmZ
 <<<<<<< HEAD
         return (string) $this->tenant_id === $tenantId;
@@ -113,6 +125,9 @@ trait HasTenantNotifications
 =======
         return (string) $this->tenant_id === $tenantId;
 >>>>>>> .merge_file_nF23Ad
+=======
+        return (string) $this->tenant_id === $tenantId;
+>>>>>>> .merge_file_0z74lI
     }
 
     /**
@@ -141,6 +156,7 @@ trait HasTenantNotifications
         });
 
         static::addGlobalScope('tenant', function (Builder $builder): void {
+<<<<<<< .merge_file_9lqehx
 <<<<<<< .merge_file_f9lqmZ
 <<<<<<< HEAD
             /** @var Builder<static> $builder */
@@ -153,6 +169,9 @@ trait HasTenantNotifications
 =======
             /** @var Builder<static> $builder */
 >>>>>>> .merge_file_nF23Ad
+=======
+            /** @var Builder<static> $builder */
+>>>>>>> .merge_file_0z74lI
             $model = $builder->getModel();
 
             if (! $model instanceof static) {
@@ -170,6 +189,7 @@ trait HasTenantNotifications
     /**
      * Relazione morph verso NotificationLog filtrata per tenant corrente.
      *
+<<<<<<< .merge_file_9lqehx
 <<<<<<< .merge_file_f9lqmZ
 <<<<<<< HEAD
 =======
@@ -198,11 +218,20 @@ trait HasTenantNotifications
      */
     protected function tenantNotificationLogs(): MorphMany
     {
+=======
+     * @return MorphMany<NotificationLog, $this>
+     */
+    protected function tenantNotificationLogs(): MorphMany
+    {
+>>>>>>> .merge_file_0z74lI
         /** @var MorphMany<NotificationLog, $this> $relation */
         $relation = $this->morphMany(NotificationLog::class, 'notifiable');
 
         return $relation->where('tenant_id', $this->getTenantId());
+<<<<<<< .merge_file_9lqehx
 >>>>>>> .merge_file_nF23Ad
+=======
+>>>>>>> .merge_file_0z74lI
     }
 
     /**

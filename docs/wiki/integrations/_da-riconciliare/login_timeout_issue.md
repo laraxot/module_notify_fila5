@@ -7,7 +7,15 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
+<<<<<<< .merge_file_AZhcJ5
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_Hu5yE5
 ---
 
 # 🚨 Problema Timeout Pagina Login - Diagnosi e Soluzione

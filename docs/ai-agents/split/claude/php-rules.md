@@ -3,15 +3,21 @@ title: "php rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_K3nyi2
 <<<<<<< .merge_file_A7obfe
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_4NfXij
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_K3nyi2
 >>>>>>> .merge_file_ry3L18
+=======
+>>>>>>> .merge_file_4NfXij
 qmd: "php rules"
 issues: []
 discussions: []

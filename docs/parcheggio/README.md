@@ -87,6 +87,7 @@ versione minuscola e' **piu' grande** di quella in CamelCase.
 **Questi non sono stati esaminati riga per riga**, a differenza dei `.wip` qui
 sopra: sono stati spostati, non giudicati. Prima di copiarne uno nel codice
 vivo, confrontalo con quello che c'e' adesso.
+<<<<<<< .merge_file_HdZIBh
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
@@ -94,3 +95,5 @@ vivo, confrontalo con quello che c'e' adesso.
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_AAhbCv

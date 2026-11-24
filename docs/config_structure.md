@@ -3,15 +3,21 @@ title: "config structure"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_oBl8Km
 <<<<<<< .merge_file_eBgKz6
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_NKtAfy
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_oBl8Km
 >>>>>>> .merge_file_5kqPXC
+=======
+>>>>>>> .merge_file_NKtAfy
 qmd: "config structure"
 issues: []
 discussions: []

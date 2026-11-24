@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_Uqo8JI
 <<<<<<< .merge_file_jENU3G
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_x2YkbG
+=======
+>>>>>>> .merge_file_vVFEHV
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_Uqo8JI
 <<<<<<< .merge_file_jENU3G
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_x2YkbG
+=======
+>>>>>>> .merge_file_vVFEHV
 qmd: "qwen web design"
 issues: []
 discussions: []
@@ -162,6 +168,7 @@ discussions: []
 - [Indice QWEN](./qwen-split-index.md)
 - [website-checklist.md](./website-checklist.md) - Checklist completa
 <<<<<<< HEAD
+<<<<<<< .merge_file_Uqo8JI
 <<<<<<< .merge_file_jENU3G
 - [QWEN.md originale](../../qwen.md)
 =======
@@ -169,6 +176,8 @@ discussions: []
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_x2YkbG
+=======
+>>>>>>> .merge_file_vVFEHV
 - [qwen.md originale](../../qwen.md)
 =======
 <<<<<<< HEAD
@@ -177,6 +186,7 @@ discussions: []
 - [qwen.md originale](../../qwen.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_Uqo8JI
 <<<<<<< .merge_file_jENU3G
 =======
 - [QWEN.md originale](../../qwen.md)
@@ -184,4 +194,6 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_x2YkbG
+=======
+>>>>>>> .merge_file_vVFEHV
 - [Index principale](./index.md)

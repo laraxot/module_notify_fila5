@@ -3,15 +3,21 @@ title: "agents filament widgets"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_ZmnmSm
 <<<<<<< .merge_file_EbXscl
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_b4Sxl3
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_ZmnmSm
 >>>>>>> .merge_file_L3GKtt
+=======
+>>>>>>> .merge_file_b4Sxl3
 qmd: "agents filament widgets"
 issues: []
 discussions: []

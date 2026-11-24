@@ -6,24 +6,31 @@ type: concept
 tags: [deprecated]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< .merge_file_GS4JWQ
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_xiMH8O
 updated: 2026-07-14
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_GS4JWQ
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_xiMH8O
 qmd: "riepilogo-risoluzione-conflitti-2025-09-30.deprecated deprecated"
 status: deprecated
 related:
   - "./excellence-achievement.md"
   - "./agid-implementation-guide.md"
 <<<<<<< HEAD
+<<<<<<< .merge_file_GS4JWQ
   - "./ARCHITECTURE.md"
 =======
 <<<<<<< HEAD
@@ -38,6 +45,14 @@ related:
 >>>>>>> laraxot/dev
 =======
   - "./ARCHITECTURE.md"
+=======
+  - "./architecture.md"
+=======
+<<<<<<< HEAD
+  - "./ARCHITECTURE.md"
+=======
+  - "./architecture.md"
+>>>>>>> .merge_file_xiMH8O
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
   - "./complete-refactoring-analysis.md"

@@ -4,18 +4,24 @@ type: concept
 tags: [ultimate, final, report]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< .merge_file_SBmnV5
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_aGqyLN
 updated: 2026-07-14
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_SBmnV5
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_aGqyLN
 qmd: "ultimate-final-report 🏆 ptv - ultimate final report"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -81,6 +87,7 @@ Trasformato FixCity da progetto con documentazione parziale a piattaforma enterp
 3. quick-start.md
 4. project-completion-status.md
 <<<<<<< HEAD
+<<<<<<< .merge_file_SBmnV5
 5. excellence-year-note-snake.md
 =======
 <<<<<<< HEAD
@@ -95,6 +102,14 @@ Trasformato FixCity da progetto con documentazione parziale a piattaforma enterp
 >>>>>>> laraxot/dev
 =======
 5. excellence-year-note-snake.md
+=======
+5. excellence-2025.md
+=======
+<<<<<<< HEAD
+5. excellence-year-note-snake.md
+=======
+5. excellence-2025.md
+>>>>>>> .merge_file_aGqyLN
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 6. final-summary.md

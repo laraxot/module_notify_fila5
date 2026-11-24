@@ -3,7 +3,15 @@ title: "IMPROVEMENT START HERE"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_CRxxJv
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_7mE50L
 qmd: "IMPROVEMENT START HERE"
 issues: []
 discussions: []
@@ -16,10 +24,13 @@ discussions: []
 **Status**: ✅ **READY TO START**  
 **Timeline**: 17 settimane (4 mesi)
 
+<<<<<<< .merge_file_CRxxJv
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_7mE50L
 ---
 
 title: "IMPROVEMENT START HERE"
@@ -71,6 +82,7 @@ openviking add-memory "FixCity Improvement Plan started 2026-03-30"
 
 ---
 
+<<<<<<< .merge_file_CRxxJv
 <<<<<<< HEAD
 =======
 =======
@@ -88,6 +100,8 @@ openviking add-memory "FixCity Improvement Plan started 2026-03-30"
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_7mE50L
 ## 📊 Priority Summary
 
 ### P0 - Critical (Settimane 1-2) ⚠️

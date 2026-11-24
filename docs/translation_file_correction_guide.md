@@ -3,7 +3,15 @@ title: "translation file correction guide"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_EpkQkC
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_NsraXW
 qmd: "translation file correction guide"
 issues: []
 discussions: []
@@ -171,6 +179,12 @@ return [
 
 ## Riferimenti
 
+<<<<<<< .merge_file_EpkQkC
+=======
+- [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
+- [Guida alla Struttura dei File di Traduzione](./translation_file_structure_guide.md)
+- [Progresso della Standardizzazione](./translation_standards_progress.md)
+>>>>>>> .merge_file_NsraXW
 - [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
 - [Guida alla Struttura dei File di Traduzione](./translation_file_structure_guide.md)
 - [Progresso della Standardizzazione](./translation_standards_progress.md)

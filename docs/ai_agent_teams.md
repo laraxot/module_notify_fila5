@@ -3,15 +3,21 @@ title: "ai agent teams"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_ivbyea
 <<<<<<< .merge_file_XNtGoN
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_9QelPE
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_ivbyea
 >>>>>>> .merge_file_IWEC65
+=======
+>>>>>>> .merge_file_9QelPE
 qmd: "ai agent teams"
 issues: []
 discussions: []
@@ -103,6 +109,7 @@ Multiple AI agents (Qwen, Claude, Cursor, etc.) are working on the same FixCity 
 **Current Tasks**:
 - ✅ Update `bashscripts/docs/ai/` with sync rules
 - ✅ Update AGENTS.md with commit/push rules
+<<<<<<< .merge_file_ivbyea
 <<<<<<< .merge_file_XNtGoN
 <<<<<<< HEAD
 - ✅ Update AGENTS.md with commit/push rules
@@ -115,6 +122,9 @@ Multiple AI agents (Qwen, Claude, Cursor, etc.) are working on the same FixCity 
 =======
 - ✅ Update AGENTS.md with commit/push rules
 >>>>>>> .merge_file_IWEC65
+=======
+- ✅ Update AGENTS.md with commit/push rules
+>>>>>>> .merge_file_9QelPE
 - ✅ Update .windsurfrules
 - ⏳ Sync `.github/` with `bashscripts/ai/.github/`
 

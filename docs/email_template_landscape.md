@@ -3,15 +3,21 @@ title: "email template landscape"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_2Iwpov
 <<<<<<< .merge_file_yvcppL
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_D3phs0
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_2Iwpov
 >>>>>>> .merge_file_bernfl
+=======
+>>>>>>> .merge_file_D3phs0
 qmd: "email template landscape"
 issues: []
 discussions: []

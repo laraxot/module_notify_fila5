@@ -5,7 +5,15 @@ status: done
 priority: medium
 module: Notify
 created: 2026-10-06
+<<<<<<< .merge_file_2XV6Am
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-10-06
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_qXRSUO
 tags: [notify, phpstan, enum, push, notification-log]
 ---
 

@@ -3,15 +3,21 @@ title: "composer strategy"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_l2XavT
 <<<<<<< .merge_file_sA50oD
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_avqK0v
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_l2XavT
 >>>>>>> .merge_file_4dlSxm
+=======
+>>>>>>> .merge_file_avqK0v
 qmd: "composer strategy"
 issues: []
 discussions: []

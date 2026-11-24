@@ -3,15 +3,21 @@ title: "errori azione netfun"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_kSpKHh
 <<<<<<< .merge_file_PI86BG
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_aN95vc
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_kSpKHh
 >>>>>>> .merge_file_hrUFng
+=======
+>>>>>>> .merge_file_aN95vc
 qmd: "errori azione netfun"
 issues: []
 discussions: []

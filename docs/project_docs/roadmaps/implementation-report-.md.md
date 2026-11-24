@@ -3,7 +3,15 @@ title: "implementation report 2025 10 01"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_K4XwxL
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_LrlXvv
 qmd: "implementation report 2025 10 01"
 issues: []
 discussions: []
@@ -18,10 +26,13 @@ discussions: []
 **Focus**: Documentation update, code quality improvement, API implementation
 **Status**: ✅ COMPLETED
 
+<<<<<<< .merge_file_K4XwxL
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_LrlXvv
 ---
 
 title: "implementation report 2025 10 01"
@@ -220,6 +231,7 @@ it('media attribute returns empty collection when no media attached', function (
 
 ---
 
+<<<<<<< .merge_file_K4XwxL
 <<<<<<< HEAD
 =======
 =======
@@ -242,6 +254,8 @@ it('media attribute returns empty collection when no media attached', function (
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_LrlXvv
 ## 📊 PHPStan Analysis Results
 
 ### Before Session

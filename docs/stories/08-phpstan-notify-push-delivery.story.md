@@ -5,7 +5,15 @@ status: done
 priority: high
 module: Notify
 created: 2026-10-08
+<<<<<<< .merge_file_OWlgnA
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-10-08
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_hrP7EO
 tags: [notify, phpstan, push, dedup, swarm, services-to-actions]
 related:
   - ./4.29.notify-services-to-actions.story.md

@@ -3,7 +3,15 @@ title: "ANALISI COLORI HEADER FOOTER"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_G5hGp8
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_oftJ6S
 qmd: "ANALISI COLORI HEADER FOOTER"
 issues: []
 discussions: []
@@ -14,10 +22,13 @@ discussions: []
 
 ## Data: {{ date('Y-m-d H:i:s') }}
 
+<<<<<<< .merge_file_G5hGp8
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_oftJ6S
 ---
 
 title: "ANALISI COLORI HEADER FOOTER"
@@ -44,6 +55,7 @@ discussions: []
 
 ---
 
+<<<<<<< .merge_file_G5hGp8
 <<<<<<< HEAD
 =======
 =======
@@ -51,6 +63,8 @@ discussions: []
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_oftJ6S
 ## 1. HEADER - Bootstrap Italia Reference
 
 ### Struttura Ufficiale

@@ -3,10 +3,13 @@ title: "🏆 FIXCITY - ECCELLENZA 2025"
 type: concept
 tags: [excellence, 2025]
 created: 2026-07-14
+<<<<<<< .merge_file_d9HBHT
 <<<<<<< .merge_file_f0unmR
 updated: 2026-11-23
 qmd: "excellence-2025 🏆 fixcity - eccellenza 2025"
 =======
+=======
+>>>>>>> .merge_file_r6QALS
 <<<<<<< HEAD
 updated: 2026-07-14
 qmd: "excellence-2025 🏆 fixcity - eccellenza 2025"
@@ -15,7 +18,10 @@ qmd: "excellence-2025 🏆 ptv - eccellenza 2025"
 updated: 2026-11-23
 qmd: "excellence-2025 🏆 fixcity - eccellenza 2025"
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_d9HBHT
 >>>>>>> .merge_file_0w853y
+=======
+>>>>>>> .merge_file_r6QALS
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
@@ -23,6 +29,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
+<<<<<<< .merge_file_d9HBHT
 <<<<<<< .merge_file_f0unmR
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
@@ -34,6 +41,10 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
 >>>>>>> .merge_file_0w853y
+=======
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
+>>>>>>> .merge_file_r6QALS
   - "./acronym-naming-conventions.md"
 =======
 >>>>>>> laraxot/dev

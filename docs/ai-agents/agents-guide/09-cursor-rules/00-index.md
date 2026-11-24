@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_srg81c
 <<<<<<< .merge_file_F6XnGM
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_LOo2Eo
+=======
+>>>>>>> .merge_file_K71xtG
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_srg81c
 <<<<<<< .merge_file_F6XnGM
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_LOo2Eo
+=======
+>>>>>>> .merge_file_K71xtG
 qmd: "00 index"
 issues: []
 discussions: []
@@ -81,6 +87,7 @@ discussions: []
 - [📋 Skills Index](../skills/00-MASTER-INDEX.md)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_srg81c
 <<<<<<< .merge_file_F6XnGM
 <<<<<<< HEAD
 - [📋 Master Index](bashscripts/ai/.agents/00-MASTER-INDEX.md)
@@ -90,6 +97,8 @@ discussions: []
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_LOo2Eo
+=======
+>>>>>>> .merge_file_K71xtG
 - [📋 Master Index](bashscripts/ai/.agents/00-master-index.md)
 - [📋 Rules Index](../rules/00-index.md)
 - [📋 Skills Index](../skills/00-master-index.md)
@@ -99,6 +108,7 @@ discussions: []
 - [📋 Skills Index](../skills/00-MASTER-INDEX.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_srg81c
 <<<<<<< .merge_file_F6XnGM
 =======
 - [📋 Master Index](bashscripts/ai/.agents/00-master-index.md)
@@ -108,6 +118,8 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_LOo2Eo
+=======
+>>>>>>> .merge_file_K71xtG
 - [📋 Workflows Index](../workflows/00-index.md)
 - [📋 Guidelines Index](../guidelines/00-index.md)
 - [📋 Memories Index](../memories/00-index.md)

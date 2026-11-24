@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 qmd: "DOCUMENTATION STATUS"
 issues: []
 discussions: []
@@ -27,10 +33,13 @@ discussions: []
 **Status Generale**: 🚧 IN CORSO - 65% completato  
 **Priorità**: ALTA  
 
+<<<<<<< .merge_file_PkEtvA
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 ---
 
 title: "DOCUMENTATION STATUS"
@@ -48,6 +57,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 ---
 
+<<<<<<< .merge_file_PkEtvA
 <<<<<<< HEAD
 =======
 =======
@@ -55,6 +65,8 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 ## 📊 STATO DOCUMENTAZIONE PER MODULO
 
 ### 🏗️ **Moduli Core** (90% completati)
@@ -80,11 +92,14 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] roadmap.md
 - [x] ROADMAP_2025.md aggiornato
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [x] business_logic_overview.md
 - [x] code_quality_tools.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] BUSINESS_LOGIC_OVERVIEW.md
 - [x] CODE_QUALITY_TOOLS.md
 =======
@@ -96,11 +111,14 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] CODE_QUALITY_TOOLS.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [x] business_logic_overview.md
 - [x] code_quality_tools.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] Performance issues documentation
 - [x] PHPStan fixes report
 - [x] Filament 4.x upgrade report
@@ -117,10 +135,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md completo
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [x] ROADMAP.md aggiornato
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] roadmap.md aggiornato
 =======
 <<<<<<< HEAD
@@ -129,10 +150,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] roadmap.md aggiornato
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [x] ROADMAP.md aggiornato
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] Security guidelines
 - [x] Authentication flow
 - [x] Authorization system
@@ -151,10 +175,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md completo
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [x] roadmap_2025.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] ROADMAP_2025.md
 =======
 <<<<<<< HEAD
@@ -163,10 +190,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] ROADMAP_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] Architecture rules
 - [x] Components guide
 - [x] Filament integration
@@ -186,10 +216,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] README.md completo
 - [x] roadmap.md
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [x] roadmap_2025.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] ROADMAP_2025.md
 =======
 <<<<<<< HEAD
@@ -198,10 +231,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] ROADMAP_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] Architecture documentation
 - [x] Models documentation
 - [x] Filament integration
@@ -220,10 +256,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [x] roadmap_2025.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] ROADMAP_2025.md
 
 =======
@@ -234,10 +273,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 **Da Completare**:
 - [ ] Upload guide
 - [ ] CDN integration
@@ -251,10 +293,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [x] roadmap_2025.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] ROADMAP_2025.md
 
 =======
@@ -265,10 +310,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 **Da Completare**:
 - [ ] Channel configuration
 - [ ] Template system
@@ -284,10 +332,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [x] roadmap_2025.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] ROADMAP_2025.md
 
 =======
@@ -298,10 +349,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 **Da Completare**:
 - [ ] API documentation
 - [ ] Moderation guide
@@ -314,10 +368,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [x] roadmap_2025.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] ROADMAP_2025.md
 
 =======
@@ -328,10 +385,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 **Da Completare**:
 - [ ] API documentation
 - [ ] Rating types
@@ -344,10 +404,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [x] roadmap_2025.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] ROADMAP_2025.md
 
 =======
@@ -358,10 +421,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 **Da Completare**:
 - [ ] Event tracking guide
 - [ ] Logging configuration
@@ -374,10 +440,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [x] roadmap_2025.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] ROADMAP_2025.md
 
 =======
@@ -388,10 +457,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 **Da Completare**:
 - [ ] Editor guide
 - [ ] SEO optimization
@@ -406,10 +478,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [x] roadmap_2025.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] ROADMAP_2025.md
 
 =======
@@ -420,10 +495,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 **Da Completare**:
 - [ ] Page builder guide
 - [ ] Blocks system
@@ -436,10 +514,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [x] roadmap_2025.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] ROADMAP_2025.md
 
 =======
@@ -450,10 +531,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 **Da Completare**:
 - [ ] Consent management
 - [ ] Data export guide
@@ -466,10 +550,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [x] roadmap_2025.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] ROADMAP_2025.md
 
 =======
@@ -480,10 +567,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 **Da Completare**:
 - [ ] Tenant isolation guide
 - [ ] Configuration per tenant
@@ -496,10 +586,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [x] roadmap_2025.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] ROADMAP_2025.md
 
 =======
@@ -510,10 +603,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 **Da Completare**:
 - [ ] Meta tags guide
 - [ ] Sitemap generation
@@ -526,10 +622,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [x] roadmap_2025.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] ROADMAP_2025.md
 
 =======
@@ -540,10 +639,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 **Da Completare**:
 - [ ] Queue configuration
 - [ ] Job scheduling
@@ -557,10 +659,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] README.md base
 - [x] roadmap.md
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [x] roadmap_2025.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] ROADMAP_2025.md
 =======
 <<<<<<< HEAD
@@ -569,10 +674,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] ROADMAP_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] MCP integration
 - [x] Fine-tuning guide
 
@@ -614,10 +722,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [x] roadmap_2025.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [x] ROADMAP_2025.md
 
 =======
@@ -628,10 +739,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 **Da Completare**:
 - [ ] Filament customization guide
 - [ ] Component documentation
@@ -653,10 +767,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 ### Tipologie Documentazione
 - **README.md**: 100% (tutti i moduli)
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - **ROADMAP.md**: 95% (18/19 moduli)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - **roadmap.md**: 95% (18/19 moduli)
 =======
 <<<<<<< HEAD
@@ -665,10 +782,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - **roadmap.md**: 95% (18/19 moduli)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - **ROADMAP.md**: 95% (18/19 moduli)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 - **API Documentation**: 30% (6/18 moduli)
 - **User Guides**: 25% (4/18 moduli)
 - **Developer Guides**: 40% (7/18 moduli)
@@ -725,10 +845,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 ### Standard Documentazione
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - **Struttura**: README.md + ROADMAP.md + docs/
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - **Struttura**: README.md + roadmap.md + docs/
 =======
 <<<<<<< HEAD
@@ -737,10 +860,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - **Struttura**: README.md + roadmap.md + docs/
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - **Struttura**: README.md + ROADMAP.md + docs/
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 - **Formato**: Markdown con emoji
 - **Lingua**: Italiano (primario), Inglese (pianificato)
 - **Versioning**: Git-based
@@ -751,10 +877,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 ### Roadmap Principali
 <<<<<<< HEAD
+<<<<<<< .merge_file_PkEtvA
 - [Master Roadmap](../laravel/master_roadmap.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_shdJVb
 - [Master Roadmap](../laravel/MASTER_ROADMAP.md)
 =======
 <<<<<<< HEAD
@@ -763,10 +892,13 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [Master Roadmap](../laravel/MASTER_ROADMAP.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_PkEtvA
 =======
 - [Master Roadmap](../laravel/master_roadmap.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_shdJVb
 - [Roadmap Status Summary](../roadmap_status_summary.md)
 - [Roadmap Technical](./roadmaps/roadmap-technical.md)
 - [Roadmap Quality](./roadmaps/roadmap-quality.md)

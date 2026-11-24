@@ -3,15 +3,21 @@ title: "document root architecture"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_hsT6C9
 <<<<<<< .merge_file_9sHiob
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_kbPycu
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_hsT6C9
 >>>>>>> .merge_file_rKi2p5
+=======
+>>>>>>> .merge_file_kbPycu
 qmd: "document root architecture"
 issues: []
 discussions: []

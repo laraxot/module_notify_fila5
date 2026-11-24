@@ -3,7 +3,7 @@ title: "filament template conventions"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_1FQJk1
+<<<<<<< .merge_file_P8zDyG
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_uYrNRr
+>>>>>>> .merge_file_qsNKyU
 qmd: "filament template conventions"
 issues: []
 discussions: []

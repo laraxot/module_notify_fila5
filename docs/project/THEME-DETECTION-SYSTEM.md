@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_xVBDO6
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_MI9Kgg
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_xVBDO6
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_MI9Kgg
 qmd: "THEME DETECTION SYSTEM"
 issues: []
 discussions: []
@@ -34,10 +40,13 @@ discussions: []
 **Status:** ✅ **Documented**
 **Priority:** 🔴 **Critical Architecture**
 
+<<<<<<< .merge_file_xVBDO6
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_MI9Kgg
 ---
 
 title: "THEME DETECTION SYSTEM"
@@ -54,6 +63,7 @@ Questo documento spiega il sistema di rilevamento del tema basato su `APP_URL` e
 
 ---
 
+<<<<<<< .merge_file_xVBDO6
 <<<<<<< HEAD
 =======
 =======
@@ -61,6 +71,8 @@ Questo documento spiega il sistema di rilevamento del tema basato su `APP_URL` e
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_MI9Kgg
 ## 📐 Theme Detection Flow
 
 ### Algoritmo di Rilevamento
@@ -434,33 +446,44 @@ new class extends Component {
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_xVBDO6
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_MI9Kgg
 - → [Layout Architecture](Themes/Sixteen/docs/layout_architecture_and_namespace.md) - Layout hierarchy
 - → [Page Component Architecture](Modules/Cms/docs/page_component_architecture.md) - Page component
 - → [Vite Build System](Themes/Sixteen/docs/vite_manifest_fix_complete.md) - Build process
 - → [Master Index](docs/module_docs_index.md) - Central navigation
+<<<<<<< .merge_file_xVBDO6
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_MI9Kgg
 - → [Layout Architecture](Themes/Sixteen/docs/LAYOUT_ARCHITECTURE_AND_NAMESPACE.md) - Layout hierarchy
 - → [Page Component Architecture](Modules/Cms/docs/page_component_architecture.md) - Page component
 - → [Vite Build System](Themes/Sixteen/docs/VITE_MANIFEST_FIX_COMPLETE.md) - Build process
 - → [Master Index](docs/MODULE_DOCS_INDEX.md) - Central navigation
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_xVBDO6
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_MI9Kgg
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 

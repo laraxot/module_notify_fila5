@@ -3,15 +3,21 @@ title: "00 index"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_0GFCy4
 <<<<<<< .merge_file_W9dpUf
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_zIjPlS
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_0GFCy4
 >>>>>>> .merge_file_IBN9j2
+=======
+>>>>>>> .merge_file_zIjPlS
 qmd: "00 index"
 issues: []
 discussions: []

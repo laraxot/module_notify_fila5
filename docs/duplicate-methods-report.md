@@ -3,15 +3,21 @@ title: "Report: Metodi con nome duplicato nei moduli e nei temi"
 type: concept
 tags: [duplicate, methods, report]
 created: 2026-07-14
+<<<<<<< .merge_file_k4ZFei
 <<<<<<< .merge_file_dInR4n
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_rz0vrp
 <<<<<<< HEAD
 updated: 2026-07-14
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_k4ZFei
 >>>>>>> .merge_file_ud5raq
+=======
+>>>>>>> .merge_file_rz0vrp
 qmd: "duplicate-methods-report report: metodi con nome duplicato nei moduli e nei temi"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -20,6 +26,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
+<<<<<<< .merge_file_k4ZFei
 <<<<<<< .merge_file_dInR4n
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
@@ -31,6 +38,10 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
 >>>>>>> .merge_file_ud5raq
+=======
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
+>>>>>>> .merge_file_rz0vrp
   - "./acronym-naming-conventions.md"
 =======
 >>>>>>> laraxot/dev

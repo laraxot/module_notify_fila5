@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_cKzPSF
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_GxVWgB
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_cKzPSF
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_GxVWgB
 qmd: "send notification bulk action"
 issues: []
 discussions: []
@@ -344,24 +350,31 @@ Vedi: [Actions Calling Actions Pattern](./actions-calling-actions-pattern.md)
 - [RecordNotification Class](../../app/Notifications/RecordNotification.php)
 - [TechPlanner Client Management](../TechPlanner/docs/README.md#client-management)
 <<<<<<< HEAD
+<<<<<<< .merge_file_cKzPSF
 - [Geo Module Reusable Components Philosophy](../../Geo/docs/reusable-components-philosophy.md)
 - [RecordNotification Class](../app/Notifications/RecordNotification.php)
 - [TechPlanner Client Management](../TechPlanner/docs/README.md#client-management)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_GxVWgB
 =======
 <<<<<<< .merge_file_wlvibF
 - [Geo Module Reusable Components Philosophy](../geo/docs/reusable-components-philosophy.md)
 =======
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_cKzPSF
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_GxVWgB
 - [Geo Module Reusable Components Philosophy](ai-agents/guidelines/reusable-components-philosophy.md)
 - [RecordNotification Class](../app/Notifications/RecordNotification.php)
 - [TechPlanner Client Management](../TechPlanner/docs/README.md#client-management)
 - [Geo Module Reusable Components Philosophy](../../Geo/docs/reusable-components-philosophy.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_cKzPSF
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_uk1hBW
@@ -369,6 +382,11 @@ Vedi: [Actions Calling Actions Pattern](./actions-calling-actions-pattern.md)
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_uk1hBW
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_GxVWgB
 - [Xot Filament Class Extension Rules](../xot/docs/filament-class-extension-rules.md)
 
 ---

@@ -20,6 +20,7 @@ use function Safe\dns_get_record;
  * Read-only: it only resolves names. Names are compared case-insensitively and without a trailing dot.
  *
  * @phpstan-type DnsResult array{record: string, expected: string, found: string|null, ok: bool, hint: 'missing'|'missing-trailing-dot'|'wrong-target'|null}
+<<<<<<< .merge_file_fQMNsq
 <<<<<<< .merge_file_QEWiyu
 <<<<<<< HEAD
  *
@@ -36,6 +37,8 @@ use function Safe\dns_get_record;
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_fP4h6t
+=======
+>>>>>>> .merge_file_o5DVwg
  */
 class CheckMailDnsAction
 {

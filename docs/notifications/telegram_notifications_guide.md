@@ -3,7 +3,15 @@ title: "telegram notifications guide"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_suq2xB
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_P6MyGf
 qmd: "telegram notifications guide"
 issues: []
 discussions: []

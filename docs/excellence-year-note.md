@@ -1,6 +1,7 @@
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_s5oezw
 <<<<<<< .merge_file_9HD9oP
 <<<<<<< HEAD
 =======
@@ -10,10 +11,13 @@
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_ErtsMS
+=======
+>>>>>>> .merge_file_yOIyN1
 ---
 title: "excellence year note"
 created: 2026-11-23
 updated: 2026-11-23
+<<<<<<< .merge_file_s5oezw
 <<<<<<< .merge_file_9HD9oP
 <<<<<<< HEAD
 ---title: "excellence 2025"
@@ -23,6 +27,8 @@ tags: [documentation]
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_ErtsMS
+=======
+>>>>>>> .merge_file_yOIyN1
 =======
 >>>>>>> laraxot/dev
 ---title: "excellence 2025"
@@ -30,16 +36,20 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
+<<<<<<< .merge_file_s5oezw
 <<<<<<< .merge_file_9HD9oP
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_ErtsMS
+=======
+>>>>>>> .merge_file_yOIyN1
 qmd: "excellence 2025"
 issues: []
 discussions: []
 superseded_by: excellence.md
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_s5oezw
 <<<<<<< .merge_file_9HD9oP
 <<<<<<< HEAD
 =======
@@ -48,6 +58,8 @@ superseded_by: excellence.md
 =======
 =======
 >>>>>>> .merge_file_ErtsMS
+=======
+>>>>>>> .merge_file_yOIyN1
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 ---
@@ -58,6 +70,7 @@ superseded_by: excellence.md
 **Status**: 🚀 BEST IN CLASS  
 **Obiettivo**: Piattaforma #1 per gestione segnalazioni urbane in Italia  
 
+<<<<<<< .merge_file_s5oezw
 <<<<<<< .merge_file_9HD9oP
 <<<<<<< HEAD
 =======
@@ -65,6 +78,8 @@ superseded_by: excellence.md
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_ErtsMS
+=======
+>>>>>>> .merge_file_yOIyN1
 ---
 
 title: "excellence 2025"
@@ -86,6 +101,7 @@ FixCity è la piattaforma enterprise leader per la gestione delle segnalazioni u
 
 ---
 
+<<<<<<< .merge_file_s5oezw
 <<<<<<< .merge_file_9HD9oP
 <<<<<<< HEAD
 =======
@@ -96,6 +112,8 @@ FixCity è la piattaforma enterprise leader per la gestione delle segnalazioni u
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_ErtsMS
+=======
+>>>>>>> .merge_file_yOIyN1
 ## ✅ LAVORO COMPLETATO (2025-10-01)
 
 ### 📚 Documentazione Strategica (5 documenti)
@@ -119,6 +137,7 @@ FixCity è la piattaforma enterprise leader per la gestione delle segnalazioni u
 - ✅ **roadmap.md** - Timeline Q4 2025-Q1 2026
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_s5oezw
 <<<<<<< .merge_file_9HD9oP
 <<<<<<< HEAD
 - ✅ **roadmap.md** - Timeline Q4 2025-Q1 2026
@@ -126,11 +145,14 @@ FixCity è la piattaforma enterprise leader per la gestione delle segnalazioni u
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_ErtsMS
+=======
+>>>>>>> .merge_file_yOIyN1
 - ✅ **ROADMAP.md** - Timeline Q4 2025-Q1 2026
 =======
 - ✅ **roadmap.md** - Timeline Q4 2025-Q1 2026
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_s5oezw
 <<<<<<< .merge_file_9HD9oP
 =======
 - ✅ **ROADMAP.md** - Timeline Q4 2025-Q1 2026
@@ -138,6 +160,8 @@ FixCity è la piattaforma enterprise leader per la gestione delle segnalazioni u
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_ErtsMS
+=======
+>>>>>>> .merge_file_yOIyN1
 - 📋 **API.md** - Authentication API (TODO)
 
 ### 🎨 Tema Sixteen - ECCELLENZA (78%)
@@ -510,6 +534,7 @@ FixCity è orgogliosamente open source:
 
 ### API
 <<<<<<< HEAD
+<<<<<<< .merge_file_s5oezw
 <<<<<<< .merge_file_9HD9oP
 - **[Fixcity API](./laravel/Modules/Fixcity/docs/api.md)** - REST API
 - **[User 2FA](./laravel/Modules/User/docs/2fa_guide.md)** - 2FA Guide
@@ -519,6 +544,8 @@ FixCity è orgogliosamente open source:
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_ErtsMS
+=======
+>>>>>>> .merge_file_yOIyN1
 - **[Fixcity API](./laravel/Modules/Fixcity/docs/API.md)** - REST API
 - **[User 2FA](./laravel/Modules/User/docs/2FA_GUIDE.md)** - 2FA Guide
 - **[User SSO](./laravel/Modules/User/docs/SSO_GUIDE.md)** - SSO Guide
@@ -533,6 +560,7 @@ FixCity è orgogliosamente open source:
 - **[User SSO](./laravel/Modules/User/docs/SSO_GUIDE.md)** - SSO Guide
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_s5oezw
 <<<<<<< .merge_file_9HD9oP
 =======
 - **[Fixcity API](./laravel/Modules/Fixcity/docs/api.md)** - REST API
@@ -542,6 +570,8 @@ FixCity è orgogliosamente open source:
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_ErtsMS
+=======
+>>>>>>> .merge_file_yOIyN1
 
 ---
 

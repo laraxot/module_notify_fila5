@@ -3,15 +3,21 @@ title: "contributing"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_IDlq97
 <<<<<<< .merge_file_3WbzVZ
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_Sz9w8U
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_IDlq97
 >>>>>>> .merge_file_ZxqYS8
+=======
+>>>>>>> .merge_file_Sz9w8U
 qmd: "contributing"
 issues: []
 discussions: []

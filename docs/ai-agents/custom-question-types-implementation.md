@@ -3,15 +3,21 @@ title: "custom question types implementation"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_rbf7xL
 <<<<<<< .merge_file_nON02Q
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_ZHGbop
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_rbf7xL
 >>>>>>> .merge_file_VLxEqe
+=======
+>>>>>>> .merge_file_ZHGbop
 qmd: "custom question types implementation"
 issues: []
 discussions: []

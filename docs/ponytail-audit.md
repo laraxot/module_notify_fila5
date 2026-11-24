@@ -1,9 +1,12 @@
 ---
 <<<<<<< HEAD
+<<<<<<< .merge_file_DoRyKn
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_yofuwX
 issues: []
 discussions: []
 title: "ponytail-audit-2026-07-02"
@@ -17,8 +20,11 @@ qmd: "ponytail-audit-2026-07-02 deprecated"
 updated: 2026-07-14
 qmd: "ponytail-audit-2026-07-02 deprecated"
 =======
+<<<<<<< .merge_file_DoRyKn
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_yofuwX
 title: "ponytail audit 2026 07"
 type: note
 tags: [documentation]
@@ -27,10 +33,13 @@ updated: 2026-11-23
 qmd: "ponytail audit 2026 07"
 issues: []
 discussions: []
+<<<<<<< .merge_file_DoRyKn
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_yofuwX
 >>>>>>> laraxot/dev
 status: deprecated
 related:
@@ -43,12 +52,15 @@ related:
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_DoRyKn
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_yofuwX
   - "./action-plan-immediate.md"
 ---
 
@@ -117,11 +129,15 @@ Checked `app/Actions/{SMS,Telegram,WhatsApp}/` directly rather than trusting the
 ### Not collapsed (report only)
 
 Telegram and WhatsApp factories were left untouched because both genuinely have 2+ swappable runtime-selected drivers, which is exactly the case the Factory pattern exists for.
+<<<<<<< .merge_file_DoRyKn
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_yofuwX
 >>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -130,10 +146,13 @@ Telegram and WhatsApp factories were left untouched because both genuinely have 
 > Questo file è stato rinominato in [ponytail-audit.md](ponytail-audit.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_DoRyKn
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_yofuwX
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev

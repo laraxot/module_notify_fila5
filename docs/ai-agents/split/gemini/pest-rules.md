@@ -3,15 +3,21 @@ title: "pest rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_OYOKLr
 <<<<<<< .merge_file_6dgpEf
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_9HZ2Zu
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_OYOKLr
 >>>>>>> .merge_file_sfDcPN
+=======
+>>>>>>> .merge_file_9HZ2Zu
 qmd: "pest rules"
 issues: []
 discussions: []

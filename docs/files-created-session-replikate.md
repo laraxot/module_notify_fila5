@@ -3,7 +3,7 @@ title: "files created session replikate"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_17RUyP
+<<<<<<< .merge_file_LpEMCl
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_C8HUhj
+>>>>>>> .merge_file_4Xfewt
 qmd: "files created session replikate"
 issues: []
 discussions: []

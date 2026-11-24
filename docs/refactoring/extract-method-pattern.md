@@ -3,7 +3,15 @@ title: "extract method pattern"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_Y1qMLg
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_lEYZWD
 qmd: "extract method pattern"
 issues: []
 discussions: []
@@ -454,10 +462,13 @@ Prima di estrarre metodi:
 - [SendRecordsNotificationBulkAction](../../app/Filament/Actions/SendRecordsNotificationBulkAction.php) - Implementazione esempio
 - [DRY Composition Pattern](./dry-composition-pattern.md) - Pattern composizione Actions
 - [Actions Calling Actions Pattern](./actions-calling-actions-pattern.md) - Pattern per chiamate Actions
+<<<<<<< .merge_file_Y1qMLg
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_lEYZWD
 
 ---
 

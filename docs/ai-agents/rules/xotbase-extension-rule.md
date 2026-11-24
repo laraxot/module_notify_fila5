@@ -3,15 +3,21 @@ title: "xotbase extension rule"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_wYOxeh
 <<<<<<< .merge_file_x2ZMq9
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_jyf1sM
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_wYOxeh
 >>>>>>> .merge_file_v3dDKq
+=======
+>>>>>>> .merge_file_jyf1sM
 qmd: "xotbase extension rule"
 issues: []
 discussions: []

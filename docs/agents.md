@@ -3,15 +3,21 @@ title: "agents"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_g9CvtR
 <<<<<<< .merge_file_b92dtj
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_gY7nzE
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_g9CvtR
 >>>>>>> .merge_file_Skq4o0
+=======
+>>>>>>> .merge_file_gY7nzE
 qmd: "agents"
 issues: []
 discussions: []

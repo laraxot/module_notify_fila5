@@ -3,7 +3,7 @@ title: "template content more examples"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_6ArDdu
+<<<<<<< .merge_file_UgqgcB
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_A8YNui
+>>>>>>> .merge_file_4ORBp1
 qmd: "template content more examples"
 issues: []
 discussions: []

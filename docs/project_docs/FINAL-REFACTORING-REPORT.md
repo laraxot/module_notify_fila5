@@ -3,7 +3,15 @@ title: "FINAL REFACTORING REPORT"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_iZX1F5
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_MjKLvt
 qmd: "FINAL REFACTORING REPORT"
 issues: []
 discussions: []
@@ -16,10 +24,13 @@ discussions: []
 **Analyzer:** Super Mucca 🐮  
 **Status:** ✅ **SUCCESSFULLY COMPLETED**
 
+<<<<<<< .merge_file_iZX1F5
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_MjKLvt
 ---
 
 title: "FINAL REFACTORING REPORT"
@@ -38,6 +49,7 @@ Successfully analyzed and refactored the entire codebase, reducing cyclomatic co
 
 ---
 
+<<<<<<< .merge_file_iZX1F5
 <<<<<<< HEAD
 =======
 =======
@@ -46,6 +58,8 @@ Successfully analyzed and refactored the entire codebase, reducing cyclomatic co
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_MjKLvt
 ## 📊 Global Metrics - Before vs After
 
 | Metric | Before | After | Improvement |

@@ -4,24 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
-<<<<<<< .merge_file_BhlxJy
+<<<<<<< .merge_file_ZvN5Rw
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_fLzpAj
+>>>>>>> .merge_file_igU9wd
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_BhlxJy
+<<<<<<< .merge_file_ZvN5Rw
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_fLzpAj
+>>>>>>> .merge_file_igU9wd
 qmd: "sms provider configuration"
 issues: []
 discussions: []
@@ -498,7 +498,7 @@ Log::info('SMS sent', [
 ## Collegamenti alla Documentazione Correlata
 
 <<<<<<< HEAD
-<<<<<<< .merge_file_BhlxJy
+<<<<<<< .merge_file_ZvN5Rw
 - [MULTI_CHANNEL_NOTIFICATIONS.md](./multi_channel_notifications.md)
 - [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](./notifications_implementation_guide.md)
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](./telegram_notifications_guide.md)
@@ -506,7 +506,7 @@ Log::info('SMS sent', [
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_fLzpAj
+>>>>>>> .merge_file_igU9wd
 =======
 <<<<<<< .merge_file_OLHqkb
 - [MULTI_CHANNEL_NOTIFICATIONS.md](./MULTI_CHANNEL_NOTIFICATIONS.md)
@@ -514,11 +514,11 @@ Log::info('SMS sent', [
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](./TELEGRAM_NOTIFICATIONS_GUIDE.md)
 =======
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_BhlxJy
+<<<<<<< .merge_file_ZvN5Rw
 =======
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_fLzpAj
+>>>>>>> .merge_file_igU9wd
 - [MULTI_CHANNEL_NOTIFICATIONS.md](multi_channel_notifications.md)
 - [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](notifications_implementation_guide.md)
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](telegram_notifications_guide.md)
@@ -526,7 +526,7 @@ Log::info('SMS sent', [
 - [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](./notifications_implementation_guide.md)
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](./telegram_notifications_guide.md)
 <<<<<<< HEAD
-<<<<<<< .merge_file_BhlxJy
+<<<<<<< .merge_file_ZvN5Rw
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_KLtGJY
@@ -538,4 +538,4 @@ Log::info('SMS sent', [
 =======
 >>>>>>> .merge_file_KLtGJY
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_fLzpAj
+>>>>>>> .merge_file_igU9wd

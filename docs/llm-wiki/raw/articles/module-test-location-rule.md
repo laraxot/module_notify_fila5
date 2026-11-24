@@ -3,7 +3,7 @@ title: "module test location rule"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_4ugWjx
+<<<<<<< .merge_file_rBR5fY
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_nrHsjp
+>>>>>>> .merge_file_WKvloK
 qmd: "module test location rule"
 issues: []
 discussions: []

@@ -3,7 +3,7 @@ title: "loc struct"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_akadhE
+<<<<<<< .merge_file_Xv58Xl
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_gTL1YJ
+>>>>>>> .merge_file_zk9peK
 qmd: "loc struct"
 issues: []
 discussions: []

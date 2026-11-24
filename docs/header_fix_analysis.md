@@ -3,7 +3,7 @@ title: "header fix analysis"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_8gUlUs
+<<<<<<< .merge_file_dWgrSt
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_qslZIV
+>>>>>>> .merge_file_1plprb
 qmd: "header fix analysis"
 issues: []
 discussions: []

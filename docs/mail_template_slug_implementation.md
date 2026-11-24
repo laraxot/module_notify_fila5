@@ -3,7 +3,7 @@ title: "mail template slug implementation"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_o5vnJX
+<<<<<<< .merge_file_TlaJ3J
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_tP7zrv
+>>>>>>> .merge_file_SLlWxF
 qmd: "mail template slug implementation"
 issues: []
 discussions: []

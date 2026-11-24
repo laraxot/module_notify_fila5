@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_9vLsjO
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_lsIwOH
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_9vLsjO
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_lsIwOH
 qmd: "record notification zen delegation"
 issues: []
 discussions: []
@@ -283,21 +289,29 @@ $client->notify($notification); // via() determina canali da routeNotificationFo
 - [send-record-notification-action.md](send-record-notification-action.md) - Documentazione SendRecordNotificationAction
 - [send-record-notification-action.md](send-record-notification-action.md) - Documentazione SendRecordNotificationAction
 =======
+<<<<<<< .merge_file_9vLsjO
 <<<<<<< HEAD
 <<<<<<< HEAD
 - [send-record-notification-action.md](send-record-notification-action.md) - Documentazione SendRecordNotificationAction
 - [send-record-notification-action.md](send-record-notification-action.md) - Documentazione SendRecordNotificationAction
 =======
+=======
+>>>>>>> .merge_file_lsIwOH
 <<<<<<< .merge_file_4RurEE
 - [send-record-notification-action.md](../actions/send-record-notification-action.md) - Documentazione SendRecordNotificationAction
 =======
 - [send-record-notification-action.md](send-record-notification-action.md) - Documentazione SendRecordNotificationAction
+<<<<<<< .merge_file_9vLsjO
 - [send-record-notification-action.md](send-record-notification-action.md) - Documentazione SendRecordNotificationAction
 >>>>>>> .merge_file_EBI3Sq
 >>>>>>> laraxot/dev
 =======
 - [send-record-notification-action.md](send-record-notification-action.md) - Documentazione SendRecordNotificationAction
 >>>>>>> laraxot/dev
+=======
+- [send-record-notification-action.md](send-record-notification-action.md) - Documentazione SendRecordNotificationAction
+>>>>>>> .merge_file_EBI3Sq
+>>>>>>> .merge_file_lsIwOH
 >>>>>>> laraxot/dev
 
 ---

@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_HbV8Mt
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_bspyig
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_HbV8Mt
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_bspyig
 qmd: "migration rules"
 issues: []
 discussions: []
@@ -208,10 +214,13 @@ return new class () extends XotBaseMigration {
 - [Standard Migrazioni](../../../docs/regole/standard_migrazioni.md)
 - [Best Practices Database](../../../docs/best-practices/database.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_HbV8Mt
 - [Gestione Errori](./error_handling.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_bspyig
 - [Gestione Errori](./ERROR_HANDLING.md)
 =======
 <<<<<<< HEAD
@@ -220,10 +229,13 @@ return new class () extends XotBaseMigration {
 - [Gestione Errori](./ERROR_HANDLING.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_HbV8Mt
 =======
 - [Gestione Errori](./error_handling.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_bspyig
 
 ## Supporto
 

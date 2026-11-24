@@ -8,18 +8,24 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< .merge_file_YkTTJQ
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_btKOhI
 updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_YkTTJQ
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_btKOhI
 ---
 
 # 🐄✨ MISSIONE SUPER MUCCA - COMPLETAMENTO TOTALE ✨🐄
@@ -143,19 +149,25 @@ updated: 2026-11-23
 ✅ docs/dry-kiss-analysis-master.md
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_YkTTJQ
 <<<<<<< HEAD
 ✅ docs/dry-kiss-analysis-master.md
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_btKOhI
 ✅ docs/DRY-KISS-ANALYSIS-MASTER.md
 =======
 ✅ docs/dry-kiss-analysis-master.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_YkTTJQ
 =======
 ✅ docs/DRY-KISS-ANALYSIS-MASTER.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_btKOhI
 ```
 
 ---
@@ -232,19 +244,25 @@ Durante l'analisi ho anche **IMPLEMENTATO** tutto quello che era stato documenta
 - 18 metodi_duplicati_analisi.md aggiornati
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_YkTTJQ
 <<<<<<< HEAD
 - 18 metodi_duplicati_analisi.md aggiornati
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_btKOhI
 - 18 METODI_DUPLICATI_ANALISI.md aggiornati
 =======
 - 18 metodi_duplicati_analisi.md aggiornati
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_YkTTJQ
 =======
 - 18 METODI_DUPLICATI_ANALISI.md aggiornati
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_btKOhI
 - 10+ documenti master creati
 - 35+ files totali
 
@@ -295,19 +313,25 @@ Durante l'analisi ho anche **IMPLEMENTATO** tutto quello che era stato documenta
 4. 18× metodi_duplicati_analisi.md aggiornati
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_YkTTJQ
 <<<<<<< HEAD
 4. 18× metodi_duplicati_analisi.md aggiornati
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_btKOhI
 4. 18× METODI_DUPLICATI_ANALISI.md aggiornati
 =======
 4. 18× metodi_duplicati_analisi.md aggiornati
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_YkTTJQ
 =======
 4. 18× METODI_DUPLICATI_ANALISI.md aggiornati
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_btKOhI
 5. 4× analisi-metodi-duplicati.md per moduli chiave
 6. 2× analisi-metodi-duplicati.md per temi
 
@@ -325,19 +349,25 @@ Durante l'analisi ho anche **IMPLEMENTATO** tutto quello che era stato documenta
 14. docs/dry-kiss-analysis-master.md (questo documento madre)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_YkTTJQ
 <<<<<<< HEAD
 14. docs/dry-kiss-analysis-master.md (questo documento madre)
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_btKOhI
 14. docs/DRY-KISS-ANALYSIS-MASTER.md (questo documento madre)
 =======
 14. docs/dry-kiss-analysis-master.md (questo documento madre)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_YkTTJQ
 =======
 14. docs/DRY-KISS-ANALYSIS-MASTER.md (questo documento madre)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_btKOhI
 15-34. 20× dry-kiss-analysis.md (ogni modulo/tema)
 35. docs/MISSIONE_SUPER_MUCCA_COMPLETATA.md (questo file)
 
@@ -381,10 +411,13 @@ cat Modules/User/docs/dry-kiss-analysis.md
 
 # Analisi metodi duplicati
 <<<<<<< HEAD
+<<<<<<< .merge_file_YkTTJQ
 cat Modules/User/docs/METODI_DUPLICATI_ANALISI.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_btKOhI
 cat Modules/User/docs/metodi_duplicati_analisi.md
 =======
 <<<<<<< HEAD
@@ -393,10 +426,13 @@ cat Modules/User/docs/METODI_DUPLICATI_ANALISI.md
 cat Modules/User/docs/metodi_duplicati_analisi.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_YkTTJQ
 =======
 cat Modules/User/docs/METODI_DUPLICATI_ANALISI.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_btKOhI
 
 # Overview completa
 cat Modules/User/docs/analisi-metodi-duplicati.md
@@ -410,19 +446,25 @@ cat Modules/User/docs/analisi-metodi-duplicati.md
 cat docs/dry-kiss-analysis-master.md
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_YkTTJQ
 <<<<<<< HEAD
 cat docs/dry-kiss-analysis-master.md
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_btKOhI
 cat docs/DRY-KISS-ANALYSIS-MASTER.md
 =======
 cat docs/dry-kiss-analysis-master.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_YkTTJQ
 =======
 cat docs/DRY-KISS-ANALYSIS-MASTER.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_btKOhI
 
 # Master analysis duplicati
 cat docs/analisi-metodi-duplicati-MASTER.md

@@ -2,12 +2,15 @@
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_VhbBy1
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_oZ5WUp
 title: "code quality improvements 2025 10"
 type: note
 tags: [documentation]
@@ -214,11 +217,15 @@ This code quality improvement pass has successfully:
 The codebase maintains **PHPStan Level 9 with 0 errors**, demonstrating excellent code quality and type safety. All changes follow Laraxot framework rules and best practices.
 
 *This report is part of the ongoing code quality and documentation improvement initiative for the FixCity platform.*
+<<<<<<< .merge_file_VhbBy1
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_oZ5WUp
 >>>>>>> laraxot/dev
 issues: []
 discussions: []
@@ -243,10 +250,13 @@ related:
 > Questo file è stato rinominato in [code-quality-improvements.md](code-quality-improvements.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_VhbBy1
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_oZ5WUp
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev

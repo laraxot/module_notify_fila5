@@ -3,15 +3,21 @@ title: "dry violation analysis"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_LaOlsM
 <<<<<<< .merge_file_s1jy4S
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_IT72yT
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_LaOlsM
 >>>>>>> .merge_file_HWVdyd
+=======
+>>>>>>> .merge_file_IT72yT
 qmd: "dry violation analysis"
 issues: []
 discussions: []

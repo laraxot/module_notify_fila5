@@ -3,7 +3,7 @@ title: "email best practices"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_ItCsEl
+<<<<<<< .merge_file_loyaTk
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_xTWAcO
+>>>>>>> .merge_file_zrASp1
 qmd: "email best practices"
 issues: []
 discussions: []

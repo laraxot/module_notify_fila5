@@ -4,24 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
-<<<<<<< .merge_file_AARMUd
+<<<<<<< .merge_file_7grjvZ
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_Atyseu
+>>>>>>> .merge_file_aV35mF
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_AARMUd
+<<<<<<< .merge_file_7grjvZ
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_Atyseu
+>>>>>>> .merge_file_aV35mF
 qmd: "FIX IS CI CONTEXT NOT FOUND"
 issues: []
 discussions: []
@@ -34,13 +34,13 @@ discussions: []
 > **Stato**: ✅ RISOLTO  
 > **Priorità**: Critica
 
-<<<<<<< .merge_file_AARMUd
+<<<<<<< .merge_file_7grjvZ
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_Atyseu
+>>>>>>> .merge_file_aV35mF
 ---
 
 title: "FIX IS CI CONTEXT NOT FOUND"
@@ -68,7 +68,7 @@ bashscripts/git/subtrees/sync_remote_repo.sh: line 50: is_interactive_shell: com
 
 ---
 
-<<<<<<< .merge_file_AARMUd
+<<<<<<< .merge_file_7grjvZ
 <<<<<<< HEAD
 =======
 =======
@@ -79,7 +79,7 @@ bashscripts/git/subtrees/sync_remote_repo.sh: line 50: is_interactive_shell: com
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_Atyseu
+>>>>>>> .merge_file_aV35mF
 ## 🔍 Causa Radice
 
 ### Due Versioni dello Script
@@ -234,7 +234,7 @@ bashscripts/git/subtrees/sync_remote_repo.sh laraxot
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
-<<<<<<< .merge_file_AARMUd
+<<<<<<< .merge_file_7grjvZ
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
@@ -242,12 +242,12 @@ bashscripts/git/subtrees/sync_remote_repo.sh laraxot
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_Atyseu
+>>>>>>> .merge_file_aV35mF
 | [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/directory_structure.md) | Path corretti |
 | [TROUBLESHOOTING.md](bashscripts/docs/git/troubleshooting.md) | Risoluzione errori |
 | [README.md](bashscripts/docs/git/README.md) | Index documentazione |
 | [SYNC_REMOTE_REPO_COORDINATION.md](bashscripts/docs/git/sync_remote_repo_coordination.md) | Coordineamento agenti |
-<<<<<<< .merge_file_AARMUd
+<<<<<<< .merge_file_7grjvZ
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
@@ -255,7 +255,7 @@ bashscripts/git/subtrees/sync_remote_repo.sh laraxot
 >>>>>>> laraxot/dev
 =======
 =======
->>>>>>> .merge_file_Atyseu
+>>>>>>> .merge_file_aV35mF
 >>>>>>> laraxot/dev
 | [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/DIRECTORY_STRUCTURE.md) | Path corretti |
 | [TROUBLESHOOTING.md](bashscripts/docs/git/TROUBLESHOOTING.md) | Risoluzione errori |
@@ -263,14 +263,14 @@ bashscripts/git/subtrees/sync_remote_repo.sh laraxot
 | [sync_remote_repo_coordination.md](bashscripts/docs/git/sync_remote_repo_coordination.md) | Coordineamento agenti |
 <<<<<<< HEAD
 =======
-<<<<<<< .merge_file_AARMUd
+<<<<<<< .merge_file_7grjvZ
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
 =======
->>>>>>> .merge_file_Atyseu
+>>>>>>> .merge_file_aV35mF
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 
@@ -279,13 +279,13 @@ bashscripts/git/subtrees/sync_remote_repo.sh laraxot
 1. **Verifica path**: Usa solo `bashscripts/git/subtrees/`
 2. **Controlla librerie**: `ls bashscripts/lib/`
 <<<<<<< HEAD
-<<<<<<< .merge_file_AARMUd
+<<<<<<< .merge_file_7grjvZ
 3. **Leggi troubleshooting**: [TROUBLESHOOTING.md](bashscripts/docs/git/troubleshooting.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_Atyseu
+>>>>>>> .merge_file_aV35mF
 3. **Leggi troubleshooting**: [TROUBLESHOOTING.md](bashscripts/docs/git/TROUBLESHOOTING.md)
 =======
 <<<<<<< HEAD
@@ -294,13 +294,13 @@ bashscripts/git/subtrees/sync_remote_repo.sh laraxot
 3. **Leggi troubleshooting**: [TROUBLESHOOTING.md](bashscripts/docs/git/TROUBLESHOOTING.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_AARMUd
+<<<<<<< .merge_file_7grjvZ
 =======
 3. **Leggi troubleshooting**: [TROUBLESHOOTING.md](bashscripts/docs/git/troubleshooting.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_Atyseu
+>>>>>>> .merge_file_aV35mF
 4. **Apri issue**: [GitHub Issues](https://github.com/laraxot/bashscripts_fila5/issues)
 
 ---
@@ -341,13 +341,13 @@ Creare documenti per:
 ### Prima di Lavorare su Questo Script
 
 <<<<<<< HEAD
-<<<<<<< .merge_file_AARMUd
+<<<<<<< .merge_file_7grjvZ
 1. ✅ Leggi `SYNC_REMOTE_REPO_COORDINATION.md`
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_Atyseu
+>>>>>>> .merge_file_aV35mF
 1. ✅ Leggi `sync_remote_repo_coordination.md`
 =======
 <<<<<<< HEAD
@@ -356,13 +356,13 @@ Creare documenti per:
 1. ✅ Leggi `sync_remote_repo_coordination.md`
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_AARMUd
+<<<<<<< .merge_file_7grjvZ
 =======
 1. ✅ Leggi `SYNC_REMOTE_REPO_COORDINATION.md`
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_Atyseu
+>>>>>>> .merge_file_aV35mF
 2. ✅ Verifica path corretto: `bashscripts/git/subtrees/`
 3. ✅ Controlla che `bashscripts/subtrees/` sia eliminato
 4. ✅ Testa con `bash -n script.sh`
@@ -424,14 +424,14 @@ bashscripts/git/subtrees/sync_remote_repo.sh  # ✅ USE THIS
 
 ### Documentation
 <<<<<<< HEAD
-<<<<<<< .merge_file_AARMUd
+<<<<<<< .merge_file_7grjvZ
 - [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/directory_structure.md) - Correct paths
 - [TROUBLESHOOTING.md](bashscripts/docs/git/troubleshooting.md) - Error resolution
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_Atyseu
+>>>>>>> .merge_file_aV35mF
 - [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/DIRECTORY_STRUCTURE.md) - Correct paths
 - [TROUBLESHOOTING.md](bashscripts/docs/git/TROUBLESHOOTING.md) - Error resolution
 =======
@@ -443,14 +443,14 @@ bashscripts/git/subtrees/sync_remote_repo.sh  # ✅ USE THIS
 - [TROUBLESHOOTING.md](bashscripts/docs/git/TROUBLESHOOTING.md) - Error resolution
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_AARMUd
+<<<<<<< .merge_file_7grjvZ
 =======
 - [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/directory_structure.md) - Correct paths
 - [TROUBLESHOOTING.md](bashscripts/docs/git/troubleshooting.md) - Error resolution
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_Atyseu
+>>>>>>> .merge_file_aV35mF
 
 **Status**: ✅ RESOLVED  
 **Date**: 2026-03-13  

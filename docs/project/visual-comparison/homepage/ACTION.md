@@ -3,7 +3,15 @@ title: "ACTION"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_qgw4lT
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_zN8C6m
 qmd: "ACTION"
 issues: []
 discussions: []
@@ -67,6 +75,7 @@ status: draft
 - `/laravel/Themes/Sixteen/resources/css/homepage-visual-fix.css`
 - Run `npm run build` after changes
 - niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+<<<<<<< .merge_file_qgw4lT
 <<<<<<< HEAD
 - Run `npm run copy` (dismesso: `public_html/themes/<Tema>` e' un symlink a `laravel/Themes/<Tema>/public`) after build
 =======
@@ -75,6 +84,9 @@ status: draft
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+- Run `npm run copy` (dismesso: `public_html/themes/<Tema>` e' un symlink a `laravel/Themes/<Tema>/public`) after build
+>>>>>>> .merge_file_zN8C6m
 
 ## Last Screenshots
 

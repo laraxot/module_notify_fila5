@@ -1,9 +1,9 @@
-<<<<<<< .merge_file_QhGeu7
+<<<<<<< .merge_file_Al9o6D
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_9slqKs
+>>>>>>> .merge_file_ed1VsL
 # Glossario di dominio Notify
 
 <!-- Le parole del dominio e dove stanno nel codice. Topology di AGENTS.md punta qui.
@@ -11,7 +11,7 @@
 
 | Termine | Significato | Nel codice |
 |---|---|---|
-<<<<<<< .merge_file_QhGeu7
+<<<<<<< .merge_file_Al9o6D
 | <!-- termine --> | <!-- cosa vuol dire per il business, con unità e stati se servono --> | <!-- classe, colonna, rotta --> |
 =======
 >>>>>>> laraxot/dev
@@ -55,4 +55,4 @@ Percorsi relativi a `laravel/Modules/Notify/`.
 >>>>>>> laraxot/dev
 =======
 | <!-- termine --> | <!-- cosa vuol dire per il business, con unità e stati se servono --> | <!-- classe, colonna, rotta --> |
->>>>>>> .merge_file_9slqKs
+>>>>>>> .merge_file_ed1VsL

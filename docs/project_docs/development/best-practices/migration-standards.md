@@ -3,7 +3,15 @@ title: "migration standards"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_kCTwK7
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_P25fbr
 qmd: "migration standards"
 issues: []
 discussions: []
@@ -239,8 +247,11 @@ issues: []
 discussions: []
 *Ultimo aggiornamento: Agosto 2025*
 *Fonte: laravel/Modules/Xot/docs/MIGRATION_STANDARDS.md* 
+<<<<<<< .merge_file_kCTwK7
 <<<<<<< HEAD
 =======
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_P25fbr

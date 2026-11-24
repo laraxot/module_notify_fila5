@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_s6On5E
 <<<<<<< .merge_file_R4oZyi
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_q5F80N
+=======
+>>>>>>> .merge_file_zXeW1B
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_s6On5E
 <<<<<<< .merge_file_R4oZyi
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_q5F80N
+=======
+>>>>>>> .merge_file_zXeW1B
 qmd: "gemini overview"
 issues: []
 discussions: []
@@ -112,6 +118,7 @@ composer run test
 
 - [Indice GEMINI](./gemini-split-index.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_s6On5E
 <<<<<<< .merge_file_R4oZyi
 - [GEMINI.md originale](../../gemini.md)
 =======
@@ -119,6 +126,8 @@ composer run test
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_q5F80N
+=======
+>>>>>>> .merge_file_zXeW1B
 - [gemini.md originale](../../gemini.md)
 =======
 <<<<<<< HEAD
@@ -127,6 +136,7 @@ composer run test
 - [gemini.md originale](../../gemini.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_s6On5E
 <<<<<<< .merge_file_R4oZyi
 =======
 - [GEMINI.md originale](../../gemini.md)
@@ -134,4 +144,6 @@ composer run test
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_q5F80N
+=======
+>>>>>>> .merge_file_zXeW1B
 - [Index principale](./index.md)

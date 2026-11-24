@@ -3,15 +3,21 @@ title: "tests rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_wUAZP6
 <<<<<<< .merge_file_RWrNG8
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_SViWFy
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_wUAZP6
 >>>>>>> .merge_file_hmnNwC
+=======
+>>>>>>> .merge_file_SViWFy
 qmd: "tests rules"
 issues: []
 discussions: []

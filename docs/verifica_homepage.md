@@ -3,7 +3,15 @@ title: "verifica homepage"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_KiXXBZ
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_pDrz99
 qmd: "verifica homepage"
 issues: []
 discussions: []

@@ -8,18 +8,24 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< .merge_file_0HLF4J
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_yUgMti
 updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_0HLF4J
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_yUgMti
 ---
 
 # 📚 Master Documentation Index
@@ -38,12 +44,15 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_0HLF4J
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_yUgMti
 3. [Multi-Agent Collaboration](./multi_agent_collaboration.md) - Come lavorare con AI agents
 
 ### Per Sviluppatori
@@ -54,12 +63,17 @@ updated: 2026-11-23
 ### Per AI Agents
 - [Project Context](./project/project.md)
 - [Agent Coordination](./multi_agent_collaboration.md)
+<<<<<<< .merge_file_0HLF4J
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_yUgMti
 3. [Multi-Agent Collaboration](./MULTI_AGENT_COLLABORATION.md) - Come lavorare con AI agents
 
 ### Per Sviluppatori
@@ -72,11 +86,14 @@ updated: 2026-11-23
 - [Agent Coordination](./MULTI_AGENT_COLLABORATION.md)
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_0HLF4J
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_yUgMti
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [OpenViking Context](../bashscripts/ai/openviking.md)
@@ -105,10 +122,13 @@ updated: 2026-11-23
 
 ### 🤖 AI Tools
 <<<<<<< HEAD
+<<<<<<< .merge_file_0HLF4J
 - [Multi-Agent Guide](./multi_agent_collaboration.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_yUgMti
 - [Multi-Agent Guide](./MULTI_AGENT_COLLABORATION.md)
 =======
 <<<<<<< HEAD
@@ -117,10 +137,13 @@ updated: 2026-11-23
 - [Multi-Agent Guide](./MULTI_AGENT_COLLABORATION.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_0HLF4J
 =======
 - [Multi-Agent Guide](./multi_agent_collaboration.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_yUgMti
 - [BMAD Framework](./bmad/README.md)
 - [GSD Workflow](./gsd/README.md)
 - [NotebookLM](./notebooklm/README.md)
@@ -258,22 +281,28 @@ openviking get-context --query="documentation"
 2. Segui [Zen of Documentation](./zen_of_documentation.md)
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_0HLF4J
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_yUgMti
 1. Leggi [Documentation Governance](./documentation_governance.md)
 2. Segui [Zen of Documentation](./zen_of_documentation.md)
 1. Leggi [Documentation Governance](./documentation_governance.md)
 2. Segui [Zen of Documentation](./zen_of_documentation.md)
+<<<<<<< .merge_file_0HLF4J
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_yUgMti
 >>>>>>> laraxot/dev
 3. Aggiorna questo indice
 4. Esegui quality checks

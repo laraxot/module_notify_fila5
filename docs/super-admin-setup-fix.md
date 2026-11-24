@@ -1,9 +1,12 @@
 ---
 <<<<<<< HEAD
+<<<<<<< .merge_file_SyZZEB
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_WLWjL9
 issues: []
 discussions: []
 title: "super-admin-setup-fix-2025-10-15"
@@ -17,8 +20,11 @@ qmd: "super-admin-setup-fix-2025-10-15 deprecated"
 updated: 2026-07-14
 qmd: "super-admin-setup-fix-2025-10-15 deprecated"
 =======
+<<<<<<< .merge_file_SyZZEB
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_WLWjL9
 title: "super admin setup fix 2025 10"
 type: note
 tags: [documentation]
@@ -27,10 +33,13 @@ updated: 2026-11-23
 qmd: "super admin setup fix 2025 10"
 issues: []
 discussions: []
+<<<<<<< .merge_file_SyZZEB
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_WLWjL9
 >>>>>>> laraxot/dev
 status: deprecated
 related:
@@ -43,12 +52,15 @@ related:
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_SyZZEB
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_WLWjL9
   - "./action-plan-immediate.md"
 ---
 
@@ -512,11 +524,15 @@ Il setup del super-admin è un passaggio critico per iniziare a utilizzare l'app
 > **"Automatizza ciò che ripeti"**  
 > Script di setup per velocizzare il processo
 
+<<<<<<< .merge_file_SyZZEB
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_WLWjL9
 >>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -525,10 +541,13 @@ Il setup del super-admin è un passaggio critico per iniziare a utilizzare l'app
 > Questo file è stato rinominato in [super-admin-setup-fix.md](super-admin-setup-fix.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_SyZZEB
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_WLWjL9
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev

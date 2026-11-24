@@ -3,7 +3,7 @@ title: "errori comuni da evitare"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_m8ie8g
+<<<<<<< .merge_file_ulJjSr
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_KVcwEC
+>>>>>>> .merge_file_vePyyj
 qmd: "errori comuni da evitare"
 issues: []
 discussions: []

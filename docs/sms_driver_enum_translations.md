@@ -3,7 +3,15 @@ title: "sms driver enum translations"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_S4itHd
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_Ggo7rg
 qmd: "sms driver enum translations"
 issues: []
 discussions: []

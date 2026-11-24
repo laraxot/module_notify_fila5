@@ -3,15 +3,21 @@ title: "claude overview"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_osZbOE
 <<<<<<< .merge_file_eEeJxb
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_i3QGQM
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_osZbOE
 >>>>>>> .merge_file_CiQ2Sf
+=======
+>>>>>>> .merge_file_i3QGQM
 qmd: "claude overview"
 issues: []
 discussions: []

@@ -3,15 +3,21 @@ title: "ollama mcp rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_klGneq
 <<<<<<< .merge_file_rB1dre
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_TNTgF1
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_klGneq
 >>>>>>> .merge_file_J1pmzg
+=======
+>>>>>>> .merge_file_TNTgF1
 qmd: "ollama mcp rules"
 issues: []
 discussions: []

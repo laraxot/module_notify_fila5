@@ -3,15 +3,21 @@ title: "basemodel"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_WlwyFd
 <<<<<<< .merge_file_p76QrC
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_Vkg9Ys
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_WlwyFd
 >>>>>>> .merge_file_q44d3T
+=======
+>>>>>>> .merge_file_Vkg9Ys
 qmd: "basemodel"
 issues: []
 discussions: []

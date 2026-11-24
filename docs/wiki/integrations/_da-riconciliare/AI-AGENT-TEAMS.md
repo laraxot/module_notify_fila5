@@ -8,18 +8,24 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< .merge_file_b69gth
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_Aa7ozH
 updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_b69gth
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_Aa7ozH
 ---
 
 # AI Agent Teams - Coordination Hub
@@ -90,10 +96,13 @@ Multiple AI agents (Qwen, Claude, Cursor, etc.) are working on the same <nome pr
 **Current Tasks**:
 - ✅ Update `bashscripts/docs/ai/` with sync rules
 <<<<<<< HEAD
+<<<<<<< .merge_file_b69gth
 - ✅ Update agents.md with commit/push rules
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_Aa7ozH
 - ✅ Update AGENTS.md with commit/push rules
 =======
 <<<<<<< HEAD
@@ -102,10 +111,13 @@ Multiple AI agents (Qwen, Claude, Cursor, etc.) are working on the same <nome pr
 - ✅ Update AGENTS.md with commit/push rules
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_b69gth
 =======
 - ✅ Update agents.md with commit/push rules
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_Aa7ozH
 - ✅ Update .windsurfrules
 - ⏳ Sync `.github/` with `bashscripts/ai/.github/`
 
@@ -273,19 +285,25 @@ git push origin dev
 - **docs/sync_remote_repo_test_plan.md**: Test plan
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_b69gth
 <<<<<<< HEAD
 - **docs/sync_remote_repo_test_plan.md**: Test plan
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_Aa7ozH
 - **docs/SYNC_REMOTE_REPO_TEST_PLAN.md**: Test plan
 =======
 - **docs/sync_remote_repo_test_plan.md**: Test plan
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_b69gth
 =======
 - **docs/SYNC_REMOTE_REPO_TEST_PLAN.md**: Test plan
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_Aa7ozH
 
 ---
 

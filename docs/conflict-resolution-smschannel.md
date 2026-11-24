@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_4NOpWg
 <<<<<<< .merge_file_NdaN6l
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_CX0wIT
+=======
+>>>>>>> .merge_file_wQ19HJ
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_4NOpWg
 <<<<<<< .merge_file_NdaN6l
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_CX0wIT
+=======
+>>>>>>> .merge_file_wQ19HJ
 qmd: "conflict resolution smschannel"
 issues: []
 discussions: []
@@ -83,6 +89,7 @@ return $action->execute($smsData);
 - [Notify Module Documentation](README.md)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_4NOpWg
 <<<<<<< .merge_file_NdaN6l
 <<<<<<< HEAD
 - [Notify Module Documentation](README.md)
@@ -90,11 +97,14 @@ return $action->execute($smsData);
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_CX0wIT
+=======
+>>>>>>> .merge_file_wQ19HJ
 - [Notify Module Documentation](readme.md)
 =======
 - [Notify Module Documentation](README.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_4NOpWg
 <<<<<<< .merge_file_NdaN6l
 =======
 - [Notify Module Documentation](readme.md)
@@ -102,6 +112,8 @@ return $action->execute($smsData);
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_CX0wIT
+=======
+>>>>>>> .merge_file_wQ19HJ
 - [SMS Channel Architecture](sms_channel_action_resolution.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 

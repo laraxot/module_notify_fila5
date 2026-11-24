@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_fC3dUf
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_OX3fY5
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_fC3dUf
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_OX3fY5
 qmd: "phase 1 research complete"
 issues: []
 discussions: []
@@ -192,6 +198,7 @@ Significa:
 
 ### Researcher (Te stesso per documentation)
 <<<<<<< HEAD
+<<<<<<< .merge_file_fC3dUf
 - **subtask 2**: analyze report → create phase-1-findings.md
 - **subtask 6**: document completion → create phase-1-completion-report.md
 =======
@@ -213,6 +220,19 @@ Significa:
 =======
 - **subtask 2**: analyze report → create phase-1-findings.md
 - **subtask 6**: document completion → create phase-1-completion-report.md
+=======
+- **Subtask 2**: Analyze report → create PHASE-1-FINDINGS.md
+- **Subtask 6**: Document completion → create PHASE-1-COMPLETION-REPORT.md
+
+=======
+<<<<<<< HEAD
+- **subtask 2**: analyze report → create phase-1-findings.md
+- **subtask 6**: document completion → create phase-1-completion-report.md
+=======
+- **Subtask 2**: Analyze report → create PHASE-1-FINDINGS.md
+- **Subtask 6**: Document completion → create PHASE-1-COMPLETION-REPORT.md
+
+>>>>>>> .merge_file_OX3fY5
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 ---
@@ -292,17 +312,23 @@ return [
 **Leggi in questo ordine**:
 
 <<<<<<< HEAD
+<<<<<<< .merge_file_fC3dUf
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_OX3fY5
 1. **[00-index.md](laravel/Themes/Sixteen/docs/00-index.md)** - Master index (sei qui, ma online)
 2. **[PHASE-1-STRATEGY.md](laravel/Themes/Sixteen/docs/PHASE-1-STRATEGY.md)** - Strategia completa (22k chars)
 3. **[GSD-PHASE-1-EXECUTION.md](laravel/Themes/Sixteen/docs/GSD-PHASE-1-EXECUTION.md)** - Piano esecuzione (19k chars)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_fC3dUf
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_OX3fY5
 1. **[00-INDEX.md](laravel/Themes/Sixteen/docs/00-index.md)** - Master index (sei qui, ma online)
 2. **[PHASE-1-STRATEGY.md](laravel/Themes/Sixteen/docs/phase-1-strategy.md)** - Strategia completa (22k chars)
 3. **[GSD-PHASE-1-EXECUTION.md](laravel/Themes/Sixteen/docs/gsd-phase-1-execution.md)** - Piano esecuzione (19k chars)
@@ -310,6 +336,7 @@ return [
 1. **[00-index.md](laravel/Themes/Sixteen/docs/00-index.md)** - Master index (sei qui, ma online)
 2. **[PHASE-1-STRATEGY.md](laravel/Themes/Sixteen/docs/phase-1-strategy.md)** - Strategia completa (22k chars)
 3. **[GSD-PHASE-1-EXECUTION.md](laravel/Themes/Sixteen/docs/gsd-phase-1-execution.md)** - Piano esecuzione (19k chars)
+<<<<<<< .merge_file_fC3dUf
 <<<<<<< HEAD
 1. **[00-index.md](laravel/Themes/Sixteen/docs/00-index.md)** - Master index (sei qui, ma online)
 2. **[PHASE-1-STRATEGY.md](laravel/Themes/Sixteen/docs/PHASE-1-STRATEGY.md)** - Strategia completa (22k chars)
@@ -317,14 +344,19 @@ return [
 =======
 <<<<<<< HEAD
 =======
+>>>>>>> .merge_file_OX3fY5
+=======
 1. **[00-index.md](laravel/Themes/Sixteen/docs/00-index.md)** - Master index (sei qui, ma online)
 2. **[PHASE-1-STRATEGY.md](laravel/Themes/Sixteen/docs/PHASE-1-STRATEGY.md)** - Strategia completa (22k chars)
 3. **[GSD-PHASE-1-EXECUTION.md](laravel/Themes/Sixteen/docs/GSD-PHASE-1-EXECUTION.md)** - Piano esecuzione (19k chars)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_fC3dUf
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_OX3fY5
 4. **[bashscripts/docs/html/index.md](bashscripts/docs/html/index.md)** - Documentazione strumenti
 
 ---

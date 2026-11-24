@@ -3,7 +3,7 @@ title: "filament 4x compatibility"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_dCkgSM
+<<<<<<< .merge_file_y32NSF
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_xfCQpF
+>>>>>>> .merge_file_Dqnjoa
 qmd: "filament 4x compatibility"
 issues: []
 discussions: []

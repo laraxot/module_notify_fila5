@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< .merge_file_2oBUQV
+<<<<<<< .merge_file_O5og2L
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -15,7 +15,7 @@ updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_gG6ajp
+>>>>>>> .merge_file_saE0dL
 ---
 
 # 🎯 Riepilogo Implementazione Login Widget Filament 4

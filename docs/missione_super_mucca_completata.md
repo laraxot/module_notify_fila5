@@ -3,7 +3,7 @@ title: "missione super mucca completata"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_JcLR2F
+<<<<<<< .merge_file_Ltopxm
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_BX5KPK
+>>>>>>> .merge_file_yLn9Q9
 qmd: "missione super mucca completata"
 issues: []
 discussions: []

@@ -8,18 +8,24 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< .merge_file_bDdxAq
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_y1q8bc
 updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_bDdxAq
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_y1q8bc
 status: draft
 ---
 
@@ -42,15 +48,19 @@ status: draft
 - [Architecture Overview](./architecture/README.md)
 <<<<<<< HEAD
 - [Getting Started](../../../GETTING_STARTED.md)
+<<<<<<< .merge_file_bDdxAq
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 - [Getting Started](../../../GETTING_STARTED.md)
+=======
+>>>>>>> .merge_file_y1q8bc
 - [Getting Started](../../../GETTING_STARTED.md)
 =======
 <<<<<<< .merge_file_KLp0Mn
 - [Getting Started](./GETTING_STARTED.md)
 =======
+<<<<<<< .merge_file_bDdxAq
 - [Getting Started](../../../GETTING_STARTED.md)
 - [Getting Started](../../../GETTING_STARTED.md)
 >>>>>>> .merge_file_QE5d84
@@ -59,6 +69,12 @@ status: draft
 - [Getting Started](../../../GETTING_STARTED.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+- [Getting Started](../../../GETTING_STARTED.md)
+- [Getting Started](../../../GETTING_STARTED.md)
+>>>>>>> .merge_file_QE5d84
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_y1q8bc
 - [Coding Standards](./conventions/README.md)
 
 ### Per AI Agents
@@ -101,21 +117,29 @@ status: draft
 - [Quality Reports](../../../roadmap/quality.md)
 - [Quality Reports](../../../roadmap/quality.md)
 =======
+<<<<<<< .merge_file_bDdxAq
 <<<<<<< HEAD
 <<<<<<< HEAD
 - [Quality Reports](../../../roadmap/quality.md)
 - [Quality Reports](../../../roadmap/quality.md)
 =======
+=======
+>>>>>>> .merge_file_y1q8bc
 <<<<<<< .merge_file_KLp0Mn
 - [Quality Reports](./reports/quality.md)
 =======
 - [Quality Reports](../../../roadmap/quality.md)
+<<<<<<< .merge_file_bDdxAq
 - [Quality Reports](../../../roadmap/quality.md)
 >>>>>>> .merge_file_QE5d84
 >>>>>>> laraxot/dev
 =======
 - [Quality Reports](../../../roadmap/quality.md)
 >>>>>>> laraxot/dev
+=======
+- [Quality Reports](../../../roadmap/quality.md)
+>>>>>>> .merge_file_QE5d84
+>>>>>>> .merge_file_y1q8bc
 >>>>>>> laraxot/dev
 - [Performance Reports](./reports/performance.md)
 

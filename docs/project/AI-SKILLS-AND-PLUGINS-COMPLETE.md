@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_nu2WDr
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_5QXXvd
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_nu2WDr
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_5QXXvd
 qmd: "AI SKILLS AND PLUGINS COMPLETE"
 issues: []
 discussions: []
@@ -27,10 +33,13 @@ discussions: []
 **Status**: ✅ **ALL INSTALLED & CONFIGURED**  
 **Documentation**: Complete & DRY + KISS compliant
 
+<<<<<<< .merge_file_nu2WDr
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_5QXXvd
 ---
 
 title: "AI SKILLS AND PLUGINS COMPLETE"
@@ -47,6 +56,7 @@ Tutti gli AI skill e plugins sono stati **studiati, installati, configurati e do
 
 ---
 
+<<<<<<< .merge_file_nu2WDr
 <<<<<<< HEAD
 =======
 =======
@@ -54,6 +64,8 @@ Tutti gli AI skill e plugins sono stati **studiati, installati, configurati e do
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_5QXXvd
 ## 1. **NotebookLM Skill** ✅
 
 ### Cos'è
@@ -85,10 +97,13 @@ ls -la ~/.claude/skills/notebooklm/
 
 # 2. Crea notebook su notebooklm.google.com
 <<<<<<< HEAD
+<<<<<<< .merge_file_nu2WDr
 #    - Upload: agents.md, docs/**/*.md, .planning/**/*.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_5QXXvd
 #    - Upload: AGENTS.md, docs/**/*.md, .planning/**/*.md
 =======
 <<<<<<< HEAD
@@ -97,10 +112,13 @@ ls -la ~/.claude/skills/notebooklm/
 #    - Upload: AGENTS.md, docs/**/*.md, .planning/**/*.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_nu2WDr
 =======
 #    - Upload: agents.md, docs/**/*.md, .planning/**/*.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_5QXXvd
 #    - Share → Copy link
 
 # 3. Aggiungi a library
@@ -397,10 +415,13 @@ claude
 # 3. Create notebook
 #    - Go to notebooklm.google.com
 <<<<<<< HEAD
+<<<<<<< .merge_file_nu2WDr
 #    - Upload: agents.md, docs/, .planning/
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_5QXXvd
 #    - Upload: AGENTS.md, docs/, .planning/
 =======
 <<<<<<< HEAD
@@ -409,10 +430,13 @@ claude
 #    - Upload: AGENTS.md, docs/, .planning/
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_nu2WDr
 =======
 #    - Upload: agents.md, docs/, .planning/
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_5QXXvd
 #    - Share → Copy link
 
 # 4. Add to library

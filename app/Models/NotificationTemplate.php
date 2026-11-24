@@ -11,6 +11,7 @@ use Modules\Notify\Actions\RenderNotificationTemplateStringAction;
 use Modules\Notify\Enums\NotificationTypeEnum;
 use Modules\Notify\Models\Traits\NotificationTemplateMutators;
 use Modules\Xot\Contracts\ProfileContract;
+<<<<<<< .merge_file_BHcIRo
 <<<<<<< .merge_file_PkxXss
 <<<<<<< HEAD
 use Modules\Xot\Models\Traits\HasCommonScopes;
@@ -23,6 +24,9 @@ use Modules\Xot\Models\Traits\HasCommonScopes;
 =======
 use Modules\Xot\Models\Traits\HasCommonScopes;
 >>>>>>> .merge_file_v8IFAw
+=======
+use Modules\Xot\Models\Traits\HasCommonScopes;
+>>>>>>> .merge_file_ME25VG
 use Spatie\MediaLibrary\HasMedia;
 use Spatie\MediaLibrary\MediaCollections\Models\Collections\MediaCollection;
 use Spatie\Translatable\HasTranslations;
@@ -81,6 +85,7 @@ use Spatie\Translatable\HasTranslations;
  */
 class NotificationTemplate extends BaseModel implements HasMedia
 {
+<<<<<<< .merge_file_BHcIRo
 <<<<<<< .merge_file_PkxXss
 <<<<<<< HEAD
     use HasCommonScopes;
@@ -93,6 +98,9 @@ class NotificationTemplate extends BaseModel implements HasMedia
 =======
     use HasCommonScopes;
 >>>>>>> .merge_file_v8IFAw
+=======
+    use HasCommonScopes;
+>>>>>>> .merge_file_ME25VG
     use HasTranslations;
     use NotificationTemplateMutators;
 
@@ -222,6 +230,7 @@ class NotificationTemplate extends BaseModel implements HasMedia
     }
 
     /**
+<<<<<<< .merge_file_BHcIRo
 <<<<<<< .merge_file_PkxXss
 <<<<<<< HEAD
 =======
@@ -246,6 +255,8 @@ class NotificationTemplate extends BaseModel implements HasMedia
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_v8IFAw
+=======
+>>>>>>> .merge_file_ME25VG
      * Scope a query to only include templates for a specific channel.
      */
     /**

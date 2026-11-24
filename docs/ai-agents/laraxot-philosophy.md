@@ -3,15 +3,21 @@ title: "laraxot philosophy"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_HKYtlE
 <<<<<<< .merge_file_zuY3ba
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_zVqbyi
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_HKYtlE
 >>>>>>> .merge_file_CgF2pZ
+=======
+>>>>>>> .merge_file_zVqbyi
 qmd: "laraxot philosophy"
 issues: []
 discussions: []

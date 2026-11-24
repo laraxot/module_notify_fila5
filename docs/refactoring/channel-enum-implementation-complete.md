@@ -3,7 +3,15 @@ title: "channel enum implementation complete"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_uN16CN
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_5WQWNV
 qmd: "channel enum implementation complete"
 issues: []
 discussions: []
@@ -179,8 +187,11 @@ qmd: "channel enum implementation complete"
 issues: []
 discussions: []
 *Documentazione conforme agli standard Laraxot - DRY + KISS + SOLID*
+<<<<<<< .merge_file_uN16CN
 <<<<<<< HEAD
 =======
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_5WQWNV

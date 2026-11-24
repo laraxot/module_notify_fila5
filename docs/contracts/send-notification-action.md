@@ -1,16 +1,20 @@
 ---
+<<<<<<< .merge_file_Njp6qV
 <<<<<<< .merge_file_PEgnxv
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_pYHm0d
+=======
+>>>>>>> .merge_file_VEF9Ki
 title: "Contratto — SendNotificationAction"
 type: contract
 action: "Modules\Notify\Actions\SendNotificationAction"
 tags: [contract, action, notify, template, multicanale]
 created: 2026-11-24
 updated: 2026-11-24
+<<<<<<< .merge_file_Njp6qV
 <<<<<<< .merge_file_PEgnxv
 =======
 >>>>>>> laraxot/dev
@@ -29,14 +33,19 @@ created: 2026-11-24
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_pYHm0d
+=======
+>>>>>>> .merge_file_VEF9Ki
 ---
 
 # SendNotificationAction
 
+<<<<<<< .merge_file_Njp6qV
 <<<<<<< .merge_file_PEgnxv
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_pYHm0d
+=======
+>>>>>>> .merge_file_VEF9Ki
 Contratto di comportamento (regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`).
 Sorgente: `app/Actions/SendNotificationAction.php`. Descrive il codice **com'è**, difetti compresi.
 
@@ -78,6 +87,7 @@ metodo restituisce `null`/`Notification`: sono rossi e vanno corretti prima di a
 - `notifiable_id` e `user_id` passano da `normalizeModelKey()`: una chiave UUID diventa `null` (difetto noto, da non imitare con utenti UUID).
 - Non ritenta e non mette in coda da sé (per la coda: `onQueue()` di QueueableAction).
 - Non sceglie il fornitore SMS né il mailer: usa i canali Laravel configurati.
+<<<<<<< .merge_file_Njp6qV
 <<<<<<< .merge_file_PEgnxv
 =======
 Invia una notifica a un destinatario partendo da un `NotificationTemplate` attivo, su uno o piu' canali (`mail`, `database`, `sms`).
@@ -130,3 +140,5 @@ Raggiunta da `app/Actions/NotificationManager.php`. Decisione di fondo sul ruolo
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_pYHm0d
+=======
+>>>>>>> .merge_file_VEF9Ki

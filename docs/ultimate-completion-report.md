@@ -4,18 +4,24 @@ type: concept
 tags: [ultimate, completion, report]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< .merge_file_8u7GST
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_YISzBy
 updated: 2026-07-14
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_8u7GST
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_YISzBy
 qmd: "ultimate-completion-report 🏆 ptv - ultimate completion report"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -153,6 +159,7 @@ base_ptv_fila5/
 │   ├── quick-start.md                  ✅ Guida rapida
 │   ├── roadmap-status-summary.md       ✅ Status master
 <<<<<<< HEAD
+<<<<<<< .merge_file_8u7GST
 │   ├── excellence-year-note-snake.md              ✅ Visione eccellenza
 =======
 <<<<<<< HEAD
@@ -167,6 +174,14 @@ base_ptv_fila5/
 >>>>>>> laraxot/dev
 =======
 │   ├── excellence-year-note-snake.md              ✅ Visione eccellenza
+=======
+│   ├── excellence-2025.md              ✅ Visione eccellenza
+=======
+<<<<<<< HEAD
+│   ├── excellence-year-note-snake.md              ✅ Visione eccellenza
+=======
+│   ├── excellence-2025.md              ✅ Visione eccellenza
+>>>>>>> .merge_file_YISzBy
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 │   ├── project-completion-status.md    ✅ Tracking

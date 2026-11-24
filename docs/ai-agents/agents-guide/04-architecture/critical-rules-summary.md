@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_5WjRmt
 <<<<<<< .merge_file_1lNpOz
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_2XmOPY
+=======
+>>>>>>> .merge_file_tg8xTg
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_5WjRmt
 <<<<<<< .merge_file_1lNpOz
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_2XmOPY
+=======
+>>>>>>> .merge_file_tg8xTg
 qmd: "critical rules summary"
 issues: []
 discussions: []
@@ -46,10 +52,13 @@ status: draft
 
 ---
 <<<<<<< HEAD
+<<<<<<< .merge_file_5WjRmt
 <<<<<<< .merge_file_1lNpOz
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_2XmOPY
+=======
+>>>>>>> .merge_file_tg8xTg
 [Back to index](../index.md) | [Full Rules](../../critical-rules.md)
 [Back to index](../../../index.md) | [Full Rules](../../critical-rules.md)
 =======
@@ -65,6 +74,7 @@ discussions: []
 [Back to index](../index.md) | [Full Rules](../critical-rules.md)
 =======
 [Back to index](../index.md) | [Full Rules](../../critical-rules.md)
+<<<<<<< .merge_file_5WjRmt
 <<<<<<< .merge_file_1lNpOz
 [Back to index](../../../index.md) | [Full Rules](../../critical-rules.md)
 >>>>>>> .merge_file_rjJJOa
@@ -76,4 +86,8 @@ discussions: []
 [Back to index](../../../index.md) | [Full Rules](../../critical-rules.md)
 >>>>>>> .merge_file_rjJJOa
 >>>>>>> .merge_file_2XmOPY
+=======
+[Back to index](../../../index.md) | [Full Rules](../../critical-rules.md)
+>>>>>>> .merge_file_rjJJOa
+>>>>>>> .merge_file_tg8xTg
 >>>>>>> laraxot/dev

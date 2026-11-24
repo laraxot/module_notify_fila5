@@ -3,15 +3,21 @@ title: "🎯 Riepilogo Implementazione Login Widget Filament 4"
 type: concept
 tags: [filament, login, widget, implementation]
 created: 2026-07-14
+<<<<<<< .merge_file_8dPksa
 <<<<<<< .merge_file_P2DTHJ
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_GyLBn1
 <<<<<<< HEAD
 updated: 2026-07-14
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_8dPksa
 >>>>>>> .merge_file_oRC3VX
+=======
+>>>>>>> .merge_file_GyLBn1
 qmd: "filament-4-login-widget-implementation-summary 🎯 riepilogo implementazione login widget filament 4"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -20,6 +26,7 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
+<<<<<<< .merge_file_8dPksa
 <<<<<<< .merge_file_P2DTHJ
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
@@ -31,6 +38,10 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
 >>>>>>> .merge_file_oRC3VX
+=======
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
+>>>>>>> .merge_file_GyLBn1
   - "./acronym-naming-conventions.md"
 =======
 >>>>>>> laraxot/dev

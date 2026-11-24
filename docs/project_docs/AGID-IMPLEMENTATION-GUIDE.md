@@ -3,7 +3,15 @@ title: "AGID IMPLEMENTATION GUIDE"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_p5pC1O
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_HhIX2q
 qmd: "AGID IMPLEMENTATION GUIDE"
 issues: []
 discussions: []
@@ -16,10 +24,13 @@ discussions: []
 **Difficulty**: Intermediate  
 **Estimated Time**: Follow step-by-step tutorials
 
+<<<<<<< .merge_file_p5pC1O
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_HhIX2q
 ---
 
 title: "AGID IMPLEMENTATION GUIDE"
@@ -40,6 +51,7 @@ discussions: []
 
 ---
 
+<<<<<<< .merge_file_p5pC1O
 <<<<<<< HEAD
 =======
 =======
@@ -47,6 +59,8 @@ discussions: []
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_HhIX2q
 ## 1. Multi-Step Form Wizard
 
 ### 🎯 Objective

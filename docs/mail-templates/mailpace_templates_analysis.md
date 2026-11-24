@@ -4,24 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
-<<<<<<< .merge_file_6jt30i
+<<<<<<< .merge_file_BAWTIV
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_rlmqUc
+>>>>>>> .merge_file_CiTkki
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_6jt30i
+<<<<<<< .merge_file_BAWTIV
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_rlmqUc
+>>>>>>> .merge_file_CiTkki
 qmd: "mailpace templates analysis"
 issues: []
 discussions: []
@@ -239,7 +239,7 @@ return [
 ## Collegamenti
 - [Mailpace Templates](https://github.com/mailpace/templates)
 <<<<<<< HEAD
-<<<<<<< .merge_file_6jt30i
+<<<<<<< .merge_file_BAWTIV
 - [Email Best Practices](./EMAIL_BEST_PRACTICES.md)
 - [Template Management](./template-management.md) 
 =======
@@ -280,5 +280,5 @@ return [
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_OgSbaj
->>>>>>> .merge_file_rlmqUc
+>>>>>>> .merge_file_CiTkki
 >>>>>>> laraxot/dev

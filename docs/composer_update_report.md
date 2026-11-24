@@ -3,15 +3,21 @@ title: "composer update report"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_JKTE9v
 <<<<<<< .merge_file_HHwoVj
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_z6b0y2
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_JKTE9v
 >>>>>>> .merge_file_7zaqTI
+=======
+>>>>>>> .merge_file_z6b0y2
 qmd: "composer update report"
 issues: []
 discussions: []

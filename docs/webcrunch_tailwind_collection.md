@@ -3,7 +3,15 @@ title: "webcrunch tailwind collection"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_1P87CI
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_KuiM8o
 qmd: "webcrunch tailwind collection"
 issues: []
 discussions: []

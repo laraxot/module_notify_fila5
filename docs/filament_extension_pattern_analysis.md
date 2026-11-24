@@ -3,7 +3,7 @@ title: "filament extension pattern analysis"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_fWdyTw
+<<<<<<< .merge_file_55Cygf
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_YFDjMB
+>>>>>>> .merge_file_WBs3zO
 qmd: "filament extension pattern analysis"
 issues: []
 discussions: []

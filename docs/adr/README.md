@@ -1,11 +1,14 @@
 ---
 <<<<<<< HEAD
+<<<<<<< .merge_file_GZYbvF
 <<<<<<< .merge_file_kFshBX
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_aWzh4C
+=======
+>>>>>>> .merge_file_Ykx6MU
 <<<<<<< HEAD
 title: "Architecture Decision Records"
 type: index
@@ -26,6 +29,7 @@ type: index
 tags: [adr, decisioni, notify]
 created: 2026-11-18
 updated: 2026-11-24
+<<<<<<< .merge_file_GZYbvF
 <<<<<<< .merge_file_kFshBX
 =======
 >>>>>>> laraxot/dev
@@ -46,10 +50,13 @@ qmd: "Notify adr architecture decision records madr formato"
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_aWzh4C
+=======
+>>>>>>> .merge_file_Ykx6MU
 ---
 
 # ADR del modulo Notify
 
+<<<<<<< .merge_file_GZYbvF
 <<<<<<< .merge_file_kFshBX
 <<<<<<< HEAD
 Il **perche'** delle scelte di Notify: una decisione per file, con le alternative scartate. Il nome del file e' l'argomento in
@@ -66,6 +73,11 @@ Il **perche'** delle scelte di Notify: una decisione per file, con le alternativ
 date ne' numeri (la data sta nella frontmatter). Formato e regole: `Modules/Xot/docs/rules/action-behavioral-contract.md` e
 [ADR di Xot](../../../Xot/docs/adr/README.md).
 >>>>>>> .merge_file_aWzh4C
+=======
+Il **perche'** delle scelte di Notify: una decisione per file, con le alternative scartate. Il nome del file e' l'argomento, senza
+date ne' numeri (la data sta nella frontmatter). Formato e regole: `Modules/Xot/docs/rules/action-behavioral-contract.md` e
+[ADR di Xot](../../../Xot/docs/adr/README.md).
+>>>>>>> .merge_file_Ykx6MU
 
 Quando leggerli: prima di aggiungere un webhook o un fornitore (email, SMS), di far scrivere al modulo dati che appartengono al
 progetto, di leggere configurazione con `env()` o di far inviare notifiche fuori dalle Action di consegna.
@@ -73,6 +85,7 @@ progetto, di leggere configurazione con `env()` o di far inviare notifiche fuori
 ## Metodo
 
 Scrivere un ADR solo per una scelta difficile da invertire, sorprendente o fondata su un trade-off reale. Un ADR rende leggibili
+<<<<<<< .merge_file_GZYbvF
 <<<<<<< .merge_file_kFshBX
 <<<<<<< HEAD
 contesto, alternative, decisione, conseguenze e una verifica ripetibile; non e' un diario ne' una spiegazione retroattiva inventata:
@@ -98,6 +111,8 @@ issues: []
 =======
 =======
 >>>>>>> .merge_file_aWzh4C
+=======
+>>>>>>> .merge_file_Ykx6MU
 contesto, alternative, decisione, conseguenze e una verifica ripetibile; non e' un diario ne' una spiegazione retroattiva inventata.
 
 Le decisioni si verificano contro codice e test correnti. Una modifica sostanziale crea un nuovo ADR e segna il precedente
@@ -131,10 +146,13 @@ updated: AAAA-MM-GG
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_GZYbvF
 <<<<<<< .merge_file_kFshBX
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_aWzh4C
+=======
+>>>>>>> .merge_file_Ykx6MU
 ---
 
 # ADR: <decisione>
@@ -151,11 +169,14 @@ Ogni alternativa seria, con il motivo per cui non e' stata scelta.
 ## Conseguenze
 Pro, contro, debito che resta, cosa misurare. Chi cambia la decisione scrive un nuovo ADR e segna questo `superseded`.
 <<<<<<< HEAD
+<<<<<<< .merge_file_GZYbvF
 <<<<<<< .merge_file_kFshBX
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_aWzh4C
+=======
+>>>>>>> .merge_file_Ykx6MU
 <<<<<<< HEAD
 ```
 
@@ -170,10 +191,13 @@ Pro, contro, debito che resta, cosa misurare. Chi cambia la decisione scrive un 
 =======
 =======
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_GZYbvF
 <<<<<<< .merge_file_kFshBX
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_aWzh4C
+=======
+>>>>>>> .merge_file_Ykx6MU
 
 ## Verifica
 Comandi o test che esistono e falliscono se la decisione viene violata; solo cio' che si puo' ripetere.
@@ -186,6 +210,7 @@ Un ADR "sostanziale" aggiunge `## Driver della decisione` e `## Conferma` (come 
 - [I webhook in ingresso si autenticano con un token nel percorso](webhooks-authenticate-with-a-token-in-the-path.md) — `hash_equals`, 401 se il token non e' configurato, 200 a Mailjet anche per eventi sconosciuti.
 - [Gli esiti delle email sono un evento Laravel](mail-delivery-outcomes-are-events.md) — `MailDeliveryEventReceived`, il progetto decide cosa farne.
 - [Configurazione Notify centralizzata](notify-config-is-centralized.md) — niente `env()` sparsi: la configurazione passa dall'adapter del modulo.
+<<<<<<< .merge_file_GZYbvF
 <<<<<<< .merge_file_kFshBX
 <<<<<<< HEAD
 - [Notify centralizza template e consegna delle notifiche](notify-owns-delivery-contract.md) — le Action possiedono l'orchestrazione dei canali; le route espongono solo endpoint tecnici (stato `proposed`).
@@ -198,6 +223,8 @@ Un ADR "sostanziale" aggiunge `## Driver della decisione` e `## Conferma` (come 
 =======
 =======
 >>>>>>> .merge_file_aWzh4C
+=======
+>>>>>>> .merge_file_Ykx6MU
 - [Notify centralizza template e consegna delle notifiche](notify-owns-delivery-contract.md) — le Action possiedono l'orchestrazione dei canali; le route espongono solo endpoint tecnici.
 
 ## Decisioni precedenti (formato libero, non ancora ADR)
@@ -209,6 +236,7 @@ Un ADR "sostanziale" aggiunge `## Driver della decisione` e `## Conferma` (come 
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_GZYbvF
 <<<<<<< .merge_file_kFshBX
 =======
 Un ADR registra una scelta difficile da invertire, sorprendente o frutto di un trade-off reale, e il suo perche'.
@@ -243,3 +271,5 @@ Elenco con stato: [INDEX.md](INDEX.md).
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_aWzh4C
+=======
+>>>>>>> .merge_file_Ykx6MU

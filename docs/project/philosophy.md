@@ -3,7 +3,15 @@ title: "philosophy"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_Bey26y
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_TsNPy0
 qmd: "philosophy"
 issues: []
 discussions: []
@@ -151,9 +159,12 @@ discussions: []
 - [PROJECT.md](./project.md) - Visione e obiettivi
 - [AGENTS.md](./AGENTS.md) - Regole per agenti AI
 - [docs/](../docs/) - Documentazione completa
+<<<<<<< .merge_file_Bey26y
 <<<<<<< HEAD
 =======
 =======
 ## Riferimenti
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_TsNPy0

@@ -5,6 +5,7 @@ tags: [notify, docs, conventions, database, naming]
 module: Notify
 created: 2026-07-20
 <<<<<<< HEAD
+<<<<<<< .merge_file_T5FNIW
 <<<<<<< .merge_file_WLbV3q
 updated: 2026-11-23
 =======
@@ -12,10 +13,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_FHs5nc
+=======
+>>>>>>> .merge_file_plh98y
 updated: 2026-07-20
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_T5FNIW
 <<<<<<< .merge_file_WLbV3q
 =======
 updated: 2026-11-23
@@ -23,6 +27,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_FHs5nc
+=======
+>>>>>>> .merge_file_plh98y
 qmd: "notify documentazione conventions database naming database directory naming convention frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -328,12 +334,15 @@ find laravel/Modules -type d -name "Seeders"
 - [AGENTS.md - Database Naming](../../AGENTS.md)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_T5FNIW
 <<<<<<< .merge_file_WLbV3q
 <<<<<<< HEAD
 - [AGENTS.md - Database Naming](../../AGENTS.md)
 - [AGENTS.md - Database Naming](../../AGENTS.md)
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_plh98y
 - [AGENTS.md - Database Naming](../../agents.md)
 - [agents.md - Database Naming](../../agents.md)
 =======
@@ -341,6 +350,7 @@ find laravel/Modules -type d -name "Seeders"
 - [AGENTS.md - Database Naming](../../AGENTS.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_T5FNIW
 =======
 - [AGENTS.md - Database Naming](../../agents.md)
 - [agents.md - Database Naming](../../agents.md)
@@ -353,6 +363,8 @@ find laravel/Modules -type d -name "Seeders"
 >>>>>>> .merge_file_FHs5nc
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_plh98y
 
 ---
 

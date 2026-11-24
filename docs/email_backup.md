@@ -3,15 +3,21 @@ title: "email backup"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_0GOFxq
 <<<<<<< .merge_file_RG1e88
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_GQBAaH
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_0GOFxq
 >>>>>>> .merge_file_rYYn2q
+=======
+>>>>>>> .merge_file_GQBAaH
 qmd: "email backup"
 issues: []
 discussions: []

@@ -3,7 +3,15 @@ title: "design conversion roadmap"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_zKPeuW
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_Ew3N4Z
 qmd: "design conversion roadmap"
 issues: []
 discussions: []
@@ -367,6 +375,11 @@ cat laravel/Themes/Sixteen/docs/visual-parity-data.json
 - **Design Comuni**: https://italia.github.io/design-comuni-pagine-statiche/
 - **Tailwind CSS**: https://tailwindcss.com/
 - **Alpine.js**: https://alpinejs.dev/
+<<<<<<< .merge_file_zKPeuW
+=======
+- **Internal Docs**: `laravel/Themes/Sixteen/docs/index.md`
+- **Tools Guide**: `bashscripts/docs/index.md`
+>>>>>>> .merge_file_Ew3N4Z
 - **Internal Docs**: `laravel/Themes/Sixteen/docs/index.md`
 - **Tools Guide**: `bashscripts/docs/index.md`
 <<<<<<< HEAD

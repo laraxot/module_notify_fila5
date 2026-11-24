@@ -3,7 +3,7 @@ title: "guida migrazione step by step"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_fzvPim
+<<<<<<< .merge_file_Qhg5z9
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_F1IFgG
+>>>>>>> .merge_file_ZixSD3
 qmd: "guida migrazione step by step"
 issues: []
 discussions: []

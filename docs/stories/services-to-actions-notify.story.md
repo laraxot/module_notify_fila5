@@ -5,7 +5,15 @@ status: done
 priority: high
 module: Notify
 created: 2026-10-08
+<<<<<<< .merge_file_ZlVVTq
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-10-08
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_EpmvgT
 tags: [notify, services-to-actions, queueable-action, enum, push, dedup, swarm]
 related:
   - ./4.29.notify-services-to-actions.story.md

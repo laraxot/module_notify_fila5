@@ -5,17 +5,23 @@ status: active
 module: Notify
 scope: documentation
 bmad_version: 1.0
+<<<<<<< .merge_file_JpZ6wS
 <<<<<<< .merge_file_GElPuM
 updated: 2026-11-23
 created: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_VPfdV0
 <<<<<<< HEAD
 updated: 2026-10-06
 =======
 updated: 2026-11-23
 created: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_JpZ6wS
 >>>>>>> .merge_file_cYFC3y
+=======
+>>>>>>> .merge_file_VPfdV0
 ---
 
 # 💎 FIXCITY - DIAMOND COVERAGE REPORT

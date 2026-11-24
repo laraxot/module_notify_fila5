@@ -4,24 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
-<<<<<<< .merge_file_pIB2XV
+<<<<<<< .merge_file_B3y8zw
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_EFz5Ke
+>>>>>>> .merge_file_PHj2RD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_pIB2XV
+<<<<<<< .merge_file_B3y8zw
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_EFz5Ke
+>>>>>>> .merge_file_PHj2RD
 qmd: "database naming verification report"
 issues: []
 discussions: []
@@ -43,7 +43,7 @@ La verifica ha confermato che:
 - ✅ 18/18 moduli hanno directory corrette
 - ✅ Documentazione del modulo Blog corretta
 - ✅ AGENTS.md aggiornato con la rule
-<<<<<<< .merge_file_pIB2XV
+<<<<<<< .merge_file_B3y8zw
 <<<<<<< HEAD
 - ✅ AGENTS.md aggiornato con la rule
 =======
@@ -54,7 +54,7 @@ La verifica ha confermato che:
 >>>>>>> laraxot/dev
 =======
 - ✅ AGENTS.md aggiornato con la rule
->>>>>>> .merge_file_EFz5Ke
+>>>>>>> .merge_file_PHj2RD
 - ✅ GitHub Issue #5 creata per tracking
 - ✅ Documentazione di convenzione creata
 
@@ -193,7 +193,7 @@ Questi sono **accettabili** perché:
 ### 3. ✅ Created Preventive Documentation
 - Guida completa alla convenzione
 - Rule in AGENTS.md
-<<<<<<< .merge_file_pIB2XV
+<<<<<<< .merge_file_B3y8zw
 <<<<<<< HEAD
 - Rule in AGENTS.md
 =======
@@ -204,7 +204,7 @@ Questi sono **accettabili** perché:
 >>>>>>> laraxot/dev
 =======
 - Rule in AGENTS.md
->>>>>>> .merge_file_EFz5Ke
+>>>>>>> .merge_file_PHj2RD
 - Esempi e best practices
 
 ### 4. ✅ Established GitHub Workflow
@@ -224,7 +224,7 @@ Questi sono **accettabili** perché:
 ### Immediate (Done ✅)
 - ✅ Fix Blog module documentation
 - ✅ Update AGENTS.md
-<<<<<<< .merge_file_pIB2XV
+<<<<<<< .merge_file_B3y8zw
 <<<<<<< HEAD
 - ✅ Update AGENTS.md
 =======
@@ -235,7 +235,7 @@ Questi sono **accettabili** perché:
 >>>>>>> laraxot/dev
 =======
 - ✅ Update AGENTS.md
->>>>>>> .merge_file_EFz5Ke
+>>>>>>> .merge_file_PHj2RD
 - ✅ Create convention documentation
 - ✅ Create GitHub Issue #5
 
@@ -288,7 +288,7 @@ find docs/ laravel/Modules/*/docs/ -type f -name "*.md" -exec sed -i \
 - [Database Naming Convention](../conventions/database-naming.md)
 - [AGENTS.md](../../AGENTS.md)
 <<<<<<< HEAD
-<<<<<<< .merge_file_pIB2XV
+<<<<<<< .merge_file_B3y8zw
 - [Fix Summary](database-naming-fix-summary.md)
 - [Database Naming Convention](../conventions/database-naming.md)
 - [AGENTS.md](../agents.md)
@@ -296,23 +296,23 @@ find docs/ laravel/Modules/*/docs/ -type f -name "*.md" -exec sed -i \
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_EFz5Ke
+>>>>>>> .merge_file_PHj2RD
 =======
 <<<<<<< .merge_file_aLoQoh
 - [Fix Summary](fixes/database-naming-fix-summary.md)
 =======
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_pIB2XV
+<<<<<<< .merge_file_B3y8zw
 =======
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_EFz5Ke
+>>>>>>> .merge_file_PHj2RD
 - [Fix Summary](database-naming-fix-summary.md)
 - [Database Naming Convention](../conventions/database-naming.md)
 - [AGENTS.md](../agents.md)
 - [Fix Summary](database-naming-fix-summary.md)
 <<<<<<< HEAD
-<<<<<<< .merge_file_pIB2XV
+<<<<<<< .merge_file_B3y8zw
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_0CgbOB
@@ -324,7 +324,7 @@ find docs/ laravel/Modules/*/docs/ -type f -name "*.md" -exec sed -i \
 =======
 >>>>>>> .merge_file_0CgbOB
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_EFz5Ke
+>>>>>>> .merge_file_PHj2RD
 - [GitHub Issue #5](https://github.com/laraxot/base_fixcity_fila5/issues/5)
 - [Laravel Directory Structure](https://laravel.com/docs/structure)
 

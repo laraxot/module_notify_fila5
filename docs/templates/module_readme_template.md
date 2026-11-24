@@ -2,7 +2,15 @@
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_4azTh0
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_bVeY4G
 qmd: "module readme template"
 issues: []
 discussions: []
@@ -172,6 +180,10 @@ composer test -- Modules/[ModuleName]
 ## Related Documentation
 
 ### Within Module
+<<<<<<< .merge_file_4azTh0
+=======
+- [architecture.md](./architecture.md) - Design details
+>>>>>>> .merge_file_bVeY4G
 - [architecture.md](./architecture.md) - Design details
 <<<<<<< HEAD
 - [architecture.md](./architecture.md) - Design details

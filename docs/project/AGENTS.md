@@ -3,7 +3,15 @@ title: "AGENTS"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_N0shHc
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_clAshr
 qmd: "AGENTS"
 issues: []
 discussions: []

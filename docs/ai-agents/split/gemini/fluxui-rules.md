@@ -3,15 +3,21 @@ title: "fluxui rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_Zj0Lel
 <<<<<<< .merge_file_0Waelu
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_CjYYMB
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_Zj0Lel
 >>>>>>> .merge_file_r7zE7w
+=======
+>>>>>>> .merge_file_CjYYMB
 qmd: "fluxui rules"
 issues: []
 discussions: []

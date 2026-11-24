@@ -3,15 +3,21 @@ title: "PHPSTAN FIXES"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_pvTgRO
 <<<<<<< .merge_file_4qNSg1
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_40sYAN
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_pvTgRO
 >>>>>>> .merge_file_gJ5dSL
+=======
+>>>>>>> .merge_file_40sYAN
 qmd: "PHPSTAN FIXES"
 issues: []
 discussions: []

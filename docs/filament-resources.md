@@ -4,24 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
-<<<<<<< .merge_file_4RURBV
+<<<<<<< .merge_file_OqImeE
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_NwnTAY
+>>>>>>> .merge_file_zszErU
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_4RURBV
+<<<<<<< .merge_file_OqImeE
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_NwnTAY
+>>>>>>> .merge_file_zszErU
 qmd: "filament resources"
 issues: []
 discussions: []
@@ -276,7 +276,7 @@ public static function getTableActions(): array
 <<<<<<< HEAD
 
 =======
-<<<<<<< .merge_file_4RURBV
+<<<<<<< .merge_file_OqImeE
 <<<<<<< HEAD
 <<<<<<< HEAD
 
@@ -285,7 +285,7 @@ public static function getTableActions(): array
 =======
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_NwnTAY
+>>>>>>> .merge_file_zszErU
 >>>>>>> laraxot/dev
 ### Versione Incoming
 
@@ -300,7 +300,7 @@ public static function getTableActions(): array
    - Supporto per tooltip e placeholder
 
 <<<<<<< HEAD
-<<<<<<< .merge_file_4RURBV
+<<<<<<< .merge_file_OqImeE
 
 =======
 <<<<<<< HEAD
@@ -315,7 +315,7 @@ public static function getTableActions(): array
 
 =======
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_NwnTAY
+>>>>>>> .merge_file_zszErU
 ---
 
 ## Collegamenti Bidirezionali
@@ -331,14 +331,14 @@ public static function getTableActions(): array
 
 ### Collegamenti ai Moduli
 <<<<<<< HEAD
-<<<<<<< .merge_file_4RURBV
+<<<<<<< .merge_file_OqImeE
 - [XotBaseResource](../../Xot/docs/xotbaseresource.md)
 - [Gestione Template](template-management.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_NwnTAY
+>>>>>>> .merge_file_zszErU
 - [XotBaseResource](../../Xot/docs/xotbaseresource.md)
 - [Gestione Template](template-management.md)
 =======
@@ -350,14 +350,14 @@ public static function getTableActions(): array
 - [Gestione Template](template-management.md)
 >>>>>>> .merge_file_nTt6D2
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_4RURBV
+<<<<<<< .merge_file_OqImeE
 =======
 - [XotBaseResource](../../Xot/docs/xotbaseresource.md)
 - [Gestione Template](template-management.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_NwnTAY
+>>>>>>> .merge_file_zszErU
 
 ## Note Importanti
 
@@ -393,7 +393,7 @@ public static function getTableActions(): array
 ---
 
 =======
-<<<<<<< .merge_file_4RURBV
+<<<<<<< .merge_file_OqImeE
 <<<<<<< HEAD
 <<<<<<< HEAD
 
@@ -407,5 +407,5 @@ public static function getTableActions(): array
 >>>>>>> laraxot/dev
 =======
 ---
->>>>>>> .merge_file_NwnTAY
+>>>>>>> .merge_file_zszErU
 >>>>>>> laraxot/dev

@@ -5,24 +5,31 @@ module: Notify
 tags: [notify, wiki, index, qmd]
 created: 2026-04-15
 <<<<<<< HEAD
+<<<<<<< .merge_file_bQ0lVV
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_xIe7bK
 updated: 2026-06-05
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_bQ0lVV
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_xIe7bK
 qmd: "notify module wiki index notifications qmd second brain"
 issues:
   - "https://github.com/laraxot/base_fixcity_fila5/issues/272"
 discussions:
   - "https://github.com/laraxot/base_fixcity_fila5/discussions/273"
 related:
+<<<<<<< .merge_file_bQ0lVV
 <<<<<<< HEAD
   - ../../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md
   - ../../../../../docs/wiki/bmad/architecture.md
@@ -46,6 +53,16 @@ related:
   - "https://github.com/laraxot/base_fixcity_fila5/discussions/273"
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+  - ../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md
+discussions:
+  - "https://github.com/laraxot/base_fixcity_fila5/discussions/273"
+related:
+  - ../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md
+  - ../../../../docs/wiki/bmad/architecture.md
+  - ../../../../docs/wiki/rules/wiki-markdown-frontmatter-mandatory.md
+  - ../../docs/wiki/concepts/ai-harness-module-discipline.md
+>>>>>>> .merge_file_xIe7bK
 ---
 
 # Knowledge Base Index

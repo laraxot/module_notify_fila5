@@ -3,7 +3,7 @@ title: "filament pages"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_WCzOKJ
+<<<<<<< .merge_file_wKO2ql
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_U0CCyH
+>>>>>>> .merge_file_lKvVPO
 qmd: "filament pages"
 issues: []
 discussions: []

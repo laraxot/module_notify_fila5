@@ -3,15 +3,21 @@ title: "test smtp"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_0I6XHm
 <<<<<<< .merge_file_S6sDn7
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_6OxwPX
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_0I6XHm
 >>>>>>> .merge_file_5GOMMS
+=======
+>>>>>>> .merge_file_6OxwPX
 qmd: "test smtp"
 issues: []
 discussions: []

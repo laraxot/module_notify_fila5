@@ -1,5 +1,6 @@
 ---
 <<<<<<< HEAD
+<<<<<<< .merge_file_M91WpW
 title: "final completion report 2025 10 01"
 =======
 <<<<<<< HEAD
@@ -8,11 +9,25 @@ title: "Final Completion Report"
 title: "final completion report 2025 10 01"
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+title: "Final Completion Report"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "Final Completion Report"
+=======
+title: "final completion report 2025 10 01"
+>>>>>>> .merge_file_v7jPxt
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
 qmd: "final completion report 2025 10 01"
+<<<<<<< .merge_file_M91WpW
+=======
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_v7jPxt
 issues: []
 discussions: []
 ---
@@ -23,10 +38,13 @@ discussions: []
 **Mode**: 🐄⚡ SUPER MUCCA POWER  
 **Status**: ✅ **100% OBIETTIVI RAGGIUNTI**
 
+<<<<<<< .merge_file_M91WpW
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_v7jPxt
 ---
 
 title: "FINAL COMPLETION REPORT 2025 10 01"
@@ -43,6 +61,7 @@ Il progetto FixCity ha raggiunto **TUTTI GLI OBIETTIVI** per diventare la piatta
 
 ---
 
+<<<<<<< .merge_file_M91WpW
 <<<<<<< HEAD
 =======
 =======
@@ -50,6 +69,8 @@ Il progetto FixCity ha raggiunto **TUTTI GLI OBIETTIVI** per diventare la piatta
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_v7jPxt
 ## 📊 Executive Summary
 
 ### Overall Completion: **95%** ✅

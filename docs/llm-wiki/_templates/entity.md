@@ -10,7 +10,7 @@ created: {{date}}
 <<<<<<< HEAD
 updated: {{date}}
 =======
-<<<<<<< .merge_file_2vphEv
+<<<<<<< .merge_file_bIfQ37
 <<<<<<< HEAD
 <<<<<<< HEAD
 updated: {{date}}
@@ -24,7 +24,7 @@ updated: 2026-11-23
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_KlLyUy
+>>>>>>> .merge_file_gR4fEf
 tags: [person, organization, module]
 related: []
 ---

@@ -3,15 +3,21 @@ title: "ai skills master index"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_tF2Pqn
 <<<<<<< .merge_file_HC8Gcw
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_26vMFX
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_tF2Pqn
 >>>>>>> .merge_file_07ciNb
+=======
+>>>>>>> .merge_file_26vMFX
 qmd: "ai skills master index"
 issues: []
 discussions: []

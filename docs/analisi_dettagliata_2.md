@@ -3,15 +3,21 @@ title: "analisi dettagliata 2"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_GBql7n
 <<<<<<< .merge_file_NDaKOl
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_PnC62T
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_GBql7n
 >>>>>>> .merge_file_Hj9dhA
+=======
+>>>>>>> .merge_file_PnC62T
 qmd: "analisi dettagliata 2"
 issues: []
 discussions: []

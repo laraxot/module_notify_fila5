@@ -3,7 +3,15 @@ title: "FIX PLAN"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_59PFJJ
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_JFctaa
 qmd: "FIX PLAN"
 issues: []
 discussions: []
@@ -17,10 +25,13 @@ Allineare la homepage FixCity (`/it/tests/homepage`) al design Bootstrap Italia 
 **Reference**: https://italia.github.io/design-comuni-pagine-statiche/sito/homepage.html  
 **Target**: http://fixcity.local/it/tests/homepage
 
+<<<<<<< .merge_file_59PFJJ
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_JFctaa
 ---
 
 title: "FIX PLAN"
@@ -64,6 +75,7 @@ discussions: []
 **Priorità**: 🔴 Alta
 
 ---
+<<<<<<< .merge_file_59PFJJ
 <<<<<<< HEAD
 =======
 =======
@@ -72,6 +84,8 @@ discussions: []
 ### Task 1.2: Hero Bootstrap Italia
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_JFctaa
 
 ## Fase 2: Governance & Events (Settimana 2)
 

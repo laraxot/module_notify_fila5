@@ -5,18 +5,24 @@ tags: [notify, docs, project_docs]
 module: Notify
 created: 2026-07-20
 <<<<<<< HEAD
+<<<<<<< .merge_file_2Ql4AU
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_oCuKlV
 updated: 2026-07-20
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_2Ql4AU
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_oCuKlV
 qmd: "notify documentazione project_docs index 📚 documentation index - laraxot project index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -44,12 +50,15 @@ related:
 2. [**CONTRIBUTING.md**](../contributing.md) - How to contribute
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_2Ql4AU
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_oCuKlV
 3. [**ARCHITECTURE.md**](./architecture.md) - System architecture
 4. [**QUALITY_DASHBOARD.md**](./quality_dashboard.md) - Real-time metrics
 
@@ -61,12 +70,15 @@ related:
 8. [**FINAL_REFACTORING_REPORT.md**](./final_refactoring_report.md) - Refactoring summary
 9. [**COMPLETE_REFACTORING_ANALYSIS.md**](./complete_refactoring_analysis.md) - Detailed analysis
 2. [**CONTRIBUTING.md**](../contributing.md) - How to contribute
+<<<<<<< .merge_file_2Ql4AU
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_oCuKlV
 >>>>>>> laraxot/dev
 3. [**architecture.md**](./architecture.md) - System architecture
 4. [**QUALITY_DASHBOARD.md**](./quality_dashboard.md) - Real-time metrics
@@ -214,24 +226,32 @@ Each module has a `docs/` directory containing:
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_2Ql4AU
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_oCuKlV
 - [Code Quality Analysis](../Themes/Sixteen/docs/code_quality_analysis.md)
 - [README](../Themes/Sixteen/docs/README.md)
 - [Roadmap 2025](../Themes/Sixteen/docs/roadmap_2025.md)
 
 ### TwentyOne Theme
 - [Code Quality Analysis](../Themes/TwentyOne/docs/code_quality_analysis.md)
+<<<<<<< .merge_file_2Ql4AU
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_oCuKlV
 - [Code Quality Analysis](../Themes/Sixteen/docs/CODE_QUALITY_ANALYSIS.md)
 - [README](../Themes/Sixteen/docs/README.md)
 - [Roadmap 2025](../Themes/Sixteen/docs/ROADMAP_2025.md)
@@ -240,11 +260,14 @@ Each module has a `docs/` directory containing:
 - [Code Quality Analysis](../Themes/TwentyOne/docs/CODE_QUALITY_ANALYSIS.md)
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_2Ql4AU
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_oCuKlV
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 
@@ -296,19 +319,25 @@ Each module has a `docs/` directory containing:
 - CONTRIBUTING.md
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_2Ql4AU
 <<<<<<< HEAD
 - CONTRIBUTING.md
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_oCuKlV
 - contributing.md
 =======
 - CONTRIBUTING.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_2Ql4AU
 =======
 - contributing.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_oCuKlV
 - architecture.md
 - Module documentation
 - Refactoring reports
@@ -317,12 +346,15 @@ Each module has a `docs/` directory containing:
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_2Ql4AU
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_oCuKlV
 - mission_accomplished.md
 - project_completion_certificate.md
 - excellence-achievement-caps.md
@@ -335,12 +367,17 @@ Each module has a `docs/` directory containing:
 ### For New Contributors
 - README.md
 - contributing.md
+<<<<<<< .merge_file_2Ql4AU
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_oCuKlV
 - MISSION_ACCOMPLISHED.md
 - PROJECT_COMPLETION_CERTIFICATE.md
 - excellence-achievement-caps.md
@@ -357,11 +394,14 @@ Each module has a `docs/` directory containing:
 - CONTRIBUTING.md
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_2Ql4AU
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_oCuKlV
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - Module documentation
@@ -399,10 +439,13 @@ Each module has a `docs/` directory containing:
 
 **Quality & Metrics:**
 <<<<<<< HEAD
+<<<<<<< .merge_file_2Ql4AU
 - quality_dashboard.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_oCuKlV
 - QUALITY_DASHBOARD.md
 =======
 <<<<<<< HEAD
@@ -411,20 +454,26 @@ Each module has a `docs/` directory containing:
 - QUALITY_DASHBOARD.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_2Ql4AU
 =======
 - quality_dashboard.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_oCuKlV
 - Cyclomatic complexity reports
 - Test coverage reports
 
 **Refactoring:**
 <<<<<<< HEAD
+<<<<<<< .merge_file_2Ql4AU
 - final_refactoring_report.md
 - complete_refactoring_analysis.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_oCuKlV
 - FINAL_REFACTORING_REPORT.md
 - COMPLETE_REFACTORING_ANALYSIS.md
 =======
@@ -436,11 +485,14 @@ Each module has a `docs/` directory containing:
 - COMPLETE_REFACTORING_ANALYSIS.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_2Ql4AU
 =======
 - final_refactoring_report.md
 - complete_refactoring_analysis.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_oCuKlV
 - Module-specific refactoring docs
 
 **Getting Started:**
@@ -449,19 +501,25 @@ Each module has a `docs/` directory containing:
 - CONTRIBUTING.md
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_2Ql4AU
 <<<<<<< HEAD
 - CONTRIBUTING.md
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_oCuKlV
 - contributing.md
 =======
 - CONTRIBUTING.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_2Ql4AU
 =======
 - contributing.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_oCuKlV
 - Quick start guides
 
 **Testing:**
@@ -556,19 +614,25 @@ All documents include:
 - Follow CONTRIBUTING.md
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_2Ql4AU
 <<<<<<< HEAD
 - Follow CONTRIBUTING.md
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_oCuKlV
 - follow contributing.md
 =======
 - Follow CONTRIBUTING.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_2Ql4AU
 =======
 - follow contributing.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_oCuKlV
 - Use proper format
 - Include examples
 - Update index
@@ -597,12 +661,15 @@ All documents include:
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_2Ql4AU
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_oCuKlV
 - ✅ created index.md
 - ✅ completed mission_accomplished.md
 - ✅ finalized project_completion_certificate.md
@@ -612,12 +679,17 @@ All documents include:
 - ✅ created architecture.md
 - ✅ created quality_dashboard.md
 - ✅ created excellence-achievement-caps.md
+<<<<<<< .merge_file_2Ql4AU
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_oCuKlV
 - ✅ Created index.md
 - ✅ Completed MISSION_ACCOMPLISHED.md
 - ✅ Finalized PROJECT_COMPLETION_CERTIFICATE.md
@@ -631,11 +703,14 @@ All documents include:
 
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_2Ql4AU
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_oCuKlV
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 ---

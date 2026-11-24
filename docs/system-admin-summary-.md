@@ -3,7 +3,15 @@ title: "system admin summary 2026 03 13"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_25SXwd
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_RS2UE1
 qmd: "system admin summary 2026 03 13"
 issues: []
 discussions: []
@@ -15,10 +23,13 @@ discussions: []
 **Status**: ✅ All Tasks Complete  
 **Administrator**: AI Assistant
 
+<<<<<<< .merge_file_25SXwd
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_RS2UE1
 ---
 
 title: "system admin summary 2026 03 13"
@@ -53,6 +64,7 @@ copy_*
 
 ---
 
+<<<<<<< .merge_file_25SXwd
 <<<<<<< HEAD
 =======
 =======
@@ -61,6 +73,8 @@ copy_*
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_RS2UE1
 ### 2. ✅ Apache2 Service Fix
 
 **Problem**: Apache2 failed to start with error

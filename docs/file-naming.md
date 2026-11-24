@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< .merge_file_LBM7AB
+<<<<<<< .merge_file_sqSlaC
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -15,7 +15,7 @@ updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_yDDEu3
+>>>>>>> .merge_file_rLnT5B
 ---
 
 # Regole di Naming per File
@@ -56,7 +56,7 @@ Su filesystem case-insensitive (Windows, macOS default), file con nomi che diffe
 ✅ CORRETTO:
 - README.md (maiuscolo - convenzione universale)
 - roadmap.md (maiuscolo - convenzione universale)
-<<<<<<< .merge_file_LBM7AB
+<<<<<<< .merge_file_sqSlaC
 - CHANGELOG.md (maiuscolo - convenzione universale)
 <<<<<<< HEAD
 - CHANGELOG.md (maiuscolo - convenzione universale)
@@ -69,7 +69,7 @@ Su filesystem case-insensitive (Windows, macOS default), file con nomi che diffe
 =======
 - CHANGELOG.md (maiuscolo - convenzione universale)
 - CHANGELOG.md (maiuscolo - convenzione universale)
->>>>>>> .merge_file_yDDEu3
+>>>>>>> .merge_file_rLnT5B
 - LICENSE.md (maiuscolo - convenzione universale)
 - CONTRIBUTING.md (maiuscolo - convenzione universale)
 - SECURITY.md (maiuscolo - convenzione universale)

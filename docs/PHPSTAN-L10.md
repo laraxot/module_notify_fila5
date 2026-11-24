@@ -1,14 +1,20 @@
 ---
 tags: [documentation]
+<<<<<<< .merge_file_oU2sWW
 <<<<<<< .merge_file_QzghFy
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_pHp1IP
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_oU2sWW
 >>>>>>> .merge_file_cswJhK
+=======
+>>>>>>> .merge_file_pHp1IP
 qmd: "PHPSTAN L10"
 issues: []
 discussions: []

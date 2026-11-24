@@ -3,7 +3,7 @@ title: "filament 5 upgrade complete"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_9yx5ww
+<<<<<<< .merge_file_5gtxCB
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_FsXJvK
+>>>>>>> .merge_file_7l0HC5
 qmd: "filament 5 upgrade complete"
 issues: []
 discussions: []

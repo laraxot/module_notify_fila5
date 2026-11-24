@@ -3,7 +3,7 @@ title: "layout structure"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_3h9NlF
+<<<<<<< .merge_file_A2FJS9
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_yVaRmV
+>>>>>>> .merge_file_DK7pu3
 qmd: "layout structure"
 issues: []
 discussions: []

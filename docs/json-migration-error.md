@@ -4,24 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
-<<<<<<< .merge_file_30ivyq
+<<<<<<< .merge_file_BY4UpY
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_NYVE3p
+>>>>>>> .merge_file_XdpcxJ
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_30ivyq
+<<<<<<< .merge_file_BY4UpY
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_NYVE3p
+>>>>>>> .merge_file_XdpcxJ
 qmd: "json migration error"
 issues: []
 discussions: []
@@ -176,13 +176,13 @@ if ($validRecords !== $totalRecords) {
 - [Documentazione Migrazioni](./migration_rules.md)
 - [Best Practices JSON](./json_best_practices.md)
 <<<<<<< HEAD
-<<<<<<< .merge_file_30ivyq
+<<<<<<< .merge_file_BY4UpY
 - [Gestione Errori](./error_handling.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_NYVE3p
+>>>>>>> .merge_file_XdpcxJ
 - [Gestione Errori](./ERROR_HANDLING.md)
 =======
 <<<<<<< HEAD
@@ -191,13 +191,13 @@ if ($validRecords !== $totalRecords) {
 - [Gestione Errori](./ERROR_HANDLING.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_30ivyq
+<<<<<<< .merge_file_BY4UpY
 =======
 - [Gestione Errori](./error_handling.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_NYVE3p
+>>>>>>> .merge_file_XdpcxJ
 
 ## Note Importanti
 

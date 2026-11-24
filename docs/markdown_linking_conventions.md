@@ -3,7 +3,7 @@ title: "markdown linking conventions"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_LE0yTI
+<<<<<<< .merge_file_uy4VkZ
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_5goeIp
+>>>>>>> .merge_file_Mfn83o
 qmd: "markdown linking conventions"
 issues: []
 discussions: []

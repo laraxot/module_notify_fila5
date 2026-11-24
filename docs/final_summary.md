@@ -3,7 +3,7 @@ title: "final summary"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_r2WXIe
+<<<<<<< .merge_file_0qAiPz
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_ywJ9Z4
+>>>>>>> .merge_file_zn9SHT
 qmd: "final summary"
 issues: []
 discussions: []

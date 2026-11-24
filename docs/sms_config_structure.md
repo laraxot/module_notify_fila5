@@ -3,7 +3,15 @@ title: "sms config structure"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_k4pwC5
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_4JVwZl
 qmd: "sms config structure"
 issues: []
 discussions: []

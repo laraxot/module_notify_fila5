@@ -1,16 +1,20 @@
 ---
+<<<<<<< .merge_file_ooYmA3
 <<<<<<< .merge_file_wcay5f
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_P0u5cp
+=======
+>>>>>>> .merge_file_DNd5nJ
 title: "Contratto — ProcessInboundMailAction"
 type: contract
 action: "Modules\Notify\Actions\Mail\ProcessInboundMailAction"
 tags: [contract, action, notify, inbound, webhook, email]
 created: 2026-11-24
 updated: 2026-11-24
+<<<<<<< .merge_file_ooYmA3
 <<<<<<< .merge_file_wcay5f
 =======
 >>>>>>> laraxot/dev
@@ -29,14 +33,19 @@ created: 2026-11-24
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_P0u5cp
+=======
+>>>>>>> .merge_file_DNd5nJ
 ---
 
 # ProcessInboundMailAction
 
+<<<<<<< .merge_file_ooYmA3
 <<<<<<< .merge_file_wcay5f
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_P0u5cp
+=======
+>>>>>>> .merge_file_DNd5nJ
 Contratto di comportamento (regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`).
 Sorgente: `app/Actions/Mail/ProcessInboundMailAction.php`. Decisione: [token nel percorso](../adr/webhooks-authenticate-with-a-token-in-the-path.md).
 
@@ -83,6 +92,7 @@ message id»), oggi rosse nel DB di prova condiviso (manca la tabella `inbound_e
 - Non smista né risponde ai messaggi e non crea entità di dominio: lo fa il progetto leggendo `inbound_emails`.
 - Non cancella mai i `.eml` né le righe: la conservazione dei dati personali va decisa dal progetto.
 - Non valida il `{provider}` dell'URL: è solo un'etichetta.
+<<<<<<< .merge_file_ooYmA3
 <<<<<<< .merge_file_wcay5f
 =======
 Webhook invocabile (`__invoke`) che riceve email in ingresso da Postmark, Mailgun o MIME grezzo e le salva in `InboundEmail`.
@@ -127,3 +137,5 @@ Webhook invocabile (`__invoke`) che riceve email in ingresso da Postmark, Mailgu
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_P0u5cp
+=======
+>>>>>>> .merge_file_DNd5nJ

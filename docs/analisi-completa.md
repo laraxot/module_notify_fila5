@@ -1,5 +1,6 @@
 ---
 title: "ANALISI COMPLETA 2025 10 01"
+<<<<<<< .merge_file_jD9qgG
 <<<<<<< .merge_file_pspoHD
 type: note
 tags: [documentation]
@@ -268,6 +269,32 @@ discussions: []
 ---
 
 title: "ANALISI COMPLETA 2025 10 01"
+=======
+>>>>>>> .merge_file_hVlaNG
+type: note
+tags: [documentation]
+created: 2026-09-26
+<<<<<<< HEAD
+updated: 2026-09-26
+<<<<<<< .merge_file_jD9qgG
+qmd: "ANALISI COMPLETA 2025 10 01"
+issues: []
+discussions: []
+=======
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+qmd: "ANALISI COMPLETA 2025 10 01"
+issues: []
+discussions: []
+---
+
+# 📊 ANALISI COMPLETA PROGETTO FIXCITY
+## Data: 1 Ottobre 2025
+
+---
+
+title: "ANALISI COMPLETA 2025 10 01"
 type: note
 tags: [documentation]
 created: 2026-09-26
@@ -275,6 +302,7 @@ updated: 2026-09-26
 qmd: "ANALISI COMPLETA 2025 10 01"
 issues: []
 discussions: []
+>>>>>>> .merge_file_hVlaNG
 ## 🎯 EXECUTIVE SUMMARY
 
 **FixCity** è una piattaforma di segnalazione cittadina **enterprise-ready** con:
@@ -490,7 +518,10 @@ Manutenzione Stradale • Illuminazione • Rifiuti • Verde Pubblico • Fogna
 
 ---
 
+<<<<<<< .merge_file_jD9qgG
 >>>>>>> .merge_file_edXbze
+=======
+>>>>>>> .merge_file_hVlaNG
 ### API Waste
 
 1. **Geocoding** - No cache = chiamate ripetute
@@ -744,6 +775,7 @@ Manutenzione Stradale • Illuminazione • Rifiuti • Verde Pubblico • Fogna
 ---
 
 *"Un progetto solido con fondamenta eccellenti e potenziale straordinario"* 🏆
+<<<<<<< .merge_file_jD9qgG
 <<<<<<< .merge_file_pspoHD
 <<<<<<< HEAD
 
@@ -762,3 +794,8 @@ Manutenzione Stradale • Illuminazione • Rifiuti • Verde Pubblico • Fogna
 
 
 >>>>>>> .merge_file_edXbze
+=======
+
+
+
+>>>>>>> .merge_file_hVlaNG

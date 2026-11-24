@@ -3,7 +3,15 @@ title: "COMPLETION SUMMARY 2025 10 01"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_Rik9DF
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_1GaoN8
 qmd: "COMPLETION SUMMARY 2025 10 01"
 issues: []
 discussions: []
@@ -27,10 +35,13 @@ Diventare la piattaforma civic tech leader in Italia con:
 - **Test coverage >80%** per affidabilità
 - **Filament 4.x** per admin panel moderno
 
+<<<<<<< .merge_file_Rik9DF
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_1GaoN8
 ---
 
 title: "COMPLETION SUMMARY 2025 10 01"
@@ -64,6 +75,7 @@ discussions: []
 
 ---
 
+<<<<<<< .merge_file_Rik9DF
 <<<<<<< HEAD
 =======
 =======
@@ -73,6 +85,8 @@ discussions: []
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_1GaoN8
 ## ✅ Lavoro Completato Oggi
 
 ### 1. Code Quality Improvements

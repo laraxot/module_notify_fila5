@@ -3,15 +3,21 @@ title: "dynamic class resolution"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_IGHWJj
 <<<<<<< .merge_file_QFZmAg
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_V8t7t7
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_IGHWJj
 >>>>>>> .merge_file_L3Lbmz
+=======
+>>>>>>> .merge_file_V8t7t7
 qmd: "dynamic class resolution"
 issues: []
 discussions: []

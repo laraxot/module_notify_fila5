@@ -3,15 +3,21 @@ title: "iflow contributing"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_KHEtah
 <<<<<<< .merge_file_VHJndB
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_dXCd6U
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_KHEtah
 >>>>>>> .merge_file_qiw7uE
+=======
+>>>>>>> .merge_file_dXCd6U
 qmd: "iflow contributing"
 issues: []
 discussions: []

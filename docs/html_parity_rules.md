@@ -3,7 +3,7 @@ title: "html parity rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_CI6X4b
+<<<<<<< .merge_file_9TNsDQ
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_rlx5cl
+>>>>>>> .merge_file_jEcgDx
 qmd: "html parity rules"
 issues: []
 discussions: []

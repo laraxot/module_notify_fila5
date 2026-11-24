@@ -3,7 +3,15 @@ title: "structure standards 1"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_q2HNpL
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_N5MxRl
 qmd: "structure standards 1"
 issues: []
 discussions: []
@@ -92,10 +100,13 @@ Tutte le classi nella cartella `app/Filament/Clusters/*/Pages` **devono terminar
 - In caso di refactoring, aggiornare sia il nome del file che della classe e tutti i riferimenti.
 - Non usare mai nomi generici o ambigui (es. `SendNetfunSMS`), ma sempre `SendNetfunSMSPage`.
 
+<<<<<<< .merge_file_q2HNpL
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_N5MxRl
 ---
 
 title: "structure standards 1"
@@ -138,6 +149,7 @@ class MyPage extends \Filament\Pages\Page {}
 // ✅ CORRETTO
 class MyPage extends Modules\Xot\Filament\Pages\XotBasePage {}
 ```
+<<<<<<< .merge_file_q2HNpL
 <<<<<<< HEAD
 =======
 =======
@@ -149,3 +161,5 @@ class MyPage extends Modules\Xot\Filament\Pages\XotBasePage {}
 ### Esempio
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_N5MxRl

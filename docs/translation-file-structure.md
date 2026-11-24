@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_Suaru1
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_BNEeQ9
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_Suaru1
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_BNEeQ9
 qmd: "translation file structure"
 issues: []
 discussions: []
@@ -177,16 +183,22 @@ return [
 - [Regole Generali per le Traduzioni](../../Lang/docs/translation_keys_rules.md)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_Suaru1
 <<<<<<< HEAD
 - [Regole Generali per le Traduzioni](../../Lang/docs/translation_keys_rules.md)
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_BNEeQ9
 - [Regole Generali per le Traduzioni](../../lang/docs/translation_keys_rules.md)
 =======
 - [Regole Generali per le Traduzioni](../../Lang/docs/translation_keys_rules.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_Suaru1
 =======
 - [Regole Generali per le Traduzioni](../../lang/docs/translation_keys_rules.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_BNEeQ9

@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< .merge_file_bDTj2v
+<<<<<<< .merge_file_hKDxoZ
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -15,7 +15,7 @@ updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_SOQ9dL
+>>>>>>> .merge_file_ANG7MT
 ---
 
 # Best Practices per Migrazioni JSON

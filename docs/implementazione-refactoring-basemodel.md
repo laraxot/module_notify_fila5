@@ -3,7 +3,7 @@ title: "implementazione refactoring basemodel"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_daeXAX
+<<<<<<< .merge_file_Eot6r4
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_XpK7O0
+>>>>>>> .merge_file_mLgh1o
 qmd: "implementazione refactoring basemodel"
 issues: []
 discussions: []

@@ -3,7 +3,7 @@ title: "filament blade components"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_cgvOdf
+<<<<<<< .merge_file_cn5d0M
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_YHCeHB
+>>>>>>> .merge_file_gGz9Kn
 qmd: "filament blade components"
 issues: []
 discussions: []

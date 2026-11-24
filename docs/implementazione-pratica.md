@@ -3,7 +3,7 @@ title: "implementazione pratica"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_0Es9U0
+<<<<<<< .merge_file_5ooCbm
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_jM9wQf
+>>>>>>> .merge_file_FrkA22
 qmd: "implementazione pratica"
 issues: []
 discussions: []

@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_DAVAFE
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_2PDDLA
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_DAVAFE
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_2PDDLA
 qmd: "qwen"
 issues: []
 discussions: []
@@ -35,9 +41,12 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [Architettura](./.agents/docs/main-rules/qwen-architecture.md)
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_DAVAFE
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
+=======
+>>>>>>> .merge_file_2PDDLA
 <<<<<<< .merge_file_IOul2C
 - [Regole Critiche](./.agents/docs/main-rules/qwen-critical-rules.md) — body plain, header parity, stepper responsive, multilingual
 - [Filament Wizard Rule](./laravel/Modules/Fixcity/docs/filament-wizard-rule.md) — NO Blade step management, use Filament Wizard Schema
@@ -46,8 +55,11 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [LLM Wiki Pattern](./docs/wiki/README.md) — Karpathy-style persistent knowledge base with raw/wiki/AGENTS architecture
 =======
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_DAVAFE
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_2PDDLA
 - [Regole Critiche](ai-agents/qwen-critical-rules.md): body plain, header parity, stepper responsive, multilingual
 - [Filament Wizard Rule](./laravel/Modules/Fixcity/docs/filament-wizard-rule.md): NO Blade step management, use Filament Wizard Schema
 - [Module Boundary Philosophy](./laravel/Modules/Fixcity/docs/MODULE-BOUNDARY-PHILOSOPHY.md): Geo OWNS geolocation, NO Blade::render hacks, use AddressInput
@@ -61,6 +73,7 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [LLM Wiki Pattern](./wiki/README.md): Karpathy-style persistent knowledge base with raw/wiki/AGENTS architecture
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_DAVAFE
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
@@ -69,11 +82,16 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_FfSDct
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_2PDDLA
 
 ---
 **See also:**
 - [CLAUDE.md](./claude.md)
 - [AGENTS.md](./agents.md)
+<<<<<<< .merge_file_DAVAFE
 <<<<<<< HEAD
 - [AGENTS.md](./agents.md)
 =======
@@ -82,6 +100,9 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+- [AGENTS.md](./agents.md)
+>>>>>>> .merge_file_2PDDLA
 - [gemini.md](./gemini.md)
 
 *Ultimo aggiornamento: Aprile 2026*
@@ -156,9 +177,12 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [Architettura](./.agents/docs/main-rules/qwen-architecture.md)
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_DAVAFE
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
+=======
+>>>>>>> .merge_file_2PDDLA
 <<<<<<< .merge_file_IOul2C
 - [Regole Critiche](./.agents/docs/main-rules/qwen-critical-rules.md) — body plain, header parity, stepper responsive, multilingual
 - [Filament Wizard Rule](./laravel/Modules/Fixcity/docs/filament-wizard-rule.md) — NO Blade step management, use Filament Wizard Schema
@@ -167,8 +191,11 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [LLM Wiki Pattern](./docs/wiki/README.md) — Karpathy-style persistent knowledge base with raw/wiki/AGENTS architecture
 =======
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_DAVAFE
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_2PDDLA
 - [Regole Critiche](ai-agents/qwen-critical-rules.md): body plain, header parity, stepper responsive, multilingual
 - [Filament Wizard Rule](./laravel/Modules/Fixcity/docs/filament-wizard-rule.md): NO Blade step management, use Filament Wizard Schema
 - [Module Boundary Philosophy](./laravel/Modules/Fixcity/docs/MODULE-BOUNDARY-PHILOSOPHY.md): Geo OWNS geolocation, NO Blade::render hacks, use AddressInput
@@ -182,6 +209,7 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [LLM Wiki Pattern](./wiki/README.md): Karpathy-style persistent knowledge base with raw/wiki/AGENTS architecture
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_DAVAFE
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
@@ -190,6 +218,10 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_FfSDct
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_2PDDLA
 
 ---
 **See also:**

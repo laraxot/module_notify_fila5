@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_kuBZjv
 <<<<<<< .merge_file_cAn2Yu
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_AZgTVr
+=======
+>>>>>>> .merge_file_K8VLq1
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_kuBZjv
 <<<<<<< .merge_file_cAn2Yu
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_AZgTVr
+=======
+>>>>>>> .merge_file_K8VLq1
 qmd: "agents coding standards"
 issues: []
 discussions: []
@@ -216,11 +222,15 @@ enum Status: string implements HasLabel, HasColor {
 - [code-style.md](./code-style.md) - Più dettagliato
 - [critical-rules.md](./critical-rules.md) - Regole critiche
 <<<<<<< HEAD
+<<<<<<< .merge_file_kuBZjv
 <<<<<<< .merge_file_cAn2Yu
+=======
+>>>>>>> .merge_file_K8VLq1
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_kuBZjv
 <<<<<<< HEAD
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
@@ -234,11 +244,14 @@ enum Status: string implements HasLabel, HasColor {
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_K8VLq1
 - [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)
 =======
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
+<<<<<<< .merge_file_kuBZjv
 =======
 <<<<<<< HEAD
 - [AGENTS.md originale](../../agents.md)
@@ -247,6 +260,8 @@ enum Status: string implements HasLabel, HasColor {
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 >>>>>>> .merge_file_AZgTVr
+=======
+>>>>>>> .merge_file_K8VLq1
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)

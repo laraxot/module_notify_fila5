@@ -3,7 +3,7 @@ title: "CRITICAL BUG SYNC SCRIPT DELETED"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_cM079Z
+<<<<<<< .merge_file_h2jDE0
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_SDxys1
+>>>>>>> .merge_file_zu7WNN
 qmd: "CRITICAL BUG SYNC SCRIPT DELETED"
 issues: []
 discussions: []
@@ -23,13 +23,13 @@ discussions: []
 > **Status**: ❌ **CRITICAL ISSUE**  
 > **Impact**: HIGH
 
-<<<<<<< .merge_file_cM079Z
+<<<<<<< .merge_file_h2jDE0
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_SDxys1
+>>>>>>> .merge_file_zu7WNN
 ---
 
 title: "CRITICAL BUG SYNC SCRIPT DELETED"
@@ -47,7 +47,7 @@ discussions: []
 
 ---
 
-<<<<<<< .merge_file_cM079Z
+<<<<<<< .merge_file_h2jDE0
 <<<<<<< HEAD
 =======
 =======
@@ -56,7 +56,7 @@ discussions: []
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_SDxys1
+>>>>>>> .merge_file_zu7WNN
 ## 🔍 Root Cause
 
 1. **bashscripts/ è nel .gitignore**

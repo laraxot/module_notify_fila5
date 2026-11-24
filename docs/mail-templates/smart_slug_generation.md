@@ -4,24 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
-<<<<<<< .merge_file_gkqCSm
+<<<<<<< .merge_file_dEkhRh
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_gXhwyk
+>>>>>>> .merge_file_2W5Whg
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_gkqCSm
+<<<<<<< .merge_file_dEkhRh
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_gXhwyk
+>>>>>>> .merge_file_2W5Whg
 qmd: "smart slug generation"
 issues: []
 discussions: []
@@ -198,10 +198,10 @@ public static function getFormSchema(): array
 ### 1. Pacchetto TitleWithSlugInput
 
 <<<<<<< HEAD
-<<<<<<< .merge_file_gkqCSm
+<<<<<<< .merge_file_dEkhRh
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_gXhwyk
+>>>>>>> .merge_file_2W5Whg
 Come documentato in [TITLE_WITH_SLUG_COMPONENT.md](title_with_slug_component.md), il pacchetto `filament-title-with-slug` offre funzionalità simili con un'interfaccia più ricca. Tuttavia, l'approccio presentato qui può essere implementato senza dipendenze aggiuntive.
 Come documentato in [TITLE_WITH_SLUG_COMPONENT.md](./title_with_slug_component.md), il pacchetto `filament-title-with-slug` offre funzionalità simili con un'interfaccia più ricca. Tuttavia, l'approccio presentato qui può essere implementato senza dipendenze aggiuntive.
 =======
@@ -209,7 +209,7 @@ Come documentato in [TITLE_WITH_SLUG_COMPONENT.md](./title_with_slug_component.m
 Come documentato in [TITLE_WITH_SLUG_COMPONENT.md](./TITLE_WITH_SLUG_COMPONENT.md), il pacchetto `filament-title-with-slug` offre funzionalità simili con un'interfaccia più ricca. Tuttavia, l'approccio presentato qui può essere implementato senza dipendenze aggiuntive.
 =======
 Come documentato in [TITLE_WITH_SLUG_COMPONENT.md](title_with_slug_component.md), il pacchetto `filament-title-with-slug` offre funzionalità simili con un'interfaccia più ricca. Tuttavia, l'approccio presentato qui può essere implementato senza dipendenze aggiuntive.
-<<<<<<< .merge_file_gkqCSm
+<<<<<<< .merge_file_dEkhRh
 Come documentato in [TITLE_WITH_SLUG_COMPONENT.md](./title_with_slug_component.md), il pacchetto `filament-title-with-slug` offre funzionalità simili con un'interfaccia più ricca. Tuttavia, l'approccio presentato qui può essere implementato senza dipendenze aggiuntive.
 >>>>>>> .merge_file_5PqPrf
 >>>>>>> laraxot/dev
@@ -219,7 +219,7 @@ Come documentato in [TITLE_WITH_SLUG_COMPONENT.md](./title_with_slug_component.m
 =======
 Come documentato in [TITLE_WITH_SLUG_COMPONENT.md](./title_with_slug_component.md), il pacchetto `filament-title-with-slug` offre funzionalità simili con un'interfaccia più ricca. Tuttavia, l'approccio presentato qui può essere implementato senza dipendenze aggiuntive.
 >>>>>>> .merge_file_5PqPrf
->>>>>>> .merge_file_gXhwyk
+>>>>>>> .merge_file_2W5Whg
 >>>>>>> laraxot/dev
 
 ### 2. Reindirizzamenti Automatici
@@ -241,7 +241,7 @@ Per il modulo Notify di <nome progetto>, questa soluzione rappresenta un equilib
 - [Articolo Laravel News](https://laravel-news.com/generating-slugs-from-a-title-in-filament)
 - [Documentazione Filament Forms](https://filamentphp.com/docs/3.x/forms/advanced)
 <<<<<<< HEAD
-<<<<<<< .merge_file_gkqCSm
+<<<<<<< .merge_file_dEkhRh
 - [Implementazione Modello con Slug](./model_slug_implementation.md)
 - [Componente TitleWithSlug](./title_with_slug_component.md)
 - [Miglioramenti UI/UX per Slug](./ui_ux_enhancements.md)
@@ -249,7 +249,7 @@ Per il modulo Notify di <nome progetto>, questa soluzione rappresenta un equilib
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
->>>>>>> .merge_file_gXhwyk
+>>>>>>> .merge_file_2W5Whg
 =======
 <<<<<<< .merge_file_ZIPbej
 - [Implementazione Modello con Slug](./MODEL_SLUG_IMPLEMENTATION.md)
@@ -257,11 +257,11 @@ Per il modulo Notify di <nome progetto>, questa soluzione rappresenta un equilib
 - [Miglioramenti UI/UX per Slug](./UI_UX_ENHANCEMENTS.md)
 =======
 >>>>>>> laraxot/dev
-<<<<<<< .merge_file_gkqCSm
+<<<<<<< .merge_file_dEkhRh
 =======
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_gXhwyk
+>>>>>>> .merge_file_2W5Whg
 - [Implementazione Modello con Slug](model_slug_implementation.md)
 - [Componente TitleWithSlug](title_with_slug_component.md)
 - [Miglioramenti UI/UX per Slug](ui_ux_enhancements.md)
@@ -269,7 +269,7 @@ Per il modulo Notify di <nome progetto>, questa soluzione rappresenta un equilib
 - [Componente TitleWithSlug](./title_with_slug_component.md)
 - [Miglioramenti UI/UX per Slug](./ui_ux_enhancements.md)
 <<<<<<< HEAD
-<<<<<<< .merge_file_gkqCSm
+<<<<<<< .merge_file_dEkhRh
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_5PqPrf
@@ -281,4 +281,4 @@ Per il modulo Notify di <nome progetto>, questa soluzione rappresenta un equilib
 =======
 >>>>>>> .merge_file_5PqPrf
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_gXhwyk
+>>>>>>> .merge_file_2W5Whg

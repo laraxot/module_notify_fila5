@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_L426Vs
 <<<<<<< .merge_file_cjKWhq
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_y0GjMC
+=======
+>>>>>>> .merge_file_HWFAx8
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_L426Vs
 <<<<<<< .merge_file_cjKWhq
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_y0GjMC
+=======
+>>>>>>> .merge_file_HWFAx8
 qmd: "PERFECTION AUDIT"
 issues: []
 discussions: []
@@ -33,6 +39,7 @@ discussions: []
 **Scope**: `laravel/Modules/Notify/docs/`
 **Metodo**: BMAD document-project + fix_docs_naming_convention.sh
 
+<<<<<<< .merge_file_L426Vs
 <<<<<<< .merge_file_cjKWhq
 <<<<<<< HEAD
 =======
@@ -40,6 +47,8 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_y0GjMC
+=======
+>>>>>>> .merge_file_HWFAx8
 ---
 
 title: "PERFECTION AUDIT"
@@ -58,6 +67,7 @@ Notify ha **1,516 file .md** (100% uppercase) con **44 stub vuoti**. Secondo mod
 
 ---
 
+<<<<<<< .merge_file_L426Vs
 <<<<<<< .merge_file_cjKWhq
 <<<<<<< HEAD
 =======
@@ -68,6 +78,8 @@ Notify ha **1,516 file .md** (100% uppercase) con **44 stub vuoti**. Secondo mod
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_y0GjMC
+=======
+>>>>>>> .merge_file_HWFAx8
 ## Numeri
 
 | Metrica | Valore | Soglia salute |
@@ -84,6 +96,7 @@ Notify ha **1,516 file .md** (100% uppercase) con **44 stub vuoti**. Secondo mod
 Tutti i file in `Notify/docs/` sono maiuscoli. Esempi:
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_L426Vs
 <<<<<<< .merge_file_cjKWhq
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -93,11 +106,14 @@ Tutti i file in `Notify/docs/` sono maiuscoli. Esempi:
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_y0GjMC
+=======
+>>>>>>> .merge_file_HWFAx8
 - `ACTIONS.md`
 - `AGENTS.md`
 - `CHANGELOG.md`
 - `INDEX.md`
 - `PROJECT-STRUCTURE.md`
+<<<<<<< .merge_file_L426Vs
 <<<<<<< .merge_file_cjKWhq
 <<<<<<< HEAD
 =======
@@ -107,6 +123,8 @@ Tutti i file in `Notify/docs/` sono maiuscoli. Esempi:
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_y0GjMC
+=======
+>>>>>>> .merge_file_HWFAx8
 >>>>>>> laraxot/dev
 - `actions.md`
 - `AGENTS.md`
@@ -120,6 +138,7 @@ Residui di iterazioni agenti, 0-100 byte ciascuno.
 
 ### P0.3 — Nessun indice consolidato
 <<<<<<< HEAD
+<<<<<<< .merge_file_L426Vs
 <<<<<<< .merge_file_cjKWhq
 Nessun `00-index.md` o `INDEX.md` (a parte l'uppercase `INDEX.md`). Impossibile trovare contenuti.
 =======
@@ -127,6 +146,8 @@ Nessun `00-index.md` o `INDEX.md` (a parte l'uppercase `INDEX.md`). Impossibile 
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_y0GjMC
+=======
+>>>>>>> .merge_file_HWFAx8
 Nessun `00-index.md` o `index.md` (a parte l'uppercase `index.md`). Impossibile trovare contenuti.
 =======
 <<<<<<< HEAD
@@ -135,6 +156,7 @@ Nessun `00-index.md` o `INDEX.md` (a parte l'uppercase `INDEX.md`). Impossibile 
 Nessun `00-index.md` o `index.md` (a parte l'uppercase `index.md`). Impossibile trovare contenuti.
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_L426Vs
 <<<<<<< .merge_file_cjKWhq
 =======
 Nessun `00-index.md` o `INDEX.md` (a parte l'uppercase `INDEX.md`). Impossibile trovare contenuti.
@@ -142,6 +164,8 @@ Nessun `00-index.md` o `INDEX.md` (a parte l'uppercase `INDEX.md`). Impossibile 
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_y0GjMC
+=======
+>>>>>>> .merge_file_HWFAx8
 
 ---
 
@@ -152,6 +176,7 @@ Nessun `00-index.md` o `INDEX.md` (a parte l'uppercase `INDEX.md`). Impossibile 
 - `docs/actions.md` (regole Actions)
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_L426Vs
 <<<<<<< .merge_file_cjKWhq
 <<<<<<< HEAD
 - `docs/actions.md` (regole Actions)
@@ -159,11 +184,14 @@ Nessun `00-index.md` o `INDEX.md` (a parte l'uppercase `INDEX.md`). Impossibile 
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_y0GjMC
+=======
+>>>>>>> .merge_file_HWFAx8
 - `docs/ACTIONS.md` (regole Actions)
 =======
 - `docs/actions.md` (regole Actions)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_L426Vs
 <<<<<<< .merge_file_cjKWhq
 =======
 - `docs/ACTIONS.md` (regole Actions)
@@ -171,6 +199,8 @@ Nessun `00-index.md` o `INDEX.md` (a parte l'uppercase `INDEX.md`). Impossibile 
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_y0GjMC
+=======
+>>>>>>> .merge_file_HWFAx8
 - `docs/AGENTS.md` (configurazione agenti)
 
 ---
@@ -197,6 +227,7 @@ find laravel/Modules/Notify/docs -type f -name "*.md" \
 ### Fase 3 — Consolidamento
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_L426Vs
 <<<<<<< .merge_file_cjKWhq
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -206,12 +237,15 @@ find laravel/Modules/Notify/docs -type f -name "*.md" \
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_y0GjMC
+=======
+>>>>>>> .merge_file_HWFAx8
 - Merge `INDEX.md` → `00-index.md`
 - Merge `AGENTS.md` → `agents.md`
 - Merge `ACTIONS.md` → `actions.md`
 - Merge `CHANGELOG.md` → `changelog.md`
 - Merge `PRD.md` → `prd.md`
 - Merge `PROJECT-STRUCTURE.md` → `project-structure.md`
+<<<<<<< .merge_file_L426Vs
 <<<<<<< .merge_file_cjKWhq
 <<<<<<< HEAD
 =======
@@ -221,6 +255,8 @@ find laravel/Modules/Notify/docs -type f -name "*.md" \
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_y0GjMC
+=======
+>>>>>>> .merge_file_HWFAx8
 >>>>>>> laraxot/dev
 - Merge `index.md` → `00-index.md`
 - Merge `AGENTS.md` → `AGENTS.md`
@@ -249,6 +285,7 @@ find laravel/Modules/Notify/docs -type f -name "*.md" \
 <<<<<<< HEAD
 - `docs/wiki/rules/00-TRIGGER_MAP.md`
 =======
+<<<<<<< .merge_file_L426Vs
 <<<<<<< .merge_file_cjKWhq
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -264,3 +301,7 @@ find laravel/Modules/Notify/docs -type f -name "*.md" \
 - `docs/wiki/rules/00-TRIGGER_MAP.md`
 >>>>>>> laraxot/dev
 >>>>>>> .merge_file_y0GjMC
+=======
+- `docs/wiki/rules/00-TRIGGER_MAP.md`
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_HWFAx8

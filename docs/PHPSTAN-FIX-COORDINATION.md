@@ -3,15 +3,21 @@ title: "PHPSTAN FIX COORDINATION"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_qt38dL
 <<<<<<< .merge_file_CFFEKh
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_xlQkTD
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_qt38dL
 >>>>>>> .merge_file_j8KBqK
+=======
+>>>>>>> .merge_file_xlQkTD
 qmd: "PHPSTAN FIX COORDINATION"
 issues: []
 discussions: []
@@ -198,6 +204,7 @@ git push
 4. ⏳ Analyze and fix Batch 2 modules
 5. ✅ Run final quality gates
 6. ✅ Update all documentation
+<<<<<<< .merge_file_qt38dL
 <<<<<<< .merge_file_CFFEKh
 <<<<<<< HEAD
 =======
@@ -205,6 +212,8 @@ git push
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_j8KBqK
+=======
+>>>>>>> .merge_file_xlQkTD
 
 ---
 
@@ -222,6 +231,7 @@ discussions: []
 - Small focused commits (one module per commit)
 - Communicate progress in this document
 - Cross-verify each other's work
+<<<<<<< .merge_file_qt38dL
 <<<<<<< .merge_file_CFFEKh
 <<<<<<< HEAD
 =======
@@ -230,3 +240,5 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_j8KBqK
+=======
+>>>>>>> .merge_file_xlQkTD

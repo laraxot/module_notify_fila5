@@ -3,15 +3,21 @@ title: "mcp autonomous agents"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_mOBuEY
 <<<<<<< .merge_file_CZOvE2
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_n72T1C
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_mOBuEY
 >>>>>>> .merge_file_FoLmO2
+=======
+>>>>>>> .merge_file_n72T1C
 qmd: "mcp autonomous agents"
 issues: []
 discussions: []
@@ -121,6 +127,7 @@ updated: 2026-09-26
 qmd: "mcp autonomous agents"
 issues: []
 discussions: []
+<<<<<<< .merge_file_mOBuEY
 <<<<<<< .merge_file_CZOvE2
 <<<<<<< HEAD
 =======
@@ -129,3 +136,5 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_FoLmO2
+=======
+>>>>>>> .merge_file_n72T1C

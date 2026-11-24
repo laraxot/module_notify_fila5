@@ -8,18 +8,24 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< .merge_file_4Yt5BD
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_P59DxA
 updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_4Yt5BD
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_P59DxA
 ---
 
 # OpenViking + BMAD + GSD + Ralph Loop - Setup Complete Report
@@ -373,22 +379,28 @@ ls -la .planning/
 
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_4Yt5BD
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_P59DxA
 # Review agents.md
 cat agents.md
 # Review agents.md
 cat agents.md
+<<<<<<< .merge_file_4Yt5BD
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_P59DxA
 >>>>>>> laraxot/dev
 # Review AGENTS.md
 cat AGENTS.md
@@ -402,10 +414,13 @@ cat AGENTS.md
 - [Unified Workflow](./unified-ai-workflow.md)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_4Yt5BD
 - [agents.md](../agents.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_P59DxA
 - [AGENTS.md](../AGENTS.md)
 =======
 <<<<<<< HEAD
@@ -414,10 +429,13 @@ cat AGENTS.md
 - [AGENTS.md](../AGENTS.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_4Yt5BD
 =======
 - [agents.md](../agents.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_P59DxA
 
 ### Scripts
 - OpenViking Init: `bashscripts/ai/openviking-init.sh`

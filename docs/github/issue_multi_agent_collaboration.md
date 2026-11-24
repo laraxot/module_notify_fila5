@@ -3,7 +3,7 @@ title: "issue multi agent collaboration"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_1QYBkY
+<<<<<<< .merge_file_6hNA1H
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_yk0kaF
+>>>>>>> .merge_file_0WHvpE
 qmd: "issue multi agent collaboration"
 issues: []
 discussions: []

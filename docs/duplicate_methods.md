@@ -3,15 +3,21 @@ title: "duplicate methods"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_8fSCbB
 <<<<<<< .merge_file_RtNACN
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_dvV0F8
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_8fSCbB
 >>>>>>> .merge_file_IjegU7
+=======
+>>>>>>> .merge_file_dvV0F8
 qmd: "duplicate methods"
 issues: []
 discussions: []

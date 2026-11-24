@@ -3,7 +3,15 @@ title: "AI Agent Teams - Coordination Hub"
 type: concept
 tags: [agent, teams]
 created: 2026-07-14
+<<<<<<< .merge_file_fmqw9q
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_AYxRi4
 qmd: "ai-agent-teams ai agent teams - coordination hub"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
@@ -14,10 +22,13 @@ related:
   - "./absolute-completion-notify-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+<<<<<<< .merge_file_fmqw9q
 <<<<<<< HEAD
   - "./acronym-naming-conventions.md"
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_AYxRi4
   - "./acronym-naming-conventions.md"
 =======
 >>>>>>> laraxot/dev

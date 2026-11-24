@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_bFUPHH
 <<<<<<< .merge_file_6VK4Zu
 updated: 2026-11-23
 =======
@@ -11,10 +12,13 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_W7HOSN
+=======
+>>>>>>> .merge_file_nZ8zBD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_bFUPHH
 <<<<<<< .merge_file_6VK4Zu
 =======
 updated: 2026-11-23
@@ -22,6 +26,8 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_W7HOSN
+=======
+>>>>>>> .merge_file_nZ8zBD
 qmd: "06 Cinematic Effects"
 issues: []
 discussions: []
@@ -32,6 +38,7 @@ discussions: []
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_bFUPHH
 <<<<<<< .merge_file_6VK4Zu
 <<<<<<< HEAD
 =======
@@ -41,12 +48,15 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_W7HOSN
+=======
+>>>>>>> .merge_file_nZ8zBD
 **Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
 **Related**: [06-CINEMATIC-EFFECTS.md](06-cinematic-effects.md) — Full guide
 
 ## 📋 Quick Reference
 ### CSS-only Particles (Recommended)
 
+<<<<<<< .merge_file_bFUPHH
 <<<<<<< .merge_file_6VK4Zu
 <<<<<<< HEAD
 =======
@@ -56,6 +66,9 @@ discussions: []
 =======
 =======
 >>>>>>> .merge_file_W7HOSN
+=======
+=======
+>>>>>>> .merge_file_nZ8zBD
 >>>>>>> laraxot/dev
 **Part of**: [00-index.md](00-index.md) — AI Agents Coordination  
 **Related**: [06-cinematic-effects.md](06-cinematic-effects.md) — Full guide
@@ -88,6 +101,7 @@ discussions: []
 
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_bFUPHH
 <<<<<<< .merge_file_6VK4Zu
 <<<<<<< HEAD
 =======
@@ -96,6 +110,8 @@ discussions: []
 =======
 =======
 >>>>>>> .merge_file_W7HOSN
+=======
+>>>>>>> .merge_file_nZ8zBD
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 ## 🎯 Kinetic Web Design Principles

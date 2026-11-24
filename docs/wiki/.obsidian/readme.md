@@ -5,18 +5,24 @@ tags: [notify, docs]
 module: Notify
 created: 2026-07-20
 <<<<<<< HEAD
+<<<<<<< .merge_file_gd7zTi
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_sl4YdX
 updated: 2026-07-20
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_gd7zTi
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_sl4YdX
 qmd: "notify documentazione .obsidian readme obsidian setup guide index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -203,10 +209,13 @@ LIMIT 10
 
 - [LLM Wiki Integration Guide](../wiki/README.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_gd7zTi
 - [Agent Instructions](../wiki/agents.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_sl4YdX
 - [Agent Instructions](../wiki/AGENTS.md)
 =======
 <<<<<<< HEAD
@@ -215,8 +224,11 @@ LIMIT 10
 - [Agent Instructions](../wiki/AGENTS.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_gd7zTi
 =======
 - [Agent Instructions](../wiki/agents.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_sl4YdX
 - [Wiki Overview](../wiki/overview.md)

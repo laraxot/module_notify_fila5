@@ -3,7 +3,7 @@ title: "locations standards"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_OLTP3W
+<<<<<<< .merge_file_CVn144
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_iYsnz0
+>>>>>>> .merge_file_ZSVngp
 qmd: "locations standards"
 issues: []
 discussions: []

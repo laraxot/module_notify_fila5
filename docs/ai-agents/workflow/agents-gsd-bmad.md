@@ -3,15 +3,21 @@ title: "agents gsd bmad"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_TztQoX
 <<<<<<< .merge_file_HD9eag
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_aTUB4u
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_TztQoX
 >>>>>>> .merge_file_os6PxZ
+=======
+>>>>>>> .merge_file_aTUB4u
 qmd: "agents gsd bmad"
 issues: []
 discussions: []

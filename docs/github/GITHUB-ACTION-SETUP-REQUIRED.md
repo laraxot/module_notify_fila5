@@ -3,7 +3,7 @@ title: "GITHUB ACTION SETUP REQUIRED"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_Sls4ZJ
+<<<<<<< .merge_file_TXuS8b
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_4Ge6Ky
+>>>>>>> .merge_file_2OUINl
 qmd: "GITHUB ACTION SETUP REQUIRED"
 issues: []
 discussions: []
@@ -23,13 +23,13 @@ discussions: []
 > **Status**: ⚠️ **REQUIRES MANUAL SETUP**  
 > **Priority**: HIGH
 
-<<<<<<< .merge_file_Sls4ZJ
+<<<<<<< .merge_file_TXuS8b
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_4Ge6Ky
+>>>>>>> .merge_file_2OUINl
 ---
 
 title: "GITHUB ACTION SETUP REQUIRED"
@@ -48,7 +48,7 @@ discussions: []
 
 ---
 
-<<<<<<< .merge_file_Sls4ZJ
+<<<<<<< .merge_file_TXuS8b
 <<<<<<< HEAD
 =======
 =======
@@ -57,7 +57,7 @@ discussions: []
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
->>>>>>> .merge_file_4Ge6Ky
+>>>>>>> .merge_file_2OUINl
 ## 🔧 What You Need to Do (Manual Steps)
 
 The GitHub Action is **created and pushed**, but **WILL NOT WORK** until you configure the SSH key secret.

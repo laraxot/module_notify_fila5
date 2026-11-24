@@ -3,15 +3,21 @@ title: "absolute completion 100"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_n44RFf
 <<<<<<< .merge_file_Dhj20k
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_eHItAa
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_n44RFf
 >>>>>>> .merge_file_V5hK9Z
+=======
+>>>>>>> .merge_file_eHItAa
 qmd: "absolute completion 100"
 issues: []
 discussions: []
@@ -23,6 +29,7 @@ discussions: []
 **Mode**: 🐄⚡ SUPER MUCCA ULTIMATE POWER  
 **Status**: ✅ 100% COMPLETATO  
 
+<<<<<<< .merge_file_n44RFf
 <<<<<<< .merge_file_Dhj20k
 <<<<<<< HEAD
 =======
@@ -30,6 +37,8 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_V5hK9Z
+=======
+>>>>>>> .merge_file_eHItAa
 ---
 
 title: "absolute completion 100"
@@ -51,6 +60,7 @@ Partiti da un progetto con documentazione al 65% e implementazione al 60%, abbia
 
 ---
 
+<<<<<<< .merge_file_n44RFf
 <<<<<<< .merge_file_Dhj20k
 <<<<<<< HEAD
 =======
@@ -61,6 +71,8 @@ Partiti da un progetto con documentazione al 65% e implementazione al 60%, abbia
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_V5hK9Z
+=======
+>>>>>>> .merge_file_eHItAa
 ## 📊 TOTALE ASSOLUTO
 
 ### Files Creati: **32**

@@ -3,7 +3,15 @@ title: "session 007 summary"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_MrLBHX
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_WBvGHB
 qmd: "session 007 summary"
 issues: []
 discussions: []
@@ -408,6 +416,10 @@ Must achieve ALL criteria:
 - EXECUTOR-2-SUBTASKS-3-4.md (for Executor #2)
 
 **Tools**:
+<<<<<<< .merge_file_MrLBHX
+=======
+- bashscripts/docs/html/index.md (comparison tools)
+>>>>>>> .merge_file_WBvGHB
 - bashscripts/docs/html/index.md (comparison tools)
 <<<<<<< HEAD
 - bashscripts/docs/html/index.md (comparison tools)

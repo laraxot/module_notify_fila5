@@ -2,12 +2,15 @@
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< .merge_file_MMAyKZ
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_8Iy1G9
 title: "completion summary 2025 10"
 type: note
 tags: [documentation]
@@ -302,11 +305,15 @@ Le prossime 12 settimane sono critiche per completare API, test coverage, mobile
 ---
 
 *"Excellence is not a destination; it is a continuous journey that never ends." - Brian Tracy*
+<<<<<<< .merge_file_MMAyKZ
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_8Iy1G9
 >>>>>>> laraxot/dev
 issues: []
 discussions: []
@@ -331,10 +338,13 @@ related:
 > Questo file è stato rinominato in [completion-summary.md](completion-summary.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_MMAyKZ
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+=======
+>>>>>>> .merge_file_8Iy1G9
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev

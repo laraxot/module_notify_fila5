@@ -3,15 +3,21 @@ title: "boost skill installation success"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_iJiEjO
 <<<<<<< .merge_file_6cpNaH
 updated: 2026-11-23
 =======
+=======
+>>>>>>> .merge_file_jNQAfu
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_iJiEjO
 >>>>>>> .merge_file_oYMqTE
+=======
+>>>>>>> .merge_file_jNQAfu
 qmd: "boost skill installation success"
 issues: []
 discussions: []
@@ -243,6 +249,7 @@ discussions: []
 **Report Generated**: 2026-03-02  
 **Installation Time**: ~30 minutes  
 **Status**: ✅ SUCCESSFUL
+<<<<<<< .merge_file_iJiEjO
 <<<<<<< .merge_file_6cpNaH
 <<<<<<< HEAD
 =======
@@ -251,3 +258,5 @@ discussions: []
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_oYMqTE
+=======
+>>>>>>> .merge_file_jNQAfu

@@ -3,7 +3,7 @@ title: "final master report"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_Aoc2Kf
+<<<<<<< .merge_file_RaNtv3
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +11,7 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
->>>>>>> .merge_file_OOYEeJ
+>>>>>>> .merge_file_fgxprg
 qmd: "final master report"
 issues: []
 discussions: []
