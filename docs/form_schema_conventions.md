@@ -3,15 +3,31 @@ title: "form schema conventions"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_89arpK
 updated: 2026-11-23
 =======
+=======
+<<<<<<< .merge_file_Pk7pD2
+<<<<<<< .merge_file_rQtubi
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_V8Bthw
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_S8jPuK
+=======
+<<<<<<< .merge_file_Pk7pD2
+>>>>>>> .merge_file_aaZhcn
+=======
+>>>>>>> .merge_file_V8Bthw
+>>>>>>> laraxot/dev
 qmd: "form schema conventions"
 issues: []
 discussions: []

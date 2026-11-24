@@ -7,7 +7,10 @@ scope: documentation
 bmad_version: 1.0
 updated: 2026-11-23
 created: 2026-11-23
+<<<<<<< HEAD
 qmd: "visual comparison notify document"
+=======
+>>>>>>> laraxot/dev
 ---
 
 # Homepage Visual Comparison - CSS Fixes Required

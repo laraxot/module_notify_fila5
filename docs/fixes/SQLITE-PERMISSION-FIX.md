@@ -4,24 +4,46 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 <<<<<<< .merge_file_dXPAyc
+=======
+<<<<<<< .merge_file_5scwhq
+<<<<<<< .merge_file_QGPYlS
+>>>>>>> laraxot/dev
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_dGP3TR
+=======
+>>>>>>> .merge_file_hZAIOY
+=======
+>>>>>>> .merge_file_3F3QwS
+>>>>>>> laraxot/dev
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 <<<<<<< .merge_file_dXPAyc
+=======
+<<<<<<< .merge_file_5scwhq
+<<<<<<< .merge_file_QGPYlS
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_dGP3TR
+=======
+>>>>>>> .merge_file_hZAIOY
+=======
+>>>>>>> .merge_file_3F3QwS
+>>>>>>> laraxot/dev
 qmd: "SQLITE PERMISSION FIX"
 issues: []
 discussions: []
@@ -39,13 +61,24 @@ discussions: []
 **Status**: ✅ **FIXED**  
 **Error**: `SQLSTATE[HY000]: General error: 8 attempt to write a readonly database`
 
+<<<<<<< HEAD
 <<<<<<< .merge_file_dXPAyc
+=======
+<<<<<<< .merge_file_5scwhq
+<<<<<<< .merge_file_QGPYlS
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_dGP3TR
+=======
+>>>>>>> .merge_file_hZAIOY
+=======
+>>>>>>> .merge_file_3F3QwS
+>>>>>>> laraxot/dev
 ---
 
 title: "SQLITE PERMISSION FIX"
@@ -77,7 +110,12 @@ Il file del database SQLite aveva permessi errati:
 
 ---
 
+<<<<<<< HEAD
 <<<<<<< .merge_file_dXPAyc
+=======
+<<<<<<< .merge_file_5scwhq
+<<<<<<< .merge_file_QGPYlS
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 =======
 =======
@@ -88,7 +126,13 @@ Il file del database SQLite aveva permessi errati:
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_dGP3TR
+=======
+>>>>>>> .merge_file_hZAIOY
+=======
+>>>>>>> .merge_file_3F3QwS
+>>>>>>> laraxot/dev
 ## ✅ Solution Applied
 
 ### Command Executed
@@ -273,27 +317,49 @@ bash bashscripts/fix-permissions.sh
 
 =======
 <<<<<<< HEAD
+<<<<<<< HEAD
 <<<<<<< .merge_file_dXPAyc
+=======
+<<<<<<< .merge_file_5scwhq
+<<<<<<< .merge_file_QGPYlS
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 - [ ] Document in AGENTS.md
 
 =======
 <<<<<<< HEAD
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_dGP3TR
+=======
+>>>>>>> .merge_file_hZAIOY
+=======
+>>>>>>> .merge_file_3F3QwS
+>>>>>>> laraxot/dev
 - [ ] document in agents.md
 =======
 - [ ] Document in AGENTS.md
 
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 <<<<<<< .merge_file_dXPAyc
+=======
+<<<<<<< .merge_file_5scwhq
+<<<<<<< .merge_file_QGPYlS
+>>>>>>> laraxot/dev
 =======
 - [ ] document in agents.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_dGP3TR
+=======
+>>>>>>> .merge_file_hZAIOY
+=======
+>>>>>>> .merge_file_3F3QwS
+>>>>>>> laraxot/dev
 ---
 
 ## 🎯 Next Steps

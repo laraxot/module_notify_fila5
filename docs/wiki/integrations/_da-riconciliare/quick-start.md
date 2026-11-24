@@ -4,17 +4,35 @@ type: concept
 tags: [quick, start]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_U85485
+>>>>>>> laraxot/dev
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_iij523
+>>>>>>> laraxot/dev
 updated: 2026-07-14
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_U85485
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_iij523
 >>>>>>> laraxot/dev
 qmd: "quick-start 🚀 <nome progetto> - guida rapida sviluppatori"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
@@ -529,6 +547,10 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 ### Documentazione
 - **[Indice Documentazione](./documentation-index.md)**
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_U85485
+>>>>>>> laraxot/dev
 - **[Roadmap Status](./roadmap-status-summary.md)**
 - **[Documentation Status](./project_docs/documentation-status.md)**
 =======
@@ -549,12 +571,36 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 =======
 <<<<<<< HEAD
 =======
+=======
+=======
+<<<<<<< .merge_file_ihyH3q
+- **[Roadmap Status](./roadmap-status-summary.md)**
+- **[Documentation Status](./project_docs/documentation-status.md)**
+=======
+>>>>>>> laraxot/dev
+- **[Roadmap Status](../../../roadmap-status-summary.md)**
+- **[Documentation Status](../../../project_docs/documentation-status.md)**
+- **[Roadmap Status](../../../roadmap-status-summary.md)**
+- **[Documentation Status](../../../project_docs/documentation-status.md)**
+>>>>>>> .merge_file_iij523
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
 >>>>>>> .merge_file_2Wtrhu
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_U85485
 >>>>>>> laraxot/dev
 =======
 - **[Roadmap Status](../../../roadmap-status-summary.md)**
 - **[Documentation Status](../../../project_docs/documentation-status.md)**
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_iij523
 >>>>>>> laraxot/dev
 
 ### Framework
@@ -569,10 +615,19 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 - **[Code Quality](../../../ai-agents/code-quality.md)**
 =======
 <<<<<<< HEAD
+=======
+<<<<<<< .merge_file_U85485
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
 <<<<<<< HEAD
 - **[Code Quality](../../../ai-agents/code-quality.md)**
 - **[Code Quality](../../../ai-agents/code-quality.md)**
 =======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_iij523
+>>>>>>> laraxot/dev
 <<<<<<< .merge_file_ihyH3q
 - **[Code Quality](./.windsurf/rules/code-quality.md)**
 =======
@@ -580,9 +635,18 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 - **[Code Quality](../../../ai-agents/code-quality.md)**
 >>>>>>> .merge_file_2Wtrhu
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_U85485
+>>>>>>> laraxot/dev
 =======
 - **[Code Quality](../../../ai-agents/code-quality.md)**
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_iij523
 >>>>>>> laraxot/dev
 - **[Project Rules](./.windsurf/rules/project-rules.md)**
 
@@ -621,6 +685,10 @@ php artisan optimize:clear
 ---
 
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_U85485
+>>>>>>> laraxot/dev
 
 =======
 <<<<<<< HEAD
@@ -630,6 +698,14 @@ php artisan optimize:clear
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_iij523
 >>>>>>> laraxot/dev
 ---
 

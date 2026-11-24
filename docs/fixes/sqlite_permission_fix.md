@@ -3,15 +3,31 @@ title: "sqlite permission fix"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_ZROpIo
 updated: 2026-11-23
 =======
+=======
+<<<<<<< .merge_file_xoi2CT
+<<<<<<< .merge_file_OBoSJg
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_WCShqS
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_VJCpO8
+=======
+<<<<<<< .merge_file_xoi2CT
+>>>>>>> .merge_file_6kmaoM
+=======
+>>>>>>> .merge_file_WCShqS
+>>>>>>> laraxot/dev
 qmd: "sqlite permission fix"
 issues: []
 discussions: []
@@ -260,7 +276,12 @@ bash bashscripts/fix-permissions.sh
 - [ ] Create bash script for permissions
 - [ ] Add to pre-deployment checklist
 - [ ] Document in AGENTS.md
+<<<<<<< HEAD
 <<<<<<< .merge_file_ZROpIo
+=======
+<<<<<<< .merge_file_xoi2CT
+<<<<<<< .merge_file_OBoSJg
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 - [ ] Document in AGENTS.md
 =======
@@ -271,7 +292,14 @@ bash bashscripts/fix-permissions.sh
 >>>>>>> laraxot/dev
 =======
 - [ ] Document in AGENTS.md
+<<<<<<< HEAD
 >>>>>>> .merge_file_VJCpO8
+=======
+>>>>>>> .merge_file_6kmaoM
+=======
+- [ ] Document in AGENTS.md
+>>>>>>> .merge_file_WCShqS
+>>>>>>> laraxot/dev
 
 ---
 

@@ -3,7 +3,11 @@ title: "path conventions"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_mDmWMv
+=======
+<<<<<<< .merge_file_E9cVoQ
+>>>>>>> laraxot/dev
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +15,11 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_daO2Dq
+=======
+>>>>>>> .merge_file_RCqJvW
+>>>>>>> laraxot/dev
 qmd: "path conventions"
 issues: []
 discussions: []

@@ -13,7 +13,10 @@
 title: "index notify module documentation"
 created: 2026-11-23
 updated: 2026-11-23
+<<<<<<< HEAD
 qmd: "notify"
+=======
+>>>>>>> laraxot/dev
 ---
 
 <<<<<<< .merge_file_ZiDzUd

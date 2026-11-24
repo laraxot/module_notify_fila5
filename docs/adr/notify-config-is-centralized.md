@@ -6,7 +6,10 @@ created: 2026-11-23
 updated: 2026-11-23
 issues: []
 module: Notify
+<<<<<<< HEAD
 qmd: "notify config is centralized configurazione centralizzata"
+=======
+>>>>>>> laraxot/dev
 ---
 
 # ADR — Configurazione Notify centralizzata

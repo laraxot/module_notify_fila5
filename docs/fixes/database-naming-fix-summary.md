@@ -4,24 +4,46 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 <<<<<<< .merge_file_ZkEdDZ
+=======
+<<<<<<< .merge_file_oqebBX
+<<<<<<< .merge_file_dB20j0
+>>>>>>> laraxot/dev
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_hy8yz3
+=======
+>>>>>>> .merge_file_ia7NZ9
+=======
+>>>>>>> .merge_file_CF9jjx
+>>>>>>> laraxot/dev
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 <<<<<<< .merge_file_ZkEdDZ
+=======
+<<<<<<< .merge_file_oqebBX
+<<<<<<< .merge_file_dB20j0
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_hy8yz3
+=======
+>>>>>>> .merge_file_ia7NZ9
+=======
+>>>>>>> .merge_file_CF9jjx
+>>>>>>> laraxot/dev
 qmd: "database naming fix summary"
 issues: []
 discussions: []
@@ -193,13 +215,24 @@ grep -A 5 "autoload" laravel/Modules/*/composer.json | grep -i "database"
 - ✅ Fix Blog module docs
 <<<<<<< HEAD
 - ✅ Update AGENTS.md
+<<<<<<< HEAD
 <<<<<<< .merge_file_ZkEdDZ
+=======
+<<<<<<< .merge_file_oqebBX
+<<<<<<< .merge_file_dB20j0
+>>>>>>> laraxot/dev
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 - ✅ Update AGENTS.md
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_hy8yz3
+=======
+>>>>>>> .merge_file_ia7NZ9
+=======
+>>>>>>> .merge_file_CF9jjx
+>>>>>>> laraxot/dev
 - ✅ Update AGENTS.md
 =======
 <<<<<<< HEAD
@@ -209,13 +242,24 @@ grep -A 5 "autoload" laravel/Modules/*/composer.json | grep -i "database"
 - ✅ Update AGENTS.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 <<<<<<< .merge_file_ZkEdDZ
+=======
+<<<<<<< .merge_file_oqebBX
+<<<<<<< .merge_file_dB20j0
+>>>>>>> laraxot/dev
 =======
 - ✅ update agents.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_hy8yz3
+=======
+>>>>>>> .merge_file_ia7NZ9
+=======
+>>>>>>> .merge_file_CF9jjx
+>>>>>>> laraxot/dev
 - ✅ Create convention doc
 - ✅ Create GitHub Issue #5
 - ✅ Setup MCP for GitHub
@@ -238,7 +282,12 @@ grep -A 5 "autoload" laravel/Modules/*/composer.json | grep -i "database"
 
 - [Database Naming Convention](../conventions/database-naming.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 <<<<<<< .merge_file_ZkEdDZ
+=======
+<<<<<<< .merge_file_oqebBX
+<<<<<<< .merge_file_dB20j0
+>>>>>>> laraxot/dev
 - [AGENTS.md](../../agents.md)
 - [Database Naming Convention](../conventions/database-naming.md)
 - [AGENTS.md](../agents.md)
@@ -246,15 +295,26 @@ grep -A 5 "autoload" laravel/Modules/*/composer.json | grep -i "database"
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_hy8yz3
 =======
+>>>>>>> .merge_file_ia7NZ9
+=======
+>>>>>>> .merge_file_CF9jjx
+>>>>>>> laraxot/dev
+=======
 <<<<<<< HEAD
 - [AGENTS.md](../../agents.md)
 - [Database Naming Convention](../conventions/database-naming.md)
 - [AGENTS.md](../agents.md)
 =======
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 <<<<<<< .merge_file_ZkEdDZ
+=======
+<<<<<<< .merge_file_oqebBX
+<<<<<<< .merge_file_dB20j0
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [AGENTS.md](../../AGENTS.md)
 - [AGENTS.md](../../AGENTS.md)
@@ -272,6 +332,11 @@ grep -A 5 "autoload" laravel/Modules/*/composer.json | grep -i "database"
 - [Database Naming Convention](../conventions/database-naming.md)
 - [AGENTS.md](../agents.md)
 =======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_CF9jjx
+>>>>>>> laraxot/dev
 - [AGENTS.md](../../AGENTS.md)
 - [AGENTS.md](../../AGENTS.md)
 - [Database Naming Convention](../conventions/database-naming.md)
@@ -279,7 +344,14 @@ grep -A 5 "autoload" laravel/Modules/*/composer.json | grep -i "database"
 - [AGENTS.md](../agents.md)
 <<<<<<< HEAD
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_hy8yz3
+=======
+<<<<<<< .merge_file_oqebBX
+>>>>>>> .merge_file_ia7NZ9
+=======
+>>>>>>> .merge_file_CF9jjx
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [GitHub Issues & Discussions](github/README.md)

@@ -3,15 +3,31 @@ title: "filament resources"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_4j5Igd
 updated: 2026-11-23
 =======
+=======
+<<<<<<< .merge_file_N2rQwW
+<<<<<<< .merge_file_X5Pw2r
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_GLW22C
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_PeOE7C
+=======
+<<<<<<< .merge_file_N2rQwW
+>>>>>>> .merge_file_Y4S9yX
+=======
+>>>>>>> .merge_file_GLW22C
+>>>>>>> laraxot/dev
 qmd: "filament resources"
 issues: []
 discussions: []

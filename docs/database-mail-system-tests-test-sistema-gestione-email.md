@@ -1,8 +1,11 @@
+<<<<<<< HEAD
 ---
 title: "Test del Sistema di Gestione Email - il progetto"
 type: note
 qmd: "database mail system tests test sistema"
 ---
+=======
+>>>>>>> laraxot/dev
 # Test del Sistema di Gestione Email - il progetto
 
 ## Panoramica

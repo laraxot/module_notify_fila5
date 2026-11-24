@@ -23,7 +23,10 @@ related:
   - send-test-mail-wrong-location.story.md
   - ../../../../../bashscripts/docs/mail/mail-server.md
 tags: [mail, postfix, dovecot, opendkim, dns, deliverability, spam, production]
+<<<<<<< HEAD
 qmd: "mail server send receive story produzione"
+=======
+>>>>>>> laraxot/dev
 ---
 
 # Mail server di produzione: invio e ricezione su fixcity.eu

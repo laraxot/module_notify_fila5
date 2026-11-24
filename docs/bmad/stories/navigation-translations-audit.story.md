@@ -28,7 +28,10 @@ related:
   - ../../../../../docs/wiki/i18n/navigation-translations-inventory-2026-09-29.md
 issues: []
 discussions: []
+<<<<<<< HEAD
 qmd: "navigation translations audit story traduzioni notify"
+=======
+>>>>>>> laraxot/dev
 ---
 
 # Audit traduzioni `.navigation` — modulo Notify

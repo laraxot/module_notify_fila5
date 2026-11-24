@@ -3,7 +3,11 @@ title: "APP IMPROVEMENT START HERE"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_l2sub1
+=======
+<<<<<<< .merge_file_AT2BkU
+>>>>>>> laraxot/dev
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +15,11 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_cjgooe
+=======
+>>>>>>> .merge_file_vbQvV9
+>>>>>>> laraxot/dev
 qmd: "APP IMPROVEMENT START HERE"
 issues: []
 discussions: []
@@ -24,13 +32,21 @@ discussions: []
 **Status**: ✅ **READY TO START**  
 **Timeline**: 17 settimane (4 mesi)
 
+<<<<<<< HEAD
 <<<<<<< .merge_file_l2sub1
+=======
+<<<<<<< .merge_file_AT2BkU
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_cjgooe
+=======
+>>>>>>> .merge_file_vbQvV9
+>>>>>>> laraxot/dev
 ---
 
 title: "APP IMPROVEMENT START HERE"
@@ -82,7 +98,11 @@ openviking add-memory "Notify Improvement Plan started 2026-03-30"
 
 ---
 
+<<<<<<< HEAD
 <<<<<<< .merge_file_l2sub1
+=======
+<<<<<<< .merge_file_AT2BkU
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 =======
 =======
@@ -101,7 +121,11 @@ openviking add-memory "Notify Improvement Plan started 2026-03-30"
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_cjgooe
+=======
+>>>>>>> .merge_file_vbQvV9
+>>>>>>> laraxot/dev
 ## 📊 Priority Summary
 
 ### P0 - Critical (Settimane 1-2) ⚠️

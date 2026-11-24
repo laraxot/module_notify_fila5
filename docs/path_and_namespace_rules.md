@@ -3,7 +3,11 @@ title: "path and namespace rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_s6Flah
+=======
+<<<<<<< .merge_file_1iJht3
+>>>>>>> laraxot/dev
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +15,11 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_eYhXGI
+=======
+>>>>>>> .merge_file_UETYs9
+>>>>>>> laraxot/dev
 qmd: "path and namespace rules"
 issues: []
 discussions: []

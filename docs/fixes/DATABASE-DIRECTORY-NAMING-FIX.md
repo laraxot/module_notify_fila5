@@ -3,15 +3,31 @@ title: "DATABASE DIRECTORY NAMING FIX"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_gWDznX
 updated: 2026-11-23
 =======
+=======
+<<<<<<< .merge_file_u6Pw1t
+<<<<<<< .merge_file_9wmVNV
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_e3FaNC
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_h1Uh0M
+=======
+<<<<<<< .merge_file_u6Pw1t
+>>>>>>> .merge_file_jzwo1m
+=======
+>>>>>>> .merge_file_e3FaNC
+>>>>>>> laraxot/dev
 qmd: "DATABASE DIRECTORY NAMING FIX"
 issues: []
 discussions: []

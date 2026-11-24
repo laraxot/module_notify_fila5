@@ -3,7 +3,11 @@ title: "APP IMPROVEMENT PLAN"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_n2H4px
+=======
+<<<<<<< .merge_file_eF9Dut
+>>>>>>> laraxot/dev
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +15,11 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_Evvu2g
+=======
+>>>>>>> .merge_file_X8e0MA
+>>>>>>> laraxot/dev
 qmd: "APP IMPROVEMENT PLAN"
 issues: []
 discussions: []
@@ -23,13 +31,21 @@ discussions: []
 **Status**: ✅ **READY TO EXECUTE**  
 **Project**: Notify Platform Improvement  
 
+<<<<<<< HEAD
 <<<<<<< .merge_file_n2H4px
+=======
+<<<<<<< .merge_file_eF9Dut
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_Evvu2g
+=======
+>>>>>>> .merge_file_X8e0MA
+>>>>>>> laraxot/dev
 ---
 
 title: "APP IMPROVEMENT PLAN"
@@ -58,7 +74,11 @@ I've created a comprehensive **16-week improvement plan** for Notify using the i
 
 ---
 
+<<<<<<< HEAD
 <<<<<<< .merge_file_n2H4px
+=======
+<<<<<<< .merge_file_eF9Dut
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 =======
 =======
@@ -68,7 +88,11 @@ I've created a comprehensive **16-week improvement plan** for Notify using the i
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_Evvu2g
+=======
+>>>>>>> .merge_file_X8e0MA
+>>>>>>> laraxot/dev
 ## ✅ What's Been Completed
 
 ### 1. OpenViking Initialization ✅

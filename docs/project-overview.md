@@ -3,7 +3,11 @@ title: "🏛️ FIXCITY - Civic Engagement Platform"
 type: concept
 tags: [project, overview]
 created: 2026-07-14
+<<<<<<< HEAD
 <<<<<<< .merge_file_LSGRqP
+=======
+<<<<<<< .merge_file_qMvo2O
+>>>>>>> laraxot/dev
 updated: 2026-11-23
 qmd: "project-overview 🏛️ fixcity - civic engagement platform"
 =======
@@ -15,7 +19,11 @@ qmd: "project-overview 🏛️ ptv - civic engagement platform"
 updated: 2026-11-23
 qmd: "project-overview 🏛️ fixcity - civic engagement platform"
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_UNnk3r
+=======
+>>>>>>> .merge_file_IVMdpR
+>>>>>>> laraxot/dev
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
@@ -39,7 +47,11 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
+<<<<<<< HEAD
 <<<<<<< .merge_file_LSGRqP
+=======
+<<<<<<< .merge_file_qMvo2O
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 =======
 =======
@@ -51,7 +63,11 @@ related:
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_UNnk3r
+=======
+>>>>>>> .merge_file_IVMdpR
+>>>>>>> laraxot/dev
 ---
 
 # 🏛️ FIXCITY - Civic Engagement Platform

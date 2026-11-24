@@ -6,7 +6,10 @@ status: active
 tags: [email, smtp, imap, postfix, dovecot, dns, production]
 created: 2026-11-23
 updated: 2026-11-23
+<<<<<<< HEAD
 qmd: "email infrastructure infrastruttura server fixcity"
+=======
+>>>>>>> laraxot/dev
 ---
 
 # Infrastruttura email del server FixCity

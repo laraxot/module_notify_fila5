@@ -15,7 +15,10 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> .merge_file_qXRSUO
 tags: [notify, phpstan, enum, push, notification-log]
+<<<<<<< HEAD
 qmd: "06 phpstan cleanup notify story scopo"
+=======
+>>>>>>> laraxot/dev
 ---
 
 # [STORY] PHPStan cleanup Notify

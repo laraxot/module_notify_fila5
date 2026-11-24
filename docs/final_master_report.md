@@ -3,15 +3,31 @@ title: "final master report"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_RaNtv3
 updated: 2026-11-23
 =======
+=======
+<<<<<<< .merge_file_6Zbnje
+<<<<<<< .merge_file_GMgnzf
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_125xVd
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_fgxprg
+=======
+<<<<<<< .merge_file_6Zbnje
+>>>>>>> .merge_file_0jUN1l
+=======
+>>>>>>> .merge_file_125xVd
+>>>>>>> laraxot/dev
 qmd: "final master report"
 issues: []
 discussions: []

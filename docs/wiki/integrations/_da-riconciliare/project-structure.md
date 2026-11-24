@@ -6,17 +6,35 @@ title: "Project Structure — Module Notify"
 type: documentation
 created: 2026-05-11
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
+>>>>>>> laraxot/dev
 updated: 2026-05-11
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
 >>>>>>> laraxot/dev
 tags: [structure, architecture, module]
 related:
@@ -27,6 +45,13 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_J6Av0c
+>>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
 =======
 <<<<<<< HEAD
@@ -85,6 +110,10 @@ related:
 ### Naming
 
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
 - **filenames**: lowercase-kebab-case.md
 =======
 <<<<<<< HEAD
@@ -99,6 +128,17 @@ related:
 >>>>>>> laraxot/dev
 =======
 - **filenames**: lowercase-kebab-case.md
+<<<<<<< HEAD
+=======
+=======
+- **Filenames**: lowercase-kebab-case.md
+=======
+<<<<<<< HEAD
+- **filenames**: lowercase-kebab-case.md
+=======
+- **Filenames**: lowercase-kebab-case.md
+>>>>>>> .merge_file_J6Av0c
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - **Directories**: lowercase
@@ -192,11 +232,27 @@ created: 2026-05-11
 updated: 2026-05-11
 tags: [structure, architecture, module]
 ---
+<<<<<<< HEAD
 
+=======
+title: "Project Structure — Module Notify"
+type: documentation
+created: 2026-05-11
+updated: 2026-05-11
+tags: [structure, architecture, module]
+---
+
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 =======
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
 >>>>>>> laraxot/dev
 # Project Structure — Module **Notify**
 
@@ -227,10 +283,19 @@ tags: [structure, architecture, module]
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
 <<<<<<< HEAD
 =======
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
 >>>>>>> laraxot/dev
 ├── ON-DEMAND-PATTERN.md          # 🌟 QUESTO FILE — Pattern on-demand
 ├── QMD-SETUP.md                  # Configurazione QMD
@@ -238,9 +303,18 @@ tags: [structure, architecture, module]
 ├── ARCHITECTURE.md               # (opzionale) Architettura modulo
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 ├── on-demand-pattern.md          # 🌟 QUESTO FILE — Pattern on-demand
@@ -259,10 +333,19 @@ tags: [structure, architecture, module]
 | `wiki/rules/` | Regole + trigger map locale |
 | `wiki/concepts/` | Concetti specifici del modulo |
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
 | `ON-DEMAND-PATTERN.md` | **Leggi prima** — pattern da seguire |
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
+>>>>>>> laraxot/dev
 | `on-demand-pattern.md` | **Leggi prima** — pattern da seguire |
 =======
 <<<<<<< HEAD
@@ -271,9 +354,18 @@ tags: [structure, architecture, module]
 | `on-demand-pattern.md` | **Leggi prima** — pattern da seguire |
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
 =======
 | `ON-DEMAND-PATTERN.md` | **Leggi prima** — pattern da seguire |
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
 >>>>>>> laraxot/dev
 
 ## Convenzioni
@@ -281,10 +373,19 @@ tags: [structure, architecture, module]
 ### Naming
 
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
 - **filenames**: lowercase-kebab-case.md
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
+>>>>>>> laraxot/dev
 - **Filenames**: lowercase-kebab-case.md
 =======
 <<<<<<< HEAD
@@ -293,9 +394,18 @@ tags: [structure, architecture, module]
 - **Filenames**: lowercase-kebab-case.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
 =======
 - **filenames**: lowercase-kebab-case.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
 >>>>>>> laraxot/dev
 - **Directories**: lowercase
 - **Titles**: Title Case

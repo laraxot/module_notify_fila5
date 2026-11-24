@@ -3,15 +3,31 @@ title: "final summary"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_0qAiPz
 updated: 2026-11-23
 =======
+=======
+<<<<<<< .merge_file_mQFxZZ
+<<<<<<< .merge_file_nHroS2
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_AtkDWE
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_zn9SHT
+=======
+<<<<<<< .merge_file_mQFxZZ
+>>>>>>> .merge_file_KCmNPU
+=======
+>>>>>>> .merge_file_AtkDWE
+>>>>>>> laraxot/dev
 qmd: "final summary"
 issues: []
 discussions: []

@@ -3,15 +3,31 @@ title: "gap analysis implementation"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_HWsxQG
 updated: 2026-11-23
 =======
+=======
+<<<<<<< .merge_file_12vHJj
+<<<<<<< .merge_file_l2zo3f
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_8dFH3G
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_sns3dE
+=======
+<<<<<<< .merge_file_12vHJj
+>>>>>>> .merge_file_KKFtdx
+=======
+>>>>>>> .merge_file_8dFH3G
+>>>>>>> laraxot/dev
 qmd: "gap analysis implementation"
 issues: []
 discussions: []

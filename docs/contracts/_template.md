@@ -5,7 +5,10 @@ status: proposed
 action: <FQCN>
 created: 2026-11-23
 updated: 2026-11-23
+<<<<<<< HEAD
 qmd: "template"
+=======
+>>>>>>> laraxot/dev
 ---
 
 # <operazione> — contratto comportamentale

@@ -3,15 +3,31 @@ title: "critical bug sync script deleted"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_LSVR5H
 updated: 2026-11-23
 =======
+=======
+<<<<<<< .merge_file_Q9xemi
+<<<<<<< .merge_file_emHDfB
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_XFCUuw
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_vWwHvL
+=======
+<<<<<<< .merge_file_Q9xemi
+>>>>>>> .merge_file_bTSXW8
+=======
+>>>>>>> .merge_file_XFCUuw
+>>>>>>> laraxot/dev
 qmd: "critical bug sync script deleted"
 issues: []
 discussions: []

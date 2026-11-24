@@ -1,5 +1,9 @@
 ---
+<<<<<<< HEAD
 <<<<<<< .merge_file_giZK6o
+=======
+<<<<<<< .merge_file_PTE0LP
+>>>>>>> laraxot/dev
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -7,7 +11,11 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_aHVc0j
+=======
+>>>>>>> .merge_file_HxZ4ce
+>>>>>>> laraxot/dev
 qmd: "patterns"
 issues: []
 discussions: []

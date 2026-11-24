@@ -3,15 +3,31 @@ title: "fix colori header footer"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_A82YF1
 updated: 2026-11-23
 =======
+=======
+<<<<<<< .merge_file_72MAXW
+<<<<<<< .merge_file_vOiDLg
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_Zc2m4E
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_X8qfQb
+=======
+<<<<<<< .merge_file_72MAXW
+>>>>>>> .merge_file_ro7Agf
+=======
+>>>>>>> .merge_file_Zc2m4E
+>>>>>>> laraxot/dev
 qmd: "fix colori header footer"
 issues: []
 discussions: []

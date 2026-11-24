@@ -1,8 +1,11 @@
+<<<<<<< HEAD
 ---
 title: "Analisi Modelli, Factory e Seeder - Modulo Notify"
 type: analysis
 qmd: "modelli factory seeder analisi notify"
 ---
+=======
+>>>>>>> laraxot/dev
 # Analisi Modelli, Factory e Seeder - Modulo Notify
 
 ## Panoramica

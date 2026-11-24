@@ -3,15 +3,31 @@ title: "GEMINI"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_K82uWK
 updated: 2026-11-23
 =======
+=======
+<<<<<<< .merge_file_tyjGBY
+<<<<<<< .merge_file_DxJMAJ
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_fMQdYS
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_g8LSiO
+=======
+<<<<<<< .merge_file_tyjGBY
+>>>>>>> .merge_file_26kyjf
+=======
+>>>>>>> .merge_file_fMQdYS
+>>>>>>> laraxot/dev
 qmd: "GEMINI"
 issues: []
 discussions: []

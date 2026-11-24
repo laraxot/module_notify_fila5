@@ -3,7 +3,11 @@ title: "PRODUCT ROADMAP"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_zpfBzl
+=======
+<<<<<<< .merge_file_5CxH4J
+>>>>>>> laraxot/dev
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +15,11 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_qXH010
+=======
+>>>>>>> .merge_file_RY5Sng
+>>>>>>> laraxot/dev
 qmd: "PRODUCT ROADMAP"
 issues: []
 discussions: []

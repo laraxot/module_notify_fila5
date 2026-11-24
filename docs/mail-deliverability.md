@@ -13,7 +13,10 @@ updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> .merge_file_0U7V20
 status: active
+<<<<<<< HEAD
 qmd: "mail deliverability email inbound pipeline"
+=======
+>>>>>>> laraxot/dev
 ---
 
 # Email: deliverability e ricezione — FixCity

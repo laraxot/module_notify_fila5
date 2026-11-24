@@ -8,24 +8,40 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 <<<<<<< .merge_file_kyj9E6
+=======
+<<<<<<< .merge_file_7s1Ppz
+>>>>>>> laraxot/dev
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_bGJ6JJ
+=======
+>>>>>>> .merge_file_4pVYtN
+>>>>>>> laraxot/dev
 updated: 2026-08-24
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 <<<<<<< .merge_file_kyj9E6
+=======
+<<<<<<< .merge_file_7s1Ppz
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_bGJ6JJ
+=======
+>>>>>>> .merge_file_4pVYtN
+>>>>>>> laraxot/dev
 ---
 
 # 🚀 NOTIFY - GUIDA RAPIDA SVILUPPATORI
@@ -527,14 +543,22 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 ### Documentazione
 - **[Indice Documentazione](./documentation_index.md)**
 <<<<<<< HEAD
+<<<<<<< HEAD
 <<<<<<< .merge_file_kyj9E6
+=======
+<<<<<<< .merge_file_7s1Ppz
+>>>>>>> laraxot/dev
 - **[Roadmap Status](./roadmap_status_summary.md)**
 - **[Documentation Status](./project_docs/documentation_status.md)**
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_bGJ6JJ
+=======
+>>>>>>> .merge_file_4pVYtN
+>>>>>>> laraxot/dev
 - **[Roadmap Status](./ROADMAP_STATUS_SUMMARY.md)**
 - **[Documentation Status](./project_docs/DOCUMENTATION_STATUS.md)**
 =======
@@ -546,14 +570,22 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 - **[Documentation Status](./project_docs/DOCUMENTATION_STATUS.md)**
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 <<<<<<< .merge_file_kyj9E6
+=======
+<<<<<<< .merge_file_7s1Ppz
+>>>>>>> laraxot/dev
 =======
 - **[Roadmap Status](./roadmap_status_summary.md)**
 - **[Documentation Status](./project_docs/documentation_status.md)**
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_bGJ6JJ
+=======
+>>>>>>> .merge_file_4pVYtN
+>>>>>>> laraxot/dev
 
 ### Framework
 - **[Laravel Docs](https://laravel.com/docs/11.x)**

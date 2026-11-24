@@ -3,7 +3,11 @@ title: "2 1 CONTEXT"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_lvJFsG
+=======
+<<<<<<< .merge_file_S9xUEr
+>>>>>>> laraxot/dev
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
@@ -11,7 +15,11 @@ updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_FZCLuX
+=======
+>>>>>>> .merge_file_2G1Ap3
+>>>>>>> laraxot/dev
 qmd: "2 1 CONTEXT"
 issues: []
 discussions: []

@@ -1,8 +1,11 @@
+<<<<<<< HEAD
 ---
 title: "Risoluzione Conflitti Git e Correzione Errori PHPStan - Modulo Notify"
 type: note
 qmd: "correzioni phpstan completate risoluzione conflitti git"
 ---
+=======
+>>>>>>> laraxot/dev
 # Risoluzione Conflitti Git e Correzione Errori PHPStan - Modulo Notify
 
 ## Data

@@ -3,15 +3,31 @@ title: "CRITICAL BUG SYNC SCRIPT DELETED"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_h2jDE0
 updated: 2026-11-23
 =======
+=======
+<<<<<<< .merge_file_lZyd22
+<<<<<<< .merge_file_hdVgT3
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_WEE5nO
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_zu7WNN
+=======
+<<<<<<< .merge_file_lZyd22
+>>>>>>> .merge_file_NaCIqb
+=======
+>>>>>>> .merge_file_WEE5nO
+>>>>>>> laraxot/dev
 qmd: "CRITICAL BUG SYNC SCRIPT DELETED"
 issues: []
 discussions: []
@@ -23,13 +39,24 @@ discussions: []
 > **Status**: ❌ **CRITICAL ISSUE**  
 > **Impact**: HIGH
 
+<<<<<<< HEAD
 <<<<<<< .merge_file_h2jDE0
+=======
+<<<<<<< .merge_file_lZyd22
+<<<<<<< .merge_file_hdVgT3
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_zu7WNN
+=======
+>>>>>>> .merge_file_NaCIqb
+=======
+>>>>>>> .merge_file_WEE5nO
+>>>>>>> laraxot/dev
 ---
 
 title: "CRITICAL BUG SYNC SCRIPT DELETED"
@@ -47,7 +74,12 @@ discussions: []
 
 ---
 
+<<<<<<< HEAD
 <<<<<<< .merge_file_h2jDE0
+=======
+<<<<<<< .merge_file_lZyd22
+<<<<<<< .merge_file_hdVgT3
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 =======
 =======
@@ -56,7 +88,13 @@ discussions: []
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_zu7WNN
+=======
+>>>>>>> .merge_file_NaCIqb
+=======
+>>>>>>> .merge_file_WEE5nO
+>>>>>>> laraxot/dev
 ## 🔍 Root Cause
 
 1. **bashscripts/ è nel .gitignore**

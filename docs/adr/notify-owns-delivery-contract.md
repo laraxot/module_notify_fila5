@@ -25,7 +25,10 @@ date: 2026-11-23
 decision-makers: Notify module owner
 created: 2026-11-23
 updated: 2026-11-23
+<<<<<<< HEAD
 qmd: "notify owns delivery contract"
+=======
+>>>>>>> laraxot/dev
 ---
 
 # Notify centralizza template e consegna delle notifiche

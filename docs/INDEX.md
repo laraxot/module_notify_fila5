@@ -16,7 +16,10 @@
 title: "INDEX"
 created: 2026-11-23
 updated: 2026-11-23
+<<<<<<< HEAD
 qmd: "index"
+=======
+>>>>>>> laraxot/dev
 ---
 
 <<<<<<< .merge_file_kQ7Q6n

@@ -3,15 +3,31 @@ title: "filament version policy"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 <<<<<<< .merge_file_N0SluW
 updated: 2026-11-23
 =======
+=======
+<<<<<<< .merge_file_f20v43
+<<<<<<< .merge_file_C8gfLQ
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_PvM6vD
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< HEAD
 >>>>>>> .merge_file_tzVYSK
+=======
+<<<<<<< .merge_file_f20v43
+>>>>>>> .merge_file_vxy1xs
+=======
+>>>>>>> .merge_file_PvM6vD
+>>>>>>> laraxot/dev
 qmd: "filament version policy"
 issues: []
 discussions: []

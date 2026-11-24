@@ -1,12 +1,20 @@
 ---
 <<<<<<< HEAD
+<<<<<<< HEAD
 <<<<<<< .merge_file_DoRyKn
+=======
+<<<<<<< .merge_file_iqVrEc
+>>>>>>> laraxot/dev
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_yofuwX
+=======
+>>>>>>> .merge_file_dq0ueS
+>>>>>>> laraxot/dev
 issues: []
 discussions: []
 title: "ponytail-audit-2026-07-02"
@@ -20,11 +28,19 @@ qmd: "ponytail-audit-2026-07-02 deprecated"
 updated: 2026-07-14
 qmd: "ponytail-audit-2026-07-02 deprecated"
 =======
+<<<<<<< HEAD
 <<<<<<< .merge_file_DoRyKn
 =======
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_yofuwX
+=======
+<<<<<<< .merge_file_iqVrEc
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_dq0ueS
+>>>>>>> laraxot/dev
 title: "ponytail audit 2026 07"
 type: note
 tags: [documentation]
@@ -33,13 +49,21 @@ updated: 2026-11-23
 qmd: "ponytail audit 2026 07"
 issues: []
 discussions: []
+<<<<<<< HEAD
 <<<<<<< .merge_file_DoRyKn
+=======
+<<<<<<< .merge_file_iqVrEc
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_yofuwX
+=======
+>>>>>>> .merge_file_dq0ueS
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 status: deprecated
 related:
@@ -52,7 +76,11 @@ related:
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
+<<<<<<< HEAD
 <<<<<<< .merge_file_DoRyKn
+=======
+<<<<<<< .merge_file_iqVrEc
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
@@ -60,7 +88,11 @@ related:
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_yofuwX
+=======
+>>>>>>> .merge_file_dq0ueS
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -129,7 +161,11 @@ Checked `app/Actions/{SMS,Telegram,WhatsApp}/` directly rather than trusting the
 ### Not collapsed (report only)
 
 Telegram and WhatsApp factories were left untouched because both genuinely have 2+ swappable runtime-selected drivers, which is exactly the case the Factory pattern exists for.
+<<<<<<< HEAD
 <<<<<<< .merge_file_DoRyKn
+=======
+<<<<<<< .merge_file_iqVrEc
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
@@ -137,7 +173,11 @@ Telegram and WhatsApp factories were left untouched because both genuinely have 
 >>>>>>> laraxot/dev
 =======
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_yofuwX
+=======
+>>>>>>> .merge_file_dq0ueS
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
@@ -146,13 +186,21 @@ Telegram and WhatsApp factories were left untouched because both genuinely have 
 > Questo file è stato rinominato in [ponytail-audit.md](ponytail-audit.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
 <<<<<<< HEAD
 =======
+<<<<<<< HEAD
 <<<<<<< .merge_file_DoRyKn
+=======
+<<<<<<< .merge_file_iqVrEc
+>>>>>>> laraxot/dev
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
 =======
+<<<<<<< HEAD
 >>>>>>> .merge_file_yofuwX
+=======
+>>>>>>> .merge_file_dq0ueS
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
