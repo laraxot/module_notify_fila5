@@ -16,7 +16,7 @@ use Webmozart\Assert\Assert;
  *
  * Fornisce funzionalità per la gestione delle notifiche per tenant.
  *
- * @phpstan-ignore trait.unused
+ * Usato da test/unit helpers (es. NotifyTenantDummyModel); non ignorare trait.unused.
  */
 trait HasTenantNotifications
 {
