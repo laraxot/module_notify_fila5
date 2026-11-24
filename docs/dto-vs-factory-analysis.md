@@ -3,7 +3,15 @@ title: "dto vs factory analysis"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_albtNi
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_3ERsGZ
 qmd: "dto vs factory analysis"
 issues: []
 discussions: []

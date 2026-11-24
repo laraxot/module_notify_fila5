@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_BhlxJy
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_fLzpAj
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_BhlxJy
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_fLzpAj
 qmd: "sms provider configuration"
 issues: []
 discussions: []
@@ -492,12 +498,15 @@ Log::info('SMS sent', [
 ## Collegamenti alla Documentazione Correlata
 
 <<<<<<< HEAD
+<<<<<<< .merge_file_BhlxJy
 - [MULTI_CHANNEL_NOTIFICATIONS.md](./multi_channel_notifications.md)
 - [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](./notifications_implementation_guide.md)
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](./telegram_notifications_guide.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_fLzpAj
 =======
 <<<<<<< .merge_file_OLHqkb
 - [MULTI_CHANNEL_NOTIFICATIONS.md](./MULTI_CHANNEL_NOTIFICATIONS.md)
@@ -505,8 +514,11 @@ Log::info('SMS sent', [
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](./TELEGRAM_NOTIFICATIONS_GUIDE.md)
 =======
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_BhlxJy
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_fLzpAj
 - [MULTI_CHANNEL_NOTIFICATIONS.md](multi_channel_notifications.md)
 - [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](notifications_implementation_guide.md)
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](telegram_notifications_guide.md)
@@ -514,6 +526,7 @@ Log::info('SMS sent', [
 - [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](./notifications_implementation_guide.md)
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](./telegram_notifications_guide.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_BhlxJy
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_KLtGJY
@@ -521,3 +534,8 @@ Log::info('SMS sent', [
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_KLtGJY
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_fLzpAj

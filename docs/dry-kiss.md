@@ -3,7 +3,15 @@ title: "dry kiss"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_avtdI1
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_fRvfY2
 qmd: "dry kiss"
 issues: []
 discussions: []
@@ -55,9 +63,12 @@ updated: 2026-09-26
 qmd: "dry kiss"
 issues: []
 discussions: []
+<<<<<<< .merge_file_avtdI1
 <<<<<<< HEAD
 =======
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_fRvfY2
 [DRY/KISS Global](../../../docs/dry_kiss_analysis_[date].md)

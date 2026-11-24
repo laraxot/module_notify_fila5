@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_IXgMDL
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_q6Yogv
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_IXgMDL
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_q6Yogv
 qmd: "1 database naming"
 issues: []
 discussions: []
@@ -60,11 +66,14 @@ Ho creato questi documenti:
 1. **[Database Naming Convention](../../conventions/database-naming.md)** - Guida completa
 1. **[Database Naming Convention](../../conventions/database-naming.md)** - Guida completa
 =======
+<<<<<<< .merge_file_IXgMDL
 <<<<<<< HEAD
 <<<<<<< HEAD
 1. **[Database Naming Convention](../../conventions/database-naming.md)** - Guida completa
 1. **[Database Naming Convention](../../conventions/database-naming.md)** - Guida completa
 =======
+=======
+>>>>>>> .merge_file_q6Yogv
 <<<<<<< .merge_file_t6CySg
 1. **[Database Naming Convention](docs/conventions/database-naming.md)** - Guida completa
 =======
@@ -72,11 +81,14 @@ Ho creato questi documenti:
 1. **[Database Naming Convention](../../conventions/database-naming.md)** - Guida completa
 >>>>>>> .merge_file_vNpEAg
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_IXgMDL
 =======
 1. **[Database Naming Convention](../../conventions/database-naming.md)** - Guida completa
 1. **[Database Naming Convention](../../conventions/database-naming.md)** - Guida completa
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_q6Yogv
 2. **[AGENTS.md Update](AGENTS.md)** - Rule aggiunta alle regole architetturali
 3. **[GitHub Issue #5](https://github.com/laraxot/base_fixcity_fila5/issues/5)** - Tracking delle correzioni
 2. **[AGENTS.md Update](AGENTS.md)** - Rule aggiunta alle regole architetturali

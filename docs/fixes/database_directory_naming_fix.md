@@ -3,7 +3,15 @@ title: "database directory naming fix"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_h9ILtq
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_r2GYFS
 qmd: "database directory naming fix"
 issues: []
 discussions: []

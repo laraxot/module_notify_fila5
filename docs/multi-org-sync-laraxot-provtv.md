@@ -6,7 +6,15 @@ title: "Sincronizzazione multi-organizzazione (laraxot + provtv)"
 type: concept
 tags: [git, sync, multi-org, laraxot, provtv, quality-gates]
 created: "2026-07-21"
+<<<<<<< .merge_file_WM6FH1
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: "2026-07-23"
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_rDvEIF
 related:
   - "../../../bashscripts/tools/prompts/02-gitmodules-sync.md"
 ---

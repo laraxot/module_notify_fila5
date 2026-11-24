@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_I1viNg
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_WpY4Ev
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_I1viNg
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_WpY4Ev
 qmd: "record notification"
 issues: []
 discussions: []
@@ -218,21 +224,29 @@ SpatieEmail (Specialized Agent)
 *   [`SendRecordNotificationAction` Documentation](../refactoring/send-record-notification-action.md)
 *   [`SendRecordNotificationAction` Documentation](../refactoring/send-record-notification-action.md)
 =======
+<<<<<<< .merge_file_I1viNg
 <<<<<<< HEAD
 <<<<<<< HEAD
 *   [`SendRecordNotificationAction` Documentation](../refactoring/send-record-notification-action.md)
 *   [`SendRecordNotificationAction` Documentation](../refactoring/send-record-notification-action.md)
 =======
+=======
+>>>>>>> .merge_file_WpY4Ev
 <<<<<<< .merge_file_7sDwWs
 *   [`SendRecordNotificationAction` Documentation](../actions/send-record-notification-action.md)
 =======
 *   [`SendRecordNotificationAction` Documentation](../refactoring/send-record-notification-action.md)
+<<<<<<< .merge_file_I1viNg
 *   [`SendRecordNotificationAction` Documentation](../refactoring/send-record-notification-action.md)
 >>>>>>> .merge_file_b5bmNA
 >>>>>>> laraxot/dev
 =======
 *   [`SendRecordNotificationAction` Documentation](../refactoring/send-record-notification-action.md)
 >>>>>>> laraxot/dev
+=======
+*   [`SendRecordNotificationAction` Documentation](../refactoring/send-record-notification-action.md)
+>>>>>>> .merge_file_b5bmNA
+>>>>>>> .merge_file_WpY4Ev
 >>>>>>> laraxot/dev
 *   [`SmsChannel` Documentation](./channels/sms-channel.md) - Note: Uses `Modules\Notify\Channels\SmsChannel` (expects `SmsData`)
 *   [`SmsData` Documentation](../datas/sms-data.md)

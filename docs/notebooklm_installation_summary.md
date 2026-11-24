@@ -3,7 +3,15 @@ title: "notebooklm installation summary"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_Eu4APn
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_YDD0wM
 qmd: "notebooklm installation summary"
 issues: []
 discussions: []
@@ -234,6 +242,7 @@ Create these NotebookLM notebooks:
 
 ### 1. Laraxot Framework Docs
 - **Upload**: Laraxot documentation, AGENTS.md, .windsurfrules
+<<<<<<< .merge_file_Eu4APn
 <<<<<<< HEAD
 - **Upload**: Laraxot documentation, AGENTS.md, .windsurfrules
 =======
@@ -242,6 +251,9 @@ Create these NotebookLM notebooks:
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+- **Upload**: Laraxot documentation, AGENTS.md, .windsurfrules
+>>>>>>> .merge_file_YDD0wM
 - **Topics**: laravel, architecture, modules, filament, xot
 - **Use**: Technical research, implementation verification
 

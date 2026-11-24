@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_I5OoaT
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_VKJ56E
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_I5OoaT
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_VKJ56E
 qmd: "components reusable"
 issues: []
 discussions: []
@@ -316,21 +322,29 @@ Lo schema deve sempre avere chiavi string per conformità Filament:
 - [ChannelEnum](../enums/channel-enum.md) - Smart Enum per canali notifica
 - [ChannelEnum](../enums/channel-enum.md) - Smart Enum per canali notifica
 =======
+<<<<<<< .merge_file_I5OoaT
 <<<<<<< HEAD
 <<<<<<< HEAD
 - [ChannelEnum](../enums/channel-enum.md) - Smart Enum per canali notifica
 - [ChannelEnum](../enums/channel-enum.md) - Smart Enum per canali notifica
 =======
+=======
+>>>>>>> .merge_file_VKJ56E
 <<<<<<< .merge_file_1Pj9ba
 - [ChannelEnum](./enums/channel-enum.md) - Smart Enum per canali notifica
 =======
 - [ChannelEnum](../enums/channel-enum.md) - Smart Enum per canali notifica
+<<<<<<< .merge_file_I5OoaT
 - [ChannelEnum](../enums/channel-enum.md) - Smart Enum per canali notifica
 >>>>>>> .merge_file_gpA1xx
 >>>>>>> laraxot/dev
 =======
 - [ChannelEnum](../enums/channel-enum.md) - Smart Enum per canali notifica
 >>>>>>> laraxot/dev
+=======
+- [ChannelEnum](../enums/channel-enum.md) - Smart Enum per canali notifica
+>>>>>>> .merge_file_gpA1xx
+>>>>>>> .merge_file_VKJ56E
 >>>>>>> laraxot/dev
 - [MailTemplate Model](./../models.md) - Modello template email
 

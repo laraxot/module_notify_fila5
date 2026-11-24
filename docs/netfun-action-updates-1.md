@@ -3,7 +3,15 @@ title: "netfun action updates 1"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_Jq9RiU
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_LuoB2a
 qmd: "netfun action updates 1"
 issues: []
 discussions: []
@@ -325,10 +333,13 @@ Questi miglioramenti garantiscono:
 3. Supporto per diversi tipi di DTO
 4. Normalizzazione corretta dei numeri di telefono
 5. Configurazione standardizzata e coerente
+<<<<<<< .merge_file_Jq9RiU
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_LuoB2a
 
 ---
 
@@ -341,8 +352,11 @@ qmd: "netfun action updates 1"
 issues: []
 discussions: []
 *Ultimo aggiornamento: 2023-05-12*
+<<<<<<< .merge_file_Jq9RiU
 <<<<<<< HEAD
 =======
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_LuoB2a

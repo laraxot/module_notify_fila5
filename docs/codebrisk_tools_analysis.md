@@ -3,7 +3,15 @@ title: "codebrisk tools analysis"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_hLgUOs
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_Iw48co
 qmd: "codebrisk tools analysis"
 issues: []
 discussions: []
@@ -13,10 +21,13 @@ discussions: []
 
 Questo documento analizza in dettaglio tre risorse del blog CodeBrisk e i relativi package, con vantaggi, svantaggi, snippet di implementazione e consigli d’uso.
 
+<<<<<<< .merge_file_hLgUOs
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_Iw48co
 ---
 title: "codebrisk tools analysis"
 type: note
@@ -64,12 +75,15 @@ protected function schedule(Schedule $schedule)
 - Complessità minima di setup e configurazione.
 
 ---
+<<<<<<< .merge_file_hLgUOs
 <<<<<<< HEAD
 =======
 =======
 ## 1. Laravel Mailator
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_Iw48co
 ## 2. mailspfchecker
 Link: https://codebrisk.com/blog/check-if-you-can-send-email-via-given-mail-server-in-laravel
 Package: `dietercoopman/mailspfchecker`

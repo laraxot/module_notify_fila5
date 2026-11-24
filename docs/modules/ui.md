@@ -3,7 +3,15 @@ title: "ui"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_a8OS1O
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_KNMjLw
 qmd: "ui"
 issues: []
 discussions: []

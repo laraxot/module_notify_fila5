@@ -3,7 +3,15 @@ title: "themes sixteen"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_0w1dZW
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_zoe9jJ
 qmd: "themes sixteen"
 issues: []
 discussions: []

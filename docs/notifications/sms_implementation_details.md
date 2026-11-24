@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_oulsiQ
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_IetHhJ
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_oulsiQ
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_IetHhJ
 qmd: "sms implementation details"
 issues: []
 discussions: []
@@ -816,6 +822,7 @@ class ConsentLog extends Model
 
 - [MULTI_CHANNEL_NOTIFICATIONS.md](multi_channel_notifications.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_oulsiQ
 - [SMS_PROVIDER_CONFIGURATION.md](./sms_provider_configuration.md)
 - [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](./notifications_implementation_guide.md)
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](./telegram_notifications_guide.md)
@@ -824,14 +831,19 @@ class ConsentLog extends Model
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
+>>>>>>> .merge_file_IetHhJ
+=======
 <<<<<<< .merge_file_tJ7H7w
 - [SMS_PROVIDER_CONFIGURATION.md](./SMS_PROVIDER_CONFIGURATION.md)
 - [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](./NOTIFICATIONS_IMPLEMENTATION_GUIDE.md)
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](./TELEGRAM_NOTIFICATIONS_GUIDE.md)
 =======
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_oulsiQ
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_IetHhJ
 - [SMS_PROVIDER_CONFIGURATION.md](./sms_provider_configuration.md)
 - [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](notifications_implementation_guide.md)
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](telegram_notifications_guide.md)
@@ -840,6 +852,7 @@ class ConsentLog extends Model
 - [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](./notifications_implementation_guide.md)
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](./telegram_notifications_guide.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_oulsiQ
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_qP7aSN
@@ -847,3 +860,8 @@ class ConsentLog extends Model
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_qP7aSN
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_IetHhJ

@@ -6,7 +6,15 @@ discussions: []
 title: "Dove si configura la tabella di una Resource Filament"
 type: guideline
 module: Notify
+<<<<<<< .merge_file_LfKYya
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-01
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_o5M9QO
 qmd: "tabella filament resource table class getTableFilters XotBaseResourceTable HasXotTable list page notify"
 ---
 

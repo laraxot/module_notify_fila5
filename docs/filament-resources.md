@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_4RURBV
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_NwnTAY
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_4RURBV
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_NwnTAY
 qmd: "filament resources"
 issues: []
 discussions: []
@@ -270,6 +276,7 @@ public static function getTableActions(): array
 <<<<<<< HEAD
 
 =======
+<<<<<<< .merge_file_4RURBV
 <<<<<<< HEAD
 <<<<<<< HEAD
 
@@ -277,6 +284,8 @@ public static function getTableActions(): array
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_NwnTAY
 >>>>>>> laraxot/dev
 ### Versione Incoming
 
@@ -291,6 +300,7 @@ public static function getTableActions(): array
    - Supporto per tooltip e placeholder
 
 <<<<<<< HEAD
+<<<<<<< .merge_file_4RURBV
 
 =======
 <<<<<<< HEAD
@@ -301,6 +311,11 @@ public static function getTableActions(): array
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_NwnTAY
 ---
 
 ## Collegamenti Bidirezionali
@@ -316,11 +331,14 @@ public static function getTableActions(): array
 
 ### Collegamenti ai Moduli
 <<<<<<< HEAD
+<<<<<<< .merge_file_4RURBV
 - [XotBaseResource](../../Xot/docs/xotbaseresource.md)
 - [Gestione Template](template-management.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_NwnTAY
 - [XotBaseResource](../../Xot/docs/xotbaseresource.md)
 - [Gestione Template](template-management.md)
 =======
@@ -332,11 +350,14 @@ public static function getTableActions(): array
 - [Gestione Template](template-management.md)
 >>>>>>> .merge_file_nTt6D2
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_4RURBV
 =======
 - [XotBaseResource](../../Xot/docs/xotbaseresource.md)
 - [Gestione Template](template-management.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_NwnTAY
 
 ## Note Importanti
 
@@ -372,6 +393,7 @@ public static function getTableActions(): array
 ---
 
 =======
+<<<<<<< .merge_file_4RURBV
 <<<<<<< HEAD
 <<<<<<< HEAD
 
@@ -383,4 +405,7 @@ public static function getTableActions(): array
 =======
 ---
 >>>>>>> laraxot/dev
+=======
+---
+>>>>>>> .merge_file_NwnTAY
 >>>>>>> laraxot/dev

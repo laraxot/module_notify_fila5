@@ -4,18 +4,24 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< .merge_file_ZjBczh
 updated: 2026-11-23
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_50Lxg4
 updated: 2026-09-26
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_ZjBczh
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_50Lxg4
 qmd: "multi channel notifications"
 issues: []
 discussions: []
@@ -818,26 +824,33 @@ TELEGRAM_BOT_TOKEN=12345:ABC...
 
 - [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](notifications_implementation_guide.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_ZjBczh
 - [SMS_PROVIDER_CONFIGURATION.md](./sms_provider_configuration.md)
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](./telegram_notifications_guide.md)
 - [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](./notifications_implementation_guide.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_50Lxg4
 =======
 <<<<<<< .merge_file_3nIIS2
 - [SMS_PROVIDER_CONFIGURATION.md](./SMS_PROVIDER_CONFIGURATION.md)
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](./TELEGRAM_NOTIFICATIONS_GUIDE.md)
 =======
 >>>>>>> laraxot/dev
+<<<<<<< .merge_file_ZjBczh
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_50Lxg4
 - [SMS_PROVIDER_CONFIGURATION.md](./sms_provider_configuration.md)
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](telegram_notifications_guide.md)
 - [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](./notifications_implementation_guide.md)
 - [SMS_PROVIDER_CONFIGURATION.md](./sms_provider_configuration.md)
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](./telegram_notifications_guide.md)
 <<<<<<< HEAD
+<<<<<<< .merge_file_ZjBczh
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_xav4fk
@@ -845,3 +858,8 @@ TELEGRAM_BOT_TOKEN=12345:ABC...
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_xav4fk
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_50Lxg4
