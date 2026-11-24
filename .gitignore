@@ -145,3 +145,4 @@ tests/graphify-out/
 =======
 .php-cs-fixer.dist.php
 >>>>>>> laraxot/dev
+.git.polluted*
