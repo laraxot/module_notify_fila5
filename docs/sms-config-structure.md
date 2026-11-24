@@ -164,6 +164,7 @@ $retryDelay = $config['drivers'][$driver]['retry_delay'] ?? $config['retry']['de
 
 - [Configurazione Netfun](./netfun_config_requirements.md)
 - [Provider SMS Supportati](./notifications/sms_provider_configuration.md)
+<<<<<<< HEAD
 
 ---
 
@@ -176,3 +177,5 @@ qmd: "sms config structure"
 issues: []
 discussions: []
 *Ultimo aggiornamento: [DATE]*
+=======
+>>>>>>> laraxot/dev

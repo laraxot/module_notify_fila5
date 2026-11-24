@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -179,7 +183,11 @@ protected function registerObservers(): void
 | `Modules/User/tests/Unit/HasTeamsTraitCurrentTeamTest.php` | Nuovo | Test PHPUnit (7 test case) |
 | `docs/bugs/user-creation-infinite-loop-fix.md` | Nuovo | Riepilogo fix |
 <<<<<<< HEAD
+<<<<<<< HEAD
 | `docs/bugs/summary.md` | Nuovo | Summary generale bug fixes |
+=======
+| `docs/bugs/SUMMARY.md` | Nuovo | Summary generale bug fixes |
+>>>>>>> laraxot/dev
 =======
 | `docs/bugs/SUMMARY.md` | Nuovo | Summary generale bug fixes |
 >>>>>>> laraxot/dev
@@ -283,7 +291,11 @@ $user->initializeCurrentTeam();
    - Testing
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 3. **Summary Generale**: `docs/bugs/summary.md`
+=======
+3. **Summary Generale**: `docs/bugs/SUMMARY.md`
+>>>>>>> laraxot/dev
 =======
 3. **Summary Generale**: `docs/bugs/SUMMARY.md`
 >>>>>>> laraxot/dev

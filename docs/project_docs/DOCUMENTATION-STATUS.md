@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -19,6 +23,7 @@ discussions: []
 **Status Generale**: 🚧 IN CORSO - 65% completato  
 **Priorità**: ALTA  
 
+<<<<<<< HEAD
 ---
 
 title: "DOCUMENTATION STATUS"
@@ -36,6 +41,10 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 ---
 
+=======
+## 🎯 EXECUTIVE SUMMARY
+
+>>>>>>> laraxot/dev
 ## 📊 STATO DOCUMENTAZIONE PER MODULO
 
 ### 🏗️ **Moduli Core** (90% completati)
@@ -61,6 +70,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] roadmap.md
 - [x] ROADMAP_2025.md aggiornato
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] BUSINESS_LOGIC_OVERVIEW.md
 - [x] CODE_QUALITY_TOOLS.md
 =======
@@ -71,6 +81,10 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] BUSINESS_LOGIC_OVERVIEW.md
 - [x] CODE_QUALITY_TOOLS.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] business_logic_overview.md
+- [x] code_quality_tools.md
 >>>>>>> laraxot/dev
 - [x] Performance issues documentation
 - [x] PHPStan fixes report
@@ -88,6 +102,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md completo
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] roadmap.md aggiornato
 =======
 <<<<<<< HEAD
@@ -95,6 +110,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 =======
 - [x] roadmap.md aggiornato
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] ROADMAP.md aggiornato
 >>>>>>> laraxot/dev
 - [x] Security guidelines
 - [x] Authentication flow
@@ -114,6 +132,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md completo
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] ROADMAP_2025.md
 =======
 <<<<<<< HEAD
@@ -121,6 +140,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 =======
 - [x] ROADMAP_2025.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 - [x] Architecture rules
 - [x] Components guide
@@ -141,6 +163,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] README.md completo
 - [x] roadmap.md
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] ROADMAP_2025.md
 =======
 <<<<<<< HEAD
@@ -148,6 +171,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 =======
 - [x] ROADMAP_2025.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 - [x] Architecture documentation
 - [x] Models documentation
@@ -167,6 +193,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] ROADMAP_2025.md
 
 =======
@@ -176,6 +203,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] ROADMAP_2025.md
 
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 **Da Completare**:
 - [ ] Upload guide
@@ -190,6 +220,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] ROADMAP_2025.md
 
 =======
@@ -199,6 +230,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] ROADMAP_2025.md
 
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 **Da Completare**:
 - [ ] Channel configuration
@@ -215,6 +249,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] ROADMAP_2025.md
 
 =======
@@ -224,6 +259,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] ROADMAP_2025.md
 
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 **Da Completare**:
 - [ ] API documentation
@@ -237,6 +275,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] ROADMAP_2025.md
 
 =======
@@ -246,6 +285,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] ROADMAP_2025.md
 
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 **Da Completare**:
 - [ ] API documentation
@@ -259,6 +301,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] ROADMAP_2025.md
 
 =======
@@ -268,6 +311,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] ROADMAP_2025.md
 
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 **Da Completare**:
 - [ ] Event tracking guide
@@ -281,6 +327,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] ROADMAP_2025.md
 
 =======
@@ -290,6 +337,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] ROADMAP_2025.md
 
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 **Da Completare**:
 - [ ] Editor guide
@@ -305,6 +355,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] ROADMAP_2025.md
 
 =======
@@ -314,6 +365,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] ROADMAP_2025.md
 
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 **Da Completare**:
 - [ ] Page builder guide
@@ -327,6 +381,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] ROADMAP_2025.md
 
 =======
@@ -336,6 +391,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] ROADMAP_2025.md
 
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 **Da Completare**:
 - [ ] Consent management
@@ -349,6 +407,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] ROADMAP_2025.md
 
 =======
@@ -358,6 +417,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] ROADMAP_2025.md
 
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 **Da Completare**:
 - [ ] Tenant isolation guide
@@ -371,6 +433,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] ROADMAP_2025.md
 
 =======
@@ -380,6 +443,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] ROADMAP_2025.md
 
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 **Da Completare**:
 - [ ] Meta tags guide
@@ -393,6 +459,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] ROADMAP_2025.md
 
 =======
@@ -402,6 +469,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] ROADMAP_2025.md
 
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 **Da Completare**:
 - [ ] Queue configuration
@@ -416,6 +486,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] README.md base
 - [x] roadmap.md
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] ROADMAP_2025.md
 =======
 <<<<<<< HEAD
@@ -423,6 +494,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 =======
 - [x] ROADMAP_2025.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 - [x] MCP integration
 - [x] Fine-tuning guide
@@ -465,6 +539,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 **Documentazione Presente**:
 - [x] README.md base
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] ROADMAP_2025.md
 
 =======
@@ -474,6 +549,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [x] ROADMAP_2025.md
 
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] roadmap_2025.md
 >>>>>>> laraxot/dev
 **Da Completare**:
 - [ ] Filament customization guide
@@ -496,6 +574,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 ### Tipologie Documentazione
 - **README.md**: 100% (tutti i moduli)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - **roadmap.md**: 95% (18/19 moduli)
 =======
 <<<<<<< HEAD
@@ -503,6 +582,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 =======
 - **roadmap.md**: 95% (18/19 moduli)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- **ROADMAP.md**: 95% (18/19 moduli)
 >>>>>>> laraxot/dev
 - **API Documentation**: 30% (6/18 moduli)
 - **User Guides**: 25% (4/18 moduli)
@@ -560,6 +642,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 ### Standard Documentazione
 <<<<<<< HEAD
+<<<<<<< HEAD
 - **Struttura**: README.md + roadmap.md + docs/
 =======
 <<<<<<< HEAD
@@ -567,6 +650,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 =======
 - **Struttura**: README.md + roadmap.md + docs/
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- **Struttura**: README.md + ROADMAP.md + docs/
 >>>>>>> laraxot/dev
 - **Formato**: Markdown con emoji
 - **Lingua**: Italiano (primario), Inglese (pianificato)
@@ -578,6 +664,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 ### Roadmap Principali
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Master Roadmap](../laravel/MASTER_ROADMAP.md)
 =======
 <<<<<<< HEAD
@@ -585,6 +672,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 =======
 - [Master Roadmap](../laravel/MASTER_ROADMAP.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Master Roadmap](../laravel/master_roadmap.md)
 >>>>>>> laraxot/dev
 - [Roadmap Status Summary](../roadmap_status_summary.md)
 - [Roadmap Technical](./roadmaps/roadmap-technical.md)

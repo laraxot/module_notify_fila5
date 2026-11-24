@@ -1,7 +1,10 @@
 ---
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 title: "completion summary 2025 10"
 type: note
 tags: [documentation]
@@ -296,6 +299,7 @@ Le prossime 12 settimane sono critiche per completare API, test coverage, mobile
 ---
 
 *"Excellence is not a destination; it is a continuous journey that never ends." - Brian Tracy*
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 issues: []
@@ -322,4 +326,6 @@ related:
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

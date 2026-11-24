@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -183,6 +187,7 @@ ssh-keygen -t ed25519 -C "actions@github.com"
 ### Documentation
 - [GitHub Action Setup Guide](github_action_setup_required.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [AI Lessons Learned](../project/AI_AGENT_LESSONS_LEARNED.md)
 - [Critical AI Rules](docs/AI_RULES_CRITICAL.md)
 - [AI Lessons Learned](../project/AI_AGENT_LESSONS_LEARNED.md)
@@ -196,6 +201,11 @@ ssh-keygen -t ed25519 -C "actions@github.com"
 - [Critical AI Rules](docs/AI_RULES_CRITICAL.md)
 - [AI Lessons Learned](../project/AI_AGENT_LESSONS_LEARNED.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [AI Lessons Learned](../project/ai_agent_lessons_learned.md)
+- [Critical AI Rules](docs/ai_rules_critical.md)
+- [AI Lessons Learned](../project/ai_agent_lessons_learned.md)
 >>>>>>> laraxot/dev
 - [Critical AI Rules](../ai_rules_critical.md)
 - [Sync Subtrees Docs](bashscripts/docs/github/actions/sync-subtrees.md)

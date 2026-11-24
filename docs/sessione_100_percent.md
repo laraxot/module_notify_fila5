@@ -14,6 +14,7 @@ discussions: []
 ## Data: 2026-03-31
 ## Status: ✅ 100% COMPLETATO
 
+<<<<<<< HEAD
 ---
 
 title: "sessione 100 percent"
@@ -41,6 +42,10 @@ discussions: []
 
 ---
 
+=======
+## 📊 Conformità Raggiunta
+
+>>>>>>> laraxot/dev
 ## ✅ Task Completati (8/8)
 
 ### Fase 1: Header & Hero

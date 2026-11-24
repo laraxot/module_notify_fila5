@@ -78,6 +78,7 @@ Tutti i file risolti rispettano:
 - [Architecture Documentation](./architecture.md)
 - [Email Templates](./email_templates.md)
 - [Notification Channels](./notification_channels_implementation.md)
+<<<<<<< HEAD
 
 ---
 title: "git conflicts resolution summary"
@@ -89,3 +90,5 @@ qmd: "git conflicts resolution summary"
 issues: []
 discussions: []
 *Aggiornato automaticamente dopo risoluzione conflitti Git*
+=======
+>>>>>>> laraxot/dev

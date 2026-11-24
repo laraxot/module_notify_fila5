@@ -13,6 +13,7 @@ discussions: []
 
 Questa guida mostra come creare Blade component riutilizzabili, accessibili e responsive usando pattern Tailwind CSS, secondo le best practice Webcrunch e le regole <nome progetto>.
 
+<<<<<<< HEAD
 ---
 
 title: "tailwind blade components"
@@ -51,6 +52,10 @@ discussions: []
 
 ---
 
+=======
+## 1. Button Component
+
+>>>>>>> laraxot/dev
 ## 2. Card Component
 
 **resources/views/components/card.blade.php**

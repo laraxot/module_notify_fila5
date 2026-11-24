@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -350,6 +354,7 @@ Amen.
 - [ticket.php (corretto)](../../Modules/App/lang/it/ticket.php)
 - [ticket.php (corretto)](../../Modules/<nome progetto>/lang/it/ticket.php)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< .merge_file_3zLLlh
 - [Translation Namespace Religion](../../docs/translation-namespace-religion.md)
@@ -363,6 +368,10 @@ Amen.
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_cISHru
+>>>>>>> laraxot/dev
+=======
+- [Translation Namespace Religion](../../../translation-namespace-religion.md)
+- [No Hardcoded Language Religion](../../../no-hardcoded-language-religion.md)
 >>>>>>> laraxot/dev
 
 ---

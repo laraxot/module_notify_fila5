@@ -17,6 +17,7 @@ discussions: []
 - Use `<flux:*>` components when available; they are the recommended way to build Livewire interfaces.
 - IMPORTANT: Activate `fluxui-development` when working with Flux UI components.
 
+<<<<<<< HEAD
 
 ---
 
@@ -36,3 +37,6 @@ discussions: []
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/gemini.md](../../../../laravel/../../../../laravel/gemini.md) — Original source
 
+=======
+## Cross-References
+>>>>>>> laraxot/dev

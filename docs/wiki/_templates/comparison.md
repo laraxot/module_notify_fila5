@@ -8,7 +8,11 @@ sources: ["raw/articles/source-1.md", "raw/articles/source-2.md"]
 confidence: medium
 created: {{date}}
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: {{date}}
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev

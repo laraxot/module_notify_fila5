@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -34,6 +38,7 @@ Panoramica e stato attuale del progetto Base Forecast Fila5.
 | Filament Widgets | 2026-03-20 | ✅ DOCUMENTATO |
 | Incident Composer | 2026-03-19 | ✅ RISOLTO |
 
+<<<<<<< HEAD
 ---
 
 title: "qwen overview"
@@ -62,6 +67,11 @@ Senza alcun se o ma. Deve essere perfetta in ogni aspetto.
 
 ---
 
+=======
+## 🎯 Obiettivo Principale
+### Obiettivi Specifici
+
+>>>>>>> laraxot/dev
 ## Git Workflow
 
 ```
@@ -88,6 +98,7 @@ Never: git revert (only forward!)
 
 - [Indice QWEN](./qwen-split-index.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [qwen.md originale](../../qwen.md)
 =======
 <<<<<<< HEAD
@@ -95,5 +106,8 @@ Never: git revert (only forward!)
 =======
 - [qwen.md originale](../../qwen.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [QWEN.md originale](../../qwen.md)
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)

@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -276,6 +280,7 @@ Schema::table('mail_templates', function (Blueprint $table) {
 ### Documentazione Interna
 - [Errore Plugin Not Registered](./errori/plugin-spatie-translatable-not-registered.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
 - [Lang Module README](../../lang/docs/README.md)
@@ -303,4 +308,8 @@ discussions: []
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Lang Module README](../../lang/docs/README.md)
+- [Filament Panels Configuration](../../xot/docs/filament/panel-configuration.md)
 >>>>>>> laraxot/dev

@@ -16,6 +16,7 @@ discussions: []
 **Live**: https://italia.github.io/design-comuni-pagine-statiche  
 **Status**: ✅ INTEGRATION COMPLETE  
 
+<<<<<<< HEAD
 ---
 
 title: "DESIGN COMUNI INTEGRATION COMPLETE"
@@ -32,6 +33,10 @@ Analizzato il design system ufficiale dei comuni italiani e integrato i suoi pat
 
 ---
 
+=======
+## 🎯 OBIETTIVO RAGGIUNTO
+
+>>>>>>> laraxot/dev
 ## 📊 ANALISI DESIGN COMUNI
 
 ### Progetto

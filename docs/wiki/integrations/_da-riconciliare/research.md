@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -47,6 +51,7 @@ status: draft
 
 ## 6. References
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [strategy.md](../../../strategy.md)
 - [strategy.md](../../../strategy.md)
 =======
@@ -56,5 +61,8 @@ status: draft
 - [strategy.md](../../../strategy.md)
 - [strategy.md](../../../strategy.md)
 >>>>>>> .merge_file_FLVxPb
+>>>>>>> laraxot/dev
+=======
+- [strategy.md](../../../strategy.md)
 >>>>>>> laraxot/dev
 - [prd.md](prd.md)

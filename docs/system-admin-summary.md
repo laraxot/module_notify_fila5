@@ -1,7 +1,10 @@
 ---
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 title: "system admin summary 2026 03"
 type: note
 tags: [documentation]
@@ -317,6 +320,7 @@ systemctl is-active apache2 ollama
 **Administrator**: AI Assistant
 
 *This summary is maintained in git. For latest status, check repository.*
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 issues: []
@@ -343,4 +347,6 @@ related:
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

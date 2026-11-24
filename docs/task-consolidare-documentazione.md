@@ -15,6 +15,7 @@ discussions: []
 **Priorita'**: Alta
 **Completamento**: 10%
 
+<<<<<<< HEAD
 ---
 
 title: "task consolidare documentazione"
@@ -41,3 +42,8 @@ discussions: []
 - [ ] Ridurre da 749 a max 100 docs attivi
 - [ ] Duplicati rimossi
 - [ ] README.md con indice
+=======
+## Descrizione
+## Azioni
+## Criteri di Completamento
+>>>>>>> laraxot/dev

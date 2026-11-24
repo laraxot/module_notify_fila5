@@ -93,6 +93,7 @@ Themes/{Name}/docs/llm-wiki/
 **Required Schema**:
 
 ```yaml
+<<<<<<< HEAD
 ---
 qmd: "AGENTS"
 issues: []
@@ -108,6 +109,8 @@ related:
   - concepts/related-concept.md
   - entities/some-entity.md
 ---
+=======
+>>>>>>> laraxot/dev
 ```
 
 **Field Definitions**:
@@ -154,6 +157,7 @@ related:
   - ✅ `docs: ingest karpathy-llm-wiki article`
   - ✅ `docs: lint wiki - resolve contradictions in prediction market concepts`
 ---
+<<<<<<< HEAD
 ---
   - ✅ `docs: lint wiki - resolve contradictions in prediction market concepts`
   - ✅ `docs: lint wiki - resolve contradictions in forecast market concepts`
@@ -273,6 +277,16 @@ LLM Agent Actions:
 
 ```
 ---
+=======
+### Rule 7: DRY Knowledge
+## Workflow: Ingest
+### Steps:
+   ## [2026-04-15] ingest | {Source Title}
+### Example:
+## Workflow: Query
+### Steps:
+### Example:
+>>>>>>> laraxot/dev
 User: "How does LMSR work with prediction markets?"
 
 LLM Agent Actions:
@@ -538,6 +552,7 @@ git merge --no-ff wiki-experiments  # Preserve experiment history
 ### Example: Valid Wiki Page
 
 ```markdown
+<<<<<<< HEAD
 ---
 title: "LMSR Market Mechanics"
 type: concept
@@ -551,6 +566,8 @@ related:
   - entities/forecast-module.md
   - sources/karpathy-llm-wiki.md
 ---
+=======
+>>>>>>> laraxot/dev
 
 # LMSR Market Mechanics
 
@@ -582,6 +599,7 @@ Logarithmic Market Scoring Rule (LMSR) is the core pricing mechanism...
 - [[lmsr-mechanics]] - Logarithmic Market Scoring Rule pricing algorithm
 - [[prediction-market-design]] - Market clarity, resolution trust, calibration principles
 ---
+<<<<<<< HEAD
 ---
 - [[prediction-market-design]] - Market clarity, resolution trust, calibration principles
 - [[forecast-market-design]] - Market clarity, resolution trust, calibration principles
@@ -646,3 +664,15 @@ Logarithmic Market Scoring Rule (LMSR) is the core pricing mechanism...
 - [Documentation Standards](../rules/docs-standards.md)
 - [Multi-Agent Collaboration](../multi_agent_collaboration.md)
 - [Karpathy's Original Gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
+=======
+## Entities
+## Sources
+## Decisions
+## Troubleshooting
+### Example: Log.md Entry
+# Wiki Activity Log
+## [2026-04-15] ingest | Karpathy LLM Wiki Article
+## [2026-04-15] query | LMSR mechanics explanation
+## [2026-04-15] lint | Weekly health check
+## Related Documentation
+>>>>>>> laraxot/dev

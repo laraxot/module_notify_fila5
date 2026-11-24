@@ -5,7 +5,11 @@ tags: [notify, docs, project]
 module: Notify
 created: 2026-07-20
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-20
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -49,13 +53,17 @@ This directory contains project-wide configuration and setup documentation for t
 | File | Description | Category |
 |------|-------------|----------|
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 | [`AGENTS.md`](agents.md) | AI agents configuration | AI |
 | [`AI_AGENT_LESSONS_LEARNED.md`](ai_agent_lessons_learned.md) | AI agent learnings | AI |
 | [`AI_SKILLS_AND_PLUGINS_COMPLETE.md`](ai_skills_and_plugins_complete.md) | AI skills setup | AI |
 | [`COMMIT_MESSAGE.md`](commit_message.md) | Commit message guidelines | Git |
 | [`VITE_FIX_AND_EXECUTION_PLAN.md`](vite_fix_and_execution_plan.md) | Vite build fixes | Build |
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 | [`AGENTS.md`](AGENTS.md) | AI agents configuration | AI |
@@ -66,6 +74,8 @@ This directory contains project-wide configuration and setup documentation for t
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 
 ### Infrastructure
@@ -91,6 +101,7 @@ This directory contains project-wide configuration and setup documentation for t
 |------|-------------|----------|
 | [`philosophy.md`](philosophy.md) | Project philosophy | Guidelines |
 <<<<<<< HEAD
+<<<<<<< HEAD
 | [`NOTIFY_IMPROVEMENT_PLAN.md`](NOTIFY_IMPROVEMENT_PLAN.md) | Improvement plan | Planning |
 | [`NOTIFY_IMPROVEMENT_START_HERE.md`](NOTIFY_IMPROVEMENT_START_HERE.md) | Where to start | Planning |
 =======
@@ -102,11 +113,16 @@ This directory contains project-wide configuration and setup documentation for t
 | [`NOTIFY_IMPROVEMENT_START_HERE.md`](NOTIFY_IMPROVEMENT_START_HERE.md) | Where to start | Planning |
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+| [`NOTIFY_IMPROVEMENT_PLAN.md`](notify_improvement_plan.md) | Improvement plan | Planning |
+| [`NOTIFY_IMPROVEMENT_START_HERE.md`](notify_improvement_start_here.md) | Where to start | Planning |
+>>>>>>> laraxot/dev
 
 ### Integrations
 
 | File | Description | Category |
 |------|-------------|----------|
+<<<<<<< HEAD
 <<<<<<< HEAD
 | [`NOTEBOOKLM_SETUP_COMPLETE.md`](NOTEBOOKLM_SETUP_COMPLETE.md) | NotebookLM setup | AI |
 =======
@@ -115,6 +131,9 @@ This directory contains project-wide configuration and setup documentation for t
 =======
 | [`NOTEBOOKLM_SETUP_COMPLETE.md`](NOTEBOOKLM_SETUP_COMPLETE.md) | NotebookLM setup | AI |
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+| [`NOTEBOOKLM_SETUP_COMPLETE.md`](notebooklm_setup_complete.md) | NotebookLM setup | AI |
 >>>>>>> laraxot/dev
 | [`notebooklm-integration.md`](notebooklm-integration.md) | NotebookLM integration | AI |
 
@@ -177,12 +196,16 @@ echo "127.0.0.1 laraxot.local" | sudo tee -a /etc/hosts
 
 **AI & Agents:**
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 - [`AGENTS.md`](agents.md)
 - [`AI_AGENT_LESSONS_LEARNED.md`](ai_agent_lessons_learned.md)
 - [`AI_SKILLS_AND_PLUGINS_COMPLETE.md`](ai_skills_and_plugins_complete.md)
 - [`NOTEBOOKLM_SETUP_COMPLETE.md`](notebooklm_setup_complete.md)
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 - [`AGENTS.md`](AGENTS.md)
@@ -192,6 +215,8 @@ echo "127.0.0.1 laraxot.local" | sudo tee -a /etc/hosts
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 - [`notebooklm-integration.md`](notebooklm-integration.md)
 
@@ -209,8 +234,11 @@ echo "127.0.0.1 laraxot.local" | sudo tee -a /etc/hosts
 
 **Development:**
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 - [`COMMIT_MESSAGE.md`](commit_message.md)
 - [`VITE_FIX_AND_EXECUTION_PLAN.md`](vite_fix_and_execution_plan.md)
 
@@ -218,6 +246,7 @@ echo "127.0.0.1 laraxot.local" | sudo tee -a /etc/hosts
 - [`philosophy.md`](philosophy.md)
 - [`NOTIFY_IMPROVEMENT_PLAN.md`](notify_improvement_plan.md)
 - [`NOTIFY_IMPROVEMENT_START_HERE.md`](notify_improvement_start_here.md)
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 - [`COMMIT_MESSAGE.md`](COMMIT_MESSAGE.md)
@@ -231,6 +260,8 @@ echo "127.0.0.1 laraxot.local" | sudo tee -a /etc/hosts
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
 
 ---
 
@@ -242,6 +273,7 @@ echo "127.0.0.1 laraxot.local" | sudo tee -a /etc/hosts
 2. Add to this index under appropriate category
 3. Update main index: [`../index.md`](../index.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 4. Update modules index: [`../../Modules/docs/DOCUMENTATION_INDEX.md`](../../Modules/docs/DOCUMENTATION_INDEX.md)
 5. Update themes index: [`../../Themes/docs/DOCUMENTATION_INDEX.md`](../../Themes/docs/DOCUMENTATION_INDEX.md)
 =======
@@ -252,6 +284,10 @@ echo "127.0.0.1 laraxot.local" | sudo tee -a /etc/hosts
 4. Update modules index: [`../../Modules/docs/DOCUMENTATION_INDEX.md`](../../Modules/docs/DOCUMENTATION_INDEX.md)
 5. Update themes index: [`../../Themes/docs/DOCUMENTATION_INDEX.md`](../../Themes/docs/DOCUMENTATION_INDEX.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+4. Update modules index: [`../../Modules/docs/DOCUMENTATION_INDEX.md`](../../Modules/docs/documentation_index.md)
+5. Update themes index: [`../../Themes/docs/DOCUMENTATION_INDEX.md`](../../Themes/docs/documentation_index.md)
 >>>>>>> laraxot/dev
 
 ### Review Schedule

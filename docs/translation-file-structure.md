@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -166,6 +170,7 @@ return [
 - [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
 - [Regole di Naming per i File di Traduzione](./translation-file-naming-rules.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Regole Generali per le Traduzioni](../../Lang/docs/translation_keys_rules.md)
 =======
 <<<<<<< HEAD
@@ -173,4 +178,7 @@ return [
 =======
 - [Regole Generali per le Traduzioni](../../Lang/docs/translation_keys_rules.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Regole Generali per le Traduzioni](../../lang/docs/translation_keys_rules.md)
 >>>>>>> laraxot/dev

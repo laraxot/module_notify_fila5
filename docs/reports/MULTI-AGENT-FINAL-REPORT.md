@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -222,7 +226,11 @@ fd4c8475 Add multi-agent collaboration issue template and docs
 
 ### GitHub Links
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Issue Template](docs/github/ISSUE_MULTI_AGENT_COLLABORATION.md)
+=======
+- [Issue Template](docs/github/issue_multi_agent_collaboration.md)
+>>>>>>> laraxot/dev
 =======
 - [Issue Template](docs/github/issue_multi_agent_collaboration.md)
 >>>>>>> laraxot/dev
@@ -232,17 +240,23 @@ fd4c8475 Add multi-agent collaboration issue template and docs
 
 ### Documentation
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Multi-Agent Guide](docs/MULTI_AGENT_COLLABORATION_GUIDE.md)
 - [GitHub Sync Rule](docs/GITHUB_SYNC_RULE.md)
 - [Multi-Agent Guide](../multi_agent_collaboration_guide.md)
 - [GitHub Sync Rule](../github_sync_rule.md)
 - [AI Rules](.qwen/AI_RULES_CRITICAL.md)
 =======
+=======
+>>>>>>> laraxot/dev
 - [Multi-Agent Guide](docs/multi_agent_collaboration_guide.md)
 - [GitHub Sync Rule](docs/github_sync_rule.md)
 - [Multi-Agent Guide](../multi_agent_collaboration_guide.md)
 - [GitHub Sync Rule](../github_sync_rule.md)
 - [AI Rules](.qwen/ai_rules_critical.md)
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 
 ---

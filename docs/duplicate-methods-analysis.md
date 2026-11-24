@@ -62,6 +62,7 @@ public function linkable(): void
 
 **Procedere con refactoring** - Alta confidenza e bassa complessità rendono questa ottimizzazione sicura.
 
+<<<<<<< HEAD
 ---
 
 title: "duplicate methods analysis"
@@ -110,6 +111,14 @@ public static function make(): self
 
 ---
 
+=======
+### 2. Metodo: `make`
+#### 📊 Analisi Refactoring
+##### ✅ Vantaggi
+##### ⚠️ Rischi e Considerazioni
+##### 💡 Raccomandazione
+
+>>>>>>> laraxot/dev
 ### 3. Metodo: `notifiable`
 
 **Tipo Refactoring**: `Trait` | **Complessità**: 🟢 Low | **Confidenza**: ✅ 100%
@@ -681,7 +690,10 @@ public function execute(string $prompt): CompletionData
 
 ---
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 ---
 
 ## Legenda
@@ -706,4 +718,7 @@ Indica quanto è probabile che il refactoring sia vantaggioso:
 - **70-89%**: Raccomandato
 - **50-69%**: Valutare caso per caso
 - **< 50%**: Richiede analisi dettagliata
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev

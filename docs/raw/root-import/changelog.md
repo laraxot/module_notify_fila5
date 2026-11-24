@@ -4,7 +4,11 @@ type: concept
 tags: [changelog]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -20,6 +24,7 @@ related:
   - "./files-created-session-007.md"
   - "./files-created-session-replikate.md"
 <<<<<<< HEAD
+<<<<<<< HEAD
   - "./firebase-1.md"
 =======
 <<<<<<< HEAD
@@ -27,6 +32,9 @@ related:
 =======
   - "./firebase-1.md"
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+  - "./firebase.md"
 >>>>>>> laraxot/dev
 ---
 

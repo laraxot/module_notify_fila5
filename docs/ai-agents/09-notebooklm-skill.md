@@ -16,6 +16,7 @@ discussions: []
 **Versione**: 1.3.0
 **Stato**: ✅ Installato (auth richiesta)
 
+<<<<<<< HEAD
 ---
 
 title: "09 NOTEBOOKLM SKILL"
@@ -34,6 +35,10 @@ Permette di interrogare notebook Google NotebookLM direttamente da Claude Code /
 
 ---
 
+=======
+## Cosa fa
+
+>>>>>>> laraxot/dev
 ## Setup (una tantum)
 
 ### 1. Installazione (già completata)

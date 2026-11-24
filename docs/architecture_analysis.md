@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -1810,6 +1814,7 @@ Monitoring:
 Frontend:
 [ ] Theme built (npm run build)
 <<<<<<< HEAD
+<<<<<<< HEAD
 niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 [ ] Asset buildati (`npm run build`) e serviti via symlink in `public_html/themes` (`npm run copy` obsoleto)
 =======
@@ -1819,6 +1824,9 @@ niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../larave
 =======
 niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 >>>>>>> .merge_file_HLa6bH
+>>>>>>> laraxot/dev
+=======
+niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 >>>>>>> laraxot/dev
 [ ] Dark mode tested
 [ ] Responsive design tested

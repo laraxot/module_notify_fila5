@@ -4,7 +4,11 @@ type: concept
 tags: [architecture, analysis]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -14,6 +18,7 @@ discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
+<<<<<<< HEAD
   - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
@@ -28,6 +33,13 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
+=======
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "./action-plan-immediate.md"
+  - "./00-index-documentation.md"
+  - "./absolute-completion-completamento-assoluto.md"
+>>>>>>> laraxot/dev
 status: draft
 ---
 
@@ -1827,6 +1839,7 @@ Monitoring:
 Frontend:
 [ ] Theme built (npm run build)
 <<<<<<< HEAD
+<<<<<<< HEAD
 niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 [ ] Asset buildati (`npm run build`) e serviti via symlink in `public_html/themes` (`npm run copy` obsoleto)
 =======
@@ -1836,6 +1849,9 @@ niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../larave
 =======
 niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 >>>>>>> .merge_file_cTz6wq
+>>>>>>> laraxot/dev
+=======
+niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 >>>>>>> laraxot/dev
 [ ] Dark mode tested
 [ ] Responsive design tested

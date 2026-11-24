@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -327,6 +331,7 @@ php artisan tinker
 ### **Documentazione Tecnica**
 - [Documentazione Spatie Mail Templates](https://github.com/spatie/laravel-database-mail-templates)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Gestione Traduzioni](../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 =======
 <<<<<<< HEAD
@@ -334,6 +339,9 @@ php artisan tinker
 =======
 - [Gestione Traduzioni](../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Gestione Traduzioni](../Lang/docs/translation_keys_best_practices.md)
 >>>>>>> laraxot/dev
 - [Configurazione Email](../../../docs/email-configuration.md)
 - [SaluteOra: Missing Mail Template Error](../../SaluteOra/project_docs/errori/missing-mail-template-spatiemail.md) - **URGENT**
@@ -344,6 +352,7 @@ php artisan tinker
 ### **Documentazione Tecnica**
 - [Documentazione Spatie Mail Templates](https://github.com/spatie/laravel-database-mail-templates)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Gestione Traduzioni](../Lang/project_docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 =======
 <<<<<<< HEAD
@@ -351,6 +360,9 @@ php artisan tinker
 =======
 - [Gestione Traduzioni](../Lang/project_docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Gestione Traduzioni](../Lang/project_docs/translation_keys_best_practices.md)
 >>>>>>> laraxot/dev
 - [Configurazione Email](../../../project_docs/email-configuration.md)
 - [Documentazione Traduzioni](./translations.md)
@@ -360,6 +372,7 @@ php artisan tinker
 - [Notification Channels Implementation](./notification_channels_implementation.md)
 - [SMS Implementation](./sms_implementation.md)
 - [Troubleshooting](./troubleshooting.md)
+<<<<<<< HEAD
 
 ---
 
@@ -374,3 +387,5 @@ discussions: []
 **Ultimo aggiornamento**: 26 Giugno 2025  
 **Status**: Aggiornato per errore critico MissingMailTemplate  
 **Priorità**: URGENT - Fix sistema registrazione
+=======
+>>>>>>> laraxot/dev

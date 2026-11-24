@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -21,6 +25,7 @@ discussions: []
 **Status**: 🟠 EXECUTION IN PROGRESS  
 **Target**: segnalazioni-elenco → 90% HTML parity
 
+<<<<<<< HEAD
 ---
 
 title: "readme phase 1 execution"
@@ -47,6 +52,10 @@ discussions: []
 
 ---
 
+=======
+## 🎯 QUICK ORIENTATION
+
+>>>>>>> laraxot/dev
 ## 📚 DOCUMENT NAVIGATION
 
 ### 🎯 STATUS & COORDINATION (START HERE)
@@ -62,6 +71,7 @@ discussions: []
 | **PHASE-1-STRATEGY.md** | Complete research & strategy | 20 min |
 | **GSD-PHASE-1-EXECUTION.md** | Execution plan with all 6 subtasks | 15 min |
 <<<<<<< HEAD
+<<<<<<< HEAD
 | **00-index.md** | Master documentation index | 10 min |
 =======
 <<<<<<< HEAD
@@ -69,6 +79,9 @@ discussions: []
 =======
 | **00-index.md** | Master documentation index | 10 min |
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+| **00-INDEX.md** | Master documentation index | 10 min |
 >>>>>>> laraxot/dev
 
 ### 🔧 TOOLS & SCRIPTS
@@ -89,6 +102,7 @@ laravel/Themes/Sixteen/docs/
 ├─ PHASE-1-STRATEGY.md                    (strategy)
 ├─ GSD-PHASE-1-EXECUTION.md               (execution plan)
 <<<<<<< HEAD
+<<<<<<< HEAD
 ├─ 00-index.md                            (master index)
 =======
 <<<<<<< HEAD
@@ -96,6 +110,9 @@ laravel/Themes/Sixteen/docs/
 =======
 ├─ 00-index.md                            (master index)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+├─ 00-INDEX.md                            (master index)
 >>>>>>> laraxot/dev
 ├─ PHASE-1-EXECUTION-STATUS.md            (progress tracking)
 ├─ body-structure-comparison/
@@ -149,6 +166,7 @@ laravel/Themes/Sixteen/docs/
 **Subtask 6** (LATER):
 - ⏳ Input: Final comparison results from Subtask 5
 <<<<<<< HEAD
+<<<<<<< HEAD
 - 📝 Create: PHASE-1-COMPLETION-REPORT.md
 =======
 <<<<<<< HEAD
@@ -156,6 +174,9 @@ laravel/Themes/Sixteen/docs/
 =======
 - 📝 Create: PHASE-1-COMPLETION-REPORT.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- 📝 create: phase-1-completion-report.md
 >>>>>>> laraxot/dev
 - 🔄 Update: 00-index.md with Phase 1 status
 
@@ -273,6 +294,7 @@ PHASE 1 WORKFLOW (as of 07:50 UTC)
 - Report progress: ✅ Complete / 🟠 In Progress / ⏳ Blocked
 - Share blockers/questions immediately
 <<<<<<< HEAD
+<<<<<<< HEAD
 - Update PHASE-1-EXECUTION-STATUS.md
 
 =======
@@ -282,6 +304,9 @@ PHASE 1 WORKFLOW (as of 07:50 UTC)
 - Update PHASE-1-EXECUTION-STATUS.md
 
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- update phase-1-execution-status.md
 >>>>>>> laraxot/dev
 ### Handoffs (Between Subtasks)
 - Previous agent: Notify next agent + share deliverables
@@ -301,6 +326,7 @@ Before starting your subtask:
 
 **All Agents**:
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [ ] Read PHASE-1-EXECUTION-STATUS.md
 =======
 <<<<<<< HEAD
@@ -308,6 +334,9 @@ Before starting your subtask:
 =======
 - [ ] Read PHASE-1-EXECUTION-STATUS.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [ ] read phase-1-execution-status.md
 >>>>>>> laraxot/dev
 - [ ] Understand the 6 subtasks and dependencies
 - [ ] Know the translation pattern
@@ -320,14 +349,18 @@ Before starting your subtask:
 
 **Researcher**:
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 - [ ] read subtask-2-analysis-workflow.md
 - [ ] have template ready: phase-1-findings-template.md
 - [ ] Understand gap categorization (HIGH/MEDIUM/LOW)
 
 **Executor #2**:
 - [ ] read executor-2-subtasks-3-4.md
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 - [ ] Read SUBTASK-2-ANALYSIS-WORKFLOW.md
@@ -340,6 +373,8 @@ Before starting your subtask:
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
 - [ ] Understand blade template structure
 - [ ] Know JSON requirements
 - [ ] Have translation keys checklist ready
@@ -350,14 +385,18 @@ Before starting your subtask:
 
 **For questions about**:
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 - **strategy**: phase-1-strategy.md
 - **execution**: gsd-phase-1-execution.md
 - **Tools**: bashscripts/docs/html/index.md
 - **blade fixes**: executor-2-subtasks-3-4.md
 - **analysis**: subtask-2-analysis-workflow.md
 - **status**: phase-1-execution-status.md
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 - **Strategy**: PHASE-1-STRATEGY.md
@@ -371,10 +410,13 @@ Before starting your subtask:
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
 **Common Questions**:
 - "Why this approach?" → PHASE-1-STRATEGY.md § Executive Summary
 - "What's my task?" → Your role guide above
 - "Where's the output?" → Output Locations section
+<<<<<<< HEAD
 <<<<<<< HEAD
 - "What's the parity score?" → Wait for Subtask 1, then check PHASE-1-EXECUTION-STATUS.md
 
@@ -385,6 +427,9 @@ Before starting your subtask:
 - "What's the parity score?" → Wait for Subtask 1, then check PHASE-1-EXECUTION-STATUS.md
 
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- "what's the parity score?" → wait for subtask 1, then check phase-1-execution-status.md
 >>>>>>> laraxot/dev
 ---
 
@@ -451,6 +496,11 @@ Before starting your subtask:
 | Strategy | PHASE-1-STRATEGY.md | laravel/Themes/Sixteen/docs/ | ✅ DONE |
 | Execution Plan | GSD-PHASE-1-EXECUTION.md | laravel/Themes/Sixteen/docs/ | ✅ DONE |
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+| Master Index | 00-INDEX.md | laravel/Themes/Sixteen/docs/ | ✅ DONE |
+| Tool Docs | bashscripts/docs/html/INDEX.md | bashscripts/docs/html/ | ✅ DONE |
+>>>>>>> laraxot/dev
 =======
 | Master Index | 00-INDEX.md | laravel/Themes/Sixteen/docs/ | ✅ DONE |
 | Tool Docs | bashscripts/docs/html/INDEX.md | bashscripts/docs/html/ | ✅ DONE |

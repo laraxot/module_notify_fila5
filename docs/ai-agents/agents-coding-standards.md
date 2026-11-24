@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -32,6 +36,7 @@ Standard di codifica PHP e naming conventions.
 ### PHPDoc
 - Use **PHPDoc blocks** for class documentation (avoid inline comments)
 
+<<<<<<< HEAD
 ---
 
 title: "agents coding standards"
@@ -54,6 +59,10 @@ discussions: []
 
 ---
 
+=======
+## Naming Conventions
+
+>>>>>>> laraxot/dev
 ## Import Organization
 
 ```php
@@ -191,6 +200,7 @@ enum Status: string implements HasLabel, HasColor {
 - [code-style.md](./code-style.md) - Più dettagliato
 - [critical-rules.md](./critical-rules.md) - Regole critiche
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 =======
@@ -201,6 +211,10 @@ enum Status: string implements HasLabel, HasColor {
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [AGENTS.md originale](../../agents.md)
+- [agents.md originale](../../agents.md)
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)
 

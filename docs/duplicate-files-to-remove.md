@@ -111,6 +111,7 @@ rm Modules/Notify/resources/views/emails/templates/widgets/newfeaturestart.blade
 git add -A
 git commit -m "fix: remove lowercase duplicate files (case sensitivity compliance)"
 ```
+<<<<<<< HEAD
 
 ---
 
@@ -126,3 +127,5 @@ discussions: []
 - [Xot File Naming Rules](../../xot/docs/file-naming-case-sensitivity.md)
 - [Bashscripts Location Policy](../../xot/docs/bashscripts-location-policy.md)
 
+=======
+>>>>>>> laraxot/dev

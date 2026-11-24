@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -32,6 +36,7 @@ updated: 2026-11-23
 - [filament-array-typing.mdc](../.cursor/rules/filament-array-typing.mdc)
 - [critical-rules-and-memories](../laravel/Modules/Xot/docs/critical-rules-and-memories.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [AGENTS.md](../AGENTS.md)
 =======
 <<<<<<< HEAD
@@ -39,4 +44,7 @@ updated: 2026-11-23
 =======
 - [AGENTS.md](../AGENTS.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [agents.md](../agents.md)
 >>>>>>> laraxot/dev

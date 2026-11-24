@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -19,6 +23,7 @@ discussions: []
 **Last Updated**: 2026-03-26
 **Status**: ✅ Auto-generated
 
+<<<<<<< HEAD
 ---
 
 title: "00 index"
@@ -39,6 +44,10 @@ discussions: []
 
 ---
 
+=======
+## 📊 Statistics
+
+>>>>>>> laraxot/dev
 ## 📁 Files in This Directory
 
 - [key-documentation-references](key-documentation-references.md)
@@ -51,6 +60,7 @@ discussions: []
 ## 🔗 Cross-References
 
 - [📋 Parent Directory](bashscripts/ai/.agents/docs/agents-guide/00-index.md)
+<<<<<<< HEAD
 <<<<<<< HEAD
 - [📋 Master Index](bashscripts/ai/.agents/00-MASTER-INDEX.md)
 - [📋 Rules Index](../rules/00-index.md)
@@ -65,6 +75,11 @@ discussions: []
 - [📋 Rules Index](../rules/00-index.md)
 - [📋 Skills Index](../skills/00-MASTER-INDEX.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [📋 Master Index](bashscripts/ai/.agents/00-master-index.md)
+- [📋 Rules Index](../rules/00-index.md)
+- [📋 Skills Index](../skills/00-master-index.md)
 >>>>>>> laraxot/dev
 - [📋 Workflows Index](../workflows/00-index.md)
 - [📋 Guidelines Index](../guidelines/00-index.md)

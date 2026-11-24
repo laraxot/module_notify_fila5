@@ -1,5 +1,6 @@
 ---
 <<<<<<< HEAD
+<<<<<<< HEAD
 issues: []
 discussions: []
 title: "super-admin-setup-fix-2025-10-15"
@@ -9,6 +10,8 @@ created: 2026-07-14
 updated: 2026-07-14
 qmd: "super-admin-setup-fix-2025-10-15 deprecated"
 =======
+=======
+>>>>>>> laraxot/dev
 title: "super admin setup fix 2025 10"
 type: note
 tags: [documentation]
@@ -17,6 +20,9 @@ updated: 2026-11-23
 qmd: "super admin setup fix 2025 10"
 issues: []
 discussions: []
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 status: deprecated
 related:
@@ -27,8 +33,11 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -492,6 +501,7 @@ Il setup del super-admin è un passaggio critico per iniziare a utilizzare l'app
 > **"Automatizza ciò che ripeti"**  
 > Script di setup per velocizzare il processo
 
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
@@ -502,4 +512,6 @@ Il setup del super-admin è un passaggio critico per iniziare a utilizzare l'app
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

@@ -394,6 +394,7 @@ LaravelLocalization::getLocalizedURL($locale, null, [], true)
 // WRONG
 url('/en/path')
 ```
+<<<<<<< HEAD
 
 ---
 
@@ -405,3 +406,5 @@ updated: 2026-09-26
 qmd: "critical architecture rules"
 issues: []
 discussions: []
+=======
+>>>>>>> laraxot/dev

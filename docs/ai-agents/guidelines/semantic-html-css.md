@@ -16,6 +16,7 @@ discussions: []
 **Status**: ✅ PRODUCTION READY  
 **Priority**: HIGH
 
+<<<<<<< HEAD
 ---
 
 title: "semantic html css"
@@ -38,6 +39,10 @@ discussions: []
 
 ---
 
+=======
+## 🎯 Philosophy
+
+>>>>>>> laraxot/dev
 ## 📚 What are Semantic Elements?
 
 ### Definition

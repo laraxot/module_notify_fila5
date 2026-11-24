@@ -1,7 +1,10 @@
 ---
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 title: "modules validation report 2025 10"
 type: note
 tags: [documentation]
@@ -737,6 +740,7 @@ We have successfully validated **2 major Laravel modules** at **PHPStan Level 9*
 *Status: ✅ **PERFECT - TOP 5% QUALITY***
 
 **END OF VALIDATION REPORT** 🏆
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 issues: []
@@ -763,4 +767,6 @@ related:
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

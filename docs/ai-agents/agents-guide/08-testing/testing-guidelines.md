@@ -15,6 +15,7 @@ discussions: []
 - Use `DatabaseTransactions` (NOT `RefreshDatabase`)
 - Test business logic via Actions
 - Feature tests for user flows
+<<<<<<< HEAD
 
 ---
 
@@ -26,3 +27,5 @@ updated: 2026-09-26
 qmd: "testing guidelines"
 issues: []
 discussions: []
+=======
+>>>>>>> laraxot/dev

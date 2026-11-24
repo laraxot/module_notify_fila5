@@ -14,6 +14,7 @@ discussions: []
 **Generated:** 2025-10-01 19:44:11  
 **Analyzer:** Super Mucca 🐮
 
+<<<<<<< HEAD
 ---
 
 title: "cyclomatic complexity report"
@@ -36,6 +37,10 @@ discussions: []
 
 ---
 
+=======
+## 📊 Summary Statistics
+
+>>>>>>> laraxot/dev
 ## 🎯 Cyclomatic Complexity Overview
 
 ### What is Cyclomatic Complexity?
@@ -100,7 +105,10 @@ These methods should be considered for refactoring:
 
 ### Priority:
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 ---
 
 ## 📚 References

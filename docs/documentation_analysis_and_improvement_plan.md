@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -19,6 +23,7 @@ discussions: []
 **Status**: Active  
 **Owner**: Architecture Team
 
+<<<<<<< HEAD
 ---
 
 title: "documentation analysis and improvement plan"
@@ -52,6 +57,12 @@ The FixCity platform has extensive documentation across modules and themes, but 
 
 ---
 
+=======
+## 📊 Executive Summary
+### Current State
+### Statistics
+
+>>>>>>> laraxot/dev
 ## 🔍 Detailed Analysis
 
 ### 1. Blog Module (`laravel/Modules/Blog/docs/`)
@@ -178,6 +189,7 @@ The FixCity platform has extensive documentation across modules and themes, but 
 3. **Update Governance**
    - Finalize documentation governance
 <<<<<<< HEAD
+<<<<<<< HEAD
    - Add to AGENTS.md
    - Add to AGENTS.md
 =======
@@ -187,6 +199,9 @@ The FixCity platform has extensive documentation across modules and themes, but 
    - Add to AGENTS.md
    - Add to AGENTS.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+   - add to agents.md
 >>>>>>> laraxot/dev
    - Add to .windsurfrules
 
@@ -427,6 +442,7 @@ echo "  snake_case: $(find laravel/Modules/*/docs/ -name '*_*.md' | wc -l)"
 
 - [DOCUMENTATION_GOVERNANCE.md](documentation_governance.md) - Governance framework
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
 =======
@@ -437,6 +453,10 @@ echo "  snake_case: $(find laravel/Modules/*/docs/ -name '*_*.md' | wc -l)"
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [AGENTS.md](../../../agents.md) - Agent guidelines
+- [agents.md](../../../agents.md) - Agent guidelines
 >>>>>>> laraxot/dev
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
 

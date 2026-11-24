@@ -93,6 +93,7 @@ dependencies:
     - story-tmpl.yaml
 ```
 
+<<<<<<< HEAD
 
 ---
 
@@ -111,3 +112,6 @@ discussions: []
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
 
+=======
+## Cross-References
+>>>>>>> laraxot/dev

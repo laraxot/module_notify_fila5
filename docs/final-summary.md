@@ -4,7 +4,11 @@ type: concept
 tags: [final, summary]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -14,6 +18,7 @@ discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
+<<<<<<< HEAD
   - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
@@ -28,6 +33,13 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
+=======
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "./action-plan-immediate.md"
+  - "./00-index-documentation.md"
+  - "./absolute-completion-completamento-assoluto.md"
+>>>>>>> laraxot/dev
 status: draft
 ---
 
@@ -54,6 +66,7 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 3. ✅ **quick-start.md** - Guida rapida sviluppatori con regole Laraxot
 4. ✅ **project-completion-status.md** - Tracking avanzamento progetto
 <<<<<<< HEAD
+<<<<<<< HEAD
 5. ✅ **excellence-2025.md** - Visione eccellenza e obiettivi
 =======
 <<<<<<< HEAD
@@ -61,6 +74,9 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 =======
 5. ✅ **excellence-2025.md** - Visione eccellenza e obiettivi
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+5. ✅ **excellence-year-note-snake.md** - Visione eccellenza e obiettivi
 >>>>>>> laraxot/dev
 6. ✅ **WORK-COMPLETED-.md.md** - Riepilogo tecnico aggiornamenti
 
@@ -149,6 +165,7 @@ base_ptv_fila5/
 │   ├── quick-start.md                  ✅ Guida rapida
 │   ├── roadmap-status-summary.md       ✅ Status master
 <<<<<<< HEAD
+<<<<<<< HEAD
 │   ├── excellence-2025.md              ✅ Visione eccellenza
 =======
 <<<<<<< HEAD
@@ -156,6 +173,9 @@ base_ptv_fila5/
 =======
 │   ├── excellence-2025.md              ✅ Visione eccellenza
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+│   ├── excellence-year-note-snake.md              ✅ Visione eccellenza
 >>>>>>> laraxot/dev
 │   ├── project-completion-status.md    ✅ Tracking progetto
 │   ├── final-summary.md                ✅ Questo file
@@ -361,6 +381,7 @@ Il progetto FixCity ha raggiunto un livello di documentazione e organizzazione e
 - [x] documentation-index.md creato
 - [x] quick-start.md creato
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] excellence-2025.md creato
 =======
 <<<<<<< HEAD
@@ -368,6 +389,9 @@ Il progetto FixCity ha raggiunto un livello di documentazione e organizzazione e
 =======
 - [x] excellence-2025.md creato
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] excellence-year-note-snake.md creato
 >>>>>>> laraxot/dev
 - [x] project-completion-status.md creato
 

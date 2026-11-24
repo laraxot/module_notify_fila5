@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -18,6 +22,7 @@ discussions: []
 Analisi dei competitor di prediction market.
 Analisi dei competitor di forecast market.
 
+<<<<<<< HEAD
 ---
 
 title: "qwen competitors"
@@ -45,6 +50,11 @@ discussions: []
 
 ---
 
+=======
+## 🎯 Competitor Analysis
+### Polymarket (Leader)
+
+>>>>>>> laraxot/dev
 ### Kalshi
 
 | Feature | Presente |
@@ -103,6 +113,7 @@ discussions: []
 
 - [Indice QWEN](./qwen-split-index.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [qwen.md originale](../../qwen.md)
 =======
 <<<<<<< HEAD
@@ -110,5 +121,8 @@ discussions: []
 =======
 - [qwen.md originale](../../qwen.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [QWEN.md originale](../../qwen.md)
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)

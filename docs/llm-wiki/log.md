@@ -15,6 +15,7 @@ discussions: []
 > **Purpose**: Append-only chronological record of wiki activity
 > **Created**: 2026-04-15
 
+<<<<<<< HEAD
 ---
 
 title: "log"
@@ -38,5 +39,8 @@ discussions: []
 - Commit: docs: initialize Notify module wiki
 
 ---
+=======
+## [2026-04-15] maintenance | Initial wiki setup
+>>>>>>> laraxot/dev
 
 _Log entries appended chronologically below_

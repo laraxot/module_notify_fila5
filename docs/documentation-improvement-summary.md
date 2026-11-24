@@ -1,7 +1,10 @@
 ---
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 title: "documentation improvement summary 2026 03"
 type: note
 tags: [documentation]
@@ -362,6 +365,7 @@ ls laravel/.github/skills/documentation-management/SKILL.md
 **Priority**: High
 
 *This summary is maintained in git. For latest status, check repository.*
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 issues: []
@@ -388,4 +392,6 @@ related:
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

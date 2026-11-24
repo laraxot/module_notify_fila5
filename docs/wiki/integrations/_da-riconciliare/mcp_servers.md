@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -146,6 +150,7 @@ MCP (Model Context Protocol) servers provide AI assistants with persistent memor
   - `qmd embed` - Generate vector embeddings
 - **MCP**: `qmd mcp` (stdio transport)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - **Docs**: [qmd-local-docs-search.md](../../../project/qmd-local-docs-search.md)
 - **Docs**: [qmd-local-docs-search.md](../../../project/qmd-local-docs-search.md)
 =======
@@ -155,6 +160,9 @@ MCP (Model Context Protocol) servers provide AI assistants with persistent memor
 - **Docs**: [qmd-local-docs-search.md](../../../project/qmd-local-docs-search.md)
 - **Docs**: [qmd-local-docs-search.md](../../../project/qmd-local-docs-search.md)
 >>>>>>> .merge_file_6wESuZ
+>>>>>>> laraxot/dev
+=======
+- **Docs**: [qmd-local-docs-search.md](../../../project/qmd-local-docs-search.md)
 >>>>>>> laraxot/dev
 
 ## Configuration

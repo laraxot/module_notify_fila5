@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -17,6 +21,7 @@ discussions: []
 
 Action Execution Rules - Spatie Queueable Actions.
 
+<<<<<<< HEAD
 ---
 
 title: "gemini action patterns"
@@ -50,6 +55,13 @@ app(CreatePersonalAccessClientAction::class)->execute($data);
 
 ---
 
+=======
+## Regola 1: Il Metodo Pubblico è SEMPRE `execute()`
+### ❌ SBAGLIATO
+### ✅ CORRETTO
+### Perché?
+
+>>>>>>> laraxot/dev
 ## Regola 2: Mai Dependency Injection Pesante
 
 ### ❌ SBAGLIATO
@@ -148,6 +160,7 @@ Alcune eccezioni sono pragmaticamente accettabili:
 - [Indice GEMINI](./gemini-split-index.md)
 - [queueable-actions.md](./queueable-actions.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [gemini.md originale](../../gemini.md)
 =======
 <<<<<<< HEAD
@@ -155,5 +168,8 @@ Alcune eccezioni sono pragmaticamente accettabili:
 =======
 - [gemini.md originale](../../gemini.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [GEMINI.md originale](../../gemini.md)
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)

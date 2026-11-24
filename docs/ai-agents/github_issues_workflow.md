@@ -13,6 +13,7 @@ discussions: []
 
 **CRITICAL RULE**: GitHub Issues e Discussions si creano **ONLINE** su GitHub, NON come file locali!
 
+<<<<<<< HEAD
 ---
 
 title: "github issues workflow"
@@ -32,6 +33,10 @@ discussions: []
 
 ---
 
+=======
+## Repository
+
+>>>>>>> laraxot/dev
 ## ✅ CORRECT: Create Issues Online
 
 ### Method 1: GitHub Web Interface

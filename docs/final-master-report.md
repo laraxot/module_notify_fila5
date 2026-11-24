@@ -4,7 +4,11 @@ type: concept
 tags: [final, master, report]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -14,6 +18,7 @@ discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
+<<<<<<< HEAD
   - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
@@ -28,6 +33,13 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
+=======
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "./action-plan-immediate.md"
+  - "./00-index-documentation.md"
+  - "./absolute-completion-completamento-assoluto.md"
+>>>>>>> laraxot/dev
 status: draft
 ---
 
@@ -48,6 +60,7 @@ status: draft
 3. quick-start.md
 4. project-completion-status.md
 <<<<<<< HEAD
+<<<<<<< HEAD
 5. excellence-2025.md
 =======
 <<<<<<< HEAD
@@ -55,6 +68,9 @@ status: draft
 =======
 5. excellence-2025.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+5. excellence-year-note-snake.md
 >>>>>>> laraxot/dev
 6. final-summary.md
 7. WORK-COMPLETED-.md.md
@@ -263,6 +279,7 @@ base_ptv_fila5/
 │   ├── documentation-index.md
 │   ├── quick-start.md
 <<<<<<< HEAD
+<<<<<<< HEAD
 │   ├── excellence-2025.md
 =======
 <<<<<<< HEAD
@@ -270,6 +287,9 @@ base_ptv_fila5/
 =======
 │   ├── excellence-2025.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+│   ├── excellence-year-note-snake.md
 >>>>>>> laraxot/dev
 │   ├── gap-analysis-implementation.md
 │   ├── perfection-plan.md

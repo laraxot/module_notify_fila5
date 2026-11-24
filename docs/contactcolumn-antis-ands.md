@@ -137,6 +137,7 @@ private function formatContacts(Client $record): string
 4. [ ] Refactoring ContactColumn.php con pattern corretto
 5. [ ] Testing della soluzione corretta
 6. [ ] Validazione conformità alle memorie
+<<<<<<< HEAD
 
 ---
 
@@ -154,3 +155,5 @@ discussions: []
 **LEZIONE**: SEMPRE studiare docs/memories prima di implementare  
 
 *Errori identificati e documentati per prevenzione futura*
+=======
+>>>>>>> laraxot/dev

@@ -1,7 +1,10 @@
 ---
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 title: "final completion report 2025 10"
 type: note
 tags: [documentation]
@@ -673,6 +676,7 @@ Con questa base solida, FixCity è pronta per:
 *"With Super Cow powers, even the impossible becomes possible!"*
 
 **END OF REPORT** ✅
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 issues: []
@@ -699,4 +703,6 @@ related:
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

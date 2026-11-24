@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -26,6 +30,7 @@ tests/
 └── Modules/*/tests/   # Module-specific tests
 ```
 
+<<<<<<< HEAD
 ---
 
 title: "agents testing standards"
@@ -57,6 +62,10 @@ it('rejects invalid email', function () {
 
 ---
 
+=======
+## Pest Testing Format
+
+>>>>>>> laraxot/dev
 ## Filament Testing
 
 ```php
@@ -104,6 +113,7 @@ Prima di ogni commit:
 - [testing.md](./testing.md) - Più dettagliato
 - [pest-testing.md](./pest-testing.md) - Guida Pest
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 =======
@@ -114,5 +124,9 @@ Prima di ogni commit:
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [AGENTS.md originale](../../agents.md)
+- [agents.md originale](../../agents.md)
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)

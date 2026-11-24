@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -378,6 +382,7 @@ Prima di usare `LangBase*`:
 
 ### Documentazione Interna
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
 - [Lang Module README](../../../lang/docs/README.md)
@@ -405,4 +410,8 @@ discussions: []
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Lang Module README](../../../lang/docs/README.md)
+- [Filament Panel Configuration](../../../xot/docs/filament/panel-configuration.md)
 >>>>>>> laraxot/dev

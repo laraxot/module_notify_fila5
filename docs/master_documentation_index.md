@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -70,6 +74,7 @@ status: draft
 ### 📊 Reports
 - [Status Reports](./reports/README.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Quality Reports](roadmap/quality.md)
 - [Quality Reports](./roadmap/quality.md)
 =======
@@ -79,6 +84,10 @@ status: draft
 - [Quality Reports](roadmap/quality.md)
 - [Quality Reports](./roadmap/quality.md)
 >>>>>>> .merge_file_44X0Lb
+>>>>>>> laraxot/dev
+=======
+- [Quality Reports](roadmap/quality.md)
+- [Quality Reports](./roadmap/quality.md)
 >>>>>>> laraxot/dev
 - [Performance Reports](./reports/performance.md)
 

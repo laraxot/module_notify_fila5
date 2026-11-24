@@ -369,6 +369,7 @@ kilo chat --model "google/gemini-2.5-pro"
 - [BMAD Integration](docs/project/bmad-gsd-ralph-integration.md)
 - [NotebookLM Integration](docs/project/notebooklm-integration.md)
 - [OpenViking Integration](docs/openviking-integration.md)
+<<<<<<< HEAD
 
 ---
 
@@ -383,3 +384,5 @@ discussions: []
 **Last Updated**: 2026-03-30  
 **Configuration Version**: 1.0.0  
 **Status**: ✅ Active
+=======
+>>>>>>> laraxot/dev

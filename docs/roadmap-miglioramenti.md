@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -29,6 +33,7 @@ documenti per ogni file di codice. Questo non è un modulo ben documentato, è
 un modulo che ha smesso di distinguere fra scrivere e ricordare. Prova
 diretta, senza bisogno di aprirli: nella sola root di `docs/` convivono
 <<<<<<< HEAD
+<<<<<<< HEAD
 `00-index.md`, `00-index-1.md`, `00-index-2.md` e `00-index.md` — quattro
 =======
 <<<<<<< HEAD
@@ -36,6 +41,9 @@ diretta, senza bisogno di aprirli: nella sola root di `docs/` convivono
 =======
 `00-index.md`, `00-index-1.md`, `00-index-2.md` e `00-index.md` — quattro
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+`00-index.md`, `00-index-1.md`, `00-index-2.md` e `00-INDEX.md` — quattro
 >>>>>>> laraxot/dev
 indici per un unico modulo, nessuno dei quattro probabilmente aggiornato
 dopo la nascita degli altri tre. E poi `absolute-completion.md` insieme ad

@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -46,6 +50,7 @@ Consolidated from **35** individual files.
 - [Notification System](#notification-system)
 - [Notification System Behavior](#notification_behavior)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [<<<<<<< HEAD](#notification_channels_implementation)
 - [Errori Comuni nelle Notifiche](#notification_errors)
 - [<<<<<<< HEAD](#notification_providers_guide)
@@ -59,6 +64,11 @@ Consolidated from **35** individual files.
 - [Errori Comuni nelle Notifiche](#notification_errors)
 - [<<<<<<< HEAD](#notification_providers_guide)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [notification channels implementation](#notification_channels_implementation)
+- [Errori Comuni nelle Notifiche](#notification_errors)
+- [notification providers guide](#notification_providers_guide)
 >>>>>>> laraxot/dev
 - [Sistema di Notifiche](#notifications-system)
 - [https://medium.com/@peterhrobar/push-notifications-with-laravel-61049ab9aec6](#notifications)
@@ -94,7 +104,10 @@ Rimosse in questo modulo: `_docs/`, `scripts/`, `bashscripts/`, `docs/archive|ar
 *Consolidated from: `no-hardcoded-language-religion.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 **Status**: Active
@@ -613,7 +626,10 @@ Amen.
 *Consolidated from: `no-http-controllers.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Rule
@@ -701,7 +717,10 @@ This keeps the HTTP surface in Folio (the correct location) while the business l
 *Consolidated from: `no-notification-tracking-controller-rule.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 Nel modulo Notify non deve esistere `app/Http/Controllers/NotificationTrackingController.php`.
@@ -723,7 +742,10 @@ Conseguenza operativa:
 *Consolidated from: `no-notification-tracking-controller.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Regola
@@ -754,7 +776,10 @@ La sua ricomparsa va trattata come regressione architetturale, non come semplice
 *Consolidated from: `no-orphan-http-controllers.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Regola
@@ -800,8 +825,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1194,8 +1222,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1359,7 +1390,10 @@ pipx run notebooklm-py playwright install chromium
 *Consolidated from: `notes.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Architettura
@@ -1529,8 +1563,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1625,7 +1662,10 @@ public function via($notifiable)
 *Consolidated from: `notification-behavior.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Notification Channels Behavior
@@ -1717,7 +1757,10 @@ public function via($notifiable)
 *Consolidated from: `notification-bulk-action-implementation.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 **Date**: 18 Dicembre 2025
@@ -1866,7 +1909,10 @@ After implementation, users can:
 *Consolidated from: `notification-channels-implementation.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 Questo documento descrive l'architettura e l'implementazione dei canali di notifica nel progetto <nome progetto>, con particolare attenzione al pattern Factory utilizzato.
@@ -2049,8 +2095,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -2203,7 +2252,10 @@ L'architettura implementata facilita la manutenibilità:
 L'implementazione dei canali di notifica  segue un'architettura coerente e ben strutturata, basata sul pattern Factory. Questo approccio garantisce separazione delle responsabilità, riutilizzabilità, testabilità e manutenibilità, facilitando l'estensione del sistema con nuovi provider e tipi di comunicazione.
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Collegamenti a Documentazione Correlata
@@ -2227,7 +2279,10 @@ L'implementazione dei canali di notifica  segue un'architettura coerente e ben s
 *Consolidated from: `notification-channels-implementation.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 Questo documento descrive l'architettura e l'implementazione dei canali di notifica nel progetto , con particolare attenzione al pattern Factory utilizzato.
@@ -2378,7 +2433,10 @@ L'architettura implementata facilita la manutenibilità:
 L'implementazione dei canali di notifica  segue un'architettura coerente e ben strutturata, basata sul pattern Factory. Questo approccio garantisce separazione delle responsabilità, riutilizzabilità, testabilità e manutenibilità, facilitando l'estensione del sistema con nuovi provider e tipi di comunicazione.
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Collegamenti a Documentazione Correlata
@@ -2391,7 +2449,10 @@ L'implementazione dei canali di notifica  segue un'architettura coerente e ben s
 - [Risoluzione dei Problemi](./troubleshooting.md)
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -2419,8 +2480,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -2595,7 +2659,10 @@ class YourNotification extends Notification
 *Consolidated from: `notification-errors.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Errore Destinatario Mancante
@@ -2767,7 +2834,10 @@ class YourNotification extends Notification
 *Consolidated from: `notification-implementation.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Overview
@@ -2832,7 +2902,10 @@ Vedi: [Actions Calling Actions Pattern](./actions-calling-actions-pattern.md)
 Vedi: [Actions Calling Actions Pattern](../../actions-calling-actions-pattern.md)
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -2842,7 +2915,10 @@ Vedi: [Actions Calling Actions Pattern](../../actions-calling-actions-pattern.md
 *Consolidated from: `notification-providers-guide.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 Questo documento fornisce una panoramica completa dell'architettura standardizzata per tutti i provider di notifiche supportati nel modulo Notify di <nome progetto>.
@@ -3008,8 +3084,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -3149,12 +3228,15 @@ Per implementazioni specifiche, vedere i documenti:
 - [PROVIDER_ACTIONS_architecture.md](./provider-actions-architecture.md)
 - [SMS_ACTIONS_PATTERN.md](./sms-actions-pattern.md)
 - [WHATSAPP_PROVIDER_architecture.md](./whatsapp-provider-architecture.md)
+<<<<<<< HEAD
 - [PROVIDER_ACTIONS_architecture.md](./provider-actions-architecture.md)
 - [SMS_ACTIONS_PATTERN.md](./sms-actions-pattern.md)
 - [WHATSAPP_PROVIDER_architecture.md](./whatsapp-provider-architecture.md)
 - [PROVIDER_ACTIONS_architecture.md](../../provider-actions-architecture.md)
 - [SMS_ACTIONS_PATTERN.md](../../sms-actions-pattern.md)
 - [WHATSAPP_PROVIDER_architecture.md](../../whatsapp-provider-architecture.md)
+=======
+>>>>>>> laraxot/dev
 - [PROVIDER_ACTIONS_architecture.md](../../provider-actions-architecture.md)
 - [SMS_ACTIONS_PATTERN.md](../../sms-actions-pattern.md)
 - [WHATSAPP_PROVIDER_architecture.md](../../whatsapp-provider-architecture.md)
@@ -3166,7 +3248,10 @@ Per implementazioni specifiche, vedere i documenti:
 *Consolidated from: `notification-providers-guide.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 Questo documento fornisce una panoramica completa dell'architettura standardizzata per tutti i provider di notifiche supportati nel modulo Notify di .
@@ -3315,7 +3400,10 @@ Per implementazioni specifiche, vedere i documenti:
 *Consolidated from: `notification-providers.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 Questo documento fornisce una panoramica completa dell'architettura standardizzata per tutti i provider di notifiche supportati nel modulo Notify di App.
@@ -3464,7 +3552,10 @@ Per implementazioni specifiche, vedere i documenti:
 *Consolidated from: `notification-system.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -3474,7 +3565,10 @@ Per implementazioni specifiche, vedere i documenti:
 *Consolidated from: `notification_behavior.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Notification Channels Behavior
@@ -3619,7 +3713,10 @@ public function create(?string $driver = null): SmsActionInterface
     $driver = $driver ?? Config::get('sms.default', 'smsfactor');
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
     return match ($driver) {
@@ -3654,7 +3751,10 @@ class AppointmentReminder extends Notification
     }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
     public function toSms($notifiable)
@@ -3725,7 +3825,10 @@ L'architettura implementata facilita la manutenibilità:
 L'implementazione dei canali di notifica  segue un'architettura coerente e ben strutturata, basata sul pattern Factory. Questo approccio garantisce separazione delle responsabilità, riutilizzabilità, testabilità e manutenibilità, facilitando l'estensione del sistema con nuovi provider e tipi di comunicazione.
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Collegamenti a Documentazione Correlata
@@ -3738,7 +3841,10 @@ L'implementazione dei canali di notifica  segue un'architettura coerente e ben s
 - [Risoluzione dei Problemi](./TROUBLESHOOTING.md)
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -3748,7 +3854,10 @@ L'implementazione dei canali di notifica  segue un'architettura coerente e ben s
 *Consolidated from: `notification_errors.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Errore Destinatario Mancante
@@ -3986,7 +4095,10 @@ final class Send{Provider}{Type}Action implements {Type}ProviderActionInterface
     // Costruttore con configurazione
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
     // Costruttore con configurazione
@@ -4007,7 +4119,10 @@ return [
     'default' => env('{TYPE}_PROVIDER', 'default_provider'),
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
     'providers' => [
@@ -4020,7 +4135,10 @@ return [
     ],
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
     // Parametri globali
@@ -4083,7 +4201,10 @@ Per implementazioni specifiche, vedere i documenti:
 *Consolidated from: `notifications-system.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -4237,7 +4358,10 @@ return [
 *Consolidated from: `notifications.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -4247,7 +4371,10 @@ return [
 *Consolidated from: `notify-send-email-translations-improvements.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Introduzione
@@ -4510,7 +4637,10 @@ La sistemazione del file `send_email.php` ha risolto problemi critici e implemen
 *Consolidated from: `notify-translation-guide.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Introduzione
@@ -4718,8 +4848,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -4914,7 +5047,10 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 *Consolidated from: `notify-translation-guide.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Introduzione
@@ -5106,7 +5242,10 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 *Consolidated from: `notify-translation.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Introduzione
@@ -5298,7 +5437,10 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 *Consolidated from: `notify_translation_guide.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Introduzione

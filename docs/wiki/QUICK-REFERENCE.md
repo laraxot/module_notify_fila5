@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -81,6 +85,7 @@ What happens:
 ## Frontmatter Schema
 
 ```yaml
+<<<<<<< HEAD
 ---
 qmd: "QUICK REFERENCE"
 issues: []
@@ -96,10 +101,13 @@ related:                               # Optional (array of paths)
   - concepts/related.md
   - entities/entity.md
 ---
+=======
+>>>>>>> laraxot/dev
 ```
 
 ## Naming Conventions
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 - **Filenames**: lowercase-kebab-case.md
 =======
@@ -108,6 +116,9 @@ related:                               # Optional (array of paths)
 =======
 - **Filenames**: lowercase-kebab-case.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- **filenames**: lowercase-kebab-case.md
 >>>>>>> laraxot/dev
   - ✅ `lmsr-mechanics.md`
   - ❌ `LMSR_Mechanics.md`
@@ -164,6 +175,7 @@ qmd serve ./docs/wiki
 
 - [ ] Frontmatter schema valid
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [ ] Filename lowercase-kebab-case.md
 =======
 <<<<<<< HEAD
@@ -171,6 +183,9 @@ qmd serve ./docs/wiki
 =======
 - [ ] Filename lowercase-kebab-case.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [ ] filename lowercase-kebab-case.md
 >>>>>>> laraxot/dev
 - [ ] Page has 1+ outgoing links
 - [ ] index.md updated (if new page)
@@ -202,6 +217,7 @@ Templates available:
 
 - [Complete Integration Guide](wiki/README.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Agent Instructions](wiki/AGENTS.md)
 - [Wiki Overview](wiki/overview.md)
 - [Obsidian Setup](.obsidian/readme.md)
@@ -215,5 +231,10 @@ Templates available:
 - [Wiki Overview](wiki/overview.md)
 - [Obsidian Setup](.obsidian/readme.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Agent Instructions](wiki/agents.md)
+- [Wiki Overview](wiki/overview.md)
+- [Obsidian Setup](.obsidian/README.md)
 >>>>>>> laraxot/dev
 - [Module Wiki Guide](Modules/Xot/docs/llm-wiki-integration.md)

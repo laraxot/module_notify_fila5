@@ -16,6 +16,7 @@ discussions: []
 **Status**: ✅ CRITICAL RULE  
 **Priority**: BLOCKER
 
+<<<<<<< HEAD
 ---
 
 title: "translation structure 5 levels mandatory"
@@ -35,6 +36,10 @@ discussions: []
 
 ---
 
+=======
+## 🎯 The Rule
+
+>>>>>>> laraxot/dev
 ## ❌ WRONG Examples (NEVER DO THIS)
 
 ```blade

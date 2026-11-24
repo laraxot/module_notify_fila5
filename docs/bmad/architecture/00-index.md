@@ -6,14 +6,20 @@ module: Notify
 scope: documentation
 bmad_version: 1.0
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-10-06
 tags: [docs, notify, bmad]
 qmd: "**indice documentazione modulo notify** notify"
 =======
+=======
+>>>>>>> laraxot/dev
 updated: 2026-11-23
 tags: [docs, notify, bmad]
 qmd: "**indice documentazione modulo notify** notify"
 created: 2026-11-23
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 ---
 
@@ -39,6 +45,7 @@ created: 2026-11-23
 - 🛠️ **[Channel Provider](./provider-actions-architecture.md)** - Come estendere il modulo con nuovi driver.
 - 🏷️ **[Acronym Naming](./acronym-naming-conventions.md)** - Standard per la denominazione dei driver e canali.
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< .merge_file_xgceWH
 - 🔄 **[Queue Management](./monitoring.md)** - Monitoraggio delle code e dei fallback.
@@ -48,6 +55,8 @@ created: 2026-11-23
 - 🚨 **[PHPStan Cluster 2026-03-10](./phpstan-cluster-2026-03-10.md)** - Modelli canonici mancanti per log/canali e impatto su factory/controller.
 - 🧭 **[No Orphan Http Controllers](./no-orphan-http-controllers.md)** - I controller web senza route o boundary chiaro non devono restare nel modulo.
 - 🚫 **[No NotificationTrackingController](./no-notification-tracking-controller.md)** - Il tracking notifiche non deve vivere in un controller HTTP legacy.
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 - 🔄 **[Queue Management](../../monitoring.md)** - Monitoraggio delle code e dei fallback.
@@ -69,8 +78,11 @@ created: 2026-11-23
 - 🧭 **[No Orphan Http Controllers](../../no-orphan-http-controllers.md)** - I controller web senza route o boundary chiaro non devono restare nel modulo.
 - 🚫 **[No NotificationTrackingController](../../no-notification-tracking-controller.md)** - Il tracking notifiche non deve vivere in un controller HTTP legacy.
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 >>>>>>> .merge_file_5ZhVKt
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 - 🔬 **[Testing Guidelines](./testing.md)** - Mocking dei canali e verifica invio.
 - 📘 **[Docs-First Workflow](../../docs-first-workflow.md)** - Sequenza obbligatoria docs -> codice -> tracking GitHub.
@@ -111,6 +123,7 @@ created: 2026-11-23
 ## Dependency Intelligence
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Dependency intelligence](../../dependency-intelligence.md)
 - [Dependency intelligence](../../dependency-intelligence.md)
 =======
@@ -120,4 +133,7 @@ created: 2026-11-23
 - [Dependency intelligence](../../dependency-intelligence.md)
 - [Dependency intelligence](../../dependency-intelligence.md)
 >>>>>>> .merge_file_5ZhVKt
+>>>>>>> laraxot/dev
+=======
+- [Dependency intelligence](../../dependency-intelligence.md)
 >>>>>>> laraxot/dev

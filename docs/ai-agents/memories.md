@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -68,6 +72,7 @@ Vedi [index](index.md) per navigazione completa.
 - Per test queued usare `Queue::fake()` + `Spatie\QueueableAction\Testing\QueueableActionFake`.
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 ### <nome progetto> question-chart pipeline: prima lint, poi app boot
 ### App question-chart pipeline: prima lint, poi app boot
 =======
@@ -79,6 +84,10 @@ Vedi [index](index.md) per navigazione completa.
 ### App question-chart pipeline: prima lint, poi app boot
 >>>>>>> .merge_file_udktB5
 >>>>>>> laraxot/dev
+=======
+### <nome progetto> question-chart pipeline: prima lint, poi app boot
+### App question-chart pipeline: prima lint, poi app boot
+>>>>>>> laraxot/dev
 - Nei flussi `ViewQuestionChart` il primo blocker puo` essere sintattico e non applicativo.
 - Prima di inseguire Livewire/Filament o query runtime, lintare l'intera catena caricata subito:
   - `QuestionChartChartData`
@@ -87,6 +96,7 @@ Vedi [index](index.md) per navigazione completa.
   - blade custom della pagina
 - Se lo stack trace dell'utente punta a una riga che sul disco non corrisponde piu`, trattarlo come possibile errore stale e verificare il file attuale con `php -l` + `nl -ba`.
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 ### QuestionChart root ancestor: distinguere metodo assente da runtime stale
 - `QuestionChart::getRootQuestionAncestorId()` e` parte del contratto del modulo <nome progetto>.
@@ -98,6 +108,10 @@ Vedi [index](index.md) per navigazione completa.
 ### QuestionChart root ancestor: distinguere metodo assente da runtime stale
 - `QuestionChart::getRootQuestionAncestorId()` e` parte del contratto del modulo <nome progetto>.
 >>>>>>> .merge_file_udktB5
+>>>>>>> laraxot/dev
+=======
+### QuestionChart root ancestor: distinguere metodo assente da runtime stale
+- `QuestionChart::getRootQuestionAncestorId()` e` parte del contratto del modulo <nome progetto>.
 >>>>>>> laraxot/dev
 - `QuestionChart::getRootQuestionAncestorId()` e` parte del contratto del modulo App.
 - Se l'errore utente dice "undefined method" ma:

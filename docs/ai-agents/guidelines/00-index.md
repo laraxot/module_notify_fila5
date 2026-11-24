@@ -16,6 +16,7 @@ discussions: []
 **Status**: ✅ Production Ready  
 **Files**: 2 guidelines
 
+<<<<<<< HEAD
 ---
 
 title: "00 index"
@@ -33,6 +34,10 @@ A differenza delle rules (obbligatorie), le guidelines sono **consigli** per scr
 
 ---
 
+=======
+## 🎯 Purpose
+
+>>>>>>> laraxot/dev
 ## 📁 Guidelines
 
 ### 1. Reusable Components Philosophy

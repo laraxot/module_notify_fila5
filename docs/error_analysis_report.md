@@ -15,6 +15,7 @@ discussions: []
 **Errore Critico**: Type mismatch in Resource classes  
 **Causa**: Violazione regole XotBase + Filament 4  
 
+<<<<<<< HEAD
 ---
 
 title: "ERROR ANALYSIS REPORT"
@@ -44,6 +45,11 @@ Il file `FaqCategoryResource.php` usa metodi Filament 3 invece di XotBase patter
 - ✅ NON definire `$navigationGroup` come proprietà
 
 ---
+=======
+## 🔴 ERRORE PRINCIPALE
+### Causa Root
+### Dovrebbe Usare
+>>>>>>> laraxot/dev
 
 ## 📋 FILES CON ERRORI SIMILI
 

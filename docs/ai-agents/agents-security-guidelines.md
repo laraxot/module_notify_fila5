@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -24,6 +28,7 @@ Linee guida per la sicurezza.
 - Use **Gates** for simple access control
 - Validate all input through Form Requests
 
+<<<<<<< HEAD
 ---
 
 title: "agents security guidelines"
@@ -42,6 +47,10 @@ discussions: []
 
 ---
 
+=======
+## Data Protection
+
+>>>>>>> laraxot/dev
 ## Security Best Practices
 
 ### Never Do
@@ -65,6 +74,7 @@ discussions: []
 
 - [Indice AGENTS](./agents-split-index.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [laravel-security-audit skill available](../../.opencode/skills/laravel-security-audit/SKILL.md)
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
@@ -78,5 +88,10 @@ discussions: []
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [laravel-security-audit skill available](../../.opencode/skills/laravel-security-audit/skill.md)
+- [AGENTS.md originale](../../agents.md)
+- [agents.md originale](../../agents.md)
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)

@@ -14,6 +14,7 @@ discussions: []
 
 **Status**: Production Ready
 
+<<<<<<< HEAD
 ---
 
 title: "security checklist"
@@ -33,6 +34,10 @@ discussions: []
 
 ---
 
+=======
+## 🎯 Security Compliance Overview
+
+>>>>>>> laraxot/dev
 ## 1. Authentication & Authorization
 
 ### ✅ Implemented

@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -67,8 +71,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -273,7 +280,10 @@ Queste correzioni garantiscono che l'azione funzioni correttamente con la config
 *Consolidated from: `netfun-action-errors.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Errori Identificati
@@ -476,7 +486,10 @@ Queste correzioni garantiscono che l'azione funzioni correttamente con la config
 *Consolidated from: `netfun-action-updates.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica delle Modifiche
@@ -823,8 +836,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1155,7 +1171,10 @@ Questi miglioramenti garantiscono:
 *Consolidated from: `netfun-action-updates.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica delle Modifiche
@@ -1486,7 +1505,10 @@ Questi miglioramenti garantiscono:
 *Consolidated from: `netfun-actions.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Errori Identificati
@@ -1685,7 +1707,10 @@ Queste correzioni garantiscono che l'azione funzioni correttamente con la config
 *Consolidated from: `netfun-channel.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Struttura Base
@@ -2397,8 +2422,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -3095,7 +3123,10 @@ Log::info('SMS inviato', [
 *Consolidated from: `netfun-channel.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Struttura Base
@@ -3808,8 +3839,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -3898,8 +3932,11 @@ NETFUN_API_URL=https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
 
 - [Struttura Standardizzata della Configurazione SMS](./standardized-sms-config-structure.md)
 - [Canale SMS Netfun](./sms-netfun-channel.md)
+<<<<<<< HEAD
 - [Struttura Standardizzata della Configurazione SMS](./standardized-sms-config-structure.md)
 - [Canale SMS Netfun](./sms-netfun-channel.md)
+=======
+>>>>>>> laraxot/dev
 
 ## Supporto
 
@@ -3957,6 +3994,7 @@ NETFUN_ENDPOINT=https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
 - [Documentazione Completa Netfun Channel](./sms-netfun-channel.md)
 - [Esempi di Utilizzo Netfun](./netfun-examples.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Documentazione Completa Netfun Channel](./sms-netfun-channel.md)
 - [Esempi di Utilizzo Netfun](./netfun-examples.md)
 - [Risoluzione Conflitti Netfun](../../netfunchannel-conflict-resolution.md)
@@ -3971,6 +4009,9 @@ NETFUN_ENDPOINT=https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
 - [Risoluzione Conflitti Netfun](../../netfunchannel-conflict-resolution.md)
 >>>>>>> .merge_file_y9MOzY
 >>>>>>> laraxot/dev
+=======
+- [Risoluzione Conflitti Netfun](../../netfunchannel-conflict-resolution.md)
+>>>>>>> laraxot/dev
 
 ---
 
@@ -3982,7 +4023,10 @@ NETFUN_ENDPOINT=https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
 *Consolidated from: `netfun-config-requirements.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 Questa guida descrive la configurazione necessaria per utilizzare il provider Netfun come driver SMS nel modulo Notify.
@@ -4142,7 +4186,10 @@ NETFUN_ENDPOINT=https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
 *Consolidated from: `netfun-examples.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Invio SMS OTP
@@ -5095,8 +5142,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -5795,7 +5845,10 @@ This document provides examples for Netfun integration.
 *Consolidated from: `netfun-examples.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Invio SMS OTP
@@ -6730,7 +6783,10 @@ class NetfunNotificationIntegrationTest extends TestCase
 *Consolidated from: `netfun_action_errors.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Errori Identificati
@@ -6933,7 +6989,10 @@ Queste correzioni garantiscono che l'azione funzioni correttamente con la config
 *Consolidated from: `netfun_action_updates.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica delle Modifiche
@@ -7251,7 +7310,10 @@ Questi miglioramenti garantiscono:
 *Consolidated from: `netfun_channel.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Struttura Base
@@ -7940,7 +8002,10 @@ Log::info('SMS inviato', [
 *Consolidated from: `netfun_config_requirements.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 Questa guida descrive la configurazione necessaria per utilizzare il provider Netfun come driver SMS nel modulo Notify.
@@ -8100,7 +8165,10 @@ NETFUN_ENDPOINT=https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
 *Consolidated from: `netfun_examples.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Invio SMS OTP
@@ -9063,7 +9131,10 @@ class NetfunNotificationIntegrationTest extends TestCase
 *Consolidated from: `netfunchannel-conflict-resolution.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Motivazione

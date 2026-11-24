@@ -4,7 +4,11 @@ type: concept
 tags: [master, documentation, index]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -14,6 +18,7 @@ discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
+<<<<<<< HEAD
   - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
@@ -24,6 +29,13 @@ related:
   - "../../../acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "../../../00-index-documentation.md"
+  - "./absolute-completion-notify-completamento-assoluto.md"
+  - "../../../acronym-naming-conventions.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 status: draft
 ---
@@ -46,6 +58,7 @@ status: draft
 ### Per Sviluppatori
 - [Architecture Overview](./architecture/README.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< .merge_file_sgGvbU
 - [Getting Started](./GETTING_STARTED.md)
@@ -61,10 +74,14 @@ status: draft
 =======
 >>>>>>> .merge_file_rGUzFu
 >>>>>>> laraxot/dev
+=======
+- [Getting Started](../../../GETTING_STARTED.md)
+>>>>>>> laraxot/dev
 - [Coding Standards](./conventions/README.md)
 
 ### Per AI Agents
 - [Project Context](./project/project.md)
+<<<<<<< HEAD
 <<<<<<< HEAD
 - [Agent Coordination](../../../multi-agent-collaboration.md)
 - [Agent Coordination](../../../multi-agent-collaboration.md)
@@ -75,6 +92,9 @@ status: draft
 - [Agent Coordination](../../../multi-agent-collaboration.md)
 - [Agent Coordination](../../../multi-agent-collaboration.md)
 >>>>>>> .merge_file_rGUzFu
+>>>>>>> laraxot/dev
+=======
+- [Agent Coordination](../../../multi-agent-collaboration.md)
 >>>>>>> laraxot/dev
 - [OpenViking Context](../bashscripts/ai/openviking.md)
 
@@ -102,6 +122,7 @@ status: draft
 
 ### 🤖 AI Tools
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Multi-Agent Guide](../../../multi-agent-collaboration.md)
 - [Multi-Agent Guide](../../../multi-agent-collaboration.md)
 =======
@@ -112,6 +133,9 @@ status: draft
 - [Multi-Agent Guide](../../../multi-agent-collaboration.md)
 >>>>>>> .merge_file_rGUzFu
 >>>>>>> laraxot/dev
+=======
+- [Multi-Agent Guide](../../../multi-agent-collaboration.md)
+>>>>>>> laraxot/dev
 - [BMAD Framework](./bmad/README.md)
 - [GSD Workflow](./gsd/README.md)
 - [NotebookLM](./notebooklm/README.md)
@@ -119,6 +143,7 @@ status: draft
 
 ### 📊 Reports
 - [Status Reports](./reports/README.md)
+<<<<<<< HEAD
 <<<<<<< HEAD
 - [Quality Reports](../../../roadmap/quality.md)
 - [Quality Reports](../../../roadmap/quality.md)
@@ -129,6 +154,9 @@ status: draft
 - [Quality Reports](../../../roadmap/quality.md)
 - [Quality Reports](../../../roadmap/quality.md)
 >>>>>>> .merge_file_rGUzFu
+>>>>>>> laraxot/dev
+=======
+- [Quality Reports](../../../roadmap/quality.md)
 >>>>>>> laraxot/dev
 - [Performance Reports](./reports/performance.md)
 

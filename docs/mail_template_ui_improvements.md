@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -175,6 +179,7 @@ Section::make('Informazioni Template')
 - [Documentazione Filament](https://filamentphp.com/docs)
 - [Best Practices UI/UX](./best-practices.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Componenti Filament](./FILAMENT_COMPONENTS.md)
 =======
 <<<<<<< HEAD
@@ -182,6 +187,9 @@ Section::make('Informazioni Template')
 =======
 - [Componenti Filament](./FILAMENT_COMPONENTS.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Componenti Filament](./filament_components.md)
 >>>>>>> laraxot/dev
 
 ## Note Importanti

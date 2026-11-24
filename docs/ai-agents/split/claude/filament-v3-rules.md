@@ -23,6 +23,7 @@ discussions: []
 - Added `php artisan filament:optimize` command for production optimization.
 - Requires implementing `FilamentUser` contract for production access control.
 
+<<<<<<< HEAD
 
 
 ---
@@ -43,3 +44,6 @@ discussions: []
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source
 
+=======
+## Cross-References
+>>>>>>> laraxot/dev

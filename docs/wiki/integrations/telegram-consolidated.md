@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -32,6 +36,7 @@ Consolidated from **13** individual files.
 - [https://dev.to/millykhamroev/laravel-package-to-integrate-telegram-bot-api-3l6e](#telegram)
 - [Implementazione Canale Telegram](#telegram_channel)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [<<<<<<< HEAD](#telegram_integration)
 =======
 <<<<<<< HEAD
@@ -39,6 +44,9 @@ Consolidated from **13** individual files.
 =======
 - [<<<<<<< HEAD](#telegram_integration)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [telegram integration](#telegram_integration)
 >>>>>>> laraxot/dev
 - [Standard per Invio Messaggi Telegram nel Modulo Notify](#telegram_sending_standard)
 
@@ -49,7 +57,10 @@ Consolidated from **13** individual files.
 *Consolidated from: `telegram-channel.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Struttura Base
@@ -489,6 +500,7 @@ class TelegramTest extends TestCase
 - [Laravel Testing](https://laravel.com/docs/testing)
 - [Laravel Logging](https://laravel.com/docs/logging)
 - [Laravel Cache](https://laravel.com/docs/cache)
+<<<<<<< HEAD
 - [Laravel Cache](https://laravel.com/docs/cache)
 - [Laravel Cache](https://laravel.com/docs/cache)
 - [Laravel Cache](https://laravel.com/docs/cache)
@@ -575,6 +587,8 @@ class TelegramTest extends TestCase
 - [Laravel Cache](https://laravel.com/docs/cache)
 - [Laravel Cache](https://laravel.com/docs/cache)
 - [Laravel Cache](https://laravel.com/docs/cache)
+=======
+>>>>>>> laraxot/dev
 
 ---
 
@@ -1040,7 +1054,10 @@ class TelegramTest extends TestCase
 - [Laravel Testing](https://laravel.com/docs/testing)
 - [Laravel Logging](https://laravel.com/docs/logging)
 - [Laravel Cache](https://laravel.com/docs/cache) 
+<<<<<<< HEAD
 - [Laravel Cache](https://laravel.com/docs/cache) 
+=======
+>>>>>>> laraxot/dev
 
 ---
 
@@ -1049,7 +1066,10 @@ class TelegramTest extends TestCase
 *Consolidated from: `telegram-channel.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Struttura Base
@@ -1489,7 +1509,10 @@ class TelegramTest extends TestCase
 - [Laravel Testing](https://laravel.com/docs/testing)
 - [Laravel Logging](https://laravel.com/docs/logging)
 - [Laravel Cache](https://laravel.com/docs/cache) 
+<<<<<<< HEAD
 - [Laravel Cache](https://laravel.com/docs/cache) 
+=======
+>>>>>>> laraxot/dev
 
 ---
 
@@ -1498,7 +1521,10 @@ class TelegramTest extends TestCase
 *Consolidated from: `telegram-integration.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 Questo documento descrive l'architettura e l'implementazione dell'integrazione Telegram nel progetto <nome progetto>, seguendo gli stessi pattern di design utilizzati per SMS, Email e WhatsApp.
@@ -1886,7 +1912,10 @@ TELEGRAM_PARSE_MODE=HTML
 *Consolidated from: `telegram-integration.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 Questo documento descrive l'architettura e l'implementazione dell'integrazione Telegram nel progetto , seguendo gli stessi pattern di design utilizzati per SMS, Email e WhatsApp.
@@ -2309,7 +2338,10 @@ $action->onQueue('telegram')->execute($data);
 *Consolidated from: `telegram-sending-standard.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Introduzione
@@ -2528,7 +2560,10 @@ $action->onQueue('telegram')->execute($data);
 *Consolidated from: `telegram-whatsapp-provider-interface-compliance-fix.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Summary
@@ -2657,10 +2692,15 @@ Twilio test.
 *Consolidated from: `telegram.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 https://medium.com/modulr/send-telegram-notifications-with-laravel-9-342cc87b406
 
 
+=======
+https://medium.com/modulr/send-telegram-notifications-with-laravel-9-342cc87b406
+
+>>>>>>> laraxot/dev
 =======
 https://medium.com/modulr/send-telegram-notifications-with-laravel-9-342cc87b406
 
@@ -2674,7 +2714,10 @@ Add telegram service into config/service.php file.
 ],
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 --- TUTORIAL ---
@@ -2687,7 +2730,10 @@ https://abstractentropy.com/laravel-notifications-telegram-bot/
 *Consolidated from: `telegram_channel.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Struttura Base
@@ -3127,7 +3173,10 @@ class TelegramTest extends TestCase
 - [Laravel Testing](https://laravel.com/docs/testing)
 - [Laravel Logging](https://laravel.com/docs/logging)
 - [Laravel Cache](https://laravel.com/docs/cache) 
+<<<<<<< HEAD
 - [Laravel Cache](https://laravel.com/docs/cache) 
+=======
+>>>>>>> laraxot/dev
 
 ---
 
@@ -3318,7 +3367,10 @@ TELEGRAM_PARSE_MODE=HTML
 *Consolidated from: `telegram_sending_standard.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Introduzione

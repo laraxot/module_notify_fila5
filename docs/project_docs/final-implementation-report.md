@@ -1,7 +1,10 @@
 ---
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 title: "final implementation report 2025 10"
 type: note
 tags: [documentation]
@@ -226,6 +229,7 @@ Steps:
 **Data**: 2025-10-02T20:48:00+02:00  
 **Tempo impiegato**: ~90 minuti di lavoro intensivo  
 **Status finale**: ✅ **SUCCESS - ZERO ERRORS**
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 issues: []
@@ -252,4 +256,6 @@ related:
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

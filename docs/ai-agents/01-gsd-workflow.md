@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -16,13 +20,17 @@ discussions: []
 # 🚀 GSD Workflow (Get Shit Done)
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 **Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
 **Related**: [02-BMAD-WORKFLOW.md](02-bmad-workflow.md) — BMAD Method
 
 ## 📋 Overview
 
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 **Part of**: [00-index.md](00-index.md) — AI Agents Coordination  
@@ -57,6 +65,8 @@ GSD is a spec-driven development system for AI coding agents.
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 ## 🔧 Installation
 

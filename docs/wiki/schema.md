@@ -16,6 +16,7 @@ Questo file è il "AGENTS.md" della wiki: istruzioni per l'LLM su come mantenere
 
 Questo file è il "AGENTS.md" della wiki: istruzioni per l'LLM su come mantenere la wiki.
 
+<<<<<<< HEAD
 ---
 
 title: "schema"
@@ -53,6 +54,15 @@ No duplicati. Se esiste già una pagina per un concetto, aggiornarla.
 Prima di creare una nuova pagina, cercare in `index.md`.
 
 ---
+=======
+## Regole Fondamentali
+### R1 — Raw è Immutabile
+### R2 — Wiki è Proprietà dell'LLM
+### R3 — Log è Append-Only
+### R4 — Index è la Porta d'Ingresso
+### R5 — Wikilink per Cross-Reference
+### R6 — Una Pagina per Entità
+>>>>>>> laraxot/dev
 
 ## Formato Pagina Wiki
 

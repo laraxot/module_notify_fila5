@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -19,6 +23,7 @@ discussions: []
 **Stato**: ✅ COMPLETATO  
 **Principio**: "Boy Scout Rule - Lascia i file migliori di come li hai trovati"
 
+<<<<<<< HEAD
 ---
 
 title: "MODULAR DOCUMENTATION REFACTORING"
@@ -35,12 +40,22 @@ Organizzare la documentazione AI agents in file modulari più piccoli e gestibil
 
 ---
 
+=======
+## 🎯 OBIETTIVO
+
+>>>>>>> laraxot/dev
 ## 📊 PRIMA vs DOPO
 
 ### Prima (File Grandi)
 ```
 AGENTS.md      - 104 righe  ❌ Troppo grande
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+QWEN.md        - 890 righe  ❌ Enorme
+CLAUDE.md      - 592 righe  ❌ Difficile da navigare
+GEMINI.md      - 369 righe  ❌ Contenuti mischiati
+>>>>>>> laraxot/dev
 =======
 QWEN.md        - 890 righe  ❌ Enorme
 CLAUDE.md      - 592 righe  ❌ Difficile da navigare
@@ -123,6 +138,7 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 ### Da File Originali a Moduli
 ```markdown
 <<<<<<< HEAD
+<<<<<<< HEAD
 # AGENTS.md (compatto)
 =======
 <<<<<<< HEAD
@@ -130,6 +146,9 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 =======
 # AGENTS.md (compatto)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+# agents.md (compatto)
 >>>>>>> laraxot/dev
 ## Contenuto Diviso
 | Sezione | File |
@@ -144,6 +163,7 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 # .agents/docs/overview/agents-overview.md
 ## Riferimenti
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [AGENTS.md](../../AGENTS.md) - File originale compatto
 =======
 <<<<<<< HEAD
@@ -153,6 +173,11 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 =======
 - [AGENTS.md](../../AGENTS.md) - File originale compatto
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [agents.md](../../agents.md) - File originale compatto
+- [QWEN.md](../../qwen.md) - Contesto Qwen Code
+- [AGENTS.md](../../agents.md) - File originale compatto
 >>>>>>> laraxot/dev
 - [qwen.md](../../qwen.md) - Contesto Qwen Code
 ```
@@ -238,6 +263,12 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 ### File Originali (Compatti)
 - `AGENTS.md` - Link a tutti i moduli
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+- `QWEN.md` - Contesto Qwen Code
+- `CLAUDE.md` - Claude-specific patterns
+- `GEMINI.md` - Gemini-specific patterns
+>>>>>>> laraxot/dev
 =======
 - `QWEN.md` - Contesto Qwen Code
 - `CLAUDE.md` - Claude-specific patterns

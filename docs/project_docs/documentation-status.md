@@ -4,7 +4,11 @@ type: concept
 tags: [documentation, status]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -13,6 +17,7 @@ issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
 <<<<<<< HEAD
+<<<<<<< HEAD
   - "./2025-excellence-achievement.md"
 =======
 <<<<<<< HEAD
@@ -20,6 +25,9 @@ related:
 =======
   - "./2025-excellence-achievement.md"
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+  - "./excellence-achievement.md"
 >>>>>>> laraxot/dev
   - "./agid-implementation-guide.md"
   - "./architecture.md"
@@ -425,6 +433,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 ### Roadmap Principali
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Master Roadmap](../master-roadmap.md)
 - [Master Roadmap](../master-roadmap.md)
 =======
@@ -434,6 +443,9 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 - [Master Roadmap](../master-roadmap.md)
 - [Master Roadmap](../master-roadmap.md)
 >>>>>>> .merge_file_dVrxuQ
+>>>>>>> laraxot/dev
+=======
+- [Master Roadmap](../master-roadmap.md)
 >>>>>>> laraxot/dev
 - [Roadmap Status Summary](../roadmap-status-summary.md)
 - [Roadmap Technical](./roadmaps/roadmap-technical.md)

@@ -97,6 +97,7 @@ protected function setUp(): void
 - [Activity TestCase Fix](../../Activity/docs/testing-testcase-database-connection-fix.md)
 - [Geo TestCase Fix](../../Geo/docs/testing-testcase-database-connection-fix.md)
 - [Media TestCase Fix](../../Media/docs/testing-testcase-database-connection-fix.md)
+<<<<<<< HEAD
 
 ---
 
@@ -110,3 +111,5 @@ issues: []
 discussions: []
 **Status**: Completed
 **Risultato**: Test Notify ora configurano correttamente le connessioni database
+=======
+>>>>>>> laraxot/dev

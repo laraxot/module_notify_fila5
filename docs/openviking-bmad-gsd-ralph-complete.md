@@ -4,7 +4,11 @@ type: concept
 tags: [openviking, bmad, gsd, ralph]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -18,7 +22,10 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -385,6 +392,7 @@ cat AGENTS.md
 - [Unified Workflow](./unified-ai-workflow.md)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [AGENTS.md](../AGENTS.md)
 - [AGENTS.md](../AGENTS.md)
 =======
@@ -395,6 +403,10 @@ cat AGENTS.md
 - [AGENTS.md](../AGENTS.md)
 - [AGENTS.md](../AGENTS.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [AGENTS.md](../agents.md)
+- [agents.md](../agents.md)
 >>>>>>> laraxot/dev
 
 ### Scripts

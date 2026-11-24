@@ -1,5 +1,9 @@
 ---
+<<<<<<< HEAD
 title: "Architecture"
+=======
+title: "architecture"
+>>>>>>> laraxot/dev
 type: note
 tags: [documentation]
 created: 2026-09-26
@@ -15,6 +19,7 @@ discussions: []
 **Date:** 2025-10-01  
 **Status:** Production Ready
 
+<<<<<<< HEAD
 ---
 
 title: "ARCHITECTURE"
@@ -62,6 +67,11 @@ discussions: []
 
 ---
 
+=======
+## 📐 System Architecture
+### High-Level Overview
+
+>>>>>>> laraxot/dev
 ## 🏗️ Modular Architecture
 
 ### Module Structure

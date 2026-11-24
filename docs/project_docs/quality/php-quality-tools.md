@@ -468,6 +468,7 @@ return (new PhpCsFixer\Config())
 - [ ] Process improvement
 - [ ] Documentation update
 
+<<<<<<< HEAD
 ---
 
 title: "php quality tools"
@@ -498,3 +499,7 @@ discussions: []
 
 
 
+=======
+*Questo sistema garantisce la massima qualità del codice nel progetto FixCity Platform.*
+*Questo sistema garantisce la massima qualità del codice nel progetto Notify Platform.*
+>>>>>>> laraxot/dev

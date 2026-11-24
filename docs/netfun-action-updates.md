@@ -327,6 +327,7 @@ Questi miglioramenti garantiscono:
 3. Supporto per diversi tipi di DTO
 4. Normalizzazione corretta dei numeri di telefono
 5. Configurazione standardizzata e coerente
+<<<<<<< HEAD
 
 ---
 
@@ -339,3 +340,5 @@ qmd: "netfun action updates"
 issues: []
 discussions: []
 *Ultimo aggiornamento: [DATE]*
+=======
+>>>>>>> laraxot/dev

@@ -1,10 +1,14 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 ---
 title: "master roadmap historic"
 created: 2026-11-23
 updated: 2026-11-23
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 ---title: "🗺️ FIXCITY PLATFORM - MASTER ROADMAP 2025"
@@ -29,6 +33,8 @@ superseded_by: master-roadmap.md
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 ---
 

@@ -21,6 +21,7 @@ discussions: []
 **Last Updated**: 2026-04-03
 **Target**: Make all 54 test pages visually identical to Design Comuni reference using Tailwind CSS + Alpine.js
 
+<<<<<<< HEAD
 ---
 
 title: "design conversion roadmap 1"
@@ -55,6 +56,12 @@ discussions: []
 - **Total**: 3-4 weeks (with parallel teams)
 
 ---
+=======
+## 📊 Executive Summary
+### Current State
+### Key Metrics
+### Time Estimate
+>>>>>>> laraxot/dev
 
 ## 🎯 Phase Breakdown
 
@@ -363,4 +370,7 @@ node bashscripts/github/create-design-issues.mjs
 ```
 
 Then pick issue #1 and get coding! 🚀
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev

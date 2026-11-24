@@ -155,6 +155,7 @@ GET /it/tests/amministrazione → tests.view (slug=amministrazione)
 - `docs/ALLINEAMENTO_BOOTSTRAP_ITALIA.md`
 - `docs/FIX_TESTS_HOMEPAGE.md`
 - `docs/VERIFICA_HOMEPAGE.md`
+<<<<<<< HEAD
 
 ---
 
@@ -170,3 +171,5 @@ discussions: []
 **Data**: 2026-03-31  
 **URL Test**: http://fixcity.local/it/tests/homepage
 **URL Test**: http://ptv.local/it/tests/homepage
+=======
+>>>>>>> laraxot/dev

@@ -23,6 +23,7 @@ First off, thank you for considering contributing to FixCity! 🎉
 - [Commit Guidelines](#commit-guidelines)
 - [Pull Request Process](#pull-request-process)
 
+<<<<<<< HEAD
 ---
 
 title: "contributing"
@@ -39,6 +40,10 @@ This project adheres to a Code of Conduct that all contributors are expected to 
 
 ---
 
+=======
+## 📜 Code of Conduct
+
+>>>>>>> laraxot/dev
 ## 🚀 Getting Started
 
 ### Prerequisites

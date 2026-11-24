@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -326,6 +330,7 @@ php -l Modules/Notify/lang/it/send_email.php
 
 ---
 <<<<<<< HEAD
+<<<<<<< HEAD
 **Ultimo aggiornamento**: Gennaio 2025
 **Autore**: Sistema di miglioramento automatico
 =======
@@ -345,4 +350,8 @@ discussions: []
 **Ultimo aggiornamento**: Gennaio 2025
 **Autore**: Sistema di miglioramento automatico
 >>>>>>> .merge_file_0SD7go
+>>>>>>> laraxot/dev
+=======
+**Ultimo aggiornamento**: Gennaio 2025
+**Autore**: Sistema di miglioramento automatico
 >>>>>>> laraxot/dev

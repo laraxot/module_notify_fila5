@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -82,6 +86,7 @@ Multiple AI agents (Qwen, Claude, Cursor, etc.) are working on the same <nome pr
 **Current Tasks**:
 - ✅ Update `bashscripts/docs/ai/` with sync rules
 <<<<<<< HEAD
+<<<<<<< HEAD
 - ✅ Update AGENTS.md with commit/push rules
 =======
 <<<<<<< HEAD
@@ -89,6 +94,9 @@ Multiple AI agents (Qwen, Claude, Cursor, etc.) are working on the same <nome pr
 =======
 - ✅ Update AGENTS.md with commit/push rules
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- ✅ Update agents.md with commit/push rules
 >>>>>>> laraxot/dev
 - ✅ Update .windsurfrules
 - ⏳ Sync `.github/` with `bashscripts/ai/.github/`
@@ -254,6 +262,7 @@ git push origin dev
 - **Issue #13**: Documentation Updates
 - **docs/SYNC_TEST_RESULTS.md**: Latest sync test results
 <<<<<<< HEAD
+<<<<<<< HEAD
 - **docs/sync_remote_repo_test_plan.md**: Test plan
 =======
 <<<<<<< HEAD
@@ -261,6 +270,9 @@ git push origin dev
 =======
 - **docs/sync_remote_repo_test_plan.md**: Test plan
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- **docs/SYNC_REMOTE_REPO_TEST_PLAN.md**: Test plan
 >>>>>>> laraxot/dev
 
 ---

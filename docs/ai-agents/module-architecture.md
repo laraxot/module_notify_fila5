@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -77,6 +81,7 @@ class User extends Illuminate\Database\Eloquent\Model
 
 **Di ritorno:**
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [CLAUDE.md - Architecture Section](../../CLAUDE.md)
 - [AGENTS.md - Module Architecture Section](../../AGENTS.md)
 - [AGENTS.md - Module Architecture Section](../../AGENTS.md)
@@ -90,4 +95,9 @@ class User extends Illuminate\Database\Eloquent\Model
 - [AGENTS.md - Module Architecture Section](../../AGENTS.md)
 - [AGENTS.md - Module Architecture Section](../../AGENTS.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [CLAUDE.md - Architecture Section](../../claude.md)
+- [AGENTS.md - Module Architecture Section](../../agents.md)
+- [agents.md - Module Architecture Section](../../agents.md)
 >>>>>>> laraxot/dev

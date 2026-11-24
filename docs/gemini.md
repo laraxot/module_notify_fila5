@@ -23,6 +23,7 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [Regole Filament](./.agents/docs/main-rules/gemini-filament.md)
 - [Folio & Volt](./.agents/docs/main-rules/gemini-folio-volt.md)
 
+<<<<<<< HEAD
 ---
 title: "GEMINI"
 type: note
@@ -63,6 +64,10 @@ related:
   - "./action-plan-immediate.md"
 ---
 
+=======
+<!-- Merged from gemini.md, which collided with this file on case-insensitive filesystems. -->
+
+>>>>>>> laraxot/dev
 # Gemini Rules (Modular)
 
 Questa documentazione è stata divisa in moduli per una gestione più efficiente del contesto.

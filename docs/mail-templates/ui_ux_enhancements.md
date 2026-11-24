@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -251,10 +255,13 @@ L'implementazione di questi miglioramenti rispetta le convenzioni del progetto <
 
 - [Documentazione Filament Forms](https://filamentphp.com/docs/forms/fields/text-input)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< .merge_file_afbaDw
 - [Implementazione Modello con Slug](./MODEL_SLUG_IMPLEMENTATION.md)
 - [Implementazione Risorsa con Slug](./RESOURCE_SLUG_IMPLEMENTATION.md)
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 - [Implementazione Modello con Slug](model_slug_implementation.md)
@@ -262,6 +269,9 @@ L'implementazione di questi miglioramenti rispetta le convenzioni del progetto <
 - [Implementazione Modello con Slug](./model_slug_implementation.md)
 - [Implementazione Risorsa con Slug](./resource_slug_implementation.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 >>>>>>> .merge_file_baP0ti
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

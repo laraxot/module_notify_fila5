@@ -13,6 +13,7 @@ discussions: []
 
 Stack tecnologico del progetto.
 
+<<<<<<< HEAD
 ---
 
 title: "iflow stack"
@@ -35,6 +36,10 @@ discussions: []
 
 ---
 
+=======
+## Backend
+
+>>>>>>> laraxot/dev
 ## Frontend
 
 | Tecnologia | Descrizione |

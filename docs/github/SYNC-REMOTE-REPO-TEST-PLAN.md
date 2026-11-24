@@ -16,6 +16,7 @@ discussions: []
 > **Workflow**: `.github/workflows/sync-remote-repo.yml`  
 > **Date**: 2026-03-13
 
+<<<<<<< HEAD
 ---
 
 title: "SYNC REMOTE REPO TEST PLAN"
@@ -42,6 +43,11 @@ Verify that git subtrees sync works **BIDIRECTIONALLY**:
 - ✅ Files are properly synced
 
 ---
+=======
+## 🎯 Test Objectives
+### Primary Goal
+### Secondary Goals
+>>>>>>> laraxot/dev
 
 ## 📋 Test Scenarios
 

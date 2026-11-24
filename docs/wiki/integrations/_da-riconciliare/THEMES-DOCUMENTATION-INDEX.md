@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -35,6 +39,7 @@ Connects all theme docs with bidirectional links and visual architecture.
 - [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md) - Start here
 - [Design Comuni Integration](../laravel/Themes/Sixteen/docs/design-comuni-integration.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
 =======
 <<<<<<< HEAD
@@ -42,6 +47,9 @@ Connects all theme docs with bidirectional links and visual architecture.
 =======
 - [Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Component Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md)
 >>>>>>> laraxot/dev
 - [Layout Architecture](../laravel/Themes/Sixteen/docs/layout-hierarchy.md)
 
@@ -341,6 +349,7 @@ Typography:
 | File | Purpose | View |
 |------|---------|------|
 <<<<<<< HEAD
+<<<<<<< HEAD
 | `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md) |
 =======
 <<<<<<< HEAD
@@ -348,6 +357,9 @@ Typography:
 =======
 | `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md) |
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+| `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/component_catalog.md) |
 >>>>>>> laraxot/dev
 | `components/navigation.md` | Navigation components | [View](../laravel/Themes/Sixteen/docs/components/navigation.md) |
 | `components/forms.md` | Form components | [View](../laravel/Themes/Sixteen/docs/components/forms.md) |
@@ -479,8 +491,11 @@ public_html/assets/
 ## See Also
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 - **Architecture Diagrams:** [ARCHITECTURE-DIAGRAMS.md](architecture-diagrams.md)
 - **Module Docs Index:** [MODULE_DOCS_INDEX.md](module_docs_index.md)
 - **Architecture Diagrams:** [architecture-diagrams.md](architecture-diagrams.md)
@@ -488,6 +503,7 @@ public_html/assets/
 - **Master Index:** [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md)
 - **Code Quality:** [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
 - **Framework Rules:** [../laravel/CLAUDE.md](../laravel/claude.md)
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 - **Architecture Diagrams:** [architecture-diagrams.md](architecture-diagrams.md)
@@ -498,6 +514,8 @@ public_html/assets/
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 
 ---

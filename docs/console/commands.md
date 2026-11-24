@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -305,12 +309,16 @@ dev:reset-demo
 ```
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 ## 🚨 REGOLA CRITICA - Frontend
 # niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
 
 *Comando più importante: `php artisan` - Il cuore dell'ecosistema Laravel*
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 ---
@@ -341,4 +349,6 @@ Senza questi comandi, le modifiche frontend NON saranno visibili agli utenti!
 =======
 *Comando più importante: `php artisan` - Il cuore dell'ecosistema Laravel* 
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

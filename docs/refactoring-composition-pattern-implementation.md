@@ -106,6 +106,7 @@ foreach ($records as $record) {
 - Apply same pattern to other bulk operations in the system
 - Consider creating a generic BulkAction template for similar use cases
 - Ensure all similar bulk operations follow the same composition pattern
+<<<<<<< HEAD
 
 ---
 
@@ -118,3 +119,5 @@ qmd: "refactoring composition pattern implementation"
 issues: []
 discussions: []
 *Documentazione conforme agli standard Laraxot - DRY + KISS + SOLID*
+=======
+>>>>>>> laraxot/dev

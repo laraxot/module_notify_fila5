@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -61,6 +65,7 @@ persona:
 commands:
   - help: Show numbered list of the following commands to allow selection
 <<<<<<< HEAD
+<<<<<<< HEAD
   - correct-course: Execute task correct-course.md
   - draft: Execute task create-next-story.md
   - story-checklist: Execute task execute-checklist.md with checklist story-draft-checklist.md
@@ -75,6 +80,11 @@ commands:
   - story-checklist: Execute task execute-checklist.md with checklist story-draft-checklist.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+  - correct-course: execute task correct-course.md
+  - draft: execute task create-next-story.md
+  - story-checklist: execute task execute-checklist.md with checklist story-draft-checklist.md
+>>>>>>> laraxot/dev
   - exit: Say goodbye as the Scrum Master, and then abandon inhabiting this persona
 dependencies:
   checklists:
@@ -87,6 +97,7 @@ dependencies:
     - story-tmpl.yaml
 ```
 
+<<<<<<< HEAD
 
 ---
 
@@ -105,3 +116,6 @@ discussions: []
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
 
+=======
+## Cross-References
+>>>>>>> laraxot/dev

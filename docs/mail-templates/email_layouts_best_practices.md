@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -220,11 +224,14 @@ Il supporto per la Dark Mode migliora l'esperienza utente e riduce l'affaticamen
 
 - [Documentazione Spatie Laravel Database Mail Templates](https://github.com/spatie/laravel-database-mail-templates)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< .merge_file_gCWb7X
 - [Email Templates Guide](./EMAIL_TEMPLATES_GUIDE.md)
 - [Spatie Mail Templates Structure](./SPATIE_MAIL_TEMPLATES_STRUCTURE.md)
 - [Template Content Examples](./TEMPLATE_CONTENT_EXAMPLES.md)
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 - [Email Templates Guide](email_templates_guide.md)
@@ -234,6 +241,9 @@ Il supporto per la Dark Mode migliora l'esperienza utente e riduce l'affaticamen
 - [Spatie Mail Templates Structure](./spatie_mail_templates_structure.md)
 - [Template Content Examples](./template_content_examples.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 >>>>>>> .merge_file_0siDwn
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

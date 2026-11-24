@@ -1,5 +1,6 @@
 ---
 <<<<<<< HEAD
+<<<<<<< HEAD
 issues: []
 discussions: []
 title: "baseuser-refactoring-completed-2025-10-15"
@@ -9,6 +10,8 @@ created: 2026-07-14
 updated: 2026-07-14
 qmd: "baseuser-refactoring-completed-2025-10-15 deprecated"
 =======
+=======
+>>>>>>> laraxot/dev
 title: "baseuser refactoring completed 2025 10"
 type: note
 tags: [documentation]
@@ -17,6 +20,9 @@ updated: 2026-11-23
 qmd: "baseuser refactoring completed 2025 10"
 issues: []
 discussions: []
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 status: deprecated
 related:
@@ -27,8 +33,11 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -405,6 +414,7 @@ Il refactoring di `BaseUser.php` rappresenta un **caso di studio perfetto** di c
 
 *"Prima lo fai funzionare, poi lo fai giusto, poi lo fai veloce."*  
 *Oggi abbiamo fatto tutti e tre!* ✨
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
@@ -415,4 +425,6 @@ Il refactoring di `BaseUser.php` rappresenta un **caso di studio perfetto** di c
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

@@ -4,7 +4,11 @@ type: concept
 tags: [sessione, analisi, homepage]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -14,6 +18,7 @@ discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
+<<<<<<< HEAD
   - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
@@ -24,6 +29,12 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "./00-index-documentation.md"
+  - "./absolute-completion-completamento-assoluto.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 status: draft
 ---
@@ -211,6 +222,7 @@ Themes/Sixteen/resources/views/
 
 ### Documentazione
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Analisi Visiva](screenshots/homepage/ANALISI-VISIVA.md)
 - [Screenshot Analysis](docs/screenshots/homepage/SCREENSHOT_analysis.md)
 =======
@@ -233,6 +245,11 @@ Themes/Sixteen/resources/views/
 =======
 >>>>>>> .merge_file_Zixt3N
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Analisi Visiva](screenshots/homepage/analisi-visiva.md)
+- [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
+- [Fix Plan](screenshots/homepage/fix-plan.md)
 >>>>>>> laraxot/dev
 - [OpenViking Context](.openvikings/homepage_alignment_context.md)
 

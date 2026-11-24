@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -30,6 +34,7 @@ discussions: []
 ## 🔗 Collegamento
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [gemini.md originale](../../gemini.md)
 =======
 <<<<<<< HEAD
@@ -37,5 +42,8 @@ discussions: []
 =======
 - [gemini.md originale](../../gemini.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [GEMINI.md originale](../../gemini.md)
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)

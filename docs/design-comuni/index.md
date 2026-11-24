@@ -61,6 +61,7 @@ docs/
 - [Theme Analysis](./docs/theme/sixteen/analysis/)
 - [Homepage Results](./docs/theme/sixteen/analysis/results.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< .merge_file_LarcB7
 - [Argomenti Analysis](./docs/design-comuni/pages/argomenti.md)
@@ -73,6 +74,9 @@ docs/
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_gwl0NT
+>>>>>>> laraxot/dev
+=======
+- [Argomenti Analysis](./docs/design-comuni/pages/argomenti.md)
 >>>>>>> laraxot/dev
 
 ---

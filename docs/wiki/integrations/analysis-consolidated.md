@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -57,7 +61,10 @@ Consolidated from **29** individual files.
 *Consolidated from: `analysis-completa.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Indice
@@ -338,7 +345,10 @@ class Template extends Model
 *Consolidated from: `analysis-complete.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -367,8 +377,11 @@ related:
 ---
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -378,7 +391,10 @@ related:
 *Consolidated from: `analysis-detailed.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -388,7 +404,10 @@ related:
 *Consolidated from: `analysis-detailed.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -398,7 +417,10 @@ related:
 *Consolidated from: `analysis-detailed.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -408,7 +430,10 @@ related:
 *Consolidated from: `analysis-detailed.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -418,7 +443,10 @@ related:
 *Consolidated from: `analysis-detailed.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -428,7 +456,10 @@ related:
 *Consolidated from: `analysis-detailed.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -438,7 +469,10 @@ related:
 *Consolidated from: `analysis-detailed.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -448,7 +482,10 @@ related:
 *Consolidated from: `analysis-dettagliata-1.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Architettura del Sistema
@@ -974,7 +1011,10 @@ return [
 *Consolidated from: `analysis-dettagliata-2.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 2. Modelli e Relazioni
@@ -1624,7 +1664,10 @@ Schema::create('template_analytics', function (Blueprint $table) {
 *Consolidated from: `analysis-dettagliata-3.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 3. Servizi Core
@@ -2278,7 +2321,10 @@ protected function updateAnalytics(string $messageId, string $event): void
 *Consolidated from: `analysis-dettagliata-4.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 4. Integrazione con Filament
@@ -2972,7 +3018,10 @@ class TemplateTestPage extends Page
 *Consolidated from: `analysis-dettagliata-5.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 5. Testing
@@ -3795,7 +3844,10 @@ class WebhookControllerTest extends TestCase
 *Consolidated from: `analysis-dettagliata-6.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 6. Monitoraggio e Analytics
@@ -4422,7 +4474,10 @@ class AnalyticsExporter
 *Consolidated from: `analysis-dettagliata-7.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 7. Manutenzione e Backup
@@ -5074,7 +5129,10 @@ class MaintainTemplatesCommand extends Command
 *Consolidated from: `analysis-dettagliata-8.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 8. Note Finali
@@ -5303,7 +5361,10 @@ Il modulo è progettato per essere estensibile e personalizzabile, permettendo l
 *Consolidated from: `analysis-dettagliata.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Analisi delle Soluzioni di Template Email
@@ -5924,7 +5985,10 @@ class TemplatePreview extends Component
 *Consolidated from: `analysis-improvements.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Analisi delle Soluzioni Esistenti
@@ -6226,7 +6290,10 @@ class TemplatePreview extends Component
 *Consolidated from: `analysis.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Overview
@@ -6290,7 +6357,10 @@ Modules/Notify/
 ### Versione HEAD
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Collegamenti tra versioni di analysis.md
@@ -6309,12 +6379,16 @@ Modules/Notify/
 * [analysis.md](../../../../themes/one/docs/analysis.md)
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 ### Versione Incoming
 
 ---
 
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 
@@ -6327,6 +6401,8 @@ Modules/Notify/
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 ---
 
@@ -6335,7 +6411,10 @@ Modules/Notify/
 *Consolidated from: `analysisettagliata-2.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 2. Modelli e Relazioni
@@ -6985,7 +7064,10 @@ Schema::create('template_analytics', function (Blueprint $table) {
 *Consolidated from: `analysisettagliata-3.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 3. Servizi Core
@@ -7639,7 +7721,10 @@ protected function updateAnalytics(string $messageId, string $event): void
 *Consolidated from: `analysisettagliata-4.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 4. Integrazione con Filament
@@ -8333,7 +8418,10 @@ class TemplateTestPage extends Page
 *Consolidated from: `analysisettagliata-5.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 5. Testing
@@ -9156,7 +9244,10 @@ class WebhookControllerTest extends TestCase
 *Consolidated from: `analysisettagliata-6.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 6. Monitoraggio e Analytics
@@ -9783,7 +9874,10 @@ class AnalyticsExporter
 *Consolidated from: `analysisettagliata-7.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 7. Manutenzione e Backup
@@ -10435,7 +10529,10 @@ class MaintainTemplatesCommand extends Command
 *Consolidated from: `analysisettagliata-8.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 8. Note Finali
@@ -10664,7 +10761,10 @@ Il modulo è progettato per essere estensibile e personalizzabile, permettendo l
 *Consolidated from: `analysisettagliata.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Analisi delle Soluzioni di Template Email

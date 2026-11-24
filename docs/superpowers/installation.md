@@ -16,6 +16,7 @@ discussions: []
 > **Platform**: Cursor  
 > **Version**: v5.0.6
 
+<<<<<<< HEAD
 ---
 
 title: "installation"
@@ -43,6 +44,12 @@ discussions: []
 
 ---
 
+=======
+## 📋 Prerequisites
+### Required
+### Recommended
+
+>>>>>>> laraxot/dev
 ## 🚀 Installation Steps
 
 ### Step 1: Open Cursor

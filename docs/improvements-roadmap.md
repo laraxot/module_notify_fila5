@@ -15,6 +15,7 @@ discussions: []
 **Modulo**: Notify  
 **Status**: 📝 **ROADMAP CREATA**
 
+<<<<<<< HEAD
 ---
 
 title: "improvements roadmap"
@@ -31,6 +32,10 @@ Roadmap delle migliorie ipotizzate per il modulo Notify basate sull'analisi del 
 
 ---
 
+=======
+## 📊 Executive Summary
+
+>>>>>>> laraxot/dev
 ## 🎯 Obiettivi
 
 1. **Migliorare UX** dell'editing template email

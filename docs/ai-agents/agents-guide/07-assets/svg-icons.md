@@ -14,6 +14,7 @@ discussions: []
 - Store SVGs in `Modules/Meetup/resources/svg/`
 - Reference via: `<x-filament::icon icon="meetup-{name}" />`
 - NO inline SVGs in Blade files
+<<<<<<< HEAD
 
 ---
 
@@ -25,3 +26,5 @@ updated: 2026-09-26
 qmd: "svg icons"
 issues: []
 discussions: []
+=======
+>>>>>>> laraxot/dev

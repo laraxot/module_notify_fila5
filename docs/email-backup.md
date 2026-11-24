@@ -9,7 +9,11 @@ issues: []
 discussions: []
 ---
 
+<<<<<<< HEAD
 # Sistema Backup Email 
+=======
+# Sistema Backup Email
+>>>>>>> laraxot/dev
 
 ## Panoramica
 
@@ -56,7 +60,11 @@ class MailTemplateBackup
         }
 
         $data = json_decode(Storage::get($path), true);
+<<<<<<< HEAD
         
+=======
+
+>>>>>>> laraxot/dev
         return MailTemplate::updateOrCreate(
             ['id' => $data['id']],
             [
@@ -185,7 +193,11 @@ class MailNotificationBackup
         }
 
         $data = json_decode(Storage::get($path), true);
+<<<<<<< HEAD
         
+=======
+
+>>>>>>> laraxot/dev
         return MailNotification::updateOrCreate(
             ['id' => $data['id']],
             [
@@ -315,7 +327,11 @@ class MailQueueBackup
         }
 
         $data = json_decode(Storage::get($path), true);
+<<<<<<< HEAD
         
+=======
+
+>>>>>>> laraxot/dev
         return MailQueue::updateOrCreate(
             ['id' => $data['id']],
             [

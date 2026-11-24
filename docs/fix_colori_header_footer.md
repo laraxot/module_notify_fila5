@@ -14,6 +14,7 @@ discussions: []
 ## Data: 2026-03-31
 ## Status: ✅ Header e Footer Fixati
 
+<<<<<<< HEAD
 ---
 
 title: "fix colori header footer"
@@ -50,6 +51,12 @@ discussions: []
 
 ---
 
+=======
+## 📊 Colori Ufficiali Bootstrap Italia
+### Header
+### Footer
+
+>>>>>>> laraxot/dev
 ## ✅ Fix Applicati
 
 ### 1. Header Slim

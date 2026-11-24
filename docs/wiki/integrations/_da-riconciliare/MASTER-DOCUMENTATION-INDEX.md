@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -28,8 +32,11 @@ updated: 2026-11-23
 1. [Zen of Documentation](./zen_of_documentation.md) - Filosofia e principi
 2. [Documentation Governance](./documentation_governance.md) - Regole e standard
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 3. [Multi-Agent Collaboration](./multi_agent_collaboration.md) - Come lavorare con AI agents
 
 ### Per Sviluppatori
@@ -40,6 +47,7 @@ updated: 2026-11-23
 ### Per AI Agents
 - [Project Context](./project/project.md)
 - [Agent Coordination](./multi_agent_collaboration.md)
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 3. [Multi-Agent Collaboration](./MULTI_AGENT_COLLABORATION.md) - Come lavorare con AI agents
@@ -55,6 +63,8 @@ updated: 2026-11-23
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 - [OpenViking Context](../bashscripts/ai/openviking.md)
 
@@ -82,6 +92,7 @@ updated: 2026-11-23
 
 ### 🤖 AI Tools
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Multi-Agent Guide](./MULTI_AGENT_COLLABORATION.md)
 =======
 <<<<<<< HEAD
@@ -89,6 +100,9 @@ updated: 2026-11-23
 =======
 - [Multi-Agent Guide](./MULTI_AGENT_COLLABORATION.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Multi-Agent Guide](./multi_agent_collaboration.md)
 >>>>>>> laraxot/dev
 - [BMAD Framework](./bmad/README.md)
 - [GSD Workflow](./gsd/README.md)
@@ -226,11 +240,17 @@ openviking get-context --query="documentation"
 1. Leggi [Documentation Governance](./documentation_governance.md)
 2. Segui [Zen of Documentation](./zen_of_documentation.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> laraxot/dev
 1. Leggi [Documentation Governance](./documentation_governance.md)
 2. Segui [Zen of Documentation](./zen_of_documentation.md)
 1. Leggi [Documentation Governance](./documentation_governance.md)
 2. Segui [Zen of Documentation](./zen_of_documentation.md)
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 3. Aggiorna questo indice
 4. Esegui quality checks

@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -20,6 +24,7 @@ discussions: []
 **Status**: ✅ **INSTALLED & READY**  
 **Last Updated**: 2026-03-30
 
+<<<<<<< HEAD
 ---
 
 title: "NOTEBOOKLM SETUP COMPLETE"
@@ -45,6 +50,10 @@ discussions: []
 
 ---
 
+=======
+## Cos'è NotebookLM
+
+>>>>>>> laraxot/dev
 ## Architettura
 
 ```
@@ -135,6 +144,7 @@ notebooklm/
 Notebook Name: "Notify Documentation"
 Sources:
 <<<<<<< HEAD
+<<<<<<< HEAD
   - AGENTS.md
   - laravel/AGENTS.md
 =======
@@ -145,6 +155,10 @@ Sources:
   - AGENTS.md
   - laravel/AGENTS.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+  - agents.md
+  - laravel/agents.md
 >>>>>>> laraxot/dev
   - docs/**/*.md
   - .planning/**/*.md
@@ -222,13 +236,17 @@ Result: Gemini connects info from multiple docs
 ```
 Sources:
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
   - agents.md
   - laravel/agents.md
   - .planning/project.md
   - .planning/config.json
   - notify_improvement_plan.md
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
   - AGENTS.md
@@ -239,6 +257,8 @@ Sources:
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 ```
 
@@ -258,6 +278,7 @@ Sources:
   - laravel/Themes/docs/README.md
   - laravel/Themes/Sixteen/docs/
 <<<<<<< HEAD
+<<<<<<< HEAD
   - .planning/THEME_CONTEXT.md
 =======
 <<<<<<< HEAD
@@ -265,6 +286,9 @@ Sources:
 =======
   - .planning/THEME_CONTEXT.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+  - .planning/theme_context.md
 >>>>>>> laraxot/dev
 ```
 
@@ -462,6 +486,7 @@ claude
 
 # 4. Crea notebook su notebooklm.google.com
 <<<<<<< HEAD
+<<<<<<< HEAD
 #    - Upload AGENTS.md, docs/**/*.md
 =======
 <<<<<<< HEAD
@@ -469,6 +494,9 @@ claude
 =======
 #    - Upload AGENTS.md, docs/**/*.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+#    - Upload agents.md, docs/**/*.md
 >>>>>>> laraxot/dev
 #    - Share → Copy link
 
@@ -508,6 +536,7 @@ claude
 - [ ] Autenticazione completata
 - [ ] Notebook creato su notebooklm.google.com
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [ ] Documenti uploadati (AGENTS.md, docs/, etc.)
 =======
 <<<<<<< HEAD
@@ -515,6 +544,9 @@ claude
 =======
 - [ ] Documenti uploadati (AGENTS.md, docs/, etc.)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [ ] Documenti uploadati (agents.md, docs/, etc.)
 >>>>>>> laraxot/dev
 - [ ] Notebook condiviso pubblicamente
 - [ ] Link aggiunto a Claude library

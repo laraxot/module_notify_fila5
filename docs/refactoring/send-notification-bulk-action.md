@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -237,6 +241,7 @@ public function execute(
 **⚠️ Nota Filament 4**: Il metodo `->form()` è deprecato. Usare sempre `->schema()` per definire lo schema del form nelle Actions e BulkActions.
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 **✅ Componenti Riutilizzabili**: Usare `MailTemplateSelect` e `ChannelCheckboxList` invece di configurare `Select`/`CheckboxList` inline. Vedi [Componenti Form Riutilizzabili](../forms/components-reusable.md).
 **✅ Componenti Riutilizzabili**: Usare `MailTemplateSelect` e `ChannelCheckboxList` invece di configurare `Select`/`CheckboxList` inline. Vedi [Componenti Form Riutilizzabili](../forms/components-reusable.md).
 =======
@@ -246,6 +251,10 @@ public function execute(
 **✅ Componenti Riutilizzabili**: Usare `MailTemplateSelect` e `ChannelCheckboxList` invece di configurare `Select`/`CheckboxList` inline. Vedi [Componenti Form Riutilizzabili](../forms/components-reusable.md).
 **✅ Componenti Riutilizzabili**: Usare `MailTemplateSelect` e `ChannelCheckboxList` invece di configurare `Select`/`CheckboxList` inline. Vedi [Componenti Form Riutilizzabili](../forms/components-reusable.md).
 >>>>>>> .merge_file_6h6jrk
+>>>>>>> laraxot/dev
+=======
+**✅ Componenti Riutilizzabili**: Usare `MailTemplateSelect` e `ChannelCheckboxList` invece di configurare `Select`/`CheckboxList` inline. Vedi [Componenti Form Riutilizzabili](../forms/components-reusable.md).
+**✅ Componenti Riutilizzabili**: Usare `MailTemplateSelect` e `ChannelCheckboxList` invece di configurare `Select`/`CheckboxList` inline. Vedi [Componenti Form Riutilizzabili](../forms/components-reusable.md).
 >>>>>>> laraxot/dev
 
 **🧘 Extract Method Pattern**: Estrarre metodi privati per migliorare leggibilità e manutenibilità. Vedi [Extract Method Pattern](./extract-method-pattern.md).

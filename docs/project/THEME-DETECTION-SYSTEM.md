@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -26,6 +30,7 @@ discussions: []
 **Status:** ✅ **Documented**
 **Priority:** 🔴 **Critical Architecture**
 
+<<<<<<< HEAD
 ---
 
 title: "THEME DETECTION SYSTEM"
@@ -42,6 +47,10 @@ Questo documento spiega il sistema di rilevamento del tema basato su `APP_URL` e
 
 ---
 
+=======
+## 🎯 Scopo
+
+>>>>>>> laraxot/dev
 ## 📐 Theme Detection Flow
 
 ### Algoritmo di Rilevamento
@@ -413,12 +422,16 @@ new class extends Component {
 ### Internal Documents
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 - → [Layout Architecture](Themes/Sixteen/docs/layout_architecture_and_namespace.md) - Layout hierarchy
 - → [Page Component Architecture](Modules/Cms/docs/page_component_architecture.md) - Page component
 - → [Vite Build System](Themes/Sixteen/docs/vite_manifest_fix_complete.md) - Build process
 - → [Master Index](docs/module_docs_index.md) - Central navigation
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 - → [Layout Architecture](Themes/Sixteen/docs/LAYOUT_ARCHITECTURE_AND_NAMESPACE.md) - Layout hierarchy
@@ -428,6 +441,8 @@ new class extends Component {
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 
 ### External Resources

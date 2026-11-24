@@ -5,7 +5,11 @@ tags: [notify, docs, conventions, database, naming]
 module: Notify
 created: 2026-07-20
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-20
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -310,6 +314,7 @@ find laravel/Modules -type d -name "Seeders"
 - [Laravel Seeders](https://laravel.com/docs/seeding)
 - [PSR-4 Autoloading](https://www.php-fig.org/psr/psr-4/)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [AGENTS.md - Database Naming](../../AGENTS.md)
 - [AGENTS.md - Database Naming](../../AGENTS.md)
 =======
@@ -320,6 +325,10 @@ find laravel/Modules -type d -name "Seeders"
 - [AGENTS.md - Database Naming](../../AGENTS.md)
 - [AGENTS.md - Database Naming](../../AGENTS.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [AGENTS.md - Database Naming](../../agents.md)
+- [agents.md - Database Naming](../../agents.md)
 >>>>>>> laraxot/dev
 
 ---

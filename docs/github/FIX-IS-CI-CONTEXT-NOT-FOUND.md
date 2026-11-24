@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -20,6 +24,7 @@ discussions: []
 > **Stato**: ✅ RISOLTO  
 > **Priorità**: Critica
 
+<<<<<<< HEAD
 ---
 
 title: "FIX IS CI CONTEXT NOT FOUND"
@@ -47,6 +52,12 @@ bashscripts/git/subtrees/sync_remote_repo.sh: line 50: is_interactive_shell: com
 
 ---
 
+=======
+## 🚨 Problema
+### Errori Segnalati
+### Sintomi
+
+>>>>>>> laraxot/dev
 ## 🔍 Causa Radice
 
 ### Due Versioni dello Script
@@ -199,12 +210,16 @@ bashscripts/git/subtrees/sync_remote_repo.sh laraxot
 | Documento | Scopo |
 |-----------|-------|
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 | [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/directory_structure.md) | Path corretti |
 | [TROUBLESHOOTING.md](bashscripts/docs/git/troubleshooting.md) | Risoluzione errori |
 | [README.md](bashscripts/docs/git/README.md) | Index documentazione |
 | [SYNC_REMOTE_REPO_COORDINATION.md](bashscripts/docs/git/sync_remote_repo_coordination.md) | Coordineamento agenti |
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 | [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/DIRECTORY_STRUCTURE.md) | Path corretti |
@@ -215,11 +230,14 @@ bashscripts/git/subtrees/sync_remote_repo.sh laraxot
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
 
 ### Se gli Errori Persistono
 
 1. **Verifica path**: Usa solo `bashscripts/git/subtrees/`
 2. **Controlla librerie**: `ls bashscripts/lib/`
+<<<<<<< HEAD
 <<<<<<< HEAD
 3. **Leggi troubleshooting**: [TROUBLESHOOTING.md](bashscripts/docs/git/TROUBLESHOOTING.md)
 =======
@@ -228,6 +246,9 @@ bashscripts/git/subtrees/sync_remote_repo.sh laraxot
 =======
 3. **Leggi troubleshooting**: [TROUBLESHOOTING.md](bashscripts/docs/git/TROUBLESHOOTING.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+3. **Leggi troubleshooting**: [TROUBLESHOOTING.md](bashscripts/docs/git/troubleshooting.md)
 >>>>>>> laraxot/dev
 4. **Apri issue**: [GitHub Issues](https://github.com/laraxot/bashscripts_fila5/issues)
 
@@ -269,6 +290,7 @@ Creare documenti per:
 ### Prima di Lavorare su Questo Script
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 1. ✅ Leggi `sync_remote_repo_coordination.md`
 =======
 <<<<<<< HEAD
@@ -276,6 +298,9 @@ Creare documenti per:
 =======
 1. ✅ Leggi `sync_remote_repo_coordination.md`
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+1. ✅ Leggi `SYNC_REMOTE_REPO_COORDINATION.md`
 >>>>>>> laraxot/dev
 2. ✅ Verifica path corretto: `bashscripts/git/subtrees/`
 3. ✅ Controlla che `bashscripts/subtrees/` sia eliminato
@@ -338,6 +363,7 @@ bashscripts/git/subtrees/sync_remote_repo.sh  # ✅ USE THIS
 
 ### Documentation
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/DIRECTORY_STRUCTURE.md) - Correct paths
 - [TROUBLESHOOTING.md](bashscripts/docs/git/TROUBLESHOOTING.md) - Error resolution
 =======
@@ -348,6 +374,10 @@ bashscripts/git/subtrees/sync_remote_repo.sh  # ✅ USE THIS
 - [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/DIRECTORY_STRUCTURE.md) - Correct paths
 - [TROUBLESHOOTING.md](bashscripts/docs/git/TROUBLESHOOTING.md) - Error resolution
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/directory_structure.md) - Correct paths
+- [TROUBLESHOOTING.md](bashscripts/docs/git/troubleshooting.md) - Error resolution
 >>>>>>> laraxot/dev
 
 **Status**: ✅ RESOLVED  

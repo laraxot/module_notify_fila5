@@ -16,6 +16,7 @@ discussions: []
 **Status**: ✅ CRITICAL RULE  
 **Priority**: BLOCKER
 
+<<<<<<< HEAD
 ---
 
 title: "xotbase table method"
@@ -52,6 +53,10 @@ class OutcomesTableWidget extends XotBaseTableWidget
 
 ---
 
+=======
+## 🎯 The Rule
+
+>>>>>>> laraxot/dev
 ## 🧠 The WHY
 
 ### Level 1: DRY Principle
@@ -287,7 +292,10 @@ class MyWidget extends XotBaseTableWidget
 
 ### AI Agents Docs
 - **[Rules Index](00-index.md)** - All rules
+<<<<<<< HEAD
 - **[Rules Index](00-index.md)** - All rules
+=======
+>>>>>>> laraxot/dev
 - **[XotBase Extension Rule](xotbase-extension-rule.md)** - Why extend XotBase
 - **[Bash Commands Auto-Allow](bash-commands-auto-allow.md)** - Bash permissions
 

@@ -5,7 +5,11 @@ tags: [notify, docs, architecture, xotbasepivot, strategy]
 module: Notify
 created: 2026-07-20
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-20
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -568,6 +572,7 @@ git push origin hotfix/xotbasepivot-fix
 - [XotBasePivot Analysis](../Modules/Xot/docs/architecture/xotbasepivot-analysis.md)
 - [XotBaseModel Implementation](../Modules/Xot/docs/architecture/xotbasemodel.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Project Architecture](../ai-agents/split/claude/project-architecture.md)
 - [Project Architecture](../ai-agents/split/claude/project-architecture.md)
 =======
@@ -577,6 +582,9 @@ git push origin hotfix/xotbasepivot-fix
 - [Project Architecture](../ai-agents/split/claude/project-architecture.md)
 - [Project Architecture](../ai-agents/split/claude/project-architecture.md)
 >>>>>>> .merge_file_gI4EY1
+>>>>>>> laraxot/dev
+=======
+- [Project Architecture](../ai-agents/split/claude/project-architecture.md)
 >>>>>>> laraxot/dev
 - [Laravel Pivot Documentation](https://laravel.com/docs/11.x/eloquent-relationships#defining-custom-intermediate-table-models)
 

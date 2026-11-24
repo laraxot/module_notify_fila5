@@ -26,6 +26,7 @@ NotificationTemplateResource gestisce i template delle notifiche nel sistema. Es
 ### Panoramica
 MailTemplateResource gestisce i template delle email nel sistema. Estende `XotBaseResource` e implementa le funzionalità base per la gestione dei template.
 
+<<<<<<< HEAD
 ---
 
 
@@ -65,6 +66,12 @@ public static function getFormSchema(): array
 
 ---
 
+=======
+### Schema del Form
+### Versione HEAD
+### Versione Incoming
+
+>>>>>>> laraxot/dev
                 Forms\Components\TextInput::make('subject')
                     ->required()
                     ->maxLength(255),
@@ -242,7 +249,10 @@ public static function getTableActions(): array
 
 ### Versione HEAD
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 ### Versione Incoming
 
 4. **Validazione JSON**
@@ -255,7 +265,10 @@ public static function getTableActions(): array
    - Struttura gerarchica delle traduzioni
    - Supporto per tooltip e placeholder
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 ---
 
 ## Collegamenti Bidirezionali
@@ -291,6 +304,10 @@ public static function getTableActions(): array
 * [filament-resources.md](../../Patient/project_docs/filament-resources.md)
 * [filament-resources.md](../../Cms/project_docs/filament-resources.md)
 
+<<<<<<< HEAD
 
 ---
 
+=======
+---
+>>>>>>> laraxot/dev

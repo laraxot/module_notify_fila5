@@ -16,6 +16,7 @@ discussions: []
 **Script**: `bashscripts/git/subtrees/sync_remote_repo.sh`  
 **Workflow**: `.github/workflows/sync-remote-repo.yml`
 
+<<<<<<< HEAD
 ---
 
 title: "sync remote repo test plan"
@@ -35,6 +36,10 @@ Verify that `sync_remote_repo.sh` works correctly for **bidirectional sync**:
 
 ---
 
+=======
+## 🎯 Test Objective
+
+>>>>>>> laraxot/dev
 ## 📋 Test Scenarios
 
 ### Test 1: Local → Remote Sync

@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -16,13 +20,17 @@ discussions: []
 # 🎨 BMAD Workflow (Breakthrough Method for Agile AI-Driven Development)
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 **Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
 **Related**: [01-GSD-WORKFLOW.md](01-gsd-workflow.md) — GSD Method
 
 ## 📋 Overview
 
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 **Part of**: [00-index.md](00-index.md) — AI Agents Coordination  
@@ -52,6 +60,8 @@ BMAD is an AI-driven agile development framework with 12+ specialized agents.
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 ## 🔧 Installation
 
@@ -146,6 +156,7 @@ Agents discuss together and reach consensus.
 - ✅ Use specialized agents for their domain
 - ✅ Engage in structured discussions
 <<<<<<< HEAD
+<<<<<<< HEAD
 - ✅ Document decisions in STATE.md
 =======
 <<<<<<< HEAD
@@ -153,6 +164,9 @@ Agents discuss together and reach consensus.
 =======
 - ✅ Document decisions in STATE.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- ✅ document decisions in state.md
 >>>>>>> laraxot/dev
 - ✅ Update requirements as you learn
 

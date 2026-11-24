@@ -15,6 +15,7 @@ discussions: []
 > **PHPStan Level:** Target 10
 > **Status:** Major Syntax Fixes Completed
 
+<<<<<<< HEAD
 ---
 
 title: "code fixes"
@@ -31,6 +32,10 @@ Complete overhaul of the Notify module addressing **41 files with critical PHP s
 
 ---
 
+=======
+## Executive Summary
+
+>>>>>>> laraxot/dev
 ## Problems Identified
 
 ### Root Cause Analysis

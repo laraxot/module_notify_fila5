@@ -71,7 +71,10 @@ Modules/Notify/
 - Performance testing
 ### Versione HEAD
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 ## Collegamenti tra versioni di analysis.md
 * [analysis.md](../../../notify/docs/analysis.md)
 * [analysis.md](../../../notify/docs/phpstan/analysis.md)
@@ -87,6 +90,7 @@ Modules/Notify/
 * [analysis.md](../../../media/docs/phpstan/analysis.md)
 * [analysis.md](../../../../themes/one/docs/analysis.md)
 
+<<<<<<< HEAD
 
 ### Versione Incoming
 
@@ -101,3 +105,6 @@ updated: 2026-09-26
 qmd: "analysis"
 issues: []
 discussions: []
+=======
+### Versione Incoming
+>>>>>>> laraxot/dev

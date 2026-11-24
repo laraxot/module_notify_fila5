@@ -70,6 +70,7 @@ This document outlines the architectural design of the Notify module, focusing o
 - [Email Templates](./email_templates.md)
 - [SMS Implementation](./sms_implementation.md)
 - [Troubleshooting](./troubleshooting.md)
+<<<<<<< HEAD
 - [Troubleshooting](./troubleshooting.md)
 
 ---
@@ -85,6 +86,9 @@ discussions: []
 <!-- Merged from architecture.md, which collided with this file on case-insensitive filesystems. -->
 
 ---
+=======
+
+>>>>>>> laraxot/dev
 title: "Notify Module Architecture"
 type: architecture
 tags: [module, architecture, notify]

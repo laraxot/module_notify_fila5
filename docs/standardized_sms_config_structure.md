@@ -169,6 +169,7 @@ $debug = $config['drivers'][$driver]['debug'] ?? $config['debug'];
 
 - [Configurazione Netfun](./netfun_config_requirements.md)
 - [Provider SMS Supportati](./notifications/sms_provider_configuration.md)
+<<<<<<< HEAD
 
 ---
 
@@ -181,3 +182,5 @@ qmd: "standardized sms config structure"
 issues: []
 discussions: []
 *Ultimo aggiornamento: 2025-05-12*
+=======
+>>>>>>> laraxot/dev

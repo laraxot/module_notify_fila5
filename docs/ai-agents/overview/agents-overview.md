@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -239,6 +243,7 @@ vendor/bin/pest --coverage
 
 ### Getting Started
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< .merge_file_qXG9tu
 - [Coding Standards](../standards/agents-coding-standards.md)
@@ -252,6 +257,10 @@ vendor/bin/pest --coverage
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_rWzNve
+>>>>>>> laraxot/dev
+=======
+- [Coding Standards](../agents-coding-standards.md)
+- [Module Architecture](../agents-module-architecture.md)
 >>>>>>> laraxot/dev
 - [Quality Gate](../workflow/agents-quality-gate.md)
 

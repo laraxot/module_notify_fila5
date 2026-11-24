@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -364,11 +368,17 @@ ls -la _bmad/
 ls -la .planning/
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> laraxot/dev
 # Review agents.md
 cat agents.md
 # Review agents.md
 cat agents.md
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 # Review AGENTS.md
 cat AGENTS.md
@@ -382,6 +392,7 @@ cat AGENTS.md
 - [Unified Workflow](./unified-ai-workflow.md)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [AGENTS.md](../AGENTS.md)
 =======
 <<<<<<< HEAD
@@ -389,6 +400,9 @@ cat AGENTS.md
 =======
 - [AGENTS.md](../AGENTS.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [agents.md](../agents.md)
 >>>>>>> laraxot/dev
 
 ### Scripts

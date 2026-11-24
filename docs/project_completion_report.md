@@ -292,6 +292,7 @@ Il sistema è pronto per il deployment in produzione e può essere facilmente pe
 ## Licenza
 
 MIT License - Vedi file LICENSE per dettagli.
+<<<<<<< HEAD
 
 ---
 
@@ -313,3 +314,5 @@ discussions: []
 
 
 
+=======
+>>>>>>> laraxot/dev

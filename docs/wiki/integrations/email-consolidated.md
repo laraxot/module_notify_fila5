@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -543,7 +547,10 @@ class MailTrackingService
 *Consolidated from: `email-analytics.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -999,7 +1006,10 @@ class MailTrackingService
 *Consolidated from: `email-backup-1.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -1638,6 +1648,42 @@ class MailBackupDebugger
 - [Laravel Encryption](https://laravel.com/docs/encryption)
 - [Laravel Commands](https://laravel.com/docs/artisan)
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+- [Laravel Storage](https://laravel.com/project_docs/storage)
+- [Laravel Encryption](https://laravel.com/project_docs/encryption)
+- [Laravel Commands](https://laravel.com/project_docs/artisan)
+>>>>>>> laraxot/dev
+=======
+- [Laravel Storage](https://laravel.com/project_docs/storage)
+- [Laravel Encryption](https://laravel.com/project_docs/encryption)
+- [Laravel Commands](https://laravel.com/project_docs/artisan)
+>>>>>>> laraxot/dev
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/project_docs/storage)
+- [Laravel Encryption](https://laravel.com/project_docs/encryption)
+- [Laravel Commands](https://laravel.com/project_docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+<<<<<<< HEAD
+<<<<<<< HEAD
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+=======
+<<<<<<< HEAD
+- [Laravel Storage](https://laravel.com/project_docs/storage)
+- [Laravel Encryption](https://laravel.com/project_docs/encryption)
+- [Laravel Commands](https://laravel.com/project_docs/artisan)
+=======
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 =======
 - [Laravel Storage](https://laravel.com/project_docs/storage)
 - [Laravel Encryption](https://laravel.com/project_docs/encryption)
@@ -1656,362 +1702,344 @@ class MailBackupDebugger
 - [Laravel Storage](https://laravel.com/docs/storage)
 - [Laravel Encryption](https://laravel.com/docs/encryption)
 - [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
 =======
+>>>>>>> laraxot/dev
+- [Laravel Storage](https://laravel.com/project_docs/storage)
+- [Laravel Encryption](https://laravel.com/project_docs/encryption)
+- [Laravel Commands](https://laravel.com/project_docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
 <<<<<<< HEAD
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
 - [Laravel Storage](https://laravel.com/project_docs/storage)
 - [Laravel Encryption](https://laravel.com/project_docs/encryption)
 - [Laravel Commands](https://laravel.com/project_docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/project_docs/storage)
+- [Laravel Encryption](https://laravel.com/project_docs/encryption)
+- [Laravel Commands](https://laravel.com/project_docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/project_docs/storage)
+- [Laravel Encryption](https://laravel.com/project_docs/encryption)
+- [Laravel Commands](https://laravel.com/project_docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/project_docs/storage)
+- [Laravel Encryption](https://laravel.com/project_docs/encryption)
+- [Laravel Commands](https://laravel.com/project_docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/project_docs/storage)
+- [Laravel Encryption](https://laravel.com/project_docs/encryption)
+- [Laravel Commands](https://laravel.com/project_docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/project_docs/storage)
+- [Laravel Encryption](https://laravel.com/project_docs/encryption)
+- [Laravel Commands](https://laravel.com/project_docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/docs/storage)
+- [Laravel Encryption](https://laravel.com/docs/encryption)
+- [Laravel Commands](https://laravel.com/docs/artisan)
 =======
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
 >>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
 
 ---
 
@@ -2682,7 +2710,10 @@ class MailBackupDebugger
 *Consolidated from: `email-backup.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -3371,7 +3402,10 @@ related:
 *Consolidated from: `email-best-practices.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Migrazioni Database
@@ -3902,7 +3936,10 @@ class MailCacheDebugger
 *Consolidated from: `email-cache.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -4648,7 +4685,10 @@ Per supporto tecnico:
 *Consolidated from: `email-html-best-practices.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Introduzione
@@ -4885,7 +4925,10 @@ Per supporto tecnico:
 *Consolidated from: `email-integration.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -5433,7 +5476,10 @@ class MailLogDebugger
 *Consolidated from: `email-logs.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -6804,7 +6850,10 @@ class MailMonitoringDebugger
 *Consolidated from: `email-monitoring.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -8031,7 +8080,10 @@ class NotificationDebugger
 *Consolidated from: `email-notifications.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -8709,7 +8761,10 @@ class MailAnalytics
 *Consolidated from: `email-plugins-analysis.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -8991,7 +9046,10 @@ class MailAnalytics
 *Consolidated from: `email-plugins.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -9703,7 +9761,10 @@ class MailQueueManager
 *Consolidated from: `email-queue.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -10735,7 +10796,10 @@ Un esempio completo di implementazione è disponibile in `TestSmtpPage.php`. Si 
 - [Documentazione Laravel Mail](https://laravel.com/docs/10.x/mail)
 - [Documentazione Filament](https://filamentphp.com/docs)
 - [Modulo Xot - XotBasePage](mdc:../../Xot/docs/pages.md)
+<<<<<<< HEAD
 - [Modulo Xot - XotBasePage](mdc:../../Xot/docs/pages.md)
+=======
+>>>>>>> laraxot/dev
 ---
 
 ## email-sending-troubleshooting
@@ -10743,7 +10807,10 @@ Un esempio completo di implementazione è disponibile in `TestSmtpPage.php`. Si 
 *Consolidated from: `email-sending-troubleshooting.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Problema: `SendEmail.php` vs `TestSmtpPage.php`
@@ -11352,7 +11419,10 @@ class TranslationValidator
 *Consolidated from: `email-translations.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -12205,7 +12275,10 @@ class TemplateValidator
 *Consolidated from: `email-wysiwyg-editor.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -12648,7 +12721,10 @@ class TemplateValidator
 *Consolidated from: `email_analytics.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -13104,7 +13180,10 @@ class MailTrackingService
 *Consolidated from: `email_backup.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -13749,7 +13828,10 @@ class MailBackupDebugger
 *Consolidated from: `email_best_practices.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Migrazioni Database
@@ -13776,7 +13858,10 @@ class MailBackupDebugger
 *Consolidated from: `email_cache.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -14263,7 +14348,10 @@ class MailCacheDebugger
 *Consolidated from: `email_html_best_practices.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Introduzione
@@ -14500,7 +14588,10 @@ Per supporto tecnico:
 *Consolidated from: `email_logs.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -15021,7 +15112,10 @@ class MailLogDebugger
 *Consolidated from: `email_monitoring.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -15850,7 +15944,10 @@ class MailMonitoringDebugger
 *Consolidated from: `email_notifications.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -16226,7 +16323,10 @@ class NotificationDebugger
 *Consolidated from: `email_plugins_analysis.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -16507,7 +16607,10 @@ class MailAnalytics
 *Consolidated from: `email_queue.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -16920,7 +17023,10 @@ class MailQueueManager
 *Consolidated from: `email_sending_troubleshooting.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Problema: `SendEmail.php` vs `TestSmtpPage.php`
@@ -17121,7 +17227,10 @@ Un esempio completo di implementazione è disponibile in `TestSmtpPage.php`. Si 
 *Consolidated from: `email_translations.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -17513,7 +17622,10 @@ class TranslationValidator
 *Consolidated from: `email_wysiwyg_editor.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica

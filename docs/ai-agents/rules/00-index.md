@@ -16,6 +16,7 @@ discussions: []
 **Status**: ✅ ALWAYS ACTIVE  
 **Priority**: BLOCKER (violation = STOP immediately)
 
+<<<<<<< HEAD
 ---
 
 title: "00 index"
@@ -77,6 +78,12 @@ class PredictTableWidget extends TableWidget
 
 ---
 
+=======
+## 🎯 Rule #1: Filament Tables for Lists
+### ✅ CORRECT - Filament Table Widget
+### ❌ WRONG - Custom Blade
+
+>>>>>>> laraxot/dev
 ## 🎯 Rule #2: Multi-Outcome Universal
 
 > **TUTTO è multi-risposta** (anche SÌ/NO = 2 outcomes)

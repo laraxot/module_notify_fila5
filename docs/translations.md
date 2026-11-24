@@ -134,6 +134,7 @@ Notification::make()
 * [translations.md](../../../Activity/docs/translations.md)
 * [translations.md](../../../Patient/docs/translations.md)
 * [translations.md](../../../Cms/docs/translations.md)
+<<<<<<< HEAD
 
 ---
 title: "translations"
@@ -144,3 +145,5 @@ updated: 2026-09-26
 qmd: "translations"
 issues: []
 discussions: []
+=======
+>>>>>>> laraxot/dev

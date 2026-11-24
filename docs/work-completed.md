@@ -1,7 +1,10 @@
 ---
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 title: "work completed 2025 10"
 type: note
 tags: [documentation]
@@ -284,6 +287,7 @@ Per domande su questo aggiornamento:
 
 *Questo documento riassume tutto il lavoro svolto per l'aggiornamento delle roadmap e della documentazione.
 Per dettagli specifici, consultare i singoli file aggiornati.*
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 issues: []
@@ -310,4 +314,6 @@ related:
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

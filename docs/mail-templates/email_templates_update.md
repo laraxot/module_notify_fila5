@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -99,6 +103,7 @@ I modelli base si trovano in:
 ## Documentazione Correlata
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Email Templates Structure](./EMAIL_TEMPLATES_STRUCTURE.md)
 - [Responsive Email Design](./RESPONSIVE_EMAIL_TEMPLATES.md)
 =======
@@ -109,6 +114,10 @@ I modelli base si trovano in:
 - [Email Templates Structure](./EMAIL_TEMPLATES_STRUCTURE.md)
 - [Responsive Email Design](./RESPONSIVE_EMAIL_TEMPLATES.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Email Templates Structure](./email_templates_structure.md)
+- [Responsive Email Design](./responsive_email_templates.md)
 >>>>>>> laraxot/dev
 - [Email HTML Best Practices](../email_html_best_practices.md)
 - [Email Templates Implementation](../email_templates.md)

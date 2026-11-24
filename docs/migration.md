@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -197,6 +201,7 @@ return new class () extends XotBaseMigration {
 ## Collegamenti Correlati
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Documentazione XotBaseMigration](../../Xot/docs/rules/laraxot-rules.md)
 =======
 <<<<<<< HEAD
@@ -204,6 +209,9 @@ return new class () extends XotBaseMigration {
 =======
 - [Documentazione XotBaseMigration](../../Xot/docs/rules/laraxot-rules.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Documentazione XotBaseMigration](../../xot/docs/rules/laraxot-rules.md)
 >>>>>>> laraxot/dev
 - [Standard Migrazioni](../../../../docs/regole/standard_migrazioni.md)
 - [Best Practices Database](../../../../docs/best-practices/database.md)

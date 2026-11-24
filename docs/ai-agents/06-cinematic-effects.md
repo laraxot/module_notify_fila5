@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -16,14 +20,18 @@ discussions: []
 # 🎨 Cinematic Effects & Particles
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 **Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
 **Related**: [06-CINEMATIC-EFFECTS.md](06-cinematic-effects.md) — Full guide
 
 ## 📋 Quick Reference
 ### CSS-only Particles (Recommended)
 
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 **Part of**: [00-index.md](00-index.md) — AI Agents Coordination  
@@ -58,6 +66,8 @@ discussions: []
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 ## 🎯 Kinetic Web Design Principles
 

@@ -1,5 +1,6 @@
 ---
 <<<<<<< HEAD
+<<<<<<< HEAD
 issues: []
 discussions: []
 title: "LOGGING_OPTIMIZATION_SUMMARY_2026-03-02"
@@ -9,6 +10,8 @@ created: 2026-07-14
 updated: 2026-07-14
 qmd: "logging_optimization_summary_2026-03-02 deprecated"
 =======
+=======
+>>>>>>> laraxot/dev
 title: "logging optimization summary 2026 03"
 type: note
 tags: [documentation]
@@ -17,6 +20,9 @@ updated: 2026-11-23
 qmd: "logging optimization summary 2026 03"
 issues: []
 discussions: []
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 status: deprecated
 related:
@@ -27,8 +33,11 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -524,6 +533,7 @@ This session successfully:
 **Status**: READY FOR IMPLEMENTATION
 **Priority**: HIGH
 **Estimated Impact**: 20% performance improvement
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
@@ -534,4 +544,6 @@ This session successfully:
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -249,6 +253,7 @@ composer update "filament/*" -W
 ### Project Documentation
 - [COMPOSER_STRATEGY.md](composer_strategy.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [COMPOSER_UPDATE_REPORT.md](COMPOSER_UPDATE_REPORT.md)
 =======
 <<<<<<< HEAD
@@ -256,6 +261,9 @@ composer update "filament/*" -W
 =======
 - [COMPOSER_UPDATE_REPORT.md](COMPOSER_UPDATE_REPORT.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [COMPOSER_UPDATE_REPORT.md](composer_update_report.md)
 >>>>>>> laraxot/dev
 
 ## ✅ Checklist

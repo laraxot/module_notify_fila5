@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -41,6 +45,7 @@ Panoramica delle preferenze utente e del canone operativo del repository.
 ## Riferimenti
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Main docs index](./00-index.md)
 - [Architecture index](./architecture/00-index.md)
 =======
@@ -51,6 +56,10 @@ Panoramica delle preferenze utente e del canone operativo del repository.
 - [Main docs index](./00-index.md)
 - [Architecture index](./architecture/00-index.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Main docs index](./00-INDEX.md)
+- [Architecture index](./architecture/00-INDEX.md)
 >>>>>>> laraxot/dev
 - [Main docs index](./00-index.md)
 - [Architecture index](./architecture/00-index.md)

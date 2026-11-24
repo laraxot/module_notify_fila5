@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< .merge_file_c4T9f5
 ---
@@ -22,6 +23,8 @@ related:
 ---
 =======
 >>>>>>> .merge_file_cg8yIq
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 # Notify Module - skills Index
 

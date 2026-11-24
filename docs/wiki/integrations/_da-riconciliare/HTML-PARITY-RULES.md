@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -404,6 +408,7 @@ trans('<nome progetto>::segnalazione.heading.title.label')
 - [Blade Architecture](../laravel/CLAUDE.md#blade-components)
 - [Agnostic Scripts](./agnostic_documentation_rule.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Multi-Agent Coordination](./MULTI_AGENT_COORDINATION_RULES.md)
 =======
 <<<<<<< HEAD
@@ -411,6 +416,9 @@ trans('<nome progetto>::segnalazione.heading.title.label')
 =======
 - [Multi-Agent Coordination](./MULTI_AGENT_COORDINATION_RULES.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Multi-Agent Coordination](./multi_agent_coordination_rules.md)
 >>>>>>> laraxot/dev
 
 ---

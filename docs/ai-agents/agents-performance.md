@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -24,6 +28,7 @@ Best practices per l'ottimizzazione delle performance.
 - Implement **caching** for frequently accessed data
 - Use Laravel's query builder for complex operations
 
+<<<<<<< HEAD
 ---
 
 title: "agents performance"
@@ -43,6 +48,10 @@ discussions: []
 
 ---
 
+=======
+## Frontend Optimization
+
+>>>>>>> laraxot/dev
 ## Core Web Vitals 2026
 
 | Metrica | Target | Importanza |
@@ -67,6 +76,7 @@ discussions: []
 - [Indice AGENTS](./agents-split-index.md)
 - [website-checklist.md](./website-checklist.md) - Checklist completa
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 =======
@@ -77,5 +87,9 @@ discussions: []
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [AGENTS.md originale](../../agents.md)
+- [agents.md originale](../../agents.md)
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)

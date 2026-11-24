@@ -1,7 +1,10 @@
 ---
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 title: "agid analysis implementation 2025 10"
 type: note
 tags: [documentation]
@@ -494,6 +497,7 @@ discussions: []
 *Next Action: Team reviews docs and starts implementation*
 
 **END OF AGID ANALYSIS & IMPLEMENTATION REPORT** 🏆
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 issues: []
@@ -520,4 +524,6 @@ related:
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

@@ -1,5 +1,6 @@
 ---
 <<<<<<< HEAD
+<<<<<<< HEAD
 issues: []
 discussions: []
 title: "transaction-removal-fix-2025-10-15"
@@ -9,6 +10,8 @@ created: 2026-07-14
 updated: 2026-07-14
 qmd: "transaction-removal-fix-2025-10-15 deprecated"
 =======
+=======
+>>>>>>> laraxot/dev
 title: "transaction removal fix 2025 10"
 type: note
 tags: [documentation]
@@ -17,6 +20,9 @@ updated: 2026-11-23
 qmd: "transaction removal fix 2025 10"
 issues: []
 discussions: []
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 status: deprecated
 related:
@@ -27,8 +33,11 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -314,6 +323,7 @@ Il progetto è ora pronto per migrazioni pulite e deploy production-ready! 🚀
 2. 💡 Archiviazione file `.old` dopo 6 mesi
 3. 💡 Documentazione pattern architetturali emersi
 
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
@@ -324,4 +334,6 @@ Il progetto è ora pronto per migrazioni pulite e deploy production-ready! 🚀
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -132,6 +136,7 @@ updated: 2026-11-23
 **Documento Master Riepilogo (1):**
 ```
 <<<<<<< HEAD
+<<<<<<< HEAD
 ✅ docs/dry-kiss-analysis-master.md
 =======
 <<<<<<< HEAD
@@ -139,6 +144,9 @@ updated: 2026-11-23
 =======
 ✅ docs/dry-kiss-analysis-master.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+✅ docs/DRY-KISS-ANALYSIS-MASTER.md
 >>>>>>> laraxot/dev
 ```
 
@@ -213,6 +221,7 @@ Durante l'analisi ho anche **IMPLEMENTATO** tutto quello che era stato documenta
 
 ✅ **Documentazione Aggiornata:**
 <<<<<<< HEAD
+<<<<<<< HEAD
 - 18 metodi_duplicati_analisi.md aggiornati
 =======
 <<<<<<< HEAD
@@ -220,6 +229,9 @@ Durante l'analisi ho anche **IMPLEMENTATO** tutto quello che era stato documenta
 =======
 - 18 metodi_duplicati_analisi.md aggiornati
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- 18 METODI_DUPLICATI_ANALISI.md aggiornati
 >>>>>>> laraxot/dev
 - 10+ documenti master creati
 - 35+ files totali
@@ -268,6 +280,7 @@ Durante l'analisi ho anche **IMPLEMENTATO** tutto quello che era stato documenta
 2. docs/analisi-metodi-duplicati-MASTER.md (100+ pagine)
 3. docs/analisi-metodi-duplicati-INDEX.md
 <<<<<<< HEAD
+<<<<<<< HEAD
 4. 18× metodi_duplicati_analisi.md aggiornati
 =======
 <<<<<<< HEAD
@@ -275,6 +288,9 @@ Durante l'analisi ho anche **IMPLEMENTATO** tutto quello che era stato documenta
 =======
 4. 18× metodi_duplicati_analisi.md aggiornati
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+4. 18× METODI_DUPLICATI_ANALISI.md aggiornati
 >>>>>>> laraxot/dev
 5. 4× analisi-metodi-duplicati.md per moduli chiave
 6. 2× analisi-metodi-duplicati.md per temi
@@ -290,6 +306,7 @@ Durante l'analisi ho anche **IMPLEMENTATO** tutto quello che era stato documenta
 
 **FASE 3: Analisi DRY/KISS**
 <<<<<<< HEAD
+<<<<<<< HEAD
 14. docs/dry-kiss-analysis-master.md (questo documento madre)
 =======
 <<<<<<< HEAD
@@ -297,6 +314,9 @@ Durante l'analisi ho anche **IMPLEMENTATO** tutto quello che era stato documenta
 =======
 14. docs/dry-kiss-analysis-master.md (questo documento madre)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+14. docs/DRY-KISS-ANALYSIS-MASTER.md (questo documento madre)
 >>>>>>> laraxot/dev
 15-34. 20× dry-kiss-analysis.md (ogni modulo/tema)
 35. docs/MISSIONE_SUPER_MUCCA_COMPLETATA.md (questo file)
@@ -341,6 +361,7 @@ cat Modules/User/docs/dry-kiss-analysis.md
 
 # Analisi metodi duplicati
 <<<<<<< HEAD
+<<<<<<< HEAD
 cat Modules/User/docs/metodi_duplicati_analisi.md
 =======
 <<<<<<< HEAD
@@ -348,6 +369,9 @@ cat Modules/User/docs/METODI_DUPLICATI_ANALISI.md
 =======
 cat Modules/User/docs/metodi_duplicati_analisi.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+cat Modules/User/docs/METODI_DUPLICATI_ANALISI.md
 >>>>>>> laraxot/dev
 
 # Overview completa
@@ -359,6 +383,7 @@ cat Modules/User/docs/analisi-metodi-duplicati.md
 ```bash
 # Master analysis DRY/KISS
 <<<<<<< HEAD
+<<<<<<< HEAD
 cat docs/dry-kiss-analysis-master.md
 =======
 <<<<<<< HEAD
@@ -366,6 +391,9 @@ cat docs/DRY-KISS-ANALYSIS-MASTER.md
 =======
 cat docs/dry-kiss-analysis-master.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+cat docs/DRY-KISS-ANALYSIS-MASTER.md
 >>>>>>> laraxot/dev
 
 # Master analysis duplicati

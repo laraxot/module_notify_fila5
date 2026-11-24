@@ -1,5 +1,6 @@
 ---
 <<<<<<< HEAD
+<<<<<<< HEAD
 issues: []
 discussions: []
 title: "baseuser-dry-violation-2025-10-15"
@@ -9,6 +10,8 @@ created: 2026-07-14
 updated: 2026-07-14
 qmd: "baseuser-dry-violation-2025-10-15 deprecated"
 =======
+=======
+>>>>>>> laraxot/dev
 title: "baseuser dry violation 2025 10"
 type: note
 tags: [documentation]
@@ -17,6 +20,9 @@ updated: 2026-11-23
 qmd: "baseuser dry violation 2025 10"
 issues: []
 discussions: []
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 status: deprecated
 related:
@@ -27,8 +33,11 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -415,6 +424,7 @@ Il refactoring di `BaseUser` per rimuovere i metodi duplicati è:
 
 **Procedere con implementazione!** 🚀
 
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
@@ -425,4 +435,6 @@ Il refactoring di `BaseUser` per rimuovere i metodi duplicati è:
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

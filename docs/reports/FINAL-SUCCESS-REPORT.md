@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -156,8 +160,12 @@ test -f bashscripts/git/subtrees/sync_remote_repo.sh || { echo "sync_remote_repo
    - bashscripts/ è nel .gitignore
    - Copia manuale required
 <<<<<<< HEAD
+<<<<<<< HEAD
    - Documenta in SYNC_LOG.md
 
+=======
+   - documenta in sync_log.md
+>>>>>>> laraxot/dev
 =======
    - documenta in sync_log.md
 >>>>>>> laraxot/dev
@@ -184,9 +192,15 @@ test -f bashscripts/git/subtrees/sync_remote_repo.sh || { echo "sync_remote_repo
 
 ### Documentation
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Bashscripts Gitignore Workaround](docs/BASHSCRIPTS_GITIGNORE_WORKAROUND.md)
 - [Multi-Agent Collaboration Guide](docs/MULTI_AGENT_COLLABORATION_GUIDE.md)
 - [GitHub Sync Rule](docs/GITHUB_SYNC_RULE.md)
+=======
+- [Bashscripts Gitignore Workaround](docs/bashscripts_gitignore_workaround.md)
+- [Multi-Agent Collaboration Guide](docs/multi_agent_collaboration_guide.md)
+- [GitHub Sync Rule](docs/github_sync_rule.md)
+>>>>>>> laraxot/dev
 =======
 - [Bashscripts Gitignore Workaround](docs/bashscripts_gitignore_workaround.md)
 - [Multi-Agent Collaboration Guide](docs/multi_agent_collaboration_guide.md)

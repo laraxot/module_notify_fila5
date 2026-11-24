@@ -41,6 +41,7 @@ discussions: []
 
 **Conformità Totale**: 67%
 
+<<<<<<< HEAD
 ---
 
 title: "sessione analisi homepage"
@@ -70,6 +71,9 @@ discussions: []
 - footer_bootstrap_italia.png
 
 ---
+=======
+#### 2. Screenshot Analysis
+>>>>>>> laraxot/dev
 
 #### 3. Fix Plan
 **File**: `docs/screenshots/homepage/fix_plan.md`

@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -207,6 +211,7 @@ SpatieEmail (Specialized Agent)
 *   [`ChannelEnum` Documentation](../enums/channel-enum.md)
 *   [`SpatieEmail` Documentation](../emails/spatie-email.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 *   [`SendRecordNotificationAction` Documentation](../refactoring/send-record-notification-action.md)
 *   [`SendRecordNotificationAction` Documentation](../refactoring/send-record-notification-action.md)
 =======
@@ -216,6 +221,9 @@ SpatieEmail (Specialized Agent)
 *   [`SendRecordNotificationAction` Documentation](../refactoring/send-record-notification-action.md)
 *   [`SendRecordNotificationAction` Documentation](../refactoring/send-record-notification-action.md)
 >>>>>>> .merge_file_b5bmNA
+>>>>>>> laraxot/dev
+=======
+*   [`SendRecordNotificationAction` Documentation](../refactoring/send-record-notification-action.md)
 >>>>>>> laraxot/dev
 *   [`SmsChannel` Documentation](./channels/sms-channel.md) - Note: Uses `Modules\Notify\Channels\SmsChannel` (expects `SmsData`)
 *   [`SmsData` Documentation](../datas/sms-data.md)

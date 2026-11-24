@@ -16,6 +16,7 @@ discussions: []
 **Progetto:** FixCity Fila5 (Laraxot)
 **Progetto:** Notify Fila5 (Laraxot)
 
+<<<<<<< HEAD
 ---
 
 title: "bmad method setup"
@@ -54,6 +55,12 @@ Un framework open-source (MIT) per lo sviluppo software guidato da AI che fornis
 
 ---
 
+=======
+## documentazione canonica (naming stabile)
+## Cos'è il BMAD Method
+### Sito e Risorse
+
+>>>>>>> laraxot/dev
 ## Prerequisiti
 
 - **Node.js** v20+ (attuale: v25.6.0)

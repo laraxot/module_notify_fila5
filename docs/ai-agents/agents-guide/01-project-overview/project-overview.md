@@ -64,6 +64,7 @@ Modules/{ModuleName}/
 └── composer.json
 ```
 
+<<<<<<< HEAD
 ---
 title: "project overview"
 type: note
@@ -73,4 +74,6 @@ updated: 2026-09-26
 qmd: "project overview"
 issues: []
 discussions: []
+=======
+>>>>>>> laraxot/dev
 [Back to index](../index.md) | [Guidelines](guidelines.md) | [Links](links.md)

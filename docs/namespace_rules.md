@@ -38,6 +38,7 @@ namespace Modules\Notify\Console\Commands;
 ## Collegamenti e Regole Generali
 - Questa regola è valida per tutti i moduli: vedi [Xot Namespace Rules](../../Xot/docs/NAMESPACE_RULES.md)
 - Collegamento alla documentazione generale: [Regole Namespace Moduli - Root Docs](../../../docs/namespace-moduli.md)
+<<<<<<< HEAD
 
 ---
 
@@ -52,3 +53,5 @@ discussions: []
 **Ultimo aggiornamento:** 2025-05-13
 
 **Link bidirezionale:** Aggiornare anche la root docs e la docs di Xot per riferimenti e cross-link.
+=======
+>>>>>>> laraxot/dev

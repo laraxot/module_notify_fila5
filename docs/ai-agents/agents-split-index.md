@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -35,6 +39,7 @@ discussions: []
 ## 🔗 Collegamento all'Originale
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [AGENTS.md originale](../../AGENTS.md) - File completo (deprecato)
 - [AGENTS.md originale](../../AGENTS.md) - File completo (deprecato)
 =======
@@ -45,6 +50,10 @@ discussions: []
 - [AGENTS.md originale](../../AGENTS.md) - File completo (deprecato)
 - [AGENTS.md originale](../../AGENTS.md) - File completo (deprecato)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [AGENTS.md originale](../../agents.md) - File completo (deprecato)
+- [agents.md originale](../../agents.md) - File completo (deprecato)
 >>>>>>> laraxot/dev
 - [Index principale](./index.md) - Torna all'indice
 

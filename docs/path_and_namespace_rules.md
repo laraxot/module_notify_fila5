@@ -164,6 +164,7 @@ namespace Modules\Notify\App\Console\Commands;
 ```
 
 > **Nota:** Anche per i comandi console, il namespace non deve mai includere il segmento `App`.
+<<<<<<< HEAD
 
 ---
 
@@ -176,3 +177,5 @@ qmd: "path and namespace rules"
 issues: []
 discussions: []
 *Ultimo aggiornamento: 2025-05-12*
+=======
+>>>>>>> laraxot/dev

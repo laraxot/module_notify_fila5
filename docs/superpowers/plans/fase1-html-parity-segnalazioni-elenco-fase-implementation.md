@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -263,6 +267,7 @@ Rileggi il nuovo `report.md`, identifica ulteriori diff, correggi, ri-esegui.
 **Files:**
 - Modify: `laravel/Themes/Sixteen/docs/body-structure-comparison/segnalazioni-elenco/FASE1-FINAL-REPORT.md`
 <<<<<<< HEAD
+<<<<<<< HEAD
 - Modify: `laravel/Themes/Sixteen/docs/body-structure-comparison/index.md`
 =======
 <<<<<<< HEAD
@@ -270,6 +275,9 @@ Rileggi il nuovo `report.md`, identifica ulteriori diff, correggi, ri-esegui.
 =======
 - Modify: `laravel/Themes/Sixteen/docs/body-structure-comparison/index.md`
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- Modify: `laravel/Themes/Sixteen/docs/body-structure-comparison/INDEX.md`
 >>>>>>> laraxot/dev
 - Modify: `laravel/Themes/Sixteen/docs/body-structure-comparison/index.md`
 - Read: `laravel/Themes/Sixteen/docs/body-structure-comparison/segnalazioni-elenco/summary.json`
@@ -282,6 +290,7 @@ Apri `FASE1-FINAL-REPORT.md` e aggiorna:
 - Le correzioni applicate in questa sessione
 - Checklist completamento
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 - [ ] **Step 5.2: Aggiorna index.md**
 
@@ -296,6 +305,11 @@ In `laravel/Themes/Sixteen/docs/body-structure-comparison/INDEX.md`, aggiorna la
 
 In `laravel/Themes/Sixteen/docs/body-structure-comparison/index.md`, aggiorna la riga di `segnalazioni-elenco` con il parity score reale e la data odierna.
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [ ] **Step 5.2: Aggiorna INDEX.md**
+
+In `laravel/Themes/Sixteen/docs/body-structure-comparison/INDEX.md`, aggiorna la riga di `segnalazioni-elenco` con il parity score reale e la data odierna.
 >>>>>>> laraxot/dev
 - [ ] **Step 5.2: Aggiorna index.md**
 

@@ -5,7 +5,11 @@ tags: [notify, docs]
 module: Notify
 created: 2026-07-20
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-20
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -195,6 +199,7 @@ LIMIT 10
 
 - [LLM Wiki Integration Guide](../wiki/README.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Agent Instructions](../wiki/AGENTS.md)
 =======
 <<<<<<< HEAD
@@ -202,5 +207,8 @@ LIMIT 10
 =======
 - [Agent Instructions](../wiki/AGENTS.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Agent Instructions](../wiki/agents.md)
 >>>>>>> laraxot/dev
 - [Wiki Overview](../wiki/overview.md)

@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -52,6 +56,7 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 11. ✅ **2FA_GUIDE.md** - Implementazione 2FA completa (TOTP, recovery codes, testing)
 12. ✅ **SSO_GUIDE.md** - SAML 2.0 + OIDC completo (Azure AD, Google, Okta)
 <<<<<<< HEAD
+<<<<<<< HEAD
 13. ✅ **roadmap.md** - Aggiornata Q4 2025-Q1 2026
 =======
 <<<<<<< HEAD
@@ -59,6 +64,9 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 =======
 13. ✅ **roadmap.md** - Aggiornata Q4 2025-Q1 2026
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+13. ✅ **ROADMAP.md** - Aggiornata Q4 2025-Q1 2026
 >>>>>>> laraxot/dev
 
 ### 🎨 Tema Sixteen (1)
@@ -158,6 +166,7 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
     ├── Modules/User/docs/              ✅ 92% COMPLETO
     │   ├── README.md                   ✅ Completo
 <<<<<<< HEAD
+<<<<<<< HEAD
     │   ├── roadmap.md                  ✅ Aggiornato
 =======
 <<<<<<< HEAD
@@ -165,6 +174,9 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 =======
     │   ├── roadmap.md                  ✅ Aggiornato
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+    │   ├── ROADMAP.md                  ✅ Aggiornato
 >>>>>>> laraxot/dev
     │   ├── 2FA_GUIDE.md                ✅ NEW - Implementazione completa
     │   ├── SSO_GUIDE.md                ✅ NEW - SAML + OIDC
@@ -236,6 +248,7 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 - ✅ **App/ROADMAP_2025.md** - Timeline Q4 2025-Q2 2026
 - ✅ **<nome progetto>/ROADMAP_2025.md** - Timeline Q4 2025-Q2 2026
 <<<<<<< HEAD
+<<<<<<< HEAD
 - ✅ **User/roadmap.md** - Timeline Q4 2025-Q1 2026
 =======
 <<<<<<< HEAD
@@ -243,6 +256,9 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 =======
 - ✅ **User/roadmap.md** - Timeline Q4 2025-Q1 2026
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- ✅ **User/ROADMAP.md** - Timeline Q4 2025-Q1 2026
 >>>>>>> laraxot/dev
 - ✅ **Sixteen/ROADMAP_2025.md** - Timeline Q4 2025-Q2 2026
 
@@ -326,8 +342,11 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 
 ### Per Utenti
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 - **User Guide**: [USER_GUIDE.md](./laravel/Modules/App/docs/user_guide.md)
 - **Admin Guide**: [ADMIN_GUIDE.md](./laravel/Modules/App/docs/admin_guide.md)
 - **Support**: support@laraxot.it
@@ -345,6 +364,7 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 - **API Documentation**: [API.md](./laravel/Modules/<nome progetto>/docs/api.md)
 - **2FA Guide**: [2FA_GUIDE.md](./laravel/Modules/User/docs/2fa_guide.md)
 - **SSO Guide**: [SSO_GUIDE.md](./laravel/Modules/User/docs/sso_guide.md)
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 - **User Guide**: [USER_GUIDE.md](./laravel/Modules/App/docs/USER_GUIDE.md)
@@ -367,6 +387,8 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 
 ---
@@ -408,6 +430,7 @@ Il progetto <nome progetto> ha raggiunto un livello di documentazione e organizz
 - [x] 2FA_GUIDE.md creato
 - [x] SSO_GUIDE.md creato
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [x] roadmap.md aggiornato
 =======
 <<<<<<< HEAD
@@ -415,6 +438,9 @@ Il progetto <nome progetto> ha raggiunto un livello di documentazione e organizz
 =======
 - [x] roadmap.md aggiornato
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [x] ROADMAP.md aggiornato
 >>>>>>> laraxot/dev
 - [ ] API.md da creare
 

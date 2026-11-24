@@ -16,6 +16,7 @@ discussions: []
 **Status**: ✅ PHILOSOPHY DEFINED  
 **Priority**: BLOCKER
 
+<<<<<<< HEAD
 ---
 
 title: "xotbase extension rule"
@@ -42,6 +43,10 @@ class OutcomesTableWidget extends FilamentTableWidget
 
 ---
 
+=======
+## 🎯 The Rule
+
+>>>>>>> laraxot/dev
 ## 🧠 The WHY (5 Levels of Understanding)
 
 ### Level 1: Blind Obedience ❌

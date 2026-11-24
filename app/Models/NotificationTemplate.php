@@ -11,7 +11,10 @@ use Modules\Notify\Actions\RenderNotificationTemplateStringAction;
 use Modules\Notify\Enums\NotificationTypeEnum;
 use Modules\Notify\Models\Traits\NotificationTemplateMutators;
 use Modules\Xot\Contracts\ProfileContract;
+<<<<<<< HEAD
 use Modules\Xot\Models\Traits\HasCommonScopes;
+=======
+>>>>>>> laraxot/dev
 use Spatie\MediaLibrary\HasMedia;
 use Spatie\MediaLibrary\MediaCollections\Models\Collections\MediaCollection;
 use Spatie\Translatable\HasTranslations;
@@ -19,10 +22,13 @@ use Spatie\Translatable\HasTranslations;
 /**
  * Class NotificationTemplate.
  *
+<<<<<<< HEAD
  * Gli scope comuni (active/inactive/...) arrivano da HasCommonScopes: niente copia inline.
  *
  * @see Modules/Notify/docs/analisi-metodi-duplicati-master.md
  *
+=======
+>>>>>>> laraxot/dev
  * @property string|null $name
  * @property string|null $code
  * @property string|null $description
@@ -61,7 +67,10 @@ use Spatie\Translatable\HasTranslations;
  */
 class NotificationTemplate extends BaseModel implements HasMedia
 {
+<<<<<<< HEAD
     use HasCommonScopes;
+=======
+>>>>>>> laraxot/dev
     use HasTranslations;
     use NotificationTemplateMutators;
 
@@ -191,6 +200,21 @@ class NotificationTemplate extends BaseModel implements HasMedia
     }
 
     /**
+<<<<<<< HEAD
+=======
+     * Scope a query to only include active templates.
+     */
+    /**
+     * @param  Builder<static>  $query
+     * @return Builder<static>
+     */
+    public function scopeActive(Builder $query): Builder
+    {
+        return $query->where('is_active', true);
+    }
+
+    /**
+>>>>>>> laraxot/dev
      * Scope a query to only include templates for a specific channel.
      */
     /**

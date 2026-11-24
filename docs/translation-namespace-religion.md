@@ -17,6 +17,7 @@ discussions: []
 **Category**: Architecture / Religion / i18n  
 **Audience**: All developers + AI agents
 
+<<<<<<< HEAD
 ---
 
 title: "translation namespace religion"
@@ -36,6 +37,10 @@ discussions: []
 
 ---
 
+=======
+## LA REGOLA AUREA
+
+>>>>>>> laraxot/dev
 ## Perche (Filosofia Profonda)
 
 ### Il Problema: Namespace per Componente UI

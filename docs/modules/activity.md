@@ -15,6 +15,7 @@ discussions: []
 
 [← Torna all'indice PHPStan](../phpstan.md)
 
+<<<<<<< HEAD
 ---
 
 title: "activity"
@@ -29,6 +30,9 @@ discussions: []
 Modulo dedicato al tracciamento e gestione delle attività utente, log, auditing e monitoraggio eventi.
 
 ---
+=======
+## Descrizione modulo
+>>>>>>> laraxot/dev
 
 ## Altri collegamenti
 - [Documentazione generale Activity](../../Modules/Activity/docs/README.md)

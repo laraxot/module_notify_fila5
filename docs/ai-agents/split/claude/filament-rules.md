@@ -42,7 +42,10 @@ Forms\Components\Select::make('user_id')
     ->required(),
 </code-snippet>
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 ## Testing
 - It's important to test Filament functionality for user satisfaction.
 - Ensure that you are authenticated to access the application within the test.
@@ -91,6 +94,7 @@ Forms\Components\Select::make('user_id')
     expect($invoice->refresh())->isSent()->toBeTrue();
 </code-snippet>
 
+<<<<<<< HEAD
 
 
 ---
@@ -111,3 +115,6 @@ discussions: []
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source
 
+=======
+## Cross-References
+>>>>>>> laraxot/dev

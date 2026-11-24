@@ -7,7 +7,11 @@ discussions: []
 title: agent edit discipline: puntatore
 type: reference
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-05-19
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev

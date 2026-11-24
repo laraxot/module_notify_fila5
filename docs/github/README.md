@@ -5,7 +5,11 @@ tags: [notify, docs, github]
 module: Notify
 created: 2026-07-20
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-20
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -82,6 +86,7 @@ Alcuni file di documentazione facevano riferimento a directory del database con 
 #### References
 - [Database Naming Convention](../conventions/database-naming.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
 - [AGENTS.md](../../agents.md)
@@ -97,6 +102,11 @@ Alcuni file di documentazione facevano riferimento a directory del database con 
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [AGENTS.md](../../agents.md)
+- [Database Naming Convention](../conventions/database-naming.md)
+- [AGENTS.md](../agents.md)
 >>>>>>> laraxot/dev
 
 ---

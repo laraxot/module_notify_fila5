@@ -4,7 +4,11 @@ type: concept
 tags: [themes, documentation, index]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -14,6 +18,7 @@ discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
+<<<<<<< HEAD
   - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
@@ -24,6 +29,13 @@ related:
   - "../../../acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "../../../00-index-documentation.md"
+  - "./absolute-completion-notify-completamento-assoluto.md"
+  - "../../../acronym-naming-conventions.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 status: draft
 ---
@@ -50,6 +62,7 @@ Connects all theme docs with bidirectional links and visual architecture.
 - [00-index-1.md](../../../00-index-documentation.md) - Start here
 - [Design Comuni Integration](../laravel/Themes/Sixteen/docs/design-comuni-integration.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
 =======
 <<<<<<< HEAD
@@ -57,6 +70,9 @@ Connects all theme docs with bidirectional links and visual architecture.
 =======
 - [Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Component Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md)
 >>>>>>> laraxot/dev
 - [Layout Architecture](../laravel/Themes/Sixteen/docs/layout-hierarchy.md)
 
@@ -356,6 +372,7 @@ Typography:
 | File | Purpose | View |
 |------|---------|------|
 <<<<<<< HEAD
+<<<<<<< HEAD
 | `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md) |
 =======
 <<<<<<< HEAD
@@ -363,6 +380,9 @@ Typography:
 =======
 | `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md) |
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+| `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/component_catalog.md) |
 >>>>>>> laraxot/dev
 | `components/navigation.md` | Navigation components | [View](../laravel/Themes/Sixteen/docs/components/navigation.md) |
 | `components/forms.md` | Form components | [View](../laravel/Themes/Sixteen/docs/components/forms.md) |
@@ -383,6 +403,7 @@ Typography:
 | File | Purpose | View |
 |------|---------|------|
 <<<<<<< HEAD
+<<<<<<< HEAD
 | `guides/getting-started.md` | Theme setup | [View](../../../GETTING-STARTED.md) |
 =======
 <<<<<<< HEAD
@@ -390,6 +411,9 @@ Typography:
 =======
 | `guides/getting-started.md` | Theme setup | [View](../../../GETTING-STARTED.md) |
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+| `guides/getting-started.md` | Theme setup | [View](../../../getting-started.md) |
 >>>>>>> laraxot/dev
 | `guides/adding-components.md` | Create new component | [View](../laravel/Themes/Sixteen/docs/guides/adding-components.md) |
 | `guides/styling-guide.md` | Styling best practices | [View](../laravel/Themes/Sixteen/docs/guides/styling-guide.md) |
@@ -506,6 +530,7 @@ public_html/assets/
 - **Master Index:** [00-index-1.md](../laravel/Themes/Sixteen/docs/00-index-1.md)
 - **Master Index:** [00-index-1.md](../../../00-index-documentation.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - **Code Quality:** [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
 - **Framework Rules:** [../laravel/CLAUDE.md](../laravel/CLAUDE.md)
 =======
@@ -516,6 +541,10 @@ public_html/assets/
 - **Code Quality:** [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
 - **Framework Rules:** [../laravel/CLAUDE.md](../laravel/CLAUDE.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- **Code Quality:** [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
+- **Framework Rules:** [../laravel/CLAUDE.md](../laravel/claude.md)
 >>>>>>> laraxot/dev
 
 ---

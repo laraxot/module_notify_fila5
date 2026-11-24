@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -154,6 +158,7 @@ The following modules have documentation folders that need updates:
 ### Documentation Structure
 Each module's docs folder will receive:
 <<<<<<< HEAD
+<<<<<<< HEAD
 1. `boost_skill_fix_summary.md` - Summary of the fix
 =======
 <<<<<<< HEAD
@@ -161,6 +166,9 @@ Each module's docs folder will receive:
 =======
 1. `boost_skill_fix_summary.md` - Summary of the fix
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+1. `BOOST_SKILL_FIX_SUMMARY.md` - Summary of the fix
 >>>>>>> laraxot/dev
 2. `DEPENDENCIES_MANAGEMENT.md` - Best practices for dependency management
 

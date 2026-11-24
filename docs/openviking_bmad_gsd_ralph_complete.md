@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -376,6 +380,7 @@ cat AGENTS.md
 - [Unified Workflow](./unified-ai-workflow.md)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [AGENTS.md](../AGENTS.md)
 - [AGENTS.md](../AGENTS.md)
 =======
@@ -386,6 +391,10 @@ cat AGENTS.md
 - [AGENTS.md](../AGENTS.md)
 - [AGENTS.md](../AGENTS.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [AGENTS.md](../agents.md)
+- [agents.md](../agents.md)
 >>>>>>> laraxot/dev
 
 ### Scripts
@@ -427,6 +436,7 @@ This integration provides:
 4. **Quality**: Built-in quality gates and verification
 5. **Traceability**: Full audit trail from requirements to implementation
 6. **Scalability**: Works for solo developers and multi-agent teams
+<<<<<<< HEAD
 
 ---
 
@@ -442,3 +452,5 @@ discussions: []
 **Created**: 2026-03-30  
 **Status**: ✅ Infrastructure Complete, ⚠️ Server Setup Required  
 **Next Action**: Start OpenViking server and run initialization
+=======
+>>>>>>> laraxot/dev

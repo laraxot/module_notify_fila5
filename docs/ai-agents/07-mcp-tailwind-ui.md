@@ -15,6 +15,7 @@ discussions: []
 **Stato**: ✅ OBBLIGATORIO  
 **Priorità**: CRITICAL
 
+<<<<<<< HEAD
 ---
 
 title: "07 MCP TAILWIND UI"
@@ -35,6 +36,10 @@ Questo progetto utilizza **MCP (Model Context Protocol)** per integrare AI assis
 
 ---
 
+=======
+## 📋 Panoramica
+
+>>>>>>> laraxot/dev
 ## 🔧 MCP Servers Installati
 
 ### 1. Flowbite MCP ✅

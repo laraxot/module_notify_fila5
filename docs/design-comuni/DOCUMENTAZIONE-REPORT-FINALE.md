@@ -19,6 +19,7 @@ Aggiornamento completo della documentazione per la pagina FAQ del progetto Desig
 - **Responsabile**: AI Agent Team
 - **Stato**: ✅ COMPLETATO
 
+<<<<<<< HEAD
 ---
 
 title: "DOCUMENTAZIONE REPORT FINALE"
@@ -49,6 +50,11 @@ discussions: []
 
 ---
 
+=======
+## 📚 Documenti Creati
+### 1. Modulo Cms
+
+>>>>>>> laraxot/dev
 ### 2. Modulo UI
 
 **File**: `laravel/Modules/UI/docs/design-comuni-faq-components.md`

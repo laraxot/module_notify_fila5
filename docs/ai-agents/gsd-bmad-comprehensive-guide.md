@@ -17,6 +17,7 @@ discussions: []
 > **Stato**: ✅ Attivo e verificato  
 > **Versione**: 2.0 (GSD v1.26.0 + BMAD v6)
 
+<<<<<<< HEAD
 ---
 
 title: "gsd bmad comprehensive guide"
@@ -40,6 +41,10 @@ discussions: []
 
 ---
 
+=======
+## 📖 Indice
+
+>>>>>>> laraxot/dev
 ## Introduzione
 
 ### Perché GSD + BMAD?

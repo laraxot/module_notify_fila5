@@ -5,7 +5,11 @@ tags: [notify, docs, ai-agents, split, agents]
 module: Notify
 created: 2026-07-20
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-20
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -24,6 +28,7 @@ related:
 # BMad Agents Index
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 **Source**: [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md) (lines 40-904)  
 **Source**: [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md) (lines 40-904)  
 =======
@@ -34,6 +39,10 @@ related:
 **Source**: [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md) (lines 40-904)  
 **Source**: [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md) (lines 40-904)  
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+**Source**: [`../../../../AGENTS.md`](../../../../../../../../../../agents.md) (lines 40-904)  
+**Source**: [`../../../../agents.md`](../../../../../../../../../../agents.md) (lines 40-904)  
 >>>>>>> laraxot/dev
 **Total Agents**: 10  
 **Last Updated**: 2026-04-11  
@@ -71,6 +80,7 @@ related:
 ### Bidirectional Links
 - ← Back to [Main AI Docs Index](../index.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - ← Back to [../../../../AGENTS.md](../../../../../../../../../../AGENTS.md) (original source)
 =======
 <<<<<<< HEAD
@@ -78,6 +88,9 @@ related:
 =======
 - ← Back to [../../../../AGENTS.md](../../../../../../../../../../AGENTS.md) (original source)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- ← Back to [../../../../AGENTS.md](../../../../../../../../../../agents.md) (original source)
 >>>>>>> laraxot/dev
 - ← Back to [Project Docs](../../../docs/README.md)
 
@@ -91,6 +104,7 @@ To activate an agent, mention their ID or name in your request:
 - "As dev, implement the story..."
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md).
 For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md).
 =======
@@ -101,6 +115,10 @@ For full agent definitions, see the original [`../../../../agents.md`](../../../
 For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md).
 For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md).
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../agents.md).
+For full agent definitions, see the original [`../../../../agents.md`](../../../../../../../../../../agents.md).
 >>>>>>> laraxot/dev
 
 ---

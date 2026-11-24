@@ -15,6 +15,7 @@ discussions: []
 **Durata**: ~35 minuti  
 **Status**: ✅ BUILDERS IMPLEMENTATI | ⚠️ PIVOT DA REFACTORARE
 
+<<<<<<< HEAD
 ---
 
 title: "implementazione builders report"
@@ -43,6 +44,12 @@ discussions: []
 
 ---
 
+=======
+## 📊 RISULTATI IMPLEMENTAZIONE
+### ✅ Builders Creati (3 file)
+### 📝 Esempi Refactorati
+
+>>>>>>> laraxot/dev
 ## 🔧 COLUMN BUILDER - Metodi Implementati
 
 ### Colonne Base

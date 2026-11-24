@@ -15,6 +15,7 @@ discussions: []
 **Source**: https://github.com/CodeforKarlsruhe/farmshops.eu  
 **Status**: ✅ INTEGRATION COMPLETE  
 
+<<<<<<< HEAD
 ---
 
 title: "farmshops integration complete"
@@ -31,6 +32,10 @@ Analizzato il progetto farmshops.eu e integrato le sue migliori pratiche e tecno
 
 ---
 
+=======
+## 🎯 OBIETTIVO RAGGIUNTO
+
+>>>>>>> laraxot/dev
 ## 📊 ANALISI FARMSHOPS.EU
 
 ### Progetto

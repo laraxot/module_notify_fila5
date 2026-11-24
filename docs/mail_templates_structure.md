@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -137,6 +141,7 @@ $attachments = [
 - [Documentazione MailPace](https://github.com/mailpace/templates)
 - [Best Practices Email HTML](./email_html_best_practices.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Guida Testing](./EMAIL_TESTING.md)
 =======
 <<<<<<< HEAD
@@ -144,6 +149,9 @@ $attachments = [
 =======
 - [Guida Testing](./EMAIL_TESTING.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Guida Testing](./email_testing.md)
 >>>>>>> laraxot/dev
 
 ## Supporto

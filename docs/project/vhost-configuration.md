@@ -16,6 +16,7 @@ discussions: []
 > **Environment**: Local Development (WSL2)
 > **Server**: Apache 2.4.64 (Ubuntu)
 
+<<<<<<< HEAD
 ---
 
 title: "vhost configuration"
@@ -41,6 +42,11 @@ This document describes the Apache VirtualHost configuration for local developme
 
 ---
 
+=======
+## 🎯 Overview
+### Key Points
+
+>>>>>>> laraxot/dev
 ## 📁 File Locations
 
 ```

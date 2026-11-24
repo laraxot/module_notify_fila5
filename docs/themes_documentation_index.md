@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -33,14 +37,18 @@ Connects all theme docs with bidirectional links and visual architecture.
 **Core Documentation:**
 - [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md) - Start here
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 - [Design Comuni Integration](../laravel/Themes/Sixteen/docs/design-comuni-integration.md)
 - [Component Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md)
 - [Layout Architecture](../laravel/Themes/Sixteen/docs/layout-hierarchy.md)
 - [00-index.md](../../../Themes/Sixteen/docs/00-index.md) - Start here
 - [Design Comuni Integration](../../../Themes/Sixteen/docs/design-comuni-integration.md)
 - [Component Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md)
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 - [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md) - Start here
@@ -54,6 +62,8 @@ Connects all theme docs with bidirectional links and visual architecture.
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 - [Layout Architecture](../../../Themes/Sixteen/docs/layout-hierarchy.md)
 
@@ -354,6 +364,7 @@ Typography:
 | File | Purpose | View |
 |------|---------|------|
 <<<<<<< HEAD
+<<<<<<< HEAD
 | `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md) |
 =======
 <<<<<<< HEAD
@@ -361,6 +372,9 @@ Typography:
 =======
 | `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md) |
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+| `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/component_catalog.md) |
 >>>>>>> laraxot/dev
 | `components/navigation.md` | Navigation components | [View](../laravel/Themes/Sixteen/docs/components/navigation.md) |
 | `components/forms.md` | Form components | [View](../laravel/Themes/Sixteen/docs/components/forms.md) |
@@ -381,6 +395,7 @@ Typography:
 | File | Purpose | View |
 |------|---------|------|
 <<<<<<< HEAD
+<<<<<<< HEAD
 | `guides/getting-started.md` | Theme setup | [View](GETTING-STARTED.md) |
 =======
 <<<<<<< HEAD
@@ -388,6 +403,9 @@ Typography:
 =======
 | `guides/getting-started.md` | Theme setup | [View](GETTING-STARTED.md) |
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+| `guides/getting-started.md` | Theme setup | [View](getting-started.md) |
 >>>>>>> laraxot/dev
 | `guides/adding-components.md` | Create new component | [View](../laravel/Themes/Sixteen/docs/guides/adding-components.md) |
 | `guides/styling-guide.md` | Styling best practices | [View](../laravel/Themes/Sixteen/docs/guides/styling-guide.md) |
@@ -503,12 +521,16 @@ public_html/assets/
 - **Module Docs Index:** [MODULE_DOCS_INDEX.md](module_docs_index.md)
 - **Master Index:** [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 - **Code Quality:** [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
 - **Framework Rules:** [../laravel/CLAUDE.md](../laravel/claude.md)
 - **Master Index:** [00-index.md](../../../Themes/Sixteen/docs/00-index.md)
 - **Code Quality:** [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 - **Code Quality:** [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
@@ -518,6 +540,8 @@ public_html/assets/
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 - **Framework Rules:** [../laravel/CLAUDE.md](../../../claude.md)
 

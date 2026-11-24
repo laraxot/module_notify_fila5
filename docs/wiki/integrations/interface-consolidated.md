@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -28,6 +32,7 @@ Consolidated from **13** individual files.
 - [---](#interface-structure-clarification-2)
 - [Chiarimento sulla Struttura delle Interfacce](#interface-structure-clarification)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [<<<<<<< HEAD](#interface_naming_convention)
 =======
 <<<<<<< HEAD
@@ -35,6 +40,9 @@ Consolidated from **13** individual files.
 =======
 - [<<<<<<< HEAD](#interface_naming_convention)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [interface naming convention](#interface_naming_convention)
 >>>>>>> laraxot/dev
 - [Chiarimento sulla Struttura delle Interfacce ](#interface_structure_clarification)
 - [Guida all'Implementazione delle Interfacce nel Modulo Notify](#interfaces-implementation-guide-1)
@@ -51,7 +59,10 @@ Consolidated from **13** individual files.
 *Consolidated from: `interface-naming-convention-deprecated.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 This file is deprecated.
@@ -86,8 +97,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -167,7 +181,10 @@ grep -r "interface.*Contract" --include="*.php" /var/www/html/_bases/<nome repos
 *Consolidated from: `interface-naming-convention.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Regola Fondamentale
@@ -229,6 +246,7 @@ grep -r "interface.*Contract" --include="*.php" Modules
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
 - [Modulo Xot Contracts](Modules/Xot/app/Contracts/)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< .merge_file_ZJd7H1
 - [<nome progetto> Code Quality Guidelines](docs/code-quality.md)
@@ -245,6 +263,8 @@ grep -r "interface.*Contract" --include="*.php" Modules
 >>>>>>> .merge_file_xb08ud
 >>>>>>> laraxot/dev
 - [Modulo Xot Contracts](Modules/Xot/app/Contracts/)
+=======
+>>>>>>> laraxot/dev
 # Convenzione di Naming per le Interfacce
 
 ## Regola Fondamentale
@@ -314,6 +334,7 @@ grep -r "interface.*Contract" --include="*.php" Modules
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
 - [Modulo Xot Contracts](Modules/Xot/app/Contracts/)
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
+<<<<<<< HEAD
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
 - [Modulo Xot Contracts](Modules/Xot/app/Contracts/)
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)- [Laravel Contracts Documentation](https://laravel.com/project_docs/contracts)
@@ -339,6 +360,8 @@ grep -r "interface.*Contract" --include="*.php" Modules
 - [Modulo Xot Contracts](Modules/Xot/app/Contracts/)
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
+=======
+>>>>>>> laraxot/dev
 - [Modulo Xot Contracts](Modules/Xot/app/Contracts/)
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)- [Laravel Contracts Documentation](https://laravel.com/project_docs/contracts)
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
@@ -347,8 +370,11 @@ grep -r "interface.*Contract" --include="*.php" Modules
 - [Modulo Xot Contracts](Modules/Xot/app/Contracts/)
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 >>>>>>> .merge_file_xb08ud
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 
 ---
@@ -358,7 +384,10 @@ grep -r "interface.*Contract" --include="*.php" Modules
 *Consolidated from: `interface-structure-clarification.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Struttura Corretta per le Interfacce SMS
@@ -441,8 +470,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -509,7 +541,10 @@ if (!($instance instanceof SmsActionContract)) {
 *Consolidated from: `interface-structure-clarification.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Struttura Corretta per le Interfacce SMS
@@ -705,6 +740,7 @@ grep -r "interface.*Contract" --include="*.php" /var/www/html/_bases/base_techpl
 - [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
 - [Laravel Contracts Documentation](https://laravel.com/project_docs/contracts)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< .merge_file_ZJd7H1
 - [<nome progetto> Code Quality Guidelines]([project-root]/laravel/project_docs/code-quality.md)
@@ -717,6 +753,9 @@ grep -r "interface.*Contract" --include="*.php" /var/www/html/_bases/base_techpl
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_xb08ud
+>>>>>>> laraxot/dev
+=======
+- [<nome progetto> Code Quality Guidelines](../../ai-agents/code-quality.md)
 >>>>>>> laraxot/dev
 - [Modulo Xot Contracts]([project-root]/laravel/Modules/Xot/app/Contracts/)
 - [<nome progetto> Code Quality Guidelines](/var/www/_bases/<nome repository>/laravel/docs/code-quality.md)- [Laravel Contracts Documentation](https://laravel.com/project_docs/contracts)
@@ -737,7 +776,10 @@ grep -r "interface.*Contract" --include="*.php" /var/www/html/_bases/base_techpl
 *Consolidated from: `interface_structure_clarification.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Struttura Corretta per le Interfacce SMS
@@ -803,7 +845,10 @@ if (!($instance instanceof SmsActionContract)) {
 *Consolidated from: `interfaces-implementation-guide.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Struttura delle Interfacce
@@ -931,8 +976,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1034,12 +1082,15 @@ Se si verifica l'errore `Interface "Modules\Notify\Contracts\SMS\SmsActionContra
 - [Convenzioni di Naming per le Interfacce](./interface-naming-convention.md)
 - [Chiarimento sulla Struttura delle Interfacce](./interface-structure-clarification.md)
 - [Architettura dei Contratti](./contracts-architecture.md)
+<<<<<<< HEAD
 - [Convenzioni di Naming per le Interfacce](./interface-naming-convention.md)
 - [Chiarimento sulla Struttura delle Interfacce](./interface-structure-clarification.md)
 - [Architettura dei Contratti](./contracts-architecture.md)
 - [Convenzioni di Naming per le Interfacce](../../interface-naming-convention.md)
 - [Chiarimento sulla Struttura delle Interfacce](./interface-structure-clarification.md)
 - [Architettura dei Contratti](../../contracts-architecture.md)
+=======
+>>>>>>> laraxot/dev
 - [Convenzioni di Naming per le Interfacce](../../interface-naming-convention.md)
 - [Chiarimento sulla Struttura delle Interfacce](./interface-structure-clarification.md)
 - [Architettura dei Contratti](../../contracts-architecture.md)
@@ -1050,7 +1101,10 @@ Se si verifica l'errore `Interface "Modules\Notify\Contracts\SMS\SmsActionContra
 *Consolidated from: `interfaces-implementation-guide.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Struttura delle Interfacce
@@ -1261,7 +1315,10 @@ Se si verifica l'errore `Interface "Modules\Notify\Contracts\SMS\SmsActionContra
 *Consolidated from: `interfaces-implementation.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Struttura delle Interfacce
@@ -1472,7 +1529,10 @@ Se si verifica l'errore `Interface "Modules\Notify\Contracts\SMS\SmsActionContra
 *Consolidated from: `interfaces_implementation_guide.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Struttura delle Interfacce

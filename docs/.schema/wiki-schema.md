@@ -80,6 +80,7 @@ nome-panoramica.md
 
 ### Frontmatter
 ```yaml
+<<<<<<< HEAD
 ---
 qmd: "wiki schema"
 issues: []
@@ -92,6 +93,8 @@ created: 2026-04-15
 updated: 2026-04-15
 related: [altra-pagina.md, ancora-un-altra.md]
 ---
+=======
+>>>>>>> laraxot/dev
 ```
 
 ### Link Interni

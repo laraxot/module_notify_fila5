@@ -232,6 +232,7 @@ docs/design-comuni/master-index.md
 ### Per Sviluppatori
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 1. **Iniziare**: [Master Index](master-index.md)
 1. **Iniziare**: [Master Index](master-index.md)
 =======
@@ -241,6 +242,9 @@ docs/design-comuni/master-index.md
 1. **Iniziare**: [Master Index](master-index.md)
 1. **Iniziare**: [Master Index](master-index.md)
 >>>>>>> .merge_file_OVPFCN
+>>>>>>> laraxot/dev
+=======
+1. **Iniziare**: [Master Index](../master-index.md)
 >>>>>>> laraxot/dev
 2. **Architettura**: [Cms FAQ Architecture](../laravel/Modules/Cms/docs/design-comuni-faq.md)
 3. **Componenti**: [UI FAQ Components](../laravel/Modules/UI/docs/design-comuni-faq-components.md)
@@ -257,6 +261,7 @@ docs/design-comuni/master-index.md
 ### Per Project Managers
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 1. **Stato**: [Master Index](master-index.md) (sezione Stato Globale)
 1. **Stato**: [Master Index](master-index.md) (sezione Stato Globale)
 =======
@@ -266,6 +271,9 @@ docs/design-comuni/master-index.md
 1. **Stato**: [Master Index](master-index.md) (sezione Stato Globale)
 1. **Stato**: [Master Index](master-index.md) (sezione Stato Globale)
 >>>>>>> .merge_file_OVPFCN
+>>>>>>> laraxot/dev
+=======
+1. **Stato**: [Master Index](../master-index.md) (sezione Stato Globale)
 >>>>>>> laraxot/dev
 2. **Dettaglio**: [Report Finale FAQ](../laravel/Themes/Sixteen/docs/design-comuni/DOMANDE_FREQUENTI_report-finale.md)
 3. **Visivo**: [Analisi Visiva](../laravel/Themes/Sixteen/docs/design-comuni/DOMANDE_FREQUENTI_analisi-visiva.md)
@@ -321,6 +329,7 @@ docs/design-comuni/master-index.md
 ## 📞 Riferimenti
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - **Master Index**: [docs/design-comuni/master-index.md](master-index.md)
 - **Master Index**: [docs/design-comuni/master-index.md](master-index.md)
 =======
@@ -330,6 +339,9 @@ docs/design-comuni/master-index.md
 - **Master Index**: [docs/design-comuni/master-index.md](master-index.md)
 - **Master Index**: [docs/design-comuni/master-index.md](master-index.md)
 >>>>>>> .merge_file_OVPFCN
+>>>>>>> laraxot/dev
+=======
+- **Master Index**: [docs/design-comuni/master-index.md](../master-index.md)
 >>>>>>> laraxot/dev
 - **Tema Sixteen**: [laravel/Themes/Sixteen/docs/design-comuni/](../laravel/Themes/Sixteen/docs/design-comuni/)
 - **Modulo Cms**: [laravel/Modules/Cms/docs/](../laravel/Modules/Cms/docs/)

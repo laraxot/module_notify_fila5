@@ -4,7 +4,11 @@ type: concept
 tags: [design, comuni, bmad, master]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -381,6 +385,7 @@ _bmad-output/
 - **Index:** [Sixteen Docs Index](Themes/Sixteen/docs/00-index.md)
 - **Key Topics:**
 <<<<<<< HEAD
+<<<<<<< HEAD
   - [Layout Architecture](Themes/Sixteen/docs/layout-architecture-and-namespace.md)
   - [Theme Detection](theme-detection-system.md)
   - [Design Comuni Replication](Themes/Sixteen/docs/design-comuni-html-replication.md)
@@ -394,6 +399,11 @@ _bmad-output/
   - [Theme Detection](theme-detection-system.md)
   - [Design Comuni Replication](Themes/Sixteen/docs/design-comuni-html-replication.md)
 >>>>>>> .merge_file_ezMR16
+>>>>>>> laraxot/dev
+=======
+  - [Layout Architecture](Themes/Sixteen/docs/layout-architecture-and-namespace.md)
+  - [Theme Detection](theme-detection-system.md)
+  - [Design Comuni Replication](Themes/Sixteen/docs/design-comuni-html-replication.md)
 >>>>>>> laraxot/dev
 ```
 
@@ -613,6 +623,7 @@ pages/tests/argomenti.blade.php     # NO
 
 - [Master Index](docs/project/module-docs-index.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Theme Detection](theme-detection-system.md)
 - [Theme Detection](theme-detection-system.md)
 - [Layout Architecture](Themes/Sixteen/docs/layout-architecture-and-namespace.md)
@@ -625,6 +636,10 @@ pages/tests/argomenti.blade.php     # NO
 - [Theme Detection](theme-detection-system.md)
 - [Layout Architecture](Themes/Sixteen/docs/layout-architecture-and-namespace.md)
 >>>>>>> .merge_file_ezMR16
+>>>>>>> laraxot/dev
+=======
+- [Theme Detection](theme-detection-system.md)
+- [Layout Architecture](Themes/Sixteen/docs/layout-architecture-and-namespace.md)
 >>>>>>> laraxot/dev
 - [Page Component](Modules/Cms/docs/PAGE_COMPONENT_architecture.md)
 

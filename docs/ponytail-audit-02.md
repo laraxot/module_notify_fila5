@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -39,6 +43,7 @@ Discussion [#82](https://github.com/laraxot/base_quaeris_fila5/discussions/82) /
 - Issue #103: NotificationManager wrapper removal (yagni).
 - Issue #112: firstOrFail + domain exception (stdlib).
 <<<<<<< HEAD
+<<<<<<< HEAD
 - Known doc-sprawl debt in this module (discussion #22) is out of scope here; `Modules/Notify/docs/` still has duplicate `README.md`/`index.md`/`index.md`/`00-index.md` entrypoints pending consolidation.
 =======
 <<<<<<< HEAD
@@ -46,6 +51,9 @@ Discussion [#82](https://github.com/laraxot/base_quaeris_fila5/discussions/82) /
 =======
 - Known doc-sprawl debt in this module (discussion #22) is out of scope here; `Modules/Notify/docs/` still has duplicate `README.md`/`index.md`/`index.md`/`00-index.md` entrypoints pending consolidation.
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- Known doc-sprawl debt in this module (discussion #22) is out of scope here; `Modules/Notify/docs/` still has duplicate `README.md`/`index.md`/`INDEX.md`/`00-index.md` entrypoints pending consolidation.
 >>>>>>> laraxot/dev
 
 ## 2026-07-02 (second pass): collapsed single-driver Sms/Telegram/WhatsApp factories

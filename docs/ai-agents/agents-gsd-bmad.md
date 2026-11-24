@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -43,6 +47,7 @@ $gsd-quick "task"
 - [GSD GitHub](https://github.com/gsd-build/get-shit-done)
 - [GSD Docs](https://gsd-build-get-shit-done.mintlify.app/)
 
+<<<<<<< HEAD
 ---
 
 title: "agents gsd bmad"
@@ -85,6 +90,13 @@ bmad-verify-work [N]         # Verifica
 - [BMAD Docs](https://docs.bmad-method.org/)
 
 ---
+=======
+## BMAD (Breakthrough Method for Agile AI-Driven Development)
+### Moduli BMAD
+### Comandi
+# Con bmad-help skill in agente AI
+### Documentazione
+>>>>>>> laraxot/dev
 
 ## Quando Usare GSD vs BMAD
 
@@ -131,6 +143,7 @@ bmad-verify-work [N]         # Verifica
 - [Indice AGENTS](./agents-split-index.md)
 - [gsd-bmad-comprehensive-guide.md](./gsd-bmad-comprehensive-guide.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 =======
@@ -141,6 +154,10 @@ bmad-verify-work [N]         # Verifica
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [AGENTS.md originale](../../agents.md)
+- [agents.md originale](../../agents.md)
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)
 

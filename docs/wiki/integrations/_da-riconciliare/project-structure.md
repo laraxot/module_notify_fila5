@@ -6,7 +6,11 @@ title: "Project Structure — Module Notify"
 type: documentation
 created: 2026-05-11
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-05-11
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -18,7 +22,10 @@ related:
   - "./absolute-completion-notify-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -70,6 +77,7 @@ related:
 ### Naming
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - **Filenames**: lowercase-kebab-case.md
 =======
 <<<<<<< HEAD
@@ -78,12 +86,16 @@ related:
 - **Filenames**: lowercase-kebab-case.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+- **filenames**: lowercase-kebab-case.md
+>>>>>>> laraxot/dev
 - **Directories**: lowercase
 - **Titles**: Title Case
 
 ### Frontmatter Schema
 
 \`\`\`yaml
+<<<<<<< HEAD
 ---
 title: "Page Title"
 type: concept|entity|source|comparison|decision|troubleshooting
@@ -95,6 +107,8 @@ tags: [tag1, tag2]
 related:
   - ../concepts/related.md
 ---
+=======
+>>>>>>> laraxot/dev
 \`\`\`
 
 ### Link Rules
@@ -149,6 +163,7 @@ git commit -m "docs: add wiki structure for Notify"
 
 <!-- Merged from project-structure.md, which collided with this file on case-insensitive filesystems. -->
 
+<<<<<<< HEAD
 ---
 title: "Project Structure — Module Notify"
 type: documentation
@@ -157,6 +172,8 @@ updated: 2026-05-11
 tags: [structure, architecture, module]
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Project Structure — Module **Notify**
 
 ## Directory Structure
@@ -184,11 +201,17 @@ tags: [structure, architecture, module]
 │   ├── decisions/                # Architecture decision records
 │   └── troubleshooting/          # Bug fixes, error resolutions
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> laraxot/dev
 ├── ON-DEMAND-PATTERN.md          # 🌟 QUESTO FILE — Pattern on-demand
 ├── QMD-SETUP.md                  # Configurazione QMD
 ├── PERFORMANCE-OPTIMIZATION.md    # Metriche e best practice
 ├── ARCHITECTURE.md               # (opzionale) Architettura modulo
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 ├── on-demand-pattern.md          # 🌟 QUESTO FILE — Pattern on-demand
 ├── qmd-setup.md                  # Configurazione QMD
@@ -206,6 +229,7 @@ tags: [structure, architecture, module]
 | `wiki/rules/` | Regole + trigger map locale |
 | `wiki/concepts/` | Concetti specifici del modulo |
 <<<<<<< HEAD
+<<<<<<< HEAD
 | `on-demand-pattern.md` | **Leggi prima** — pattern da seguire |
 =======
 <<<<<<< HEAD
@@ -214,11 +238,15 @@ tags: [structure, architecture, module]
 | `on-demand-pattern.md` | **Leggi prima** — pattern da seguire |
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+| `ON-DEMAND-PATTERN.md` | **Leggi prima** — pattern da seguire |
+>>>>>>> laraxot/dev
 
 ## Convenzioni
 
 ### Naming
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 - **Filenames**: lowercase-kebab-case.md
 =======
@@ -228,12 +256,16 @@ tags: [structure, architecture, module]
 - **Filenames**: lowercase-kebab-case.md
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+- **filenames**: lowercase-kebab-case.md
+>>>>>>> laraxot/dev
 - **Directories**: lowercase
 - **Titles**: Title Case
 
 ### Frontmatter Schema
 
 \`\`\`yaml
+<<<<<<< HEAD
 ---
 title: "Page Title"
 type: concept|entity|source|comparison|decision|troubleshooting
@@ -245,6 +277,8 @@ tags: [tag1, tag2]
 related:
   - ../concepts/related.md
 ---
+=======
+>>>>>>> laraxot/dev
 \`\`\`
 
 ### Link Rules

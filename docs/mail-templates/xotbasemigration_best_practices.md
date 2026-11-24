@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -131,6 +135,7 @@ Quando si utilizza `Schema::hasColumn()` direttamente, si bypassa tutta questa l
 
 - [Xot Module Documentation]([project-root]/laravel/Modules/Xot/docs/MIGRATIONS.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [JSON Migration Best Practices](json_migration_fixes.md)
 - [JSON Migration Best Practices](json_migration_fixes.md)
 =======
@@ -140,4 +145,7 @@ Quando si utilizza `Schema::hasColumn()` direttamente, si bypassa tutta questa l
 - [JSON Migration Best Practices](json_migration_fixes.md)
 - [JSON Migration Best Practices](json_migration_fixes.md)
 >>>>>>> .merge_file_sac6At
+>>>>>>> laraxot/dev
+=======
+- [JSON Migration Best Practices](json_migration_fixes.md)
 >>>>>>> laraxot/dev

@@ -17,6 +17,7 @@ discussions: []
 **Category**: Architecture / Religion / i18n / DRY  
 **Audience**: All developers + AI agents
 
+<<<<<<< HEAD
 ---
 
 title: "trans choice dry religion"
@@ -37,6 +38,10 @@ discussions: []
 
 ---
 
+=======
+## LA REGOLA AUREA
+
+>>>>>>> laraxot/dev
 ## Perche (Filosofia Profonda)
 
 ### Il Problema: Chiavi Duplicate per Ogni Caso

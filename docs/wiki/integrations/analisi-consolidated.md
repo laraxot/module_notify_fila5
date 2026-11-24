@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -96,8 +100,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -127,8 +134,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -159,8 +169,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -464,8 +477,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -881,6 +897,7 @@ Manutenzione Stradale • Illuminazione • Rifiuti • Verde Pubblico • Fogna
 
 ### 📊 Reports & Analysis
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< .merge_file_mOa6kG
 - **[Master Roadmap Index](./roadmap-master-index.md)** ⭐ START HERE
@@ -894,6 +911,10 @@ Manutenzione Stradale • Illuminazione • Rifiuti • Verde Pubblico • Fogna
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_28ve8b
+>>>>>>> laraxot/dev
+=======
+- **[Master Roadmap Index](../../roadmap-master-index.md)** ⭐ START HERE
+- **[Project Analysis & Roadmap](../../project-analysis-and-roadmap.md)** ⭐ BUSINESS VIEW
 >>>>>>> laraxot/dev
 - **[Session Summary 2025-10-01](./phpstan/session-summary-.md.md)** ⭐ TECHNICAL
 - **[Final Report 2025-10-01](./phpstan/final-report-session-.md.md)**
@@ -984,9 +1005,12 @@ Manutenzione Stradale • Illuminazione • Rifiuti • Verde Pubblico • Fogna
 *"Un progetto solido con fondamenta eccellenti e potenziale straordinario"* 🏆
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -996,7 +1020,10 @@ Manutenzione Stradale • Illuminazione • Rifiuti • Verde Pubblico • Fogna
 *Consolidated from: `analisi-completa.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Indice
@@ -1295,8 +1322,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1825,7 +1855,10 @@ return [
 *Consolidated from: `analisi-dettagliata-architettura-struttura.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Architettura del Sistema
@@ -2369,8 +2402,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -3023,7 +3059,10 @@ Schema::create('template_analytics', function (Blueprint $table) {
 *Consolidated from: `analisi-dettagliata-modelli-relazioni.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 2. Modelli e Relazioni
@@ -3691,8 +3730,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -4349,7 +4391,10 @@ protected function updateAnalytics(string $messageId, string $event): void
 *Consolidated from: `analisi-dettagliata-servizi-core.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 3. Servizi Core
@@ -5003,7 +5048,10 @@ protected function updateAnalytics(string $messageId, string $event): void
 *Consolidated from: `analisi-dettagliata-integrazione-filament.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 4. Integrazione con Filament
@@ -5715,8 +5763,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -6416,7 +6467,10 @@ class TemplateTestPage extends Page
 *Consolidated from: `analisi-dettagliata-integrazione-filament.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 4. Integrazione con Filament
@@ -7130,8 +7184,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -7959,7 +8016,10 @@ class WebhookControllerTest extends TestCase
 *Consolidated from: `analisi-dettagliata-testing-parte.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 5. Testing
@@ -8800,8 +8860,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -9431,7 +9494,10 @@ class AnalyticsExporter
 *Consolidated from: `analisi-dettagliata-monitoraggio-analytics.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 6. Monitoraggio e Analytics
@@ -10076,8 +10142,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -10732,7 +10801,10 @@ class MaintainTemplatesCommand extends Command
 *Consolidated from: `analisi-dettagliata-manutenzione-backup.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 7. Manutenzione e Backup
@@ -11404,8 +11476,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -11637,7 +11712,10 @@ Il modulo è progettato per essere estensibile e personalizzabile, permettendo l
 *Consolidated from: `analisi-dettagliata-finali-parte.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 8. Note Finali
@@ -11884,8 +11962,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -12511,7 +12592,10 @@ class TemplatePreview extends Component
 *Consolidated from: `analisi-dettagliata.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Analisi delle Soluzioni di Template Email
@@ -13132,7 +13216,10 @@ class TemplatePreview extends Component
 *Consolidated from: `analisi-metodi-duplicati-INDEX.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 > 🐄✨ **Navigazione Completa dei Documenti di Analisi**
@@ -13143,6 +13230,7 @@ class TemplatePreview extends Component
 
 ### 1. 🏆 MASTER EDITION - Il Documento Definitivo
 <<<<<<< HEAD
+<<<<<<< HEAD
 📄 **File:** [analisi-metodi-duplicati-MASTER.md](./analisi-metodi-duplicati-MASTER.md)
 =======
 <<<<<<< HEAD
@@ -13150,6 +13238,9 @@ class TemplatePreview extends Component
 =======
 📄 **File:** [analisi-metodi-duplicati-MASTER.md](./analisi-metodi-duplicati-MASTER.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+📄 **File:** [analisi-metodi-duplicati-MASTER.md](./analisi-metodi-duplicati-master.md)
 >>>>>>> laraxot/dev
 
 **Contenuto:**
@@ -13167,6 +13258,7 @@ class TemplatePreview extends Component
 
 ### 2. 📖 Documento Originale Completo
 <<<<<<< HEAD
+<<<<<<< HEAD
 📄 **File:** [analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)
 📄 **File:** [analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)
 =======
@@ -13176,6 +13268,10 @@ class TemplatePreview extends Component
 📄 **File:** [analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)
 📄 **File:** [analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)
 >>>>>>> .merge_file_28ve8b
+>>>>>>> laraxot/dev
+=======
+📄 **File:** [analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)
+📄 **File:** [analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)
 >>>>>>> laraxot/dev
 
 **Contenuto:**
@@ -13196,6 +13292,7 @@ class TemplatePreview extends Component
 
 #### Xot (Modulo Base)
 <<<<<<< HEAD
+<<<<<<< HEAD
 📄 **File:** [../Modules/Xot/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 📄 **File:** [../Modules/Xot/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 =======
@@ -13205,6 +13302,10 @@ class TemplatePreview extends Component
 📄 **File:** [../Modules/Xot/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 📄 **File:** [../Modules/Xot/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 >>>>>>> .merge_file_28ve8b
+>>>>>>> laraxot/dev
+=======
+📄 **File:** [../Modules/Xot/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
+📄 **File:** [../Modules/Xot/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 >>>>>>> laraxot/dev
 📊 **Dati:** 9 proprietà duplicate, 80 LOC, 87% riduzione possibile  
 🎯 **Priorità:** ALTA - Implementare XotBaseModel qui  
@@ -13216,6 +13317,7 @@ class TemplatePreview extends Component
 
 #### User (Autenticazione & Autorizzazione)
 <<<<<<< HEAD
+<<<<<<< HEAD
 📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 =======
@@ -13226,11 +13328,16 @@ class TemplatePreview extends Component
 📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 >>>>>>> .merge_file_28ve8b
 >>>>>>> laraxot/dev
+=======
+📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
+📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
+>>>>>>> laraxot/dev
 📊 **Dati:** 9 proprietà duplicate, 74 LOC, 87% riduzione  
 🎯 **Priorità:** ALTA - Modulo critico  
 ⚠️ **Note:** Testing intensivo necessario (auth)
 
 #### App (Gestione Segnalazioni)
+<<<<<<< HEAD
 <<<<<<< HEAD
 📄 **File:** [../Modules/App/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 📄 **File:** [../Modules/App/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
@@ -13241,6 +13348,10 @@ class TemplatePreview extends Component
 📄 **File:** [../Modules/App/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 📄 **File:** [../Modules/App/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 >>>>>>> .merge_file_28ve8b
+>>>>>>> laraxot/dev
+=======
+📄 **File:** [../Modules/App/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
+📄 **File:** [../Modules/App/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 >>>>>>> laraxot/dev
 📊 **Dati:** 9 proprietà duplicate, 72 LOC, 79% riduzione  
 🎯 **Priorità:** ALTA - Business core  
@@ -13255,6 +13366,7 @@ class TemplatePreview extends Component
 
 #### Cms (Content Management)
 <<<<<<< HEAD
+<<<<<<< HEAD
 📄 **File:** [../Modules/Cms/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 📄 **File:** [../Modules/Cms/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 =======
@@ -13264,6 +13376,10 @@ class TemplatePreview extends Component
 📄 **File:** [../Modules/Cms/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 📄 **File:** [../Modules/Cms/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 >>>>>>> .merge_file_28ve8b
+>>>>>>> laraxot/dev
+=======
+📄 **File:** [../Modules/Cms/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
+📄 **File:** [../Modules/Cms/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 >>>>>>> laraxot/dev
 📊 **Dati:** 8 proprietà duplicate, 70 LOC, 86% riduzione  
 🎯 **Priorità:** MEDIA - Gestisce temi  
@@ -13323,6 +13439,7 @@ class TemplatePreview extends Component
 
 ### Theme Sixteen (AGID Compliant)
 <<<<<<< HEAD
+<<<<<<< HEAD
 📄 **File:** [../Themes/Sixteen/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 📄 **File:** [../Themes/Sixteen/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 =======
@@ -13333,11 +13450,16 @@ class TemplatePreview extends Component
 📄 **File:** [../Themes/Sixteen/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 >>>>>>> .merge_file_28ve8b
 >>>>>>> laraxot/dev
+=======
+📄 **File:** [../Themes/Sixteen/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
+📄 **File:** [../Themes/Sixteen/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
+>>>>>>> laraxot/dev
 ⭐ **Valutazione:** ⭐⭐⭐⭐⭐ ECCELLENTE  
 🎯 **Priorità:** BASSA (già ottimizzato)  
 📝 **Focus:** Testing e documentazione, NO refactoring necessario
 
 ### Theme TwentyOne (Semplice)
+<<<<<<< HEAD
 <<<<<<< HEAD
 📄 **File:** [../Themes/TwentyOne/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 📄 **File:** [../Themes/TwentyOne/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
@@ -13349,6 +13471,10 @@ class TemplatePreview extends Component
 📄 **File:** [../Themes/TwentyOne/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 >>>>>>> .merge_file_28ve8b
 >>>>>>> laraxot/dev
+=======
+📄 **File:** [../Themes/TwentyOne/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
+📄 **File:** [../Themes/TwentyOne/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
+>>>>>>> laraxot/dev
 ⭐ **Valutazione:** ⭐⭐⭐ BUONO  
 🎯 **Priorità:** MEDIA (opzionale ServiceProvider)  
 📝 **Focus:** Valutare se aggiungere ServiceProvider leggero
@@ -13359,17 +13485,21 @@ class TemplatePreview extends Component
 
 ### Per Developer che Inizia il Refactoring
 <<<<<<< HEAD
+<<<<<<< HEAD
 1. 📖 [MASTER EDITION](./analisi-metodi-duplicati-MASTER.md) - Leggere TUTTO (2-3 ore)
 2. 📖 [Xot Module](../../analisi-metodi-duplicati.md) - Capire modulo base
 2. 📖 [Xot Module](../../analisi-metodi-duplicati.md) - Capire modulo base
 3. 📖 [Comment Module - METODI_DUPLICATI_ANALISI](../Modules/Comment/docs/metodi_duplicati_analisi.md) - Primo test migration
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 1. 📖 [MASTER EDITION](./analisi-metodi-duplicati-master.md) - Leggere TUTTO (2-3 ore)
 2. 📖 [Xot Module](../../analisi-metodi-duplicati.md) - Capire modulo base
 2. 📖 [Xot Module](../../analisi-metodi-duplicati.md) - Capire modulo base
 2. 📖 [Xot Module](../../analisi-metodi-duplicati.md) - Capire modulo base
 3. 📖 [Comment Module - METODI_DUPLICATI_ANALISI](../Modules/Comment/docs/metodi_duplicati_analisi.md) - Primo test migration
+<<<<<<< HEAD
 =======
 1. 📖 [MASTER EDITION](./analisi-metodi-duplicati-MASTER.md) - Leggere TUTTO (2-3 ore)
 <<<<<<< .merge_file_mOa6kG
@@ -13381,6 +13511,8 @@ class TemplatePreview extends Component
 3. 📖 [Comment Module - METODI_DUPLICATI_ANALISI](../Modules/Comment/docs/metodi_duplicati_analisi.md) - Primo test migration
 >>>>>>> .merge_file_28ve8b
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 4. 🚀 Iniziare implementazione seguendo MASTER guide
 
@@ -13394,6 +13526,7 @@ class TemplatePreview extends Component
 1. 📖 [MASTER EDITION - Implementazioni Concrete](./analisi-metodi-duplicati-MASTER.md#implementazione-concreta-pronta-all-uso) (1 ora)
 2. 📖 [MASTER EDITION - Script Utili](./analisi-metodi-duplicati-MASTER.md#script-utili) (30 min)
 <<<<<<< HEAD
+<<<<<<< HEAD
 3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
 3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
 4. 📖 [METODI_DUPLICATI_ANALISI - Filament Details](../Modules/Xot/docs/metodi_duplicati_analisi.md) (1 ora)
@@ -13406,6 +13539,12 @@ class TemplatePreview extends Component
 3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
 4. 📖 [METODI_DUPLICATI_ANALISI - Filament Details](../Modules/Xot/docs/metodi_duplicati_analisi.md) (1 ora)
 >>>>>>> .merge_file_28ve8b
+>>>>>>> laraxot/dev
+=======
+3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
+3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
+3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
+4. 📖 [METODI_DUPLICATI_ANALISI - Filament Details](../Modules/Xot/docs/metodi_duplicati_analisi.md) (1 ora)
 >>>>>>> laraxot/dev
 5. 🎯 Architecture review e planning
 
@@ -13504,7 +13643,10 @@ Che questo indice ti guidi verso la saggezza del refactoring perfetto!
 **Prossimo Update:** Dopo implementazione Fase 1
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -13514,7 +13656,10 @@ Che questo indice ti guidi verso la saggezza del refactoring perfetto!
 *Consolidated from: `analisi-metodi-duplicati-MASTER.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 **Data Analisi:** 2025-10-15  
@@ -14695,7 +14840,10 @@ Dopo analisi approfondita con **dati REALI dal codebase**, la Super Mucca Divina
 *Status: READY FOR PRODUCTION*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -14723,8 +14871,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -14754,6 +14905,7 @@ related:
 
 ### 2. 📖 Documento Originale Completo
 <<<<<<< HEAD
+<<<<<<< HEAD
 📄 **File:** [analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)
 📄 **File:** [analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)
 =======
@@ -14763,6 +14915,10 @@ related:
 📄 **File:** [analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)
 📄 **File:** [analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)
 >>>>>>> .merge_file_28ve8b
+>>>>>>> laraxot/dev
+=======
+📄 **File:** [analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)
+📄 **File:** [analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)
 >>>>>>> laraxot/dev
 
 **Contenuto:**
@@ -14797,6 +14953,7 @@ related:
 
 #### User (Autenticazione & Autorizzazione)
 <<<<<<< HEAD
+<<<<<<< HEAD
 📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 =======
@@ -14806,6 +14963,10 @@ related:
 📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 >>>>>>> .merge_file_28ve8b
+>>>>>>> laraxot/dev
+=======
+📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
+📄 **File:** [../Modules/User/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 >>>>>>> laraxot/dev
 📊 **Dati:** 9 proprietà duplicate, 74 LOC, 87% riduzione  
 🎯 **Priorità:** ALTA - Modulo critico  
@@ -14885,6 +15046,7 @@ related:
 
 ### Theme Sixteen (AGID Compliant)
 <<<<<<< HEAD
+<<<<<<< HEAD
 📄 **File:** [../Themes/Sixteen/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 📄 **File:** [../Themes/Sixteen/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 =======
@@ -14895,11 +15057,16 @@ related:
 📄 **File:** [../Themes/Sixteen/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 >>>>>>> .merge_file_28ve8b
 >>>>>>> laraxot/dev
+=======
+📄 **File:** [../Themes/Sixteen/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
+📄 **File:** [../Themes/Sixteen/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
+>>>>>>> laraxot/dev
 ⭐ **Valutazione:** ⭐⭐⭐⭐⭐ ECCELLENTE  
 🎯 **Priorità:** BASSA (già ottimizzato)  
 📝 **Focus:** Testing e documentazione, NO refactoring necessario
 
 ### Theme TwentyOne (Semplice)
+<<<<<<< HEAD
 <<<<<<< HEAD
 📄 **File:** [../Themes/TwentyOne/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 📄 **File:** [../Themes/TwentyOne/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
@@ -14911,6 +15078,10 @@ related:
 📄 **File:** [../Themes/TwentyOne/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
 >>>>>>> .merge_file_28ve8b
 >>>>>>> laraxot/dev
+=======
+📄 **File:** [../Themes/TwentyOne/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
+📄 **File:** [../Themes/TwentyOne/docs/analisi-metodi-duplicati.md](../../analisi-metodi-duplicati.md)  
+>>>>>>> laraxot/dev
 ⭐ **Valutazione:** ⭐⭐⭐ BUONO  
 🎯 **Priorità:** MEDIA (opzionale ServiceProvider)  
 📝 **Focus:** Valutare se aggiungere ServiceProvider leggero
@@ -14920,6 +15091,7 @@ related:
 ## 🚀 Percorso di Lettura Consigliato
 
 ### Per Developer che Inizia il Refactoring
+<<<<<<< HEAD
 <<<<<<< HEAD
 =======
 <<<<<<< .merge_file_mOa6kG
@@ -14937,6 +15109,11 @@ related:
 =======
 >>>>>>> .merge_file_28ve8b
 >>>>>>> laraxot/dev
+=======
+1. 📖 [MASTER EDITION](./analisi-metodi-duplicati-master.md) - Leggere TUTTO (2-3 ore)
+2. 📖 [Xot Module](../../analisi-metodi-duplicati.md) - Capire modulo base
+3. 📖 [Comment Module - METODI_DUPLICATI_ANALISI](../Modules/Comment/docs/metodi-duplicati-analisi.md) - Primo test migration
+>>>>>>> laraxot/dev
 4. 🚀 Iniziare implementazione seguendo MASTER guide
 
 ### Per Project Manager / Stakeholder
@@ -14947,6 +15124,7 @@ related:
 
 ### Per Tech Lead / Architect
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< .merge_file_mOa6kG
 1. 📖 [MASTER EDITION - Implementazioni Concrete](./analisi-metodi-duplicati-master-1.md#implementazione-concreta-pronta-all-uso) (1 ora)
@@ -14955,15 +15133,20 @@ related:
 4. 📖 [METODI_DUPLICATI_ANALISI - Filament Details](../Modules/Xot/docs/metodi-duplicati-analisi-1.md) (1 ora)
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
 1. 📖 [MASTER EDITION - Implementazioni Concrete](./analisi-metodi-duplicati-master.md#implementazione-concreta-pronta-all-uso) (1 ora)
 2. 📖 [MASTER EDITION - Script Utili](./analisi-metodi-duplicati-master.md#script-utili) (30 min)
 3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
 4. 📖 [METODI_DUPLICATI_ANALISI - Filament Details](../Modules/Xot/docs/metodi-duplicati-analisi.md) (1 ora)
+<<<<<<< HEAD
 3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
 4. 📖 [METODI_DUPLICATI_ANALISI - Filament Details](../Modules/Xot/docs/metodi-duplicati-analisi.md) (1 ora)
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_28ve8b
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 5. 🎯 Architecture review e planning
 
@@ -15062,7 +15245,10 @@ Che questo indice ti guidi verso la saggezza del refactoring perfetto!
 **Prossimo Update:** Dopo implementazione Fase 1
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -15090,8 +15276,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -16268,7 +16457,10 @@ Dopo analisi approfondita con **dati REALI dal codebase**, la Super Mucca Divina
 *Status: READY FOR PRODUCTION*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -16296,8 +16488,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -16847,7 +17042,10 @@ public function getTableFilters(): array
 *Consolidated from: `analisi-metodi-duplicati.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Indice
@@ -17471,7 +17669,10 @@ rules:
 **Status:** Draft per Review
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -17481,7 +17682,10 @@ rules:
 *Consolidated from: `analisi-miglioramenti-modulo-notify.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Analisi delle Soluzioni Esistenti
@@ -17663,6 +17867,7 @@ Per contribuire alla documentazione, seguire le [Linee Guida](../../../../docs/l
 
 ## Collegamenti Completi
 <<<<<<< HEAD
+<<<<<<< HEAD
 Per una lista completa di tutti i collegamenti tra i README.md, consultare il file [README_links.md](../../../../docs/README_links.md).
 =======
 <<<<<<< HEAD
@@ -17671,6 +17876,9 @@ Per una lista completa di tutti i collegamenti tra i README.md, consultare il fi
 Per una lista completa di tutti i collegamenti tra i README.md, consultare il file [README_links.md](../../../../docs/README_links.md).
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+Per una lista completa di tutti i collegamenti tra i README.md, consultare il file [README_links.md](../../../../docs/readme_links.md).
+>>>>>>> laraxot/dev
 ---
 
 ## analisi-miglioramenti
@@ -17678,7 +17886,10 @@ Per una lista completa di tutti i collegamenti tra i README.md, consultare il fi
 *Consolidated from: `analisi-miglioramenti.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Analisi delle Soluzioni Esistenti
@@ -17983,7 +18194,10 @@ class TemplatePreview extends Component
 *Consolidated from: `analisi_completa.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Indice
@@ -18264,7 +18478,10 @@ class Template extends Model
 *Consolidated from: `analisi_dettagliata.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Analisi delle Soluzioni di Template Email
@@ -18885,7 +19102,10 @@ class TemplatePreview extends Component
 *Consolidated from: `analisi_dettagliata-architettura-struttura.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Architettura del Sistema
@@ -19411,7 +19631,10 @@ return [
 *Consolidated from: `analisi_dettagliata-modelli-relazioni.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 2. Modelli e Relazioni
@@ -20061,7 +20284,10 @@ Schema::create('template_analytics', function (Blueprint $table) {
 *Consolidated from: `analisi_dettagliata-servizi-core.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 3. Servizi Core
@@ -20715,7 +20941,10 @@ protected function updateAnalytics(string $messageId, string $event): void
 *Consolidated from: `analisi_dettagliata-integrazione-filament.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 4. Integrazione con Filament
@@ -21409,7 +21638,10 @@ class TemplateTestPage extends Page
 *Consolidated from: `analisi_dettagliata-testing-parte.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 5. Testing
@@ -22234,7 +22466,10 @@ class WebhookControllerTest extends TestCase
 *Consolidated from: `analisi_dettagliata-monitoraggio-analytics.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 6. Monitoraggio e Analytics
@@ -22861,7 +23096,10 @@ class AnalyticsExporter
 *Consolidated from: `analisi_dettagliata-manutenzione-backup.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 7. Manutenzione e Backup
@@ -23513,7 +23751,10 @@ class MaintainTemplatesCommand extends Command
 *Consolidated from: `analisi_dettagliata-finali-parte.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 8. Note Finali
@@ -23742,7 +23983,10 @@ Il modulo è progettato per essere estensibile e personalizzabile, permettendo l
 *Consolidated from: `analisiettagliata-modelli-relazioni.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 2. Modelli e Relazioni
@@ -24394,7 +24638,10 @@ Schema::create('template_analytics', function (Blueprint $table) {
 *Consolidated from: `analisiettagliata-servizi-core.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 3. Servizi Core
@@ -25048,7 +25295,10 @@ protected function updateAnalytics(string $messageId, string $event): void
 *Consolidated from: `analisiettagliata-integrazione-filament.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 4. Integrazione con Filament
@@ -25742,7 +25992,10 @@ class TemplateTestPage extends Page
 *Consolidated from: `analisiettagliata-testing-parte.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 5. Testing
@@ -26567,7 +26820,10 @@ class WebhookControllerTest extends TestCase
 *Consolidated from: `analisiettagliata-monitoraggio-analytics.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 6. Monitoraggio e Analytics
@@ -27194,7 +27450,10 @@ class AnalyticsExporter
 *Consolidated from: `analisiettagliata-manutenzione-backup.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 7. Manutenzione e Backup
@@ -27846,7 +28105,10 @@ class MaintainTemplatesCommand extends Command
 *Consolidated from: `analisiettagliata-finali-parte.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 8. Note Finali
@@ -28075,7 +28337,10 @@ Il modulo è progettato per essere estensibile e personalizzabile, permettendo l
 *Consolidated from: `analisiettagliata.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Analisi delle Soluzioni di Template Email

@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -25,6 +29,7 @@ discussions: []
 **Status**: ✅ **FIXED**  
 **Error**: `SQLSTATE[HY000]: General error: 8 attempt to write a readonly database`
 
+<<<<<<< HEAD
 ---
 
 title: "SQLITE PERMISSION FIX"
@@ -56,6 +61,12 @@ Il file del database SQLite aveva permessi errati:
 
 ---
 
+=======
+## 🚨 Error Details
+### Original Error
+### Root Cause
+
+>>>>>>> laraxot/dev
 ## ✅ Solution Applied
 
 ### Command Executed
@@ -236,6 +247,7 @@ bash bashscripts/fix-permissions.sh
 - [ ] Create bash script for permissions
 - [ ] Add to pre-deployment checklist
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [ ] Document in AGENTS.md
 
 =======
@@ -245,6 +257,9 @@ bash bashscripts/fix-permissions.sh
 - [ ] Document in AGENTS.md
 
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [ ] document in agents.md
 >>>>>>> laraxot/dev
 ---
 

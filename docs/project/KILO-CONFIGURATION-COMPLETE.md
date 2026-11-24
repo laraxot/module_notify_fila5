@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -20,6 +24,7 @@ discussions: []
 **Config File**: `.kilo/kilo.jsonc` (symlink → `bashscripts/ai/.agents/kilo.jsonc`)  
 **Schema**: https://app.kilo.ai/config.json
 
+<<<<<<< HEAD
 ---
 
 title: "KILO CONFIGURATION COMPLETE"
@@ -48,6 +53,10 @@ discussions: []
 
 ---
 
+=======
+## Cos'è Kilo Code
+
+>>>>>>> laraxot/dev
 ## Configurazione Notify
 
 ### File di Configurazione
@@ -74,11 +83,17 @@ discussions: []
   // Documentazione per contesto AI
   "instructions": [
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> laraxot/dev
     "agents.md",
     "laravel/agents.md"
     "agents.md",
     "laravel/agents.md"
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
     "AGENTS.md",
     "laravel/AGENTS.md"
@@ -124,6 +139,7 @@ discussions: []
 | `snapshot` | boolean | Snapshot | `true` |
 | `mcp` | object | MCP servers | `{}` |
 <<<<<<< HEAD
+<<<<<<< HEAD
 | `instructions` | array | Docs contesto | `["AGENTS.md", ...]` |
 =======
 <<<<<<< HEAD
@@ -131,6 +147,9 @@ discussions: []
 =======
 | `instructions` | array | Docs contesto | `["AGENTS.md", ...]` |
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+| `instructions` | array | Docs contesto | `["agents.md", ...]` |
 >>>>>>> laraxot/dev
 | `tools` | object | Tool abilitati | `{write, edit, bash...}` |
 | `permission` | object | Permessi | `{bash: "ask", ...}` |
@@ -216,6 +235,7 @@ Kilo legge automaticamente:
 
 1. **AGENTS.md** - Contesto principale
 <<<<<<< HEAD
+<<<<<<< HEAD
 2. **laravel/AGENTS.md** - Contesto Laravel
 =======
 <<<<<<< HEAD
@@ -223,6 +243,9 @@ Kilo legge automaticamente:
 =======
 2. **laravel/AGENTS.md** - Contesto Laravel
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+2. **laravel/agents.md** - Contesto Laravel
 >>>>>>> laraxot/dev
 
 ### Per Aggiungere Altra Docs
@@ -233,11 +256,17 @@ Modifica `.kilo/kilo.jsonc`:
 {
   "instructions": [
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> laraxot/dev
     "agents.md",
     "laravel/agents.md",
     "agents.md",
     "laravel/agents.md",
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
     "AGENTS.md",
     "laravel/AGENTS.md",

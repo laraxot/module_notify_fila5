@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -35,6 +39,7 @@ $userClass::query()->count()
 
 Questo permette al modulo di funzionare in qualsiasi progetto senza dipendere da moduli specifici.
 
+<<<<<<< HEAD
 ---
 
 title: "agents module architecture"
@@ -70,6 +75,10 @@ ModuleName/
 
 ---
 
+=======
+## Module Directory Structure
+
+>>>>>>> laraxot/dev
 ## Composer Merge Plugin Configuration
 
 Il progetto usa **Wikimedia Composer Merge Plugin** per gestire le dipendenze dei moduli:
@@ -158,6 +167,7 @@ git rm path/to/submodule
 - [module-dependencies.md](./module-dependencies.md) - Più dettagliato
 - [git-submodules.md](./git-submodules.md) - Dettagli git
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 =======
@@ -168,5 +178,9 @@ git rm path/to/submodule
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [AGENTS.md originale](../../agents.md)
+- [agents.md originale](../../agents.md)
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)

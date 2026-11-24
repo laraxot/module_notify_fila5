@@ -65,6 +65,7 @@ Replicazione delle 38 pagine statiche del progetto [Design Comuni Italia](https:
 | **Screenshots All Pages** | [screenshots/all-pages/](../laravel/Themes/Sixteen/docs/design-comuni/screenshots/all-pages/) | Screenshots tutte 54 pagine |
 | **All Pages Analysis** | [ALL_PAGES_analysis.md](../laravel/Themes/Sixteen/docs/design-comuni/ALL_PAGES_analysis.md) | Analisi completa 54 pagine |
 <<<<<<< HEAD
+<<<<<<< HEAD
 | **Progress Report** | [progress-report.md](../progress-report.md) | Report progresso aggiornato |
 | **Progress Report** | [progress-report.md](../progress-report.md) | Report progresso aggiornato |
 =======
@@ -74,6 +75,9 @@ Replicazione delle 38 pagine statiche del progetto [Design Comuni Italia](https:
 | **Progress Report** | [progress-report.md](../progress-report.md) | Report progresso aggiornato |
 | **Progress Report** | [progress-report.md](../progress-report.md) | Report progresso aggiornato |
 >>>>>>> .merge_file_KZ5Whe
+>>>>>>> laraxot/dev
+=======
+| **Progress Report** | [progress-report.md](../laravel/Themes/Sixteen/docs/design-comuni/progress-report.md) | Report progresso aggiornato |
 >>>>>>> laraxot/dev
 | **Fail Pages Analysis** | [FAIL_PAGES_analysis.md](../laravel/Themes/Sixteen/docs/design-comuni/FAIL_PAGES_analysis.md) | Analisi pagine fail |
 | **Skills & Rules** | [SKILLS_RULES.md](../laravel/Themes/Sixteen/docs/design-comuni/skills-rules.md) | Skills, rules e best practices |

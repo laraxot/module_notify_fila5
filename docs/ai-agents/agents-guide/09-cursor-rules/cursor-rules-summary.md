@@ -19,6 +19,7 @@ From `.cursorrules`:
 - **Testing**: Enable test discovery, execution, coverage
 - **Security**: Enable vulnerability scanning, quality checks
 - **Performance**: Enable benchmarking, profiling
+<<<<<<< HEAD
 
 ---
 
@@ -30,3 +31,5 @@ updated: 2026-09-26
 qmd: "cursor rules summary"
 issues: []
 discussions: []
+=======
+>>>>>>> laraxot/dev

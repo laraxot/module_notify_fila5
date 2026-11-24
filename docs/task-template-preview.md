@@ -15,6 +15,7 @@ discussions: []
 **Priorita'**: Bassa
 **Completamento**: 20%
 
+<<<<<<< HEAD
 ---
 
 title: "task template preview"
@@ -35,3 +36,7 @@ Aggiungere preview real-time dei template email/SMS nell'admin Filament.
 - [ ] Preview SMS testo in Filament
 - [ ] Variabili di test inseribili
 - [ ] Send test notification
+=======
+## Descrizione
+## Criteri di Completamento
+>>>>>>> laraxot/dev

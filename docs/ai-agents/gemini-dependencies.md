@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -17,6 +21,7 @@ discussions: []
 
 Gestione dipendenze Composer e moduli.
 
+<<<<<<< HEAD
 ---
 
 title: "gemini dependencies"
@@ -33,6 +38,10 @@ Il `composer.json` nella **root** (`laravel/composer.json`) **NON DEVE ESSERE MO
 
 ---
 
+=======
+## Regola Critica
+
+>>>>>>> laraxot/dev
 ## Workflow Corretto
 
 1. **Aggiungi il pacchetto** nel `composer.json` del **MODULO specifico** (es: `Modules/Meetup/composer.json`).
@@ -83,6 +92,7 @@ composer run go
 - [Indice GEMINI](./gemini-split-index.md)
 - [packages-spatie.md](./packages-spatie.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [gemini.md originale](../../gemini.md)
 =======
 <<<<<<< HEAD
@@ -90,5 +100,8 @@ composer run go
 =======
 - [gemini.md originale](../../gemini.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [GEMINI.md originale](../../gemini.md)
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)

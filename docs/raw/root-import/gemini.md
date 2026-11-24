@@ -22,6 +22,7 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [Specifiche Laravel 12](./.agents/docs/main-rules/gemini-v12.md)
 - [Regole Filament](./.agents/docs/main-rules/gemini-filament.md)
 - [Folio & Volt](./.agents/docs/main-rules/gemini-folio-volt.md)
+<<<<<<< HEAD
 
 ---
 title: "gemini"
@@ -39,3 +40,5 @@ discussions: []
 - [qwen.md](./qwen.md)
 
 *Ultimo aggiornamento: Aprile 2026*
+=======
+>>>>>>> laraxot/dev

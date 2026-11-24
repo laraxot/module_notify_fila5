@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -517,11 +521,14 @@ Amen.
 
 ### Documenti Progetto
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< .merge_file_ZljlGJ
 - [docs/token-optimization.md](../../docs/token-optimization.md) — Tecniche generali
 - [docs/ai-agents/token-efficiency.md](../../docs/ai-agents/token-efficiency.md) — Regole OpenAI
 - [.qwen/memories/auto-label-religion.md](../memories/auto-label-religion.md) — Regola auto-label
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 - [docs/token-optimization.md](../../docs/token-optimization.md): Tecniche generali
@@ -530,8 +537,11 @@ Amen.
 - [docs/ai-agents/token-efficiency.md](../../../ai-agents/token-efficiency.md): Regole OpenAI
 - [.qwen/memories/auto-label-religion.md](../memories/auto-label-religion.md): Regola auto-label
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 >>>>>>> .merge_file_q6JWaP
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 
 ### Fonti Esterne

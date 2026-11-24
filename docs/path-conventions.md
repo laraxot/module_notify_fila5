@@ -30,8 +30,11 @@ discussions: []
    - `Modules/Notify/App/Datas/` (ERRATO)
    - `Modules/Notify/app/` (CORRETTO)
    - `Modules/Notify/App/` (ERRATO)
+<<<<<<< HEAD
    - `Modules/Notify/app/` (CORRETTO)
    - `Modules/Notify/App/` (ERRATO)
+=======
+>>>>>>> laraxot/dev
 
 3. **Struttura Directory Actions**
    - `Modules/Notify/app/Actions/` (CORRETTO)
@@ -40,8 +43,11 @@ discussions: []
 4. **Struttura Directory Datas**
    - `Modules/Notify/app/Datas/` (CORRETTO)
    - `Modules/Notify/App/Datas/` (ERRATO)
+<<<<<<< HEAD
    - `Modules/Notify/app/Datas/` (CORRETTO)
    - `Modules/Notify/App/Datas/` (ERRATO)
+=======
+>>>>>>> laraxot/dev
 
 ## Namespace vs Directory
 
@@ -57,10 +63,13 @@ discussions: []
 1. **Mai utilizzare la "A" maiuscola nel percorso fisico della directory app**
    - ✅ CORRETTO: `Modules/Notify/app/Actions/`
    - ❌ ERRATO: `Modules/Notify/App/Actions/`
+<<<<<<< HEAD
    - ✅ CORRETTO: `Modules/Notify/app/Actions/`
    - ❌ ERRATO: `Modules/Notify/App/Actions/`
    - ✅ CORRETTO: `Modules/Notify/app/Actions/`
    - ❌ ERRATO: `Modules/Notify/App/Actions/`
+=======
+>>>>>>> laraxot/dev
 
 2. **Mai aggiungere "App" nel namespace se non definito nel composer.json del modulo**
    - ✅ CORRETTO: `namespace Modules\Notify\Actions;`

@@ -4,7 +4,11 @@ type: concept
 tags: [quick, start]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -14,6 +18,7 @@ discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
+<<<<<<< HEAD
   - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
@@ -24,6 +29,12 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "./00-index-documentation.md"
+  - "./absolute-completion-completamento-assoluto.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 status: draft
 ---
@@ -521,6 +532,7 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 ### Regole Progetto
 - **[Laraxot Rules](./.windsurf/rules/user_15338591596331277449.md)**
 <<<<<<< HEAD
+<<<<<<< HEAD
 - **[Code Quality](ai-agents/code-quality.md)**
 - **[Code Quality](./ai-agents/code-quality.md)**
 =======
@@ -530,6 +542,10 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 - **[Code Quality](ai-agents/code-quality.md)**
 - **[Code Quality](./ai-agents/code-quality.md)**
 >>>>>>> .merge_file_c5OsDJ
+>>>>>>> laraxot/dev
+=======
+- **[Code Quality](ai-agents/code-quality.md)**
+- **[Code Quality](./ai-agents/code-quality.md)**
 >>>>>>> laraxot/dev
 - **[Project Rules](./.windsurf/rules/project-rules.md)**
 
@@ -568,7 +584,10 @@ php artisan optimize:clear
 ---
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -579,6 +598,7 @@ documentazione del modulo specifico o chiedi supporto al team.*
 
 <!-- Merged from quick-start.md, which collided with this file on case-insensitive filesystems. -->
 
+<<<<<<< HEAD
 ---
 title: "Notify Module Quick Start"
 type: guide
@@ -587,6 +607,8 @@ created: 2026-07-28
 updated: 2026-07-28
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Notify Module: Quick Start
 
 ## Send Notification

@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -71,6 +75,7 @@ Consolidated from **63** individual files.
 - [Best Practices per l'Invio SMS](#sms_best_practices)
 - [Dove posizionare la logica di risoluzione dell'action SMS?](#sms_channel_action_resolution)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [<<<<<<< HEAD](#sms_config_structure)
 =======
 <<<<<<< HEAD
@@ -78,6 +83,9 @@ Consolidated from **63** individual files.
 =======
 - [<<<<<<< HEAD](#sms_config_structure)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [sms config structure](#sms_config_structure)
 >>>>>>> laraxot/dev
 - [Traduzioni SmsDriverEnum - Modulo Notify](#sms_driver_enum_translations)
 - [Analisi: Spostamento Logica Selezione Driver in SmsData](#sms_driver_selection_analysis)
@@ -87,6 +95,7 @@ Consolidated from **63** individual files.
 - [Implementazione SMS in Laravel](#sms_implementation)
 - [Integrazione Netfun SMS Channel in Laravel](#sms_netfun_channel)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [<<<<<<< HEAD](#sms_provider_configuration)
 =======
 <<<<<<< HEAD
@@ -94,6 +103,9 @@ Consolidated from **63** individual files.
 =======
 - [<<<<<<< HEAD](#sms_provider_configuration)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [sms provider configuration](#sms_provider_configuration)
 >>>>>>> laraxot/dev
 - [Best Practices per la Configurazione dei Provider SMS](#sms_provider_configuration_best_practices)
 - [Troubleshooting SMS](#sms_troubleshooting)
@@ -126,8 +138,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -249,7 +264,10 @@ Si consiglia di implementare la soluzione ibrida per ottenere i vantaggi di entr
 *Consolidated from: `sms-action-factory-analysis.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Contesto Attuale
@@ -386,8 +404,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -480,7 +501,10 @@ La risoluzione dinamica tramite formula è **più scalabile e manutenibile** ris
 *Consolidated from: `sms-action-factory-resolution.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Contesto
@@ -570,7 +594,10 @@ La risoluzione dinamica tramite formula è **più scalabile e manutenibile** ris
 *Consolidated from: `sms-action-factory.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Contesto Attuale
@@ -689,7 +716,10 @@ Si consiglia di implementare la soluzione ibrida per ottenere i vantaggi di entr
 *Consolidated from: `sms-actions.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Interfaccia
@@ -789,8 +819,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -874,7 +907,10 @@ $result = $action->execute($smsData);
 *Consolidated from: `sms-actions.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Interfaccia
@@ -975,8 +1011,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1238,7 +1277,10 @@ try {
 *Consolidated from: `sms-best-practices.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Gestione dei Template
@@ -1515,8 +1557,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1610,7 +1655,10 @@ $action = match ($driver) {
 *Consolidated from: `sms-channel-action-resolution.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Contesto
@@ -1702,7 +1750,10 @@ $action = match ($driver) {
 *Consolidated from: `sms-config-structure-struttura-configurazione.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Introduzione
@@ -1887,8 +1938,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -2046,6 +2100,7 @@ $retryDelay = $config['drivers'][$driver]['retry_delay'] ?? $config['retry']['de
 - [Configurazione Netfun](./netfun-config-requirements.md)
 - [Provider SMS Supportati](./notifications/sms-provider-configuration.md)
 
+<<<<<<< HEAD
 ---
 
 - [Configurazione Netfun](./netfun-config-requirements.md)
@@ -2054,6 +2109,8 @@ $retryDelay = $config['drivers'][$driver]['retry_delay'] ?? $config['retry']['de
 
 ---
 
+=======
+>>>>>>> laraxot/dev
 *Ultimo aggiornamento: 2025-05-12*
 ---
 
@@ -2062,7 +2119,10 @@ $retryDelay = $config['drivers'][$driver]['retry_delay'] ?? $config['retry']['de
 *Consolidated from: `sms-config-structure.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Introduzione
@@ -2231,7 +2291,10 @@ $retryDelay = $config['drivers'][$driver]['retry_delay'] ?? $config['retry']['de
 *Consolidated from: `sms-configuration-access.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Problema Identificato
@@ -2303,7 +2366,10 @@ Per ogni azione SMS, verificare che:
 *Consolidated from: `sms-driver-enum-translations.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -2495,6 +2561,7 @@ php -l laravel/Modules/Notify/lang/de/sms_driver_enum.php
 - [Documentazione Traduzioni](../../Lang/docs/)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+<<<<<<< HEAD
 - [Documentazione Traduzioni](../../Lang/docs/)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
@@ -2514,6 +2581,9 @@ php -l laravel/Modules/Notify/lang/de/sms_driver_enum.php
 - [Documentazione Traduzioni](../../Lang/docs/)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+=======
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+>>>>>>> laraxot/dev
 - [Documentazione Traduzioni](../../Lang/docs/)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
@@ -2527,6 +2597,7 @@ php -l laravel/Modules/Notify/lang/de/sms_driver_enum.php
 - [Documentazione Traduzioni](../../../../Lang/docs)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+<<<<<<< HEAD
 - [Documentazione Traduzioni](../../../../Lang/docs)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
@@ -3183,12 +3254,32 @@ php -l laravel/Modules/Notify/lang/de/sms_driver_enum.php
 - [Documentazione Traduzioni](../../../../Lang/docs)
 
 ---
+=======
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+>>>>>>> laraxot/dev
 
 - [Documentazione Traduzioni](../../../../Lang/docs)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+<<<<<<< HEAD
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
 
 ---
 
@@ -3197,10 +3288,6 @@ php -l laravel/Modules/Notify/lang/de/sms_driver_enum.php
 ---
 
 - [Documentazione Traduzioni](../../../../Lang/docs)
-
----
-
-- [Documentazione Traduzioni](../../../../Lang/docs)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
@@ -3214,12 +3301,22 @@ php -l laravel/Modules/Notify/lang/de/sms_driver_enum.php
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
+=======
+
 - [Documentazione Traduzioni](../../../../Lang/docs)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
 
+>>>>>>> laraxot/dev
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+<<<<<<< HEAD
 ---
 
+=======
+>>>>>>> laraxot/dev
 ## sms-driver-enum-translations-2
 
 *Consolidated from: `sms-driver-enum-translations.md`*
@@ -3243,8 +3340,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -3449,7 +3549,10 @@ php -l laravel/Modules/Notify/lang/de/sms_driver_enum.php
 *Consolidated from: `sms-driver-enum-translations.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -3671,8 +3774,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -3807,7 +3913,10 @@ Questa soluzione:
 *Consolidated from: `sms-driver-selection-analysis.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Contesto Attuale
@@ -3957,8 +4066,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -4072,7 +4184,10 @@ Questa soluzione:
 *Consolidated from: `sms-driver-selection-specific-analysis.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Contesto Specifico
@@ -4201,8 +4316,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -4397,7 +4515,10 @@ The implementation of `SmsFactorData` and the refactoring of `SendSmsFactorSMSAc
 *Consolidated from: `sms-factor-data-implementation.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Overview
@@ -4592,7 +4713,10 @@ The implementation of `SmsFactorData` and the refactoring of `SendSmsFactorSMSAc
 *Consolidated from: `sms-factorata-implementation.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Overview
@@ -4805,8 +4929,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -5000,7 +5127,10 @@ Prima di modificare la configurazione SMS, verificare che:
 *Consolidated from: `sms-global-vs-specific-params.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Introduzione
@@ -5209,8 +5339,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -5592,7 +5725,10 @@ SMSFACTOR_SENDER=YourApp
 *Consolidated from: `sms-implementation.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -5971,7 +6107,10 @@ SMSFACTOR_SENDER=YourApp
 *Consolidated from: `sms-integration.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -5982,7 +6121,10 @@ SMSFACTOR_SENDER=YourApp
 *Consolidated from: `sms-netfun-channel-integrazione-laravel.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Introduzione
@@ -6540,8 +6682,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -7087,7 +7232,10 @@ class NetfunSMSTest extends TestCase
 *Consolidated from: `sms-netfun-channel.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Introduzione
@@ -7630,7 +7778,10 @@ class NetfunSMSTest extends TestCase
 *Consolidated from: `sms-provider-configuration.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 This file is deprecated.
@@ -7664,8 +7815,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -7792,7 +7946,10 @@ TWILIO_AUTH_TOKEN=your_auth_token_here
 *Consolidated from: `sms-provider-configuration-best-practices.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Struttura Corretta della Configurazione
@@ -7940,8 +8097,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -8062,10 +8222,13 @@ $token = config('services.netfun.token');
 - [SMS Implementation](./sms-implementation.md)
 - [SMS Best Practices](./sms-best-practices.md)
 - [Netfun Authentication Methods](./netfun-authentication-methods.md)
+<<<<<<< HEAD
 - [SMS Provider Architecture](./sms-provider-architecture.md)
 - [SMS Implementation](./sms-implementation.md)
 - [SMS Best Practices](./sms-best-practices.md)
 - [Netfun Authentication Methods](./netfun-authentication-methods.md)
+=======
+>>>>>>> laraxot/dev
 - [SMS Provider Architecture](../../sms-provider-architecture.md)
 - [SMS Implementation](../../sms-implementation.md)
 - [SMS Best Practices](../../sms-best-practices.md)
@@ -8077,7 +8240,10 @@ $token = config('services.netfun.token');
 *Consolidated from: `sms-provider-configuration-best-practices.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Struttura Corretta della Configurazione
@@ -8208,7 +8374,10 @@ $token = config('services.netfun.token');
 *Consolidated from: `sms-provider-configuration.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Regola Fondamentale
@@ -8442,7 +8611,10 @@ TWILIO_AUTH_TOKEN=your_auth_token_here
 *Consolidated from: `sms-troubleshooting.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Errori Comuni e Soluzioni
@@ -8683,8 +8855,11 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -8895,7 +9070,10 @@ Log::debug('SMS Debug', [
 *Consolidated from: `sms-troubleshooting.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Errori Comuni e Soluzioni
@@ -9102,7 +9280,10 @@ Log::debug('SMS Debug', [
 *Consolidated from: `sms.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -9112,7 +9293,10 @@ Log::debug('SMS Debug', [
 *Consolidated from: `sms_action_factory_analysis.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Contesto Attuale
@@ -9231,7 +9415,10 @@ Si consiglia di implementare la soluzione ibrida per ottenere i vantaggi di entr
 *Consolidated from: `sms_action_factory_resolution.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Contesto
@@ -9321,7 +9508,10 @@ La risoluzione dinamica tramite formula è **più scalabile e manutenibile** ris
 *Consolidated from: `sms_actions.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Interfaccia
@@ -9404,7 +9594,10 @@ $result = $action->execute($smsData);
 *Consolidated from: `sms_best_practices.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## 1. Gestione dei Template
@@ -9663,7 +9856,10 @@ try {
 *Consolidated from: `sms_channel_action_resolution.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Contesto
@@ -9768,7 +9964,10 @@ return [
     'default' => env('SMS_DRIVER', 'default_provider'),
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
     // Configurazione dei driver/provider
@@ -9777,7 +9976,10 @@ return [
     ],
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
     // Configurazioni generiche per tutti i provider
@@ -9832,7 +10034,10 @@ Le configurazioni specifiche per provider sono definite all'interno della sezion
     ],
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
     'twilio' => [
@@ -9842,7 +10047,10 @@ Le configurazioni specifiche per provider sono definite all'interno della sezion
     ],
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
     // Altri provider...
@@ -9940,7 +10148,10 @@ $retryDelay = $config['drivers'][$driver]['retry_delay'] ?? $config['retry']['de
 *Consolidated from: `sms_driver_enum_translations.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -10142,7 +10353,10 @@ php -l laravel/Modules/Notify/lang/de/sms_driver_enum.php
 *Consolidated from: `sms_driver_selection_analysis.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Contesto Attuale
@@ -10274,7 +10488,10 @@ Questa soluzione:
 *Consolidated from: `sms_driver_selection_specific_analysis.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Contesto Specifico
@@ -10385,7 +10602,10 @@ Questa soluzione:
 *Consolidated from: `sms_factor_data_implementation.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Overview
@@ -10577,7 +10797,10 @@ The implementation of `SmsFactorData` and the refactoring of `SendSmsFactorSMSAc
 *Consolidated from: `sms_global_vs_specific_params.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Introduzione
@@ -10768,7 +10991,10 @@ Prima di modificare la configurazione SMS, verificare che:
 *Consolidated from: `sms_implementation.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -11147,7 +11373,10 @@ SMSFACTOR_SENDER=YourApp
 *Consolidated from: `sms_netfun_channel.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Introduzione
@@ -11515,7 +11744,10 @@ Notification::assertSentTo($user, OrderShipped::class);
 - [Netfun SMS API](https://www.netfunitalia.it/)
 - [spatie/laravel-queueable-action](https://github.com/spatie/laravel-queueable-action)
 - [Laravel Notifications](https://laravel.com/docs/notifications)
+<<<<<<< HEAD
 - [Laravel Notifications](https://laravel.com/docs/notifications)
+=======
+>>>>>>> laraxot/dev
 
 ---
 
@@ -11716,7 +11948,10 @@ return [
     ],
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
     // Configurazione specifiche dei provider
@@ -11756,7 +11991,10 @@ public function __construct()
     }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
     // Parametri generici a livello di root
@@ -11823,7 +12061,10 @@ TWILIO_AUTH_TOKEN=your_auth_token_here
 *Consolidated from: `sms_provider_configuration_best_practices.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Struttura Corretta della Configurazione
@@ -11840,7 +12081,10 @@ return [
     'default' => env('SMS_DRIVER', 'netfun'),
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
     // Configurazioni generiche applicabili a tutti i driver
@@ -11849,7 +12093,10 @@ return [
     'debug' => (bool) env('SMS_DEBUG', false),
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
     // Configurazione per retry e circuit breaker
@@ -11859,7 +12106,10 @@ return [
     ],
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
     // Configurazione per rate limiting
@@ -11870,7 +12120,10 @@ return [
     ],
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
     // Configurazioni specifiche per driver
@@ -11884,7 +12137,10 @@ return [
         ],
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
         'twilio' => [
@@ -11895,7 +12151,10 @@ return [
         ],
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
         // Altri provider...
@@ -11913,7 +12172,10 @@ return [
 
 - **Configurazione Generica** (sezioni separate):
   - Sezione `retry` per tentativi di ripetizione
+<<<<<<< HEAD
   - Sezione `retry` per tentativi di ripetizione
+=======
+>>>>>>> laraxot/dev
   - Sezione `rate_limit` per limitazione delle richieste
   - Sezione `timeout` per timeout globale
   - Sezione `debug` per flag di debug
@@ -11979,7 +12241,10 @@ $token = config('services.netfun.token');
 *Consolidated from: `sms_troubleshooting.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Errori Comuni e Soluzioni
@@ -12187,7 +12452,10 @@ Log::debug('SMS Debug', [
 *Consolidated from: `smsriver-enum-translations.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Panoramica
@@ -12387,7 +12655,10 @@ php -l laravel/Modules/Notify/lang/de/sms_driver_enum.php
 *Consolidated from: `smsriver-selection-specific.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Contesto Specifico
@@ -12498,7 +12769,10 @@ Questa soluzione:
 *Consolidated from: `smsriver-selection.md`*
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ## Contesto Attuale

@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -28,9 +32,12 @@ status: draft
 - [PHPStan Guide](../../../phpstan.md)
 - [Filament Guide](../filament.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< .merge_file_WDMRt8
 - [MCP Guide](../mcp.md)
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 - [MCP Guide](../../mcp.md)
@@ -47,8 +54,11 @@ status: draft
 - [Filament Guide](../../filament.md)
 - [MCP Guide](../../mcp.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 >>>>>>> .merge_file_xdYSp1
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 
 ---

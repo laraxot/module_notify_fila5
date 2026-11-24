@@ -15,6 +15,7 @@ discussions: []
 > **Status**: ⚠️ **KNOWN LIMITATION**  
 > **Priority**: CRITICAL
 
+<<<<<<< HEAD
 ---
 
 title: "bashscripts gitignore workaround"
@@ -36,6 +37,10 @@ Questo significa che:
 
 ---
 
+=======
+## 🎯 Problem
+
+>>>>>>> laraxot/dev
 ## 🔧 Workaround Attuale
 
 ### Opzione 1: Commit Forzato

@@ -15,6 +15,7 @@ discussions: []
 > **Status**: ✅ Active  
 > **Environment**: Local Development
 
+<<<<<<< HEAD
 ---
 
 title: "vhost configuration"
@@ -40,6 +41,11 @@ This guide covers the Apache VirtualHost configuration for FixCity local develop
 
 ---
 
+=======
+## 📋 Overview
+### Primary Domain
+
+>>>>>>> laraxot/dev
 ## 📁 Configuration Files
 
 ### Master Configuration

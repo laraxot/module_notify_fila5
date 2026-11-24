@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -178,6 +182,7 @@ grep -A 5 "autoload" laravel/Modules/*/composer.json | grep -i "database"
 ### Immediate (Done)
 - ✅ Fix Blog module docs
 <<<<<<< HEAD
+<<<<<<< HEAD
 - ✅ Update AGENTS.md
 - ✅ Update AGENTS.md
 =======
@@ -187,6 +192,9 @@ grep -A 5 "autoload" laravel/Modules/*/composer.json | grep -i "database"
 - ✅ Update AGENTS.md
 - ✅ Update AGENTS.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- ✅ update agents.md
 >>>>>>> laraxot/dev
 - ✅ Create convention doc
 - ✅ Create GitHub Issue #5
@@ -210,6 +218,7 @@ grep -A 5 "autoload" laravel/Modules/*/composer.json | grep -i "database"
 
 - [Database Naming Convention](../conventions/database-naming.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
 - [AGENTS.md](../../agents.md)
@@ -225,6 +234,11 @@ grep -A 5 "autoload" laravel/Modules/*/composer.json | grep -i "database"
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [AGENTS.md](../../agents.md)
+- [Database Naming Convention](../conventions/database-naming.md)
+- [AGENTS.md](../agents.md)
 >>>>>>> laraxot/dev
 - [GitHub Issues & Discussions](github/README.md)
 - [MCP Configuration](mcp/README.md)

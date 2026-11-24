@@ -17,6 +17,7 @@ discussions: []
 **Mode**: BMAD Researcher (Option C)  
 **Scope**: segnalazioni-elenco → 90% HTML Parity
 
+<<<<<<< HEAD
 ---
 
 title: "phase 1 execution dashboard"
@@ -40,6 +41,10 @@ discussions: []
 
 ---
 
+=======
+## 🚨 CURRENT STATUS
+
+>>>>>>> laraxot/dev
 ## 👥 TEAM ASSIGNMENTS & NEXT STEPS
 
 ### 🔴 Executor Agent #1 - NOW WORKING

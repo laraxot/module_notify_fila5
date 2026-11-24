@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -272,6 +276,7 @@ $client->notify($notification); // via() determina canali da routeNotificationFo
 - [record-notification.md](../notifications/record-notification.md) - Documentazione completa RecordNotification
 - [record-notification-constructor-slug.md](./record-notification-constructor-slug.md) - Refactoring precedente (Lazy Resolution, ora superato)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [send-record-notification-action.md](send-record-notification-action.md) - Documentazione SendRecordNotificationAction
 - [send-record-notification-action.md](send-record-notification-action.md) - Documentazione SendRecordNotificationAction
 =======
@@ -281,6 +286,9 @@ $client->notify($notification); // via() determina canali da routeNotificationFo
 - [send-record-notification-action.md](send-record-notification-action.md) - Documentazione SendRecordNotificationAction
 - [send-record-notification-action.md](send-record-notification-action.md) - Documentazione SendRecordNotificationAction
 >>>>>>> .merge_file_EBI3Sq
+>>>>>>> laraxot/dev
+=======
+- [send-record-notification-action.md](send-record-notification-action.md) - Documentazione SendRecordNotificationAction
 >>>>>>> laraxot/dev
 
 ---

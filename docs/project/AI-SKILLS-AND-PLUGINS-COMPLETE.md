@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -19,6 +23,7 @@ discussions: []
 **Status**: ✅ **ALL INSTALLED & CONFIGURED**  
 **Documentation**: Complete & DRY + KISS compliant
 
+<<<<<<< HEAD
 ---
 
 title: "AI SKILLS AND PLUGINS COMPLETE"
@@ -35,6 +40,10 @@ Tutti gli AI skill e plugins sono stati **studiati, installati, configurati e do
 
 ---
 
+=======
+## 📊 Riepilogo Generale
+
+>>>>>>> laraxot/dev
 ## 1. **NotebookLM Skill** ✅
 
 ### Cos'è
@@ -66,6 +75,7 @@ ls -la ~/.claude/skills/notebooklm/
 
 # 2. Crea notebook su notebooklm.google.com
 <<<<<<< HEAD
+<<<<<<< HEAD
 #    - Upload: AGENTS.md, docs/**/*.md, .planning/**/*.md
 =======
 <<<<<<< HEAD
@@ -73,6 +83,9 @@ ls -la ~/.claude/skills/notebooklm/
 =======
 #    - Upload: AGENTS.md, docs/**/*.md, .planning/**/*.md
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+#    - Upload: agents.md, docs/**/*.md, .planning/**/*.md
 >>>>>>> laraxot/dev
 #    - Share → Copy link
 
@@ -370,6 +383,7 @@ claude
 # 3. Create notebook
 #    - Go to notebooklm.google.com
 <<<<<<< HEAD
+<<<<<<< HEAD
 #    - Upload: AGENTS.md, docs/, .planning/
 =======
 <<<<<<< HEAD
@@ -377,6 +391,9 @@ claude
 =======
 #    - Upload: AGENTS.md, docs/, .planning/
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+#    - Upload: agents.md, docs/, .planning/
 >>>>>>> laraxot/dev
 #    - Share → Copy link
 

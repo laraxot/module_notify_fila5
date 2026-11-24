@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -41,6 +45,7 @@ Regole generali del progetto.
 - Shared project docs live under `docs/project/`
 - Module/theme docs remain local in each `docs/` directory
 
+<<<<<<< HEAD
 ---
 
 title: "agents project rules"
@@ -82,6 +87,12 @@ done
 ```
 
 ---
+=======
+## JSON Page File Naming
+### CRITICAL Rule
+### Validation
+# Check all JSON files match their slugs
+>>>>>>> laraxot/dev
 
 ## Module SVG Rules
 
@@ -132,6 +143,7 @@ done
 - [Indice AGENTS](./agents-split-index.md)
 - [regole-critiche.md](./regole-critiche.md) - Regole critiche
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 =======
@@ -142,5 +154,9 @@ done
 - [AGENTS.md originale](../../AGENTS.md)
 - [AGENTS.md originale](../../AGENTS.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [AGENTS.md originale](../../agents.md)
+- [agents.md originale](../../agents.md)
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)

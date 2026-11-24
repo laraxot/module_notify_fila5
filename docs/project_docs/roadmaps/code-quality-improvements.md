@@ -1,7 +1,10 @@
 ---
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 title: "code quality improvements 2025 10"
 type: note
 tags: [documentation]
@@ -208,6 +211,7 @@ This code quality improvement pass has successfully:
 The codebase maintains **PHPStan Level 9 with 0 errors**, demonstrating excellent code quality and type safety. All changes follow Laraxot framework rules and best practices.
 
 *This report is part of the ongoing code quality and documentation improvement initiative for the FixCity platform.*
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 issues: []
@@ -234,4 +238,6 @@ related:
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

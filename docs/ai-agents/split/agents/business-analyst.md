@@ -94,6 +94,7 @@ dependencies:
 
 These are reusable task briefs you can reference directly in Codex.
 
+<<<<<<< HEAD
 
 ---
 
@@ -112,3 +113,6 @@ discussions: []
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
 
+=======
+## Cross-References
+>>>>>>> laraxot/dev

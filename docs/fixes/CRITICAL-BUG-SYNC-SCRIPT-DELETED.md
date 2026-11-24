@@ -15,6 +15,7 @@ discussions: []
 > **Status**: ❌ **CRITICAL ISSUE**  
 > **Impact**: HIGH
 
+<<<<<<< HEAD
 ---
 
 title: "CRITICAL BUG SYNC SCRIPT DELETED"
@@ -32,6 +33,10 @@ discussions: []
 
 ---
 
+=======
+## 🐛 What Happened
+
+>>>>>>> laraxot/dev
 ## 🔍 Root Cause
 
 1. **bashscripts/ è nel .gitignore**

@@ -16,6 +16,7 @@ discussions: []
 **Status**: ✅ CRITICAL RULE  
 **Priority**: BLOCKER
 
+<<<<<<< HEAD
 ---
 
 title: "translation structure 5 levels"
@@ -46,6 +47,10 @@ __('forecast::messages.success')          // ❌ SOLO 2 livelli!
 
 ---
 
+=======
+## 🎯 The Rule
+
+>>>>>>> laraxot/dev
 ## 📚 Translation Structure
 
 ### Level 1: Namespace
@@ -287,7 +292,10 @@ __('forecast::fields.outcome.title.label')  // aggiunto .label
 
 ### AI Agents Docs
 - **[Rules Index](00-index.md)** - All rules
+<<<<<<< HEAD
 - **[Rules Index](00-index.md)** - All rules
+=======
+>>>>>>> laraxot/dev
 - **[Multi-Outcome Universal](multi-outcome-universal.md)** - Core principle
 - **[Use Models Not DB::Table](use-models-not-db-table.md)** - Model usage
 

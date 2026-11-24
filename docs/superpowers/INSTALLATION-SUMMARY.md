@@ -16,6 +16,7 @@ discussions: []
 > **Version**: v5.0.6  
 > **Platform**: Cursor
 
+<<<<<<< HEAD
 ---
 
 title: "INSTALLATION SUMMARY"
@@ -32,6 +33,10 @@ Successfully installed and configured the **Superpowers** agentic skills framewo
 
 ---
 
+=======
+## 📋 Overview
+
+>>>>>>> laraxot/dev
 ## ✅ Completed Tasks
 
 ### 1. Framework Installation

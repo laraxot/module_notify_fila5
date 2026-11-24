@@ -15,6 +15,7 @@ discussions: []
 > **Status**: ✅ Active  
 > **Rule**: CRITICAL
 
+<<<<<<< HEAD
 ---
 
 title: "github sync rule"
@@ -31,6 +32,10 @@ discussions: []
 
 ---
 
+=======
+## 🎯 Rule Statement
+
+>>>>>>> laraxot/dev
 ## 📋 Why
 
 1. **bashscripts/ è nel .gitignore**

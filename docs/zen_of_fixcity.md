@@ -16,6 +16,7 @@ discussions: []
 **Status**: ✅ Active  
 **Owner**: Multi-Agent Team
 
+<<<<<<< HEAD
 ---
 
 title: "ZEN OF FIXCITY"
@@ -61,6 +62,14 @@ git checkout abc123
 - I team collaborano meglio
 
 ---
+=======
+## 🎯 The Five Pillars
+### 1. **Git Forward-Only** 🚀
+# ✅ CORRETTO: Rebase per pulire history
+# ✅ CORRETTO: Revert per annullare cambiamenti
+# ❌ SBAGLIATO: Reset che distrugge history
+# ❌ SBAGLIATO: Checkout di vecchi commit
+>>>>>>> laraxot/dev
 
 ### 2. **DRY + KISS** 📐
 

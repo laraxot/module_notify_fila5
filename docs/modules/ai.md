@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -32,6 +36,7 @@ Modulo dedicato alle azioni di intelligenza artificiale, sentiment analysis, int
 
 ## Altri collegamenti
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Documentazione generale AI](../tutorials.md)
 - [Repository AI](../repositories.md)
 - [Repository AI](../../../AI/docs/repositories.md)
@@ -44,4 +49,9 @@ Modulo dedicato alle azioni di intelligenza artificiale, sentiment analysis, int
 - [Repository AI](../repositories.md)
 - [Repository AI](../../../AI/docs/repositories.md)
 >>>>>>> .merge_file_ou3w8x
+>>>>>>> laraxot/dev
+=======
+- [Documentazione generale AI](../tutorials.md)
+- [Repository AI](../repositories.md)
+- [Repository AI](../../../AI/docs/repositories.md)
 >>>>>>> laraxot/dev

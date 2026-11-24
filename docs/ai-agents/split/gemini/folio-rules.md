@@ -17,6 +17,7 @@ discussions: []
 - Routes are generated automatically by creating Blade templates in `resources/views/pages`.
 - IMPORTANT: Activate 'folio-routing' when working with Folio, pages, routes, route parameters, model binding, middleware, or `resources/views/pages`.
 
+<<<<<<< HEAD
 
 ---
 
@@ -36,3 +37,6 @@ discussions: []
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/gemini.md](../../../../laravel/../../../../laravel/gemini.md) — Original source
 
+=======
+## Cross-References
+>>>>>>> laraxot/dev

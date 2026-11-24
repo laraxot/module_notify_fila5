@@ -4,7 +4,11 @@ type: concept
 tags: [theme, detection, system]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -501,6 +505,7 @@ pages/tests/amministrazione.blade.php # SBAGLIATO
 - [ ] `npm install` executed
 - [ ] `npm run build` executed
 <<<<<<< HEAD
+<<<<<<< HEAD
 - niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 - [ ] `public_html/themes/<Tema>` e' un symlink a `laravel/Themes/<Tema>/public` (`npm run copy` dismesso)
 =======
@@ -510,6 +515,9 @@ pages/tests/amministrazione.blade.php # SBAGLIATO
 =======
 - niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 >>>>>>> .merge_file_V1DxWp
+>>>>>>> laraxot/dev
+=======
+- niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 >>>>>>> laraxot/dev
 - [ ] Manifest exists: `public_html/themes/{theme}/manifest.json`
 

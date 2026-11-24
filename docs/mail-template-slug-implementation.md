@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -18,6 +22,7 @@ discussions: []
 ## Collegamenti correlati
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [README del modulo Notify](./README.md)
 =======
 <<<<<<< HEAD
@@ -25,6 +30,9 @@ discussions: []
 =======
 - [README del modulo Notify](./README.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [README del modulo Notify](./readme.md)
 >>>>>>> laraxot/dev
 - [Guida all'utilizzo di SpatieEmail](./spatie_email_usage_guide.md)
 - [Documentazione Template Email](./email_templates.md)

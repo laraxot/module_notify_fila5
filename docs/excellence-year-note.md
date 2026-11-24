@@ -1,10 +1,14 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 ---
 title: "excellence year note"
 created: 2026-11-23
 updated: 2026-11-23
+<<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
 ---title: "excellence 2025"
@@ -20,6 +24,8 @@ superseded_by: excellence.md
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
 ---
 
 # 🏆 FIXCITY - ECCELLENZA 2025
@@ -28,6 +34,7 @@ superseded_by: excellence.md
 **Status**: 🚀 BEST IN CLASS  
 **Obiettivo**: Piattaforma #1 per gestione segnalazioni urbane in Italia  
 
+<<<<<<< HEAD
 ---
 
 title: "excellence 2025"
@@ -49,6 +56,10 @@ FixCity è la piattaforma enterprise leader per la gestione delle segnalazioni u
 
 ---
 
+=======
+## 🎯 VISIONE
+
+>>>>>>> laraxot/dev
 ## ✅ LAVORO COMPLETATO (2025-10-01)
 
 ### 📚 Documentazione Strategica (5 documenti)
@@ -69,6 +80,7 @@ FixCity è la piattaforma enterprise leader per la gestione delle segnalazioni u
 - ✅ **2FA_GUIDE.md** - Implementazione 2FA completa (NEW)
 - ✅ **SSO_GUIDE.md** - SAML 2.0 + OIDC completo (NEW)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - ✅ **roadmap.md** - Timeline Q4 2025-Q1 2026
 =======
 <<<<<<< HEAD
@@ -76,6 +88,9 @@ FixCity è la piattaforma enterprise leader per la gestione delle segnalazioni u
 =======
 - ✅ **roadmap.md** - Timeline Q4 2025-Q1 2026
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- ✅ **ROADMAP.md** - Timeline Q4 2025-Q1 2026
 >>>>>>> laraxot/dev
 - 📋 **API.md** - Authentication API (TODO)
 
@@ -449,6 +464,7 @@ FixCity è orgogliosamente open source:
 
 ### API
 <<<<<<< HEAD
+<<<<<<< HEAD
 - **[Fixcity API](./laravel/Modules/Fixcity/docs/API.md)** - REST API
 - **[User 2FA](./laravel/Modules/User/docs/2FA_GUIDE.md)** - 2FA Guide
 - **[User SSO](./laravel/Modules/User/docs/SSO_GUIDE.md)** - SSO Guide
@@ -462,6 +478,11 @@ FixCity è orgogliosamente open source:
 - **[User 2FA](./laravel/Modules/User/docs/2FA_GUIDE.md)** - 2FA Guide
 - **[User SSO](./laravel/Modules/User/docs/SSO_GUIDE.md)** - SSO Guide
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- **[Fixcity API](./laravel/Modules/Fixcity/docs/api.md)** - REST API
+- **[User 2FA](./laravel/Modules/User/docs/2fa_guide.md)** - 2FA Guide
+- **[User SSO](./laravel/Modules/User/docs/sso_guide.md)** - SSO Guide
 >>>>>>> laraxot/dev
 
 ---

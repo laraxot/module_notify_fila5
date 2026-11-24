@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -135,6 +139,7 @@ php artisan list | grep boost
 
 ### Module Documentation
 <<<<<<< HEAD
+<<<<<<< HEAD
 Created boost_skill_fix_summary.md in:
 =======
 <<<<<<< HEAD
@@ -142,6 +147,9 @@ Created BOOST_SKILL_FIX_SUMMARY.md in:
 =======
 Created boost_skill_fix_summary.md in:
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+Created BOOST_SKILL_FIX_SUMMARY.md in:
 >>>>>>> laraxot/dev
 - `Modules/Xot/docs/`
 - `Modules/User/docs/`

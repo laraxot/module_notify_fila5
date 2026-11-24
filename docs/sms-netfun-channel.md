@@ -16,6 +16,7 @@ Questa guida spiega come integrare il provider Netfun come canale custom per l'i
 
 > **IMPORTANTE**: Prima di procedere, assicurati che la [configurazione richiesta per Netfun](./netfun_config_requirements.md) sia stata completata correttamente nel file `config/sms.php` del modulo Notify.
 
+<<<<<<< HEAD
 ---
 
 title: "sms netfun channel"
@@ -150,6 +151,13 @@ NETFUN_SENDER=YourSender
 
 ---
 
+=======
+## 1. Creazione del Channel Netfun
+### 1.1. Struttura del Channel
+#### Invio Batch Multiplo
+### 1.2. Configurazione
+
+>>>>>>> laraxot/dev
 ## 2. Creazione della Queueable Action (Spatie)
 
 Crea la action in `app/Actions/SendNetfunSmsAction.php`:
@@ -548,4 +556,8 @@ class NetfunSMSTest extends TestCase
 }
 ```
 
+<<<<<<< HEAD
 --- 
+=======
+---
+>>>>>>> laraxot/dev

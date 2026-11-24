@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -18,6 +22,7 @@ discussions: []
 Regole critiche del progetto Base Predict.
 Regole critiche del progetto Base Forecast.
 
+<<<<<<< HEAD
 ---
 
 title: "qwen critical rules"
@@ -83,6 +88,14 @@ ForecastController@index  ← FORBIDDEN!
 
 ---
 
+=======
+## 🔴 REGOLA 1: FILAMENT WIDGETS FOR LISTS
+### Principio Core
+### ❌ MAI Fare
+### ✅ SEMPRE Fare
+### Feature Automatiche
+
+>>>>>>> laraxot/dev
 ## 🔴 REGOLA 2: COMPOSER DEPENDENCY ARCHITECTURE
 
 ### Root composer.json = SOLO Core Infrastructure
@@ -180,6 +193,7 @@ namespace::context.collection.element.type
 - [Indice QWEN](./qwen-split-index.md)
 - [critical-rules.md](./critical-rules.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [qwen.md originale](../../qwen.md)
 =======
 <<<<<<< HEAD
@@ -187,5 +201,8 @@ namespace::context.collection.element.type
 =======
 - [qwen.md originale](../../qwen.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [QWEN.md originale](../../qwen.md)
 >>>>>>> laraxot/dev
 - [Index principale](./index.md)

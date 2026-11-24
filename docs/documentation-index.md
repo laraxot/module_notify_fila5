@@ -4,7 +4,11 @@ type: concept
 tags: [documentation, index]
 created: 2026-07-14
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -14,6 +18,7 @@ discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
+<<<<<<< HEAD
   - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
@@ -24,6 +29,12 @@ related:
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "./00-index-documentation.md"
+  - "./absolute-completion-completamento-assoluto.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 status: draft
 ---
@@ -50,6 +61,7 @@ status: draft
 - [Analisi Super Mucca](./super-mucca-docs-analysis.md) - Report qualità documentazione
 - [Architecture](./architecture-analysis.md) - Analisi architetturale
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Roadmap](./master-roadmap-2025.md) - Piano sviluppo 2025
 =======
 <<<<<<< HEAD
@@ -57,6 +69,9 @@ status: draft
 =======
 - [Roadmap](./master-roadmap-2025.md) - Piano sviluppo 2025
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [Roadmap](./master-roadmap-historic.md) - Piano sviluppo 2025
 >>>>>>> laraxot/dev
 
 ### Guide Rapide
@@ -71,6 +86,7 @@ status: draft
 ### Documentazione Architetturale
 - [Design Patterns](./architecture.md) - Pattern architetturali
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Database Schema](wiki/schema.md) - Schema database
 - [Database Schema](./wiki/schema.md) - Schema database
 =======
@@ -80,6 +96,10 @@ status: draft
 - [Database Schema](wiki/schema.md) - Schema database
 - [Database Schema](./wiki/schema.md) - Schema database
 >>>>>>> .merge_file_U7k6E3
+>>>>>>> laraxot/dev
+=======
+- [Database Schema](wiki/schema.md) - Schema database
+- [Database Schema](./wiki/schema.md) - Schema database
 >>>>>>> laraxot/dev
 - [API Documentation](./api/README.md) - Documentazione API
 - [Security](./security/README.md) - Sicurezza e conformità
@@ -262,9 +282,12 @@ status: draft
 ### Coding Guidelines
 - [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< .merge_file_xR6oT3
 - [Laravel Best Practices](./standards/laravel.md) - Best practices Laravel
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 - [Laravel Best Practices](html2pdf/laravel.md) - Best practices Laravel
@@ -276,14 +299,18 @@ status: draft
 - [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
 - [Laravel Best Practices](./html2pdf/laravel.md) - Best practices Laravel
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 >>>>>>> .merge_file_U7k6E3
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 - [Filament Guidelines](./standards/filament.md) - Linee guida Filament
 - [Blade Components](./standards/blade.md) - Componenti Blade
 
 ### Quality Assurance
 - [PHPStan Configuration](./phpstan/README.md) - Analisi statica
+<<<<<<< HEAD
 <<<<<<< HEAD
 - [Testing Strategy](strategy.md) - Strategia testing
 - [Testing Strategy](./strategy.md) - Strategia testing
@@ -294,6 +321,10 @@ status: draft
 - [Testing Strategy](strategy.md) - Strategia testing
 - [Testing Strategy](./strategy.md) - Strategia testing
 >>>>>>> .merge_file_U7k6E3
+>>>>>>> laraxot/dev
+=======
+- [Testing Strategy](strategy.md) - Strategia testing
+- [Testing Strategy](./strategy.md) - Strategia testing
 >>>>>>> laraxot/dev
 - [CI/CD Pipeline](./ci-cd/README.md) - Continuous integration
 
@@ -336,6 +367,7 @@ status: draft
 
 ### Analytics
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Usage Analytics](html2pdf/usage.md) - Analisi utilizzo
 - [Usage Analytics](./html2pdf/usage.md) - Analisi utilizzo
 =======
@@ -346,6 +378,10 @@ status: draft
 - [Usage Analytics](./html2pdf/usage.md) - Analisi utilizzo
 >>>>>>> .merge_file_U7k6E3
 >>>>>>> laraxot/dev
+=======
+- [Usage Analytics](html2pdf/usage.md) - Analisi utilizzo
+- [Usage Analytics](./html2pdf/usage.md) - Analisi utilizzo
+>>>>>>> laraxot/dev
 - [Business Metrics](./analytics/business.md) - Metriche business
 
 ---
@@ -353,6 +389,7 @@ status: draft
 ## 🔒 Security
 
 ### Security Documentation
+<<<<<<< HEAD
 <<<<<<< HEAD
 - [Security Guidelines](ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 - [Security Guidelines](./ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
@@ -363,6 +400,10 @@ status: draft
 - [Security Guidelines](ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 - [Security Guidelines](./ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 >>>>>>> .merge_file_U7k6E3
+>>>>>>> laraxot/dev
+=======
+- [Security Guidelines](ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
+- [Security Guidelines](./ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 >>>>>>> laraxot/dev
 - [GDPR Compliance](./security/gdpr.md) - Conformità GDPR
 - [Authentication](./security/authentication.md) - Sistema autenticazione

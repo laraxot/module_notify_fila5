@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -30,6 +34,7 @@ NotificationTemplateResource gestisce i template delle notifiche nel sistema. Es
 ### Panoramica
 MailTemplateResource gestisce i template delle email nel sistema. Estende `XotBaseResource` e implementa le funzionalità base per la gestione dei template.
 
+<<<<<<< HEAD
 ---
 
 
@@ -69,6 +74,12 @@ public static function getFormSchema(): array
 
 ---
 
+=======
+### Schema del Form
+### Versione HEAD
+### Versione Incoming
+
+>>>>>>> laraxot/dev
                 Forms\Components\TextInput::make('subject')
                     ->required()
                     ->maxLength(255),
@@ -247,7 +258,10 @@ public static function getTableActions(): array
 ### Versione HEAD
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ### Versione Incoming
@@ -263,7 +277,10 @@ public static function getTableActions(): array
    - Supporto per tooltip e placeholder
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 ---
@@ -281,6 +298,7 @@ public static function getTableActions(): array
 
 ### Collegamenti ai Moduli
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [XotBaseResource](../../Xot/docs/xotbaseresource.md)
 - [Gestione Template](template-management.md)
 =======
@@ -291,6 +309,10 @@ public static function getTableActions(): array
 - [XotBaseResource](../../Xot/docs/xotbaseresource.md)
 - [Gestione Template](template-management.md)
 >>>>>>> .merge_file_nTt6D2
+>>>>>>> laraxot/dev
+=======
+- [XotBaseResource](../../Xot/docs/xotbaseresource.md)
+- [Gestione Template](template-management.md)
 >>>>>>> laraxot/dev
 
 ## Note Importanti
@@ -323,9 +345,13 @@ public static function getTableActions(): array
 * [filament-resources.md](../../Cms/docs/filament-resources.md)
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 ---
 
+=======
+---
+>>>>>>> laraxot/dev
 =======
 ---
 >>>>>>> laraxot/dev

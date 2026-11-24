@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -27,6 +31,7 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [Tema & Vite](./.agents/docs/main-rules/qwen-theme-vite.md)
 - [Architettura](./.agents/docs/main-rules/qwen-architecture.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< .merge_file_D5sHh1
 - [Regole Critiche](./.agents/docs/main-rules/qwen-critical-rules.md) — body plain, header parity, stepper responsive, multilingual
@@ -39,6 +44,8 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 =======
 >>>>>>> laraxot/dev
 - [Regole Critiche](../../../ai-agents/qwen-critical-rules.md): body plain, header parity, stepper responsive, multilingual
+=======
+>>>>>>> laraxot/dev
 - [Regole Critiche](../../../ai-agents/qwen-critical-rules.md): body plain, header parity, stepper responsive, multilingual
 - [Filament Wizard Rule](./laravel/Modules/App/docs/filament-wizard-rule.md): NO Blade step management, use Filament Wizard Schema
 - [Module Boundary Philosophy](./laravel/Modules/App/docs/MODULE-BOUNDARY-PHILOSOPHY.md): Geo OWNS geolocation, NO Blade::render hacks, use AddressInput
@@ -49,8 +56,11 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [Token Efficiency](../../../token-efficiency-religion.md): Reduce tokens 50-90% via grep-first, diffs, scoping, tables, batch
 - [LLM Wiki Pattern](../../README.md): Karpathy-style persistent knowledge base with raw/wiki/AGENTS architecture
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 >>>>>>> .merge_file_L7TYYZ
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 
 ---
@@ -87,6 +97,7 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 
 <!-- Merged from qwen.md, which collided with this file on case-insensitive filesystems. -->
 
+<<<<<<< HEAD
 ---
 title: "Qwen Added Memories (Modular)"
 type: concept
@@ -112,6 +123,8 @@ related:
   - "./action-plan-immediate.md"
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Qwen Added Memories (Modular)
 
 Questa documentazione è stata divisa in moduli per una gestione più efficiente del contesto.
@@ -124,6 +137,7 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [Tema & Vite](./.agents/docs/main-rules/qwen-theme-vite.md)
 - [Architettura](./.agents/docs/main-rules/qwen-architecture.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< .merge_file_D5sHh1
 - [Regole Critiche](./.agents/docs/main-rules/qwen-critical-rules.md) — body plain, header parity, stepper responsive, multilingual
@@ -131,6 +145,8 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [Module Boundary Philosophy](./laravel/Modules/<nome progetto>/docs/MODULE-BOUNDARY-PHILOSOPHY.md) — Geo OWNS geolocation, NO Blade::render hacks, use AddressInput
 - [Token Efficiency](./docs/token-efficiency-religion.md) — Reduce tokens 50-90% via grep-first, diffs, scoping, tables, batch
 - [LLM Wiki Pattern](./docs/wiki/README.md) — Karpathy-style persistent knowledge base with raw/wiki/AGENTS architecture
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
 - [Regole Critiche](../../../ai-agents/qwen-critical-rules.md): body plain, header parity, stepper responsive, multilingual
@@ -144,8 +160,11 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [Token Efficiency](../../../token-efficiency-religion.md): Reduce tokens 50-90% via grep-first, diffs, scoping, tables, batch
 - [LLM Wiki Pattern](../../README.md): Karpathy-style persistent knowledge base with raw/wiki/AGENTS architecture
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 >>>>>>> .merge_file_L7TYYZ
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 
 ---

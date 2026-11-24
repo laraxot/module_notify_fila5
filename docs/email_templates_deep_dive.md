@@ -13,6 +13,7 @@ discussions: []
 
 Un'analisi dettagliata delle risorse, pacchetti, editor e tecniche per gestire i template email in Laravel.
 
+<<<<<<< HEAD
 ---
 title: "email templates deep dive"
 type: note
@@ -53,6 +54,11 @@ public function build()
 ```
 
 ---
+=======
+## 1. Core Laravel Mail System
+### 1.1 Blade Templates
+### 1.2 Markdown Mailables
+>>>>>>> laraxot/dev
 ## 2. Pacchetti GitHub
 
 ### 2.1 simplepleb/laravel-email-templates

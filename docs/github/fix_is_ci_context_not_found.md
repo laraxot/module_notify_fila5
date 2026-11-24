@@ -16,6 +16,7 @@ discussions: []
 > **Stato**: ✅ RISOLTO  
 > **Priorità**: Critica
 
+<<<<<<< HEAD
 ---
 
 title: "fix is ci context not found"
@@ -43,6 +44,12 @@ bashscripts/git/subtrees/sync_remote_repo.sh: line 50: is_interactive_shell: com
 
 ---
 
+=======
+## 🚨 Problema
+### Errori Segnalati
+### Sintomi
+
+>>>>>>> laraxot/dev
 ## 🔍 Causa Radice
 
 ### Due Versioni dello Script

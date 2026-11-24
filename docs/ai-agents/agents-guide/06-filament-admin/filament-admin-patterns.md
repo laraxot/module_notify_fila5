@@ -21,6 +21,7 @@ discussions: []
 | `Resource` | `XotBaseResource` |
 | `Page` | `XotBasePage` |
 | `Widget` | `XotBaseWidget` |
+<<<<<<< HEAD
 
 ---
 
@@ -32,3 +33,5 @@ updated: 2026-09-26
 qmd: "filament admin patterns"
 issues: []
 discussions: []
+=======
+>>>>>>> laraxot/dev

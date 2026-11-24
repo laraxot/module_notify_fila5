@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -303,6 +307,7 @@ Password: password
 ## 📚 Documentazione Correlata
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 1. **[Widget Rendering Analysis](../laravel/Modules/User/docs/WIDGET_RENDERING_ANALYSIS.md)**
 =======
 <<<<<<< HEAD
@@ -310,6 +315,9 @@ Password: password
 =======
 1. **[Widget Rendering Analysis](../laravel/Modules/User/docs/WIDGET_RENDERING_ANALYSIS.md)**
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+1. **[Widget Rendering Analysis](../laravel/Modules/User/docs/widget_rendering_analysis.md)**
 >>>>>>> laraxot/dev
    - Analisi completa architettura LoginWidget
    - Diagrammi flusso
@@ -349,7 +357,10 @@ Password: password
 
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 
+=======
+>>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev

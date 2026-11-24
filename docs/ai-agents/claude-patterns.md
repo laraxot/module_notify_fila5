@@ -41,6 +41,7 @@ class CreateEventAction
 }
 ```
 
+<<<<<<< HEAD
 ---
 
 title: "claude patterns"
@@ -70,6 +71,10 @@ class EventData extends Data
 
 ---
 
+=======
+## 2. Data Transfer Objects
+
+>>>>>>> laraxot/dev
 ## 3. Strict Typing
 
 **ALWAYS** declare strict types:

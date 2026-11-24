@@ -25,6 +25,7 @@ Before committing or pushing:
 - [ ] XotBase classes used (not raw Filament)
 - [ ] No Controllers for frontoffice
 - [ ] JSON pages for dynamic content
+<<<<<<< HEAD
 
 ---
 title: "pre commit checklist"
@@ -35,3 +36,5 @@ updated: 2026-09-26
 qmd: "pre commit checklist"
 issues: []
 discussions: []
+=======
+>>>>>>> laraxot/dev

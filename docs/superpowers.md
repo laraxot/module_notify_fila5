@@ -17,6 +17,7 @@ discussions: []
 **License**: MIT  
 **Status**: ✅ Installed
 
+<<<<<<< HEAD
 ---
 
 title: "superpowers"
@@ -39,6 +40,10 @@ Superpowers è un framework di skill componibili per coding agent (OpenCode, Cla
 
 ---
 
+=======
+## Cosa è
+
+>>>>>>> laraxot/dev
 ## Installazione
 
 ### File: `opencode.json`

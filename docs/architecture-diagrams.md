@@ -18,6 +18,7 @@ discussions: []
 - [Theme Architecture](#theme-architecture)
 - [Data Flow](#data-flow)
 
+<<<<<<< HEAD
 ---
 
 title: "architecture diagrams"
@@ -83,6 +84,10 @@ discussions: []
 
 ---
 
+=======
+## System Architecture Overview
+
+>>>>>>> laraxot/dev
 ## Module Dependency Graph
 
 ```

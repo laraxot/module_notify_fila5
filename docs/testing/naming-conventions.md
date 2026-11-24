@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -180,6 +184,7 @@ Modules/Xot/tests/Feature/fixstructuretest.pest.php
 ### Riferimenti Interni
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [../quality/phpstan-fixes.md](../PHPSTAN-FIXES.md)
 =======
 <<<<<<< HEAD
@@ -187,6 +192,9 @@ Modules/Xot/tests/Feature/fixstructuretest.pest.php
 =======
 - [../quality/phpstan-fixes.md](../PHPSTAN-FIXES.md)
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [../quality/phpstan-fixes.md](../phpstan-fixes.md)
 >>>>>>> laraxot/dev
 - [../../Modules/Activity/docs/testing-guidelines.md](../../laravel/Modules/Activity/docs/testing-guidelines.md)
 - [../../Modules/Activity/docs/testing-guidelines.md](../../../Activity/docs/testing-guidelines.md)

@@ -17,6 +17,7 @@ discussions: []
 
 Questa documentazione elenca tutte le skill AI installate e configurate per il progetto FixCity Fila5. Le skill potenziano gli agenti AI con conoscenze specializzate per UI/UX design, sviluppo, e task specifici.
 
+<<<<<<< HEAD
 ---
 
 title: "ai skills master index"
@@ -52,6 +53,11 @@ discussions: []
 
 ---
 
+=======
+## 📦 Skill Installate
+### 1. **UI/UX Pro Max Skill** ✨
+
+>>>>>>> laraxot/dev
 ### 2. **Taste Skill** 🎨
 
 **Directory**: `skills/taste/`  

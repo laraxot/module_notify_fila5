@@ -15,6 +15,7 @@ discussions: []
 **Last Updated:** 2025-10-01 21:35  
 **Status:** 🟢 Excellent
 
+<<<<<<< HEAD
 ---
 
 title: "quality dashboard"
@@ -33,6 +34,10 @@ discussions: []
 
 ---
 
+=======
+## 🎯 Overall Quality Score: **94.5%** (A+)
+
+>>>>>>> laraxot/dev
 ## 📈 Key Metrics
 
 ### Code Complexity
@@ -298,7 +303,10 @@ Overall Progress: ████████████████████�
 ## 🔗 Related Resources
 
 - [Architecture Documentation](./architecture.md)
+<<<<<<< HEAD
 - [Architecture Documentation](./architecture.md)
+=======
+>>>>>>> laraxot/dev
 - [Contributing Guidelines](../contributing.md)
 - [Testing Strategy](../Modules/Xot/docs/testing/testing-strategy.md)
 - [Refactoring Reports](./final_refactoring_report.md)

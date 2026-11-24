@@ -16,6 +16,7 @@ discussions: []
 - You must run `vendor/bin/pint --dirty` before finalizing changes to ensure your code matches the project's expected style.
 - Do not run `vendor/bin/pint --test`, simply run `vendor/bin/pint` to fix any formatting issues.
 
+<<<<<<< HEAD
 
 
 ---
@@ -36,3 +37,6 @@ discussions: []
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source
 
+=======
+## Cross-References
+>>>>>>> laraxot/dev

@@ -1,5 +1,9 @@
 ---
+<<<<<<< HEAD
 title: "Notify LLM Wiki"
+=======
+title: "FixCity LLM Wiki"
+>>>>>>> laraxot/dev
 type: index
 tags: [notify, docs, wiki]
 module: Notify

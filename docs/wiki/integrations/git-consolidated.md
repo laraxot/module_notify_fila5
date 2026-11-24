@@ -401,7 +401,10 @@ git push
 
 *Consolidated from: `git-conflicts-inventory.md`*
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 ## File con conflitti di merge non risolti
 
 ### File PHP
@@ -427,7 +430,10 @@ git push
 
 *Consolidated from: `git-conflicts-resolution-summary.md`*
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 ## Data Risoluzione
 4 Agosto 2025 - 11:23:35
 
@@ -720,7 +726,10 @@ git push provtv dev
 ```bash
 ```
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 ---
 
 **Segnale di errore:**
@@ -815,7 +824,10 @@ php ./vendor/bin/phpstan analyse Modules
 - Verificare se il problema è diffuso (colpisce altri moduli?)
 - Soluzione temporanea: escludere laraxot da push automatici finché non risanato
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 ### 3. Larastan Bootstrap Optimization
 - Timeout globale non è colpa di Notify
 - Problema architetturale (cross-module dependencies + Livewire registration in XotBaseServiceProvider)
@@ -864,7 +876,10 @@ Remote sync: ✅ provtv, ❌ laraxot (corrupted)
 
 *Consolidated from: `gitattributes-cleanup.md`*
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 > **Date**: 2026-03-13  
 > **Status**: ✅ Complete  
 > **Action**: Removed all `.gitattributes` files
@@ -1423,7 +1438,10 @@ ls -la bashscripts/ai/.github/workflows/
 
 *Consolidated from: `gits-resolution.md`*
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 ## Data Risoluzione
 4 Agosto 2025 - 11:23:35
 

@@ -8,7 +8,11 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -43,6 +47,7 @@ ls -la ~/.claude/skills/notebooklm/
 # - data/ (authentication + library)
 # - requirements.txt
 <<<<<<< HEAD
+<<<<<<< HEAD
 # - README.md, CHANGELOG.md, LICENSE
 =======
 <<<<<<< HEAD
@@ -50,6 +55,9 @@ ls -la ~/.claude/skills/notebooklm/
 =======
 # - README.md, CHANGELOG.md, LICENSE
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+# - README.md, changelog.md, LICENSE
 >>>>>>> laraxot/dev
 ```
 
@@ -249,6 +257,7 @@ Create these NotebookLM notebooks:
 
 ### 1. Laraxot Framework Docs
 <<<<<<< HEAD
+<<<<<<< HEAD
 - **Upload**: Laraxot documentation, AGENTS.md, .windsurfrules
 =======
 <<<<<<< HEAD
@@ -256,6 +265,9 @@ Create these NotebookLM notebooks:
 =======
 - **Upload**: Laraxot documentation, AGENTS.md, .windsurfrules
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- **Upload**: Laraxot documentation, agents.md, .windsurfrules
 >>>>>>> laraxot/dev
 - **Topics**: laravel, architecture, modules, filament, xot
 - **Use**: Technical research, implementation verification

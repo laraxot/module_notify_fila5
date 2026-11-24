@@ -4,7 +4,11 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
@@ -55,6 +59,7 @@ Themes are decoupled from business logic.
 - Documentation: `docs/` (global) and `laravel/Modules/{Name}/docs/` (local).
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
 [Return to Documentation Index](../../agents.md)
@@ -74,4 +79,7 @@ discussions: []
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+[Return to Documentation Index](../../agents.md)
 >>>>>>> laraxot/dev

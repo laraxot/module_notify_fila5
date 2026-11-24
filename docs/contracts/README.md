@@ -1,6 +1,7 @@
 ---
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 title: "Contratti"
 type: index
 tags: [contracts, actions, interfaces]
@@ -20,10 +21,20 @@ type: index
 tags: [contracts, actions, interfaces, notify]
 created: 2026-11-18
 updated: 2026-11-24
+=======
+title: "Contratti del modulo Notify"
+type: index
+module: Notify
+status: active
+created: 2026-11-18
+updated: 2026-11-24
+qmd: "notify contracts readme azioni invarianti pest group notifiche invio"
+>>>>>>> laraxot/dev
 ---
 
 # Contratti del modulo Notify
 
+<<<<<<< HEAD
 ## Metodo Harness
 
 Un contratto descrive una singola operazione pubblica con effetti collaterali, chiamate esterne o invarianti di dominio. Documenta il comportamento osservabile, inclusi errori e non-goals, senza trasformare ogni metodo interno in un contratto.
@@ -86,4 +97,22 @@ contratto nello stesso commit.
 <<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
+>>>>>>> laraxot/dev
+=======
+Un contract descrive il comportamento promesso da una Action che invia comunicazioni ai destinatari (dati personali: email, telefono) o scrive lo stato delle notifiche.
+Standard: `Modules/Xot/docs/contracts/contract-authoring-standard.md`; governance: `Modules/Xot/docs/adr/0012-behavioral-contract-governance.md`.
+
+## Formato
+
+- Frontmatter con `type: contract` e `action: "Modules\\Notify\\Actions\\..."`.
+- Sezioni nell'ordine: `## Input`, `## Output`, `## Invarianti`, `## Effetti collaterali`, `## Errori`, `## Non fa`.
+- Invarianti con ID `NOTIFY-<AREA>-INV-<N>`, ciascuno con test Pest `->group('<ID>')`.
+
+## File presenti
+
+- [send-notification-action.md](send-notification-action.md) (`NOTIFY-SEND-INV-1..5`)
+- [modelwithstatuscontract.md](modelwithstatuscontract.md): nota legacy (`type: note`, `status: draft`) che rimanda a `Modules/Xot/app/Contracts/ModelWithStatusContract.php`; non e' un contract di Action e non segue il formato a sei sezioni.
+- `_template.md`: modello per i nuovi contract.
+
+Copertura e backlog: [INDEX.md](INDEX.md).
 >>>>>>> laraxot/dev
