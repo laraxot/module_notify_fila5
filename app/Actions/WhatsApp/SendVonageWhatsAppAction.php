@@ -16,6 +16,7 @@ use function Safe\json_decode;
 
 /**
  * @see docs/contracts/send-vonage-whatsapp-action.md
+ *
  * @contract docs/contracts/send-vonage-whatsapp-action.md
  */
 final class SendVonageWhatsAppAction implements WhatsAppProviderActionInterface

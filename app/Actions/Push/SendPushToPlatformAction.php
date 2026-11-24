@@ -18,6 +18,7 @@ use Spatie\QueueableAction\QueueableAction;
  * (fcm, apns, webpush).
  *
  * @see docs/contracts/send-push-to-platform-action.md
+ *
  * @contract docs/contracts/send-push-to-platform-action.md
  */
 class SendPushToPlatformAction

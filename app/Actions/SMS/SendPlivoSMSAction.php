@@ -15,6 +15,7 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * @see docs/contracts/send-plivo-sms-action.md
+ *
  * @contract docs/contracts/send-plivo-sms-action.md
  */
 final class SendPlivoSMSAction implements SmsActionContract

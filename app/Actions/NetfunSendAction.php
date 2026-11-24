@@ -13,6 +13,7 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * @see docs/contracts/netfun-send-action.md
+ *
  * @contract docs/contracts/netfun-send-action.md
  */
 class NetfunSendAction

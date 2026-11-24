@@ -45,6 +45,7 @@ use function Safe\preg_match;
  * }
  *
  * @see docs/contracts/process-inbound-mail-action.md
+ *
  * @contract docs/contracts/process-inbound-mail-action.md
  */
 class ProcessInboundMailAction

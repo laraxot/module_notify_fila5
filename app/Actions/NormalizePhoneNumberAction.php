@@ -11,6 +11,7 @@ use function Safe\preg_replace;
 
 /**
  * @see docs/contracts/normalize-phone-number-action.md
+ *
  * @contract docs/contracts/normalize-phone-number-action.md
  */
 class NormalizePhoneNumberAction

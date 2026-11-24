@@ -22,6 +22,7 @@ use Webmozart\Assert\Assert;
  * - Queueable per bulk operations
  *
  * @see docs/contracts/send-notification-to-recipient-action.md
+ *
  * @contract docs/contracts/send-notification-to-recipient-action.md
  */
 class SendNotificationToRecipientAction

@@ -13,6 +13,7 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * @see docs/contracts/notification-manager.md
+ *
  * @contract docs/contracts/notification-manager.md
  */
 class NotificationManager

@@ -15,6 +15,7 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * @see docs/contracts/send-sms-factor-sms-action.md
+ *
  * @contract docs/contracts/send-sms-factor-sms-action.md
  */
 final class SendSmsFactorSMSAction implements SmsActionContract

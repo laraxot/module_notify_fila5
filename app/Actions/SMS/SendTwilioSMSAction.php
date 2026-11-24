@@ -15,6 +15,7 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * @see docs/contracts/send-twilio-sms-action.md
+ *
  * @contract docs/contracts/send-twilio-sms-action.md
  */
 final class SendTwilioSMSAction implements SmsActionContract

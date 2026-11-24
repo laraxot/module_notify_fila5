@@ -18,6 +18,7 @@ use function Safe\json_encode;
 
 /**
  * @see docs/contracts/send-botman-telegram-action.md
+ *
  * @contract docs/contracts/send-botman-telegram-action.md
  */
 final class SendBotmanTelegramAction implements TelegramProviderActionInterface
