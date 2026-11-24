@@ -145,7 +145,7 @@ status: draft
 - [Security](./security/README.md) - Sicurezza e conformità
 
 ### Best Practices
-- [Coding Standards](./standards/coding-standards.md) - Standard codifica
+- [Coding Standards](../../Geo/docs/development/coding-standards-2.md) - Standard codifica
 - [PHPStan Guidelines](./phpstan/README.md) - Analisi statica
 - [Testing Standards](./testing/README.md) - Standard testing
 - [Translation Guidelines](./translations/README.md) - Gestione traduzioni

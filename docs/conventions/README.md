@@ -139,7 +139,7 @@ Modules/ModuleName/
 **Markdown**: lowercase with hyphens
 ```
 ✅ database-naming.md
-✅ getting-started.md
+✅ ../getting-started.md
 ✅ best-practices.md
 ❌ DatabaseNaming.md
 ❌ database_naming.md

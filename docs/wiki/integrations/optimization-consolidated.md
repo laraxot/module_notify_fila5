@@ -43,10 +43,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-  - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions.md"
+  - "_da-riconciliare/absolute-completion-100.md"
+  - "../../acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
+  - "../../acronym-naming-conventions-2.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -99,11 +99,11 @@ reference/ → 12 files
 docs/
 ├── guides/
 │   ├── notification_system.md
-│   ├── getting_started.md
+│   ├── ../../getting-started.md
 │   ├── advanced_topics.md
 │   └── performance-optimization-2.md
 ├── channels/
-│   ├── email-notifications.md
+│   ├── email-notifications-2.md
 │   ├── sms_notifications.md
 │   ├── push_notifications.md
 │   └── webhook_notifications.md
@@ -130,7 +130,7 @@ docs/
 └── reference/
     ├── api_reference.md
     ├── configuration.md
-    ├── database_schema.md
+    ├── database-schema-2.md
     └;-> command_reference.md
 ```
 
@@ -253,7 +253,7 @@ class NotificationTemplateCache
 
 ## optimization-recommendations-1
 
-*Consolidated from: `optimization-recommendations-1.md`*
+*Consolidated from: `optimization-recommendations-1-2.md`*
 
 <<<<<<< HEAD
 
@@ -333,7 +333,7 @@ Notify/docs/
 │   ├── whatsapp.md
 │   └── firebase.md
 ├── templates/
-│   ├── email-templates.md
+│   ├── email-templates-2.md
 │   ├── template-system.md
 │   └── spatie-integration.md
 ├── testing/
@@ -484,7 +484,7 @@ php artisan notify:benchmark
 
 ## Collegamenti
 
-- [Linee Guida Riusabilità](reusability_guidelines.md)
+- [Linee Guida Riusabilità](reusability-guidelines-2.md)
 - [Piano Implementazione](../../../../docs/module_reusability_implementation_plan.md)
 - [Script Controllo](../../../bashscripts/check_module_reusability.sh)
 
@@ -507,10 +507,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-  - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions.md"
+  - "_da-riconciliare/absolute-completion-100.md"
+  - "../../acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
+  - "../../acronym-naming-conventions-2.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -590,7 +590,7 @@ Notify/docs/
 │   ├── whatsapp.md
 │   └── firebase.md
 ├── templates/
-│   ├── email-templates.md
+│   ├── email-templates-2.md
 │   ├── template-system.md
 │   └── spatie-integration.md
 ├── testing/
@@ -831,7 +831,7 @@ Notify/docs/
 │   ├── whatsapp.md
 │   └── firebase.md
 ├── templates/
-│   ├── email-templates.md
+│   ├── email-templates-2.md
 │   ├── template-system.md
 │   └── spatie-integration.md
 ├── testing/
@@ -982,7 +982,7 @@ php artisan notify:benchmark
 
 ## Collegamenti
 
-- [Linee Guida Riusabilità](reusability_guidelines.md)
+- [Linee Guida Riusabilità](reusability-guidelines-2.md)
 - [Piano Implementazione](../../../../docs/module_reusability_implementation_plan.md)
 - [Script Controllo](../../../bashscripts/check_module_reusability.sh)
 
@@ -1059,7 +1059,7 @@ Notify/docs/
 │   ├── whatsapp.md
 │   └── firebase.md
 ├── templates/
-│   ├── email-templates.md
+│   ├── email-templates-2.md
 │   ├── template-system.md
 │   └── spatie-integration.md
 ├── testing/
@@ -1210,7 +1210,7 @@ php artisan notify:benchmark
 
 ## Collegamenti
 
-- [Linee Guida Riusabilità](reusability_guidelines.md)
+- [Linee Guida Riusabilità](reusability-guidelines-2.md)
 - [Piano Implementazione](../../../../docs/module_reusability_implementation_plan.md)
 - [Script Controllo](../../../bashscripts/check_module_reusability.sh)
 
@@ -1366,11 +1366,11 @@ reference/ → 12 files
 docs/
 ├── guides/
 │   ├── notification_system.md
-│   ├── getting_started.md
+│   ├── ../../getting-started.md
 │   ├── advanced_topics.md
 │   └── performance_optimization.md
 ├── channels/
-│   ├── email_notifications.md
+│   ├── email-notifications-2.md
 │   ├── sms_notifications.md
 │   ├── push_notifications.md
 │   └── webhook_notifications.md
@@ -1397,7 +1397,7 @@ docs/
 └── reference/
     ├── api_reference.md
     ├── configuration.md
-    ├── database_schema.md
+    ├── database-schema-2.md
     └;-> command_reference.md
 ```
 
@@ -1519,7 +1519,7 @@ Notify/docs/
 │   ├── whatsapp.md
 │   └── firebase.md
 ├── templates/
-│   ├── email-templates.md
+│   ├── email-templates-2.md
 │   ├── template-system.md
 │   └── spatie-integration.md
 ├── testing/
@@ -1672,7 +1672,7 @@ php artisan notify:benchmark
 
 ## Collegamenti
 
-- [Linee Guida Riusabilità](reusability_guidelines.md)
+- [Linee Guida Riusabilità](reusability-guidelines-2.md)
 - [Piano Implementazione](../../../docs/module_reusability_implementation_plan.md)
 - [Script Controllo](../../../bashscripts/check_module_reusability.sh)
 

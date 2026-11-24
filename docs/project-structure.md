@@ -90,7 +90,7 @@ tags: [structure, architecture, module]
 >>>>>>> laraxot/dev
 ├── ON-DEMAND-PATTERN.md          # 🌟 QUESTO FILE — Pattern on-demand
 ├── QMD-SETUP.md                  # Configurazione QMD
-├── PERFORMANCE-OPTIMIZATION.md    # Metriche e best practice
+├── performance-optimization-2.md    # Metriche e best practice
 ├── ARCHITECTURE.md               # (opzionale) Architettura modulo
 <<<<<<< HEAD
 <<<<<<< .merge_file_rKiznc
