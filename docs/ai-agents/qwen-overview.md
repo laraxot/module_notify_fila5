@@ -148,4 +148,4 @@ Never: git revert (only forward!)
 >>>>>>> .merge_file_HemL9t
 =======
 >>>>>>> .merge_file_SwVpxe
-- [Index principale](./index.md)
+- [Index principale](../../../Lang/docs/wiki/integrations/_da-riconciliare/index-3.md)

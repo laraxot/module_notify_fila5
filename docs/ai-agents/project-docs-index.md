@@ -167,7 +167,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `bashscripts/docs/automatic-push.md` — Automatic Push {#automatic-push}
 - `bashscripts/docs/backup_disk.md` — Funzione backup_disk
 - `bashscripts/docs/base-classes.md` — Classi Base del Modulo Xot
-- `bashscripts/docs/best-practices.md` — Best Practices per Laraxot
+- `../../../Activity/docs/best-practices-3.md` — Best Practices per Laraxot
 - `bashscripts/docs/bottlenecks.md` — Bottlenecks Modulo Bashscripts
 - `bashscripts/docs/bottlenecks-and-solutions-2.md` — Bottleneck e Soluzioni
 - `bashscripts/docs/bottlenecks_detailed.md` — Analisi Dettagliata dei Colli di Bottiglia - Modulo Job
@@ -1112,7 +1112,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Chart/docs/analisi/sicurezza/analisi-sicurezza-e-protezione-dati.md` — Analisi della Sicurezza e Protezione Dati per il progetto
 - `laravel/Modules/Chart/docs/analisi/tecnica/analisi-tecnica-implementativa.md` — Analisi Tecnica e Implementativa del Progetto il progetto
 - `laravel/Modules/Chart/docs/analisi/widget-multiple-root-elements-analysis.md` — Analisi Problema: Widget Filament Multiple Root Elements
-- `laravel/Modules/Chart/docs/analysis/code-quality-analysis.md` — 📊 Chart Module - Code Quality Analysis Report
+- `laravel/Modules/Activity/docs/code-quality-analysis-3.md` — 📊 Chart Module - Code Quality Analysis Report
 - `laravel/Modules/Notify/docs/mail-templates/layout-structure-2.md` — Analisi Struttura Layout
 - `laravel/Modules/Chart/docs/analysis/phpinsights-summary.md` — PHPInsights Analysis - Chart Module
 - `laravel/Modules/Chart/docs/analysis/phpstan-summary.md` — PHPStan Level 10 Analysis - Chart Module
@@ -1303,7 +1303,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Chart/docs/jpgraph-complete-guide.md` — JpGraph - Guida Completa per Generazione Grafici
 - `laravel/Modules/Chart/docs/models/README.md` — Modelli - Modulo Chart
 - `laravel/Modules/Chart/docs/module-analysis-2.md` — Modulo Chart - Grafici e Visualizzazioni
-- `laravel/Modules/Chart/docs/module-analysis.md` — Modulo Chart - Grafici e Visualizzazioni
+- `laravel/Modules/Activity/docs/module-analysis-3.md` — Modulo Chart - Grafici e Visualizzazioni
 - `laravel/Modules/Chart/docs/modules/README.md` — Documentazione Moduli
 - `laravel/Modules/Lang/docs/lang-service-provider-improvements-2.md` — LangServiceProvider: Analisi e Proposte di Miglioramento
 - `laravel/Modules/Chart/docs/modules/module-links/README.md` — Collegamenti tra Moduli in Base
@@ -1330,7 +1330,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Chart/docs/moduli/xot/view-components.md` — Componenti View in Xot
 - `laravel/Modules/Chart/docs/moduli/xot/xotbaseserviceprovider.md` — XotBaseServiceProvider
 - `laravel/Modules/Chart/docs/patient/forms.md` — Form e Campi JSON
-- `laravel/Modules/Chart/docs/patient/migrations.md` — Best Practices per le Migration
+- `laravel/Modules/Lang/docs/migrations-3.md` — Best Practices per le Migration
 - `laravel/Modules/Chart/docs/performance/bottlenecks.md` — Chart Module Performance Bottlenecks
 - `laravel/Modules/Chart/docs/performance/chart-bottlenecks.md` — Colli di Bottiglia nel Modulo Chart
 - `laravel/Modules/Chart/docs/performance/general-bottlenecks.md` — Analisi dei Colli di Bottiglia e Soluzioni
@@ -1339,7 +1339,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Chart/docs/performance/quaeris-bottlenecks.md` — Colli di Bottiglia nel Modulo Quaeris
 - `laravel/Modules/Chart/docs/performance/this-project-bottlenecks.md` — Colli di Bottiglia nel Modulo App
 - `laravel/Modules/Chart/docs/performance/verified-bottlenecks.md` — Colli di Bottiglia Verificati
-- `laravel/Modules/Chart/docs/philosophy.md` — Modulo Chart - Filosofia, Religione, Politica, Zen
+- `laravel/Modules/Lang/docs/philosophy-3.md` — Modulo Chart - Filosofia, Religione, Politica, Zen
 - `laravel/Modules/Chart/docs/phpstan/README.md` — Analisi PHPStan per il modulo Chart
 - `laravel/Modules/Chart/docs/phpstan/level-1.md` — Rapporto PHPStan Livello 1 per il modulo Chart
 - `laravel/Modules/Chart/docs/phpstan/level-2.md` — Rapporto PHPStan Livello 2 per il modulo Chart
@@ -1357,7 +1357,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Chart/docs/regole/autenticazione.md` — Regole per l'Autenticazione
 - `laravel/Modules/Chart/docs/regole/collegamenti-relativi.md` — Regole per i Collegamenti Relativi nella Documentazione
 - `laravel/Modules/Chart/docs/regole/enum-implementation.md` — Regole per l'Implementazione degli Enum in <nome progetto>
-- `laravel/Modules/Chart/docs/regole/filament-resources.md` — Regole per Risorse Filament
+- `laravel/Modules/Activity/docs/filament-resources-3.md` — Regole per Risorse Filament
 - `laravel/Modules/Chart/docs/regole/memory.md` — Regole Fondamentali Base
 - `laravel/Modules/Chart/docs/regole/model-casts.md` — Regole per Model Casts in Base
 - `laravel/Modules/Chart/docs/regole/modelli-eloquent.md` — Regole per i Modelli Eloquent
@@ -1655,7 +1655,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Chart/docs/rules/themes.md` — Gestione dei Temi
 - `laravel/Modules/Chart/docs/rules/translation-file-correction-rules.md` — Regole per Correzione File di Traduzione
 - `laravel/Modules/Chart/docs/rules/translation-keys-guidelines.md` — Linee Guida per le Chiavi di Traduzione in <nome progetto>
-- `laravel/Modules/Chart/docs/rules/translation-keys-rules.md` — Regole per le Chiavi di Traduzione
+- `laravel/Modules/Lang/docs/translation-keys-rules-3.md` — Regole per le Chiavi di Traduzione
 - `laravel/Modules/Chart/docs/rules/widget-business-logic.md` — Regole per Logica di Business dei Widget
 - `laravel/Modules/Chart/docs/sections/footer.md` — Footer Section
 - `laravel/Modules/Chart/docs/sections/header.md` — Header Section
@@ -1674,7 +1674,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/git-conflict-resolution-3.md` — Linee Guida per la Risoluzione dei Conflitti Git
 - `laravel/Modules/Chart/docs/standards/logo-guidelines.md` — Linee Guida per i Loghi
 - `laravel/Modules/Chart/docs/standards/maintainability.md` — Best Practice di Manutenibilità
-- `laravel/Modules/Chart/docs/standards/migrations.md` — Standard Migrazioni
+- `laravel/Modules/Lang/docs/migrations-3.md` — Standard Migrazioni
 - `laravel/Modules/Chart/docs/standards/monitoring.md` — Best Practice di Monitoraggio
 - `laravel/Modules/Chart/docs/standards/paths.md` — Standard dei Percorsi
 - `laravel/Modules/Chart/docs/standards/performance.md` — Best Practice di Performance
@@ -1711,12 +1711,12 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Chart/docs/tecnico/database/database.md` — Struttura del Database
 - `laravel/Modules/Chart/docs/tecnico/errori-identificati.md` — Errori Identificati in il progetto
 - `laravel/Modules/Chart/docs/tecnico/filament/architecture.md` — Architettura Base Filament
-- `laravel/Modules/Chart/docs/tecnico/filament/best-practices.md` — Best Practices Filament
+- `laravel/Modules/Activity/docs/best-practices-3.md` — Best Practices Filament
 - `laravel/Modules/Chart/docs/tecnico/filament/conventions.md` — Convenzioni Filament
 - `laravel/Modules/Chart/docs/tecnico/filament/filament-file-upload.md` — Filament FileUpload Component - Best Practices
 - `laravel/Modules/Chart/docs/tecnico/filament/filament-optimizations.md` — Ottimizzazioni Filament
 - `laravel/Modules/Chart/docs/tecnico/filament/filament-philosophy.md` — Filosofia di Estensione Filament
-- `laravel/Modules/Chart/docs/tecnico/filament/filament-resources.md` — Filament Resources
+- `laravel/Modules/Activity/docs/filament-resources-3.md` — Filament Resources
 - `laravel/Modules/Chart/docs/tecnico/filament/filament-updates.md` — Aggiornamenti Filament
 - `laravel/Modules/Chart/docs/tecnico/filament/filament.md` — Risorse Filament
 - `laravel/Modules/Chart/docs/tecnico/filament/forms.md` — Forms Filament
@@ -1785,7 +1785,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Gdpr/docs/links-2.md` — links
 - `laravel/Modules/CloudStorage/docs/multi-provider-storage-roadmap.md` — CloudStorage Module - Enterprise Cloud Storage Management
 - `laravel/Modules/CloudStorage/docs/performance/bottlenecks.md` — CloudStorage Module Performance Bottlenecks
-- `laravel/Modules/CloudStorage/docs/philosophy.md` — CloudStorage Module - Filosofia Completa
+- `laravel/Modules/Lang/docs/philosophy-3.md` — CloudStorage Module - Filosofia Completa
 - `laravel/Modules/CloudStorage/docs/phpstan-analysis-cloudstorage.md` — PHPStan Analysis - CloudStorage Module
 - `laravel/Modules/Geo/docs/phpstan/phpstan-fixes-5.md` — PHPStan Fixes - CloudStorage Module
 - `laravel/Modules/User/docs/phpstan-roadmap-2.md` — PHPStan Roadmap - CloudStorage Module
@@ -2384,18 +2384,18 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/DbForge/docs/adminpanelprovider-implementation.md` — Implementazione AdminPanelProvider - Modulo DbForge
 - `laravel/Modules/DbForge/docs/api-documentation.md` — API Documentation - Modulo DbForge
 - `laravel/Modules/DbForge/docs/architecture-rules.md` — Architectural Rules & Guidelines
-- `laravel/Modules/DbForge/docs/best-practices.md` — Best Practices - Modulo DbForge
+- `laravel/Modules/Activity/docs/best-practices-3.md` — Best Practices - Modulo DbForge
 - `laravel/Modules/DbForge/docs/coverage.md` — Code Coverage: DbForge
 - `laravel/Modules/DbForge/docs/database-structure.md` — Struttura Database - Modulo DbForge
-- `laravel/Modules/DbForge/docs/filament-integration.md` — Integrazione Filament - Modulo DbForge
+- `laravel/Modules/Lang/docs/filament-integration-3.md` — Integrazione Filament - Modulo DbForge
 - `laravel/Modules/DbForge/docs/filament-nesting-complete-guide.md` — Guida Completa al Nesting di Filament - healthcare_app Fila5 Mono
 - `laravel/Modules/DbForge/docs/git-conflicts-resolution.md` — DbForge Module - Git Conflicts Resolution - Luglio 2025
-- `laravel/Modules/DbForge/docs/index.md` — 📚 **Indice Documentazione Modulo DbForge**
+- `laravel/Modules/Lang/docs/index-3.md` — 📚 **Indice Documentazione Modulo DbForge**
 - `laravel/Modules/DbForge/docs/merge-conflicts-resolution.md` — Risoluzione Conflitti di Merge - Modulo DbForge
 - `laravel/Modules/DbForge/docs/migliora-roadmap.md` — Migliora Roadmap - Guida Completa al Nesting di Filament in healthcare_app Fila5 Mono
-- `laravel/Modules/DbForge/docs/module-analysis.md` — DbForge Module - Comprehensive Analysis
+- `laravel/Modules/Activity/docs/module-analysis-3.md` — DbForge Module - Comprehensive Analysis
 - `laravel/Modules/DbForge/docs/module-nesting-implementations.md` — Guide Specifiche per Implementazione Nesting per Modulo
-- `laravel/Modules/DbForge/docs/philosophy.md` — DbForge Module - Filosofia Completa
+- `laravel/Modules/Lang/docs/philosophy-3.md` — DbForge Module - Filosofia Completa
 - `laravel/Modules/DbForge/docs/phpstan-analysis-dbforge.md` — PHPStan Analysis - DbForge Module
 - `laravel/Modules/Geo/docs/phpstan/phpstan-fixes-5.md` — PHPStan Errori Modulo DbForge - 2025-01-22
 - `laravel/Modules/DbForge/docs/phpstan-level10-analysis.md` — PHPStan Level 10 Analysis - DbForge Module
@@ -3103,7 +3103,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Job/docs/architecture/structure.md` — structure
 - `laravel/Modules/Job/docs/architecture-rules.md` — Architectural Rules & Guidelines
 - `laravel/Modules/Job/docs/artisan.md` — artisan
-- `laravel/Modules/Job/docs/best-practices.md` — best-practices
+- `laravel/Modules/Activity/docs/best-practices-3.md` — best-practices
 - `laravel/Modules/Job/docs/bottlenecks-detailed-1.md` — Analisi Dettagliata dei Colli di Bottiglia - Modulo Job
 - `laravel/Modules/Job/docs/bottlenecks-detailed.md` — bottlenecks-detailed
 - `laravel/Modules/Job/docs/business-logic-overview.md` — business-logic-overview
@@ -3724,11 +3724,11 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Limesurvey/docs/api-integration.md` — LimeSurvey API Integration
 - `laravel/Modules/Limesurvey/docs/architecture-and-integration.md` — LimeSurvey Module: Architecture and Integration Guide
 - `laravel/Modules/Limesurvey/docs/architecture-overview.md` — LimeSurvey Architecture Overview
-- `laravel/Modules/Limesurvey/docs/best-practices.md` — LimeSurvey Module - Best Practices
+- `laravel/Modules/Activity/docs/best-practices-3.md` — LimeSurvey Module - Best Practices
 - `laravel/Modules/Limesurvey/docs/bottlenecks-detailed.md` — Analisi Dettagliata dei Colli di Bottiglia - Modulo Limesurvey
 - `laravel/Modules/Limesurvey/docs/bottlenecks.md` — Analisi dei Colli di Bottiglia - Modulo Limesurvey
-- `laravel/Modules/Limesurvey/docs/business-logic-analysis.md` — Limesurvey Module - Business Logic Analysis
-- `laravel/Modules/Limesurvey/docs/code-quality-analysis.md` — Code Quality Analysis - Limesurvey Module
+- `laravel/Modules/Activity/docs/business-logic-analysis-3.md` — Limesurvey Module - Business Logic Analysis
+- `laravel/Modules/Activity/docs/code-quality-analysis-3.md` — Code Quality Analysis - Limesurvey Module
 - `laravel/Modules/Limesurvey/docs/complete-technical-overview.md` — LimeSurvey Integration: Complete Technical Documentation
 - `laravel/Modules/Limesurvey/docs/coverage.md` — Limesurvey Module Test Coverage
 - `laravel/Modules/Limesurvey/docs/dashboard-best-practices.md` — Filament 5 Dashboard Best Practices (2026 Edition)
@@ -3781,7 +3781,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Limesurvey/docs/missing-features-analysis.md` — Analisi Funzionalità Mancanti - Modulo Limesurvey
 - `laravel/Modules/Limesurvey/docs/models/lime-question.md` — LimeQuestion Tree Model Documentation
 - `laravel/Modules/Limesurvey/docs/models-and-queries.md` — LimeSurvey Module: Models and Query Patterns
-- `laravel/Modules/Limesurvey/docs/module-analysis.md` — Limesurvey Module - Comprehensive Analysis
+- `laravel/Modules/Activity/docs/module-analysis-3.md` — Limesurvey Module - Comprehensive Analysis
 - `laravel/Modules/Limesurvey/docs/module-status-summary.md` — Limesurvey Module Status Summary
 - `laravel/Modules/Limesurvey/docs/nested-resources.md` — Limesurvey Module - Nested Resource Implementation Guide
 - `laravel/Modules/Limesurvey/docs/pdf-generation-chart-integration.md` — Generazione di PDF con Grafici LimeSurvey
@@ -3812,7 +3812,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Limesurvey/docs/plugin-system.md` — LimeSurvey Plugin System
 - `laravel/Modules/Limesurvey/docs/professional-charts-and-pdfs.md` — Professional Charts & PDF Reporting in Filament 5 (2026 Edition)
 - `laravel/Modules/Limesurvey/docs/project-assessment.md` — Limesurvey Module - Project Assessment
-- `laravel/Modules/Limesurvey/docs/query-optimization-analysis.md` — Limesurvey Module - Query Optimization Analysis
+- `laravel/Modules/Activity/docs/query-optimization-analysis-3.md` — Limesurvey Module - Query Optimization Analysis
 - `laravel/Modules/Limesurvey/docs/question-types-complete-reference.md` — LimeSurvey Question Types - Complete Database Reference
 - `laravel/Modules/Limesurvey/docs/recursive-relationships.md` — Relazioni Ricorsive nel Modulo Limesurvey
 - `laravel/Modules/Limesurvey/docs/roadmap.md` — Limesurvey Module Database Roadmap
@@ -5416,7 +5416,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/App/docs/bugfix-livewire-component-not-found.md` — Bugfix: Livewire ComponentNotFoundException - QuestionChartAnswersByWeekTableWidget
 - `laravel/Modules/App/docs/bugfix-route-login-not-defined.md` — Bugfix: Route [login] not defined
 - `laravel/Modules/App/docs/bugfix-summary.md` — Riepilogo Correzioni URL /this-project/admin/bim/v2
-- `laravel/Modules/App/docs/business-logic-analysis.md` — App Module - Business Logic Analysis
+- `laravel/Modules/Activity/docs/business-logic-analysis-3.md` — App Module - Business Logic Analysis
 - `laravel/Modules/App/docs/business-logic-comprehensive-analysis.md` — App Module - Business Logic Comprehensive Analysis
 - `laravel/Modules/App/docs/business-logic-philosophy.md` — Logic, Philosophy, Politics, Religion, Zen of App Module
 - `laravel/Modules/App/docs/chart-assets-centralization-fix.md` — Chart Assets Centralization - Architecture Rule
@@ -5437,7 +5437,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/App/docs/charts-pdf-generation-complete.md` — 📊 GRAFICI E PDF GENERATION - SISTEMA COMPLETO
 - `laravel/Modules/App/docs/charts-pdf-generation-enterprise-pro.md` — 🎯 GRAFICI E PDF GENERATION - SISTEMA ENTERPRISE MIGLIORATO
 - `laravel/Modules/App/docs/code-analysis-findings.md` — Analisi del Codice - Modulo App
-- `laravel/Modules/App/docs/code-quality-analysis.md` — Code Quality Analysis - App Module
+- `laravel/Modules/Activity/docs/code-quality-analysis-3.md` — Code Quality Analysis - App Module
 - `laravel/Modules/Notify/docs/project_docs/roadmaps/code-quality-improvements-3.md` — Code Quality Improvements - App Module
 - `laravel/Modules/App/docs/code-quality-status.md` — App Module - Code Quality Status
 - `laravel/Modules/App/docs/comprehensive-code-quality-analysis.md` — Comprehensive Code Quality Analysis - App Platform
@@ -5549,7 +5549,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/App/docs/models/README.md` — App Module - Model Documentation
 - `laravel/Modules/App/docs/models/contact-model.md` — Contact Model Documentation
 - `laravel/Modules/App/docs/module-analysis-legacy.md` — Modulo App - Business Logic e Reporting
-- `laravel/Modules/App/docs/module-analysis.md` — App Module - Comprehensive Analysis
+- `laravel/Modules/Activity/docs/module-analysis-3.md` — App Module - Comprehensive Analysis
 - `laravel/Modules/App/docs/naming-conflict-analysis.md` — Analisi Conflitto di Naming - Widget Duplicati
 - `laravel/Modules/App/docs/naming-conflict-resolved.md` — Risoluzione Conflitto di Naming - QuestionChartDataWidget
 - `laravel/Modules/App/docs/navigation-translations.md` — Navigation Translations - App Module
@@ -5576,7 +5576,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/App/docs/performance-optimization-master-plan.md` — Performance Optimization Master Plan - App Platform
 - `laravel/Modules/App/docs/performance-optimization-strategies.md` — Performance Optimization Strategies for App Module
 - `laravel/Modules/App/docs/pest-coverage-setup.md` — Pest Code Coverage Setup Guide
-- `laravel/Modules/App/docs/philosophy.md` — App - Filosofia Completa: Logica, Religione, Politica, Zen
+- `laravel/Modules/Lang/docs/philosophy-3.md` — App - Filosofia Completa: Logica, Religione, Politica, Zen
 - `laravel/Modules/App/docs/phpmd-duplicate-files-analysis.md` — Analisi File Duplicati PHPMD - Conflitto di Naming
 - `laravel/Modules/App/docs/phpmd-duplicate-resolved.md` — Risoluzione File PHPMD Duplicati - Completata
 - `laravel/Modules/App/docs/phpstan-cachedbuilder-fixes-february-2026.md` — PHPStan CachedBuilder Return Type Fixes - February 2026
@@ -5602,7 +5602,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/App/docs/quantum-architecture-analysis.md` — Quantum Architecture - Missing Implementation Analysis
 - `laravel/Modules/App/docs/query-consolidation-recommendations.md` — Query Consolidation & Performance Recommendations
 - `laravel/Modules/App/docs/query-model-for-widgets.md` — Query Model for Filament Table and Chart Widgets in App
-- `laravel/Modules/App/docs/query-optimization-analysis.md` — App Module - Query Optimization Analysis
+- `laravel/Modules/Activity/docs/query-optimization-analysis-3.md` — App Module - Query Optimization Analysis
 - `laravel/Modules/App/docs/query-sql-utili-2.md` — query-sql-utili-2
 - `laravel/Modules/App/docs/query-sql-utili-3.md` — questa query mi fa vedere tutte le risposte di una domanda id 48241 ecc
 - `laravel/Modules/App/docs/query-sql-utili.md` — risposte email tramite query della dashboard v2
@@ -5953,7 +5953,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/UI/docs/base-components.md` — Componenti Base
 - `laravel/Modules/UI/docs/best-practices/naming-conventions.md` — naming-conventions
 - `laravel/Modules/UI/docs/best-practices-1.md` — Best Practices UI
-- `laravel/Modules/UI/docs/best-practices.md` — Best Practices UI
+- `laravel/Modules/Activity/docs/best-practices-3.md` — Best Practices UI
 - `laravel/Modules/UI/docs/blade/component-registration.md` — Registrazione Componenti Blade nei Moduli
 - `laravel/Modules/Cms/docs/filament-components-2.md` — Utilizzo dei componenti Blade di Filament
 - `laravel/Modules/UI/docs/blade-components.md` — Componenti Blade
@@ -6076,7 +6076,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/UI/docs/filament/actions/attach.md` — attach
 - `laravel/Modules/UI/docs/filament/actions/pdf.md` — Metodo 1
 - `laravel/Modules/UI/docs/filament/automatic-translations.md` — Traduzioni Automatiche nei Componenti Filament
-- `laravel/Modules/UI/docs/filament/best-practices.md` — Best Practices Filament
+- `laravel/Modules/Activity/docs/best-practices-3.md` — Best Practices Filament
 - `laravel/Modules/UI/docs/filament/component-icon-support.md` — Supporto per Icone nei Componenti Filament
 - `laravel/Modules/UI/docs/filament/component-methods-compatibility.md` — Compatibilità dei Metodi nei Componenti Filament
 - `laravel/Modules/UI/docs/filament/errors/common-errors.md` — Errori Comuni in Filament
@@ -6398,7 +6398,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/2fa.md` — 🔐 TWO-FACTOR AUTHENTICATION (2FA) - GUIDA IMPLEMENTAZIONE
 - `laravel/Modules/User/docs/business-logic-analysis-3.md` — User Module - Business Logic Analysis
 - `laravel/Modules/User/docs/business-logic-deep-dive-3.md` — User Module - Business Logic Deep Dive
-- `laravel/Modules/User/docs/CODE_QUALITY_ANALYSIS.md` — Code Quality Analysis - User Module
+- `laravel/Modules/Activity/docs/code-quality-analysis-3.md` — Code Quality Analysis - User Module
 - `laravel/Modules/User/docs/index-3.md` — User Module Documentation
 - `laravel/Modules/User/docs/index.md` — User Module Documentation
 - `laravel/Modules/User/docs/query-optimization-analysis-3.md` — User Module - Query Optimization Analysis
@@ -7544,7 +7544,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/-integration/artisan.md` — artisan
 - `laravel/Modules/Xot/docs/-integration/auto-routes.md` — auto_routes
 - `laravel/Modules/Xot/docs/-integration/backend.md` — backend
-- `laravel/Modules/Xot/docs/-integration/bad-practices.md` — bad_practices
+- `laravel/Modules/Activity/docs/bad-practices-3.md` — bad_practices
 - `laravel/Modules/Xot/docs/-integration/big-projects.md` — big_projects
 - `laravel/Modules/Xot/docs/-integration/blade-errors.md` — blade_errors
 - `laravel/Modules/Xot/docs/-integration/botman.md` — botman
@@ -7718,7 +7718,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/_integration/admin-template.md` — admin-template
 - `laravel/Modules/Xot/docs/_integration/api-urls.md` — api-urls
 - `laravel/Modules/Xot/docs/_integration/auto-routes.md` — auto-routes
-- `laravel/Modules/Xot/docs/_integration/bad-practices.md` — bad-practices
+- `laravel/Modules/Activity/docs/bad-practices-3.md` — bad-practices
 - `laravel/Modules/Xot/docs/_integration/big-projects.md` — big-projects
 - `laravel/Modules/Xot/docs/_integration/blade-errors.md` — blade-errors
 - `laravel/Modules/Xot/docs/_integration/cart-session.md` — cart-session
@@ -7902,7 +7902,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/automatic-push.md` — automatic-push
 - `laravel/Modules/Xot/docs/autonomous-priority-rule.md` — Autonomous Priority Rule
 - `laravel/Modules/Xot/docs/backend.md` — backend
-- `laravel/Modules/Xot/docs/bad-practices.md` — bad-practices
+- `laravel/Modules/Activity/docs/bad-practices-3.md` — bad-practices
 - `laravel/Modules/Xot/docs/badges.md` — badges
 - `laravel/Modules/Xot/docs/base/installation.md` — Installazione {#installation}
 - `laravel/Modules/Xot/docs/base/issues.md` — Come Risolvere gli Errori più Comuni {#issues}
@@ -7921,7 +7921,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/bashscripts-organization-2.md` — bashscripts_organization
 - `laravel/Modules/Xot/docs/best-practices/README.md` — Best Practices
 - `laravel/Modules/Xot/docs/best-practices/best-practices-consolidated.md` — Best Practices - Documentazione Consolidata DRY + KISS
-- `laravel/Modules/Xot/docs/best-practices/best-practices.md` — 🔧 **Best Practices Modulo Xot**
+- `laravel/Modules/Activity/docs/best-practices-3.md` — 🔧 **Best Practices Modulo Xot**
 - `laravel/Modules/Xot/docs/best-practices/code-quality.md` — Code Quality Guidelines for Laravel Modules
 - `laravel/Modules/Xot/docs/best-practices/development-guidelines.md` — Development Guidelines - Xot Module
 - `laravel/Modules/Xot/docs/best-practices/eloquent-properties-best-practices.md` — Best Practices per Proprietà Modelli Eloquent - Modulo Xot
@@ -7941,8 +7941,8 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/best-practices/volt-folio-best-practices.md` — Best Practices per Volt e Folio
 - `laravel/Modules/UI/docs/best-practices-1-2.md` — Best Practices per Laraxot
 - `laravel/Modules/Xot/docs/best-practices-consolidated.md` — Best Practices - Documentazione Consolidata DRY + KISS
-- `laravel/Modules/Xot/docs/best-practices.md` — Best Practices
-- `laravel/Modules/Xot/docs/best_practices.md` — best_practices
+- `laravel/Modules/Activity/docs/best-practices-3.md` — Best Practices
+- `laravel/Modules/Activity/docs/best-practices-3.md` — best_practices
 - `laravel/Modules/Xot/docs/big-projects.md` — big-projects
 - `laravel/Modules/Xot/docs/blade/component-registration.md` — Registrazione Automatica dei Componenti Blade
 - `laravel/Modules/Xot/docs/blade-component-registration.md` — blade-component-registration
@@ -8018,7 +8018,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/code-quality-01.md` — Code Quality Audit Completo - Gennaio 2025
 - `laravel/Modules/Xot/docs/code-quality-1.md` — Code Quality Guidelines for Laravel Modules
 - `laravel/Modules/Xot/docs/code-quality-analysis-1.md` — Code Quality Analysis - Xot Module
-- `laravel/Modules/Xot/docs/code-quality-analysis.md` — Code Quality Analysis - Xot Module
+- `laravel/Modules/Activity/docs/code-quality-analysis-3.md` — Code Quality Analysis - Xot Module
 - `laravel/Modules/Xot/docs/code-quality-audit-01.md` — Code Quality Audit Completo - Gennaio 2025
 - `laravel/Modules/Xot/docs/code-quality-audit-1.md` — Code Quality Audit Completo - 22 Gennaio 2025
 - `laravel/Modules/Xot/docs/code-quality-audit.md` — Code Quality Audit Completo
@@ -8099,7 +8099,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/conflict-resolutiones.md` — Risoluzione Conflitti Git - Modulo Xot
 - `laravel/Modules/Xot/docs/conflict-resolution-fixes-2.md` — Risoluzione Conflitti Git - Modulo Xot
 - `laravel/Modules/Xot/docs/conflict-resolution-report-3.md` — conflict_resolution_report
-- `laravel/Modules/Xot/docs/conflicts/best-practices.md` — Best Practices per la Risoluzione dei Conflitti
+- `laravel/Modules/Activity/docs/best-practices-3.md` — Best Practices per la Risoluzione dei Conflitti
 - `laravel/Modules/Xot/docs/conflicts/model-with-pos-contract-resolution.md` — Risoluzione Conflitto in ModelWithPosContract
 - `laravel/Modules/Xot/docs/conflicts/modelwithposcontract-conflict-resolution.md` — Risoluzione del Conflitto in ModelWithPosContract.php
 - `laravel/Modules/Xot/docs/conflicts-analysis.md` — Analisi Conflitti - composer.json
@@ -8138,7 +8138,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/consolidated/best-practices/code-quality.md` — code-quality
 - `laravel/Modules/Xot/docs/consolidated/best-practices-consolidated.md` — best-practices-consolidated
 - `laravel/Modules/Xot/docs/consolidated/best-practices.md` — best-practices
-- `laravel/Modules/Xot/docs/consolidated/best_practices.md` — best_practices
+- `laravel/Modules/Activity/docs/best-practices-3.md` — best_practices
 - `laravel/Modules/Xot/docs/consolidated/blade-component-registration.md` — blade-component-registration
 - `laravel/Modules/Xot/docs/consolidated/blade-icons-overview.md` — blade-icons-overview
 - `laravel/Modules/Xot/docs/consolidated/bottlenecks.md` — bottlenecks
@@ -8643,9 +8643,9 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/filament/README.md` — Filament
 - `laravel/Modules/Xot/docs/filament/actions/attach.md` — attach
 - `laravel/Modules/Xot/docs/filament/actions/pdf.md` — Metodo 1
-- `laravel/Modules/Xot/docs/filament/best-practices.md` — Best Practices Filament - Modulo Xot
+- `laravel/Modules/Activity/docs/best-practices-3.md` — Best Practices Filament - Modulo Xot
 - `laravel/Modules/Xot/docs/filament/chartjs-datalabels-multiple-labels-guide.md` — Multiple Labels con chartjs-plugin-datalabels (Xot Base)
-- `laravel/Modules/Xot/docs/filament/components/best-practices.md` — XotBaseSection Best Practices
+- `laravel/Modules/Activity/docs/best-practices-3.md` — XotBaseSection Best Practices
 - `laravel/Modules/Xot/docs/filament/critical-properties/data-property.md` — Proprietà `$data` in XotBaseWidget: COMPONENTE CRITICO DEL SISTEMA
 - `laravel/Modules/Xot/docs/filament/critical-resource-model-alignment.md` — CRITICAL: Filament Resource-Model Alignment Rules
 - `laravel/Modules/Xot/docs/filament/critical-violations-analysis.md` — Analisi Violazioni Critiche XotBaseResource
@@ -8666,7 +8666,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/filament/filament-inheritance-guidelines.md` — Linee Guida per l'Ereditarietà da Classi Filament
 - `laravel/Modules/Xot/docs/filament/filament-nesting-opportunities-sumy.md` — Filament 5.x Nested Resources - Riepilogo Opportunità
 - `laravel/Modules/Xot/docs/filament/filament-resource-rules.md` — Regole per le Risorse Filament in <nome progetto>
-- `laravel/Modules/Xot/docs/filament/filament-resources.md` — Filament Resources
+- `laravel/Modules/Activity/docs/filament-resources-3.md` — Filament Resources
 - `laravel/Modules/User/docs/filament/filament-table-columns-2.md` — Regola Globale: Metodo getTableColumns per Filament Table
 - `laravel/Modules/Xot/docs/filament/filament-tables.md` — Gestione delle Tabelle in Filament
 - `laravel/Modules/Xot/docs/filament/filament-xotbase-resource-corrections.md` — Correzioni Implementate - Regola Critica XotBaseResource
@@ -8805,7 +8805,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/filament-infolist-pages.md` — Infolist Pages in Filament Resources
 - `laravel/Modules/Xot/docs/filament-inheritancelines.md` — Linee Guida per l'Ereditarietà da Classi Filament
 - `laravel/Modules/Xot/docs/filament-installation-and-charts.md` — Filament 5.x Installation and Chart Widget Guide
-- `laravel/Modules/Xot/docs/filament-integration.md` — Filament Integration and XotBaseResource: The Sacred Admin Pattern
+- `laravel/Modules/Lang/docs/filament-integration-3.md` — Filament Integration and XotBaseResource: The Sacred Admin Pattern
 - `laravel/Modules/Xot/docs/filament-nesting-best-practices.md` — Filament Nesting - Best Practices per Laraxot
 - `laravel/Modules/Xot/docs/filament-no-label-rule.md` — REGOLA CRITICA: MAI ->label() nei Componenti Filament
 - `laravel/Modules/Xot/docs/filament-relationmanager-e-tabelle-xot.md` — Linee Guida per RelationManager e Tabelle Personalizzate Xot in Filament
@@ -8815,7 +8815,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/filament-resource-rules.md` — Regole per le Risorse Filament in
 - `laravel/Modules/Xot/docs/filament-resource.md` — Regole per le Risorse Filament in
 - `laravel/Modules/Xot/docs/filament-resourcelines.md` — Linee Guida per le Risorse Filament nel Progetto
-- `laravel/Modules/Xot/docs/filament-resources.md` — Filament Resources
+- `laravel/Modules/Activity/docs/filament-resources-3.md` — Filament Resources
 - `laravel/Modules/User/docs/filament/filament-table-columns-2.md` — Regola Generale: Metodo getTableColumns per Filament Table (Xot)
 - `laravel/Modules/Xot/docs/filament-tables.md` — Gestione delle Tabelle in Filament
 - `laravel/Modules/Xot/docs/filament-v4-migration-guide.md` — Filament v4 Migration Guide - Modulo Xot
@@ -9025,9 +9025,9 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/laravel12/property-promotion.md` — Da Proprietà a Metodi in Laravel 12
 - `laravel/Modules/Xot/docs/laravelfs-analisi.md` — Analisi di LaravelFS
 - `laravel/Modules/Xot/docs/laravelfs.md` — laravelfs
-- `laravel/Modules/Xot/docs/laraxot/best-practices.md` — Laraxot Best Practices
+- `laravel/Modules/Activity/docs/best-practices-3.md` — Laraxot Best Practices
 - `laravel/Modules/Xot/docs/laraxot/development-workflow.md` — Development Workflow in Laraxot
-- `laravel/Modules/Xot/docs/laraxot/filament-integration.md` — Filament Integration in Laraxot
+- `laravel/Modules/Lang/docs/filament-integration-3.md` — Filament Integration in Laraxot
 - `laravel/Modules/Xot/docs/laraxot/module-structure.md` — Module Structure in Laraxot
 - `laravel/Modules/Xot/docs/laraxot-10-commandments-wiki.md` — Laraxot Architecture: The 10 Commandments of Xot (Quick Reference)
 - `laravel/Modules/Xot/docs/laraxot-architectural-memories-.md` — Laraxot Architectural Memories - February 2026
@@ -9178,9 +9178,9 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/migration-update.md` — Regole generali per aggiornamento colonne e gestione errori schema
 - `laravel/Modules/Xot/docs/migration.md` — Laraxot Migration Architecture Philosophy
 - `laravel/Modules/Xot/docs/migrationlines.md` — Migration Guidelines for Project Modules
-- `laravel/Modules/Xot/docs/migrations/migrations.md` — Migrazioni
+- `laravel/Modules/Lang/docs/migrations-3.md` — Migrazioni
 - `laravel/Modules/Xot/docs/migrations-consolidated.md` — Migrations - Documentazione Consolidata DRY + KISS
-- `laravel/Modules/Xot/docs/migrations.md` — Migrazioni
+- `laravel/Modules/Lang/docs/migrations-3.md` — Migrazioni
 - `laravel/Modules/Xot/docs/migrazione-filament-4.md` — migrazione-filament-4
 - `laravel/Modules/Xot/docs/missing-traits-and-improvements-2.md` — Trait Mancanti e Miglioramenti Architetturali
 - `laravel/Modules/Xot/docs/missing-traits-and-improvements.md` — Trait Mancanti e Miglioramenti Architetturali
@@ -9222,7 +9222,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/modern-tech-stack-optimization.md` — Modern Tech Stack Optimization Guide
 - `laravel/Modules/Xot/docs/modularity-optimizations.md` — Modulo Xot - Ottimizzazioni per Modularità
 - `laravel/Modules/Xot/docs/module-analysis-complete.md` — Analisi Completa Modulo Xot - Factory, Seeder e Test
-- `laravel/Modules/Xot/docs/module-analysis.md` — Xot Module - Comprehensive Analysis
+- `laravel/Modules/Activity/docs/module-analysis-3.md` — Xot Module - Comprehensive Analysis
 - `laravel/Modules/Xot/docs/module-architecture-analysis.md` — Module Architecture Analysis - Complete Breakdown
 - `laravel/Modules/Xot/docs/module-architecture.md` — Module Architecture Analysis - Complete Breakdown
 - `laravel/Modules/Xot/docs/module-configuration-best-practices.md` — Module Configuration Best Practices
@@ -9369,7 +9369,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/philosophy/xotbase-trait-inheritance-zen.md` — Lo Zen dell'Ereditarietà XotBase: Filosofia Anti-Ridondanza
 - `laravel/Modules/Xot/docs/philosophy-complete.md` — Xot - Filosofia Completa: Logica, Religione, Politica, Zen
 - `laravel/Modules/Xot/docs/philosophy-master-index.md` — Indice Filosofico Completo - Tutti i Moduli
-- `laravel/Modules/Xot/docs/philosophy.md` — Xot Module: Philosophy, Purpose, and Design Principles
+- `laravel/Modules/Lang/docs/philosophy-3.md` — Xot Module: Philosophy, Purpose, and Design Principles
 - `laravel/Modules/Xot/docs/php-array-configuration-best-practices.md` — Gestione Best Practice per File di Configurazione PHP basati su Array
 - `laravel/Modules/Xot/docs/php-code-tools.md` — __php-code-analysis-tools
 - `laravel/Modules/Xot/docs/php-codesniffer.md` — php-codesniffer
@@ -9563,7 +9563,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/phpstan-soluzioni.md` — Pattern e Soluzioni per PHPStan Livello 10 - Modulo Xot
 - `laravel/Modules/Xot/docs/phpstan-specific-patterns.md` — Pattern Specifici PHPStan Level 10
 - `laravel/Modules/Xot/docs/phpstan-specifics.md` — Pattern Specifici PHPStan Level 10
-- `laravel/Modules/Xot/docs/phpstan-status.md` — PHPStan Status - Xot Module
+- `laravel/Modules/Lang/docs/wiki/integrations/phpstan-status-2.md` — PHPStan Status - Xot Module
 - `laravel/Modules/Xot/docs/phpstan-success-report.md` — phpstan-success-report
 - `laravel/Modules/Xot/docs/phpstan-sumy.md` — PHPStan Level 10 - Riepilogo Gennaio 2026
 - `laravel/Modules/Xot/docs/phpstan-syntax-errors-fix.md` — PHPStan Syntax Errors Fix - Xot Module
@@ -9766,7 +9766,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/rules/case-sensitive-filenames.md` — 📋 **Regola: Nomi File Case-Sensitive**
 - `laravel/Modules/Xot/docs/rules/collegamenti-relativi.md` — Regole per i Collegamenti nella Documentazione
 - `laravel/Modules/Xot/docs/rules/csrf-token-management.md` — Gestione Token CSRF nei Widget XotBase
-- `laravel/Modules/Xot/docs/rules/filament-resource-guidelines.md` — Linee Guida per le Risorse Filament nel Progetto <nome progetto>
+- `laravel/Modules/Activity/docs/filament-resource-guidelines-3.md` — Linee Guida per le Risorse Filament nel Progetto <nome progetto>
 - `laravel/Modules/Xot/docs/rules/laraxot-rules.md` — LARAXOT FRAMEWORK RULES
 - `laravel/Modules/Xot/docs/consolidated/phpstan/phpstan-workflow-2.md` — 🎯 PHPStan Workflow - Regola Critica
 - `laravel/Modules/Xot/docs/rules/prompt-rules.md` — Regole per i Prompt
@@ -10017,7 +10017,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/translation-rules-1.md` — Regole per i file di traduzione in Laraxot PTVX
 - `laravel/Modules/Xot/docs/translation-rules.md` — Regole per i file di traduzione in Laraxot PTVX
 - `laravel/Modules/Xot/docs/translation-standardization-rules.md` — translation-standardization-rules
-- `laravel/Modules/Xot/docs/translation-standards.md` — Standard di Traduzione - Documentazione Root
+- `laravel/Modules/Lang/docs/translation-standards-3.md` — Standard di Traduzione - Documentazione Root
 - `laravel/Modules/Xot/docs/translation-structure-expanded.md` — Struttura Traduzioni Espansa - Modulo Xot
 - `laravel/Modules/Xot/docs/translation-system-1.md` — Sistema di Traduzione
 - `laravel/Modules/Xot/docs/translation-system-standardization.md` — translation-system-standardization
@@ -10026,7 +10026,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/translation-system-2.md` — translation_system
 - `laravel/Modules/Xot/docs/translations/translation-complete-guide.md` — Translation Complete Guide - Consolidated
 - `laravel/Modules/Xot/docs/translations/translation-rules.md` — Regole per i file di traduzione in Laraxot PTVX
-- `laravel/Modules/Xot/docs/translations/translation-standards.md` — Standard di Traduzione - Documentazione Root
+- `laravel/Modules/Lang/docs/translation-standards-3.md` — Standard di Traduzione - Documentazione Root
 - `laravel/Modules/Xot/docs/translations/translation-structure-expanded.md` — Struttura Traduzioni Espansa - Modulo Xot
 - `laravel/Modules/Lang/docs/translation-system-2.md` — Sistema di Traduzione
 - `laravel/Modules/Xot/docs/translations/translations-best-practices.md` — Traduzioni: Best Practices in Laraxot
@@ -10206,7 +10206,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Themes/Zero/docs/limesurvey-charts-pdf-integration.md` — LimeSurvey Charts PDF Integration - Zero Theme
 - `laravel/Modules/Notify/docs/mail-layouts-2.md` — Tema Zero - Mail Layouts
 - `laravel/Themes/Zero/docs/model-usage-in-themes.md` — Model Usage in Themes - Best Practices
-- `laravel/Themes/Zero/docs/philosophy.md` — Zero Theme - Filosofia Completa
+- `laravel/Modules/Lang/docs/philosophy-3.md` — Zero Theme - Filosofia Completa
 - `laravel/Themes/Zero/docs/phpstan-compliance-status.md` — PHPStan Level 10 Compliance Status
 - `laravel/Themes/Zero/docs/phpstan-dry-kiss-guidelines.md` — PHPStan Level 10 + DRY/KISS Guidelines for Themes
 - `laravel/Themes/Zero/docs/phpstan-dry-kiss-theme-guidelines-historic.md` — PHPStan Level 10 + DRY/KISS Guidelines for Themes
@@ -10549,7 +10549,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `bashscripts/docs/automatic-push.md`: Automatic Push {#automatic-push}
 - `bashscripts/docs/backup_disk.md`: Funzione backup_disk
 - `bashscripts/docs/base-classes.md`: Classi Base del Modulo Xot
-- `bashscripts/docs/best-practices.md`: Best Practices per Laraxot
+- `../../../Activity/docs/best-practices-3.md`: Best Practices per Laraxot
 - `bashscripts/docs/bottlenecks.md`: Bottlenecks Modulo Bashscripts
 - `bashscripts/docs/bottlenecks-and-solutions-2.md`: Bottleneck e Soluzioni
 - `bashscripts/docs/bottlenecks_detailed.md`: Analisi Dettagliata dei Colli di Bottiglia - Modulo Job
@@ -11569,7 +11569,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Chart/docs/analisi/sicurezza/analisi-sicurezza-e-protezione-dati.md`: Analisi della Sicurezza e Protezione Dati per il progetto
 - `laravel/Modules/Chart/docs/analisi/tecnica/analisi-tecnica-implementativa.md`: Analisi Tecnica e Implementativa del Progetto il progetto
 - `laravel/Modules/Chart/docs/analisi/widget-multiple-root-elements-analysis.md`: Analisi Problema: Widget Filament Multiple Root Elements
-- `laravel/Modules/Chart/docs/analysis/code-quality-analysis.md`: 📊 Chart Module - Code Quality Analysis Report
+- `laravel/Modules/Activity/docs/code-quality-analysis-3.md`: 📊 Chart Module - Code Quality Analysis Report
 - `laravel/Modules/Notify/docs/mail-templates/layout-structure-2.md`: Analisi Struttura Layout
 - `laravel/Modules/Chart/docs/analysis/phpinsights-summary.md`: PHPInsights Analysis - Chart Module
 - `laravel/Modules/Chart/docs/analysis/phpstan-summary.md`: PHPStan Level 10 Analysis - Chart Module
@@ -11760,7 +11760,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Chart/docs/jpgraph-complete-guide.md`: JpGraph - Guida Completa per Generazione Grafici
 - `laravel/Modules/Chart/docs/models/README.md`: Modelli - Modulo Chart
 - `laravel/Modules/Chart/docs/module-analysis-2.md`: Modulo Chart - Grafici e Visualizzazioni
-- `laravel/Modules/Chart/docs/module-analysis.md`: Modulo Chart - Grafici e Visualizzazioni
+- `laravel/Modules/Activity/docs/module-analysis-3.md`: Modulo Chart - Grafici e Visualizzazioni
 - `laravel/Modules/Chart/docs/modules/README.md`: Documentazione Moduli
 - `laravel/Modules/Lang/docs/lang-service-provider-improvements-2.md`: LangServiceProvider: Analisi e Proposte di Miglioramento
 - `laravel/Modules/Chart/docs/modules/module-links/README.md`: Collegamenti tra Moduli in Base
@@ -11787,7 +11787,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Chart/docs/moduli/xot/view-components.md`: Componenti View in Xot
 - `laravel/Modules/Chart/docs/moduli/xot/xotbaseserviceprovider.md`: XotBaseServiceProvider
 - `laravel/Modules/Chart/docs/patient/forms.md`: Form e Campi JSON
-- `laravel/Modules/Chart/docs/patient/migrations.md`: Best Practices per le Migration
+- `laravel/Modules/Lang/docs/migrations-3.md`: Best Practices per le Migration
 - `laravel/Modules/Chart/docs/performance/bottlenecks.md`: Chart Module Performance Bottlenecks
 - `laravel/Modules/Chart/docs/performance/chart-bottlenecks.md`: Colli di Bottiglia nel Modulo Chart
 - `laravel/Modules/Chart/docs/performance/general-bottlenecks.md`: Analisi dei Colli di Bottiglia e Soluzioni
@@ -11796,7 +11796,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Chart/docs/performance/<nome progetto>-bottlenecks.md`: Colli di Bottiglia nel Modulo <nome progetto>
 - `laravel/Modules/Chart/docs/performance/this-project-bottlenecks.md`: Colli di Bottiglia nel Modulo App
 - `laravel/Modules/Chart/docs/performance/verified-bottlenecks.md`: Colli di Bottiglia Verificati
-- `laravel/Modules/Chart/docs/philosophy.md`: Modulo Chart - Filosofia, Religione, Politica, Zen
+- `laravel/Modules/Lang/docs/philosophy-3.md`: Modulo Chart - Filosofia, Religione, Politica, Zen
 - `laravel/Modules/Chart/docs/phpstan/README.md`: Analisi PHPStan per il modulo Chart
 - `laravel/Modules/Chart/docs/phpstan/level-1.md`: Rapporto PHPStan Livello 1 per il modulo Chart
 - `laravel/Modules/Chart/docs/phpstan/level-2.md`: Rapporto PHPStan Livello 2 per il modulo Chart
@@ -11814,7 +11814,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Chart/docs/regole/autenticazione.md`: Regole per l'Autenticazione
 - `laravel/Modules/Chart/docs/regole/collegamenti-relativi.md`: Regole per i Collegamenti Relativi nella Documentazione
 - `laravel/Modules/Chart/docs/regole/enum-implementation.md`: Regole per l'Implementazione degli Enum in <nome progetto>
-- `laravel/Modules/Chart/docs/regole/filament-resources.md`: Regole per Risorse Filament
+- `laravel/Modules/Activity/docs/filament-resources-3.md`: Regole per Risorse Filament
 - `laravel/Modules/Chart/docs/regole/memory.md`: Regole Fondamentali Base
 - `laravel/Modules/Chart/docs/regole/model-casts.md`: Regole per Model Casts in Base
 - `laravel/Modules/Chart/docs/regole/modelli-eloquent.md`: Regole per i Modelli Eloquent
@@ -12112,7 +12112,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Chart/docs/rules/themes.md`: Gestione dei Temi
 - `laravel/Modules/Chart/docs/rules/translation-file-correction-rules.md`: Regole per Correzione File di Traduzione
 - `laravel/Modules/Chart/docs/rules/translation-keys-guidelines.md`: Linee Guida per le Chiavi di Traduzione in <nome progetto>
-- `laravel/Modules/Chart/docs/rules/translation-keys-rules.md`: Regole per le Chiavi di Traduzione
+- `laravel/Modules/Lang/docs/translation-keys-rules-3.md`: Regole per le Chiavi di Traduzione
 - `laravel/Modules/Chart/docs/rules/widget-business-logic.md`: Regole per Logica di Business dei Widget
 - `laravel/Modules/Chart/docs/sections/footer.md`: Footer Section
 - `laravel/Modules/Chart/docs/sections/header.md`: Header Section
@@ -12131,7 +12131,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/git-conflict-resolution-3.md`: Linee Guida per la Risoluzione dei Conflitti Git
 - `laravel/Modules/Chart/docs/standards/logo-guidelines.md`: Linee Guida per i Loghi
 - `laravel/Modules/Chart/docs/standards/maintainability.md`: Best Practice di Manutenibilità
-- `laravel/Modules/Chart/docs/standards/migrations.md`: Standard Migrazioni
+- `laravel/Modules/Lang/docs/migrations-3.md`: Standard Migrazioni
 - `laravel/Modules/Chart/docs/standards/monitoring.md`: Best Practice di Monitoraggio
 - `laravel/Modules/Chart/docs/standards/paths.md`: Standard dei Percorsi
 - `laravel/Modules/Chart/docs/standards/performance.md`: Best Practice di Performance
@@ -12168,12 +12168,12 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Chart/docs/tecnico/database/database.md`: Struttura del Database
 - `laravel/Modules/Chart/docs/tecnico/errori-identificati.md`: Errori Identificati in il progetto
 - `laravel/Modules/Chart/docs/tecnico/filament/architecture.md`: Architettura Base Filament
-- `laravel/Modules/Chart/docs/tecnico/filament/best-practices.md`: Best Practices Filament
+- `laravel/Modules/Activity/docs/best-practices-3.md`: Best Practices Filament
 - `laravel/Modules/Chart/docs/tecnico/filament/conventions.md`: Convenzioni Filament
 - `laravel/Modules/Chart/docs/tecnico/filament/filament-file-upload.md`: Filament FileUpload Component - Best Practices
 - `laravel/Modules/Chart/docs/tecnico/filament/filament-optimizations.md`: Ottimizzazioni Filament
 - `laravel/Modules/Chart/docs/tecnico/filament/filament-philosophy.md`: Filosofia di Estensione Filament
-- `laravel/Modules/Chart/docs/tecnico/filament/filament-resources.md`: Filament Resources
+- `laravel/Modules/Activity/docs/filament-resources-3.md`: Filament Resources
 - `laravel/Modules/Chart/docs/tecnico/filament/filament-updates.md`: Aggiornamenti Filament
 - `laravel/Modules/Chart/docs/tecnico/filament/filament.md`: Risorse Filament
 - `laravel/Modules/Chart/docs/tecnico/filament/forms.md`: Forms Filament
@@ -12242,7 +12242,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Gdpr/docs/links-2.md`: links
 - `laravel/Modules/CloudStorage/docs/multi-provider-storage-roadmap.md`: CloudStorage Module - Enterprise Cloud Storage Management
 - `laravel/Modules/CloudStorage/docs/performance/bottlenecks.md`: CloudStorage Module Performance Bottlenecks
-- `laravel/Modules/CloudStorage/docs/philosophy.md`: CloudStorage Module - Filosofia Completa
+- `laravel/Modules/Lang/docs/philosophy-3.md`: CloudStorage Module - Filosofia Completa
 - `laravel/Modules/CloudStorage/docs/phpstan-analysis-cloudstorage.md`: PHPStan Analysis - CloudStorage Module
 - `laravel/Modules/Geo/docs/phpstan/phpstan-fixes-5.md`: PHPStan Fixes - CloudStorage Module
 - `laravel/Modules/User/docs/phpstan-roadmap-2.md`: PHPStan Roadmap - CloudStorage Module
@@ -12905,18 +12905,18 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/DbForge/docs/adminpanelprovider-implementation.md`: Implementazione AdminPanelProvider - Modulo DbForge
 - `laravel/Modules/DbForge/docs/api-documentation.md`: API Documentation - Modulo DbForge
 - `laravel/Modules/DbForge/docs/architecture-rules.md`: Architectural Rules & Guidelines
-- `laravel/Modules/DbForge/docs/best-practices.md`: Best Practices - Modulo DbForge
+- `laravel/Modules/Activity/docs/best-practices-3.md`: Best Practices - Modulo DbForge
 - `laravel/Modules/DbForge/docs/coverage.md`: Code Coverage: DbForge
 - `laravel/Modules/DbForge/docs/database-structure.md`: Struttura Database - Modulo DbForge
-- `laravel/Modules/DbForge/docs/filament-integration.md`: Integrazione Filament - Modulo DbForge
+- `laravel/Modules/Lang/docs/filament-integration-3.md`: Integrazione Filament - Modulo DbForge
 - `laravel/Modules/DbForge/docs/filament-nesting-complete-guide.md`: Guida Completa al Nesting di Filament - healthcare_app fila5
 - `laravel/Modules/DbForge/docs/git-conflicts-resolution.md`: DbForge Module - Git Conflicts Resolution - Luglio 2025
-- `laravel/Modules/DbForge/docs/index.md`: 📚 **Indice Documentazione Modulo DbForge**
+- `laravel/Modules/Lang/docs/index-3.md`: 📚 **Indice Documentazione Modulo DbForge**
 - `laravel/Modules/DbForge/docs/merge-conflicts-resolution.md`: Risoluzione Conflitti di Merge - Modulo DbForge
 - `laravel/Modules/DbForge/docs/migliora-roadmap.md`: Migliora Roadmap - Guida Completa al Nesting di Filament in healthcare_app fila5
-- `laravel/Modules/DbForge/docs/module-analysis.md`: DbForge Module - Comprehensive Analysis
+- `laravel/Modules/Activity/docs/module-analysis-3.md`: DbForge Module - Comprehensive Analysis
 - `laravel/Modules/DbForge/docs/module-nesting-implementations.md`: Guide Specifiche per Implementazione Nesting per Modulo
-- `laravel/Modules/DbForge/docs/philosophy.md`: DbForge Module - Filosofia Completa
+- `laravel/Modules/Lang/docs/philosophy-3.md`: DbForge Module - Filosofia Completa
 - `laravel/Modules/DbForge/docs/phpstan-analysis-dbforge.md`: PHPStan Analysis - DbForge Module
 - `laravel/Modules/Geo/docs/phpstan/phpstan-fixes-5.md`: PHPStan Errori Modulo DbForge - 2025-01-22
 - `laravel/Modules/DbForge/docs/phpstan-level10-analysis.md`: PHPStan Level 10 Analysis - DbForge Module
@@ -13910,7 +13910,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Job/docs/architecture/structure.md`: structure
 - `laravel/Modules/Job/docs/architecture-rules.md`: Architectural Rules & Guidelines
 - `laravel/Modules/Job/docs/artisan.md`: artisan
-- `laravel/Modules/Job/docs/best-practices.md`: best-practices
+- `laravel/Modules/Activity/docs/best-practices-3.md`: best-practices
 - `laravel/Modules/Job/docs/bottlenecks-detailed-1.md`: Analisi Dettagliata dei Colli di Bottiglia - Modulo Job
 - `laravel/Modules/Job/docs/bottlenecks-detailed.md`: bottlenecks-detailed
 - `laravel/Modules/Job/docs/business-logic-overview.md`: business-logic-overview
@@ -14656,11 +14656,11 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Limesurvey/docs/api-integration.md`: LimeSurvey API Integration
 - `laravel/Modules/Limesurvey/docs/architecture-and-integration.md`: LimeSurvey Module: Architecture and Integration Guide
 - `laravel/Modules/Limesurvey/docs/architecture-overview.md`: LimeSurvey Architecture Overview
-- `laravel/Modules/Limesurvey/docs/best-practices.md`: LimeSurvey Module - Best Practices
+- `laravel/Modules/Activity/docs/best-practices-3.md`: LimeSurvey Module - Best Practices
 - `laravel/Modules/Limesurvey/docs/bottlenecks-detailed.md`: Analisi Dettagliata dei Colli di Bottiglia - Modulo Limesurvey
 - `laravel/Modules/Limesurvey/docs/bottlenecks.md`: Analisi dei Colli di Bottiglia - Modulo Limesurvey
-- `laravel/Modules/Limesurvey/docs/business-logic-analysis.md`: Limesurvey Module - Business Logic Analysis
-- `laravel/Modules/Limesurvey/docs/code-quality-analysis.md`: Code Quality Analysis - Limesurvey Module
+- `laravel/Modules/Activity/docs/business-logic-analysis-3.md`: Limesurvey Module - Business Logic Analysis
+- `laravel/Modules/Activity/docs/code-quality-analysis-3.md`: Code Quality Analysis - Limesurvey Module
 - `laravel/Modules/Limesurvey/docs/complete-technical-overview.md`: LimeSurvey Integration: Complete Technical Documentation
 - `laravel/Modules/Limesurvey/docs/coverage.md`: Limesurvey Module Test Coverage
 - `laravel/Modules/Limesurvey/docs/dashboard-best-practices.md`: Filament 5 Dashboard Best Practices (2026 Edition)
@@ -14713,7 +14713,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Limesurvey/docs/missing-features-analysis.md`: Analisi Funzionalità Mancanti - Modulo Limesurvey
 - `laravel/Modules/Limesurvey/docs/models/lime-question.md`: LimeQuestion Tree Model Documentation
 - `laravel/Modules/Limesurvey/docs/models-and-queries.md`: LimeSurvey Module: Models and Query Patterns
-- `laravel/Modules/Limesurvey/docs/module-analysis.md`: Limesurvey Module - Comprehensive Analysis
+- `laravel/Modules/Activity/docs/module-analysis-3.md`: Limesurvey Module - Comprehensive Analysis
 - `laravel/Modules/Limesurvey/docs/module-status-summary.md`: Limesurvey Module Status Summary
 - `laravel/Modules/Limesurvey/docs/nested-resources.md`: Limesurvey Module - Nested Resource Implementation Guide
 - `laravel/Modules/Limesurvey/docs/pdf-generation-chart-integration.md`: Generazione di PDF con Grafici LimeSurvey
@@ -14744,7 +14744,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Limesurvey/docs/plugin-system.md`: LimeSurvey Plugin System
 - `laravel/Modules/Limesurvey/docs/professional-charts-and-pdfs.md`: Professional Charts & PDF Reporting in Filament 5 (2026 Edition)
 - `laravel/Modules/Limesurvey/docs/project-assessment.md`: Limesurvey Module - Project Assessment
-- `laravel/Modules/Limesurvey/docs/query-optimization-analysis.md`: Limesurvey Module - Query Optimization Analysis
+- `laravel/Modules/Activity/docs/query-optimization-analysis-3.md`: Limesurvey Module - Query Optimization Analysis
 - `laravel/Modules/Limesurvey/docs/question-types-complete-reference.md`: LimeSurvey Question Types - Complete Database Reference
 - `laravel/Modules/Limesurvey/docs/recursive-relationships.md`: Relazioni Ricorsive nel Modulo Limesurvey
 - `laravel/Modules/Limesurvey/docs/roadmap.md`: Limesurvey Module Database Roadmap
@@ -16937,7 +16937,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/App/docs/bugfix-livewire-component-not-found.md`: Bugfix: Livewire ComponentNotFoundException - QuestionChartAnswersByWeekTableWidget
 - `laravel/Modules/App/docs/bugfix-route-login-not-defined.md`: Bugfix: Route [login] not defined
 - `laravel/Modules/App/docs/bugfix-summary.md`: Riepilogo Correzioni URL /this-project/admin/bim/v2
-- `laravel/Modules/App/docs/business-logic-analysis.md`: App Module - Business Logic Analysis
+- `laravel/Modules/Activity/docs/business-logic-analysis-3.md`: App Module - Business Logic Analysis
 - `laravel/Modules/App/docs/business-logic-comprehensive-analysis.md`: App Module - Business Logic Comprehensive Analysis
 - `laravel/Modules/App/docs/business-logic-philosophy.md`: Logic, Philosophy, Politics, Religion, Zen of App Module
 - `laravel/Modules/App/docs/chart-assets-centralization-fix.md`: Chart Assets Centralization - Architecture Rule
@@ -16958,7 +16958,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/App/docs/charts-pdf-generation-complete.md`: 📊 GRAFICI E PDF GENERATION - SISTEMA COMPLETO
 - `laravel/Modules/App/docs/charts-pdf-generation-enterprise-pro.md`: 🎯 GRAFICI E PDF GENERATION - SISTEMA ENTERPRISE MIGLIORATO
 - `laravel/Modules/App/docs/code-analysis-findings.md`: Analisi del Codice - Modulo App
-- `laravel/Modules/App/docs/code-quality-analysis.md`: Code Quality Analysis - App Module
+- `laravel/Modules/Activity/docs/code-quality-analysis-3.md`: Code Quality Analysis - App Module
 - `laravel/Modules/Notify/docs/project_docs/roadmaps/code-quality-improvements-3.md`: Code Quality Improvements - App Module
 - `laravel/Modules/App/docs/code-quality-status.md`: App Module - Code Quality Status
 - `laravel/Modules/App/docs/comprehensive-code-quality-analysis.md`: Comprehensive Code Quality Analysis - App Platform
@@ -17070,7 +17070,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/App/docs/models/README.md`: App Module - Model Documentation
 - `laravel/Modules/App/docs/models/contact-model.md`: Contact Model Documentation
 - `laravel/Modules/App/docs/module-analysis-legacy.md`: Modulo App - Business Logic e Reporting
-- `laravel/Modules/App/docs/module-analysis.md`: App Module - Comprehensive Analysis
+- `laravel/Modules/Activity/docs/module-analysis-3.md`: App Module - Comprehensive Analysis
 - `laravel/Modules/App/docs/naming-conflict-analysis.md`: Analisi Conflitto di Naming - Widget Duplicati
 - `laravel/Modules/App/docs/naming-conflict-resolved.md`: Risoluzione Conflitto di Naming - QuestionChartDataWidget
 - `laravel/Modules/App/docs/navigation-translations.md`: Navigation Translations - App Module
@@ -17097,7 +17097,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/App/docs/performance-optimization-master-plan.md`: Performance Optimization Master Plan - App Platform
 - `laravel/Modules/App/docs/performance-optimization-strategies.md`: Performance Optimization Strategies for App Module
 - `laravel/Modules/App/docs/pest-coverage-setup.md`: Pest Code Coverage Setup Guide
-- `laravel/Modules/App/docs/philosophy.md`: App - Filosofia Completa: Logica, Religione, Politica, Zen
+- `laravel/Modules/Lang/docs/philosophy-3.md`: App - Filosofia Completa: Logica, Religione, Politica, Zen
 - `laravel/Modules/App/docs/phpmd-duplicate-files-analysis.md`: Analisi File Duplicati PHPMD - Conflitto di Naming
 - `laravel/Modules/App/docs/phpmd-duplicate-resolved.md`: Risoluzione File PHPMD Duplicati - Completata
 - `laravel/Modules/App/docs/phpstan-cachedbuilder-fixes-february-2026.md`: PHPStan CachedBuilder Return Type Fixes - February 2026
@@ -17123,7 +17123,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/App/docs/quantum-architecture-analysis.md`: Quantum Architecture - Missing Implementation Analysis
 - `laravel/Modules/App/docs/query-consolidation-recommendations.md`: Query Consolidation & Performance Recommendations
 - `laravel/Modules/App/docs/query-model-for-widgets.md`: Query Model for Filament Table and Chart Widgets in App
-- `laravel/Modules/App/docs/query-optimization-analysis.md`: App Module - Query Optimization Analysis
+- `laravel/Modules/Activity/docs/query-optimization-analysis-3.md`: App Module - Query Optimization Analysis
 - `laravel/Modules/App/docs/query-sql-utili-2.md`: query-sql-utili-2
 - `laravel/Modules/App/docs/query-sql-utili-3.md`: questa query mi fa vedere tutte le risposte di una domanda id 48241 ecc
 - `laravel/Modules/App/docs/query-sql-utili.md`: risposte email tramite query della dashboard v2
@@ -17554,7 +17554,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/UI/docs/base-components.md`: Componenti Base
 - `laravel/Modules/UI/docs/best-practices/naming-conventions.md`: naming-conventions
 - `laravel/Modules/UI/docs/best-practices-1.md`: Best Practices UI
-- `laravel/Modules/UI/docs/best-practices.md`: Best Practices UI
+- `laravel/Modules/Activity/docs/best-practices-3.md`: Best Practices UI
 - `laravel/Modules/UI/docs/blade/component-registration.md`: Registrazione Componenti Blade nei Moduli
 - `laravel/Modules/Cms/docs/filament-components-2.md`: Utilizzo dei componenti Blade di Filament
 - `laravel/Modules/UI/docs/blade-components.md`: Componenti Blade
@@ -17687,7 +17687,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/UI/docs/filament/actions/attach.md`: attach
 - `laravel/Modules/UI/docs/filament/actions/pdf.md`: Metodo 1
 - `laravel/Modules/UI/docs/filament/automatic-translations.md`: Traduzioni Automatiche nei Componenti Filament
-- `laravel/Modules/UI/docs/filament/best-practices.md`: Best Practices Filament
+- `laravel/Modules/Activity/docs/best-practices-3.md`: Best Practices Filament
 - `laravel/Modules/UI/docs/filament/component-icon-support.md`: Supporto per Icone nei Componenti Filament
 - `laravel/Modules/UI/docs/filament/component-methods-compatibility.md`: Compatibilità dei Metodi nei Componenti Filament
 - `laravel/Modules/UI/docs/filament/errors/common-errors.md`: Errori Comuni in Filament
@@ -18042,7 +18042,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/2fa.md`: 🔐 TWO-FACTOR AUTHENTICATION (2FA) - GUIDA IMPLEMENTAZIONE
 - `laravel/Modules/User/docs/business-logic-analysis-6.md`: User Module - Business Logic Analysis
 - `laravel/Modules/User/docs/business-logic-deep-dive-3.md`: User Module - Business Logic Deep Dive
-- `laravel/Modules/User/docs/CODE_QUALITY_ANALYSIS.md`: Code Quality Analysis - User Module
+- `laravel/Modules/Activity/docs/code-quality-analysis-3.md`: Code Quality Analysis - User Module
 <<<<<<< HEAD
 - `laravel/Modules/User/docs/index.md`: User Module Documentation
 =======
@@ -19455,7 +19455,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/-integration/artisan.md`: artisan
 - `laravel/Modules/Xot/docs/-integration/auto-routes.md`: auto_routes
 - `laravel/Modules/Xot/docs/-integration/backend.md`: backend
-- `laravel/Modules/Xot/docs/-integration/bad-practices.md`: bad_practices
+- `laravel/Modules/Activity/docs/bad-practices-3.md`: bad_practices
 - `laravel/Modules/Xot/docs/-integration/big-projects.md`: big_projects
 - `laravel/Modules/Xot/docs/-integration/blade-errors.md`: blade_errors
 - `laravel/Modules/Xot/docs/-integration/botman.md`: botman
@@ -19669,7 +19669,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/_integration/admin-template.md`: admin-template
 - `laravel/Modules/Xot/docs/_integration/api-urls.md`: api-urls
 - `laravel/Modules/Xot/docs/_integration/auto-routes.md`: auto-routes
-- `laravel/Modules/Xot/docs/_integration/bad-practices.md`: bad-practices
+- `laravel/Modules/Activity/docs/bad-practices-3.md`: bad-practices
 - `laravel/Modules/Xot/docs/_integration/big-projects.md`: big-projects
 - `laravel/Modules/Xot/docs/_integration/blade-errors.md`: blade-errors
 - `laravel/Modules/Xot/docs/_integration/cart-session.md`: cart-session
@@ -19853,7 +19853,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/automatic-push.md`: automatic-push
 - `laravel/Modules/Xot/docs/autonomous-priority-rule.md`: Autonomous Priority Rule
 - `laravel/Modules/Xot/docs/backend.md`: backend
-- `laravel/Modules/Xot/docs/bad-practices.md`: bad-practices
+- `laravel/Modules/Activity/docs/bad-practices-3.md`: bad-practices
 - `laravel/Modules/Xot/docs/badges.md`: badges
 - `laravel/Modules/Xot/docs/base/installation.md`: Installazione {#installation}
 - `laravel/Modules/Xot/docs/base/issues.md`: Come Risolvere gli Errori più Comuni {#issues}
@@ -19872,7 +19872,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/bashscripts-organization-2.md`: bashscripts_organization
 - `laravel/Modules/Xot/docs/best-practices/README.md`: Best Practices
 - `laravel/Modules/Xot/docs/best-practices/best-practices-consolidated.md`: Best Practices - Documentazione Consolidata DRY + KISS
-- `laravel/Modules/Xot/docs/best-practices/best-practices.md`: 🔧 **Best Practices Modulo Xot**
+- `laravel/Modules/Activity/docs/best-practices-3.md`: 🔧 **Best Practices Modulo Xot**
 - `laravel/Modules/Xot/docs/best-practices/code-quality.md`: Code Quality Guidelines for Laravel Modules
 - `laravel/Modules/Xot/docs/best-practices/development-guidelines.md`: Development Guidelines - Xot Module
 - `laravel/Modules/Xot/docs/best-practices/eloquent-properties-best-practices.md`: Best Practices per Proprietà Modelli Eloquent - Modulo Xot
@@ -19892,8 +19892,8 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/best-practices/volt-folio-best-practices.md`: Best Practices per Volt e Folio
 - `laravel/Modules/UI/docs/best-practices-1-2.md`: Best Practices per Laraxot
 - `laravel/Modules/Xot/docs/best-practices-consolidated.md`: Best Practices - Documentazione Consolidata DRY + KISS
-- `laravel/Modules/Xot/docs/best-practices.md`: Best Practices
-- `laravel/Modules/Xot/docs/best_practices.md`: best_practices
+- `laravel/Modules/Activity/docs/best-practices-3.md`: Best Practices
+- `laravel/Modules/Activity/docs/best-practices-3.md`: best_practices
 - `laravel/Modules/Xot/docs/big-projects.md`: big-projects
 - `laravel/Modules/Xot/docs/blade/component-registration.md`: Registrazione Automatica dei Componenti Blade
 - `laravel/Modules/Xot/docs/blade-component-registration.md`: blade-component-registration
@@ -19969,14 +19969,14 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/code-quality-01.md`: Code Quality Audit Completo - Gennaio 2025
 - `laravel/Modules/Xot/docs/code-quality-1.md`: Code Quality Guidelines for Laravel Modules
 - `laravel/Modules/Xot/docs/code-quality-analysis-1.md`: Code Quality Analysis - Xot Module
-- `laravel/Modules/Xot/docs/code-quality-analysis.md`: Code Quality Analysis - Xot Module
+- `laravel/Modules/Activity/docs/code-quality-analysis-3.md`: Code Quality Analysis - Xot Module
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
-- `laravel/Modules/Xot/docs/code-quality-analysis.md`: Code Quality Analysis - Xot Module
+- `laravel/Modules/Activity/docs/code-quality-analysis-3.md`: Code Quality Analysis - Xot Module
 =======
 <<<<<<< HEAD
-- `laravel/Modules/Xot/docs/code-quality-analysis.md`: Code Quality Analysis - Xot Module
+- `laravel/Modules/Activity/docs/code-quality-analysis-3.md`: Code Quality Analysis - Xot Module
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
@@ -20099,7 +20099,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/conflict-resolutiones.md`: Risoluzione Conflitti Git - Modulo Xot
 - `laravel/Modules/Xot/docs/conflict-resolution-fixes-2.md`: Risoluzione Conflitti Git - Modulo Xot
 - `laravel/Modules/Xot/docs/conflict-resolution-report-3.md`: conflict_resolution_report
-- `laravel/Modules/Xot/docs/conflicts/best-practices.md`: Best Practices per la Risoluzione dei Conflitti
+- `laravel/Modules/Activity/docs/best-practices-3.md`: Best Practices per la Risoluzione dei Conflitti
 - `laravel/Modules/Xot/docs/conflicts/model-with-pos-contract-resolution.md`: Risoluzione Conflitto in ModelWithPosContract
 - `laravel/Modules/Xot/docs/conflicts/modelwithposcontract-conflict-resolution.md`: Risoluzione del Conflitto in ModelWithPosContract.php
 - `laravel/Modules/Xot/docs/conflicts-analysis.md`: Analisi Conflitti - composer.json
@@ -20139,7 +20139,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/consolidated/best-practices/code-quality.md`: code-quality
 - `laravel/Modules/Xot/docs/consolidated/best-practices-consolidated.md`: best-practices-consolidated
 - `laravel/Modules/Xot/docs/consolidated/best-practices.md`: best-practices
-- `laravel/Modules/Xot/docs/consolidated/best_practices.md`: best_practices
+- `laravel/Modules/Activity/docs/best-practices-3.md`: best_practices
 - `laravel/Modules/Xot/docs/consolidated/blade-component-registration.md`: blade-component-registration
 - `laravel/Modules/Xot/docs/consolidated/blade-icons-overview.md`: blade-icons-overview
 - `laravel/Modules/Xot/docs/consolidated/bottlenecks.md`: bottlenecks
@@ -20670,9 +20670,9 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/filament/README.md`: Filament
 - `laravel/Modules/Xot/docs/filament/actions/attach.md`: attach
 - `laravel/Modules/Xot/docs/filament/actions/pdf.md`: Metodo 1
-- `laravel/Modules/Xot/docs/filament/best-practices.md`: Best Practices Filament - Modulo Xot
+- `laravel/Modules/Activity/docs/best-practices-3.md`: Best Practices Filament - Modulo Xot
 - `laravel/Modules/Xot/docs/filament/chartjs-datalabels-multiple-labels-guide.md`: Multiple Labels con chartjs-plugin-datalabels (Xot Base)
-- `laravel/Modules/Xot/docs/filament/components/best-practices.md`: XotBaseSection Best Practices
+- `laravel/Modules/Activity/docs/best-practices-3.md`: XotBaseSection Best Practices
 - `laravel/Modules/Xot/docs/filament/critical-properties/data-property.md`: Proprietà `$data` in XotBaseWidget: COMPONENTE CRITICO DEL SISTEMA
 - `laravel/Modules/Xot/docs/filament/critical-resource-model-alignment.md`: CRITICAL: Filament Resource-Model Alignment Rules
 - `laravel/Modules/Xot/docs/filament/critical-violations-analysis.md`: Analisi Violazioni Critiche XotBaseResource
@@ -20693,7 +20693,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/filament/filament-inheritance-guidelines.md`: Linee Guida per l'Ereditarietà da Classi Filament
 - `laravel/Modules/Xot/docs/filament/filament-nesting-opportunities-sumy.md`: Filament 5.x Nested Resources - Riepilogo Opportunità
 - `laravel/Modules/Xot/docs/filament/filament-resource-rules.md`: Regole per le Risorse Filament in <nome progetto>
-- `laravel/Modules/Xot/docs/filament/filament-resources.md`: Filament Resources
+- `laravel/Modules/Activity/docs/filament-resources-3.md`: Filament Resources
 - `laravel/Modules/User/docs/filament/filament-table-columns-2.md`: Regola Globale: Metodo getTableColumns per Filament Table
 - `laravel/Modules/Xot/docs/filament/filament-tables.md`: Gestione delle Tabelle in Filament
 - `laravel/Modules/Xot/docs/filament/filament-xotbase-resource-corrections.md`: Correzioni Implementate - Regola Critica XotBaseResource
@@ -20844,7 +20844,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/filament-infolist-pages.md`: Infolist Pages in Filament Resources
 - `laravel/Modules/Xot/docs/filament-inheritancelines.md`: Linee Guida per l'Ereditarietà da Classi Filament
 - `laravel/Modules/Xot/docs/filament-installation-and-charts.md`: Filament 5.x Installation and Chart Widget Guide
-- `laravel/Modules/Xot/docs/filament-integration.md`: Filament Integration and XotBaseResource: The Sacred Admin Pattern
+- `laravel/Modules/Lang/docs/filament-integration-3.md`: Filament Integration and XotBaseResource: The Sacred Admin Pattern
 - `laravel/Modules/Xot/docs/filament-nesting-best-practices.md`: Filament Nesting - Best Practices per Laraxot
 - `laravel/Modules/Xot/docs/filament-no-label-rule.md`: REGOLA CRITICA: MAI ->label() nei Componenti Filament
 - `laravel/Modules/Xot/docs/filament-relationmanager-e-tabelle-xot.md`: Linee Guida per RelationManager e Tabelle Personalizzate Xot in Filament
@@ -20854,7 +20854,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/filament-resource-rules.md`: Regole per le Risorse Filament in
 - `laravel/Modules/Xot/docs/filament-resource.md`: Regole per le Risorse Filament in
 - `laravel/Modules/Xot/docs/filament-resourcelines.md`: Linee Guida per le Risorse Filament nel Progetto
-- `laravel/Modules/Xot/docs/filament-resources.md`: Filament Resources
+- `laravel/Modules/Activity/docs/filament-resources-3.md`: Filament Resources
 - `laravel/Modules/User/docs/filament/filament-table-columns-2.md`: Regola Generale: Metodo getTableColumns per Filament Table (Xot)
 - `laravel/Modules/Xot/docs/filament-tables.md`: Gestione delle Tabelle in Filament
 - `laravel/Modules/Xot/docs/filament-v4-migration-guide.md`: Filament v4 Migration Guide - Modulo Xot
@@ -21064,9 +21064,9 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/laravel12/property-promotion.md`: Da Proprietà a Metodi in Laravel 12
 - `laravel/Modules/Xot/docs/laravelfs-analisi.md`: Analisi di LaravelFS
 - `laravel/Modules/Xot/docs/laravelfs.md`: laravelfs
-- `laravel/Modules/Xot/docs/laraxot/best-practices.md`: Laraxot Best Practices
+- `laravel/Modules/Activity/docs/best-practices-3.md`: Laraxot Best Practices
 - `laravel/Modules/Xot/docs/laraxot/development-workflow.md`: Development Workflow in Laraxot
-- `laravel/Modules/Xot/docs/laraxot/filament-integration.md`: Filament Integration in Laraxot
+- `laravel/Modules/Lang/docs/filament-integration-3.md`: Filament Integration in Laraxot
 - `laravel/Modules/Xot/docs/laraxot/module-structure.md`: Module Structure in Laraxot
 - `laravel/Modules/Xot/docs/laraxot-10-commandments-wiki.md`: Laraxot Architecture: The 10 Commandments of Xot (Quick Reference)
 - `laravel/Modules/Xot/docs/laraxot-architectural-memories-.md`: Laraxot Architectural Memories - February 2026
@@ -21219,9 +21219,9 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/migration-update.md`: Regole generali per aggiornamento colonne e gestione errori schema
 - `laravel/Modules/Xot/docs/migration.md`: Laraxot Migration Architecture Philosophy
 - `laravel/Modules/Xot/docs/migrationlines.md`: Migration Guidelines for Project Modules
-- `laravel/Modules/Xot/docs/migrations/migrations.md`: Migrazioni
+- `laravel/Modules/Lang/docs/migrations-3.md`: Migrazioni
 - `laravel/Modules/Xot/docs/migrations-consolidated.md`: Migrations - Documentazione Consolidata DRY + KISS
-- `laravel/Modules/Xot/docs/migrations.md`: Migrazioni
+- `laravel/Modules/Lang/docs/migrations-3.md`: Migrazioni
 - `laravel/Modules/Xot/docs/migrazione-filament.md`: migrazione-filament-4
 - `laravel/Modules/Xot/docs/missing-traits-and-improvements-2.md`: Trait Mancanti e Miglioramenti Architetturali
 - `laravel/Modules/Xot/docs/missing-traits-and-improvements.md`: Trait Mancanti e Miglioramenti Architetturali
@@ -21263,7 +21263,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/modern-tech-stack-optimization.md`: Modern Tech Stack Optimization Guide
 - `laravel/Modules/Xot/docs/modularity-optimizations.md`: Modulo Xot - Ottimizzazioni per Modularità
 - `laravel/Modules/Xot/docs/module-analysis-complete.md`: Analisi Completa Modulo Xot - Factory, Seeder e Test
-- `laravel/Modules/Xot/docs/module-analysis.md`: Xot Module - Comprehensive Analysis
+- `laravel/Modules/Activity/docs/module-analysis-3.md`: Xot Module - Comprehensive Analysis
 - `laravel/Modules/Xot/docs/module-architecture-analysis.md`: Module Architecture Analysis - Complete Breakdown
 - `laravel/Modules/Xot/docs/module-architecture.md`: Module Architecture Analysis - Complete Breakdown
 - `laravel/Modules/Xot/docs/module-configuration-best-practices.md`: Module Configuration Best Practices
@@ -21421,7 +21421,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/philosophy/xotbase-trait-inheritance-zen.md`: Lo Zen dell'Ereditarietà XotBase: Filosofia Anti-Ridondanza
 - `laravel/Modules/Xot/docs/philosophy-complete.md`: Xot - Filosofia Completa: Logica, Religione, Politica, Zen
 - `laravel/Modules/Xot/docs/philosophy-master-index.md`: Indice Filosofico Completo - Tutti i Moduli
-- `laravel/Modules/Xot/docs/philosophy.md`: Xot Module: Philosophy, Purpose, and Design Principles
+- `laravel/Modules/Lang/docs/philosophy-3.md`: Xot Module: Philosophy, Purpose, and Design Principles
 - `laravel/Modules/Xot/docs/php-array-configuration-best-practices.md`: Gestione Best Practice per File di Configurazione PHP basati su Array
 - `laravel/Modules/Xot/docs/php-code-tools.md`: __php-code-analysis-tools
 - `laravel/Modules/Xot/docs/php-codesniffer.md`: php-codesniffer
@@ -21638,7 +21638,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/phpstan-soluzioni.md`: Pattern e Soluzioni per PHPStan Livello 10 - Modulo Xot
 - `laravel/Modules/Xot/docs/phpstan-specific-patterns.md`: Pattern Specifici PHPStan Level 10
 - `laravel/Modules/Xot/docs/phpstan-specifics.md`: Pattern Specifici PHPStan Level 10
-- `laravel/Modules/Xot/docs/phpstan-status.md`: PHPStan Status - Xot Module
+- `laravel/Modules/Lang/docs/wiki/integrations/phpstan-status-2.md`: PHPStan Status - Xot Module
 - `laravel/Modules/Xot/docs/phpstan-success-report.md`: phpstan-success-report
 - `laravel/Modules/Xot/docs/phpstan-sumy.md`: PHPStan Level 10 - Riepilogo Gennaio 2026
 - `laravel/Modules/Xot/docs/phpstan-syntax-errors-fix.md`: PHPStan Syntax Errors Fix - Xot Module
@@ -21842,7 +21842,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/rules/case-sensitive-filenames.md`: 📋 **Regola: Nomi File Case-Sensitive**
 - `laravel/Modules/Xot/docs/rules/collegamenti-relativi.md`: Regole per i Collegamenti nella Documentazione
 - `laravel/Modules/Xot/docs/rules/csrf-token-management.md`: Gestione Token CSRF nei Widget XotBase
-- `laravel/Modules/Xot/docs/rules/filament-resource-guidelines.md`: Linee Guida per le Risorse Filament nel Progetto <nome progetto>
+- `laravel/Modules/Activity/docs/filament-resource-guidelines-3.md`: Linee Guida per le Risorse Filament nel Progetto <nome progetto>
 - `laravel/Modules/Xot/docs/rules/laraxot-rules.md`: LARAXOT FRAMEWORK RULES
 - `laravel/Modules/Xot/docs/consolidated/phpstan/phpstan-workflow-2.md`: 🎯 PHPStan Workflow - Regola Critica
 - `laravel/Modules/Xot/docs/rules/prompt-rules.md`: Regole per i Prompt
@@ -22104,7 +22104,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/translation-rules-1.md`: Regole per i file di traduzione in Laraxot PTVX
 - `laravel/Modules/Xot/docs/translation-rules.md`: Regole per i file di traduzione in Laraxot PTVX
 - `laravel/Modules/Xot/docs/translation-standardization-rules.md`: translation-standardization-rules
-- `laravel/Modules/Xot/docs/translation-standards.md`: Standard di Traduzione - Documentazione Root
+- `laravel/Modules/Lang/docs/translation-standards-3.md`: Standard di Traduzione - Documentazione Root
 - `laravel/Modules/Xot/docs/translation-structure-expanded.md`: Struttura Traduzioni Espansa - Modulo Xot
 - `laravel/Modules/Xot/docs/translation-system-1.md`: Sistema di Traduzione
 - `laravel/Modules/Xot/docs/translation-system-standardization.md`: translation-system-standardization
@@ -22113,7 +22113,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/translation-system-2.md`: translation_system
 - `laravel/Modules/Xot/docs/translations/translation-complete-guide.md`: Translation Complete Guide - Consolidated
 - `laravel/Modules/Xot/docs/translations/translation-rules.md`: Regole per i file di traduzione in Laraxot PTVX
-- `laravel/Modules/Xot/docs/translations/translation-standards.md`: Standard di Traduzione - Documentazione Root
+- `laravel/Modules/Lang/docs/translation-standards-3.md`: Standard di Traduzione - Documentazione Root
 - `laravel/Modules/Xot/docs/translations/translation-structure-expanded.md`: Struttura Traduzioni Espansa - Modulo Xot
 - `laravel/Modules/Lang/docs/translation-system-2.md`: Sistema di Traduzione
 - `laravel/Modules/Xot/docs/translations/translations-best-practices.md`: Traduzioni: Best Practices in Laraxot
@@ -22307,7 +22307,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Themes/Zero/docs/limesurvey-charts-pdf-integration.md`: LimeSurvey Charts PDF Integration - Zero Theme
 - `laravel/Modules/Notify/docs/mail-layouts-2.md`: Tema Zero - Mail Layouts
 - `laravel/Themes/Zero/docs/model-usage-in-themes.md`: Model Usage in Themes - Best Practices
-- `laravel/Themes/Zero/docs/philosophy.md`: Zero Theme - Filosofia Completa
+- `laravel/Modules/Lang/docs/philosophy-3.md`: Zero Theme - Filosofia Completa
 - `laravel/Themes/Zero/docs/phpstan-compliance-status.md`: PHPStan Level 10 Compliance Status
 - `laravel/Themes/Zero/docs/phpstan-dry-kiss-guidelines.md`: PHPStan Level 10 + DRY/KISS Guidelines for Themes
 - `laravel/Themes/Zero/docs/phpstan-dry-kiss-theme-guidelines-historic.md`: PHPStan Level 10 + DRY/KISS Guidelines for Themes

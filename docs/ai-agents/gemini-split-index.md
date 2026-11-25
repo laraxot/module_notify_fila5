@@ -78,4 +78,4 @@ discussions: []
 >>>>>>> .merge_file_R300rw
 =======
 >>>>>>> .merge_file_SuuFrq
-- [Index principale](./index.md)
+- [Index principale](../../../Lang/docs/wiki/integrations/_da-riconciliare/index-3.md)

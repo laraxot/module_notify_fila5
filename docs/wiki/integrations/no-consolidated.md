@@ -1702,7 +1702,7 @@ public function via($notifiable)
 
 - [Laravel Notification Channels](https://laravel.com/docs/notifications#specifying-delivery-channels)
 - [Laravel Notification Routing](https://laravel.com/docs/notifications#routing-notifications)
-- [Notification Best Practices](best-practices.md)
+- [Notification Best Practices](best-practices-3.md)
 - [Notification Best Practices](../../best-practices.md)
 
 ---
@@ -1801,7 +1801,7 @@ public function via($notifiable)
 
 - [Laravel Notification Channels](https://laravel.com/docs/notifications#specifying-delivery-channels)
 - [Laravel Notification Routing](https://laravel.com/docs/notifications#routing-notifications)
-- [Notification Best Practices](best-practices.md)
+- [Notification Best Practices](best-practices-3.md)
 - [Notification Best Practices](../../best-practices.md)
 
 ---
@@ -3781,7 +3781,7 @@ public function via($notifiable)
 
 - [Laravel Notification Channels](https://laravel.com/docs/notifications#specifying-delivery-channels)
 - [Laravel Notification Routing](https://laravel.com/docs/notifications#routing-notifications)
-- [Notification Best Practices](best-practices.md)
+- [Notification Best Practices](best-practices-3.md)
 - [Notification Best Practices](../../best-practices.md)
 
 ---
@@ -4993,7 +4993,7 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
-- [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [Standard per le Traduzioni ](../../../../Lang/docs/translation-standards-2.md)
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
@@ -5213,12 +5213,12 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
-- [Regole Generali per le Chiavi di Traduzione](../../lang/docs/translation-keys-rules.md)
-- [Best Practices per le Chiavi di Traduzione](../../lang/docs/translation-keys-best-practices.md)
-- [Standard per le Traduzioni ](./translation-standards.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
+- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-3.md)
+- [Standard per le Traduzioni ](../../../../Lang/docs/translation-standards-3.md)
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
-- [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [Standard per le Traduzioni ](../../../../Lang/docs/translation-standards-2.md)
 - [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
@@ -5414,7 +5414,7 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
-- [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [Standard per le Traduzioni ](../../../../Lang/docs/translation-standards-2.md)
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
@@ -5614,8 +5614,8 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
 - [Regole Generali per le Chiavi di Traduzione](../../lang/docs/translation-keys-rules-2.md)
-- [Best Practices per le Chiavi di Traduzione](../../lang/docs/translation-keys-best-practices.md)
-- [Standard per le Traduzioni ](./translation_standards.md)
+- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-3.md)
+- [Standard per le Traduzioni ](../../../../Lang/docs/translation-standards-3.md)
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
 - [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
@@ -5812,7 +5812,7 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
-- [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [Standard per le Traduzioni ](../../../../Lang/docs/translation-standards-2.md)
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)

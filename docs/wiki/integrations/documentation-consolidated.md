@@ -202,7 +202,7 @@ The <nome progetto> platform has extensive documentation across modules and them
 
 ❌ **Problems**:
 - 101 temporal strings
-- Duplicate files: `CODE_QUALITY_analysis.md` + `code_quality_analysis.md`
+- Duplicate files: `code-quality-analysis-3.md` + `code-quality-analysis-3.md`
 - Mixed naming conventions
 
 ---
@@ -304,8 +304,8 @@ find laravel/Modules/*/docs/ -name "*.md" -exec sed -i.bak \
 - Merge unique content
 
 **Sixteen Theme**:
-- Keep: `CODE_QUALITY_analysis.md`
-- Remove: `code_quality_analysis.md`
+- Keep: `code-quality-analysis-3.md`
+- Remove: `code-quality-analysis-3.md`
 - Merge unique content
 
 #### Day 5-7: Naming Standardization
@@ -1345,7 +1345,7 @@ Themes/ThemeName/
 - `00-index.md` (numeric prefix for ordering)
 - `README.md` (standard)
 - `CHANGELOG.md` (standard)
-- `best-practices.md` (descriptive, lowercase)
+- `best-practices-3.md` (descriptive, lowercase)
 
 ❌ **WRONG**:
 - `UserAuthentication.md` (PascalCase)
@@ -2045,7 +2045,7 @@ grep -r "Ultimo aggiornamento" docs/ --include="*.md"
 - [ ] `phpstan/README.md`
 - [ ] `phpstan/livello-10.md`
 - [ ] `phpstan/error-patterns.md`
-- [ ] `phpstan/best-practices.md`
+- [ ] `../../../../Activity/docs/best-practices-3.md`
 
 **Archive** (session reports):
 - [ ] Move all session reports to `archive/phpstan/sessions/`
@@ -2998,7 +2998,7 @@ related:
 - [Database Schema](../schema.md) - Schema database
 =======
 <<<<<<< .merge_file_e9BxUo
-- [Database Schema](./database/schema.md) - Schema database
+- [Database Schema](../../../../Lang/docs/wiki/schema-3.md) - Schema database
 =======
 - [Database Schema](../schema.md) - Schema database
 - [Database Schema](../schema.md) - Schema database
@@ -3199,7 +3199,7 @@ related:
 - [Laravel Best Practices](../../html2pdf/laravel.md) - Best practices Laravel
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
-- [Filament Guidelines](./standards/filament.md) - Linee guida Filament
+- [Filament Guidelines](../../../../Activity/docs/filament-3.md) - Linee guida Filament
 - [Blade Components](./standards/blade.md) - Componenti Blade
 
 ### Quality Assurance

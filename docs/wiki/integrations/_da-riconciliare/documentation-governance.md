@@ -85,7 +85,7 @@ Themes/ThemeName/
 - `00-index.md` (numeric prefix for ordering)
 - `README.md` (standard)
 - `CHANGELOG.md` (standard)
-- `best-practices.md` (descriptive, lowercase)
+- `best-practices-3.md` (descriptive, lowercase)
 
 ❌ **WRONG**:
 - `UserAuthentication.md` (PascalCase)

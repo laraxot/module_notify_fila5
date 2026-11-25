@@ -166,4 +166,4 @@ namespace::context.collection.element.type
 >>>>>>> .merge_file_vVXgqz
 =======
 >>>>>>> .merge_file_p8E4xP
-- [Index principale](./index.md)
+- [Index principale](../../../Lang/docs/wiki/integrations/_da-riconciliare/index-3.md)

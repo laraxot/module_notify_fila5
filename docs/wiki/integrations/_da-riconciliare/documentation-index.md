@@ -77,7 +77,7 @@ status: draft
 =======
 >>>>>>> .merge_file_S68HLd
 <<<<<<< .merge_file_BMN64h
-- [Database Schema](./database/schema.md) - Schema database
+- [Database Schema](../../../../../Lang/docs/wiki/schema-3.md) - Schema database
 =======
 - [Database Schema](../../schema.md) - Schema database
 - [Database Schema](../../schema.md) - Schema database
@@ -293,7 +293,7 @@ status: draft
 >>>>>>> .merge_file_vDpII0
 >>>>>>> laraxot/dev
 >>>>>>> .merge_file_S68HLd
-- [Filament Guidelines](./standards/filament.md) - Linee guida Filament
+- [Filament Guidelines](../../../../../Activity/docs/filament-3.md) - Linee guida Filament
 - [Blade Components](./standards/blade.md) - Componenti Blade
 
 ### Quality Assurance

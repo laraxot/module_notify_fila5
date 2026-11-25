@@ -123,4 +123,4 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 - [Convenzioni Generali di Traduzione](../../lang/docs/translation-keys-rules-2.md)
 - [Convenzioni Specifiche del Modulo Notify](../translation-conventions-2.md)
 - [Regole per le Chiavi di Traduzione](../../lang/docs/translation-keys-best-practices-2.md)
-- [Regole per le Chiavi di Traduzione](../../lang/docs/translation-keys-best-practices.md)
+- [Regole per le Chiavi di Traduzione](../../../Lang/docs/translation-keys-best-practices-3.md)

@@ -64,7 +64,7 @@ related:
 Per collegamenti a documenti in altre directory:
 
 ```markdown
-[Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+[Regole Generali per le Chiavi di Traduzione](../../../Lang/docs/translation-keys-rules-3.md)
 [Best Practices per le Chiavi di Traduzione](../../../Lang/docs/translation-keys-best-practices-2.md)
 ```
 

@@ -163,4 +163,4 @@ discussions: []
 >>>>>>> .merge_file_R5HQEI
 =======
 >>>>>>> .merge_file_GAbWj3
-- [Index principale](./index.md)
+- [Index principale](../../../Lang/docs/wiki/integrations/_da-riconciliare/index-3.md)

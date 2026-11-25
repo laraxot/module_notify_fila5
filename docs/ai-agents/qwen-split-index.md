@@ -78,7 +78,7 @@ discussions: []
 >>>>>>> .merge_file_NyU0uG
 =======
 >>>>>>> .merge_file_KYRZAu
-- [Index principale](./index.md)
+- [Index principale](../../../Lang/docs/wiki/integrations/_da-riconciliare/index-3.md)
 
 ## Note
 

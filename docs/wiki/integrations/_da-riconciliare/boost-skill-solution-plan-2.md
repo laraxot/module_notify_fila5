@@ -175,12 +175,12 @@ Each module's docs folder will receive:
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_V0NOBa
-1. `boost_skill_fix_summary.md` - Summary of the fix
+1. `boost-skill-fix-summary-3.md` - Summary of the fix
 =======
 <<<<<<< HEAD
 1. `boost-skill-fix-summary-2.md` - Summary of the fix
 =======
-1. `boost_skill_fix_summary.md` - Summary of the fix
+1. `boost-skill-fix-summary-3.md` - Summary of the fix
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 <<<<<<< .merge_file_g7H0kP

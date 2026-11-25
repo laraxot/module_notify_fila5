@@ -140,7 +140,7 @@ Modules/ModuleName/
 ```
 ✅ database-naming.md
 ✅ ../getting-started.md
-✅ best-practices.md
+✅ best-practices-3.md
 ❌ DatabaseNaming.md
 ❌ database_naming.md
 ❌ DATABASE-NAMING.md

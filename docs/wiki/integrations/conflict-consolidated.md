@@ -1049,7 +1049,7 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 - [Notify Module](../README.md)
 - [SMS Configuration](../sms-configuration.md)
-- [Translation Standards](../../Lang/project_docs/translation-standards.md)
+- [Translation Standards](../../../../Lang/docs/translation-standards-3.md)
 - [Filament Integration](../../../../Lang/docs/filament-translations-2.md)
 
 ## Note per Sviluppatori Futuri
@@ -1304,7 +1304,7 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 - [Notify Module](../README.md)
 - [SMS Configuration](../sms-configuration.md)
-- [Translation Standards](../../lang/docs/translation-standards.md)
+- [Translation Standards](../../../../Lang/docs/translation-standards-3.md)
 - [Filament Integration](../../../../Lang/docs/filament-translations-2.md)
 
 ## Note per Sviluppatori Futuri
@@ -1894,7 +1894,7 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 - [Notify Module](../README.md)
 - [SMS Configuration](../sms-configuration.md)
-- [Translation Standards](../../Lang/project_docs/translation-standards.md)
+- [Translation Standards](../../../../Lang/docs/translation-standards-3.md)
 - [Filament Integration](../../../../Lang/docs/filament-translations-2.md)
 
 ## Note per Sviluppatori Futuri

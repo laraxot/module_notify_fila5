@@ -37,7 +37,7 @@ Documentation for `notify` module categorized as **integrations**.
 
 - [`-repos.md`](./-repos.md)
 - [`-todo.md`](./-todo.md)
-- [`.md`](./.md)
+- [`.md`](../../../../../Activity/docs/untitled-2.md)
 - [`00-index.md`](./00-index.md)
 - [`00-index-1.md`](./00-index.md)
 - [`00-index-1.md`](../../../00-index-documentation.md)
@@ -428,7 +428,7 @@ Documentation for `notify` module categorized as **integrations**.
 =======
 >>>>>>> .merge_file_X4e09n
 - [`phpstan-fix-coordination.md`](phpstan-fix-coordination.md)
-- [`PHPSTAN_L10.md`](../../../phpstan-l10.md)
+- [`phpstan-l10-2.md`](../../../../../Lang/docs/wiki/integrations/phpstan-l10-2.md)
 =======
 <<<<<<< HEAD
 <<<<<<< .merge_file_VkYtaf
@@ -438,7 +438,7 @@ Documentation for `notify` module categorized as **integrations**.
 =======
 >>>>>>> .merge_file_X4e09n
 - [`phpstan-fix-coordination.md`](phpstan-fix-coordination.md)
-- [`PHPSTAN_L10.md`](../../../phpstan-l10-3.md)
+- [`phpstan-l10-2.md`](../../../phpstan-l10-3.md)
 - [`product-launch-plan-2.md`](./product_launch_plan.md)
 - [`product-strategy-2.md`](./product_strategy.md)
 - [`PROGETTO-COMPLETATO-100-PERCENTO.md`](./progetto-completato-100-percento.md)
@@ -447,14 +447,14 @@ Documentation for `notify` module categorized as **integrations**.
 <<<<<<< .merge_file_VkYtaf
 <<<<<<< HEAD
 - [`phpstan-fix-coordination.md`](phpstan-fix-coordination.md)
-- [`PHPSTAN_L10.md`](../../../phpstan-l10.md)
+- [`phpstan-l10-2.md`](../../../../../Lang/docs/wiki/integrations/phpstan-l10-2.md)
 =======
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_X4e09n
 =======
 - [`phpstan-fix-coordination.md`](phpstan-fix-coordination.md)
-- [`PHPSTAN_L10.md`](../../../phpstan-l10.md)
+- [`phpstan-l10-2.md`](../../../../../Lang/docs/wiki/integrations/phpstan-l10-2.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 <<<<<<< .merge_file_VkYtaf
@@ -474,27 +474,27 @@ Documentation for `notify` module categorized as **integrations**.
 <<<<<<< HEAD
 <<<<<<< .merge_file_VkYtaf
 - [`phpstan-fix-coordination.md`](phpstan-fix-coordination.md)
-- [`PHPSTAN_L10.md`](../../../phpstan-l10-3.md)
+- [`phpstan-l10-2.md`](../../../phpstan-l10-3.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
 >>>>>>> .merge_file_X4e09n
 - [`phpstan-fix-coordination.md`](phpstan-fix-coordination.md)
-- [`PHPSTAN_L10.md`](../../../phpstan-l10.md)
+- [`phpstan-l10-2.md`](../../../../../Lang/docs/wiki/integrations/phpstan-l10-2.md)
 =======
 <<<<<<< HEAD
 - [`phpstan-fix-coordination.md`](phpstan-fix-coordination.md)
-- [`PHPSTAN_L10.md`](../../../phpstan-l10-3.md)
+- [`phpstan-l10-2.md`](../../../phpstan-l10-3.md)
 =======
 - [`phpstan-fix-coordination.md`](phpstan-fix-coordination.md)
-- [`PHPSTAN_L10.md`](../../../phpstan-l10.md)
+- [`phpstan-l10-2.md`](../../../../../Lang/docs/wiki/integrations/phpstan-l10-2.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 <<<<<<< .merge_file_VkYtaf
 =======
 - [`phpstan-fix-coordination.md`](phpstan-fix-coordination.md)
-- [`PHPSTAN_L10.md`](../../../phpstan-l10-3.md)
+- [`phpstan-l10-2.md`](../../../phpstan-l10-3.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
@@ -507,7 +507,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`PROJECT_COMPLETION_STATUS.md`](./project-completion-status-3.md)
 - [`PROJECT_OVERVIEW.md`](./project-overview-3.md)
 - [`PROJECT_STATUS.md`](./project-status-3.md)
-- [`qmd-setup.md`](./qmd-setup.md)
+- [`qmd-setup-3.md`](../../../../../Lang/docs/qmd-setup-3.md)
 - [`quick-start.md`](./quick-start.md)
 - [`QUICK_START.md`](./quick-start-3.md)
 - [`qwen.md`](./qwen.md)
@@ -1179,10 +1179,10 @@ Documentation for `notify` module categorized as **integrations**.
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_X4e09n
-- [`best-practices.md`](./best-practices.md)
+- [`best-practices-3.md`](../../../../../Activity/docs/best-practices-3.md)
 - [`binary-assets.md`](../../../binary-assets.md)
 - [`bmad-gsd-ralph-integration.md`](./bmad-gsd-ralph-integration.md)
-- [`boost-skill-fix-summary.md`](../../../boost-skill-fix-summary.md)
+- [`boost-skill-fix-summary-3.md`](../../../boost-skill-fix-summary.md)
 - [`boost-skill-installation-error.md`](./boost-skill-installation-error.md)
 - [`boost-skill-installation-success.md`](./boost-skill-installation-success.md)
 - [`boost-skill-solution-plan.md`](./boost-skill-solution-plan.md)
@@ -1538,10 +1538,10 @@ Documentation for `notify` module categorized as **integrations**.
 - [`baseuser-refactoring-completed.md`](../../../baseuser-refactoring-completed.md)
 - [`bashscripts-gitignore-workaround.md`](./bashscripts-gitignore-workaround.md)
 - [`best-practices-implementazione.md`](../../../best-practices-implementazione.md)
-- [`best-practices.md`](../../../best-practices.md)
+- [`best-practices-3.md`](../../../best-practices.md)
 - [`binary-assets.md`](../../../binary-assets.md)
 - [`bmad-gsd-ralph-integration.md`](./bmad-gsd-ralph-integration.md)
-- [`boost-skill-fix-summary.md`](../../../boost-skill-fix-summary.md)
+- [`boost-skill-fix-summary-3.md`](../../../boost-skill-fix-summary.md)
 - [`boost-skill-installation-error.md`](./boost-skill-installation-error.md)
 - [`boost-skill-installation-success.md`](./boost-skill-installation-success.md)
 - [`boost-skill-solution-plan.md`](./boost-skill-solution-plan.md)
@@ -2927,7 +2927,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`modern-emailesigns.md`](../../../modern-emailesigns.md)
 - [`modularity-hardcoded-names.md`](./modularity-hardcoded-names.md)
 - [`module-analysis-complete.md`](./module-analysis-complete.md)
-- [`module-analysis.md`](./module-analysis.md)
+- [`module-analysis-3.md`](../../../../../Activity/docs/module-analysis-3.md)
 - [`module-docs-index.md`](./module-docs-index.md)
 - [`module-notify-root-symlink.md`](../../../module-notify-root-symlink.md)
 - [`module-notify.md`](./module-notify.md)
@@ -2979,7 +2979,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`modern-emailesigns.md`](../../../modern-emailesigns.md)
 - [`modularity-hardcoded-names.md`](../../../modularity-hardcoded-names.md)
 - [`module-analysis-complete.md`](../../../module-analysis-complete.md)
-- [`module-analysis.md`](../../../module-analysis.md)
+- [`module-analysis-3.md`](../../../module-analysis.md)
 - [`module-docs-index.md`](./module-docs-index.md)
 - [`module-notify-root-symlink.md`](../../../module-notify-root-symlink.md)
 - [`module-notify.md`](../../../module-notify.md)
@@ -3338,7 +3338,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`performance_optimization.md`](./performance_optimization.md)
 - [`phase-1-execution-dashboard.md`](./phase-1-execution-dashboard.md)
 - [`phase-1-research-complete.md`](./phase-1-research-complete.md)
-- [`philosophy.md`](./philosophy.md)
+- [`philosophy-3.md`](../../../../../Lang/docs/philosophy-3.md)
 - [`phpinsights-phar-build.md`](../../../phpinsights-phar-build.md)
 - [`plan-2.md`](../../../../../Geo/docs/laravel-13-upgrade/plan-2.md)
 - [`prd.md`](./prd.md)
@@ -3366,7 +3366,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`performance_optimization.md`](../../../performance-optimization-2.md)
 - [`phase-1-execution-dashboard.md`](./phase-1-execution-dashboard.md)
 - [`phase-1-research-complete.md`](./phase-1-research-complete.md)
-- [`philosophy.md`](./philosophy.md)
+- [`philosophy-3.md`](../../../../../Lang/docs/philosophy-3.md)
 - [`phpinsights-phar-build.md`](../../../phpinsights-phar-build.md)
 - [`plan-2.md`](../../../plan.md)
 - [`prd.md`](./prd.md)
@@ -3411,7 +3411,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`psr4-namespace-warnings.md`](./psr4-namespace-warnings.md)
 - [`psr4-namespace.md`](../../../psr4-namespace.md)
 - [`push-notifications.md`](../../../push-notifications.md)
-- [`qmd-setup.md`](./qmd-setup.md)
+- [`qmd-setup-3.md`](../../../../../Lang/docs/qmd-setup-3.md)
 - [`quality-improvements.md`](./quality-improvements.md)
 <<<<<<< HEAD
 - [`quality-tools-setup.md`](../../../quality-tools-setup.md)
@@ -3452,7 +3452,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`psr4-namespace-warnings.md`](../../../psr4-namespace-warnings.md)
 - [`psr4-namespace.md`](../../../psr4-namespace.md)
 - [`push-notifications.md`](../../../push-notifications.md)
-- [`qmd-setup.md`](./qmd-setup.md)
+- [`qmd-setup-3.md`](../../../../../Lang/docs/qmd-setup-3.md)
 - [`quality-improvements.md`](../../../quality-improvements.md)
 - [`quality-tools-setup.md`](../../../quality-tools-setup.md)
 - [`queueable-action-2.md`](../../../queueable-action-2.md)
@@ -4446,10 +4446,10 @@ Documentation for `notify` module categorized as **integrations**.
 - [`translation-implementation-plan-2.md`](../../../translation-implementation-plan-2.md)
 - [`translation-implementation-plan-2.md`](../../../translation-implementation-plan-2.md)
 - [`translation-implementation-plan-2.md`](../../../translation-implementation-plan-2.md)
-- [`translation-keys-best-practices.md`](./translation-keys-best-practices.md)
-- [`translation-keys-best-practices.md`](./translation-keys-best-practices.md)
-- [`translation-keys-rules.md`](./translation-keys-rules.md)
-- [`translation-keys-rules.md`](./translation-keys-rules.md)
+- [`translation-keys-best-practices-3.md`](../../../../../Lang/docs/translation-keys-best-practices-3.md)
+- [`translation-keys-best-practices-3.md`](../../../../../Lang/docs/translation-keys-best-practices-3.md)
+- [`translation-keys-rules-3.md`](../../../../../Lang/docs/translation-keys-rules-3.md)
+- [`translation-keys-rules-3.md`](../../../../../Lang/docs/translation-keys-rules-3.md)
 <<<<<<< HEAD
 =======
 <<<<<<< .merge_file_VkYtaf
@@ -4477,8 +4477,8 @@ Documentation for `notify` module categorized as **integrations**.
 >>>>>>> laraxot/dev
 - [`translation-keys.md`](../../../translation-keys.md)
 - [`translation-namespace-religion.md`](../../../translation-namespace-religion.md)
-- [`translation-standards.md`](./translation-standards.md)
-- [`translation-standards.md`](./translation-standards.md)
+- [`translation-standards-3.md`](../../../../../Lang/docs/translation-standards-3.md)
+- [`translation-standards-3.md`](../../../../../Lang/docs/translation-standards-3.md)
 - [`translation-standards-progress-2.md`](../../../translation-standards-progress-2.md)
 - [`translation-standards-progress-2.md`](../../../translation-standards-progress-2.md)
 <<<<<<< HEAD
@@ -4502,11 +4502,11 @@ Documentation for `notify` module categorized as **integrations**.
 - [`translation-file-structure-guide-2.md`](../../../translation-file-structure-guide-2.md)
 - [`translation-file-structure.md`](../../../translation-file-structure.md)
 - [`translation-implementation-plan-2.md`](../../../translation-implementation-plan-2.md)
-- [`translation-keys-best-practices.md`](./translation-keys-best-practices.md)
-- [`translation-keys-rules.md`](./translation-keys-rules.md)
+- [`translation-keys-best-practices-3.md`](../../../../../Lang/docs/translation-keys-best-practices-3.md)
+- [`translation-keys-rules-3.md`](../../../../../Lang/docs/translation-keys-rules-3.md)
 - [`translation-keys.md`](../../../translation-keys.md)
 - [`translation-namespace-religion.md`](../../../translation-namespace-religion.md)
-- [`translation-standards.md`](./translation-standards.md)
+- [`translation-standards-3.md`](../../../../../Lang/docs/translation-standards-3.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
@@ -4514,7 +4514,7 @@ Documentation for `notify` module categorized as **integrations**.
 >>>>>>> laraxot/dev
 >>>>>>> .merge_file_X4e09n
 - [`translation-standards-progress-2.md`](../../../translation-standards-progress-2.md)
-- [`translation-standards.md`](./translation-standards.md)
+- [`translation-standards-3.md`](../../../../../Lang/docs/translation-standards-3.md)
 - [`translation-cleanup-plan-2.md`](../../../translation-cleanup-plan-2.md)
 - [`translation-conventions-2.md`](../../../translation-conventions-2.md)
 - [`translation-conventions-clarification-2.md`](../../../translation-conventions-clarification-2.md)
@@ -4522,9 +4522,9 @@ Documentation for `notify` module categorized as **integrations**.
 - [`translation-file-naming-rules-2.md`](../../../translation-file-naming-rules-2.md)
 - [`translation-file-structure-guide-2.md`](../../../translation-file-structure-guide-2.md)
 - [`translation-implementation-plan-2.md`](../../../translation-implementation-plan-2.md)
-- [`translation_keys_best_practices.md`](./translation-keys-best-practices.md)
-- [`translation_keys_rules.md`](./translation_keys_rules.md)
-- [`translation_standards.md`](./translation_standards.md)
+- [`translation-keys-best-practices-3.md`](../../../../../Lang/docs/translation-keys-best-practices-3.md)
+- [`translation-keys-rules-3.md`](../../../../../Lang/docs/translation-keys-rules-3.md)
+- [`translation-standards-3.md`](../../../../../Lang/docs/translation-standards-3.md)
 - [`translation-standards-progress-2.md`](../../../translation-standards-progress-2.md)
 - [`translations-implementation-status-2.md`](../../../translations-implementation-status-2.md)
 <<<<<<< HEAD
@@ -4692,7 +4692,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`translation-file-structure.md`](../../../translation-file-structure.md)
 - [`translation-implementation-plan-deprecated.md`](../../../translation-implementation-plan-deprecated.md)
 - [`translation-implementation-plan-2.md`](../../../translation-implementation-plan.md)
-- [`translation-keys-best-practices.md`](../../../translation-keys-best-practices.md)
+- [`translation-keys-best-practices-3.md`](../../../translation-keys-best-practices.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -4740,22 +4740,22 @@ Documentation for `notify` module categorized as **integrations**.
 - [`translation-implementation-plan-deprecated.md`](../../../translation-implementation-plan-deprecated.md)
 - [`translation-implementation-plan-2.md`](../../../translation-implementation-plan-2.md)
 - [`translation-implementation-plan-2.md`](../../../translation-implementation-plan.md)
-- [`translation-keys-best-practices.md`](./translation-keys-best-practices.md)
-- [`translation-keys-best-practices.md`](../../../translation-keys-best-practices.md)
-- [`translation-keys-rules.md`](./translation-keys-rules.md)
+- [`translation-keys-best-practices-3.md`](../../../../../Lang/docs/translation-keys-best-practices-3.md)
+- [`translation-keys-best-practices-3.md`](../../../translation-keys-best-practices.md)
+- [`translation-keys-rules-3.md`](../../../../../Lang/docs/translation-keys-rules-3.md)
 >>>>>>> laraxot/dev
-- [`translation-keys-rules.md`](../../../translation-keys-rules.md)
+- [`translation-keys-rules-3.md`](../../../translation-keys-rules.md)
 - [`translation-keys.md`](../../../translation-keys.md)
 - [`translation-namespace-religion.md`](../../../translation-namespace-religion.md)
-- [`translation-standards.md`](../../../translation-standards.md)
+- [`translation-standards-3.md`](../../../translation-standards.md)
 <<<<<<< HEAD
 - [`translation-standards-progress-2.md`](../../../translation-standards-progress.md)
 =======
-- [`translation-standards.md`](./translation-standards.md)
+- [`translation-standards-3.md`](../../../../../Lang/docs/translation-standards-3.md)
 - [`translation-standards-progress-2.md`](../../../translation-standards-progress.md)
 - [`translation-standards-progress-2.md`](../../../translation-standards-progress-2.md)
 - [`translation-standards-progress-2.md`](../../../translation-standards-progress.md)
-- [`translation-standards.md`](../../../translation-standards.md)
+- [`translation-standards-3.md`](../../../translation-standards.md)
 >>>>>>> laraxot/dev
 - [`translation-cleanup-plan-2.md`](../../../translation-cleanup-plan-2.md)
 - [`translation-conventions-2.md`](../../../translation-conventions-2.md)
@@ -4764,9 +4764,9 @@ Documentation for `notify` module categorized as **integrations**.
 - [`translation-file-naming-rules-2.md`](../../../translation-file-naming-rules.md)
 - [`translation-file-structure-guide-2.md`](../../../translation-file-structure-guide-2.md)
 - [`translation-implementation-plan-2.md`](../../../translation-implementation-plan-2.md)
-- [`translation_keys_best_practices.md`](../../../translation-keys-best-practices.md)
-- [`translation_keys_rules.md`](../../../translation-keys-rules-2.md)
-- [`translation_standards.md`](../../../translation-standards-2.md)
+- [`translation-keys-best-practices-3.md`](../../../translation-keys-best-practices.md)
+- [`translation-keys-rules-3.md`](../../../translation-keys-rules-2.md)
+- [`translation-standards-3.md`](../../../translation-standards-2.md)
 - [`translation-standards-progress-2.md`](../../../translation-standards-progress-2.md)
 - [`translations-implementation-status-2.md`](../../../translations-implementation-status.md)
 <<<<<<< HEAD

@@ -182,7 +182,7 @@ return [
 
 ## Riferimenti
 - [Regole di Naming per i File di Traduzione](../translation-file-naming-rules-2.md)
-- [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Regole Generali per le Traduzioni](../../../Lang/docs/translation-keys-rules-3.md)
 <<<<<<< HEAD
 - [Regole di Naming per i File di Traduzione](../translation-file-naming-rules-2.md)
 - [Regole Generali per le Traduzioni](../../../Lang/docs/translation-keys-rules-2.md)

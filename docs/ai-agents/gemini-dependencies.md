@@ -142,4 +142,4 @@ composer run go
 >>>>>>> .merge_file_NLHTWu
 =======
 >>>>>>> .merge_file_leqbA6
-- [Index principale](./index.md)
+- [Index principale](../../../Lang/docs/wiki/integrations/_da-riconciliare/index-3.md)

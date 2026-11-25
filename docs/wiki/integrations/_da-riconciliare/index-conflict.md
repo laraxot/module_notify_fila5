@@ -247,7 +247,7 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 >>>>>>> laraxot/dev
 
 ### Filament UI
-- [Risorse Filament](./filament-resources.md) - Componenti Filament Resources
+- [Risorse Filament](../../../../../Activity/docs/filament-resources-3.md) - Componenti Filament Resources
 - [Pagine Filament](../../../filament-pages-2.md) - Componenti Filament Pages
 <<<<<<< HEAD
 =======
@@ -276,7 +276,7 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 ### Standard e Traduzioni
 - [Convenzioni di Naming](./naming_conventions.md) - Standard per i nomi di file e classi
 - [Traduzioni](./translations.md) - Sistema di traduzioni
-- [Standard Traduzioni](./translation_standards.md) - Standard per le chiavi di traduzione
+- [Standard Traduzioni](../../../../../Lang/docs/translation-standards-3.md) - Standard per le chiavi di traduzione
 
 ### Testing e Qualità
 - [PHPStan Level 10](./phpstan_level10_fixes.md) - Correzioni per PHPStan Level 10
@@ -305,7 +305,7 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 ### Standard e Traduzioni
 - [Convenzioni di Naming](./NAMING_CONVENTIONS.md) - Standard per i nomi di file e classi
 - [Traduzioni](./translations.md) - Sistema di traduzioni
-- [Standard Traduzioni](./TRANSLATION_STANDARDS.md) - Standard per le chiavi di traduzione
+- [Standard Traduzioni](../../../../../Lang/docs/translation-standards-3.md) - Standard per le chiavi di traduzione
 
 ### Testing e Qualità
 - [PHPStan Level 10](./PHPSTAN_LEVEL10_FIXES.md) - Correzioni per PHPStan Level 10

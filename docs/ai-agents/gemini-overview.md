@@ -146,4 +146,4 @@ composer run test
 >>>>>>> .merge_file_q5F80N
 =======
 >>>>>>> .merge_file_zXeW1B
-- [Index principale](./index.md)
+- [Index principale](../../../Lang/docs/wiki/integrations/_da-riconciliare/index-3.md)

@@ -127,7 +127,7 @@ status: draft
 =======
 >>>>>>> .merge_file_QCqgJf
 <<<<<<< .merge_file_xR6oT3
-- [Database Schema](./database/schema.md) - Schema database
+- [Database Schema](../../Lang/docs/wiki/schema-3.md) - Schema database
 =======
 - [Database Schema](wiki/schema.md) - Schema database
 - [Database Schema](./wiki/schema.md) - Schema database

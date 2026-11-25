@@ -15227,13 +15227,13 @@ related:
 📊 **Dati:** 8 proprietà duplicate, 76 LOC, 85% riduzione  
 🎯 **Priorità:** MEDIA  
 ⚠️ **Note:** Usa InteractsWithMedia trait  
-📝 **Alternative:** [metodi-duplicati-analisi-1.md](../Modules/Blog/docs/metodi-duplicati-analisi.md)
+📝 **Alternative:** [metodi-duplicati-analisi-1.md](../../../../Activity/docs/metodi-duplicati-analisi-3.md)
 
 #### AI (Artificial Intelligence)
 📄 **File:** (da creare)  
 📊 **Dati:** TBD  
 🎯 **Priorità:** BASSA  
-📝 **Alternative:** [metodi-duplicati-analisi-1.md](../Modules/AI/docs/metodi-duplicati-analisi.md)
+📝 **Alternative:** [metodi-duplicati-analisi-1.md](../../../../Activity/docs/metodi-duplicati-analisi-3.md)
 
 ---
 

@@ -243,4 +243,4 @@ namespace::context.collection.element.type
 >>>>>>> .merge_file_xgPLru
 =======
 >>>>>>> .merge_file_HZfmWH
-- [Index principale](./index.md)
+- [Index principale](../../../Lang/docs/wiki/integrations/_da-riconciliare/index-3.md)

@@ -196,4 +196,4 @@ discussions: []
 >>>>>>> .merge_file_x2YkbG
 =======
 >>>>>>> .merge_file_vVFEHV
-- [Index principale](./index.md)
+- [Index principale](../../../Lang/docs/wiki/integrations/_da-riconciliare/index-3.md)

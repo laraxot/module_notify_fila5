@@ -89,7 +89,7 @@ tags: [structure, architecture, module]
 >>>>>>> .merge_file_zlZcvR
 >>>>>>> laraxot/dev
 ├── ON-DEMAND-PATTERN.md          # 🌟 QUESTO FILE — Pattern on-demand
-├── QMD-SETUP.md                  # Configurazione QMD
+├── qmd-setup-3.md                  # Configurazione QMD
 ├── performance-optimization-2.md    # Metriche e best practice
 ├── ARCHITECTURE.md               # (opzionale) Architettura modulo
 <<<<<<< HEAD

@@ -22,7 +22,7 @@ updated: 2026-11-23
 
 **📍 Cross-References:**
 - [← Back to Master Index](master-documentation-index-3.md)
-- [Code Quality Analysis](CODE_QUALITY_ANALYSIS.md)
+- [Code Quality Analysis](code-quality-analysis-3.md)
 - [Module Dependencies](#module-dependencies)
 - [Theme Architecture](#theme-architecture)
 - [Data Flow](#data-flow)
@@ -453,7 +453,7 @@ Modules/ModuleName/
 - [→ Module Documentation Index](module-docs-index-3.md)
 - [→ Theme Documentation Index](themes-documentation-index-3.md)
 - [→ Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
-- [→ Filament Integration Guide](../laravel/Themes/Sixteen/docs/filament-integration.md)
+- [→ Filament Integration Guide](../../../../../Lang/docs/filament-integration-3.md)
 - [→ Data Flow Analysis](COMPREHENSIVE_CODE_ANALYSIS.md#data-flow)
 
 ---

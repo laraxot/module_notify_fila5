@@ -103,7 +103,7 @@ updated: 2026-11-23
 
 ### Documentazione Architetturale
 - [Design Patterns](./architecture.md) - Pattern architetturali
-- [Database Schema](./database/schema.md) - Schema database
+- [Database Schema](../../../../../Lang/docs/wiki/schema-3.md) - Schema database
 - [API Documentation](./api/README.md) - Documentazione API
 - [Security](./security/README.md) - Sicurezza e conformità
 
@@ -267,7 +267,7 @@ updated: 2026-11-23
 ### Coding Guidelines
 - [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
 - [Laravel Best Practices](./standards/laravel.md) - Best practices Laravel
-- [Filament Guidelines](./standards/filament.md) - Linee guida Filament
+- [Filament Guidelines](../../../../../Activity/docs/filament-3.md) - Linee guida Filament
 - [Blade Components](./standards/blade.md) - Componenti Blade
 
 ### Quality Assurance

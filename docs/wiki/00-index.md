@@ -49,7 +49,7 @@ created: 2026-11-23
 ## 🎯 **Lettura Essenziale**
 1. [README.md](./README.md) - Panoramica completa e Quick Start.
 2. [roadmap.md](./roadmap.md) - Evoluzione 2026: Multi-channel API e AI Templates.
-3. [philosophy.md](./philosophy.md) - "Essere Connessi": filosofia delle notifiche in tempo reale.
+3. [philosophy-3.md](../../../Lang/docs/philosophy-3.md) - "Essere Connessi": filosofia delle notifiche in tempo reale.
 
 ## 🏗️ **Architettura & Canali**
 - 📧 **[Email System](../email-templates-2.md)** - Gestione template dinamici e stagionali (Spatie integration).

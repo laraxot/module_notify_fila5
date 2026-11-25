@@ -766,7 +766,7 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 
 ## Riferimenti
 
-- [Convenzioni Generali di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Convenzioni Specifiche del Modulo Notify](../../translation-conventions-2.md)
 - [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
@@ -894,7 +894,7 @@ return [
 
 ## Conclusione
 
-- [Convenzioni Generali di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Convenzioni Specifiche del Modulo Notify](../../translation-conventions-2.md)
 - [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
@@ -906,7 +906,7 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 
 - [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
 - [Convenzioni Specifiche del Modulo Notify](../../translation-conventions-2.md)
-- [Regole per le Chiavi di Traduzione](../../lang/docs/translation-keys-best-practices.md)
+- [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-3.md)
 ---
 
 ## translation-conventions-clarification
@@ -1011,7 +1011,7 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 
 ## Riferimenti
 
-- [Convenzioni Generali di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Convenzioni Specifiche del Modulo Notify](../../translation-conventions-2.md)
 - [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
@@ -1104,7 +1104,7 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 
 ## Riferimenti
 
-- [Convenzioni Generali di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Convenzioni Specifiche del Modulo Notify](../../translation-conventions-2.md)
 - [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
@@ -2332,7 +2332,7 @@ Se si identifica un file con naming non conforme:
 3. Rimuovere il file con naming errato
 
 ## Riferimenti
-- [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
@@ -2403,7 +2403,7 @@ Se si identifica un file con naming non conforme:
 3. Rimuovere il file con naming errato
 
 ## Riferimenti
-- [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
@@ -2462,7 +2462,7 @@ Se si identifica un file con naming non conforme:
 
 ## Riferimenti
 - [Regole Generali per le Traduzioni](../../lang/docs/translation-keys-rules-2.md)
-- [Best Practices per le Traduzioni](../../lang/docs/translation-keys-best-practices.md)
+- [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-3.md)
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
 - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices.md)
@@ -2657,7 +2657,7 @@ return [
 
 ## Riferimenti
 - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
-- [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
 <<<<<<< HEAD
 =======
 <<<<<<< HEAD
@@ -2839,7 +2839,7 @@ return [
 
 ## Riferimenti
 - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
-- [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
 - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
 
@@ -3505,7 +3505,7 @@ L'implementazione di questo piano garantirà che le traduzioni nel modulo Notify
 
 ## translation-keys-best-practices-1
 
-*Consolidated from: `translation-keys-best-practices.md`*
+*Consolidated from: `translation-keys-best-practices-3.md`*
 
 title: "Best Practices per le Chiavi di Traduzione"
 type: concept
@@ -3560,7 +3560,7 @@ La chiave di traduzione perfetta è quella che non si nota: è naturale, fluida,
 
 ## translation-keys-best-practices
 
-*Consolidated from: `translation-keys-best-practices.md`*
+*Consolidated from: `translation-keys-best-practices-3.md`*
 
 <<<<<<< HEAD
 
@@ -3592,7 +3592,7 @@ La chiave di traduzione perfetta è quella che non si nota: è naturale, fluida,
 
 ## translation-keys-rules-1
 
-*Consolidated from: `translation-keys-rules.md`*
+*Consolidated from: `translation-keys-rules-3.md`*
 
 title: "Translation Keys Rules 1"
 type: rule
@@ -3674,7 +3674,7 @@ return [
 ```
 
 ### Riferimenti
-- [TRANSLATION_KEYS_RULES.md](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [translation-keys-rules-3.md](../../../../Lang/docs/translation-keys-rules-3.md)
 <<<<<<< HEAD
 - [translation-keys-best-practices-2.md](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [translation-keys-rules-2.md](../../../../Lang/docs/translation-keys-rules-2.md)
@@ -3767,7 +3767,7 @@ return [
 ```
 
 ### Riferimenti
-- [TRANSLATION_KEYS_RULES.md](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [translation-keys-rules-3.md](../../../../Lang/docs/translation-keys-rules-3.md)
 - [translation-keys-best-practices-2.md](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [translation-keys-rules-2.md](../../../../Lang/docs/translation-keys-rules-2.md)
 - [translation-keys-best-practices-2.md](../../../../Lang/docs/translation-keys-best-practices-2.md)
@@ -3834,9 +3834,9 @@ return [
 ```
 
 ### Riferimenti
-- [TRANSLATION_KEYS_RULES.md](../../lang/docs/translation-keys-rules-2.md)
-- [TRANSLATION_KEYS_BEST_PRACTICES.md](../../lang/docs/translation-keys-best-practices.md)
-- [TRANSLATION_KEYS_RULES.md](../../../../Lang/docs/translation-keys-rules-2.md)
+- [translation-keys-rules-3.md](../../lang/docs/translation-keys-rules-2.md)
+- [translation-keys-best-practices-3.md](../../../../Lang/docs/translation-keys-best-practices-3.md)
+- [translation-keys-rules-3.md](../../../../Lang/docs/translation-keys-rules-2.md)
 - [translation-keys-best-practices-2.md](../../../../Lang/docs/translation-keys-best-practices.md)
 ---
 
@@ -4210,7 +4210,7 @@ Amen.
 
 ## translation-standards-1
 
-*Consolidated from: `translation-standards.md`*
+*Consolidated from: `translation-standards-3.md`*
 
 <<<<<<< HEAD
 
@@ -4356,7 +4356,7 @@ protected static ?string $navigationLabel = 'Invio SMS'; // Hardcoded
 
 ## translation-standards-2
 
-*Consolidated from: `translation-standards.md`*
+*Consolidated from: `translation-standards-3.md`*
 
 title: "Standard per le Traduzioni"
 type: rule
@@ -4584,7 +4584,7 @@ protected static ?string $navigationLabel = 'Invio SMS'; // Hardcoded
 ## Documentazione di Riferimento
 
 1. **Standard di Traduzione**
-   - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+   - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
    - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
 
 2. **Guide Specifiche per Notify**
@@ -4710,14 +4710,14 @@ related:
 ## Documentazione di Riferimento
 
 1. **Standard di Traduzione**
-   - [Regole Generali per le Traduzioni](../../lang/docs/translation-keys-rules.md)
-   - [Best Practices per le Traduzioni](../../lang/docs/translation-keys-best-practices.md)
+   - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
+   - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-3.md)
 
 2. **Guide Specifiche per Notify**
    - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
    - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
    - [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
-   - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+   - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
    - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
 
 2. **Guide Specifiche per Notify**
@@ -4862,7 +4862,7 @@ related:
 ## Documentazione di Riferimento
 
 1. **Standard di Traduzione**
-   - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+   - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
    - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
 
 2. **Guide Specifiche per Notify**
@@ -4969,7 +4969,7 @@ Modules/Notify/lang/it/create_mail_template.php
 ## Documentazione di Riferimento
 
 1. **Standard di Traduzione**
-   - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+   - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
    - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
 
 2. **Guide Specifiche per Notify**
@@ -5013,7 +5013,7 @@ Modules/Notify/lang/it/create_mail_template.php
 
 ## translation-standards
 
-*Consolidated from: `translation-standards.md`*
+*Consolidated from: `translation-standards-3.md`*
 
 <<<<<<< HEAD
 
@@ -5631,7 +5631,7 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 
 ## Riferimenti
 
-- [Convenzioni Generali di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Convenzioni Specifiche del Modulo Notify](../../translation-conventions-2.md)
 - [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
@@ -5884,7 +5884,7 @@ Se si identifica un file con naming non conforme:
 3. Rimuovere il file con naming errato
 
 ## Riferimenti
-- [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
@@ -6057,7 +6057,7 @@ return [
 
 ## Riferimenti
 - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
-- [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
 - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
 
@@ -6234,7 +6234,7 @@ L'implementazione di questo piano garantirà che le traduzioni nel modulo Notify
 
 ## translation_keys_best_practices
 
-*Consolidated from: `translation_keys_best_practices.md`*
+*Consolidated from: `translation-keys-best-practices-3.md`*
 
 <<<<<<< HEAD
 
@@ -6266,7 +6266,7 @@ La chiave di traduzione perfetta è quella che non si nota: è naturale, fluida,
 
 ## translation_keys_rules
 
-*Consolidated from: `translation_keys_rules.md`*
+*Consolidated from: `translation-keys-rules-3.md`*
 
 <<<<<<< HEAD
 
@@ -6325,7 +6325,7 @@ return [
 ```
 
 ### Riferimenti
-- [TRANSLATION_KEYS_RULES.md](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [translation-keys-rules-3.md](../../../../Lang/docs/translation-keys-rules-3.md)
 - [translation-keys-best-practices-2.md](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [translation-keys-rules-2.md](../../../../Lang/docs/translation-keys-rules-2.md)
 - [translation-keys-best-practices-2.md](../../../../Lang/docs/translation-keys-best-practices-2.md)
@@ -6553,7 +6553,7 @@ protected static ?string $navigationLabel = 'Invio SMS'; // Hardcoded
 ## Documentazione di Riferimento
 
 1. **Standard di Traduzione**
-   - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+   - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
    - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
 
 2. **Guide Specifiche per Notify**
@@ -6752,7 +6752,7 @@ Per garantire la coerenza futura, si raccomanda di:
 
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
-- [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
@@ -6795,7 +6795,7 @@ related:
 
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
-- [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
 - [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
@@ -6951,7 +6951,7 @@ Per garantire la coerenza futura, si raccomanda di:
 
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
-- [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
@@ -7100,7 +7100,7 @@ Per garantire la coerenza futura, si raccomanda di:
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
 - [Regole Generali per le Chiavi di Traduzione](../../lang/docs/translation-keys-rules-2.md)
-- [Best Practices per le Chiavi di Traduzione](../../lang/docs/translation-keys-best-practices.md)
+- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-3.md)
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
 - [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
@@ -7401,7 +7401,7 @@ Per garantire la coerenza futura, si raccomanda di:
 
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
-- [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
 - [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)

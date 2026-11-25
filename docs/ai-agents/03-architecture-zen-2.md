@@ -33,7 +33,7 @@ docs/                          # Only CROSS-MODULE documents
   └── multi-agent-coordination-2.md
 
 Modules/Predict/docs/          # Predict-specific docs
-  ├── PHILOSOPHY.md
+  ├── philosophy-3.md
   ├── WIDGETS.md
   └── SEEDERS.md
 
@@ -168,7 +168,7 @@ Modules/Predict/
 │   ├── Filament/
 │   └── Actions/
 ├── docs/              ← Treasure map of Predict
-│   ├── PHILOSOPHY.md
+│   ├── philosophy-3.md
 │   ├── WIDGETS.md
 │   └── SEEDERS.md
 └── database/

@@ -400,7 +400,7 @@ paths:
 - [x] **api-2.md**: API per gestione ticket
 - [x] **Workflow.md**: Flusso di lavoro ticket
 - [x] **Models.md**: Documentazione modelli
-- [ ] **Filament.md**: Integrazione Filament
+- [ ] **filament-3.md**: Integrazione Filament
 - [ ] **Notifications.md**: Sistema notifiche
 
 ### Modulo UI (Componenti)

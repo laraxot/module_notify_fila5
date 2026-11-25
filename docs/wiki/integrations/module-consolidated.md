@@ -303,7 +303,7 @@ Il modulo Notify è il sistema di gestione notifiche e comunicazioni riutilizzab
 
 ## module-analysis
 
-*Consolidated from: `module-analysis.md`*
+*Consolidated from: `module-analysis-3.md`*
 
 <<<<<<< HEAD
 
@@ -613,12 +613,12 @@ Notify Fila5 Documentation
 | Module | Files | Index | Key Topics |
 |--------|-------|-------|------------|
 | **Activity** | XXX | [index.md](Modules/Activity/docs/README.md) | Logging, audit |
-| **Gdpr** | XXX | [index.md](Modules/Gdpr/docs/README.md) | Privacy, consents |
-| **Lang** | XXX | [index.md](Modules/Lang/docs/README.md) | Translations |
+| **Gdpr** | XXX | [index-3.md](Modules/Gdpr/docs/README.md) | Privacy, consents |
+| **Lang** | XXX | [index-3.md](Modules/Lang/docs/README.md) | Translations |
 | **Seo** | XXX | [index.md](Modules/Seo/docs/README.md) | Meta tags, sitemap |
 | **UI** | XXX | [index.md](Modules/UI/docs/README.md) | Components |
 | **AI** | XXX | [index.md](Modules/AI/docs/README.md) | ML integration |
-| **Job** | XXX | [index.md](Modules/Job/docs/README.md) | Jobs, schedules |
+| **Job** | XXX | [index-3.md](Modules/Job/docs/README.md) | Jobs, schedules |
 
 ---
 

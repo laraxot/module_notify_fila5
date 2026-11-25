@@ -350,7 +350,7 @@ test('hasRole con pipe syntax', function () {
 
 ### Root Progetto
 - [DRY Violations Analysis](./dry-violations-analysis.md)
-- [Code Quality](./code-quality-analysis.md)
+- [Code Quality](../../Activity/docs/code-quality-analysis-3.md)
 - [Super Admin Setup](./super-admin-setup-fix-2025-10-15.md)
 
 ### Spatie Documentation

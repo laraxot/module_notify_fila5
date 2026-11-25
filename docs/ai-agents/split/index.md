@@ -50,7 +50,7 @@ This directory contains split documentation files for AI assistants used in the 
 - [`../../../../Geo/docs/root-md-files/claude.md`](../../../../Geo/docs/root-md-files/claude.md): 833 lines, Laravel Boost guidelines
 - [`qwen-2.md`](../../wiki/integrations/_da-riconciliare/qwen-2.md): 47 lines, Qwen output language rules
 - [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../wiki/integrations/_da-riconciliare/gemini-2.md): 581 lines, Gemini-specific rules
-- [`AGENTS.md`](../../../../../AGENTS.md): 5349 lines, comprehensive BMad agents + tasks
+- [`AGENTS.md`](../../../../Lang/docs/wiki/agents-3.md): 5349 lines, comprehensive BMad agents + tasks
 - [`../../../../Geo/docs/root-md-files/claude.md`](../../claude.md): 833 lines, Laravel Boost guidelines
 - [`qwen-2.md`](../../wiki/integrations/_da-riconciliare/qwen-2.md): 47 lines, Qwen output language rules
 - [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../wiki/integrations/_da-riconciliare/gemini-2.md): 581 lines, Gemini-specific rules

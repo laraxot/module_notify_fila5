@@ -308,4 +308,4 @@ Usare `cinematic-particles` per background hero:
 >>>>>>> .merge_file_uM4HBs
 =======
 >>>>>>> .merge_file_XBLjka
-- [Index principale](./index.md)
+- [Index principale](../../../Lang/docs/wiki/integrations/_da-riconciliare/index-3.md)

@@ -210,4 +210,4 @@ Alcune eccezioni sono pragmaticamente accettabili:
 >>>>>>> .merge_file_TzCmAK
 =======
 >>>>>>> .merge_file_deBKnz
-- [Index principale](./index.md)
+- [Index principale](../../../Lang/docs/wiki/integrations/_da-riconciliare/index-3.md)

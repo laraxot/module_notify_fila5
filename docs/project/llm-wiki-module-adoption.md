@@ -98,7 +98,7 @@ Se serve una sintesi, va in `docs/wiki/`, non nella fonte.
 ### Lint — pulizia periodica
 
 Controlla:
-- Pagine `wiki/` senza backlink da `index.md`
+- Pagine `wiki/` senza backlink da `index-3.md`
 - File duplicati con contenuto sovrapposto in `docs/`
 - Pagine wiki con affermazioni superate da fonti più recenti
 - Gap informativi: aree del modulo non ancora documentate nel wiki

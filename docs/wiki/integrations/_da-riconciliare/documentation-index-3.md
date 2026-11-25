@@ -78,7 +78,7 @@ superseded_by: documentation-index.md
 =======
 >>>>>>> .merge_file_MXrEJL
 <<<<<<< .merge_file_AdMKct
-- [Database Schema](./database/schema.md) - Schema database
+- [Database Schema](../../../../../Lang/docs/wiki/schema-3.md) - Schema database
 =======
 - [Database Schema](../../schema.md) - Schema database
 - [Database Schema](../../schema.md) - Schema database
@@ -294,7 +294,7 @@ superseded_by: documentation-index.md
 >>>>>>> .merge_file_AJXJiK
 >>>>>>> laraxot/dev
 >>>>>>> .merge_file_MXrEJL
-- [Filament Guidelines](./standards/filament.md) - Linee guida Filament
+- [Filament Guidelines](../../../../../Activity/docs/filament-3.md) - Linee guida Filament
 - [Blade Components](./standards/blade.md) - Componenti Blade
 
 ### Quality Assurance

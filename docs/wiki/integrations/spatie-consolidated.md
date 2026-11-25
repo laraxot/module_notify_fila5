@@ -334,7 +334,7 @@ Nonostante i potenziali svantaggi, i benefici superano i costi di implementazion
 =======
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
-- [Filament Resources](./filament-resources.md)
+- [Filament Resources](../../../../Activity/docs/filament-resources-3.md)
 - [Sistema di Template Email](../../email-templates.md)
 - [Email per i Dottori](../../doctor-emails.md)
 - [Sistema di Template Email](../../email-templates.md)
@@ -656,7 +656,7 @@ Nonostante i potenziali svantaggi, i benefici superano i costi di implementazion
 - [Email per i Dottori](../../doctor-emails-2.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
-- [Filament Resources](./filament-resources.md)
+- [Filament Resources](../../../../Activity/docs/filament-resources-3.md)
 - [Sistema di Template Email](../../email-templates-2.md)
 - [Email per i Dottori](../../doctor-emails-2.md)
 - [Filament Resources](../../filament-resources.md)
@@ -2207,7 +2207,7 @@ Nonostante i potenziali svantaggi, i benefici superano i costi di implementazion
 - [Email per i Dottori](../../doctor-emails-2.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
-- [Filament Resources](./filament-resources.md)
+- [Filament Resources](../../../../Activity/docs/filament-resources-3.md)
 - [Sistema di Template Email](../../email-templates-2.md)
 - [Email per i Dottori](../../doctor-emails-2.md)
 - [Filament Resources](../../filament-resources.md)

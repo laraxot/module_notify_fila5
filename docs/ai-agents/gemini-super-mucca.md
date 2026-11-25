@@ -186,4 +186,4 @@ Prima di toccare **qualsiasi** codice, devi comprendere:
 >>>>>>> .merge_file_uJcYvl
 =======
 >>>>>>> .merge_file_gP6axP
-- [Index principale](./index.md)
+- [Index principale](../../../Lang/docs/wiki/integrations/_da-riconciliare/index-3.md)

@@ -221,12 +221,12 @@ Each module has a `docs/` directory containing:
 >>>>>>> laraxot/dev
 =======
 >>>>>>> .merge_file_fmAaca
-- [Code Quality Analysis](../Themes/Sixteen/docs/code_quality_analysis.md)
+- [Code Quality Analysis](../../../Activity/docs/code-quality-analysis-3.md)
 - [README](../Themes/Sixteen/docs/README.md)
 - [Roadmap 2025](../Themes/Sixteen/docs/roadmap_2025.md)
 
 ### TwentyOne Theme
-- [Code Quality Analysis](../Themes/TwentyOne/docs/code_quality_analysis.md)
+- [Code Quality Analysis](../../../Activity/docs/code-quality-analysis-3.md)
 <<<<<<< .merge_file_uxZbEm
 <<<<<<< HEAD
 =======
@@ -237,12 +237,12 @@ Each module has a `docs/` directory containing:
 =======
 >>>>>>> .merge_file_fmAaca
 >>>>>>> laraxot/dev
-- [Code Quality Analysis](../Themes/Sixteen/docs/CODE_QUALITY_ANALYSIS.md)
+- [Code Quality Analysis](../../../Activity/docs/code-quality-analysis-3.md)
 - [README](../Themes/Sixteen/docs/README.md)
 - [Roadmap 2025](../Themes/Sixteen/docs/ROADMAP_2025.md)
 
 ### TwentyOne Theme
-- [Code Quality Analysis](../Themes/TwentyOne/docs/CODE_QUALITY_ANALYSIS.md)
+- [Code Quality Analysis](../../../Activity/docs/code-quality-analysis-3.md)
 <<<<<<< HEAD
 =======
 <<<<<<< .merge_file_uxZbEm
