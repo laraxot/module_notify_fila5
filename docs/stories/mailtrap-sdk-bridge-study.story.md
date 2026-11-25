@@ -11,8 +11,25 @@ related:
 updated: 2026-11-23
 qmd: "mailtrap sdk bridge study story laravel"
 ---
-
 # Mailtrap SDK Laravel bridge — studio e integrazione
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Contesto
 
@@ -125,3 +142,13 @@ dump(config('services.mailtrap-sdk.host'));
 dump((bool) config('services.mailtrap-sdk.apiKey'));
 "
 ```
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

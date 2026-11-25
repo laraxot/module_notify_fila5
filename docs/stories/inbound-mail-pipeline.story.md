@@ -12,8 +12,25 @@ related:
   - mailtrap-sdk-bridge-study.story.md
 updated: 2026-11-23
 ---
-
 # Story: pipeline inbound email
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Contesto
 
@@ -63,3 +80,13 @@ e `artisan` senza config cache.
 - Allegati non estratti; nessun malware scan/retention policy.
 - MX reale dipende dal provider di posta scelto (sezione 4 docs).
 - Warm-up dominio e approvazione account Mailtrap: lato dashboard utente.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

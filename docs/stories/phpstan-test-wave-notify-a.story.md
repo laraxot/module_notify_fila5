@@ -16,8 +16,25 @@ related:
   - ./4.29.notify-services-to-actions.story.md
 qmd: "phpstan test wave notify story lane"
 ---
-
 # PHPStan test wave Notify, lane notify-a
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 Lane `notify-a` del run PHPStan del 2026-10-20 (coordinamento: story di Xot in `related`). Bucket: 34 file sotto `Modules/Notify` (3 di produzione, 31 di test), baseline 09:00 di 1175 errori.
 
@@ -84,3 +101,13 @@ Nessun test e' stato neutralizzato con `->skip()`: la forma allineata dell'8 ott
 
 - Una modifica a `tests/TestCase.php` (aggiunta di `notifyThemeForThemeable`) e' stata scritta subito dopo la mia precedente scrittura dello stesso file, quando il gate dei 120 secondi dava SKIP per il mio stesso mtime: nessuna scrittura altrui rilevata, file riletto e verificato prima e dopo.
 - Docs aggiornate: vedi `00-INDEX.md` (link a questa story), `sms-driver-enum-translations.md` (nota sullo stato reale), `filament.md` (chiamata `handle()`).
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

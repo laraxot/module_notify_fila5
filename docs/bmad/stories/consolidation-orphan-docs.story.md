@@ -9,8 +9,25 @@ updated: 2026-11-23
 created: 2026-11-23
 qmd: "consolidation orphan story notify document"
 ---
-
 # BMAD Story: Consolidate Orphan .md Files in Notify Docs
+
+## Context and Problem Statement
+
+Audit showed 443+ orphan .md files in `/laravel/Modules/Notify/docs/` (root level), mostly analysis, design, brainstorming, and implementation documentation. Directory structure was chaotic with multiple index files, readme files, versioned duplicates, and empty stub files.
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 **Epic**: 9.1 (Module documentation cleanup)
 **Story ID**: 9.1
@@ -162,3 +179,13 @@ Audit showed 443+ orphan .md files in `/laravel/Modules/Notify/docs/` (root leve
 - Esempi near (sim≈1.0 sul prefisso, body ≠): `email-cache-2` (canone + footer link),
   `email-logs-2`, `super-mucca-login-completed-2` (self-ref `-2` nel body),
   `dry-kiss-analysis-master-2` (tree listing nome file).
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

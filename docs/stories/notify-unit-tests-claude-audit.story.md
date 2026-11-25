@@ -18,8 +18,25 @@ related:
   - "../../../docs/wiki/guidelines/claude-audit-static-free-tier.md"
 qmd: "notify unit tests claude audit story"
 ---
-
 # Notify — Unit Tests for claude-audit 100/100
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Fase BMAD
 
@@ -277,3 +294,12 @@ Claude Sonnet 5 (kilo-auto/free)
 ---
 
 *This story was created using BMAD Method v6 - Phase 4 (Implementation Planning)*
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

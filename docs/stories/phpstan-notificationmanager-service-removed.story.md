@@ -16,8 +16,25 @@ related:
   - ../../Xot/docs/stories/phpstan-modules-zero-wave3.story.md
   - ../../Xot/docs/stories/services-to-actions-global-wave.story.md
 ---
-
 # PHPStan: i 7 errori su `Services\NotificationManager`
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Sintomo
 
@@ -69,3 +86,23 @@ Religione applicata: non tipizzare lo zombie Service; eliminarlo e restare sull'
 
 [bmad/filament-blueprint.md](../bmad/filament-blueprint.md): Resource/Page chiamano
 Actions del modulo, mai `Services\NotificationManager`.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+```bash
+cd laravel && ./vendor/bin/phpstan analyse Modules/Notify --no-progress
+# Notify: 0 errori; FQCN Services\NotificationManager assente dal report
+
+cd laravel && ./vendor/bin/phpstan analyse Modules --error-format=json --no-progress
+# totals: file_errors 0, errors 0, exit 0  — gate Modules VERDE (2026-10-20)
+```
+
+Ground truth: **Modules a zero** ([wave3](../../Xot/docs/stories/phpstan-modules-zero-wave3.story.md)).
+Religione applicata: non tipizzare lo zombie Service; eliminarlo e restare sull'Action
+(scopo = orchestrazione template→canali). Indice modulo: [00-INDEX.md](../00-INDEX.md).

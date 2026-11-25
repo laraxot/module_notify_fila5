@@ -17,8 +17,25 @@ related:
   - ./notify-phpstan-push-sms-tests.story.md
 qmd: "phpstan test wave notify story lane"
 ---
-
 # PHPStan test wave Notify: lane notify (residuo)
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Fase BMAD
 
@@ -136,3 +153,13 @@ Vedi "Esito" in fondo: i conteggi e l'exit code sono quelli dei run `phpstan ana
 2. Chiusura del merge in corso su `SmsService` e `MailtrapEngine` e conversione dei `*Service` in QueueableAction (epic del coordinatore, ordine dell'utente del 2026-10-20). Chiamanti di `Services\NotificationManager`: nessuno in `Modules`, `Themes`, `app`, `routes`, `config`.
 3. `Actions\NotificationManager` e `SendNotificationAction` sono `QueueableAction` senza `execute()`: in coda non girano finche' non si sceglie `execute()` o `queueMethod()`.
 4. I quattro `.lock` che erano tracciati in git non sono piu' su disco ne' in `git status` (12:26 UTC): verificare che il merge in corso li abbia tolti dall'indice, e aggiungere `*.lock` al `.gitignore` del modulo.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Vedi "Esito" in fondo: i conteggi e l'exit code sono quelli dei run `phpstan analyse` mirato e `phpstan analyse Modules/Notify` del 2026-10-20.

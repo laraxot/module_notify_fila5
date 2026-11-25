@@ -65,10 +65,10 @@ Un ADR "sostanziale" aggiunge `## Driver della decisione` e `## Conferma` (come 
 
 ## Decisioni
 
-- [I webhook in ingresso si autenticano con un token nel percorso](webhooks-authenticate-with-a-token-in-the-path.md) — `hash_equals`, 401 se il token non e' configurato, 200 a Mailjet anche per eventi sconosciuti.
-- [Gli esiti delle email sono un evento Laravel](mail-delivery-outcomes-are-events.md) — `MailDeliveryEventReceived`, il progetto decide cosa farne.
-- [Configurazione Notify centralizzata](notify-config-is-centralized.md) — niente `env()` sparsi: la configurazione passa dall'adapter del modulo.
-- [Notify centralizza template e consegna delle notifiche](notify-owns-delivery-contract.md) — le Action possiedono l'orchestrazione dei canali; le route espongono solo endpoint tecnici (stato `proposed`).
+- [I webhook in ingresso si autenticano con un token nel percorso](0004-webhooks-authenticate-with-a-token-in-the-path.md) — `hash_equals`, 401 se il token non e' configurato, 200 a Mailjet anche per eventi sconosciuti.
+- [Gli esiti delle email sono un evento Laravel](0001-mail-delivery-outcomes-are-events.md) — `MailDeliveryEventReceived`, il progetto decide cosa farne.
+- [Configurazione Notify centralizzata](0002-notify-config-is-centralized.md) — niente `env()` sparsi: la configurazione passa dall'adapter del modulo.
+- [Notify centralizza template e consegna delle notifiche](0003-notify-owns-delivery-contract.md) — le Action possiedono l'orchestrazione dei canali; le route espongono solo endpoint tecnici (stato `proposed`).
 
 ## Decisioni precedenti (formato libero, non ancora ADR)
 

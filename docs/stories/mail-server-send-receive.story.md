@@ -17,8 +17,25 @@ related:
 tags: [mail, postfix, dovecot, opendkim, dns, deliverability, spam, production]
 qmd: "mail server send receive story produzione"
 ---
-
 # Mail server di produzione: invio e ricezione su fixcity.eu
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Story
 
@@ -146,3 +163,18 @@ Per non dover aprire una shell per sapere se la posta funziona. Owner: Notify.
 | Logica | Spatie QueueableAction `Modules\Notify\Actions\Mail\CheckMailDeliverabilityAction::execute(string $domain): MailDeliverabilityData` (stessi controlli di `check-mail-dns.sh`, `dns_get_record`), risultato in cache 15 min |
 | Azioni | "Invia mail di prova" (destinatario + mailer, riusa la logica di `notify:test-sendmail`), solo ruolo super-admin |
 | Test | Pest: Action con resolver DNS finto; pagina accessibile solo al ruolo previsto |
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+- `bash -n` sui 3 script: ok. `check-mail-dns.sh` eseguito: 8 FAIL attesi prima dell'installazione (output nel doc).
+- `vendor/bin/pint` sui file PHP toccati: passed. PHPStan sui file toccati: prima bloccato dal bootstrap rotto
+  dai marker (vedi conflitti), dopo la risoluzione **0 errori**.
+- Pest: **non eseguibile su questo host** (produzione): `SQLSTATE[HY000] [1045] Access denied for user 'marco'`
+  dal `.env.testing`; anche il preesistente `SendMailCommandTest` fallisce 4/4 allo stesso modo. Da lanciare in sviluppo.
+- Sito: 500 durante il conflitto, 200 dopo la risoluzione (`curl -L https://fixcity.eu/`).

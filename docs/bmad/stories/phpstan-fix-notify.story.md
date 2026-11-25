@@ -5,6 +5,24 @@ qmd: "phpstan fix notify story notificationstable columnsfilters"
 ---
 # Story: PHPStan fix Notify: NotificationsTable columns/filters
 
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
+
 ## Status
 done: 2026-09-30
 
@@ -28,3 +46,13 @@ done: 2026-09-30
 ## References
 - `control: NotificationsTable::getTableColumns()/getTableFilters()`
 - Pattern instance-based: `app(NotificationLogsTable::class)->getTableColumns()`
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+- PHPStan `Modules/Notify Modules/Performance` → `[OK] No errors`.
+- Test "list notifications page exposes expected columns and filters" → **passa**.

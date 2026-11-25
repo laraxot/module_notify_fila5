@@ -8,8 +8,25 @@ bmad: true
 qmd: "story BMAD audit modulo Notify inventario finding P1 gate PHPStan Pest"
 created: 2026-11-23
 ---
-
 # Story: audit BMAD del modulo Notify
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Perché
 
@@ -36,3 +53,13 @@ non esponga dati dei destinatari e che nessun canale fallisca in silenzio.
 
 Baseline 2026-11-16: 0 finding P0, 3 P1, 4 P2. Nessun codice applicativo modificato
 da questo audit; i fix partono da story figlie con lock.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

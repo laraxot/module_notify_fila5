@@ -16,8 +16,25 @@ related:
   - ../../../Xot/docs/bmad/stories/phpstan-modules-zero-swarm.story.md
   - ../../../Job/docs/bmad/stories/phpstan-conflict-markers-bootstrap.story.md
 ---
-
 # phpstan-conflict-markers-bootstrap (Notify)
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Scopo / perché
 
@@ -87,3 +104,13 @@ mirror struttura `lang/it/template.php` + stringhe EN + campi modello
 | cold5 `/tmp/ptvx-phpstan/modules-cold5.json` | `errors=0`, `file_errors=9` (Tenant/User fuori scope; Notify assente) |
 
 Lock: `bashscripts/lock/lock.sh laravel/Modules/Notify` → unlock a chiusura.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

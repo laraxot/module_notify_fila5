@@ -21,8 +21,25 @@ related:
   - ../../email/mailjet.md
   - ../../stories/inbound-mail-pipeline.story.md
 ---
-
 # phpstan-mail-deps-remediation (Notify)
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Scopo / perché
 
@@ -90,3 +107,13 @@ PHPStan: **0** errori prima del hardening tipografico.
   fresca se altri agenti lavorano su trade.
 - Pest Notify mail: sblocco solo con `DB_HOST` locale / `TEST_DB_ALLOWED_HOSTS`
   appropriato (non in questo ambiente).
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

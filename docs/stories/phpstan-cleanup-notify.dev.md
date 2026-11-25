@@ -10,8 +10,25 @@ updated: 2026-10-06
 tags: [notify, phpstan, enum, push, notification-log]
 qmd: "phpstan cleanup notify dev"
 ---
-
 # [DEV] PHPStan cleanup Notify
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 Story: [2026-10-06-phpstan-cleanup-notify.story.md](./2026-10-06-phpstan-cleanup-notify.story.md)
 
@@ -96,3 +113,16 @@ cd laravel/Modules/Notify && git status --short . | awk '{print $2}' | grep '\.p
 - Device token: manca uno store (tabella/modello) -> `getTokensByCriteria()` non puo' risolvere token; dove devono vivere?
 - `NotificationStatusEnum` (nuovo, senza UI) e `NotificationLogStatusEnum` hanno gli stessi 7 valori: unificarli?
 - `NotificationTrackingController` non ha route registrate (e `wiki/00-index.md` linka due doc inesistenti su di esso).
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+```bash
+cd laravel && ./vendor/bin/phpstan analyse Modules/Notify --memory-limit=-1 --no-progress   # [OK] No errors
+cd laravel/Modules/Notify && git status --short . | awk '{print $2}' | grep '\.php$' | xargs -n1 php -l
+```

@@ -13,7 +13,7 @@ qmd: "contract SendNotificationAction notify invio notifica template canali mail
 # SendNotificationAction
 
 Invia una notifica a un destinatario partendo da un `NotificationTemplate` attivo, su uno o piu' canali (`mail`, `database`, `sms`).
-Raggiunta da `app/Actions/NotificationManager.php`. Decisione di fondo sul ruolo di Notify: [ADR notify-owns-delivery-contract](../adr/notify-owns-delivery-contract.md) (stato `proposed`).
+Raggiunta da `app/Actions/NotificationManager.php`. Decisione di fondo sul ruolo di Notify: [ADR notify-owns-delivery-contract](../adr/0003-notify-owns-delivery-contract.md) (stato `proposed`).
 
 > Il metodo pubblico si chiama `handle()`, non `execute()`: differisce dalla convenzione delle Queueable Action del progetto (dichiarato qui, non corretto).
 

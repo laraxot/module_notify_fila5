@@ -198,7 +198,7 @@ composer phpstan
 - **[00-index.md](00-index.md)** - Master rules index
 - **[multi-outcome-universal.md](multi-outcome-universal.md)** - Multi-outcome principle
 - **[container-agnostic.md](container-agnostic.md)** - Container agnostic rule
-- **[actions-over-services.md](actions-over-services.md)** - Actions over services
+- **[0017-actions-over-services.md](0017-actions-over-services.md)** - Actions over services
 
 ### Guidelines
 - **[../guidelines/00-index.md](../guidelines/00-index.md)** - Guidelines index

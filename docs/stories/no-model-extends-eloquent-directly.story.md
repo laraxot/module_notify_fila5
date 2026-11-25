@@ -15,8 +15,33 @@ metadata:
   module: Notify
   claimed_by: claude-sonnet-5 (this session)
 ---
-
 # Story: no model may extend `Illuminate\Database\Eloquent\Model` directly
+
+## Context and Problem Statement
+
+`Modules\Xot\Models\XotBaseModel` (via il `BaseModel` di ogni modulo)
+fornisce comportamento condiviso da ogni model del monorepo: cast
+comuni (`id`/`uuid` come stringa, `published_at`/`verified_at` datetime),
+il trait `Updater` (popolamento automatico `created_by`/`updated_by`/
+`deleted_by`), `HasXotFactory` (risoluzione factory via
+`GetFactoryAction`), `RelationX`, `getClassName()` per la risoluzione
+modulo-agnostica del namespace concreto. Un model che estende `Model`
+direttamente perde TUTTO questo silenziosamente — nessun errore, nessun
+warning, solo comportamento mancante (es. audit fields sempre `null`).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Richiesta utente
 
@@ -95,3 +120,17 @@ questo fix).
 3 file corretti in Notify, committati e pushati. Comment gia' chiuso da
 altra sessione. `CommentNotificationSubscription.php` lasciato
 esplicitamente ad altra sessione attiva (vedi standdown note).
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+`phpstan analyse Modules/Notify`: 0 errori (cache pulita, 3 file).
+`./tools/phpmd.sh` sui 3 file: 0 violazioni. Dettaglio Pest in
+`docs/coverage.md` (suite completa non eseguibile in modo affidabile per
+contesa dell'ambiente condiviso; nessuna nuova failure imputabile a
+questo fix).

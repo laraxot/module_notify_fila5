@@ -13,8 +13,25 @@ status: done
 module: Notify
 date: 2026-09-22
 ---
-
 # Story: Layout mail condivisi tra modulo Notify e tema attivo
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Fase BMAD
 Plan (proposta di design, non ancora implementata: nessun file `.php` toccato).
@@ -130,3 +147,13 @@ Story chiusa. Issue e discussion collegate chiuse di conseguenza.
 - [SpatieEmail.php](../../app/Emails/SpatieEmail.php)
 - [XotData.php](../../../Xot/app/Datas/XotData.php)
 - [default.html (layout pulito gia' esistente)](../../resources/mail-layouts/base/default.html)
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

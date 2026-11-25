@@ -19,8 +19,25 @@ metadata:
   github_issue: "https://github.com/laraxot/module_notify_fila5/issues/76"
   github_discussion: "https://github.com/laraxot/base_<nome progetto>_fila5/discussions/207"
 ---
-
 # Story: log Netfun SMS a error() anche sugli invii riusciti
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Richiesta utente
 
@@ -119,3 +136,34 @@ modo:
 `tests/Unit/Actions/SMS/SendNetfunSMSActionTest.php`), non ancora
 committati al momento della creazione di questa story: commit su
 richiesta esplicita dell'utente, come da [[feedback-confirm-before-implementing]].
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Il framework Pest non è risultato eseguibile in questa sessione (fallisce
+identico anche su un file di test esistente e invariato: problema di
+ambiente/DB di test, non di questa modifica). Verificato quindi in altro
+modo:
+- `php -l` pulito su entrambi i file toccati.
+- `phpstan analyse` (livello `max`, config centrale del progetto) pulito
+  su entrambi i file: inclusi i due giri di fix richiesti dal linter
+  stesso (`Safe\json_decode`/`Safe\json_encode` al posto delle funzioni
+  native, come da regola `thecodingmachine/safe` già in uso nel resto
+  del modulo, es. `Send360dialogWhatsAppAction.php`).
+- Logica di `isSuccessfulResponse()` verificata via reflection (PHP
+  diretto, bypassando Pest) contro 4 casi: il payload reale di
+  produzione (successo), un payload con `error` valorizzato, uno status
+  HTTP 500, un body JSON malformato: tutti col risultato atteso.
+- Aggiunti gli stessi 4 casi come test Pest in
+  `tests/Unit/Actions/SMS/SendNetfunSMSActionTest.php` (il file esisteva
+  già ma copriva solo il contratto pubblico via reflection, zero
+  comportamento): da far girare in un ambiente dove Pest/DB
+  funzionano, prima di considerare il fix definitivamente confermato
+  dalla suite.
+- Redazione del token verificata a mano (l'array originale usato per la
+  richiesta HTTP non viene alterato, solo la copia loggata).

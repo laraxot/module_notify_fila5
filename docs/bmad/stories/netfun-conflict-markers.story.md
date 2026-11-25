@@ -14,8 +14,25 @@ related:
   - ../livewire-inventory.md
   - ../../../../Xot/docs/bmad/stories/cleanup-all-modules.story.md
 ---
-
 # Notify — marker committati in PHP (git status pulito)
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 **Perché.** HEAD compilava a metà: `SendNetfunSMSAction.php` aveva marker tra import HEAD (solo QueueableAction) e laraxot/dev (Safe `json_decode` + check `error` nel JSON). Netfun risponde HTTP 200 anche in errore; loggare sempre il body con `api_token` in chiaro è un leak.
 
@@ -32,3 +49,13 @@ Tenere il lato **laraxot/dev**: `isSuccessfulResponse`, redact token, `Safe\json
 ## Gate
 
 PHPStan `Modules/Notify`: 0 errori. Pest skip (`DB_HOST=10.100.200.53`). Commit deferred.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

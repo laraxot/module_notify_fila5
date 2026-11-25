@@ -16,8 +16,25 @@ related:
   - ./4.31.phpstan-swarm-already-clean.story.md
 qmd: "phpstan test wave notify b story"
 ---
-
 # PHPStan test wave Notify: lane notify-b
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Fase BMAD
 
@@ -80,3 +97,13 @@ Forma: intestazione che spiega + `it('...')->skip('... not implemented')`. Confe
 - `docs/scopo.md`: i due rimandi a `ThemeManagementBusinessLogicTest.php:15` descrivevano il vecchio messaggio dello stub; aggiornati allo stato attuale.
 - `docs/testing.md`: sezione "File Pest" allineata a come sono fatti davvero `Pest.php` e gli helper (metodi statici, non funzioni globali).
 - `docs/00-INDEX.md`: aggiunto il link a questa story.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

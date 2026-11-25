@@ -6411,7 +6411,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/actions/query/get-fieldnames-by-tablename.md` — GetFieldnamesByTablenameAction
 - `laravel/Modules/Xot/docs/actions/safe-float-cast-action.md` — SafeFloatCastAction
 - `laravel/Modules/Xot/docs/actions/view/getviewbyclassaction-conflict.md` — Risoluzione Conflitto in GetViewByClassAction
-- `laravel/Modules/Xot/docs/actions-over-services.md` — actions-over-services
+- `laravel/Modules/Xot/docs/0017-actions-over-services.md` — actions-over-services
 - `laravel/Modules/Xot/docs/actions-pattern.md` — actions-pattern
 - `laravel/Modules/Xot/docs/actions-standardization.md` — actions-standardization
 - `laravel/Modules/Xot/docs/actions.md` — actions
@@ -6451,7 +6451,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/app.md` — app
 - `laravel/Modules/Xot/docs/applymetatagtopanelaction.md` — applymetatagtopanelaction
 - `laravel/Modules/Xot/docs/architectural_rules/no-property-exists-on-models.md` — Architectural Rule: Avoid `property_exists()` on Eloquent Models
-- `laravel/Modules/Xot/docs/architecture/actions-over-services.md` — Migrazione da Services ad Actions
+- `laravel/Modules/Xot/docs/architecture/0017-actions-over-services.md` — Migrazione da Services ad Actions
 - `laravel/Modules/Xot/docs/architecture/analisi-architettura-sistema.md` — Analisi dell'Architettura del Sistema il progetto
 - `laravel/Modules/Xot/docs/architecture/architecture-best-practices.md` — architecture-best-practices
 - `laravel/Modules/Xot/docs/architecture/architecture-complete.md` — Xot Module - Complete Architecture Guide (2025)

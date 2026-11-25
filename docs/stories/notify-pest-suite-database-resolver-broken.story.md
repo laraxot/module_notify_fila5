@@ -28,8 +28,25 @@ related:
   - "../testing-testcaseatabase-connection.md"
   - "../testing-testcase-database-connection-fix.md"
 ---
-
 # Modules/Notify: la suite Pest non riesce a interrogare il database in modo affidabile
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Contesto
 
@@ -178,3 +195,13 @@ Questa story è analisi/tracciamento, non un fix.
 2. `SpatieEmailAutoCreateDefaultsTest.php` e `RecordNotificationToSmsTest.php`
    (già scritti, corretti) passano senza modifiche al loro contenuto.
 3. Nessuna regressione sui file di `Modules/Notify` attualmente verdi.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

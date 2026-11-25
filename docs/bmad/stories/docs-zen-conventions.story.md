@@ -11,8 +11,28 @@ qmd: "notify docs bonifica duplicati md5 kebab-case nomi datati frontmatter qmd 
 related:
   - ../../../../Xot/docs/bmad/stories/docs-zen-conventions-swarm.story.md
 ---
-
 # Notify: bonifica docs `.md`
+
+## Context and Problem Statement
+
+`Modules/Notify/docs` era la cartella docs piu' inquinata del progetto (3855 `.md`): copie esatte,
+coppie `snake_case`/`kebab-case` dello stesso documento, stub "rinominato in" autoreferenziali,
+alias superseded, nomi `-.md.md` generati da una vecchia rimozione date, template di prodotto
+generici. Rumore che degrada QMD e confonde gli agenti.
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 Lane A della story ombrello `Xot/docs/bmad/stories/docs-zen-conventions-swarm.story.md`.
 
@@ -75,3 +95,13 @@ generici. Rumore che degrada QMD e confonde gli agenti.
 Solo file `.md` in `docs/`: PHPStan/Pint/Pest non applicabili (skip documentato); PHPStan gia' 0.
 Verifica: misure ripetute con lo stesso script, `yaml.safe_load` su tutti i frontmatter = 0 errori,
 rilancio link-rewriter sulle mappe = 0 riferimenti residui ai vecchi path.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

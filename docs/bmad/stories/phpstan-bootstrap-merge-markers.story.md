@@ -19,8 +19,25 @@ related:
   - ./netfun-conflict-markers.story.md
   - ../../../Xot/docs/bmad/stories/phpstan-modules-zero-swarm.story.md
 ---
-
 # phpstan-bootstrap-merge-markers (Notify)
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Scopo / perché
 
@@ -65,3 +82,13 @@ Fuori scope: massa `.md` docs con marker (debito docs).
 - Post-fix: marker PHP **0**; chiavi lang Netfun/preview ripristinate.
 - Tool: restore selettivo da git show (zsh: usare `${REF}:path`, mai `$REF:path`).
 - MANUAL residue: solo docs `.md` (fuori scope).
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

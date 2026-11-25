@@ -15,8 +15,25 @@ related:
   - ../../../../../bmad-output/epic-code-standards-services-mixed-const.md
 qmd: "services to actions notify story elimina"
 ---
-
 # [STORY] Notify: niente Services
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Richiesta
 
@@ -147,3 +164,31 @@ verde: le stesse asserzioni sui log sono quelle verificate dal probe.
    `notificationtemplateversion.php.up` (le prime due contengono ancora le vecchie `const STATUS_*`).
 8. L'elenco `['fcm', 'apns', 'webpush']` e' ripetuto in 4 Action `Push/*` (e `detectPlatform`): candidato a enum backed `PushPlatformEnum`.
 9. `composer dump-autoload` da lanciare quando la macchina e' libera (classmap ottimizzata con entry di classi cancellate).
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+```
+php -l su tutti i file toccati (Actions/Push, NotificationLog, enum, factory, lang, 5 test)   -> nessun errore
+vendor/bin/phpstan analyse Modules/Notify/{app/Actions/Push, app/Actions/NotificationManager.php, app/Actions/SMS/SendSmsAction.php,
+  app/Models/NotificationLog.php, app/Enums/NotificationLogStatusEnum.php, database/factories/NotificationLogFactory.php,
+  app/Jobs/SendScheduledPushNotification.php, app/Console/Commands/CleanupNotificationLogsCommand.php,
+  app/Filament/Resources/NotificationLogResource, i 5 test toccati + Actions/NotificationManagerTest} -c phpstan.neon
+  -> [OK] No errors
+rg 'Notify\\Services|MailEngines|SmsEngines|STATUS_(SENT|OPENED|...)' (esclusi docs/vendor) -> solo la stringa di dispatch
+  `Actions\SMS\SmsEngines` in SendSmsAction (namespace nuovo, mai popolato)
+```
+
+Probe senza DB (script nello scratchpad, app bootstrappata, `Http::fake`, `Log` sostituito): 14 controlli `OK` (3 piattaforme
+con APNs/Web Push tracciati e payload corretto, topic nel payload dei trace, targeting `unknown` -> solo `warning` e `fcm` ->
+solo `notice`, `SendSmsAction` lancia `RuntimeException`, 7 literal dell'enum, cartelle sparite).
+
+Pest mirato (`vendor/bin/pest ... --filter`): `SendSmsAction validates missing engine` 1 passed; i due test nuovi sui log push
+falliscono con `Target class [config] does not exist`, cioe' l'harness Pest del modulo non boota l'app (stesso errore su un test
+NON toccato, `push actions send across fcm apns and webpush with fakes`, e gia' documentato in 4.29). Limite d'ambiente, non un
+verde: le stesse asserzioni sui log sono quelle verificate dal probe.

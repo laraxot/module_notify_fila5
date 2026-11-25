@@ -9,8 +9,25 @@ related:
   - ../../../../../docs/stories/rebase-pull-upstream-case-collisions-vs-module-repair.story.md
 qmd: "notification template exception catch contract test"
 ---
-
 # NotificationTemplateNotFoundException: il test del catch (Exception) diventa un test di comportamento
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 Fase BMAD: dev (bugfix su un test).
 
@@ -87,3 +104,13 @@ DB_HOST=127.0.0.1 pest --no-coverage --test-directory=Modules/Notify/tests tests
 - [x] `pest.expectation.redundant` sparito; PHPStan Notify a 0.
 - [x] Il test verifica il contratto (catch generico che riceve il tipo di dominio), non una tautologia.
 - [x] Pest verde (8/8).
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

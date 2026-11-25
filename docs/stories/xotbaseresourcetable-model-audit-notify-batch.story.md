@@ -8,8 +8,31 @@ qmd: "xotbaseresourcetable model audit notify batch.story"
 issues: []
 discussions: []
 ---
-
 # Story: XotBaseResourceTable $model audit: Notify batch
+
+## Context and Problem Statement
+
+Batch di audit meccanico trasversale a piu' moduli, assegnato direttamente (non tramite epic/PRD di
+prodotto in `docs/planning-artifacts/epics.md`, che copre solo Epic 1-3 <nome progetto>). Coerente con la stessa
+convenzione gia' adottata dal batch gemello `Gdpr`
+(`Modules/Gdpr/docs/stories/xotbaseresourcetable-model-audit-gdpr-batch.story.md`). Accesso GitHub MCP
+non disponibile in questa sessione (`gh`/MCP github: errore di autenticazione), quindi nessuna
+issue/discussion GitHub aperta o commentata per questo turno; da fare in un passaggio successivo se si
+decide di tracciare questo batch anche su GitHub.
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 **Fase BMAD**: Qualita del codice (contratto esplicito `$model` su `XotBaseResourceTable`) + verifica
 schema + micro-miglioria UX tabelle. Nessuna modifica di logica applicativa, nessuna migrazione DB
@@ -322,3 +345,16 @@ convenzione gia' adottata dal batch gemello `Gdpr`
 non disponibile in questa sessione (`gh`/MCP github: errore di autenticazione), quindi nessuna
 issue/discussion GitHub aperta o commentata per questo turno; da fare in un passaggio successivo se si
 decide di tracciare questo batch anche su GitHub.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+- `php -l` su tutti e 6 i file: OK, nessun errore di sintassi.
+- `vendor/bin/phpstan analyse` sui 6 file del batch (dalla dir `laravel`): **`[OK] No errors`**.
+- Lock/unlock (`bashscripts/lock/{lock,unlock}.sh`) presi e rilasciati su tutti e 6 i file prima/dopo le
+  modifiche, nessun conflitto con altri batch.

@@ -13,8 +13,25 @@ related:
   - ../wiki/concepts/services-to-actions-migration.md
 qmd: "phpstan notify push delivery story copie"
 ---
-
 # [STORY] PHPStan Notify push delivery
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Richiesta
 
@@ -109,3 +126,22 @@ test non e' raggiungibile da questo host.
    descrivono ancora `SendPushNotificationAction` -> `PushNotificationPlatformDelivery` come orchestrazione corrente.
 
 **Seguito (2026-10-08):** gli aperti 1-4 sono chiusi in [2026-10-08-services-to-actions-notify.story.md](./2026-10-08-services-to-actions-notify.story.md) (Service e test rimossi, log dei push simulati collegato, rami di `getTokensByCriteria` distinti, wiki aggiornata).
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+```
+php -l Modules/Notify/app/Services/PushNotificationService.php          -> No syntax errors detected
+vendor/bin/phpstan analyse Modules/Notify/app/Services/PushNotificationService.php -c phpstan.neon   -> [OK] No errors
+vendor/bin/phpstan analyse NotifyHighestMissCoverageTest NotifyGapAttackCoverageTest Modules/Notify/app/Actions/Push -c phpstan.neon -> [OK] No errors
+```
+
+Probe senza DB (`Http::fake`, `Queue::fake`, cache `array`, app bootstrappata da script): `sendToDevice`, `sendToDevices`,
+`sendToTopic` (con `topic` in FCM/APNs/WebPush), `sendToAll`, `sendWithTargeting`, `sendWithTemplate`, `scheduleNotification`
+(payload ricostruibile da `PushNotificationData::from`, come fa il Job) -> 10 controlli `OK`. Pest non lanciato: il MySQL di
+test non e' raggiungibile da questo host.

@@ -11,8 +11,31 @@ tags: [console, commands, architecture, production]
 updated: 2026-11-23
 qmd: "send test mail wrong location story"
 ---
-
 # SendTestMail in app/Console su produzione: causa e prevenzione
+
+## Context and Problem Statement
+
+1. **Origine fuori dal modulo**: il comando era stato creato/portato sotto
+   `app/Console/Commands` (in produzione e poi nella modifica locale), invece di
+   essere assegnato fin dall'inizio a Notify.
+2. **`app/Console/Commands` e' una convenzione Laravel "silenziosa"**: se la
+   cartella esiste, i comandi vengono auto-scopati — funziona, quindi l'errore
+   non produce sintomi evidenti, ma bypassa git, i test e i confini modulari.
+3. **Nessun gate** che impedisse file PHP nuovi sotto `app/` fuori dai moduli.
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Contesto
 
@@ -74,6 +97,21 @@ scansiono via `XotBaseServiceProvider`, non si crea nulla in `app/Console`.
 - `Modules/Notify/docs/stories/send-test-mail-wrong-location.story.md` — questa story
 
 ## Verifica
+
+- `php artisan test Modules/Notify/tests/Unit/Console/Commands/SendTestMailOwnershipTest.php`
+  passa.
+- Nel run congiunto, il gate `has no PHP classes under app/Console` passa.
+- La suite completa `Modules/Xot/tests/Architecture/ModulesArchitectureTest.php`
+  resta non verde per difetti preesistenti/non correlati (`RouteService.php` sotto
+  `Modules/Xot/app/Services` e ciclo `Tenant<->User`); non va attribuito al move.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
 
 - `php artisan test Modules/Notify/tests/Unit/Console/Commands/SendTestMailOwnershipTest.php`
   passa.
