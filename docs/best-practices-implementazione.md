@@ -1,14 +1,8 @@
-<<<<<<< HEAD
 ---
 title: "Best Practices Implementazione"
 type: note
 qmd: "best practices implementazione"
 ---
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 # Best Practices Implementazione
 
 ## Template Email

@@ -3,24 +3,8 @@ title: "📸 Header FixCity vs Bootstrap Italia - Analisi e Fix"
 type: concept
 tags: [header, fix, analysis]
 created: 2026-07-14
-<<<<<<< HEAD
 updated: 2026-11-23
 qmd: "header-fix-analysis 📸 header fixcity vs bootstrap italia - analisi e fix"
-=======
-<<<<<<< .merge_file_xASDIW
-updated: 2026-11-23
-qmd: "header-fix-analysis 📸 header fixcity vs bootstrap italia - analisi e fix"
-=======
-<<<<<<< HEAD
-updated: 2026-07-14
-qmd: "header-fix-analysis 📸 header fixcity vs bootstrap italia - analisi e fix"
-qmd: "header-fix-analysis 📸 header ptv vs bootstrap italia - analisi e fix"
-=======
-updated: 2026-11-23
-qmd: "header-fix-analysis 📸 header fixcity vs bootstrap italia - analisi e fix"
->>>>>>> laraxot/dev
->>>>>>> .merge_file_VhiFrG
->>>>>>> laraxot/dev
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
@@ -28,30 +12,12 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-<<<<<<< .merge_file_xASDIW
->>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
-=======
-=======
-<<<<<<< HEAD
-=======
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions-2.md"
->>>>>>> .merge_file_VhiFrG
-  - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 

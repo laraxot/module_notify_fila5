@@ -3,30 +3,14 @@ title: "NotebookLM Skill - Configuration & Usage Guide"
 type: concept
 tags: [notebooklm, setup, complete]
 created: 2026-07-14
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_zHSQqh
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-07-14
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_weRaaB
->>>>>>> laraxot/dev
 qmd: "notebooklm-setup-complete notebooklm skill - configuration & usage guide"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./2-1-1-plan.md"
   - "./2-1-context.md"
-<<<<<<< HEAD
   - "./AGENTS.md"
-=======
-  - "./agents-2.md"
->>>>>>> laraxot/dev
   - "./ai-agent-lessons-learned.md"
   - "./ai-skills-and-plugins-complete.md"
   - "./commit-message.md"
@@ -147,13 +131,8 @@ notebooklm/
 ```
 Notebook Name: "Notify Documentation"
 Sources:
-<<<<<<< HEAD
   - AGENTS.md
   - laravel/AGENTS.md
-=======
-  - agents-2.md
-  - laravel/agents-2.md
->>>>>>> laraxot/dev
   - docs/**/*.md
   - .planning/**/*.md
   - laravel/Modules/docs/README.md
@@ -229,13 +208,8 @@ Result: Gemini connects info from multiple docs
 **Notebook 1: Notify Core**
 ```
 Sources:
-<<<<<<< HEAD
   - AGENTS.md
   - laravel/AGENTS.md
-=======
-  - agents-2.md
-  - laravel/agents-2.md
->>>>>>> laraxot/dev
   - .planning/project.md
   - .planning/config.json
   - laraxot-improvement-plan.md
@@ -452,11 +426,7 @@ claude
 "Set up NotebookLM authentication"
 
 # 4. Crea notebook su notebooklm.google.com
-<<<<<<< HEAD
 #    - Upload AGENTS.md, docs/**/*.md
-=======
-#    - Upload agents-2.md, docs/**/*.md
->>>>>>> laraxot/dev
 #    - Share → Copy link
 
 # 5. Aggiungi a library
@@ -494,11 +464,7 @@ claude
 - [x] Skill installato (`~/.claude/skills/notebooklm/`)
 - [ ] Autenticazione completata
 - [ ] Notebook creato su notebooklm.google.com
-<<<<<<< HEAD
 - [ ] Documenti uploadati (AGENTS.md, docs/, etc.)
-=======
-- [ ] Documenti uploadati (agents-2.md, docs/, etc.)
->>>>>>> laraxot/dev
 - [ ] Notebook condiviso pubblicamente
 - [ ] Link aggiunto a Claude library
 - [ ] Prima query testata

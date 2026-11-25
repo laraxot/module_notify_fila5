@@ -1,14 +1,5 @@
-<<<<<<< HEAD
 ---
 title: "phpstan fixes gennaio"
-=======
-<<<<<<< HEAD
----
-title: "phpstan fixes gennaio"
-=======
----title: "phpstan fixes gennaio"
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 type: note
 tags: [documentation]
 created: 2026-09-26

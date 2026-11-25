@@ -1,14 +1,3 @@
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
----
-title: "Task: Cleanup Notify Docs"
-type: note
-qmd: "cleanup notify task"
----
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 # Task: Cleanup Notify Docs
 
 ## 📋 Obiettivo

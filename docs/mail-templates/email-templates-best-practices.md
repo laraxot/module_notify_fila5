@@ -3,19 +3,7 @@ title: "email templates best practices"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_hTpZUI
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_4tw0TI
->>>>>>> laraxot/dev
 qmd: "email templates best practices"
 issues: []
 discussions: []

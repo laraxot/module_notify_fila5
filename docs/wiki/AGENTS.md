@@ -222,7 +222,7 @@ LLM Agent Actions:
    - Ingest/Query/Lint workflows
    - Tool chain (Obsidian, qmd, Marp)
 3. Create pages:
-   - wiki/concepts/llm-wiki-architecture.md
+   - wiki/concepts/second-brain-llm-wiki.md#llm-wiki-architecture
    - wiki/concepts/ingest-query-lint-workflows.md
    - wiki/entities/andrej-karpathy.md
    - wiki/sources/karpathy-llm-wiki.md
@@ -625,7 +625,7 @@ Logarithmic Market Scoring Rule (LMSR) is the core pricing mechanism...
 # Wiki Activity Log
 
 ## [2026-04-15] ingest | Karpathy LLM Wiki Article
-- Created: concepts/llm-wiki-architecture.md
+- Created: bashscripts/ai/wiki/concepts/second-brain-llm-wiki.md#llm-wiki-architecture
 - Created: entities/andrej-karpathy.md
 - Created: sources/karpathy-llm-wiki.md
 - Updated: index.md, log.md

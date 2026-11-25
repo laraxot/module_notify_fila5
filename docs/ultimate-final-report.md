@@ -3,65 +3,18 @@ title: "🏆 FIXCITY - ULTIMATE FINAL REPORT"
 type: concept
 tags: [ultimate, final, report]
 created: 2026-07-14
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_SBmnV5
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_aGqyLN
-updated: 2026-07-14
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_SBmnV5
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_aGqyLN
->>>>>>> laraxot/dev
 qmd: "ultimate-final-report 🏆 ptv - ultimate final report"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-  - "./00-index.md"
->>>>>>> laraxot/dev
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
   - "./00-index-documentation.md"
   - "./absolute-completion-completamento-assoluto.md"
-<<<<<<< HEAD
-=======
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./action-plan-immediate.md"
-<<<<<<< HEAD
-=======
-=======
-  - "./absolute-completion.md"
-  - "./acronym-naming-conventions.md"
-  - "./action-plan-immediate.md"
-  - "./00-index-documentation.md"
-  - "./absolute-completion-completamento-assoluto.md"
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 status: draft
 ---
 
@@ -92,38 +45,8 @@ Trasformato FixCity da progetto con documentazione parziale a piattaforma enterp
 2. documentation-index.md
 3. quick-start.md
 4. project-completion-status.md
-<<<<<<< HEAD
 5. excellence-year-note-snake.md
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_SBmnV5
-5. excellence-year-note-snake.md
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-5. excellence-2025.md
-=======
-<<<<<<< HEAD
-5. excellence-year-note-snake.md
-=======
-5. excellence-2025.md
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-5. excellence-year-note-snake.md
-=======
-5. excellence-2025.md
-=======
-<<<<<<< HEAD
-5. excellence-year-note-snake.md
-=======
-5. excellence-2025.md
->>>>>>> .merge_file_aGqyLN
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 6. final-summary.md
-7. work-completed-4.md
 8. gap-analysis-implementation.md
 9. implementations-completed.md
 10. super-mucca-completion.md
@@ -135,7 +58,6 @@ Trasformato FixCity da progetto con documentazione parziale a piattaforma enterp
 15. perfection-achieved.md
 
 ### 📖 Guide Complete (7)
-16. Fixcity/docs/api-2.md
 17. Fixcity/docs/USER_GUIDE.md
 18. Fixcity/docs/ADMIN_GUIDE.md
 19. User/docs/2FA_GUIDE.md

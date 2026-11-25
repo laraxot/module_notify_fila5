@@ -7,19 +7,7 @@ module: Notify
 type: note
 tags: [xot-5.39, riconciliazione, docs-ownership]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/DOCS-MONITORING-SYSTEM.DIVERGENZA.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_El71op
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_uRlbGH
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/docs-monitoring-system-2.divergenza.md
 ---
 
 # Divergenza: `DOCS_MONITORING_SYSTEM.md`

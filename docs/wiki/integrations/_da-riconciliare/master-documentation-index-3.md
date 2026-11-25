@@ -7,29 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/master_documentation_index.md
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_bDdxAq
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_y1q8bc
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_bDdxAq
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_y1q8bc
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/master-documentation-index-3.md
 status: draft
 ---
 
@@ -44,7 +22,6 @@ status: draft
 ## 🎯 Quick Navigation
 
 ### Per Nuovi Arrivati
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/master_documentation_index.md
 1. [Zen of Documentation](./zen_of_documentation.md) - Filosofia e principi
 2. [Documentation Governance](./documentation_governance.md) - Regole e standard
 3. [Multi-Agent Collaboration](./MULTI_AGENT_COLLABORATION.md) - Come lavorare con AI agents
@@ -52,43 +29,8 @@ status: draft
 ### Per Sviluppatori
 - [Architecture Overview](./architecture/README.md)
 - [Getting Started](../../../GETTING_STARTED.md)
-=======
-1. [Zen of Documentation](./zen-of-documentation-3.md) - Filosofia e principi
-2. [Documentation Governance](./documentation-governance-3.md) - Regole e standard
-3. [Multi-Agent Collaboration](../../../multi-agent-collaboration-2.md) - Come lavorare con AI agents
 
 ### Per Sviluppatori
-- [Architecture Overview](./architecture/README.md)
-<<<<<<< HEAD
-- [Getting Started](../../../getting-started-2.md)
-<<<<<<< .merge_file_bDdxAq
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-- [Getting Started](../../../getting-started-2.md)
-=======
->>>>>>> .merge_file_y1q8bc
-- [Getting Started](../../../getting-started-2.md)
-=======
-<<<<<<< .merge_file_KLp0Mn
-- [Getting Started](./getting-started-2.md)
-=======
-<<<<<<< .merge_file_bDdxAq
-- [Getting Started](../../../getting-started-2.md)
-- [Getting Started](../../../getting-started-2.md)
->>>>>>> .merge_file_QE5d84
->>>>>>> laraxot/dev
-=======
-- [Getting Started](../../../getting-started-2.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [Getting Started](../../../getting-started-2.md)
-- [Getting Started](../../../getting-started-2.md)
->>>>>>> .merge_file_QE5d84
->>>>>>> laraxot/dev
->>>>>>> .merge_file_y1q8bc
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/master-documentation-index-3.md
 - [Coding Standards](./conventions/README.md)
 
 ### Per AI Agents
@@ -114,11 +56,7 @@ status: draft
 
 ### 📋 Standards
 - [Coding Conventions](./conventions/README.md)
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/master_documentation_index.md
 - [Documentation Standards](./documentation_governance.md)
-=======
-- [Documentation Standards](./documentation-governance-3.md)
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/master-documentation-index-3.md
 - [Git Workflow](./conventions/git-workflow.md)
 - [Naming Conventions](./conventions/naming.md)
 
@@ -131,38 +69,7 @@ status: draft
 
 ### 📊 Reports
 - [Status Reports](./reports/README.md)
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/master_documentation_index.md
 - [Quality Reports](../../../roadmap/quality.md)
-=======
-<<<<<<< HEAD
-- [Quality Reports](../../../roadmap/quality.md)
-- [Quality Reports](../../../roadmap/quality.md)
-=======
-<<<<<<< .merge_file_bDdxAq
-<<<<<<< HEAD
-<<<<<<< HEAD
-- [Quality Reports](../../../roadmap/quality.md)
-- [Quality Reports](../../../roadmap/quality.md)
-=======
-=======
->>>>>>> .merge_file_y1q8bc
-<<<<<<< .merge_file_KLp0Mn
-- [Quality Reports](./reports/quality.md)
-=======
-- [Quality Reports](../../../roadmap/quality.md)
-<<<<<<< .merge_file_bDdxAq
-- [Quality Reports](../../../roadmap/quality.md)
->>>>>>> .merge_file_QE5d84
->>>>>>> laraxot/dev
-=======
-- [Quality Reports](../../../roadmap/quality.md)
->>>>>>> laraxot/dev
-=======
-- [Quality Reports](../../../roadmap/quality.md)
->>>>>>> .merge_file_QE5d84
->>>>>>> .merge_file_y1q8bc
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/master-documentation-index-3.md
 - [Performance Reports](./reports/performance.md)
 
 ---
@@ -236,11 +143,7 @@ find docs -name "*.md" | xargs grep -l "keyword"
 ### 1. Zen of Documentation
 - **Goal**: Ridurre duplicazione e migliorare qualità
 - **Status**: 🟡 In Progress
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/master_documentation_index.md
 - **Docs**: [ZEN_OF_DOCUMENTATION.md](./zen_of_documentation.md)
-=======
-- **Docs**: [ZEN_OF_DOCUMENTATION.md](./zen-of-documentation-3.md)
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/master-documentation-index-3.md
 - **Owner**: Multi-Agent Team
 
 ### 2. Multi-Block JSON Conversion
@@ -292,13 +195,8 @@ openviking get-context --query="documentation"
 4. Coordina tramite BMAD threads
 
 ### Per Contribuire
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/master_documentation_index.md
 1. Leggi [Documentation Governance](./documentation_governance.md)
 2. Segui [Zen of Documentation](./zen_of_documentation.md)
-=======
-1. Leggi [Documentation Governance](./documentation-governance-3.md)
-2. Segui [Zen of Documentation](./zen-of-documentation-3.md)
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/master-documentation-index-3.md
 3. Aggiorna questo indice
 4. Esegui quality checks
 

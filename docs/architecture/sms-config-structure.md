@@ -4,25 +4,8 @@ type: concept
 tags: [notify, docs, architecture, sms, config, structure]
 module: Notify
 created: 2026-07-20
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_Hh4Xlz
-<<<<<<< .merge_file_IQPrmu
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_O8LEmi
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-07-20
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_Hh4Xlz
->>>>>>> .merge_file_UX2Qth
-=======
->>>>>>> .merge_file_O8LEmi
 qmd: "notify documentazione architecture sms config structure struttura della configurazione sms frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -188,13 +171,8 @@ $retryDelay = $config['drivers'][$driver]['retry_delay'] ?? $config['retry']['de
 
 ## Collegamenti
 
-<<<<<<< HEAD
 - [Configurazione Netfun](./netfun_config_requirements.md)
 - [Provider SMS Supportati](./notifications/sms_provider_configuration.md)
-=======
-- [Configurazione Netfun](../netfun-config-requirements-2.md)
-- [Provider SMS Supportati](./notifications/sms-provider-configuration-2.md)
->>>>>>> laraxot/dev
 
 ---
 

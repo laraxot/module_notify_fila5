@@ -7,26 +7,8 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD
 updated: 2026-11-23
 updated: 2026-08-24
-=======
-<<<<<<< .merge_file_uPkJNc
-<<<<<<< .merge_file_Zetd5c
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_HGTgPa
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_uPkJNc
->>>>>>> .merge_file_BMfQLw
-=======
->>>>>>> .merge_file_HGTgPa
->>>>>>> laraxot/dev
 ---
 
 # Boost Skill Fix Summary - Notify Module

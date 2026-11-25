@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_FD90VZ
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_TUTjVH
->>>>>>> laraxot/dev
 ---
 
 # Documentation Analysis and Improvement Plan
@@ -179,11 +167,7 @@ The <nome progetto> platform has extensive documentation across modules and them
 
 3. **Update Governance**
    - Finalize documentation governance
-<<<<<<< HEAD
    - Add to AGENTS.md
-=======
-   - Add to agents-2.md
->>>>>>> laraxot/dev
    - Add to .windsurfrules
 
 ### Priority 3: Medium (Week 4)
@@ -271,11 +255,7 @@ done
 
 #### Day 15-16: Update Rules
 
-<<<<<<< HEAD
 1. Update AGENTS.md
-=======
-1. Update agents-2.md
->>>>>>> laraxot/dev
 2. Update .windsurfrules
 3. Create skills
 
@@ -424,13 +404,8 @@ echo "  snake_case: $(find laravel/Modules/*/docs/ -name '*_*.md' | wc -l)"
 
 ## 📚 Related Documents
 
-<<<<<<< HEAD
 - [DOCUMENTATION_GOVERNANCE.md](documentation_governance.md) - Governance framework
 - [AGENTS.md](../../../agents.md) - Agent guidelines
-=======
-- [DOCUMENTATION_GOVERNANCE.md](documentation-governance-3.md) - Governance framework
-- [agents-2.md](../../../agents.md) - Agent guidelines
->>>>>>> laraxot/dev
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
 
 ---

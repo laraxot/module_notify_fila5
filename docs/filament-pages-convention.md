@@ -3,19 +3,7 @@ title: "filament pages convention"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_tZVUTj
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_8lm4Oe
->>>>>>> laraxot/dev
 qmd: "filament pages convention"
 issues: []
 discussions: []

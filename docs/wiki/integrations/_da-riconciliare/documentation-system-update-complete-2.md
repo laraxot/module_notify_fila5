@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/DOCUMENTATION-SYSTEM-UPDATE-COMPLETE.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_WcnVMn
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_WSMQj9
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/documentation-system-update-complete-2.md
 ---
 
 # Documentation System Update - Complete

@@ -6,26 +6,8 @@ title: "Notify Epics and User Stories"
 type: user_stories
 tags: [user stories, epics, notify]
 created: 2026-08-04
-<<<<<<< HEAD
 updated: 2026-11-23
 updated: 2026-08-04
-=======
-<<<<<<< .merge_file_U3JC92
-<<<<<<< .merge_file_JUEMjh
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_lKh9J7
-<<<<<<< HEAD
-updated: 2026-08-04
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_U3JC92
->>>>>>> .merge_file_hp5PC3
-=======
->>>>>>> .merge_file_lKh9J7
->>>>>>> laraxot/dev
 ---
 # Notify Epics and User Stories
 

@@ -1,44 +1,11 @@
 ---
-<<<<<<< HEAD
 title: "Gemini AI Guidelines (../../../../laravel/gemini.md) Index"
-=======
-title: "Gemini AI Guidelines (../../../wiki/integrations/_da-riconciliare/gemini-2.md) Index"
->>>>>>> laraxot/dev
 type: index
 tags: [notify, docs, ai-agents, split, gemini]
 module: Notify
 created: 2026-07-20
-<<<<<<< HEAD
 updated: 2026-11-23
 qmd: "notify documentazione ai agents split gemini index gemini ai guidelines (../../../../laravel/gemini.md) index index readme frontmatter qmd search"
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_X1xUKC
-<<<<<<< .merge_file_zOdnyC
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_x1xPJ1
-=======
->>>>>>> .merge_file_VIK07r
-updated: 2026-07-20
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_X1xUKC
-<<<<<<< .merge_file_zOdnyC
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_x1xPJ1
-=======
->>>>>>> .merge_file_VIK07r
-qmd: "notify documentazione ai agents split gemini index gemini ai guidelines (../../../wiki/integrations/_da-riconciliare/gemini-2.md) index index readme frontmatter qmd search"
->>>>>>> laraxot/dev
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
 discussions:
@@ -50,7 +17,6 @@ related:
   - ../../../integrations/README.md
   - ../../../templates/README.md
 ---
-<<<<<<< HEAD
 # Gemini AI Guidelines (../../../../laravel/gemini.md) Index
 
 **Source**: [`laravel/../../../../laravel/GEMINI.md`](../../../../../../laravel/../../../../laravel/gemini.md) (581 lines)  
@@ -58,60 +24,6 @@ related:
 # Gemini AI Guidelines (../../../../laravel/gemini.md) Index
 
 **Source**: [`laravel/../../../../laravel/GEMINI.md`](../../../../../../laravel/../../../../laravel/gemini.md) (581 lines)  
-=======
-# Gemini AI Guidelines (../../../wiki/integrations/_da-riconciliare/gemini-2.md) Index
-
-<<<<<<< HEAD
-<<<<<<< .merge_file_X1xUKC
-<<<<<<< .merge_file_zOdnyC
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-**Source**: [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../../wiki/integrations/_da-riconciliare/gemini-2.md) (581 lines)  
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-**Source**: [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../../wiki/integrations/_da-riconciliare/gemini-2.md) (581 lines)  
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_x1xPJ1
-=======
-**Source**: [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../../wiki/integrations/_da-riconciliare/gemini-2.md) (581 lines)  
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_VIK07r
-**Source**: [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../../wiki/integrations/_da-riconciliare/gemini-2.md) (581 lines)  
----
-# Gemini AI Guidelines (../../../wiki/integrations/_da-riconciliare/gemini-2.md) Index
-
-**Source**: [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../../wiki/integrations/_da-riconciliare/gemini-2.md) (581 lines)  
-<<<<<<< .merge_file_X1xUKC
-<<<<<<< .merge_file_zOdnyC
-<<<<<<< HEAD
-**Source**: [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../../wiki/integrations/_da-riconciliare/gemini-2.md) (581 lines)  
-=======
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_x1xPJ1
-=======
->>>>>>> .merge_file_VIK07r
-=======
-**Source**: [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../../wiki/integrations/_da-riconciliare/gemini-2.md) (581 lines)  
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_X1xUKC
-<<<<<<< .merge_file_zOdnyC
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_x1xPJ1
-=======
->>>>>>> .merge_file_VIK07r
->>>>>>> laraxot/dev
 **Split Into**: 13 focused files  
 **Last Updated**: 2026-04-11  
 
@@ -172,50 +84,14 @@ related:
 
 ### Bidirectional Links
 - ← Back to [Main AI Docs Index](../index.md)
-<<<<<<< HEAD
 - ← Back to [../../../../laravel/gemini.md](../../../../../../laravel/../../../../laravel/gemini.md) (original source)
-=======
-- ← Back to [../../../wiki/integrations/_da-riconciliare/gemini-2.md](../../../wiki/integrations/_da-riconciliare/gemini-2.md) (original source)
->>>>>>> laraxot/dev
 - ← Back to [Project Docs](../../../docs/README.md)
 
 ---
 
 ## Usage
 
-<<<<<<< HEAD
 These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/../../../../laravel/GEMINI.md`](../../../../../../laravel/../../../../laravel/gemini.md).
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_X1xUKC
-<<<<<<< .merge_file_zOdnyC
-These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../../wiki/integrations/_da-riconciliare/gemini-2.md).
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_x1xPJ1
-=======
->>>>>>> .merge_file_VIK07r
-These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../../wiki/integrations/_da-riconciliare/gemini-2.md).
-=======
-<<<<<<< HEAD
-These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../../wiki/integrations/_da-riconciliare/gemini-2.md).
-=======
-These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../../wiki/integrations/_da-riconciliare/gemini-2.md).
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_X1xUKC
-<<<<<<< .merge_file_zOdnyC
-=======
-These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../../wiki/integrations/_da-riconciliare/gemini-2.md).
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_x1xPJ1
-=======
->>>>>>> .merge_file_VIK07r
->>>>>>> laraxot/dev
 
 ---
 

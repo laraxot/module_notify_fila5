@@ -3,35 +3,7 @@ title: "06 Cinematic Effects"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_bFUPHH
-<<<<<<< .merge_file_6VK4Zu
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_W7HOSN
-=======
->>>>>>> .merge_file_nZ8zBD
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_bFUPHH
-<<<<<<< .merge_file_6VK4Zu
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_W7HOSN
-=======
->>>>>>> .merge_file_nZ8zBD
->>>>>>> laraxot/dev
 qmd: "06 Cinematic Effects"
 issues: []
 discussions: []
@@ -39,60 +11,11 @@ discussions: []
 
 # 🎨 Cinematic Effects & Particles
 
-<<<<<<< HEAD
-**Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
-**Related**: [06-CINEMATIC-EFFECTS.md](06-cinematic-effects.md) — Full guide
-
----
-
-title: "06 cinematic effects"
 **Part of**: [00-index.md](00-index.md) — AI Agents Coordination  
 **Related**: [06-cinematic-effects.md](06-cinematic-effects.md) — Full guide
 
 ---
 
-=======
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_bFUPHH
-<<<<<<< .merge_file_6VK4Zu
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_W7HOSN
-=======
->>>>>>> .merge_file_nZ8zBD
-**Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
-**Related**: [06-cinematic-effects-2.md](06-cinematic-effects.md) — Full guide
-
-## 📋 Quick Reference
-### CSS-only Particles (Recommended)
-
-<<<<<<< .merge_file_bFUPHH
-<<<<<<< .merge_file_6VK4Zu
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
-=======
-=======
->>>>>>> .merge_file_W7HOSN
-=======
-=======
->>>>>>> .merge_file_nZ8zBD
->>>>>>> laraxot/dev
-**Part of**: [00-index.md](00-index.md) — AI Agents Coordination  
-**Related**: [06-cinematic-effects.md](06-cinematic-effects.md) — Full guide
-
----
-
->>>>>>> laraxot/dev
 title: "06 CINEMATIC EFFECTS"
 type: note
 tags: [documentation]
@@ -117,21 +40,6 @@ discussions: []
 
 ---
 
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_bFUPHH
-<<<<<<< .merge_file_6VK4Zu
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-=======
->>>>>>> .merge_file_W7HOSN
-=======
->>>>>>> .merge_file_nZ8zBD
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 🎯 Kinetic Web Design Principles
 
 Based on Berger+Team study (31 Italian sources):

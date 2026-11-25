@@ -6,27 +6,7 @@ issues: []
 discussions: []
 title: agent edit discipline — puntatore
 type: reference
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_W3aw1b
-=======
-<<<<<<< .merge_file_uvTNGB
->>>>>>> laraxot/dev
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-05-19
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< HEAD
->>>>>>> .merge_file_IFlzp4
-=======
->>>>>>> .merge_file_DeCJxW
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ---
 
 # Disciplina edit e qualità (puntatore)
@@ -36,7 +16,7 @@ Stub **DRY**: policy nella wiki di progetto; discussione e ragionamenti in GitHu
 ## Link operativi (relativi al repo)
 
 - Regola canonica: [../../../../docs/wiki/rules/validation-post-edit-rule.md](../../../../docs/wiki/rules/validation-post-edit-rule.md)
-- How-to issue ↔ wiki: [../../../../docs/wiki/how-to/github-issue-agent-discipline.md](../../../../docs/wiki/how-to/github-issue-agent-discipline.md)
+- How-to issue ↔ wiki: [../../../../../../../bashscripts/ai/wiki/how-to/git-github.md#github-issue-agent-discipline](../../../../../../../bashscripts/ai/wiki/how-to/git-github.md#github-issue-agent-discipline)
 - Prompt LLM: [../../../../bashscripts/tools/prompts/llm-wiki.txt](../../../../bashscripts/tools/prompts/llm-wiki.txt) §3 (FLVP)
 
 ## Perché questo file

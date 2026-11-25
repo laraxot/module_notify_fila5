@@ -3,24 +3,7 @@ title: "Notify Module Documentation"
 type: documentation
 tags: [module, documentation]
 created: 2026-06-05
-<<<<<<< .merge_file_vdSsdL
-<<<<<<< .merge_file_PeHR7r
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_UNrruH
-<<<<<<< HEAD
 updated: 2026-08-02
-<<<<<<< HEAD
-=======
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_vdSsdL
->>>>>>> .merge_file_Q1anZd
-=======
->>>>>>> .merge_file_UNrruH
->>>>>>> laraxot/dev
 status: draft
 qmd: "documentation notify"
 ---
@@ -85,26 +68,15 @@ Modules\Notify\Models\NotificationTemplateVersion
 ## Risorse
 
 - [PHPStan Config](./phpstan/) - Type checking configuration
-<<<<<<< HEAD
 - [On-Demand Pattern](./on-demand-pattern.md): Pattern per caricamento efficiente
 - [QMD Setup](./qmd-setup.md): Configurazione ricerca locale
 - [Performance](./performance-optimization.md): Metriche e best practice
 - [Project Structure](./project-structure.md): Directory layout
-=======
-- [On-Demand Pattern](../../../User/docs/on-demand-pattern-2.md): Pattern per caricamento efficiente
-- [QMD Setup](../../../User/docs/qmd-setup-2.md): Configurazione ricerca locale
-- [Performance](../../../User/docs/performance-optimization-2.md): Metriche e best practice
-- [Project Structure](../../../User/docs/project-structure-2.md): Directory layout
->>>>>>> laraxot/dev
 
 ---
 
 <!-- Merged from readme.md, which collided with this file on case-insensitive filesystems. -->
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 ---
 title: "Modulo Notify - Documentazione"
 type: index
@@ -124,11 +96,6 @@ related:
   - integrations/readme.md
   - templates/readme.md
 ---
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 # Modulo Notify - Documentazione
 
 ## 📚 Overview
@@ -170,11 +137,7 @@ Supporta template dinamici, allegati binari, multi-canale e integrazione complet
 ### Guide Complete
 
 #### Email System
-<<<<<<< HEAD
 - **[Email Attachments Usage](../email-sending/attachments_usage.md)** ⭐  
-=======
-- **[Email Attachments Usage](../email-sending/attachments-usage-2.md)** ⭐  
->>>>>>> laraxot/dev
   Guida completa agli allegati email (path e binary data)
 
 - **[Spatie Mail Templates Deep Dive](../spatie-database-mail-templates-deep-dive.md)**  
@@ -191,11 +154,7 @@ Supporta template dinamici, allegati binari, multi-canale e integrazione complet
   Notifiche basate su record Eloquent
 
 #### SMS & WhatsApp
-<<<<<<< HEAD
 - **[WhatsApp Provider Architecture](../whatsapp_provider_architecture.md)**  
-=======
-- **[WhatsApp Provider Architecture](../whatsapp-provider-architecture-2.md)**  
->>>>>>> laraxot/dev
   Architettura provider WhatsApp
 
 ---
@@ -398,21 +357,12 @@ Notification::route('mail', 'to@example.com')->notify($notify);
 ### Documentazione Interna
 
 #### Email System
-<<<<<<< HEAD
 - [Email Layouts Best Practices](../mail-templates/email_layouts_best_practices.md)
 - [Spatie Mail Templates Structure](../mail-templates/spatie_mail_templates_structure.md)
 - [Email Troubleshooting](../email-sending/email_troubleshooting.md)
 
 #### Notifications
 - [Notifications Implementation Guide](../notifications/notifications_implementation_guide.md)
-=======
-- [Email Layouts Best Practices](../mail-templates/email-layouts-best-practices-2.md)
-- [Spatie Mail Templates Structure](../mail-templates/spatie-mail-templates-structure-2.md)
-- [Email Troubleshooting](../email-sending/email-troubleshooting-2.md)
-
-#### Notifications
-- [Notifications Implementation Guide](../notifications/notifications-implementation-guide-2.md)
->>>>>>> laraxot/dev
 - [Notification Management Business Logic](./notifications/notification-management-business-logic.md)
 
 ---

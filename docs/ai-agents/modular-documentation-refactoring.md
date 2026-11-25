@@ -3,25 +3,8 @@ title: "📚 MODULAR DOCUMENTATION REFACTORING REPORT"
 type: concept
 tags: [modular, documentation, refactoring]
 created: 2026-07-14
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_ObNO3N
-<<<<<<< .merge_file_pU4bYA
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_3UxZn9
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-07-14
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_ObNO3N
->>>>>>> .merge_file_P9lqtc
-=======
->>>>>>> .merge_file_3UxZn9
 qmd: "modular-documentation-refactoring 📚 modular documentation refactoring report"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -56,15 +39,9 @@ Organizzare la documentazione AI agents in file modulari più piccoli e gestibil
 ### Prima (File Grandi)
 ```
 AGENTS.md      - 104 righe  ❌ Troppo grande
-<<<<<<< HEAD
 qwen.md        - 890 righe  ❌ Enorme
 CLAUDE.md      - 592 righe  ❌ Difficile da navigare
 gemini.md      - 369 righe  ❌ Contenuti mischiati
-=======
-qwen-2.md        - 890 righe  ❌ Enorme
-CLAUDE.md      - 592 righe  ❌ Difficile da navigare
-gemini-2.md      - 369 righe  ❌ Contenuti mischiati
->>>>>>> laraxot/dev
 IFLOW.md       - 312 righe  ❌ Duplicazioni
 ────────────────────────────────────────────
 TOTALE:        2,267 righe  ❌ Difficile da mantenere
@@ -105,20 +82,20 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 ## 📋 FILE CREATI/AGGIORNATI
 
 ### Hub Centrale
-- ✅ `.agents/docs/README.md` - Hub di navigazione con link a tutti i moduli
+- ✅ `bashscripts/ai/.agents/docs/00-INDEX.md` - Hub di navigazione con link a tutti i moduli
 
 ### Overview (Contesto)
-- ✅ `.agents/docs/overview/agents-overview.md` - Stack tecnologico, preferenze utente
+- ✅ `bashscripts/ai/.agents/docs/agents-guide.md#agents-overview` - Stack tecnologico, preferenze utente
 - ✅ `.agents/docs/overview/agents-memory.md` - Lessons learned, incident report
 
 ### Workflow (Metodologia)
-- ✅ `.agents/docs/workflow/agents-gsd-bmad.md` - GSD + BMAD workflow
+- ✅ `bashscripts/ai/.agents/docs/workflow-methods.md#agents-gsd-bmad` - GSD + BMAD workflow
 - ✅ `.agents/docs/workflow/agents-quality-gate.md` - Quality gate (PHPStan, PHPMD, Pest)
 - ✅ `.agents/docs/workflow/agents-multi-agent-coordination.md` - Coordinamento AI agents
 
 ### Architecture (Struttura)
 - ✅ `.agents/docs/architecture/agents-module-architecture.md` - Moduli, Filament, Folio
-- ✅ `.agents/docs/architecture/agents-filament-widgets.md` - Filament Widgets (CRITICAL RULE)
+- ✅ `bashscripts/ai/.agents/docs/filament-charts.md#agents-filament-widgets` - Filament Widgets (CRITICAL RULE)
 - ✅ `.agents/docs/architecture/agents-theme-architecture.md` - Temi agnostici, JSON CMS
 
 ### Standards (Coding)
@@ -143,43 +120,23 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 ## Contenuto Diviso
 | Sezione | File |
 |---------|------|
-| Panoramica | [.agents/docs/overview/agents-overview.md](./.agents/docs/overview/agents-overview.md) |
-| Workflow | [.agents/docs/workflow/agents-gsd-bmad.md](./.agents/docs/workflow/agents-gsd-bmad.md) |
+| Panoramica | [bashscripts/ai/.agents/docs/agents-guide.md#agents-overview](./.agents/docs/overview/agents-overview.md) |
+| Workflow | [bashscripts/ai/.agents/docs/workflow-methods.md#agents-gsd-bmad](./.agents/docs/workflow/agents-gsd-bmad.md) |
 | Architecture | [.agents/docs/architecture/agents-module-architecture.md](agents-module-architecture.md) |
 ```
 
 ### Da Moduli a File Originali
 ```markdown
-# .agents/docs/overview/agents-overview.md
+# bashscripts/ai/.agents/docs/agents-guide.md#agents-overview
 ## Riferimenti
 - [AGENTS.md](../../AGENTS.md) - File originale compatto
-<<<<<<< HEAD
 - [AGENTS.md](../../AGENTS.md) - File originale compatto
 - [qwen.md](../../qwen.md) - Contesto Qwen Code
-=======
-<<<<<<< .merge_file_ObNO3N
-<<<<<<< .merge_file_pU4bYA
-<<<<<<< HEAD
-- [AGENTS.md](../../AGENTS.md) - File originale compatto
-=======
-<<<<<<< HEAD
-- [AGENTS.md](../../AGENTS.md) - File originale compatto
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [AGENTS.md](../../AGENTS.md) - File originale compatto
->>>>>>> .merge_file_P9lqtc
-=======
-- [AGENTS.md](../../AGENTS.md) - File originale compatto
->>>>>>> .merge_file_3UxZn9
-- [qwen-2.md](../wiki/integrations/_da-riconciliare/qwen-2.md) - Contesto Qwen Code
->>>>>>> laraxot/dev
 ```
 
 ### Cross-Link tra Moduli
 ```markdown
-# .agents/docs/architecture/agents-filament-widgets.md
+# bashscripts/ai/.agents/docs/filament-charts.md#agents-filament-widgets
 ## Riferimenti
 - [Coding Standards](agents-coding-standards.md)
 - [Module Architecture](./agents-module-architecture.md)
@@ -242,7 +199,7 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 ## 📚 RIFERIMENTI
 
 ### Documentazione AI Agents
-- `.agents/docs/README.md` - Hub centrale
+- `bashscripts/ai/.agents/docs/00-INDEX.md` - Hub centrale
 - `.agents/docs/overview/` - Contesto e preferenze
 - `.agents/docs/workflow/` - GSD/BMAD, quality gate
 - `.agents/docs/architecture/` - Moduli, Filament, temi
@@ -256,17 +213,10 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 - `Themes/*/docs/` - Documentazione tema
 
 ### File Originali (Compatti)
-<<<<<<< HEAD
 - `AGENTS.md` - Link a tutti i moduli
 - `qwen.md` - Contesto Qwen Code
 - `CLAUDE.md` - Claude-specific patterns
 - `gemini.md` - Gemini-specific patterns
-=======
-- `agents-2.md` - Link a tutti i moduli
-- `qwen-2.md` - Contesto Qwen Code
-- `CLAUDE.md` - Claude-specific patterns
-- `gemini-2.md` - Gemini-specific patterns
->>>>>>> laraxot/dev
 - `IFLOW.md` - iFlow-specific patterns
 
 ---

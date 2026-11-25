@@ -7,19 +7,7 @@ module: Notify
 type: note
 tags: [xot-5.39, riconciliazione, docs-ownership]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/OPENVIKING-BMAD-GSD-RALPH-COMPLETE.DIVERGENZA.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_60Bb7H
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_2W98Bq
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/openviking-bmad-gsd-ralph-complete-2.divergenza.md
 ---
 
 # Divergenza: `OPENVIKING_BMAD_GSD_RALPH_COMPLETE.md`

@@ -3,19 +3,7 @@ title: "php quality tools"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_Nu5rWy
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_r8bgx5
->>>>>>> laraxot/dev
 qmd: "php quality tools"
 issues: []
 discussions: []
@@ -480,10 +468,6 @@ return (new PhpCsFixer\Config())
 - [ ] Process improvement
 - [ ] Documentation update
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 ---
 
 title: "php quality tools"
@@ -514,16 +498,3 @@ discussions: []
 
 
 
-<<<<<<< HEAD
-=======
-*Questo sistema garantisce la massima qualità del codice nel progetto FixCity Platform.*
-*Questo sistema garantisce la massima qualità del codice nel progetto Notify Platform.*
-=======
-<<<<<<< HEAD
-=======
-=======
-*Questo sistema garantisce la massima qualità del codice nel progetto FixCity Platform.*
-*Questo sistema garantisce la massima qualità del codice nel progetto Notify Platform.*
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev

@@ -6,25 +6,13 @@ type: concept
 status: canonical
 module: Notify
 created: 2026-09-01
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_kuhlHk
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-10
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_QjW4us
->>>>>>> laraxot/dev
 tags: [migrations, notify, one-migration-per-model, mail-templates]
 qmd: "notify mail_templates notifications one migration git delete sms_from bump timestamp owner"
 related:
   - ./notifications-database-contract.md
   - ../../../Xot/docs/wiki/concepts/one-migration-per-model.md
-  - ../../../../../../bashscripts/ai/wiki/memories/one-migration-per-model-bump-timestamp.md
+  - ../../../../../../bashscripts/ai/wiki/memories/migrations-composer-modules.md#one-migration-per-model-bump-timestamp
   - ../../../../<nome progetto>/docs/stories/<nome progetto>-send-invite-migrate-to-record-notification.md
 ---
 
@@ -48,7 +36,7 @@ Un owner attivo per `mail_templates`, `notifications`, `notify_contacts`,
 
 ## Evoluzione schema: come si aggiunge una colonna
 
-Regola (`one-migration-per-model-bump-timestamp.md`): **niente file `add_*`**. Si
+Regola (`migrations-composer-modules.md#one-migration-per-model-bump-timestamp`): **niente file `add_*`**. Si
 edita il file owner e si **rinomina il filename con un timestamp nuovo**, così
 Laravel lo rivede come pending e riesegue il solo blocco `tableUpdate()`
 (idempotente, guardie `hasColumn`); `tableCreate()` resta un no-op perché la

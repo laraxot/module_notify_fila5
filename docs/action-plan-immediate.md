@@ -3,32 +3,11 @@ title: "🎯 PIANO D'AZIONE IMMEDIATO - FixCity Platform"
 type: concept
 tags: [action, plan, immediate]
 created: 2026-07-14
-<<<<<<< HEAD
 updated: 2026-11-23
 qmd: "action-plan-immediate 🎯 piano d'azione immediato - fixcity platform"
 updated: 2026-07-14
 qmd: "action-plan-immediate 🎯 piano d'azione immediato - fixcity platform"
-=======
-<<<<<<< .merge_file_9yWgU1
-<<<<<<< .merge_file_PqMAq4
-updated: 2026-11-23
-qmd: "action-plan-immediate 🎯 piano d'azione immediato - fixcity platform"
-=======
-=======
->>>>>>> .merge_file_P79Hty
-<<<<<<< HEAD
-updated: 2026-07-14
-qmd: "action-plan-immediate 🎯 piano d'azione immediato - fixcity platform"
->>>>>>> laraxot/dev
 qmd: "action-plan-immediate 🎯 piano d'azione immediato - ptv platform"
-=======
-updated: 2026-11-23
-qmd: "action-plan-immediate 🎯 piano d'azione immediato - fixcity platform"
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_9yWgU1
->>>>>>> .merge_file_gWdTUl
-=======
->>>>>>> .merge_file_P79Hty
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
@@ -36,38 +15,14 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_9yWgU1
-<<<<<<< .merge_file_PqMAq4
->>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-<<<<<<< HEAD
-  - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
-=======
-=======
-<<<<<<< HEAD
-=======
   - "./acronym-naming-conventions.md"
->>>>>>> laraxot/dev
   - "./acronym-naming-conventions-2.md"
->>>>>>> .merge_file_gWdTUl
-=======
   - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-=======
-  - "./acronym-naming-conventions-2.md"
->>>>>>> .merge_file_P79Hty
-  - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - "./actions-calling-actions-pattern.md"
 ---
 

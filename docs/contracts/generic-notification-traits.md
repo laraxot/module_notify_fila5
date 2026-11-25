@@ -38,7 +38,7 @@ con `Illuminate\Notifications\Notifiable` (collisione su `notifications()`).
 
 Ordine: censimento cross-base (pizza vs ptvx) → **wire** in `app/` → park solo
 se nessun consumer nel fleet. Mai probe; ignore solo con ADR. Canone:
-[37-phpstan.md](../../../../../../bashscripts/docs/prompts/37-phpstan.md).
+[37-phpstan.md](../../../../../../bashscripts/docs/prompts/quality-gates.md).
 
 ## Related
 

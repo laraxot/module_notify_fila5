@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/AI-SKILLS-MASTER-INDEX.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_IJFgVl
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_IMgi3v
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/ai-skills-master-index-2.md
 ---
 
 # AI Skills Master Index

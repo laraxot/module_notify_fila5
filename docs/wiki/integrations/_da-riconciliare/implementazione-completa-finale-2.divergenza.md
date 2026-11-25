@@ -7,19 +7,7 @@ module: Notify
 type: note
 tags: [xot-5.39, riconciliazione, docs-ownership]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/IMPLEMENTAZIONE-COMPLETA-FINALE.DIVERGENZA.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_4JO1zb
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_X8CMG1
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/implementazione-completa-finale-2.divergenza.md
 ---
 
 # Divergenza: `IMPLEMENTAZIONE_COMPLETA_FINALE.md`

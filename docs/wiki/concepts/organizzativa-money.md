@@ -6,25 +6,13 @@ issues: []
 discussions: []
 title: "organizzativa-money — puntatore"
 type: reference
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_PP6RYx
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-05-21
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_3ISgby
->>>>>>> laraxot/dev
 related:
   - "../../../../Xot/docs/wiki/concepts/organizzativa-money.md"
 ---
 
 # organizzativa money
 
-Stub **DRY** verso wiki modulo **Xot**. Policy: [docs-deduplication](../../../../../../docs/wiki/how-to/module-docs-deduplication.md).
+Stub **DRY** verso wiki modulo **Xot**. Policy: [docs-deduplication](../../../../../../bashscripts/ai/wiki/how-to/modules-ops.md#module-docs-deduplication).
 
 → [organizzativa-money.md](../../../../Xot/docs/wiki/concepts/organizzativa-money.md)

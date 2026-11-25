@@ -1,22 +1,9 @@
 ---
-<<<<<<< HEAD:docs/login_page_status.md
 title: "LOGIN PAGE STATUS"
-=======
-title: "login page status"
->>>>>>> laraxot/dev:docs/login-page-status-2.md
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
-<<<<<<< .merge_file_tHEojd
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_pLezEu
-updated: 2026-09-26
-<<<<<<< HEAD:docs/login_page_status.md
 qmd: "LOGIN PAGE STATUS"
 issues: []
 discussions: []
@@ -27,17 +14,6 @@ discussions: []
 **Data Verifica**: 14 Ottobre 2025  
 **URL**: http://127.0.0.1:8000/it/auth/login
 
-=======
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_tHEojd
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_pLezEu
 qmd: "login page status"
 issues: []
 discussions: []
@@ -51,18 +27,6 @@ Questo documento descriveva una pagina di login basata su
 `Themes/Sixteen/resources/views/pages/auth/login.blade.php` e URL
 `http://127.0.0.1:8000/it/auth/login`.
 
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_tHEojd
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_OKKY4Q
->>>>>>> laraxot/dev
-=======
-<<<<<<< .merge_file_OKKY4Q
->>>>>>> .merge_file_pLezEu
->>>>>>> laraxot/dev:docs/login-page-status-2.md
 ---
 
 title: "LOGIN PAGE STATUS"
@@ -390,21 +354,6 @@ Password: password
 **Data**: 14 Ottobre 2025  
 **Confidence**: 💯 MASSIMA
 
-
-<<<<<<< .merge_file_tHEojd
-<<<<<<< HEAD
-=======
-=======
->>>>>>> .merge_file_NMvlcU
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-=======
->>>>>>> .merge_file_NMvlcU
->>>>>>> laraxot/dev
->>>>>>> .merge_file_pLezEu
 **Non e' pertinente a questo repository.** Questo progetto (`base_<nome progetto>_fila5`)
 usa il tema "Zero", non "Sixteen", e la pagina di login reale e' la classe
 nativa Filament `Filament\Auth\Pages\Login` servita dai panel Filament
@@ -419,9 +368,6 @@ expired" al login: vedi
 e https://github.com/laraxot/module_xot_fila5/issues/119 per la causa reale e
 il fix di questo repo.
 
-<<<<<<< HEAD:docs/login_page_status.md
-=======
 Contenuto originale rimosso perche' fuorviante: descriveva file/percorsi che
 non esistono in questo progetto e rischiava di far perdere tempo a chi lo
 avesse usato come riferimento.
->>>>>>> laraxot/dev:docs/login-page-status-2.md

@@ -10,7 +10,7 @@ module: Notify
 updated: 2026-11-23
 related:
   - ../../merge-conflicts-list.md
-  - ../../../../../../docs/wiki/how-to/git-merge-marker-sweep.md
+  - ../../../../../../bashscripts/ai/wiki/how-to/git-github.md#git-merge-marker-sweep
 ---
 
 # Lezioni merge — modulo Notify

@@ -1,14 +1,8 @@
-<<<<<<< HEAD
 ---
 title: "Implementazione Tailwind CSS nel Modulo Notify"
 type: note
 qmd: "tailwind implementation implementazione css notify"
 ---
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 # Implementazione Tailwind CSS nel Modulo Notify
 
 ## 1. Configurazione Base

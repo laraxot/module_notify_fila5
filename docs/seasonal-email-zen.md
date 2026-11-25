@@ -3,19 +3,7 @@ title: "seasonal email zen"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_P0uArG
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_LI108u
->>>>>>> laraxot/dev
 qmd: "seasonal email zen"
 issues: []
 discussions: []

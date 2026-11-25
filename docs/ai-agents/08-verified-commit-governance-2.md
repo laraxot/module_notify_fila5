@@ -38,6 +38,6 @@ Per i moduli o temi toccati bisogna avere:
 - `AGENTS.md`
 - `bashscripts/ai/.agents/rules/001-no-commit-without-testing.md`
 - `bashscripts/ai/.agents/rules/common/git-workflow.md`
-- `bashscripts/ai/.agents/guidelines/development-workflow.md`
+- `bashscripts/ai/wiki/guidelines/development-workflow.md`
 - `bashscripts/docs/COMMIT_AND_PUSH_RULE.md`
-- `bashscripts/ai/.agents/memories/verified-work-must-be-committed.md`
+- `bashscripts/ai/wiki/memories/git-hygiene-incidents.md`

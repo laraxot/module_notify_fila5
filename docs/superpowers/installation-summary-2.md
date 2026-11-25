@@ -3,19 +3,7 @@ title: "INSTALLATION SUMMARY"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD:docs/superpowers/INSTALLATION-SUMMARY.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_P0N11M
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_C1XLzb
->>>>>>> laraxot/dev:docs/superpowers/installation-summary-2.md
 qmd: "INSTALLATION SUMMARY"
 issues: []
 discussions: []
@@ -28,13 +16,6 @@ discussions: []
 > **Version**: v5.0.6  
 > **Platform**: Cursor
 
-<<<<<<< .merge_file_P0N11M
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_C1XLzb
 ---
 
 title: "INSTALLATION SUMMARY"
@@ -51,16 +32,6 @@ Successfully installed and configured the **Superpowers** agentic skills framewo
 
 ---
 
-<<<<<<< .merge_file_P0N11M
-<<<<<<< HEAD
-=======
-=======
-## 📋 Overview
-
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_C1XLzb
 ## ✅ Completed Tasks
 
 ### 1. Framework Installation

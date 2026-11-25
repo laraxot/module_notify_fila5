@@ -4,25 +4,7 @@ type: index
 tags: [notify, docs, ai-agents, split]
 module: Notify
 created: 2026-07-20
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_YGu3YJ
-<<<<<<< .merge_file_xCeLtZ
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_cKZnkE
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-updated: 2026-07-20
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_YGu3YJ
->>>>>>> .merge_file_rdSmFV
-=======
->>>>>>> .merge_file_cKZnkE
 qmd: "notify documentazione ai agents split index ai agents documentation index index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -51,23 +33,10 @@ This directory contains split documentation files for AI assistants used in the 
 
 **Original Files** (kept for backward compatibility):
 - [`AGENTS.md`](../../../../AGENTS.md): 5349 lines, comprehensive BMad agents + tasks
-<<<<<<< HEAD
-- [`docs/CLAUDE.md`](../../../../docs/CLAUDE.md): 833 lines, Laravel Boost guidelines
 - [`qwen.md`](../../../../qwen.md): 47 lines, Qwen output language rules
 - [`laravel/gemini.md`](../../../../laravel/gemini.md): 581 lines, Gemini-specific rules
 - [`AGENTS.md`](../../../../../AGENTS.md): 5349 lines, comprehensive BMad agents + tasks
 - [`docs/CLAUDE.md`](../../claude.md): 833 lines, Laravel Boost guidelines
-- [`qwen.md`](../../../../qwen.md): 47 lines, Qwen output language rules
-- [`laravel/gemini.md`](../../../../../gemini.md): 581 lines, Gemini-specific rules
-=======
-- [`../../../../Geo/docs/root-md-files/claude.md`](../../../../Geo/docs/root-md-files/claude.md): 833 lines, Laravel Boost guidelines
-- [`qwen-2.md`](../../wiki/integrations/_da-riconciliare/qwen-2.md): 47 lines, Qwen output language rules
-- [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../wiki/integrations/_da-riconciliare/gemini-2.md): 581 lines, Gemini-specific rules
-- [`AGENTS.md`](../../../../Lang/docs/wiki/agents-3.md): 5349 lines, comprehensive BMad agents + tasks
-- [`../../../../Geo/docs/root-md-files/claude.md`](../../claude.md): 833 lines, Laravel Boost guidelines
-- [`qwen-2.md`](../../wiki/integrations/_da-riconciliare/qwen-2.md): 47 lines, Qwen output language rules
-- [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../wiki/integrations/_da-riconciliare/gemini-2.md): 581 lines, Gemini-specific rules
->>>>>>> laraxot/dev
 
 ---
 
@@ -124,13 +93,7 @@ This directory contains split documentation files for AI assistants used in the 
 
 ## Laravel Boost (CLAUDE.md)
 
-<<<<<<< HEAD
-Split from [`docs/CLAUDE.md`](../../../../docs/CLAUDE.md):
 Split from [`docs/CLAUDE.md`](../../claude.md):
-=======
-Split from [`../../../../Geo/docs/root-md-files/claude.md`](../../../../Geo/docs/root-md-files/claude.md):
-Split from [`../../../../Geo/docs/root-md-files/claude.md`](../../claude.md):
->>>>>>> laraxot/dev
 
 | Section | File | Lines |
 |---------|----|----|
@@ -152,13 +115,7 @@ Split from [`../../../../Geo/docs/root-md-files/claude.md`](../../claude.md):
 
 ## Gemini Rules
 
-<<<<<<< HEAD
 Split from [`laravel/gemini.md`](../../../../laravel/gemini.md):
-Split from [`laravel/gemini.md`](../../../../../gemini.md):
-=======
-Split from [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../wiki/integrations/_da-riconciliare/gemini-2.md):
-Split from [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemini-2.md`](../../wiki/integrations/_da-riconciliare/gemini-2.md):
->>>>>>> laraxot/dev
 
 | Section | File | Lines |
 |---------|----|----|
@@ -175,11 +132,7 @@ Split from [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemi
 
 | File | Lines | Notes |
 |----|----|----|
-<<<<<<< HEAD
 | [qwen.md](../../../../qwen.md) | 47 | Too small to split: kept as single file |
-=======
-| [qwen-2.md](../../wiki/integrations/_da-riconciliare/qwen-2.md) | 47 | Too small to split: kept as single file |
->>>>>>> laraxot/dev
 
 ---
 
@@ -199,57 +152,11 @@ Split from [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemi
 - ← Back to [Project Root](../../)
 - ← Back to [Docs Index](../../docs/README.md)
 - ← Back to [agents-2.md](../../../../agents-2.md) (original)
-<<<<<<< .merge_file_YGu3YJ
-<<<<<<< .merge_file_xCeLtZ
-<<<<<<< HEAD
-- ← Back to [agents-2.md](../../../../agents-2.md) (original)
-=======
-<<<<<<< HEAD
-- ← Back to [agents-2.md](../../../../agents-2.md) (original)
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- ← Back to [AGENTS.md](../../../../AGENTS.md) (original)
-<<<<<<< HEAD
-- ← Back to [AGENTS.md](../../../../AGENTS.md) (original)
-- ← Back to [CLAUDE.md](../../../../docs/CLAUDE.md) (original)
 - ← Back to [gemini.md](../../../../laravel/gemini.md) (original)
 - ← Back to [Docs Index](../../README.md)
 - ← Back to [AGENTS.md](../../../../../AGENTS.md) (original)
-- ← Back to [AGENTS.md](../../../../../AGENTS.md) (original)
 - ← Back to [CLAUDE.md](../../claude.md) (original)
-- ← Back to [gemini.md](../../../../../gemini.md) (original)
 - ← Back to [qwen.md](../../../../qwen.md) (original)
-=======
->>>>>>> .merge_file_rdSmFV
-=======
-- ← Back to [AGENTS.md](../../../../AGENTS.md) (original)
->>>>>>> .merge_file_cKZnkE
-- ← Back to [CLAUDE.md](../../../../Geo/docs/root-md-files/claude.md) (original)
-- ← Back to [gemini-2.md](../../wiki/integrations/_da-riconciliare/gemini-2.md) (original)
-- ← Back to [Docs Index](../../README.md)
-- ← Back to [AGENTS.md](../../../../../AGENTS.md) (original)
-<<<<<<< .merge_file_YGu3YJ
-<<<<<<< .merge_file_xCeLtZ
-<<<<<<< HEAD
-- ← Back to [AGENTS.md](../../../../../AGENTS.md) (original)
-=======
-<<<<<<< HEAD
-- ← Back to [AGENTS.md](../../../../../AGENTS.md) (original)
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- ← Back to [AGENTS.md](../../../../../AGENTS.md) (original)
->>>>>>> .merge_file_rdSmFV
-=======
-- ← Back to [AGENTS.md](../../../../../AGENTS.md) (original)
->>>>>>> .merge_file_cKZnkE
-- ← Back to [CLAUDE.md](../../claude.md) (original)
-- ← Back to [gemini-2.md](../../wiki/integrations/_da-riconciliare/gemini-2.md) (original)
-- ← Back to [qwen-2.md](../../wiki/integrations/_da-riconciliare/qwen-2.md) (original)
->>>>>>> laraxot/dev
 
 ---
 
@@ -272,10 +179,5 @@ Split from [`laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/gemi
 ### Changelog
 | Date | Change | Author |
 |------|--------|--------|
-<<<<<<< HEAD
 | 2026-04-11 | Initial split of AGENTS.md, CLAUDE.md, gemini.md | Qwen |
 | 2026-04-11 | Initial split of AGENTS.md, CLAUDE.md, gemini.md | Qwen |
-=======
-| 2026-04-11 | Initial split of AGENTS.md, CLAUDE.md, gemini-2.md | Qwen |
-| 2026-04-11 | Initial split of AGENTS.md, CLAUDE.md, gemini-2.md | Qwen |
->>>>>>> laraxot/dev

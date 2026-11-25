@@ -3,25 +3,8 @@ title: "mcp tools"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_sHGO3y
-<<<<<<< .merge_file_CUypYJ
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_8OObwF
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_sHGO3y
->>>>>>> .merge_file_XBBEfA
-=======
->>>>>>> .merge_file_8OObwF
 qmd: "mcp tools"
 issues: []
 discussions: []
@@ -48,10 +31,6 @@ La configurazione MCP si trova in:
 ## 🔗 Link
 
 **Di ritorno:**
-<<<<<<< HEAD
 - → [CLAUDE.md - MCP Tools Section](../../CLAUDE.md)
-=======
-- → [CLAUDE.md - MCP Tools Section](../../../Geo/docs/root-md-files/claude.md)
->>>>>>> laraxot/dev
 - → [mcp.md](mcp.md)
 - → [INDEX](index.md)

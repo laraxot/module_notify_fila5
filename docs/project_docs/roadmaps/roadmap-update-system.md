@@ -3,19 +3,7 @@ title: "roadmap update system"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_FP5pKZ
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_UottiQ
->>>>>>> laraxot/dev
 qmd: "roadmap update system"
 issues: []
 discussions: []
@@ -159,10 +147,6 @@ class RoadmapMetricsUpdater
 **PHPStan**: [✅/🚧] Level [X] ([X] errori)  
 **Filament**: [✅/🚧] 4.x Compatibile  
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 ---
 
 title: "roadmap update system"
@@ -201,26 +185,6 @@ discussions: []
 [Success criteria and goals]
 
 ---
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
-=======
-## 🎯 MODULE OVERVIEW
-## ✅ COMPLETED FEATURES
-## 🚧 IN PROGRESS FEATURES
-## 📅 PLANNED FEATURES
-## 🛠️ TECHNICAL IMPROVEMENTS
-## 🎯 SUCCESS METRICS
-## 🛠️ IMPLEMENTATION PLAN
-## 🎯 IMMEDIATE NEXT STEPS
-## 🏆 SUCCESS CRITERIA
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 
 **Status**: [Status]  
 **Confidence Level**: [X]%  

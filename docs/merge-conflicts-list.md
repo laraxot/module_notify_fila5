@@ -3,19 +3,7 @@ title: "merge conflicts list"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_v8TCr7
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_Pk3aRl
->>>>>>> laraxot/dev
 qmd: "merge conflicts list"
 issues: []
 discussions: []

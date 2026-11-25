@@ -4,19 +4,7 @@ type: index
 tags: [notify, docs, project_docs, development, filament]
 module: Notify
 created: 2026-07-20
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_kQpt3R
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-07-20
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_H73PqQ
->>>>>>> laraxot/dev
 qmd: "notify documentazione project_docs development filament readme filament development guide index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -121,11 +109,7 @@ Widget personalizzati in Filament.
 
 - [Resource Rules](./resource-rules.md)
 - [Form Schema Conventions](./form-schema-conventions.md)
-<<<<<<< HEAD
 - [Best Practices](./best-practices.md)
-=======
-- [Best Practices](../../../../../Activity/docs/best-practices-3.md)
->>>>>>> laraxot/dev
 - [Form Components](./form-components.md)
 - [Form Validation](./form-validation.md)
 - [Translations](./translations.md)

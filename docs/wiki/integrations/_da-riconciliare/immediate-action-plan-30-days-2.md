@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/IMMEDIATE-ACTION-PLAN-30-DAYS.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_ipKspH
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_5g5otj
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/immediate-action-plan-30-days-2.md
 ---
 
 # 🚀 IMMEDIATE ACTION PLAN - 30 DAYS

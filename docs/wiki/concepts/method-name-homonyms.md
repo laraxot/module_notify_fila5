@@ -7,19 +7,7 @@ discussions: []
 title: "censimento omonimi metodi — modulo Notify"
 type: analysis
 module: Notify
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_caHf23
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-06-15
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_skyVnn
->>>>>>> laraxot/dev
 related:
   - ../../../../../../docs/wiki/method-name-homonym-census.md
   - ../../../../../../bashscripts/docs/method-homonym-census.json

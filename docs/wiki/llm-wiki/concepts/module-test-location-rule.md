@@ -8,14 +8,7 @@ updated: 2026-11-23
 tags: [testing, architecture, laraxot, bounded-context, ddd, modules]
 related:
   - concepts/laraxot-architecture.md
-<<<<<<< HEAD
 qmd: "test location rule"
-=======
-<<<<<<< HEAD
-qmd: "test location rule"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ---
 
 # Regola: I Test Appartengono al Modulo
@@ -75,8 +68,4 @@ come `laravel/Modules/<CurrentModule>/tests/Feature/`.
 
 - [[../../docs/wiki/concepts/laraxot-architecture]] — architettura DDD del progetto
 - [[concepts/laraxot-architecture]] — (quando disponibile a livello modulo)
-<<<<<<< HEAD
 - Vedi `testing-rules.md` in `docs/` per le regole di testing specifiche del modulo Notify
-=======
-- Vedi `testing-rules-2.md` in `docs/` per le regole di testing specifiche del modulo Notify
->>>>>>> laraxot/dev

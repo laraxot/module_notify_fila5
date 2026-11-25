@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/FARMSHOPS-INTEGRATION-COMPLETE.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_NirYmY
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_PamLsA
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/farmshops-integration-complete-2.md
 ---
 
 # 🗺️ FARMSHOPS.EU INTEGRATION - COMPLETE

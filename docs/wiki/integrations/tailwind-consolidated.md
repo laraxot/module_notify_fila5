@@ -63,17 +63,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -290,14 +283,6 @@ Ora i blade file usano le classi Tailwind:
 
 *Consolidated from: `tailwind-best-practices-implementazione-css-modulo-notify.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 1. Organizzazione del Codice
 
 ### 1.1 Struttura dei File
@@ -631,17 +616,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -969,14 +947,6 @@ Per una lista completa di tutti i collegamenti tra i README.md, consultare il fi
 
 *Consolidated from: `tailwind-best-practices-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 1. Organizzazione del Codice
 
 ### 1.1 Struttura dei File
@@ -1305,17 +1275,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1488,14 +1451,6 @@ document.querySelectorAll('.group').forEach(card => {
 
 *Consolidated from: `tailwind-blade-components-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 Questa guida mostra come creare Blade component riutilizzabili, accessibili e responsive usando pattern Tailwind CSS, secondo le best practice Webcrunch e le regole <nome progetto>.
 
 ---
@@ -1664,14 +1619,6 @@ document.querySelectorAll('.group').forEach(card => {
 
 *Consolidated from: `tailwind-components.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Introduzione
 
 Questo documento descrive i componenti UI utilizzati nel modulo Notify, basati sui componenti Filament. La migrazione a Filament garantisce:
@@ -1993,17 +1940,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -2262,17 +2202,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -2362,17 +2295,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -2486,14 +2412,6 @@ Tailwind CSS è un framework CSS utility-first che permette di costruire interfa
 
 *Consolidated from: `tailwind-css-webcrunch-approfondimento-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 Fonte: [Webcrunch Tailwind CSS Collection](https://webcrunch.com/collections/tailwind-css)
 
 ---
@@ -2603,14 +2521,6 @@ Tailwind CSS è un framework CSS utility-first che permette di costruire interfa
 
 *Consolidated from: `tailwind-css-webcrunch-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 Fonte: https://webcrunch.com/collections/tailwind-css
 
 ## Panoramica
@@ -2683,14 +2593,6 @@ La collezione "Tailwind CSS" di Webcrunch raccoglie tutorial, guide pratiche e a
 
 *Consolidated from: `tailwind-email-system.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 1. Configurazione Base
 
 ### 1.1 Setup Iniziale
@@ -3066,14 +2968,6 @@ Per una lista completa di tutti i collegamenti tra i README.md, consultare il fi
 
 *Consolidated from: `tailwind-forms.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Introduzione
 
 Questo documento descrive l'implementazione dei form nel modulo Notify utilizzando i componenti Filament. I form sono stati migrati da componenti custom a componenti Filament per garantire:
@@ -3348,14 +3242,6 @@ class NotificationForm extends Component implements HasForms
 
 *Consolidated from: `tailwind-implementation-implementazione-css-modulo-notify.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 1. Configurazione Base
 
 ### 1.1 Installazione
@@ -3708,17 +3594,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -4065,14 +3944,6 @@ Per una lista completa di tutti i collegamenti tra i README.md, consultare il fi
 
 *Consolidated from: `tailwind-implementation-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 1. Configurazione Base
 
 ### 1.1 Installazione
@@ -4408,14 +4279,6 @@ Per una lista completa di tutti i collegamenti tra i README.md, consultare il fi
 
 *Consolidated from: `tailwind-layouts.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Introduzione
 
 Questo documento descrive l'implementazione dei layout nel modulo Notify utilizzando i componenti Filament. I layout sono stati migrati da implementazioni custom a componenti Filament per garantire:
@@ -4707,14 +4570,6 @@ return [
 
 *Consolidated from: `tailwind-notifications.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Introduzione
 
 Il sistema di notifiche del modulo Notify è stato reimplementato utilizzando i componenti Filament per garantire:
@@ -5012,17 +4867,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -5124,14 +4972,6 @@ module.exports = {
 
 *Consolidated from: `tailwind-plugin-guide-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 Questa guida mostra come creare, documentare e integrare plugin custom Tailwind CSS per pattern condivisi (bottoni, alert, badge, ecc.) secondo le best practice Webcrunch e le regole <nome progetto>.
 
 ---
@@ -5230,14 +5070,6 @@ module.exports = {
 
 *Consolidated from: `tailwind-plugin.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 Questa guida mostra come creare, documentare e integrare plugin custom Tailwind CSS per pattern condivisi (bottoni, alert, badge, ecc.) secondo le best practice Webcrunch e le regole <nome progetto>.
 
 ---
@@ -5334,14 +5166,6 @@ module.exports = {
 
 *Consolidated from: `tailwind-best-practices-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 1. Organizzazione del Codice
 
 ### 1.1 Struttura dei File
@@ -5659,14 +5483,6 @@ Per una lista completa di tutti i collegamenti tra i README.md, consultare il fi
 
 *Consolidated from: `tailwind-blade-components-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 Questa guida mostra come creare Blade component riutilizzabili, accessibili e responsive usando pattern Tailwind CSS, secondo le best practice Webcrunch e le regole <nome progetto>.
 
 ---
@@ -5834,14 +5650,6 @@ document.querySelectorAll('.group').forEach(card => {
 
 *Consolidated from: `tailwind-css-webcrunch-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 Fonte: https://webcrunch.com/collections/tailwind-css
 
 ## Panoramica
@@ -5914,14 +5722,6 @@ La collezione "Tailwind CSS" di Webcrunch raccoglie tutorial, guide pratiche e a
 
 *Consolidated from: `tailwind-css-webcrunch-approfondimento-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 Fonte: [Webcrunch Tailwind CSS Collection](https://webcrunch.com/collections/tailwind-css)
 
 ---
@@ -6030,14 +5830,6 @@ Tailwind CSS è un framework CSS utility-first che permette di costruire interfa
 
 *Consolidated from: `tailwind-implementation-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 1. Configurazione Base
 
 ### 1.1 Installazione
@@ -6374,14 +6166,6 @@ Per una lista completa di tutti i collegamenti tra i README.md, consultare il fi
 
 *Consolidated from: `tailwind-plugin-guide-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 Questa guida mostra come creare, documentare e integrare plugin custom Tailwind CSS per pattern condivisi (bottoni, alert, badge, ecc.) secondo le best practice Webcrunch e le regole <nome progetto>.
 
 ---

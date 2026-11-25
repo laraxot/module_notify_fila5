@@ -1,19 +1,7 @@
 ---
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_y1DlCJ
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_dfXorS
->>>>>>> laraxot/dev
 qmd: "git conflict resolution"
 issues: []
 discussions: []

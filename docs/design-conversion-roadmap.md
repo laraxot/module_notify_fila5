@@ -3,36 +3,8 @@ title: "DESIGN CONVERSION ROADMAP"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_gecNqH
-<<<<<<< .merge_file_0I0M5U
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_aJ4oCZ
-=======
->>>>>>> .merge_file_waHzXm
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_gecNqH
-<<<<<<< .merge_file_0I0M5U
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_aJ4oCZ
-=======
->>>>>>> .merge_file_waHzXm
->>>>>>> laraxot/dev
 qmd: "DESIGN CONVERSION ROADMAP"
 issues: []
 discussions: []
@@ -40,36 +12,12 @@ discussions: []
 
 # Design Comuni Conversion Roadmap
 
-<<<<<<< HEAD
-=======
-> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
-> arrivano nella document root con un symlink, non con una copia. Per il
-> procedimento valido vedi
-> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
-> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
-
->>>>>>> laraxot/dev
 **Status**: 🟢 Phase 1 Complete - Visual Parity Assessment Done
 **Last Updated**: 2026-04-03
 **Target**: Make all 54 test pages visually identical to Design Comuni reference using Tailwind CSS + Alpine.js
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 ---
 
-<<<<<<< HEAD
-=======
-title: "DESIGN CONVERSION ROADMAP"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "DESIGN CONVERSION ROADMAP"
-issues: []
-discussions: []
->>>>>>> laraxot/dev
 ## 📊 Executive Summary
 
 ### Current State
@@ -94,15 +42,6 @@ discussions: []
 - **Total**: 3-4 weeks (with parallel teams)
 
 ---
-<<<<<<< HEAD
-=======
-=======
-## 📊 Executive Summary
-### Current State
-### Key Metrics
-### Time Estimate
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 
 ## 🎯 Phase Breakdown
 
@@ -149,7 +88,6 @@ discussions: []
 - [ ] CSS difference analysis
 - [ ] Identify container/section spacing issues
 - [ ] Apply targeted fixes
-<<<<<<< HEAD
 - [ ] Build and verify (npm run build && npm run copy)
 - [ ] Cross-browser testing
 
@@ -496,9 +434,6 @@ Then pick issue #1 and get coding! 🚀
 - [ ] Identify container/section spacing issues
 - [ ] Apply targeted fixes
 - [ ] Build and verify (npm run build && npm run copy)
-=======
-- [ ] Build and verify (npm run build)
->>>>>>> laraxot/dev
 - [ ] Cross-browser testing
 
 **Expected Outcome**: 15 total pages at 95%+ visual parity (28% conversion complete)
@@ -547,45 +482,7 @@ laravel/Themes/Sixteen/docs/pages/<page-name>/
 ### Theme-Level
 ```
 laravel/Themes/Sixteen/docs/
-<<<<<<< HEAD
 ├── index.md                                    # Main index
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_gecNqH
-<<<<<<< .merge_file_0I0M5U
-├── index-2.md                                    # Main index
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-├── index.md                                    # Main index
-=======
-<<<<<<< HEAD
-├── index-2.md                                    # Main index
-=======
-├── index.md                                    # Main index
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-├── index-2.md                                    # Main index
-=======
-├── index.md                                    # Main index
-=======
-<<<<<<< HEAD
-├── index-2.md                                    # Main index
-=======
-├── index.md                                    # Main index
->>>>>>> .merge_file_aJ4oCZ
-=======
-├── index.md                                    # Main index
-=======
-<<<<<<< HEAD
-├── index-2.md                                    # Main index
-=======
-├── index.md                                    # Main index
->>>>>>> .merge_file_waHzXm
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ├── COMPLETE-VISUAL-PARITY-REPORT.md          # All 54 pages
 ├── PRIORITY-MATRIX.json                       # Workload planning
 ├── visual-parity-data.json                    # Machine-readable data
@@ -627,11 +524,7 @@ cd laravel/Themes/Sixteen
 npm run build
 
 # Copy to public
-<<<<<<< HEAD
 npm run copy
-=======
-# niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
->>>>>>> laraxot/dev
 
 # View reports
 cat laravel/Themes/Sixteen/docs/COMPLETE-VISUAL-PARITY-REPORT.md
@@ -659,11 +552,7 @@ gh issue list --repo laraxot/base_fixcity_fila5 --label "priority:critical"
 2. **Screenshot** → Compare local vs reference side-by-side
 3. **Identify** → Document CSS changes needed (spacing, colors, layout)
 4. **Modify** → Edit `laravel/Themes/Sixteen/resources/css/app.css`
-<<<<<<< HEAD
 5. **Build** → Run `npm run build && npm run copy`
-=======
-5. **Build** → Run `npm run build`
->>>>>>> laraxot/dev
 6. **Test** → View page at http://127.0.0.1:8000/it/tests/<page>
 7. **Verify** → Take screenshot, compare with reference
 8. **Iterate** → Repeat steps 3-7 until visual parity achieved
@@ -678,11 +567,7 @@ gh issue list --repo laraxot/base_fixcity_fila5 --label "priority:critical"
 ```bash
 cd laravel/Themes/Sixteen
 npm run build    # ~2 seconds
-<<<<<<< HEAD
 npm run copy     # ~1 second
-=======
-# niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
->>>>>>> laraxot/dev
 # New CSS hash appears in output (e.g., app-DCbieyUp.css)
 ```
 
@@ -768,11 +653,7 @@ open laravel/Themes/Sixteen/docs/pages/persona/DETAILED-ANALYSIS.md
 
 1. **No Bootstrap Italia** - Use only Tailwind CSS + Alpine.js
 2. **CSS-Only Fixes** - Modify only CSS/JS, not HTML templates (unless absolutely needed)
-<<<<<<< HEAD
 3. **Build & Copy** - Always run `npm run build && npm run copy` to test changes
-=======
-3. **Build & Copy** - Always run `npm run build` to test changes
->>>>>>> laraxot/dev
 4. **Screenshots** - Compare local vs reference using same viewport (1920px default)
 5. **Git Commits** - Include screenshot comparisons in commit descriptions
 6. **Parallel Work** - Pages are independent, can be worked on simultaneously
@@ -814,29 +695,3 @@ node bashscripts/github/create-design-issues.mjs
 ```
 
 Then pick issue #1 and get coding! 🚀
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_gecNqH
-<<<<<<< .merge_file_0I0M5U
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-
-=======
->>>>>>> laraxot/dev
->>>>>>> .merge_file_aJ4oCZ
-=======
-
-=======
->>>>>>> laraxot/dev
->>>>>>> .merge_file_waHzXm
->>>>>>> laraxot/dev

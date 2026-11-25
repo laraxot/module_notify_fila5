@@ -7,19 +7,7 @@ module: Notify
 type: note
 tags: [xot-5.39, riconciliazione, docs-ownership]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/METODI-DUPLICATI-ANALISI-GLOBALE.DIVERGENZA.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_Lfp6OD
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_s7cpxG
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/metodi-duplicati-analisi-globale-2.divergenza.md
 ---
 
 # Divergenza: `METODI_DUPLICATI_ANALISI_GLOBALE.md`

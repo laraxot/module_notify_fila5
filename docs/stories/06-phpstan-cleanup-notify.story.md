@@ -5,26 +5,9 @@ status: done
 priority: medium
 module: Notify
 created: 2026-10-06
-<<<<<<< HEAD
 updated: 2026-11-23
 tags: [notify, phpstan, enum, push, notification-log]
 qmd: "06 phpstan cleanup notify story scopo"
-=======
-<<<<<<< .merge_file_2XV6Am
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-10-06
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_qXRSUO
-tags: [notify, phpstan, enum, push, notification-log]
-<<<<<<< HEAD
-qmd: "06 phpstan cleanup notify story scopo"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ---
 
 # [STORY] PHPStan cleanup Notify

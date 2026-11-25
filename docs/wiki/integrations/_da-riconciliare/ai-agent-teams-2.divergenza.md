@@ -7,19 +7,7 @@ module: Notify
 type: note
 tags: [xot-5.39, riconciliazione, docs-ownership]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/AI-AGENT-TEAMS.DIVERGENZA.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_EHDDNw
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_dUX27k
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/ai-agent-teams-2.divergenza.md
 ---
 
 # Divergenza: `AI_AGENT_TEAMS.md`

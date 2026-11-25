@@ -4,29 +4,7 @@ type: index
 tags: [notify, docs, notifications]
 module: Notify
 created: 2026-07-20
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_WAjKWN
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_8qCedb
-updated: 2026-07-20
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_WAjKWN
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_8qCedb
->>>>>>> laraxot/dev
 qmd: "notify documentazione notifications index indice documentazione notifiche index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -44,91 +22,26 @@ status: draft
 
 ## Collegamenti Correlati
 - [Indice Documentazione Notify](../index.md)
-<<<<<<< HEAD
 - [README Modulo Notify](../README.md)
 - [Documentazione Generale <nome progetto>](../../../../../../docs/README.md)
-- [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_WAjKWN
-=======
-- [README Modulo Notify](../README.md)
-- [Documentazione Generale <nome progetto>](../../../../../../docs/README.md)
-- [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
-=======
-<<<<<<< .merge_file_OQ5uaP
->>>>>>> .merge_file_8qCedb
-- [README Modulo Notify](../readme.md)
-- [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
-- [Documentazione Generale Quaeris](../../../../../../docs/readme.md)
-=======
-<<<<<<< .merge_file_WAjKWN
-<<<<<<< HEAD
-<<<<<<< HEAD
-- [README Modulo Notify](../README.md)
-- [Documentazione Generale <nome progetto>](../../../../../../docs/README.md)
-- [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
-=======
-<<<<<<< .merge_file_OQ5uaP
-- [README Modulo Notify](../readme.md)
-- [Documentazione Generale Quaeris](../../../../../../docs/readme.md)
-=======
-=======
->>>>>>> .merge_file_8qCedb
-- [README Modulo Notify](../README.md)
-- [Documentazione Generale <nome progetto>](../../../../../../docs/README.md)
-- [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
->>>>>>> .merge_file_sLnj1e
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_WAjKWN
-=======
-- [README Modulo Notify](../README.md)
-- [Documentazione Generale <nome progetto>](../../../../../../docs/README.md)
-- [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_8qCedb
->>>>>>> laraxot/dev
 - [Collegamenti Documentazione](../../../../../../docs/collegamenti-documentazione.md)
 
 ## Guida Implementazione
-- [Guida Implementazione Notifiche](./notifications-implementation-guide-2.md) - Guida generale all'implementazione delle notifiche
-- [Notifiche Multi-Canale](./multi-channel-notifications-2.md) - Implementazione di notifiche su più canali
-- [Errori Comuni da Evitare](./errori-comuni-da-evitare-2.md) - Problemi comuni e come evitarli
 
 ## Canali di Notifica
 
 ### SMS
-- [Implementazione SMS Dettagliata](./sms-implementation-details-2.md) - Dettagli implementativi per il canale SMS
-- [Configurazione Provider SMS](./sms-provider-configuration-2.md) - Configurazione dei provider SMS
-- [Implementazione Netfun SMS](./netfun-sms-implementation-2.md) - Implementazione specifica per il provider Netfun
 
 ### Telegram
-- [Guida Notifiche Telegram](./telegram-notifications-guide-2.md) - Implementazione delle notifiche Telegram
 
 ## Architettura e Pattern
-<<<<<<< HEAD
 - [Factory Pattern per Provider](../factory_pattern_analysis.md) - Analisi del pattern Factory per i provider
 - [Provider vs DTO](../channel_vs_dto_provider_selection.md) - Selezione tra provider e DTO
-=======
-- [Factory Pattern per Provider](../factory-pattern-analysis-2.md) - Analisi del pattern Factory per i provider
-- [Provider vs DTO](../channel-vs-dto-provider-selection-2.md) - Selezione tra provider e DTO
->>>>>>> laraxot/dev
-- [Factory Pattern per Provider](../factory-pattern-analysis.md) - Analisi del pattern Factory per i provider
-- [Provider vs DTO](../channel-vs-dto-provider-selection.md) - Selezione tra provider e DTO
-- [Architettura Provider](../provider-actions-architecture-2.md) - Architettura delle azioni provider
 
 ## Documentazione Correlata
-<<<<<<< HEAD
 - [Implementazione SMS](../sms_implementation.md) - Panoramica dell'implementazione SMS
 - [Canale WhatsApp](../whatsapp_channel.md) - Documentazione del canale WhatsApp
 - [Canale Telegram](../telegram_channel.md) - Documentazione del canale Telegram
-=======
-- [Implementazione SMS](../sms-implementation-2.md) - Panoramica dell'implementazione SMS
-- [Canale WhatsApp](../whatsapp-channel-2.md) - Documentazione del canale WhatsApp
-- [Canale Telegram](../telegram-channel-2.md) - Documentazione del canale Telegram
->>>>>>> laraxot/dev
 
 ## Note Importanti
 - <nome progetto> utilizza il pattern Factory per la creazione delle azioni di invio messaggi

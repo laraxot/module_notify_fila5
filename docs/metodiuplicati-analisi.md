@@ -3,19 +3,7 @@ title: "metodiuplicati analisi"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_6lRGj1
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_Gv6Kpg
->>>>>>> laraxot/dev
 qmd: "metodiuplicati analisi"
 issues: []
 discussions: []
@@ -27,10 +15,6 @@ discussions: []
 **Versione**: 2.0 ULTIMATE  
 **Confidenza**: 99.9% (Dati Reali dal Codice)
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 ---
 
 title: "metodiuplicati analisi"
@@ -60,14 +44,6 @@ Analisi **REALE e APPROFONDITA** di **18 moduli** + **2 temi** del framework Lar
 
 ---
 
-<<<<<<< HEAD
-=======
-=======
-## 🎯 Executive Summary
-### Dati Chiave (VERIFICATI)
-
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 📊 ANALISI QUANTITATIVA REALE
 
 ### BaseModel - Confronto Reale

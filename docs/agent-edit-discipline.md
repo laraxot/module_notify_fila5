@@ -4,47 +4,9 @@ created: 2026-09-26
 qmd: "agent edit discipline"
 issues: []
 discussions: []
-<<<<<<< HEAD
 title: "agent edit discipline: puntatore"
 type: reference
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-title: "agent edit discipline: puntatore"
-type: reference
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-title: "agent edit discipline: puntatore"
-type: reference
-updated: 2026-11-23
-=======
-title: agent edit discipline: puntatore
-type: reference
-<<<<<<< HEAD
-<<<<<<< .merge_file_7WT3Z8
-<<<<<<< .merge_file_WDUWnI
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_N0pC0l
-=======
->>>>>>> .merge_file_EjkGRq
-updated: 2026-05-19
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_7WT3Z8
-<<<<<<< .merge_file_WDUWnI
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_N0pC0l
-=======
->>>>>>> .merge_file_EjkGRq
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 status: draft
 ---
 
@@ -55,7 +17,7 @@ Stub **DRY**: policy nella wiki di progetto; discussione e ragionamenti in GitHu
 ## Link operativi (relativi al repo)
 
 - Regola canonica: [../../../../docs/wiki/rules/validation-post-edit-rule.md](../../../../docs/wiki/rules/validation-post-edit-rule.md)
-- How-to issue ↔ wiki: [../../../../docs/wiki/how-to/github-issue-agent-discipline.md](../../../../docs/wiki/how-to/github-issue-agent-discipline.md)
+- How-to issue ↔ wiki: [../../../../bashscripts/ai/wiki/how-to/git-github.md#github-issue-agent-discipline](../../../../bashscripts/ai/wiki/how-to/git-github.md#github-issue-agent-discipline)
 - Prompt LLM: [../../../../bashscripts/tools/prompts/llm-wiki.txt](../../../../bashscripts/tools/prompts/llm-wiki.txt) §3 (FLVP)
 
 ## Perché questo file

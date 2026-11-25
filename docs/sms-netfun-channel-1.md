@@ -3,19 +3,7 @@ title: "sms netfun channel 1"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_TrJ5kz
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_ACqQ09
->>>>>>> laraxot/dev
 qmd: "sms netfun channel 1"
 issues: []
 discussions: []
@@ -26,19 +14,8 @@ discussions: []
 ## Introduzione
 Questa guida spiega come integrare il provider Netfun come canale custom per l'invio di SMS in Laravel, seguendo le best practice del framework e sfruttando il pacchetto [`spatie/laravel-queueable-action`](https://github.com/spatie/laravel-queueable-action) per la gestione asincrona.
 
-<<<<<<< HEAD
 > **IMPORTANTE**: Prima di procedere, assicurati che la [configurazione richiesta per Netfun](./netfun_config_requirements.md) sia stata completata correttamente nel file `config/sms.php` del modulo Notify.
-=======
-> **IMPORTANTE**: Prima di procedere, assicurati che la [configurazione richiesta per Netfun](./netfun-config-requirements-2.md) sia stata completata correttamente nel file `config/sms.php` del modulo Notify.
->>>>>>> laraxot/dev
 
-<<<<<<< .merge_file_TrJ5kz
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_ACqQ09
 ---
 
 title: "sms netfun channel 1"
@@ -139,11 +116,7 @@ $response = Http::post($endpoint, $payload);
 
 ### 1.2. Configurazione
 
-<<<<<<< HEAD
 **IMPORTANTE**: Il modulo Notify attualmente utilizza l'autenticazione username/password per Netfun, non l'autenticazione API key descritta qui. Per dettagli sui metodi di autenticazione supportati, consultare la [documentazione sui metodi di autenticazione Netfun](./netfun_authentication_methods.md).
-=======
-**IMPORTANTE**: Il modulo Notify attualmente utilizza l'autenticazione username/password per Netfun, non l'autenticazione API key descritta qui. Per dettagli sui metodi di autenticazione supportati, consultare la [documentazione sui metodi di autenticazione Netfun](./netfun-authentication-methods-2.md).
->>>>>>> laraxot/dev
 
 Configurazione con API key in `config/sms.php` (documentata ma non implementata nel modulo):
 
@@ -176,19 +149,6 @@ NETFUN_SENDER=YourSender
 
 ---
 
-<<<<<<< .merge_file_TrJ5kz
-<<<<<<< HEAD
-=======
-=======
-## 1. Creazione del Channel Netfun
-### 1.1. Struttura del Channel
-#### Invio Batch Multiplo
-### 1.2. Configurazione
-
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_ACqQ09
 ## 2. Creazione della Queueable Action (Spatie)
 
 Crea la action in `app/Actions/SendNetfunSmsAction.php`:

@@ -3,21 +3,7 @@ title: "use models not db table"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_3jDgvC
-<<<<<<< .merge_file_j5a2dx
 updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_ceOitE
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_3jDgvC
->>>>>>> .merge_file_bjb9ms
-=======
->>>>>>> .merge_file_ceOitE
 qmd: "use models not db table"
 issues: []
 discussions: []
@@ -25,54 +11,11 @@ discussions: []
 
 # 🔴 USE MODELS, NOT DB::TABLE() - CRITICAL RULE
 
-**Path**: `.agents/docs/rules/use-models-not-db-table.md`  
+**Path**: `bashscripts/ai/.agents/docs/architecture-rules.md#use-models-not-db-table`  
 **Last Updated**: 2026-03-26  
 **Status**: ✅ CRITICAL RULE  
 **Priority**: BLOCKER
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
----
-
-title: "use models not db table"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "use models not db table"
-issues: []
-discussions: []
-## 🎯 The Rule
-
-> **MAI** usare `DB::table()` quando esiste un **MODELLO**.
-> **SEMPRE** usare i **MODelli Eloquent** per query database.
-
-**Example**:
-```php
-// ❌ SBAGLIATO - DB::table() quando esiste il modello
-$betHistories = DB::table('bet_histories')
-    ->where('predict_id', $predict->id)
-    ->where('forecast_id', $forecast->id)
-    ->get();
-
-// ✅ CORRETTO - Usa il MODELLO
-$betHistories = BetHistory::query()
-    ->where('predict_id', $predict->id)
-    ->where('forecast_id', $forecast->id)
-    ->get();
-```
-
----
-
-<<<<<<< HEAD
-=======
-=======
-## 🎯 The Rule
-
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 🧠 The WHY (5 Levels)
 
 ### Level 1: Type Safety ❌
@@ -224,27 +167,7 @@ Rating::query()->...
 ## 🔗 Related Documentation
 
 ### AI Agents Docs
-<<<<<<< HEAD
 - **[Rules Index](00-index.md)** - All rules
-=======
-<<<<<<< .merge_file_3jDgvC
-<<<<<<< .merge_file_j5a2dx
-=======
->>>>>>> laraxot/dev
-- **[Rules Index](00-index.md)** - All rules
->>>>>>> .merge_file_bjb9ms
-- **[Rules Index](00-index.md)** - All rules
-<<<<<<< HEAD
-- **[Rules Index](00-index.md)** - All rules
-=======
-<<<<<<< HEAD
-=======
-- **[Rules Index](00-index.md)** - All rules
->>>>>>> .merge_file_ceOitE
-- **[Rules Index](00-index.md)** - All rules
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 - **[XotBase Extension Rule](xotbase-extension-rule.md)** - XotBase philosophy
 - **[Reusable Components](../guidelines/reusable-components-philosophy.md)** - DRY+KISS
 

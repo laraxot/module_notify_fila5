@@ -45,17 +45,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -301,14 +294,7 @@ class TemplateControllerTest extends TestCase
 
 *Consolidated from: `implementation-guide.md`*
 
-<<<<<<< HEAD
 
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Setup Iniziale
 
 ### 1. Installazione Dipendenze
@@ -549,14 +535,6 @@ class TemplateControllerTest extends TestCase
 
 *Consolidated from: `implementation-pratica.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 1. Setup Iniziale
 
 ### 1.1 Installazione Dipendenze
@@ -1354,17 +1332,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1387,17 +1358,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1421,17 +1385,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1715,17 +1672,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1953,10 +1903,6 @@ L'implementazione del design system per i comuni italiani è stata completata co
 
 Il progetto è ora pronto per il deployment e l'utilizzo in produzione, con un sistema completo e professionale per la gestione delle segnalazioni comunali.
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 
 
 
@@ -1964,25 +1910,12 @@ Il progetto è ora pronto per il deployment e l'utilizzo in produzione, con un s
 
 
 
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ---
 
 ## implementation
 
 *Consolidated from: `implementation.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Setup Iniziale
 
 ### 1. Installazione Dipendenze
@@ -2223,14 +2156,6 @@ class TemplateControllerTest extends TestCase
 
 *Consolidated from: `implementation_guide.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Setup Iniziale
 
 ### 1. Installazione Dipendenze
@@ -2485,17 +2410,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 

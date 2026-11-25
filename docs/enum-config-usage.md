@@ -3,25 +3,8 @@ title: "enum config usage"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_xzeaio
-<<<<<<< .merge_file_PC1rlr
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_XNgyAm
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_xzeaio
->>>>>>> .merge_file_qwqqe9
-=======
->>>>>>> .merge_file_XNgyAm
 qmd: "enum config usage"
 issues: []
 discussions: []

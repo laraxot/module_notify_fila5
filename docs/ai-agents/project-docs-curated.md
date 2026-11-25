@@ -3,25 +3,8 @@ title: "project docs curated"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_Evs9qN
-<<<<<<< .merge_file_gWhM3Z
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_zNaDck
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_Evs9qN
->>>>>>> .merge_file_FlffI3
-=======
->>>>>>> .merge_file_zNaDck
 qmd: "project docs curated"
 issues: []
 discussions: []
@@ -34,9 +17,9 @@ Questa mappa e una vista operativa "figlia" della documentazione ufficiale del p
 
 ## Fonti primarie (ufficiali)
 
-- `.agents/docs/index.md`
-- `.agents/docs/filament-patterns.md`
-- `.agents/docs/critical-rules.md`
+- `bashscripts/ai/.agents/docs/00-INDEX.md`
+- `bashscripts/ai/.agents/docs/filament-charts.md#filament-patterns`
+- `bashscripts/ai/.agents/docs/architecture-rules.md#critical-rules`
 - `laravel/Modules/<nome progetto>/docs/index.md`
 - `laravel/Modules/Xot/docs/README.md`
 

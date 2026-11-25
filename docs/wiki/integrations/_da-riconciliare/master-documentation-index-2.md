@@ -7,29 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/MASTER-DOCUMENTATION-INDEX.md
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_0HLF4J
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_yUgMti
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_0HLF4J
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_yUgMti
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/master-documentation-index-2.md
 ---
 
 # 📚 Master Documentation Index
@@ -43,77 +21,24 @@ updated: 2026-11-23
 ## 🎯 Quick Navigation
 
 ### Per Nuovi Arrivati
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/MASTER-DOCUMENTATION-INDEX.md
 1. [Zen of Documentation](./zen_of_documentation.md) - Filosofia e principi
 2. [Documentation Governance](./documentation_governance.md) - Regole e standard
 3. [Multi-Agent Collaboration](./multi_agent_collaboration.md) - Come lavorare con AI agents
 
 ### Per Sviluppatori
 - [Architecture Overview](./architecture/README.md)
-- [Getting Started](./getting_started.md)
-=======
-1. [Zen of Documentation](./zen-of-documentation-3.md) - Filosofia e principi
-2. [Documentation Governance](./documentation-governance-3.md) - Regole e standard
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_0HLF4J
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_yUgMti
-3. [Multi-Agent Collaboration](./multi-agent-collaboration-2.md) - Come lavorare con AI agents
 
 ### Per Sviluppatori
-- [Architecture Overview](./architecture/README.md)
 - [Getting Started](../../../getting-started.md)
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/master-documentation-index-2.md
 - [Coding Standards](./conventions/README.md)
 
 ### Per AI Agents
 - [Project Context](./project/project.md)
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/MASTER-DOCUMENTATION-INDEX.md
 - [Agent Coordination](./multi_agent_collaboration.md)
-=======
-- [Agent Coordination](./multi-agent-collaboration-2.md)
-<<<<<<< .merge_file_0HLF4J
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> .merge_file_yUgMti
-3. [Multi-Agent Collaboration](../../../multi-agent-collaboration-2.md) - Come lavorare con AI agents
 
 ### Per Sviluppatori
-- [Architecture Overview](./architecture/README.md)
-- [Getting Started](./getting-started-2.md)
-- [Coding Standards](./conventions/README.md)
 
 ### Per AI Agents
-- [Project Context](./project/project-2.md)
-- [Agent Coordination](../../../multi-agent-collaboration-2.md)
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_0HLF4J
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-=======
->>>>>>> .merge_file_yUgMti
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/master-documentation-index-2.md
 - [OpenViking Context](../bashscripts/ai/openviking.md)
 
 ---
@@ -134,42 +59,12 @@ updated: 2026-11-23
 
 ### 📋 Standards
 - [Coding Conventions](./conventions/README.md)
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/MASTER-DOCUMENTATION-INDEX.md
 - [Documentation Standards](./documentation_governance.md)
-=======
-- [Documentation Standards](./documentation-governance-3.md)
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/master-documentation-index-2.md
 - [Git Workflow](./conventions/git-workflow.md)
 - [Naming Conventions](./conventions/naming.md)
 
 ### 🤖 AI Tools
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/MASTER-DOCUMENTATION-INDEX.md
 - [Multi-Agent Guide](./multi_agent_collaboration.md)
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_0HLF4J
-- [Multi-Agent Guide](./multi-agent-collaboration-2.md)
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_yUgMti
-- [Multi-Agent Guide](../../../multi-agent-collaboration-2.md)
-=======
-<<<<<<< HEAD
-- [Multi-Agent Guide](./multi-agent-collaboration-2.md)
-=======
-- [Multi-Agent Guide](../../../multi-agent-collaboration-2.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_0HLF4J
-=======
-- [Multi-Agent Guide](./multi-agent-collaboration-2.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_yUgMti
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/master-documentation-index-2.md
 - [BMAD Framework](./bmad/README.md)
 - [GSD Workflow](./gsd/README.md)
 - [NotebookLM](./notebooklm/README.md)
@@ -251,11 +146,7 @@ find docs -name "*.md" | xargs grep -l "keyword"
 ### 1. Zen of Documentation
 - **Goal**: Ridurre duplicazione e migliorare qualità
 - **Status**: 🟡 In Progress
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/MASTER-DOCUMENTATION-INDEX.md
 - **Docs**: [ZEN_OF_DOCUMENTATION.md](./zen_of_documentation.md)
-=======
-- **Docs**: [ZEN_OF_DOCUMENTATION.md](./zen-of-documentation-3.md)
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/master-documentation-index-2.md
 - **Owner**: Multi-Agent Team
 
 ### 2. Multi-Block JSON Conversion
@@ -307,42 +198,8 @@ openviking get-context --query="documentation"
 4. Coordina tramite BMAD threads
 
 ### Per Contribuire
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/MASTER-DOCUMENTATION-INDEX.md
 1. Leggi [Documentation Governance](./documentation_governance.md)
 2. Segui [Zen of Documentation](./zen_of_documentation.md)
-1. Leggi [Documentation Governance](./documentation_governance.md)
-2. Segui [Zen of Documentation](./zen_of_documentation.md)
-1. Leggi [Documentation Governance](./documentation_governance.md)
-2. Segui [Zen of Documentation](./zen_of_documentation.md)
-=======
-1. Leggi [Documentation Governance](./documentation-governance-3.md)
-2. Segui [Zen of Documentation](./zen-of-documentation-3.md)
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_0HLF4J
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_yUgMti
-1. Leggi [Documentation Governance](./documentation-governance-3.md)
-2. Segui [Zen of Documentation](./zen-of-documentation-3.md)
-1. Leggi [Documentation Governance](./documentation-governance-3.md)
-2. Segui [Zen of Documentation](./zen-of-documentation-3.md)
-<<<<<<< .merge_file_0HLF4J
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_yUgMti
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/master-documentation-index-2.md
 3. Aggiorna questo indice
 4. Esegui quality checks
 

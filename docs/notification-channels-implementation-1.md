@@ -3,19 +3,7 @@ title: "notification channels implementation 1"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_x2BRpR
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_tp3omG
->>>>>>> laraxot/dev
 qmd: "notification channels implementation 1"
 issues: []
 discussions: []
@@ -172,11 +160,6 @@ L'implementazione dei canali di notifica  segue un'architettura coerente e ben s
 ## Collegamenti a Documentazione Correlata
 - [Modulo di Notifica](./index.md)
 - [Panoramica dell'Architettura](./architecture.md)
-<<<<<<< HEAD
 - [Modelli di Email](./email_templates.md)
 - [Implementazione SMS](./sms_implementation.md)
-=======
-- [Modelli di Email](./email-templates-2.md)
-- [Implementazione SMS](./sms-implementation-2.md)
->>>>>>> laraxot/dev
 - [Risoluzione dei Problemi](./troubleshooting.md)

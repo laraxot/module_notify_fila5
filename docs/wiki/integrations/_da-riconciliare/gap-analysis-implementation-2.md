@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/GAP-ANALYSIS-IMPLEMENTATION.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_WbCWzf
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_0DwUnJ
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/gap-analysis-implementation-2.md
 ---
 
 # 🔍 NOTIFY - GAP ANALYSIS & IMPLEMENTATION PLAN

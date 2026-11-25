@@ -3,19 +3,7 @@ title: "riepilogo risoluzione conflitti backup"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_spUTwZ
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_rTiG9U
->>>>>>> laraxot/dev
 qmd: "riepilogo risoluzione conflitti backup"
 issues: []
 discussions: []
@@ -113,11 +101,7 @@ status: draft
 ### Riferimenti
 - [Regole Globali Progetto](./README.md)
 - [Convenzioni Naming](./guides/naming-conventions.md)
-<<<<<<< HEAD
 - [Best Practices DRY + KISS](./guides/best-practices.md)
-=======
-- [Best Practices DRY + KISS](../../../Activity/docs/best-practices-3.md)
->>>>>>> laraxot/dev
 - [Best Practices DRY + KISS](../best-practices.md)
 
 ## Prossimi Passi

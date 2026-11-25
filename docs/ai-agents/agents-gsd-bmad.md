@@ -3,35 +3,7 @@ title: "agents gsd bmad"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_ph5MI5
-<<<<<<< .merge_file_8ZWKKr
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_39XlYh
-=======
->>>>>>> .merge_file_PxJRsb
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_ph5MI5
-<<<<<<< .merge_file_8ZWKKr
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_39XlYh
-=======
->>>>>>> .merge_file_PxJRsb
->>>>>>> laraxot/dev
 qmd: "agents gsd bmad"
 issues: []
 discussions: []
@@ -67,45 +39,11 @@ $gsd-quick "task"
 - [GSD GitHub](https://github.com/gsd-build/get-shit-done)
 - [GSD Docs](https://gsd-build-get-shit-done.mintlify.app/)
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
----
-
-title: "agents gsd bmad"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agents gsd bmad"
-issues: []
-discussions: []
->>>>>>> laraxot/dev
 ## BMAD (Breakthrough Method for Agile AI-Driven Development)
 ### Moduli BMAD
 ### Comandi
 # Con bmad-help skill in agente AI
 ### Documentazione
-<<<<<<< HEAD
-=======
-- [BMAD GitHub](https://github.com/bmad-code-org/BMAD-METHOD)
-- [BMAD Docs](https://docs.bmad-method.org/)
-
----
-<<<<<<< HEAD
-=======
-=======
-## BMAD (Breakthrough Method for Agile AI-Driven Development)
-### Moduli BMAD
-### Comandi
-# Con bmad-help skill in agente AI
-### Documentazione
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 
 ## Quando Usare GSD vs BMAD
 
@@ -140,17 +78,10 @@ discussions: []
 ### Workflow
 
 1. **Leggere prima** [gsd-and-bmad-workflow.md](../../docs/project/gsd-and-bmad-workflow.md)
-<<<<<<< HEAD
 2. **Verificare** `.planning/STATE.md` per stato corrente
 3. **Non duplicare** — se un agente ha già iniziato, continua da lì
 4. **Commit atomici** — un commit per task
 5. **Aggiornare** `STATE.md` e coordination doc
-=======
-2. **Verificare** `.planning/state-2.md` per stato corrente
-3. **Non duplicare** — se un agente ha già iniziato, continua da lì
-4. **Commit atomici** — un commit per task
-5. **Aggiornare** `state-2.md` e coordination doc
->>>>>>> laraxot/dev
 
 ---
 
@@ -158,53 +89,8 @@ discussions: []
 
 - [Indice AGENTS](./agents-split-index.md)
 - [gsd-bmad-comprehensive-guide.md](./gsd-bmad-comprehensive-guide.md)
-<<<<<<< HEAD
 - [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_ph5MI5
-<<<<<<< .merge_file_8ZWKKr
-- [AGENTS.md originale](../../AGENTS.md)
-- [AGENTS.md originale](../../AGENTS.md)
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-- [AGENTS.md originale](../../AGENTS.md)
-- [AGENTS.md originale](../../AGENTS.md)
-=======
-<<<<<<< HEAD
-- [AGENTS.md originale](../../agents.md)
-- [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
-- [AGENTS.md originale](../../AGENTS.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [AGENTS.md originale](../../agents.md)
-- [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
-- [AGENTS.md originale](../../AGENTS.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
-- [AGENTS.md originale](../../AGENTS.md)
->>>>>>> .merge_file_PxJRsb
-=======
-<<<<<<< HEAD
-- [AGENTS.md originale](../../agents.md)
-- [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
-- [AGENTS.md originale](../../AGENTS.md)
-<<<<<<< .merge_file_ph5MI5
->>>>>>> .merge_file_39XlYh
-=======
->>>>>>> .merge_file_PxJRsb
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 - [Index principale](./index.md)
 
 ## Differenze vs Originale

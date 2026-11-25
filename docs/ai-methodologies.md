@@ -7,26 +7,8 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD
 updated: 2026-11-23
 updated: 2026-08-24
-=======
-<<<<<<< .merge_file_3HwA0T
-<<<<<<< .merge_file_eIWLnv
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_G163u5
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_3HwA0T
->>>>>>> .merge_file_WBoOsi
-=======
->>>>>>> .merge_file_G163u5
->>>>>>> laraxot/dev
 ---
 
 # AI Methodologies Handbook
@@ -36,7 +18,7 @@ This file is a DRY local index for AI workflows in this module or theme.
 ## Canonical Sources
 
 - [OpenViking Integration Guide](../../../../docs/openviking-integration.md)
-- [AI Methodologies Integration](../../../../docs/project/ai-methodologies-integration.md)
+- [AI Methodologies Integration](../../../../bashscripts/ai/wiki/memories/agent-conduct-tooling.md#ai-methodologies-integration)
 - [Root Docs Index](../../../../docs/index.md)
 
 ## Local Workflow

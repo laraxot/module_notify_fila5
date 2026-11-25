@@ -3,25 +3,8 @@ title: "contracts architecture"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_V5gt8R
-<<<<<<< .merge_file_hPZm33
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_FqLGPg
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_V5gt8R
->>>>>>> .merge_file_CQ4Wk7
-=======
->>>>>>> .merge_file_FqLGPg
 qmd: "contracts architecture"
 issues: []
 discussions: []

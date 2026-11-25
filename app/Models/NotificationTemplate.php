@@ -19,13 +19,10 @@ use Spatie\Translatable\HasTranslations;
 /**
  * Class NotificationTemplate.
  *
-<<<<<<< HEAD
  * Gli scope comuni (active/inactive/...) arrivano da HasCommonScopes: niente copia inline.
  *
  * @see Modules/Notify/docs/analisi-metodi-duplicati-master.md
  *
-=======
->>>>>>> laraxot/dev
  * @property string|null $name
  * @property string|null $code
  * @property string|null $description
@@ -64,12 +61,9 @@ use Spatie\Translatable\HasTranslations;
  */
 class NotificationTemplate extends BaseModel implements HasMedia
 {
-<<<<<<< HEAD
     /** @use HasCommonScopes<static> */
     use HasCommonScopes;
 
-=======
->>>>>>> laraxot/dev
     use HasTranslations;
     use NotificationTemplateMutators;
 

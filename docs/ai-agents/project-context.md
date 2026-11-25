@@ -3,25 +3,8 @@ title: "project context"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_80fscd
-<<<<<<< .merge_file_OMz1x4
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_t7JdH1
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_80fscd
->>>>>>> .merge_file_2KNNFd
-=======
->>>>>>> .merge_file_t7JdH1
 qmd: "project context"
 issues: []
 discussions: []
@@ -60,11 +43,7 @@ status: draft
 **Precedente:** [INDEX](index.md) | **Successivo:** [Module Architecture](module-architecture.md)
 
 **Di ritorno:**
-<<<<<<< HEAD
 - [CLAUDE.md](../../CLAUDE.md)
-=======
-- [CLAUDE.md](../../../Geo/docs/root-md-files/claude.md)
->>>>>>> laraxot/dev
 - [AGENTS.md](../../AGENTS.md)
 - [CLAUDE.md](../claude.md)
 - [AGENTS.md](../agents.md)

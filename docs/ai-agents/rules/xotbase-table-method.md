@@ -3,21 +3,7 @@ title: "xotbase table method"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_3yPuug
-<<<<<<< .merge_file_pyGr8U
 updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_BVuoWF
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_3yPuug
->>>>>>> .merge_file_utI0Wm
-=======
->>>>>>> .merge_file_BVuoWF
 qmd: "xotbase table method"
 issues: []
 discussions: []
@@ -25,58 +11,11 @@ discussions: []
 
 # 🔴 XotBaseTableWidget - NO table() Method Rule
 
-**Path**: `.agents/docs/rules/xotbase-table-method.md`  
+**Path**: `bashscripts/ai/.agents/docs/architecture-rules.md#xotbase-table-method`  
 **Last Updated**: 2026-03-26  
 **Status**: ✅ CRITICAL RULE  
 **Priority**: BLOCKER
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
----
-
-title: "xotbase table method"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "xotbase table method"
-issues: []
-discussions: []
-## 🎯 The Rule
-
-> **MAI** definire il metodo `table()` in classi che estendono `XotBaseTableWidget`.
-> Il metodo `table()` è **GIÀ DEFINITO** in `XotBaseTableWidget`.
-
-**Example**:
-```php
-// ✅ CORRETTO
-class OutcomesTableWidget extends XotBaseTableWidget
-{
-    // NO table() method
-    // Configuration ereditata da XotBaseTableWidget
-}
-
-// ❌ SBAGLIATO
-class OutcomesTableWidget extends XotBaseTableWidget
-{
-    public function table(Table $table): Table  // ❌ DUPLICATO!
-    {
-        return $table->columns([...]);
-    }
-}
-```
-
----
-
-<<<<<<< HEAD
-=======
-=======
-## 🎯 The Rule
-
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 🧠 The WHY
 
 ### Level 1: DRY Principle
@@ -311,27 +250,7 @@ class MyWidget extends XotBaseTableWidget
 ## 🔗 Related Documentation
 
 ### AI Agents Docs
-<<<<<<< HEAD
 - **[Rules Index](00-index.md)** - All rules
-=======
-<<<<<<< .merge_file_3yPuug
-<<<<<<< .merge_file_pyGr8U
-=======
->>>>>>> laraxot/dev
-- **[Rules Index](00-index.md)** - All rules
->>>>>>> .merge_file_utI0Wm
-- **[Rules Index](00-index.md)** - All rules
-<<<<<<< HEAD
-- **[Rules Index](00-index.md)** - All rules
-=======
-<<<<<<< HEAD
-=======
-- **[Rules Index](00-index.md)** - All rules
->>>>>>> .merge_file_BVuoWF
-- **[Rules Index](00-index.md)** - All rules
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 - **[XotBase Extension Rule](xotbase-extension-rule.md)** - Why extend XotBase
 - **[Bash Commands Auto-Allow](bash-commands-auto-allow.md)** - Bash permissions
 

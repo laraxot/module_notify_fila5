@@ -258,26 +258,7 @@ x-layouts.main (base HTML: DOCTYPE, head, body, scripts)
 ---
 
 niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
-<<<<<<< HEAD
 ### 9. Vite Build: outDir: './public' + symlink public_html/themes (npm run copy obsoleto) ✅
-=======
-<<<<<<< .merge_file_4xsT5X
-<<<<<<< .merge_file_bHs77P
-<<<<<<< HEAD
-### 9. Vite Build: outDir: './public' + symlink public_html/themes (npm run copy obsoleto) ✅
-=======
-<<<<<<< HEAD
-### 9. Vite Build: outDir: './public' + symlink public_html/themes (npm run copy obsoleto) ✅
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-### 9. Vite Build: outDir: './public' + symlink public_html/themes (npm run copy obsoleto) ✅
->>>>>>> .merge_file_dCDFaG
-=======
-### 9. Vite Build: outDir: './public' + symlink public_html/themes (npm run copy obsoleto) ✅
->>>>>>> .merge_file_RMFBUj
->>>>>>> laraxot/dev
 
 **Decision**: Build theme independently, copy to public_html.
 
@@ -402,13 +383,8 @@ npm run build
 - [MASTER_IMPLEMENTATION_PLAN.md](../../laravel/Themes/Sixteen/docs/design-comuni/MASTER_IMPLEMENTATION_PLAN.md)
 - [ARCHITECTURAL_DECISIONS.md](../../laravel/Themes/Sixteen/docs/design-comuni/ARCHITECTURAL_DECISIONS.md)
 - [HTML_PARITY_VERIFICATION_REPORT.md](../../laravel/Themes/Sixteen/docs/design-comuni/HTML_PARITY_VERIFICATION_REPORT.md)
-<<<<<<< HEAD
 - [QWEN.md](../../QWEN.md)
 - [qwen.md](../../qwen.md)
-=======
-- [qwen-2.md](../../qwen-2.md)
-- [qwen-2.md](../../docs/wiki/integrations/_da-riconciliare/qwen-2.md)
->>>>>>> laraxot/dev
 
 ---
 

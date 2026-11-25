@@ -3,19 +3,7 @@ title: "analisi comparativa"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_iPjUQL
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_Knl6bG
->>>>>>> laraxot/dev
 qmd: "analisi comparativa"
 issues: []
 discussions: []

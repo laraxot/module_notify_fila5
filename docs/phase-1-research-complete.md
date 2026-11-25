@@ -1,45 +1,9 @@
-<<<<<<< HEAD
-=======
 ---
 title: "phase 1 research complete"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< .merge_file_fC3dUf
-=======
-<<<<<<< .merge_file_1XqeqZ
->>>>>>> laraxot/dev
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_OX3fY5
-=======
->>>>>>> .merge_file_MNm2fy
->>>>>>> laraxot/dev
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-<<<<<<< .merge_file_fC3dUf
-=======
-<<<<<<< .merge_file_1XqeqZ
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_OX3fY5
-=======
->>>>>>> .merge_file_MNm2fy
->>>>>>> laraxot/dev
 qmd: "phase 1 research complete"
 issues: []
 discussions: []
@@ -51,86 +15,9 @@ discussions: []
 **Agente**: Researcher (BMAD Mode C - Opzione C)  
 **Status**: 🟢 **RICERCA E PIANIFICAZIONE COMPLETE** → Pronto per ESECUZIONE
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
----
-
-title: "phase 1 research complete"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-11-23
-qmd: "phase 1 research complete"
-issues: []
-discussions: []
-<<<<<<< HEAD
----
-
-# ✅ PHASE 1 - RICERCA COMPLETATA
-
-**Data**: 2026-04-08  
-**Agente**: Researcher (BMAD Mode C - Opzione C)  
-**Status**: 🟢 **RICERCA E PIANIFICAZIONE COMPLETE** → Pronto per ESECUZIONE
-
 ## 📊 CONSUNTIVO LAVORO SVOLTO
 ### Documenti Creati (5 principali)
 
-=======
-## 📊 CONSUNTIVO LAVORO SVOLTO
-
-### Documenti Creati (5 principali)
-
-1. **PHASE-1-STRATEGY.md** (22.938 caratteri)
-   - Analisi architettura Design Comuni
-   - Breakdown pagina segnalazioni-elenco
-   - Assessment stato FixCity attuale
-   - 6 gap critici identificati
-   - Strategia esecuzione multi-agente
-   - Pattern traduzioni (corretto: `fixcity::segnalazione.fields.title.label`)
-   - Criteri successo e checklist
-
-2. **GSD-PHASE-1-EXECUTION.md** (19.499 caratteri)
-   - 6 subtask con assegnazione owner
-   - Istruzioni step-by-step per ogni subtask
-   - Expected inputs/outputs
-   - Grafo dipendenze
-   - Timeline (15-60 min per subtask)
-   - Success criteria
-
-3. **bashscripts/docs/html/index.md** (8.531 caratteri)
-   - Documentazione strumenti HTML
-   - Parity scoring (90%+ PASS, <90% WORK)
-   - Troubleshooting guide
-   - Principi design agnostico
-
-4. **bashscripts/html/extract-body-html.py** (4.156 caratteri)
-   - Helper Python per estrarre BODY
-   - Rimuove scripts, styles, noscript
-   - Preserva hierarchy, classes, attributes
-
-5. **laravel/Themes/Sixteen/docs/00-index.md** (12.926 caratteri)
-   - Master index documentazione
-   - Navigazione per topic
-   - Fase progression timeline
-   - Multi-agent coordination guide
-   - Learning path
-
-**TOTALE**: ~63.000 caratteri di documentazione strategica
-
----
-
-<<<<<<< HEAD
-=======
-=======
-## 📊 CONSUNTIVO LAVORO SVOLTO
-### Documenti Creati (5 principali)
-
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 🎯 COSA È STATO SCOPERTO
 
 ### Design Comuni - Reference (Analizzato in dettaglio)
@@ -230,57 +117,8 @@ Significa:
 - **Subtask 4**: Verify JSON → ensure all data present
 
 ### Researcher (Te stesso per documentation)
-<<<<<<< HEAD
 - **subtask 2**: analyze report → create phase-1-findings.md
 - **subtask 6**: document completion → create phase-1-completion-report.md
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< .merge_file_fC3dUf
-=======
-<<<<<<< .merge_file_1XqeqZ
->>>>>>> laraxot/dev
-- **subtask 2**: analyze report → create phase-1-findings.md
-- **subtask 6**: document completion → create phase-1-completion-report.md
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-- **Subtask 2**: Analyze report → create PHASE-1-FINDINGS.md
-- **Subtask 6**: Document completion → create PHASE-1-COMPLETION-REPORT.md
-
-=======
-<<<<<<< HEAD
-- **subtask 2**: analyze report → create phase-1-findings.md
-- **subtask 6**: document completion → create phase-1-completion-report.md
-=======
-- **Subtask 2**: Analyze report → create PHASE-1-FINDINGS.md
-- **Subtask 6**: Document completion → create PHASE-1-COMPLETION-REPORT.md
-
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- **subtask 2**: analyze report → create phase-1-findings.md
-- **subtask 6**: document completion → create phase-1-completion-report.md
-=======
-- **Subtask 2**: Analyze report → create PHASE-1-FINDINGS.md
-- **Subtask 6**: Document completion → create PHASE-1-COMPLETION-REPORT.md
-
-=======
-<<<<<<< HEAD
-- **subtask 2**: analyze report → create phase-1-findings.md
-- **subtask 6**: document completion → create phase-1-completion-report.md
-=======
-- **Subtask 2**: Analyze report → create PHASE-1-FINDINGS.md
-- **Subtask 6**: Document completion → create PHASE-1-COMPLETION-REPORT.md
-
-<<<<<<< HEAD
->>>>>>> .merge_file_OX3fY5
-=======
->>>>>>> .merge_file_MNm2fy
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ---
 
 ## 🚀 PROSSIMI PASSI - ORDINE ESECUZIONE
@@ -357,7 +195,6 @@ return [
 
 **Leggi in questo ordine**:
 
-<<<<<<< HEAD
 1. **[00-INDEX.md](laravel/Themes/Sixteen/docs/00-index.md)** - Master index (sei qui, ma online)
 2. **[PHASE-1-STRATEGY.md](laravel/Themes/Sixteen/docs/phase-1-strategy.md)** - Strategia completa (22k chars)
 3. **[GSD-PHASE-1-EXECUTION.md](laravel/Themes/Sixteen/docs/gsd-phase-1-execution.md)** - Piano esecuzione (19k chars)
@@ -365,86 +202,6 @@ return [
 1. **[00-index.md](laravel/Themes/Sixteen/docs/00-index.md)** - Master index (sei qui, ma online)
 2. **[PHASE-1-STRATEGY.md](laravel/Themes/Sixteen/docs/phase-1-strategy.md)** - Strategia completa (22k chars)
 3. **[GSD-PHASE-1-EXECUTION.md](laravel/Themes/Sixteen/docs/gsd-phase-1-execution.md)** - Piano esecuzione (19k chars)
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< .merge_file_fC3dUf
-=======
-<<<<<<< .merge_file_1XqeqZ
->>>>>>> laraxot/dev
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_OX3fY5
-=======
->>>>>>> .merge_file_MNm2fy
->>>>>>> laraxot/dev
-1. **[00-index.md](laravel/Themes/Sixteen/docs/00-index.md)** - Master index (sei qui, ma online)
-2. **[PHASE-1-STRATEGY.md](laravel/Themes/Sixteen/docs/PHASE-1-STRATEGY.md)** - Strategia completa (22k chars)
-3. **[GSD-PHASE-1-EXECUTION.md](laravel/Themes/Sixteen/docs/GSD-PHASE-1-EXECUTION.md)** - Piano esecuzione (19k chars)
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< .merge_file_fC3dUf
-=======
-<<<<<<< .merge_file_1XqeqZ
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_OX3fY5
-=======
->>>>>>> .merge_file_MNm2fy
->>>>>>> laraxot/dev
-1. **[00-INDEX.md](laravel/Themes/Sixteen/docs/00-index.md)** - Master index (sei qui, ma online)
-2. **[PHASE-1-STRATEGY.md](laravel/Themes/Sixteen/docs/phase-1-strategy.md)** - Strategia completa (22k chars)
-3. **[GSD-PHASE-1-EXECUTION.md](laravel/Themes/Sixteen/docs/gsd-phase-1-execution.md)** - Piano esecuzione (19k chars)
-4. **[bashscripts/docs/html/index-2.md](bashscripts/docs/html/index.md)** - Documentazione strumenti
-1. **[00-index.md](laravel/Themes/Sixteen/docs/00-index.md)** - Master index (sei qui, ma online)
-2. **[PHASE-1-STRATEGY.md](laravel/Themes/Sixteen/docs/phase-1-strategy.md)** - Strategia completa (22k chars)
-3. **[GSD-PHASE-1-EXECUTION.md](laravel/Themes/Sixteen/docs/gsd-phase-1-execution.md)** - Piano esecuzione (19k chars)
-<<<<<<< HEAD
-<<<<<<< .merge_file_fC3dUf
-=======
-<<<<<<< .merge_file_1XqeqZ
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-1. **[00-index.md](laravel/Themes/Sixteen/docs/00-index.md)** - Master index (sei qui, ma online)
-2. **[PHASE-1-STRATEGY.md](laravel/Themes/Sixteen/docs/PHASE-1-STRATEGY.md)** - Strategia completa (22k chars)
-3. **[GSD-PHASE-1-EXECUTION.md](laravel/Themes/Sixteen/docs/GSD-PHASE-1-EXECUTION.md)** - Piano esecuzione (19k chars)
-=======
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_OX3fY5
-=======
->>>>>>> .merge_file_MNm2fy
->>>>>>> laraxot/dev
-=======
-1. **[00-index.md](laravel/Themes/Sixteen/docs/00-index.md)** - Master index (sei qui, ma online)
-2. **[PHASE-1-STRATEGY.md](laravel/Themes/Sixteen/docs/PHASE-1-STRATEGY.md)** - Strategia completa (22k chars)
-3. **[GSD-PHASE-1-EXECUTION.md](laravel/Themes/Sixteen/docs/GSD-PHASE-1-EXECUTION.md)** - Piano esecuzione (19k chars)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-<<<<<<< .merge_file_fC3dUf
-=======
-<<<<<<< .merge_file_1XqeqZ
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_OX3fY5
-=======
->>>>>>> .merge_file_MNm2fy
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 4. **[bashscripts/docs/html/index.md](bashscripts/docs/html/index.md)** - Documentazione strumenti
 
 ---

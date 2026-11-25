@@ -4,25 +4,8 @@ type: concept
 tags: [notify, docs, architecture, structure]
 module: Notify
 created: 2026-07-20
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_dGFYXF
-<<<<<<< .merge_file_fe2WPb
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_74ztMS
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-07-20
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_dGFYXF
->>>>>>> .merge_file_MWfpU8
-=======
->>>>>>> .merge_file_74ztMS
 qmd: "notify documentazione architecture structure modulo notify frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -74,13 +57,8 @@ Il file `routes/web.php` del modulo Notify **deve essere vuoto**:
 > - Mantiene il modulo riutilizzabile e conforme alle best practice
 
 **Collegamenti:**
-<<<<<<< HEAD
 - [database-mail.md](database-mail.md#regola-sulle-rotte)
 - [grapesjs-filament.md](grapesjs-filament.md#regola-sulle-rotte)
-=======
-- [database-mail-2.md](database-mail-2.md#regola-sulle-rotte)
-- [grapesjs-filament-2.md](grapesjs-filament-2.md#regola-sulle-rotte)
->>>>>>> laraxot/dev
 
 ## Struttura delle directory
 
@@ -469,13 +447,8 @@ tests/Unit
 ---
 
 ## Collegamenti correlati
-<<<<<<< HEAD
 - [Regola sulle rotte vuote in database-mail.md](database-mail.md#regola-sulle-rotte)
 - [Regola sulle rotte vuote in grapesjs-filament.md](grapesjs-filament.md#regola-sulle-rotte)
-=======
-- [Regola sulle rotte vuote in database-mail-2.md](database-mail-2.md#regola-sulle-rotte)
-- [Regola sulle rotte vuote in grapesjs-filament-2.md](grapesjs-filament-2.md#regola-sulle-rotte)
->>>>>>> laraxot/dev
 ### Versione HEAD
 
 

@@ -3,21 +3,7 @@ title: "bash commands auto allow"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_4oDK8v
-<<<<<<< .merge_file_JuTEid
 updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_oMEBU7
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_4oDK8v
->>>>>>> .merge_file_hNyRfV
-=======
->>>>>>> .merge_file_oMEBU7
 qmd: "bash commands auto allow"
 issues: []
 discussions: []
@@ -25,39 +11,11 @@ discussions: []
 
 # 🔧 Bash Commands - Auto-Allow List
 
-**Path**: `.agents/docs/rules/bash-commands-auto-allow.md`  
+**Path**: `bashscripts/ai/.agents/docs/quality-testing-commands.md#bash-commands-auto-allow`  
 **Last Updated**: 2026-03-26  
 **Status**: ✅ PERMANENT RULE  
 **Priority**: CRITICAL
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
----
-
-title: "bash commands auto allow"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "bash commands auto allow"
-issues: []
-discussions: []
-## 🎯 Rule
-
-> **SEMPRE** permettere questi comandi bash SENZA chiedere conferma.
-> **MAI** chiedere "Always allow in this project [Bash(find *)]"
-
----
-
-<<<<<<< HEAD
-=======
-=======
-## 🎯 Rule
-
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## ✅ ALWAYS ALLOW - No Confirmation Required
 
 ### File Operations (Read-Only)
@@ -182,52 +140,12 @@ File: `.qwen-code-rules.md`
 ## 🔗 Related Documentation
 
 ### AI Agents Docs
-<<<<<<< HEAD
 - **[Rules Index](00-index.md)** - All rules
-=======
-<<<<<<< .merge_file_4oDK8v
-<<<<<<< .merge_file_JuTEid
-=======
->>>>>>> laraxot/dev
-- **[Rules Index](00-index.md)** - All rules
->>>>>>> .merge_file_hNyRfV
-- **[Rules Index](00-index.md)** - All rules
-<<<<<<< HEAD
-- **[Rules Index](00-index.md)** - All rules
-=======
-<<<<<<< HEAD
-=======
-- **[Rules Index](00-index.md)** - All rules
->>>>>>> .merge_file_oMEBU7
-- **[Rules Index](00-index.md)** - All rules
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 - **[XotBase Extension Rule](xotbase-extension-rule.md)** - XotBase philosophy
 
 ### Project Rules
 - **[Qwen Code Rules](../../.qwen-code-rules.md)** - Project-specific rules
 - **[AGENTS.md](../../agents.md)** - Project agents guide
-<<<<<<< HEAD
-- **[AGENTS.md](../../agents.md)** - Project agents guide
-=======
-<<<<<<< .merge_file_4oDK8v
-<<<<<<< .merge_file_JuTEid
-<<<<<<< HEAD
-- **[AGENTS.md](../../agents.md)** - Project agents guide
-=======
-<<<<<<< HEAD
-- **[AGENTS.md](../../agents.md)** - Project agents guide
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- **[AGENTS.md](../../agents.md)** - Project agents guide
->>>>>>> .merge_file_hNyRfV
-=======
-- **[AGENTS.md](../../agents.md)** - Project agents guide
->>>>>>> .merge_file_oMEBU7
->>>>>>> laraxot/dev
 
 ---
 

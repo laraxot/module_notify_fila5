@@ -4,25 +4,8 @@ type: concept
 tags: [notify, docs, architecture, mail, templates, structure]
 module: Notify
 created: 2026-07-20
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_qrMcfe
-<<<<<<< .merge_file_fZK19c
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_F9YF0F
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-07-20
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_qrMcfe
->>>>>>> .merge_file_B2Rzl4
-=======
->>>>>>> .merge_file_F9YF0F
 qmd: "notify documentazione architecture mail templates structure struttura template email frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -157,11 +140,7 @@ $attachments = [
 ## Collegamenti Correlati
 
 - [Documentazione MailPace](https://github.com/mailpace/templates)
-<<<<<<< HEAD
 - [Best Practices Email HTML](./EMAIL_HTML_BEST_PRACTICES.md)
-=======
-- [Best Practices Email HTML](../email-html-best-practices-2.md)
->>>>>>> laraxot/dev
 - [Guida Testing](./EMAIL_TESTING.md)
 
 ## Supporto

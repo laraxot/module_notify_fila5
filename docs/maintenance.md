@@ -3,19 +3,7 @@ title: "maintenance"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_LkouXJ
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_TKt5SG
->>>>>>> laraxot/dev
 qmd: "maintenance"
 issues: []
 discussions: []

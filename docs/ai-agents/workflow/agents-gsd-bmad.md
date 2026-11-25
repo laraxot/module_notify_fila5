@@ -3,21 +3,7 @@ title: "agents gsd bmad"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_TztQoX
-<<<<<<< .merge_file_HD9eag
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_aTUB4u
-<<<<<<< HEAD
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_TztQoX
->>>>>>> .merge_file_os6PxZ
-=======
->>>>>>> .merge_file_aTUB4u
 qmd: "agents gsd bmad"
 issues: []
 discussions: []
@@ -25,14 +11,10 @@ discussions: []
 
 # 🚀 GSD + BMAD Workflow
 
-**File**: `.agents/docs/workflow/agents-gsd-bmad.md`  
+**File**: `bashscripts/ai/.agents/docs/workflow-methods.md#agents-gsd-bmad`  
 **Ultimo Aggiornamento**: 2026-03-20  
 **Stato**: ✅ IMPLEMENTATO
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 ---
 
 title: "agents gsd bmad"
@@ -93,26 +75,6 @@ discussions: []
 ```
 
 ---
-<<<<<<< HEAD
-=======
-=======
-## 🎯 GSD (Get Shit Done)
-### Comandi Principali
-#### Inizializzazione
-#### Fasi Workflow
-#### Utils
-### Flusso Tipico
-# 1. Discuti architettura
-# Output: docs/get-shit-done/phase-1-discussion.md
-# 2. Crea piano
-# Output: docs/get-shit-done/phase-1-plan.md
-# 3. Esegui
-# Output: Commit atomici, verificati
-# 4. Verifica
-# Output: docs/get-shit-done/phase-1-verification.md
-# 5. Completa
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 
 ## 🧠 BMAD (Build Measure Analyze Decide)
 
@@ -181,11 +143,7 @@ docs/project/
 - [ ] **1. Leggi Documentazione Esistente**
   - [ ] `docs/project/` per architettura
   - [ ] `.agents/docs/` per regole AI
-<<<<<<< HEAD
   - [ ] `qwen.md`, `AGENTS.md` per contesto
-=======
-  - [ ] `qwen-2.md`, `agents-2.md` per contesto
->>>>>>> laraxot/dev
 
 - [ ] **2. Apri GitHub Issue**
   - [ ] Descrivi problema/feature
@@ -292,13 +250,8 @@ jobs:
 ### Documentazione Interna
 - `docs/project/gsd-and-bmad-workflow.md`
 - `docs/project/gsd-agent-coordination.md`
-<<<<<<< HEAD
 - `AGENTS.md`
 - `qwen.md`
-=======
-- `agents-2.md`
-- `qwen-2.md`
->>>>>>> laraxot/dev
 
 ### Risorse Esterne
 - [GSD GitHub](https://github.com/gsd-build/get-shit-done)

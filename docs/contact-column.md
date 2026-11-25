@@ -3,25 +3,8 @@ title: "contact column"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_jc7XfH
-<<<<<<< .merge_file_JbUdgI
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_ObNUwJ
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_jc7XfH
->>>>>>> .merge_file_n38kq4
-=======
->>>>>>> .merge_file_ObNUwJ
 qmd: "contact column"
 issues: []
 discussions: []
@@ -333,7 +316,7 @@ class ContactColumn extends ViewColumn
 - Forniti pattern corretti per ogni scenario
 
 ### 2. **Memoria Errori**
-- Creata memoria `.cursor/memories/contact-column-errors.md`
+- Creata memoria `../../../../bashscripts/ai/wiki/memories/filament-tables-forms-xotbase.md`
 - Documentati tutti gli errori commessi
 - Analizzate le cause e le soluzioni
 

@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_Bz3ymy
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_071Ez9
->>>>>>> laraxot/dev
 ---
 
 # Troubleshooting Notification Issues in Laravel Modules
@@ -68,12 +56,6 @@ This document provides guidance on diagnosing and resolving common issues encoun
 ## Links to Related Documentation
 - [Notify Module Index](./index.md)
 - [Architecture Overview](./architecture.md)
-<<<<<<< HEAD
 - [Notification Channels Implementation](./notification_channels_implementation.md)
 - [Email Templates](./email_templates.md)
 - [SMS Implementation](./sms_implementation.md)
-=======
-- [Notification Channels Implementation](./notification-channels-implementation-2.md)
-- [Email Templates](./email-templates-2.md)
-- [SMS Implementation](./sms-implementation-2.md)
->>>>>>> laraxot/dev

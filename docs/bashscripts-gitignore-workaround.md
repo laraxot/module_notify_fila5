@@ -3,25 +3,8 @@ title: "🚨 CRITICAL: bashscripts/ in .gitignore"
 type: concept
 tags: [bashscripts, gitignore, workaround]
 created: 2026-07-14
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_GVji1b
-<<<<<<< .merge_file_0ncXvE
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_Kqacst
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-07-14
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_GVji1b
->>>>>>> .merge_file_7831O6
-=======
->>>>>>> .merge_file_Kqacst
 qmd: "bashscripts-gitignore-workaround 🚨 critical: bashscripts/ in .gitignore"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -30,38 +13,14 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_GVji1b
-<<<<<<< .merge_file_0ncXvE
->>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-<<<<<<< HEAD
-  - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
-=======
-=======
-<<<<<<< HEAD
-=======
   - "./acronym-naming-conventions.md"
->>>>>>> laraxot/dev
   - "./acronym-naming-conventions-2.md"
->>>>>>> .merge_file_7831O6
-=======
   - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-=======
-  - "./acronym-naming-conventions-2.md"
->>>>>>> .merge_file_Kqacst
-  - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 

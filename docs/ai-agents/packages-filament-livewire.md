@@ -3,25 +3,8 @@ title: "packages filament livewire"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_ZjGK4e
-<<<<<<< .merge_file_LPkciO
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_B7NrER
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_ZjGK4e
->>>>>>> .merge_file_cNFYX2
-=======
->>>>>>> .merge_file_B7NrER
 qmd: "packages filament livewire"
 issues: []
 discussions: []

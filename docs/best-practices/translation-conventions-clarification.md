@@ -4,25 +4,8 @@ type: concept
 tags: [notify, docs, best-practices, translation, conventions, clarification]
 module: Notify
 created: 2026-07-20
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_d4iX0E
-<<<<<<< .merge_file_Aud8tc
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_dfYrqd
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-07-20
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_d4iX0E
->>>>>>> .merge_file_hA9s21
-=======
->>>>>>> .merge_file_dfYrqd
 qmd: "notify documentazione best practices translation conventions clarification chiarimento sulle convenzioni di traduzione nel modulo notify frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -124,14 +107,7 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 
 ## Riferimenti
 
-<<<<<<< HEAD
 - [Convenzioni Generali di Traduzione](../../lang/docs/translation_keys_rules.md)
 - [Convenzioni Specifiche del Modulo Notify](./translation_conventions.md)
 - [Regole per le Chiavi di Traduzione](../../lang/docs/translation_keys_best_practices.md)
 - [Regole per le Chiavi di Traduzione](../../lang/docs/translation-keys-best-practices.md)
-=======
-- [Convenzioni Generali di Traduzione](../../lang/docs/translation-keys-rules-2.md)
-- [Convenzioni Specifiche del Modulo Notify](../translation-conventions-2.md)
-- [Regole per le Chiavi di Traduzione](../../lang/docs/translation-keys-best-practices-2.md)
-- [Regole per le Chiavi di Traduzione](../../../Lang/docs/translation-keys-best-practices-3.md)
->>>>>>> laraxot/dev

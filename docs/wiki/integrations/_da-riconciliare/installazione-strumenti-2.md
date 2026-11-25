@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/INSTALLAZIONE-STRUMENTI.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_cbK3sX
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_g1dgTm
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/installazione-strumenti-2.md
 ---
 
 # 🚀 Installazione Strumenti di Sviluppo

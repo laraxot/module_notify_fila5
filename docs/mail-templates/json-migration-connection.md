@@ -3,19 +3,7 @@ title: "json migration connection"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_Am3xPZ
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_3ON9DP
->>>>>>> laraxot/dev
 qmd: "json migration connection"
 issues: []
 discussions: []
@@ -87,14 +75,7 @@ if ($this->hasColumn('subject') && !$this->isColumnType('subject', 'json')) {
 
 ## Documentazione Correlata
 
-<<<<<<< HEAD
 - [XotBaseMigration Best Practices](./xotbasemigration_best_practices.md)
 - [JSON Migration Fixes](./json_migration_fixes.md)
 - [Migration Structure](./migration_structure.md)
 - [Mail Template Migration Guide](../mail_template_migration_guide.md)
-=======
-- [XotBaseMigration Best Practices](./xotbasemigration-best-practices-2.md)
-- [JSON Migration Fixes](./json-migration-fixes-2.md)
-- [Migration Structure](./migration-structure-2.md)
-- [Mail Template Migration Guide](../mail-template-migration-guide-2.md)
->>>>>>> laraxot/dev

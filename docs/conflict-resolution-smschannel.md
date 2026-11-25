@@ -3,36 +3,8 @@ title: "conflict resolution smschannel"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_4NOpWg
-<<<<<<< .merge_file_NdaN6l
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_CX0wIT
-=======
->>>>>>> .merge_file_wQ19HJ
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_4NOpWg
-<<<<<<< .merge_file_NdaN6l
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_CX0wIT
-=======
->>>>>>> .merge_file_wQ19HJ
->>>>>>> laraxot/dev
 qmd: "conflict resolution smschannel"
 issues: []
 discussions: []
@@ -90,41 +62,8 @@ return $action->execute($smsData);
 - Solo miglioramento della leggibilità del codice
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Notify Module Documentation](README.md)
 - [SMS Channel Architecture](sms_channel_action_resolution.md)
-=======
-<<<<<<< HEAD
-- [Notify Module Documentation](README.md)
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_4NOpWg
-<<<<<<< .merge_file_NdaN6l
-<<<<<<< HEAD
-- [Notify Module Documentation](README.md)
-=======
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_CX0wIT
-=======
->>>>>>> .merge_file_wQ19HJ
-- [Notify Module Documentation](readme.md)
-=======
-- [Notify Module Documentation](README.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_4NOpWg
-<<<<<<< .merge_file_NdaN6l
-=======
-- [Notify Module Documentation](readme.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_CX0wIT
-=======
->>>>>>> .merge_file_wQ19HJ
-- [SMS Channel Architecture](sms-channel-action-resolution-2.md)
->>>>>>> laraxot/dev
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
@@ -181,11 +120,7 @@ return $action->execute($smsData);
 
 ## Collegamenti
 - [Notify Module Documentation](README.md)
-<<<<<<< HEAD
 - [SMS Channel Architecture](sms_channel_action_resolution.md)
-=======
-- [SMS Channel Architecture](sms-channel-action-resolution-2.md)
->>>>>>> laraxot/dev
 - [SMS Channel Architecture](sms-channel-action-resolution.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 

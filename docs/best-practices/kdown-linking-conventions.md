@@ -4,25 +4,8 @@ type: concept
 tags: [notify, docs, best-practices, kdown, linking, conventions]
 module: Notify
 created: 2026-07-20
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_GbKihB
-<<<<<<< .merge_file_YCixBZ
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_9sdKc3
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-07-20
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_GbKihB
->>>>>>> .merge_file_KsLwuw
-=======
->>>>>>> .merge_file_9sdKc3
 qmd: "notify documentazione best practices kdown linking conventions convenzioni per i collegamenti nei file markdown frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -68,15 +51,9 @@ related:
 Per collegamenti a documenti in altre directory:
 
 ```markdown
-<<<<<<< HEAD
 [Regole Generali per le Chiavi di Traduzione](../../lang/docs/translation_keys_rules.md)
 [Best Practices per le Chiavi di Traduzione](../../lang/docs/translation_keys_best_practices.md)
 [Best Practices per le Chiavi di Traduzione](../../lang/docs/translation-keys-best-practices.md)
-=======
-[Regole Generali per le Chiavi di Traduzione](../../lang/docs/translation-keys-rules-2.md)
-[Best Practices per le Chiavi di Traduzione](../../lang/docs/translation-keys-best-practices-2.md)
-[Best Practices per le Chiavi di Traduzione](../../../Lang/docs/translation-keys-best-practices-3.md)
->>>>>>> laraxot/dev
 ```
 
 ## Motivazione

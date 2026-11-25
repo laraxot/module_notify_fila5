@@ -3,19 +3,7 @@ title: "sms configuration access"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_VrDuCu
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_ygdzDx
->>>>>>> laraxot/dev
 qmd: "sms configuration access"
 issues: []
 discussions: []
@@ -77,13 +65,7 @@ Per ogni azione SMS, verificare che:
 
 ## Collegamenti
 
-<<<<<<< HEAD
 - [Struttura della Configurazione SMS](./sms_config_structure.md)
 - [Requisiti di Configurazione Netfun](./netfun_config_requirements.md)
 - [Pattern Factory per SMS](./sms_action_factory_analysis.md)
-=======
-- [Struttura della Configurazione SMS](./sms-config-structure-2.md)
-- [Requisiti di Configurazione Netfun](./netfun-config-requirements-2.md)
-- [Pattern Factory per SMS](./sms-action-factory-analysis-2.md)
->>>>>>> laraxot/dev
 - [Pattern Factory per SMS](./sms-action-factory-analysis.md)

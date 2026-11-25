@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/HTML-PARITY-RULES.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_k6ryaD
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_kOzLi7
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/html-parity-rules-3.md
 ---
 
 # HTML Parity Analysis Rules
@@ -408,17 +396,10 @@ trans('<nome progetto>::segnalazione.heading.title.label')
 
 ## 🔗 Related Documentation
 
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/HTML-PARITY-RULES.md
 - [Translation Conventions](./translation-conventions.md)
-- [Blade Architecture](../laravel/CLAUDE.md#blade-components)
 - [Agnostic Scripts](./agnostic_documentation_rule.md)
 - [Multi-Agent Coordination](./multi_agent_coordination_rules.md)
-=======
-- [Translation Conventions](../../../translation-conventions-2.md)
 - [Blade Architecture](../../../../../Geo/docs/root-md-files/claude.md#blade-components)
-- [Agnostic Scripts](./agnostic-documentation-rule-3.md)
-- [Multi-Agent Coordination](../../../multi-agent-coordination-rules-2.md)
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/html-parity-rules-3.md
 
 ---
 

@@ -503,7 +503,7 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 - **[Laraxot Rules](./.windsurf/rules/user_15338591596331277449.md)**
 - **[Code Quality](ai-agents/code-quality.md)**
 - **[Code Quality](./ai-agents/code-quality.md)**
-- **[Project Rules](./.windsurf/rules/project-rules.md)**
+- **[Project Rules](./.windsurf/rules/architecture.md)**
 
 ---
 

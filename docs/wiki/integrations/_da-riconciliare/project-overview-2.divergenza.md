@@ -7,19 +7,7 @@ module: Notify
 type: note
 tags: [xot-5.39, riconciliazione, docs-ownership]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/PROJECT-OVERVIEW.DIVERGENZA.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_1uDY7k
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_STWZob
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/project-overview-2.divergenza.md
 ---
 
 # Divergenza: `PROJECT_OVERVIEW.md`

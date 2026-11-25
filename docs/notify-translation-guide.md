@@ -3,19 +3,7 @@ title: "notify translation guide"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_XeBnHB
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_qxHaKj
->>>>>>> laraxot/dev
 qmd: "notify translation guide"
 issues: []
 discussions: []
@@ -194,16 +182,8 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 
 ## Collegamenti Correlati
 
-<<<<<<< HEAD
 - [Convenzioni di Traduzione nel Modulo Notify](./translation_conventions.md)
 - [Chiarimento sulle Convenzioni di Traduzione](./translation_conventions_clarification.md)
 - [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/translation_keys_rules.md)
 - [Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation_keys_best_practices.md)
 - [Standard per le Traduzioni ](./translation_standards.md)
-=======
-- [Convenzioni di Traduzione nel Modulo Notify](./translation-conventions-2.md)
-- [Chiarimento sulle Convenzioni di Traduzione](./translation-conventions-clarification-2.md)
-- [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/translation-keys-rules-2.md)
-- [Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation-keys-best-practices-2.md)
-- [Standard per le Traduzioni ](./translation-standards-2.md)
->>>>>>> laraxot/dev

@@ -4,25 +4,8 @@ type: concept
 tags: [notify, docs, architecture, structure, standards]
 module: Notify
 created: 2026-07-20
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_bBNAtb
-<<<<<<< .merge_file_js9tMv
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_CwvzG0
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-07-20
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_bBNAtb
->>>>>>> .merge_file_Csqath
-=======
->>>>>>> .merge_file_CwvzG0
 qmd: "notify documentazione architecture structure standards standard di struttura nel modulo notify frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"

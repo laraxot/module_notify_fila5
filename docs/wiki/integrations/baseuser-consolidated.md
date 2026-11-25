@@ -40,17 +40,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -74,17 +67,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -415,11 +401,7 @@ test('hasRole con pipe syntax', function () {
 
 ### Root Progetto
 - [DRY Violations Analysis](./dry-violations-analysis.md)
-<<<<<<< HEAD
 - [Code Quality](./code-quality-analysis.md)
-=======
-- [Code Quality](../../../../Activity/docs/code-quality-analysis-3.md)
->>>>>>> laraxot/dev
 - [Super Admin Setup](./super-admin-setup-fix.md)
 
 ### Spatie Documentation
@@ -475,14 +457,7 @@ Il refactoring di `BaseUser` per rimuovere i metodi duplicati è:
 
 **Procedere con implementazione!** 🚀
 
-<<<<<<< HEAD
 
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ---
 
 ## baseuser-dry-violation
@@ -500,17 +475,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -533,17 +501,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -567,17 +528,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -966,14 +920,7 @@ Il refactoring di `BaseUser.php` rappresenta un **caso di studio perfetto** di c
 *"Prima lo fai funzionare, poi lo fai giusto, poi lo fai veloce."*  
 *Oggi abbiamo fatto tutti e tre!* ✨
 
-<<<<<<< HEAD
 
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ---
 
 ## baseuser-refactoring-completed
@@ -991,17 +938,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 

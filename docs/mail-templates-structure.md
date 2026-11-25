@@ -3,19 +3,7 @@ title: "mail templates structure"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_rshtHQ
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_6lUyJw
->>>>>>> laraxot/dev
 qmd: "mail templates structure"
 issues: []
 discussions: []
@@ -143,11 +131,7 @@ $attachments = [
 ## Collegamenti Correlati
 
 - [Documentazione MailPace](https://github.com/mailpace/templates)
-<<<<<<< HEAD
 - [Best Practices Email HTML](./email_html_best_practices.md)
-=======
-- [Best Practices Email HTML](./email-html-best-practices-2.md)
->>>>>>> laraxot/dev
 - [Best Practices Email HTML](./email-html-best-practices.md)
 - [Guida Testing](./email_testing.md)
 

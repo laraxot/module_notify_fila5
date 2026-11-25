@@ -8,19 +8,7 @@ type: concept
 module: Notify
 status: active
 tags: [module-structure, archive, docs]
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_CbJhGo
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: "2026-06-30"
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_NyWW8H
->>>>>>> laraxot/dev
 related:
   - ../../../../../../docs/project/module-root-structure-analysis.md
   - ../../../../../Xot/docs/wiki/concepts/module-root-uppercase-folders-archive.md

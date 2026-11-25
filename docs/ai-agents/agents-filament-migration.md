@@ -3,35 +3,7 @@ title: "agents filament migration"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_FRabQc
-<<<<<<< .merge_file_VDWdqE
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_STs1VJ
-=======
->>>>>>> .merge_file_6kMC66
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_FRabQc
-<<<<<<< .merge_file_VDWdqE
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_STs1VJ
-=======
->>>>>>> .merge_file_6kMC66
->>>>>>> laraxot/dev
 qmd: "agents filament migration"
 issues: []
 discussions: []
@@ -50,45 +22,11 @@ Guida alla migrazione da Filament v3/v4 a v5.
 | Livewire v4.0+ | ❌ v3 - DA AGGIORNARE | ✅ |
 | Tailwind CSS v4.0+ | ❌ v3 - DA AGGIORNARE | ✅ |
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
----
-
-title: "agents filament migration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agents filament migration"
-issues: []
-discussions: []
->>>>>>> laraxot/dev
 ## Migration Process
 # 1. Install upgrade tool
 # 2. Run automated upgrade script
 # 3. Follow script output commands
 # 4. Remove upgrade tool
-<<<<<<< HEAD
-=======
-composer remove filament/upgrade --dev
-```
-
----
-<<<<<<< HEAD
-=======
-=======
-## Migration Process
-# 1. Install upgrade tool
-# 2. Run automated upgrade script
-# 3. Follow script output commands
-# 4. Remove upgrade tool
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 
 ## Key Areas to Check After Migration
 
@@ -123,51 +61,6 @@ composer remove filament/upgrade --dev
 
 - [Indice AGENTS](./agents-split-index.md)
 - [filament-patterns.md](./filament-patterns.md) - Pattern Filament
-<<<<<<< HEAD
 - [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_FRabQc
-<<<<<<< .merge_file_VDWdqE
-- [AGENTS.md originale](../../AGENTS.md)
-- [AGENTS.md originale](../../AGENTS.md)
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-- [AGENTS.md originale](../../AGENTS.md)
-- [AGENTS.md originale](../../AGENTS.md)
-=======
-<<<<<<< HEAD
-- [AGENTS.md originale](../../agents.md)
-- [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
-- [AGENTS.md originale](../../AGENTS.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [AGENTS.md originale](../../agents.md)
-- [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
-- [AGENTS.md originale](../../AGENTS.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
-- [AGENTS.md originale](../../AGENTS.md)
->>>>>>> .merge_file_6kMC66
-=======
-<<<<<<< HEAD
-- [AGENTS.md originale](../../agents.md)
-- [agents.md originale](../../agents.md)
-=======
-- [AGENTS.md originale](../../AGENTS.md)
-- [AGENTS.md originale](../../AGENTS.md)
-<<<<<<< .merge_file_FRabQc
->>>>>>> .merge_file_STs1VJ
-=======
->>>>>>> .merge_file_6kMC66
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 - [Index principale](./index.md)

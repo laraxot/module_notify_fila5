@@ -3,25 +3,7 @@ title: "agents"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_g9CvtR
-<<<<<<< .merge_file_b92dtj
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_gY7nzE
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_g9CvtR
->>>>>>> .merge_file_Skq4o0
-=======
->>>>>>> .merge_file_gY7nzE
->>>>>>> laraxot/dev
 qmd: "agents"
 issues: []
 discussions: []
@@ -90,42 +72,7 @@ docs/
 - **Query**: Chiedi → consulta wiki → rispondi con citazioni
 - **Lint**: Verifica consistenza e cross-references
 
-<<<<<<< HEAD
 ## Reusable Tasks
-=======
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
----
-
-title: "agents"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agents"
-issues: []
-discussions: []
-## Reusable Tasks
-
-- [Task: validate-next-story](./.agents/docs/main-rules/task-validate-next-story.md)
-- [Task: trace-requirements](./.agents/docs/main-rules/task-trace-requirements.md)
-- [Task: test-design](./.agents/docs/main-rules/task-test-design.md)
-- [Task: shard-doc](./.agents/docs/main-rules/task-shard-doc.md)
-- [Task: risk-profile](./.agents/docs/main-rules/task-risk-profile.md)
-- [Task: review-story](./.agents/docs/main-rules/task-review-story.md)
-- [Task: qa-gate](./.agents/docs/main-rules/task-qa-gate.md)
-- [Task: nfr-assess](./.agents/docs/main-rules/task-nfr-assess.md)
-
----
-<<<<<<< HEAD
-=======
-=======
-## Reusable Tasks
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 **See also:**
 - [CLAUDE.md](./claude.md)
 - [qwen.md](./qwen.md)
@@ -133,17 +80,6 @@ discussions: []
 
 *Ultimo aggiornamento: Aprile 2026*
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 <claude-mem-context>
 # Memory Context
 
@@ -241,17 +177,6 @@ docs/
 
 *Ultimo aggiornamento: Aprile 2026*
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 <claude-mem-context>
 # Memory Context
 

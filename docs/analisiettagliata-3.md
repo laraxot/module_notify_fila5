@@ -3,25 +3,8 @@ title: "analisiettagliata 3"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_5egibp
-<<<<<<< .merge_file_jwlmGJ
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_p3MMSs
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_5egibp
->>>>>>> .merge_file_jsSeFG
-=======
->>>>>>> .merge_file_p3MMSs
 qmd: "analisiettagliata 3"
 issues: []
 discussions: []

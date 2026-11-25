@@ -30,20 +30,7 @@ Consolidated from **8** individual files.
 
 ## class-inheritance-best-practices-1
 
-<<<<<<< HEAD
-*Consolidated from: `class-inheritance-best-practices.md`*
-=======
-*Consolidated from: `class-inheritance-best-practices-2.md`*
->>>>>>> laraxot/dev
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 Questo documento definisce le best practices per l'ereditarietà delle classi nel sistema <nome progetto>, con particolare attenzione alle classi che estendono `XotBasePage`.
 
 ## Analisi dell'Ereditarietà di XotBasePage
@@ -127,11 +114,7 @@ Seguire queste best practices garantisce un codice più pulito, manutenibile e m
 
 ## class-inheritance-best-practices-2
 
-<<<<<<< HEAD
 *Consolidated from: `class-inheritance-best-practices.md`*
-=======
-*Consolidated from: `class-inheritance-best-practices-2.md`*
->>>>>>> laraxot/dev
 
 title: "Best Practices per l'Ereditarietà delle Classi"
 type: concept
@@ -146,32 +129,14 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-=======
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "../../acronym-naming-conventions-2.md"
-<<<<<<< HEAD
-  - "../../acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
-=======
-<<<<<<< HEAD
-  - "../../acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -261,14 +226,6 @@ Seguire queste best practices garantisce un codice più pulito, manutenibile e m
 
 *Consolidated from: `class-inheritance-best-practices-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 Questo documento definisce le best practices per l'ereditarietà delle classi nel sistema , con particolare attenzione alle classi che estendono `XotBasePage`.
 Questo documento definisce le best practices per l'ereditarietà delle classi nel sistema <nome progetto>, con particolare attenzione alle classi che estendono `XotBasePage`.
 
@@ -353,11 +310,7 @@ Seguire queste best practices garantisce un codice più pulito, manutenibile e m
 
 ## class-inheritance-principles-1
 
-<<<<<<< HEAD
 *Consolidated from: `class-inheritance-principles.md`*
-=======
-*Consolidated from: `class-inheritance-principles-2.md`*
->>>>>>> laraxot/dev
 
 # Principi di Ereditarietà nelle Classi <nome progetto>
 
@@ -449,11 +402,7 @@ grep -r --include="*.php" "extends XotBasePage implements HasForms" Modules/
 
 ## class-inheritance-principles-2
 
-<<<<<<< HEAD
 *Consolidated from: `class-inheritance-principles.md`*
-=======
-*Consolidated from: `class-inheritance-principles-2.md`*
->>>>>>> laraxot/dev
 
 title: "Principi di Ereditarietà nelle Classi <nome progetto>"
 type: concept
@@ -468,32 +417,14 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-=======
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "../../acronym-naming-conventions-2.md"
-<<<<<<< HEAD
-  - "../../acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
-=======
-<<<<<<< HEAD
-  - "../../acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -760,14 +691,6 @@ grep -r --include="*.php" "extends XotBasePage implements HasForms" Modules/
 
 *Consolidated from: `class-inheritance-best-practices-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 Questo documento definisce le best practices per l'ereditarietà delle classi nel sistema <nome progetto>, con particolare attenzione alle classi che estendono `XotBasePage`.
 
 ## Analisi dell'Ereditarietà di XotBasePage

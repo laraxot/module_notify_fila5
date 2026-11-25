@@ -1,14 +1,5 @@
-<<<<<<< HEAD
 ---
 title: "2025 EXCELLENCE ACHIEVEMENT"
-=======
-<<<<<<< HEAD
----
-title: "2025 EXCELLENCE ACHIEVEMENT"
-=======
----title: "2025 EXCELLENCE ACHIEVEMENT"
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 type: note
 tags: [documentation]
 created: 2026-09-26

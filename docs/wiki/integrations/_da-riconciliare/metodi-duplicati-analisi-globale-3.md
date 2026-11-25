@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/METODI-DUPLICATI-ANALISI-GLOBALE.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_OxDDox
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_JmaJC2
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/metodi-duplicati-analisi-globale-3.md
 ---
 
 # 🐮 ANALISI GLOBALE METODI DUPLICATI
@@ -67,7 +55,6 @@ updated: 2026-11-23
 
 | Modulo | Opportunità | ROI Medio | Linee | Effort | Report |
 |--------|-------------|-----------|-------|--------|--------|
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/METODI-DUPLICATI-ANALISI-GLOBALE.md
 | Comment | 3 | 517275.0% | 126 | 0h | [📄 Vedi](Modules/Comment/docs/metodi_duplicati_analisi.md) |
 | Gdpr | 3 | 517275.0% | 126 | 0h | [📄 Vedi](Modules/Gdpr/docs/metodi_duplicati_analisi.md) |
 | Job | 30 | 244452.3% | 708 | 31h | [📄 Vedi](Modules/Job/docs/metodi_duplicati_analisi.md) |
@@ -87,46 +74,8 @@ updated: 2026-11-23
 | App | 72 | 69279.0% | 773 | 148h | [📄 Vedi](Modules/App/docs/metodi_duplicati_analisi.md) |
 | <nome progetto> | 72 | 69279.0% | 773 | 148h | [📄 Vedi](Modules/<nome progetto>/docs/metodi_duplicati_analisi.md) |
 | Seo | 1 | 55.0% | 3 | 3h | [📄 Vedi](Modules/Seo/docs/metodi_duplicati_analisi.md) |
-| Comment | 3 | 517275.0% | 126 | 0h | [📄 Vedi](Modules/Comment/docs/metodi_duplicati_analisi.md) |
-| Gdpr | 3 | 517275.0% | 126 | 0h | [📄 Vedi](Modules/Gdpr/docs/metodi_duplicati_analisi.md) |
-| Job | 30 | 244452.3% | 708 | 31h | [📄 Vedi](Modules/Job/docs/metodi_duplicati_analisi.md) |
-| Notify | 32 | 206375.1% | 914 | 38h | [📄 Vedi](Modules/Notify/docs/metodi_duplicati_analisi.md) |
-| Cms | 27 | 200851.8% | 914 | 25h | [📄 Vedi](Modules/Cms/docs/metodi_duplicati_analisi.md) |
-| Rating | 8 | 194434.5% | 151 | 12h | [📄 Vedi](Modules/Rating/docs/metodi_duplicati_analisi.md) |
-| Lang | 20 | 180360.0% | 636 | 16h | [📄 Vedi](Modules/Lang/docs/metodi_duplicati_analisi.md) |
-| Tenant | 10 | 175068.1% | 299 | 14h | [📄 Vedi](Modules/Tenant/docs/metodi_duplicati_analisi.md) |
-| Blog | 28 | 171872.2% | 633 | 49h | [📄 Vedi](Modules/Blog/docs/metodi_duplicati_analisi.md) |
-| User | 54 | 166896.5% | 1173 | 69h | [📄 Vedi](Modules/User/docs/metodi_duplicati_analisi.md) |
-| Xot | 28 | 143763.5% | 899 | 33h | [📄 Vedi](Modules/Xot/docs/metodi_duplicati_analisi.md) |
-| Activity | 10 | 142835.9% | 261 | 9h | [📄 Vedi](Modules/Activity/docs/metodi_duplicati_analisi.md) |
-| Media | 11 | 121938.0% | 278 | 20h | [📄 Vedi](Modules/Media/docs/metodi_duplicati_analisi.md) |
-| Geo | 38 | 95132.2% | 873 | 55h | [📄 Vedi](Modules/Geo/docs/metodi_duplicati_analisi.md) |
-| UI | 2 | 75641.9% | 31 | 4h | [📄 Vedi](Modules/UI/docs/metodi_duplicati_analisi.md) |
-| AI | 4 | 75640.0% | 62 | 4h | [📄 Vedi](Modules/AI/docs/metodi_duplicati_analisi.md) |
-| App | 72 | 69279.0% | 773 | 148h | [📄 Vedi](Modules/App/docs/metodi_duplicati_analisi.md) |
 | <nome progetto> | 72 | 69279.0% | 773 | 148h | [📄 Vedi](Modules/<nome progetto>/docs/metodi_duplicati_analisi.md) |
-| Seo | 1 | 55.0% | 3 | 3h | [📄 Vedi](Modules/Seo/docs/metodi_duplicati_analisi.md) |
-=======
-| Comment | 3 | 517275.0% | 126 | 0h | [📄 Vedi](Modules/Comment/docs/metodi-duplicati-analisi-2.md) |
-| Gdpr | 3 | 517275.0% | 126 | 0h | [📄 Vedi](Modules/Gdpr/docs/metodi-duplicati-analisi-3.md) |
-| Job | 30 | 244452.3% | 708 | 31h | [📄 Vedi](Modules/Job/docs/metodi-duplicati-analisi-2.md) |
-| Notify | 32 | 206375.1% | 914 | 38h | [📄 Vedi](Modules/Notify/docs/metodi-duplicati-analisi-2.md) |
-| Cms | 27 | 200851.8% | 914 | 25h | [📄 Vedi](Modules/Cms/docs/metodi-duplicati-analisi-4.md) |
-| Rating | 8 | 194434.5% | 151 | 12h | [📄 Vedi](Modules/Rating/docs/metodi-duplicati-analisi-3.md) |
-| Lang | 20 | 180360.0% | 636 | 16h | [📄 Vedi](Modules/Lang/docs/metodi-duplicati-analisi-3.md) |
-| Tenant | 10 | 175068.1% | 299 | 14h | [📄 Vedi](Modules/Tenant/docs/metodi-duplicati-analisi-2.md) |
-| Blog | 28 | 171872.2% | 633 | 49h | [📄 Vedi](Modules/Blog/docs/metodi-duplicati-analisi-2.md) |
-| User | 54 | 166896.5% | 1173 | 69h | [📄 Vedi](Modules/User/docs/metodi-duplicati-analisi-2.md) |
-| Xot | 28 | 143763.5% | 899 | 33h | [📄 Vedi](Modules/Xot/docs/metodi-duplicati-analisi-2.md) |
-| Activity | 10 | 142835.9% | 261 | 9h | [📄 Vedi](Modules/Activity/docs/metodi-duplicati-analisi-2.md) |
-| Media | 11 | 121938.0% | 278 | 20h | [📄 Vedi](Modules/Media/docs/metodi-duplicati-analisi-2.md) |
-| Geo | 38 | 95132.2% | 873 | 55h | [📄 Vedi](Modules/Geo/docs/metodi-duplicati-analisi-3.md) |
-| UI | 2 | 75641.9% | 31 | 4h | [📄 Vedi](Modules/UI/docs/metodi-duplicati-analisi-2.md) |
-| AI | 4 | 75640.0% | 62 | 4h | [📄 Vedi](Modules/AI/docs/metodi-duplicati-analisi-3.md) |
-| App | 72 | 69279.0% | 773 | 148h | [📄 Vedi](Modules/App/docs/metodi-duplicati-analisi-2.md) |
 | <nome progetto> | 72 | 69279.0% | 773 | 148h | [📄 Vedi](Modules/<nome progetto>/docs/metodi-duplicati-analisi-2.md) |
-| Seo | 1 | 55.0% | 3 | 3h | [📄 Vedi](Modules/Seo/docs/metodi-duplicati-analisi-4.md) |
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/metodi-duplicati-analisi-globale-3.md
 
 ## 🎨 Distribuzione Strategie
 
@@ -144,7 +93,6 @@ updated: 2026-11-23
 - Nessuna opportunità critica identificata
 
 ### Sprint 2-3 (Priorità Alta)
-
 
 ### Backlog (Valutazione)
 

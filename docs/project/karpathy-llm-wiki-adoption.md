@@ -3,19 +3,7 @@ title: "karpathy llm wiki adoption"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_WHiept
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_7wtXRM
->>>>>>> laraxot/dev
 qmd: "karpathy llm wiki adoption"
 issues: []
 discussions: []
@@ -41,11 +29,11 @@ Senza wiki compilato, QMD restituisce frammenti senza sintesi. Senza QMD, a corp
 
 ## Cos'e
 
-Il 4 aprile 2026 Andrej Karpathy ha pubblicato il gist `llm-wiki.md`, dove propone un pattern diverso dal classico RAG: invece di interrogare sempre le fonti grezze, l'agente mantiene un wiki markdown persistente che viene aggiornato a ogni nuova fonte e a ogni nuova sintesi utile.
+Il 4 aprile 2026 Andrej Karpathy ha pubblicato il gist `workflow-methods.md#llm-wiki`, dove propone un pattern diverso dal classico RAG: invece di interrogare sempre le fonti grezze, l'agente mantiene un wiki markdown persistente che viene aggiornato a ogni nuova fonte e a ogni nuova sintesi utile.
 
 Fonti primarie:
 
-- Karpathy, `llm-wiki.md`: <https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f>
+- Karpathy, `workflow-methods.md#llm-wiki`: <https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f>
 - Tobi Lutke, `qmd`: <https://github.com/tobi/qmd>
 
 ## Idea chiave

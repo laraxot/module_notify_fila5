@@ -27,48 +27,6 @@ Questo è il documento PRINCIPALE con:
 ### Copie nei Moduli
 Ogni modulo ha una copia in `Modules/{ModuleName}/docs/metodi-duplicati-analisi-2.md`:
 
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/README-ANALISI-DUPLICATI.md
-- `Modules/AI/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Activity/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Blog/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Cms/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Comment/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/App/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/<nome progetto>/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Gdpr/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Geo/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Job/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Lang/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Media/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Notify/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Rating/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Seo/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Tenant/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/UI/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/User/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Xot/docs/METODI_DUPLICATI_ANALISI.md`
-Ogni modulo ha una copia in `Modules/{ModuleName}/docs/metodi_duplicati_analisi.md`:
-
-- `Modules/AI/docs/metodi_duplicati_analisi.md`
-- `Modules/Activity/docs/metodi_duplicati_analisi.md`
-- `Modules/Blog/docs/metodi_duplicati_analisi.md`
-- `Modules/Cms/docs/metodi_duplicati_analisi.md`
-- `Modules/Comment/docs/metodi_duplicati_analisi.md`
-- `Modules/App/docs/metodi_duplicati_analisi.md`
-- `Modules/<nome progetto>/docs/metodi_duplicati_analisi.md`
-- `Modules/Gdpr/docs/metodi_duplicati_analisi.md`
-- `Modules/Geo/docs/metodi_duplicati_analisi.md`
-- `Modules/Job/docs/metodi_duplicati_analisi.md`
-- `Modules/Lang/docs/metodi_duplicati_analisi.md`
-- `Modules/Media/docs/metodi_duplicati_analisi.md`
-- `Modules/Notify/docs/metodi_duplicati_analisi.md`
-- `Modules/Rating/docs/metodi_duplicati_analisi.md`
-- `Modules/Seo/docs/metodi_duplicati_analisi.md`
-- `Modules/Tenant/docs/metodi_duplicati_analisi.md`
-- `Modules/UI/docs/metodi_duplicati_analisi.md`
-- `Modules/User/docs/metodi_duplicati_analisi.md`
-- `Modules/Xot/docs/metodi_duplicati_analisi.md`
-=======
 - `Modules/AI/docs/metodi-duplicati-analisi-3.md`
 - `Modules/Activity/docs/metodi-duplicati-analisi-2.md`
 - `Modules/Blog/docs/metodi-duplicati-analisi-2.md`
@@ -88,7 +46,6 @@ Ogni modulo ha una copia in `Modules/{ModuleName}/docs/metodi_duplicati_analisi.
 - `Modules/UI/docs/metodi-duplicati-analisi-2.md`
 - `Modules/User/docs/metodi-duplicati-analisi-2.md`
 - `Modules/Xot/docs/metodi-duplicati-analisi-2.md`
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/readme-analisi-duplicati-3.md
 
 ### Copie nei Temi
 - `Themes/Sixteen/docs/analisi-metodi-duplicati.md`

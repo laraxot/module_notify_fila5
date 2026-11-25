@@ -7,19 +7,7 @@ module: Notify
 type: note
 tags: [xot-5.39, riconciliazione, docs-ownership]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/INSTALLAZIONE-STRUMENTI.DIVERGENZA.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_WICIKi
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_TYuBiT
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/installazione-strumenti-2.divergenza.md
 ---
 
 # Divergenza: `INSTALLAZIONE_STRUMENTI.md`

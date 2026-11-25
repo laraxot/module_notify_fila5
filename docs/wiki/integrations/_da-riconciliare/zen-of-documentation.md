@@ -3,57 +3,11 @@ title: "🧘 Zen of Documentation - Filosofia Unificata"
 type: concept
 tags: [zen, documentation]
 created: 2026-07-14
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-07-14
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 qmd: "zen-of-documentation 🧘 zen of documentation - filosofia unificata"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
-<<<<<<< HEAD
-=======
-  - "./00-index.md"
-  - "./00-index-2.md"
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-  - "./00-index.md"
-  - "./absolute-completion.md"
-  - "./acronym-naming-conventions.md"
-  - "../../../00-index-documentation.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
-  - "./absolute-completion-notify-completamento-assoluto.md"
-  - "../../../acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
-=======
-=======
-  - "./absolute-completion.md"
-  - "./acronym-naming-conventions.md"
-  - "../../../00-index-documentation.md"
-  - "./absolute-completion-notify-completamento-assoluto.md"
-  - "../../../acronym-naming-conventions.md"
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-  - "./action-plan-immediate.md"
->>>>>>> laraxot/dev
 status: draft
 ---
 
@@ -427,39 +381,10 @@ python scripts/run.py ask_question.py \
 ## 📚 Risorse Correlate
 
 - [Documentation Governance](../../docs/documentation-governance.md)
-<<<<<<< HEAD
 - [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
 - [Documentation Governance](../../../documentation-governance.md)
 - [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
 - [Filament Blocks System](../blocks/content-blocks-system.md)
-=======
-<<<<<<< HEAD
-- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
-- [Documentation Governance](../../../documentation-governance.md)
-- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
-- [Documentation Governance](../../../documentation-governance.md)
-- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
-=======
-<<<<<<< .merge_file_SRoiY0
-- [Multi-Agent Collaboration](../../../multi-agent-collaboration-2.md)
-=======
-- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
-- [Documentation Governance](../../../documentation-governance.md)
-- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
->>>>>>> .merge_file_afshcs
->>>>>>> laraxot/dev
-=======
-- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
-- [Documentation Governance](../../../documentation-governance.md)
-- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-- [Filament Blocks System](../../../../../Cms/docs/content-blocks-system-2.md)
->>>>>>> laraxot/dev
 - [OpenViking Global Context](../../bashscripts/ai/openviking.md)
 
 ---

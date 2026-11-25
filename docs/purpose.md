@@ -5,26 +5,6 @@ status: active
 created: 2026-09-02
 tags: [notify, purpose, notifiche, template, canali, comunicazione]
 qmd: "notify scopo modulo notifiche template canali email sms comunicazione tracciabilita"
-<<<<<<< HEAD
-updated: 2026-11-23
-issues:
-  - "https://github.com/provtv/module_notify_fila5/issues/"
-discussions:
-  - "https://github.com/provtv/module_notify_fila5/discussions/"
----
-=======
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_MtZzkB
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_5Jn4Yi
 updated: 2026-11-23
 issues:
   - "https://github.com/provtv/module_notify_fila5/issues/"
@@ -34,39 +14,6 @@ discussions:
   # DA CREARE — `gh` non autenticato: mai numeri inventati.
   # gh issue create --repo provtv/module_notify_fila5 --title "<argomento del file>"
   # DA CREARE — vedi sopra.
-<<<<<<< .merge_file_MtZzkB
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
-=======
-=======
->>>>>>> .merge_file_5Jn4Yi
->>>>>>> laraxot/dev
-updated: 2026-09-02
-issues:
->>>>>>> laraxot/dev
-  # DA CREARE — `gh` non autenticato: mai numeri inventati.
-  # gh issue create --repo provtv/module_notify_fila5 --title "<argomento del file>"
-  # DA CREARE — vedi sopra.
-<<<<<<< HEAD
-=======
-  - "https://github.com/provtv/module_notify_fila5/discussions/"
----
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_MtZzkB
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-=======
->>>>>>> .merge_file_5Jn4Yi
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 
 # Notify — perche' esiste
 
@@ -123,11 +70,7 @@ collegato o marcato superseded.
 
 Questo modulo ospitava anche coppie di file che differivano **solo per maiuscole**
 (`AGENTS.md`/`AGENTS.md`, `quick-reference.md`/`quick-reference.md`,
-<<<<<<< HEAD
 `SESSION-SUMMARY.md`/`session-summary.md`), risolte il 2026-09-02: rompevano il
-=======
-`session-summary-2.md`/`session-summary-2.md`), risolte il 2026-09-02: rompevano il
->>>>>>> laraxot/dev
 checkout su macOS e Windows.
 
 ### 4. I template vanno versionati e validati

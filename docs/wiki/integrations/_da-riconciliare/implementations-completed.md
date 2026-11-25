@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_FYhP3n
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_F7vbFw
->>>>>>> laraxot/dev
 ---
 
 # ✅ NOTIFY - IMPLEMENTAZIONI COMPLETATE
@@ -90,15 +78,9 @@ Analizzato lo scopo del progetto, identificate le features mancanti e implementa
 17. ✅ **User/docs/SSO_GUIDE.md**
 
 ### 🗺️ Roadmap (3 - da sessione precedente)
-<<<<<<< HEAD
 18. ✅ **ROADMAP_STATUS_SUMMARY.md**
 19. ✅ **App/ROADMAP_2025.md**
 19. ✅ **<nome progetto>/ROADMAP_2025.md**
-=======
-18. ✅ **roadmap-status-summary-2.md**
-19. ✅ **../../../../../User/docs/roadmap-3.md**
-19. ✅ **<nome progetto>/roadmap-3.md**
->>>>>>> laraxot/dev
 20. ✅ **User/roadmap.md**
 
 ---
@@ -460,15 +442,9 @@ Modules/<nome progetto>/
 ## 📞 SUPPORT & RESOURCES
 
 ### Documentation
-<<<<<<< HEAD
 - **[GAP_ANALYSIS_IMPLEMENTATION.md](./gap_analysis_implementation.md)** - Piano completo
 - **[DOCUMENTATION_INDEX.md](./documentation_index.md)** - Indice generale
 - **[QUICK_START.md](./quick_start.md)** - Guida sviluppatori
-=======
-- **[GAP_ANALYSIS_IMPLEMENTATION.md](./gap-analysis-implementation-3.md)** - Piano completo
-- **[documentation-index.md](./documentation-index-3.md)** - Indice generale
-- **[QUICK_START.md](./quick-start-3.md)** - Guida sviluppatori
->>>>>>> laraxot/dev
 
 ### Implementation
 - **[GeocodeTicketAddressJob.php](./laravel/Modules/App/Jobs/GeocodeTicketAddressJob.php)**

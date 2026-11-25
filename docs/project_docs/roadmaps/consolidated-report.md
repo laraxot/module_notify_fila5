@@ -5,19 +5,7 @@ title: "consolidated-report-2025-10-01"
 type: concept
 tags: [deprecated]
 created: 2026-07-14
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_60J49G
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-07-14
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_1AGatM
->>>>>>> laraxot/dev
 qmd: "consolidated-report-2025-10-01 deprecated"
 status: deprecated
 related:

@@ -157,15 +157,9 @@ updated: 2026-11-23
 - `../../../conferma-classi-bootstrap-2.md`
 
 ### Screenshots Analysis
-<<<<<<< HEAD
 - `docs/screenshots/homepage/analisi_visiva.md`
 - `docs/screenshots/homepage/screenshot_analysis.md`
 - `docs/screenshots/homepage/fix_plan.md`
-=======
-- `docs/screenshots/homepage/analisi-visiva-3.md`
-- `docs/screenshots/homepage/screenshot-analysis-3.md`
-- `docs/screenshots/homepage/fix-plan-3.md`
->>>>>>> laraxot/dev
 
 ### Moduli & Temi
 - `laravel/Themes/Sixteen/docs/screenshots/homepage/` (3 file)

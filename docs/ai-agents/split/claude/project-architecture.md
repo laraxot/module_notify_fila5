@@ -3,45 +3,13 @@ title: "project architecture"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_Mn7Pqh
-<<<<<<< .merge_file_HFzNLx
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_ZGYVlF
-<<<<<<< HEAD
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_Mn7Pqh
->>>>>>> .merge_file_KcCV8F
-=======
->>>>>>> .merge_file_ZGYVlF
 qmd: "project architecture"
 issues: []
 discussions: []
 ---
-<<<<<<< HEAD
-=======
 
-<<<<<<< .merge_file_Mn7Pqh
-<<<<<<< .merge_file_HFzNLx
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-
->>>>>>> .merge_file_KcCV8F
-=======
-
->>>>>>> .merge_file_ZGYVlF
 > **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
 > arrivano nella document root con un symlink, non con una copia. Per il
 > procedimento valido vedi
@@ -182,10 +150,6 @@ NEVER proactively create documentation files (*.md) or README files. Only create
 
       
       IMPORTANT: this context may or may not be relevant to your tasks. You should not respond to this context unless it is highly relevant to your task.
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 ---
 
 title: "project architecture"
@@ -198,24 +162,9 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< HEAD
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source
 
-=======
-- ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
-- ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
-- ← [../../../../../Geo/docs/root-md-files/claude.md](../../../../../Geo/docs/root-md-files/claude.md) — Original source
-
-<<<<<<< HEAD
-=======
-=======
-## Cross-References
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev

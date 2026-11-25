@@ -3,25 +3,8 @@ title: "email html best practices"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_VjW4oI
-<<<<<<< .merge_file_PrWrbM
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_vSdUCV
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_VjW4oI
->>>>>>> .merge_file_NeOEJu
-=======
->>>>>>> .merge_file_vSdUCV
 qmd: "email html best practices"
 issues: []
 discussions: []
@@ -246,13 +229,8 @@ Questo documento definisce le best practices per la creazione di template HTML p
 ## Collegamenti Correlati
 
 - [Documentazione MailPace](https://github.com/mailpace/templates)
-<<<<<<< HEAD
 - [Struttura Template](./mail_templates_structure.md)
 - [Template Base](./base_templates.md)
-=======
-- [Struttura Template](./mail-templates-structure-2.md)
-- [Template Base](./base-templates-2.md)
->>>>>>> laraxot/dev
 
 ## Supporto
 

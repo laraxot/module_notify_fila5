@@ -3,19 +3,7 @@ title: "netfun authentication methods"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_oSYqxJ
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_jvlDwB
->>>>>>> laraxot/dev
 qmd: "netfun authentication methods"
 issues: []
 discussions: []
@@ -88,17 +76,8 @@ public function send($notifiable, Notification $notification)
 
 ## Collegamenti
 
-<<<<<<< HEAD
 - [Documentazione Netfun SMS Channel](./sms_netfun_channel.md)
 - [Requisiti di Configurazione Netfun](./netfun_config_requirements.md)
-=======
-- [Documentazione Netfun SMS Channel](./sms-netfun-channel-2.md)
-- [Requisiti di Configurazione Netfun](./netfun-config-requirements-2.md)
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 
 ---
 
@@ -111,12 +90,3 @@ qmd: "netfun authentication methods"
 issues: []
 discussions: []
 *Ultimo aggiornamento: [DATE]*
-<<<<<<< HEAD
-=======
-=======
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev

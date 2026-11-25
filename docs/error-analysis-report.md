@@ -3,32 +3,11 @@ title: "🐛 ERROR ANALYSIS REPORT - FIXCITY"
 type: concept
 tags: [error, analysis, report]
 created: 2026-07-14
-<<<<<<< HEAD
 updated: 2026-11-23
 qmd: "error-analysis-report 🐛 error analysis report - fixcity"
 updated: 2026-07-14
 qmd: "error-analysis-report 🐛 error analysis report - fixcity"
-=======
-<<<<<<< .merge_file_aA51fS
-<<<<<<< .merge_file_BS5tQ9
-updated: 2026-11-23
-qmd: "error-analysis-report 🐛 error analysis report - fixcity"
-=======
-=======
->>>>>>> .merge_file_73RO3P
-<<<<<<< HEAD
-updated: 2026-07-14
-qmd: "error-analysis-report 🐛 error analysis report - fixcity"
->>>>>>> laraxot/dev
 qmd: "error-analysis-report 🐛 error analysis report - ptv"
-=======
-updated: 2026-11-23
-qmd: "error-analysis-report 🐛 error analysis report - fixcity"
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_aA51fS
->>>>>>> .merge_file_ElqFfW
-=======
->>>>>>> .merge_file_73RO3P
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
@@ -36,38 +15,14 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_aA51fS
-<<<<<<< .merge_file_BS5tQ9
->>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-<<<<<<< HEAD
-  - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
-=======
-=======
-<<<<<<< HEAD
-=======
   - "./acronym-naming-conventions.md"
->>>>>>> laraxot/dev
   - "./acronym-naming-conventions-2.md"
->>>>>>> .merge_file_ElqFfW
-=======
   - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-=======
-  - "./acronym-naming-conventions-2.md"
->>>>>>> .merge_file_73RO3P
-  - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 

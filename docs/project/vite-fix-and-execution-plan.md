@@ -3,29 +3,10 @@ title: "VITE FIX AND EXECUTION PLAN"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
-<<<<<<< .merge_file_KK2GI4
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_bnIr9B
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_KK2GI4
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_bnIr9B
 qmd: "VITE FIX AND EXECUTION PLAN"
 issues: []
 discussions: []
-<<<<<<< HEAD:docs/project/VITE_FIX_AND_EXECUTION_PLAN.md
 status: draft
 ---
 
@@ -34,10 +15,6 @@ status: draft
 > `npm run build` il sito vede già la build. Le istruzioni di copia qui sotto sono storiche. Regola e motivi:
 > [public-html-symlink-assets.md](/laravel/Modules/Xot/docs/wiki/concepts/public-html-symlink-assets.md).
 
-=======
----
-
->>>>>>> laraxot/dev:docs/project/vite-fix-and-execution-plan.md
 # 🚀 Notify Improvement + Vite Fix - EXECUTION PLAN
 
 > **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
@@ -50,17 +27,6 @@ status: draft
 **Status**: ✅ **READY TO EXECUTE**  
 **AI Tools**: OpenViking + BMAD + GSD + Ralph Loop + NotebookLM + NotebookLM MCP
 
-<<<<<<< .merge_file_KK2GI4
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_bnIr9B
----
-<<<<<<< HEAD:docs/project/VITE_FIX_AND_EXECUTION_PLAN.md
-=======
-
 title: "VITE FIX AND EXECUTION PLAN"
 type: note
 tags: [documentation]
@@ -69,7 +35,6 @@ updated: 2026-09-26
 qmd: "VITE FIX AND EXECUTION PLAN"
 issues: []
 discussions: []
->>>>>>> laraxot/dev:docs/project/vite-fix-and-execution-plan.md
 ## 🎯 Today's Priorities
 
 ### P0.0: Install NotebookLM MCP ✅ COMPLETE
@@ -86,17 +51,6 @@ discussions: []
 
 ---
 
-<<<<<<< .merge_file_KK2GI4
-<<<<<<< HEAD
-=======
-=======
-## 🎯 Today's Priorities
-### P0.0: Install NotebookLM MCP ✅ COMPLETE
-
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_bnIr9B
 ### P0.1: Fix Vite Manifest Error 🔴 CRITICAL
 
 **Error**:
@@ -136,11 +90,8 @@ ls -la public_html/themes/Sixteen/manifest.json
 - `composer update -W`: Updates PHP dependencies with wide dependencies
 - `npm install`: Installs correct Node packages from package.json
 - `npm run build`: Vite builds assets → generates manifest.json
-<<<<<<< HEAD:docs/project/VITE_FIX_AND_EXECUTION_PLAN.md
 - niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
-=======
 - `symlink public_html/themes (npm run copy obsoleto)`: Copies built assets to public_html/themes/<theme>/
->>>>>>> laraxot/dev:docs/project/vite-fix-and-execution-plan.md
 - `public_html/themes/<Tema>` e' un symlink a `laravel/Themes/<Tema>/public` (`npm run copy` dismesso): asset serviti via symlink, nessuna copia.
 
 **AI Tool Assignment**:
@@ -278,29 +229,8 @@ EOF
 # 2. Create notebook
 # Go to notebooklm.google.com
 # Create: "Notify Documentation"
-<<<<<<< HEAD
-<<<<<<< .merge_file_KK2GI4
 # Upload: agents.md, docs/**/*.md, .planning/**/*.md
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_bnIr9B
 # Upload: agents-2.md, docs/**/*.md, .planning/**/*.md
-=======
-<<<<<<< HEAD
-# Upload: agents.md, docs/**/*.md, .planning/**/*.md
-=======
-# Upload: agents-2.md, docs/**/*.md, .planning/**/*.md
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_KK2GI4
-=======
-# Upload: agents.md, docs/**/*.md, .planning/**/*.md
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_bnIr9B
 # Share → Copy link
 
 # 3. Add to library

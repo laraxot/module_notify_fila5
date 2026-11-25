@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/FIX-COLORI-HEADER-FOOTER.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_KoRnox
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_IRuPUG
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/fix-colori-header-footer-2.md
 ---
 
 # 🎨 Fix Colori Header e Footer - Bootstrap Italia

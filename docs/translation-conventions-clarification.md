@@ -3,19 +3,7 @@ title: "translation conventions clarification"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_SZq450
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_itpuhD
->>>>>>> laraxot/dev
 qmd: "translation conventions clarification"
 issues: []
 discussions: []
@@ -110,15 +98,9 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 
 ## Riferimenti
 
-<<<<<<< HEAD
 - [Convenzioni Generali di Traduzione](../../Lang/docs/translation_keys_rules.md)
 - [Convenzioni Specifiche del Modulo Notify](./translation_conventions.md)
 - [Regole per le Chiavi di Traduzione](../../Lang/docs/translation_keys_best_practices.md)
-=======
-- [Convenzioni Generali di Traduzione](../../Lang/docs/translation-keys-rules-2.md)
-- [Convenzioni Specifiche del Modulo Notify](./translation-conventions-2.md)
-- [Regole per le Chiavi di Traduzione](../../Lang/docs/translation-keys-best-practices-2.md)
->>>>>>> laraxot/dev
 # Chiarimento sulle Convenzioni di Traduzione nel Modulo Notify
 
 ## Identificazione di Convenzioni Contrastanti
@@ -206,12 +188,6 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 
 ## Riferimenti
 
-<<<<<<< HEAD
 - [Convenzioni Generali di Traduzione](../../Lang/docs/translation_keys_rules.md)
 - [Convenzioni Specifiche del Modulo Notify](./translation_conventions.md)
 - [Regole per le Chiavi di Traduzione](../../Lang/docs/translation_keys_best_practices.md)
-=======
-- [Convenzioni Generali di Traduzione](../../Lang/docs/translation-keys-rules-2.md)
-- [Convenzioni Specifiche del Modulo Notify](./translation-conventions-2.md)
-- [Regole per le Chiavi di Traduzione](../../Lang/docs/translation-keys-best-practices-2.md)
->>>>>>> laraxot/dev

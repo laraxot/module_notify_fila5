@@ -3,25 +3,8 @@ title: "php coding standards"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_qIYShW
-<<<<<<< .merge_file_IRoUzx
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_Yz9fOP
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_qIYShW
->>>>>>> .merge_file_HGf8C9
-=======
->>>>>>> .merge_file_Yz9fOP
 qmd: "php coding standards"
 issues: []
 discussions: []

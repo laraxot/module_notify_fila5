@@ -3,19 +3,7 @@ title: "xotbasemigration best practices"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_cE63PI
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_RaJllR
->>>>>>> laraxot/dev
 qmd: "xotbasemigration best practices"
 issues: []
 discussions: []
@@ -137,14 +125,7 @@ Quando si utilizza `Schema::hasColumn()` direttamente, si bypassa tutta questa l
 
 ## Riferimenti
 
-<<<<<<< HEAD
 - [Xot Module Documentation](/var/www/html/<nome progetto>/laravel/modules/xot/docs/migrations.md)
 - [JSON Migration Best Practices](/var/www/html/<nome progetto>/laravel/modules/notify/docs/mail-templates/json_migration_fixes.md)
 - [Xot Module Documentation](/var/www/_bases/base_ptvx_fila5/laravel/modules/xot/docs/migrations.md)
 - [JSON Migration Best Practices](/var/www/_bases/base_ptvx_fila5/laravel/modules/notify/docs/mail-templates/json_migration_fixes.md)
-=======
-- [Xot Module Documentation](/var/www/html/<nome progetto>/laravel/Modules/Lang/docs/migrations-3.md)
-- [JSON Migration Best Practices](/var/www/html/<nome progetto>/laravel/modules/notify/docs/mail-templates/json-migration-fixes-2.md)
-- [Xot Module Documentation](/../../../Lang/docs/migrations-3.md)
-- [JSON Migration Best Practices](/var/www/_bases/base_ptvx_fila5/laravel/modules/notify/docs/mail-templates/json-migration-fixes-2.md)
->>>>>>> laraxot/dev

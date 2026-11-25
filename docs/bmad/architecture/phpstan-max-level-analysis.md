@@ -346,7 +346,7 @@ grep -r "\$[a-zA-Z_][a-zA-Z0-9_]*->" Modules/ | grep -v "?->"
 
 - [PHPStan Workflow](/Modules/Xot/docs/consolidated/phpstan/phpstan-workflow-2.md)
 - [Filament 4 Laraxot Rules](/Modules/Xot/docs/FILAMENT_4_LARAXOT_RULES.md)
-- [Code Quality Rules](/.windsurf/rules/code-quality.md)
+- [Code Quality Rules](/.windsurf/rules/quality-gates.md)
 
 ---
 

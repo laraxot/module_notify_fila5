@@ -1,14 +1,3 @@
-<<<<<<< HEAD
----
-title: "Test del Sistema di Gestione Email - il progetto"
-type: note
-qmd: "database mail system tests test sistema"
----
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 # Test del Sistema di Gestione Email - il progetto
 
 ## Panoramica
@@ -402,20 +391,6 @@ php artisan test --coverage --filter=MailTemplate
 - [PHPUnit Documentation](https://phpunit.de/documentation.html)
 
 - [Pest PHP](https://pestphp.com/docs)
-<<<<<<< HEAD
-=======
-=======
-<<<<<<< .merge_file_BBcwjL
-<<<<<<< .merge_file_7i3lws
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_UNV7jC
-=======
->>>>>>> .merge_file_k8TThR
->>>>>>> laraxot/dev
 
 - [Pest PHP](https://pestphp.com/docs)
 
@@ -514,18 +489,3 @@ php artisan test --coverage --filter=MailTemplate
 - [Pest PHP](https://pestphp.com/docs)
 
 - [Pest PHP](https://pestphp.com/docs)
-<<<<<<< HEAD
-=======
-=======
-<<<<<<< .merge_file_BBcwjL
-<<<<<<< .merge_file_7i3lws
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_UNV7jC
-=======
->>>>>>> .merge_file_k8TThR
->>>>>>> laraxot/dev

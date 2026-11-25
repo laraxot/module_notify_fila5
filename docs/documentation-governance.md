@@ -3,25 +3,8 @@ title: "Documentation Governance Framework"
 type: concept
 tags: [documentation, governance]
 created: 2026-07-14
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_VIDUD0
-<<<<<<< .merge_file_TDWCQ9
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_bCRgFy
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-07-14
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_VIDUD0
->>>>>>> .merge_file_XZ9VEb
-=======
->>>>>>> .merge_file_bCRgFy
 qmd: "documentation-governance documentation governance framework"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -30,38 +13,14 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_VIDUD0
-<<<<<<< .merge_file_TDWCQ9
->>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-<<<<<<< HEAD
-  - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
-=======
-=======
-<<<<<<< HEAD
-=======
   - "./acronym-naming-conventions.md"
->>>>>>> laraxot/dev
   - "./acronym-naming-conventions-2.md"
->>>>>>> .merge_file_XZ9VEb
-=======
   - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-=======
-  - "./acronym-naming-conventions-2.md"
->>>>>>> .merge_file_bCRgFy
-  - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -491,28 +450,8 @@ jobs:
 
 ## 📚 Related Documents
 
-<<<<<<< HEAD
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
-=======
-- [AGENTS.md](../../../AGENTS.md) - Agent guidelines
-<<<<<<< .merge_file_VIDUD0
-<<<<<<< .merge_file_TDWCQ9
-<<<<<<< HEAD
-- [AGENTS.md](../../../AGENTS.md) - Agent guidelines
-=======
-<<<<<<< HEAD
-- [AGENTS.md](../../../AGENTS.md) - Agent guidelines
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [AGENTS.md](../../../AGENTS.md) - Agent guidelines
->>>>>>> .merge_file_XZ9VEb
-=======
-- [AGENTS.md](../../../AGENTS.md) - Agent guidelines
->>>>>>> .merge_file_bCRgFy
->>>>>>> laraxot/dev
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
 - [documentation-index.md](../../../docs/documentation-index.md) - Master index
 

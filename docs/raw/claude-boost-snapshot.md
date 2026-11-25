@@ -3,29 +3,7 @@ title: "claude boost snapshot"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_aDI4RE
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_P5D9zw
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_aDI4RE
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_P5D9zw
->>>>>>> laraxot/dev
 qmd: "claude boost snapshot"
 issues: []
 discussions: []
@@ -41,13 +19,8 @@ discussions: []
 
 Codebase and user instructions are shown below. Be sure to adhere to these instructions. IMPORTANT: These instructions OVERRIDE any default behavior and you MUST follow them exactly as written.
 
-<<<<<<< HEAD
 Contents of /var/www/html/_bases/base_fixcity_fila5/laravel/CLAUDE.md (project instructions, checked into the codebase):
 Contents of /var/www/html/_bases/base_ptvx_fila5/laravel/CLAUDE.md (project instructions, checked into the codebase):
-=======
-Contents of /../../../Geo/docs/root-md-files/claude.md (project instructions, checked into the codebase):
-Contents of /../../../Geo/docs/root-md-files/claude.md (project instructions, checked into the codebase):
->>>>>>> laraxot/dev
 
 <laravel-boost-guidelines>
 === foundation rules ===
@@ -739,32 +712,7 @@ npm run build
 - The Laravel application reads compiled assets from the theme's `resources/dist/` directory
 - Without `npm run build`, Tailwind won't compile new classes or changes
 - niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
-<<<<<<< HEAD
 - Without `symlink public_html/themes (npm run copy obsoleto)`, the changes won't be available to the main Laravel application
-=======
-<<<<<<< HEAD
-- Without `symlink public_html/themes (npm run copy obsoleto)`, the changes won't be available to the main Laravel application
-=======
-<<<<<<< .merge_file_aDI4RE
-<<<<<<< HEAD
-<<<<<<< HEAD
-- Without `symlink public_html/themes (npm run copy obsoleto)`, the changes won't be available to the main Laravel application
-=======
-=======
->>>>>>> .merge_file_P5D9zw
-<<<<<<< .merge_file_YkJVPr
-
-- Without `symlink public_html/themes (npm run copy obsoleto)`, the changes won't be available to the main Laravel application
-=======
->>>>>>> .merge_file_rsSwKq
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_aDI4RE
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_P5D9zw
->>>>>>> laraxot/dev
 - Users will NOT see any frontend changes without these steps
 
 ### Remember:

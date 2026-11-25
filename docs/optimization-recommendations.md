@@ -3,19 +3,7 @@ title: "optimization recommendations"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_bJUi5x
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_fd5lOS
->>>>>>> laraxot/dev
 qmd: "optimization recommendations"
 issues: []
 discussions: []
@@ -257,14 +245,6 @@ php artisan notify:benchmark
 
 #### 1. Riusabilità Compromessa
 - **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
-<<<<<<< HEAD
-- **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
-=======
-<<<<<<< HEAD
-- **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 - **Import diretti** da moduli project-specific
 - **Configurazioni database** hardcoded nei test
 - **Email domains** hardcoded nei test
@@ -279,14 +259,6 @@ php artisan notify:benchmark
 - Test che utilizzano `User::factory()` invece di `XotData::make()->getUserClass()`
 - Configurazioni database hardcoded
 - Riferimenti diretti a modelli <nome progetto>
-<<<<<<< HEAD
-- Riferimenti diretti a modelli <nome progetto>
-=======
-<<<<<<< HEAD
-- Riferimenti diretti a modelli <nome progetto>
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 
 ## ✅ OTTIMIZZAZIONI IMPLEMENTATE
 

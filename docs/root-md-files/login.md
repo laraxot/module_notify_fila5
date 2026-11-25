@@ -3,19 +3,7 @@ title: "login"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_wIGYnU
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_Q7i917
->>>>>>> laraxot/dev
 qmd: "login"
 issues: []
 discussions: []

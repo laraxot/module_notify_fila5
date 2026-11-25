@@ -3,25 +3,8 @@ title: "class inheritance best practices"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_H0uAhh
-<<<<<<< .merge_file_Z47nEr
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_xlnncf
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_H0uAhh
->>>>>>> .merge_file_vGyQVS
-=======
->>>>>>> .merge_file_xlnncf
 qmd: "class inheritance best practices"
 issues: []
 discussions: []

@@ -1,20 +1,5 @@
 ---
 title: "🏆 NOTIFY - COMPLETAMENTO ASSOLUTO 100%"
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_wHVPZu
-=======
-<<<<<<< .merge_file_SjctqG
->>>>>>> laraxot/dev
-type: concept
-tags: [absolute, completion, 100]
-created: 2026-07-14
-updated: 2026-11-23
-qmd: "absolute-completion-100 🏆 laraxot - completamento assoluto 100%"
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 title: "🏆 <nome progetto> - COMPLETAMENTO ASSOLUTO 100%"
 type: concept
 tags: [absolute, completion, 100]
@@ -22,50 +7,15 @@ created: 2026-07-14
 updated: 2026-07-14
 qmd: "absolute-completion-100 🏆 laraxot - completamento assoluto 100%"
 qmd: "absolute-completion-100 🏆 <nome progetto> - completamento assoluto 100%"
-=======
-type: concept
-tags: [absolute, completion, 100]
-created: 2026-07-14
-updated: 2026-11-23
-qmd: "absolute-completion-100 🏆 laraxot - completamento assoluto 100%"
->>>>>>> laraxot/dev
-<<<<<<< HEAD
->>>>>>> .merge_file_CtiwfN
-=======
->>>>>>> .merge_file_0Nym17
->>>>>>> laraxot/dev
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-=======
->>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions-2.md"
-<<<<<<< HEAD
-<<<<<<< .merge_file_wHVPZu
-=======
-<<<<<<< .merge_file_SjctqG
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-  - "./acronym-naming-conventions.md"
-=======
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_CtiwfN
-=======
->>>>>>> .merge_file_0Nym17
->>>>>>> laraxot/dev
-  - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
   - "./actions-calling-actions-pattern.md"
 ---
@@ -135,13 +85,8 @@ Partiti da un progetto con documentazione al 65% e implementazione al 60%, abbia
 27. manifest.json (già presente)
 
 #### Reports (5)
-<<<<<<< HEAD
 28. super-mucca-completion.md
 29. ultimate-completion-report.md
-=======
-28. super-mucca-completion-2.md
-29. ultimate-completion-report-2.md
->>>>>>> laraxot/dev
 30. absolute-completion-notify-completamento-assoluto.md (questo)
 31. Roadmap aggiornate (3)
 

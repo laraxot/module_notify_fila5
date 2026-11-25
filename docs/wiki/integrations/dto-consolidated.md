@@ -46,17 +46,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -230,14 +223,6 @@ Prima di creare un nuovo DTO, verificare che:
 
 *Consolidated from: `dto-structure-conventions-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Introduzione
 
 Questo documento definisce le convenzioni per la struttura e l'organizzazione dei Data Transfer Objects (DTO) nel modulo Notify. Seguire queste convenzioni è essenziale per mantenere coerenza e prevenire errori.
@@ -418,17 +403,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -555,14 +533,6 @@ related:
 
 *Consolidated from: `dto-structure-rules-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Directory e Namespace
 
 1. **Directory**
@@ -684,14 +654,6 @@ related:
 
 *Consolidated from: `dto-structure.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Directory e Namespace
 
 1. **Directory**
@@ -825,17 +787,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1029,14 +984,6 @@ Basandoci sull'analisi percentuale:
 
 *Consolidated from: `dto-vs-factory-analysis-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 Questo documento analizza in dettaglio i vantaggi e gli svantaggi di posizionare la logica di selezione del driver SMS all'interno del DTO `SmsData`, confrontando questo approccio con il pattern Factory implementato e con l'approccio originale (nel canale).
 
 ## Opzione 1: Logica nel DTO (SmsData)
@@ -1225,14 +1172,6 @@ Basandoci sull'analisi percentuale:
 
 *Consolidated from: `dto-vs-factory.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 Questo documento analizza in dettaglio i vantaggi e gli svantaggi di posizionare la logica di selezione del driver SMS all'interno del DTO `SmsData`, confrontando questo approccio con il pattern Factory implementato e con l'approccio originale (nel canale).
 
 ## Opzione 1: Logica nel DTO (SmsData)
@@ -1421,14 +1360,6 @@ Basandoci sull'analisi percentuale:
 
 *Consolidated from: `dto-structure-conventions-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Introduzione
 
 Questo documento definisce le convenzioni per la struttura e l'organizzazione dei Data Transfer Objects (DTO) nel modulo Notify. Seguire queste convenzioni è essenziale per mantenere coerenza e prevenire errori.
@@ -1597,14 +1528,6 @@ Prima di creare un nuovo DTO, verificare che:
 
 *Consolidated from: `dto-structure-rules-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Directory e Namespace
 
 1. **Directory**
@@ -1726,14 +1649,6 @@ Prima di creare un nuovo DTO, verificare che:
 
 *Consolidated from: `dto-vs-factory-analysis-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 Questo documento analizza in dettaglio i vantaggi e gli svantaggi di posizionare la logica di selezione del driver SMS all'interno del DTO `SmsData`, confrontando questo approccio con il pattern Factory implementato e con l'approccio originale (nel canale).
 
 ## Opzione 1: Logica nel DTO (SmsData)

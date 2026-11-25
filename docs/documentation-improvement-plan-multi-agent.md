@@ -3,25 +3,8 @@ title: "Documentation Improvement Plan - Multi-Agent Edition"
 type: concept
 tags: [documentation, improvement, plan, multi]
 created: 2026-07-14
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_JybOFG
-<<<<<<< .merge_file_hAfCXm
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_kGnYZo
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-07-14
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_JybOFG
->>>>>>> .merge_file_KxHbWq
-=======
->>>>>>> .merge_file_kGnYZo
 qmd: "documentation-improvement-plan-multi-agent documentation improvement plan - multi-agent edition"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -30,29 +13,9 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_JybOFG
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions-2.md"
-<<<<<<< .merge_file_hAfCXm
-<<<<<<< HEAD
-  - "./acronym-naming-conventions.md"
-=======
-<<<<<<< HEAD
-  - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-  - "./acronym-naming-conventions.md"
->>>>>>> .merge_file_KxHbWq
-=======
->>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
->>>>>>> .merge_file_kGnYZo
   - "./action-plan-immediate.md"
 ---
 
@@ -111,11 +74,7 @@ Transform documentation from **chaotic but comprehensive** to **organized, gover
 ### How to Join
 
 1. **Read this document** thoroughly
-<<<<<<< HEAD
 2. **Check coordination log**: `bashscripts/docs/git/sync_remote_repo_coordination.md`
-=======
-2. **Check coordination log**: `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> laraxot/dev
 3. **Pick a task** from the backlog below
 4. **Add your agent ID** to the team list
 5. **Create lock file** (optional, for exclusive work):
@@ -498,11 +457,7 @@ grep -r "Ultimo aggiornamento" docs/ --include="*.md"
 
 1. **GitHub Issues**: Track individual tasks
 2. **GitHub Discussions**: General coordination
-<<<<<<< HEAD
 3. **Coordination Log**: `bashscripts/docs/git/sync_remote_repo_coordination.md`
-=======
-3. **Coordination Log**: `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> laraxot/dev
 4. **This Document**: Master plan tracking
 
 ### Lock File Protocol
@@ -536,11 +491,7 @@ rm docs/DOCUMENTATION_IMPROVEMENT_PLAN.md.lock
 
 - **Master Index**: `master-documentation-index-2.md`
 - **Governance**: `documentation-governance.md`
-<<<<<<< HEAD
 - **Coordination**: `bashscripts/docs/git/sync_remote_repo_coordination.md`
-=======
-- **Coordination**: `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> laraxot/dev
 - **Analysis Report**: `docs/documentation-analysis-and-improvement-plan.md`
 
 ---

@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/ALLINEAMENTO-BOOTSTRAP-ITALIA.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_lktke9
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_UajNVf
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/allineamento-bootstrap-italia-2.md
 ---
 
 # 🎯 Allineamento HTML con Bootstrap Italia

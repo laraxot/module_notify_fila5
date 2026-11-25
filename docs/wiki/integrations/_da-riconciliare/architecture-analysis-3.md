@@ -7,13 +7,9 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/ARCHITECTURE-ANALYSIS.md
-updated: 2026-11-23
-=======
 updated: 2026-08-24
 status: superseded
 superseded_by: architecture-analysis-4.md
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/architecture-analysis-3.md
 ---
 
 # NOTIFY ARCHITECTURE DEEP DIVE ANALYSIS

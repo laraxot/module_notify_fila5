@@ -3,19 +3,7 @@ title: "gitattributes cleanup"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_3Xftm9
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_Qi7nc7
->>>>>>> laraxot/dev
 qmd: "gitattributes cleanup"
 issues: []
 discussions: []
@@ -27,10 +15,6 @@ discussions: []
 > **Status**: ✅ Complete  
 > **Action**: Removed all `.gitattributes` files
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 ---
 
 title: "gitattributes cleanup"
@@ -47,13 +31,6 @@ Tutti i file `.gitattributes` sono stati rimossi dal progetto e sostituiti con r
 
 ---
 
-<<<<<<< HEAD
-=======
-=======
-## 📋 Summary
-
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 🎯 Why We Did This
 
 ### Problems with .gitattributes
@@ -223,24 +200,8 @@ cp /path/to/backup/.gitattributes laravel/Modules/Blog/
 - [x] Remove all `.gitattributes` files
 - [x] Update root `.gitignore`
 - [x] Create module `.gitignore` files
-<<<<<<< HEAD
 - [x] Update AGENTS.md
 - [x] Update AGENTS.md
-=======
-- [x] Update AGENTS.md
-<<<<<<< .merge_file_3Xftm9
-<<<<<<< HEAD
-- [x] Update AGENTS.md
-=======
-<<<<<<< HEAD
-- [x] Update AGENTS.md
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [x] Update AGENTS.md
->>>>>>> .merge_file_Qi7nc7
->>>>>>> laraxot/dev
 - [x] Document cleanup
 - [x] Verify with git check-ignore
 

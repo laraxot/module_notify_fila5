@@ -12,7 +12,7 @@ discussions: []
 # 📋 Front Office Pages Audit Checklist
 
 **Part of**: [00-INDEX.md](00-INDEX.md) — AI Agents Coordination  
-**Related**: [03-ARCHITECTURE-ZEN.md](03-ARCHITECTURE-ZEN.md) — Architecture
+**Related**: [architecture-rules.md#03-architecture-zen](architecture-rules.md#03-architecture-zen) — Architecture
 
 ## 🔍 Mandatory Checklist (Before Commit)
 ### 1. Routing Multilingual
@@ -66,9 +66,9 @@ discussions: []
 
 ## 🔗 Related Documentation
 
-- **Architecture**: [03-ARCHITECTURE-ZEN.md](03-ARCHITECTURE-ZEN.md)
-- **Filament**: [04-FILAMENT-PHILOSOPHY.md](04-FILAMENT-PHILOSOPHY.md)
-- **Cinematic**: [06-CINEMATIC-EFFECTS.md](06-CINEMATIC-EFFECTS.md)
+- **Architecture**: [architecture-rules.md#03-architecture-zen](architecture-rules.md#03-architecture-zen)
+- **Filament**: [filament-charts.md#04-filament-philosophy](filament-charts.md#04-filament-philosophy)
+- **Cinematic**: [workflow-methods.md#06-cinematic-effects](workflow-methods.md#06-cinematic-effects)
 - **Full Audit**: `docs/project/FRONT_OFFICE_PAGES_AUDIT.md`
 
 ---

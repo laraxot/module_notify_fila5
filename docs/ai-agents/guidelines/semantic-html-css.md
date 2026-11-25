@@ -3,21 +3,7 @@ title: "semantic html css"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_g70KYa
-<<<<<<< .merge_file_2gzOO6
 updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_nEFzfp
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_g70KYa
->>>>>>> .merge_file_2uvUho
-=======
->>>>>>> .merge_file_nEFzfp
 qmd: "semantic html css"
 issues: []
 discussions: []
@@ -25,44 +11,11 @@ discussions: []
 
 # 🎨 Semantic HTML & CSS - Best Practices
 
-**Path**: `.agents/docs/guidelines/semantic-html-css.md`  
+**Path**: `bashscripts/ai/.agents/docs/architecture-rules.md#semantic-html-css`  
 **Last Updated**: 2026-03-26  
 **Status**: ✅ PRODUCTION READY  
 **Priority**: HIGH
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
----
-
-title: "semantic html css"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "semantic html css"
-issues: []
-discussions: []
-## 🎯 Philosophy
-
-> "Use elements for their **SEMANTIC MEANING**, not their default styling."
-
-**Principles**:
-- ✅ **Content-first**: Describe WHAT it is, not HOW it looks
-- ✅ **Accessibility**: Semantic HTML = Better a11y
-- ✅ **Maintainability**: Clear structure, easy to update
-- ✅ **SEO**: Search engines understand semantic structure
-
----
-
-<<<<<<< HEAD
-=======
-=======
-## 🎯 Philosophy
-
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 📚 What are Semantic Elements?
 
 ### Definition

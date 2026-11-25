@@ -7,23 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/themes_documentation_index.md
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/themes-documentation-index-3.md
 status: draft
 ---
 
@@ -47,27 +31,7 @@ Connects all theme docs with bidirectional links and visual architecture.
 **Core Documentation:**
 - [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md) - Start here
 - [Design Comuni Integration](../laravel/Themes/Sixteen/docs/design-comuni-integration.md)
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/themes_documentation_index.md
 - [Component Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md)
-=======
-<<<<<<< HEAD
-- [Component Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md)
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-- [Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
-=======
-<<<<<<< HEAD
-- [Component Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md)
-=======
-- [Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [Component Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/themes-documentation-index-3.md
 - [Layout Architecture](../laravel/Themes/Sixteen/docs/layout-hierarchy.md)
 
 **Directory Structure:**
@@ -365,27 +329,7 @@ Typography:
 
 | File | Purpose | View |
 |------|---------|------|
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/themes_documentation_index.md
 | `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/component_catalog.md) |
-=======
-<<<<<<< HEAD
-| `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/component_catalog.md) |
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-| `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md) |
-=======
-<<<<<<< HEAD
-| `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/component_catalog.md) |
-=======
-| `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md) |
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-| `COMPONENT_CATALOG.md` | All 47 components listed | [View](../laravel/Themes/Sixteen/docs/component_catalog.md) |
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/themes-documentation-index-3.md
 | `components/navigation.md` | Navigation components | [View](../laravel/Themes/Sixteen/docs/components/navigation.md) |
 | `components/forms.md` | Form components | [View](../laravel/Themes/Sixteen/docs/components/forms.md) |
 | `components/blocks.md` | Content blocks | [View](../laravel/Themes/Sixteen/docs/components/blocks.md) |
@@ -404,27 +348,7 @@ Typography:
 
 | File | Purpose | View |
 |------|---------|------|
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/themes_documentation_index.md
-| `guides/getting-started.md` | Theme setup | [View](../../../GETTING-STARTED.md) |
-=======
-<<<<<<< HEAD
-| `guides/getting-started.md` | Theme setup | [View](../../../getting-started-2.md) |
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-| `guides/getting-started.md` | Theme setup | [View](../../../getting-started-2.md) |
-=======
-<<<<<<< HEAD
 | `guides/getting-started.md` | Theme setup | [View](../../../getting-started.md) |
-=======
-| `guides/getting-started.md` | Theme setup | [View](../../../getting-started-2.md) |
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-| `guides/getting-started.md` | Theme setup | [View](../../../getting-started.md) |
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/themes-documentation-index-3.md
 | `guides/adding-components.md` | Create new component | [View](../laravel/Themes/Sixteen/docs/guides/adding-components.md) |
 | `guides/styling-guide.md` | Styling best practices | [View](../laravel/Themes/Sixteen/docs/guides/styling-guide.md) |
 | `guides/responsive-design.md` | Mobile-first approach | [View](../laravel/Themes/Sixteen/docs/guides/responsive-design.md) |
@@ -536,37 +460,11 @@ public_html/assets/
 ## See Also
 
 - **Architecture Diagrams:** [architecture-diagrams.md](architecture-diagrams.md)
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/themes_documentation_index.md
 - **Module Docs Index:** [MODULE_DOCS_INDEX.md](module_docs_index.md)
 - **Master Index:** [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md)
 - **Code Quality:** [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
 - **Framework Rules:** [../laravel/CLAUDE.md](../laravel/claude.md)
-=======
-- **Module Docs Index:** [MODULE_DOCS_INDEX.md](module-docs-index-3.md)
-- **Master Index:** [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md)
-<<<<<<< HEAD
-- **Code Quality:** [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
 - **Framework Rules:** [../../../../../Geo/docs/root-md-files/claude.md](../../../../../Geo/docs/root-md-files/claude.md)
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-- **Code Quality:** [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
-- **Framework Rules:** [../../../../../Geo/docs/root-md-files/claude.md](../../../../../Geo/docs/root-md-files/claude.md)
-=======
-<<<<<<< HEAD
-- **Code Quality:** [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
-- **Framework Rules:** [../../../../../Geo/docs/root-md-files/claude.md](../../../../../Geo/docs/root-md-files/claude.md)
-=======
-- **Code Quality:** [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
-- **Framework Rules:** [../../../../../Geo/docs/root-md-files/claude.md](../../../../../Geo/docs/root-md-files/claude.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- **Code Quality:** [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
-- **Framework Rules:** [../../../../../Geo/docs/root-md-files/claude.md](../../../../../Geo/docs/root-md-files/claude.md)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/themes-documentation-index-3.md
 
 ---
 

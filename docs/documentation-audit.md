@@ -3,19 +3,7 @@ title: "Documentation Audit Report"
 type: concept
 tags: [documentation, audit]
 created: 2026-07-14
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_qjjLRk
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-07-14
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_8iNLyl
->>>>>>> laraxot/dev
 qmd: "documentation-audit documentation audit report"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -26,18 +14,7 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-<<<<<<< .merge_file_qjjLRk
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-=======
-<<<<<<< HEAD
-  - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-  - "./acronym-naming-conventions.md"
->>>>>>> .merge_file_8iNLyl
   - "./action-plan-immediate.md"
 ---
 
@@ -90,17 +67,10 @@ DELETE: /var/www/_bases/base_ptv_fila5/laravel/Modules/User/docs/archive/volt-er
 
 **Example 2: Xot Module - 4 duplicates**
 ```
-<<<<<<< HEAD
 KEEP: /var/www/_bases/base_fixcity_fila5/laravel/Modules/Xot/docs/archive/historical/general-rules.md
 DELETE: /var/www/_bases/base_fixcity_fila5/laravel/Modules/Xot/docs/archive/historical/general-rules-1.md
 DELETE: /var/www/_bases/base_fixcity_fila5/laravel/Modules/Xot/docs/archive/general-rules-1.md
 KEEP: /var/www/_bases/base_ptv_fila5/laravel/Modules/Xot/docs/archive/historical/general-rules.md
-=======
-KEEP: /../../Geo/docs/conventions/general-rules-2.md
-DELETE: /var/www/_bases/base_fixcity_fila5/laravel/Modules/Xot/docs/archive/historical/general-rules-1.md
-DELETE: /var/www/_bases/base_fixcity_fila5/laravel/Modules/Xot/docs/archive/general-rules-1.md
-KEEP: /../../Geo/docs/conventions/general-rules-2.md
->>>>>>> laraxot/dev
 DELETE: /var/www/_bases/base_ptv_fila5/laravel/Modules/Xot/docs/archive/historical/general-rules-1.md
 DELETE: /var/www/_bases/base_ptv_fila5/laravel/Modules/Xot/docs/archive/general-rules-1.md
 ```
@@ -322,19 +292,11 @@ docs/master/
 ### 5.1 Inconsistent Naming Conventions
 
 **Observed patterns:**
-<<<<<<< HEAD
 - `snake_case.md` (e.g., `phpstan-fixes-2.md`)
 - `kebab-case.md` (e.g., `phpstan-fixes.md`)
 - `PascalCase.md` (e.g., `PHPStanFixes.md`)
 - `UPPERCASE.md` (e.g., `README.md`)
 - Mixed with suffixes: `phpstan-fixes-.md`, `phpstan-fixes-1.md`
-=======
-- `snake_case.md` (e.g., `phpstan-fixes-2-2.md`)
-- `kebab-case.md` (e.g., `phpstan-fixes.md`)
-- `PascalCase.md` (e.g., `PHPStanFixes.md`)
-- `UPPERCASE.md` (e.g., `README.md`)
-- Mixed with suffixes: `phpstan-fixes-.md`, `phpstan-fixes-1-2.md`
->>>>>>> laraxot/dev
 
 **Recommended Standard:**
 - Lowercase kebab-case: `topic-subtopic.md`

@@ -7,19 +7,7 @@ module: Notify
 type: note
 tags: [xot-5.39, riconciliazione, docs-ownership]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/DESIGN-COMUNI-INTEGRATION-COMPLETE.DIVERGENZA.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_skVXiC
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_bCNPLv
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/design-comuni-integration-complete-2.divergenza.md
 ---
 
 # Divergenza: `DESIGN_COMUNI_INTEGRATION_COMPLETE.md`

@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/AI-AGENT-TEAMS.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_fCvCFW
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_Qh6paX
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/ai-agent-teams-3.md
 ---
 
 # AI Agent Teams - Coordination Hub
@@ -252,13 +240,10 @@ git push origin dev
 - **Issue #11**: Fix GitHub Actions Workflows
 - **Issue #12**: AI Agent Collaboration
 - **Issue #13**: Documentation Updates
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/AI-AGENT-TEAMS.md
 - **docs/SYNC_TEST_RESULTS.md**: Latest sync test results
 - **docs/sync_remote_repo_test_plan.md**: Test plan
-=======
 - **../../../sync-test-results-2.md**: Latest sync test results
 - **docs/sync-remote-repo-test-plan-2.md**: Test plan
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/ai-agent-teams-3.md
 
 ---
 

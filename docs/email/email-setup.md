@@ -1,17 +1,8 @@
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 ---
 title: "Email Infrastructure Setup — FixCity / Laraxot"
 type: note
 qmd: "email setup infrastructure fixcity laraxot"
 ---
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 # Email Infrastructure Setup — FixCity / Laraxot
 
 **Data**: 2026-11-12  

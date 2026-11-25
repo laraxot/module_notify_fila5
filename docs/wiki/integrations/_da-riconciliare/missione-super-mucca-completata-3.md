@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/MISSIONE-SUPER-MUCCA-COMPLETATA.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_AH60aX
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_DzeanG
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/missione-super-mucca-completata-3.md
 ---
 
 # 🐄✨ MISSIONE SUPER MUCCA - COMPLETAMENTO TOTALE ✨🐄
@@ -212,11 +200,8 @@ Durante l'analisi ho anche **IMPLEMENTATO** tutto quello che era stato documenta
 - Elimina ~200 LOC future
 
 ✅ **Documentazione Aggiornata:**
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/MISSIONE-SUPER-MUCCA-COMPLETATA.md
 - 18 metodi_duplicati_analisi.md aggiornati
-=======
 - 18 metodi-duplicati-analisi-2.md aggiornati
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/missione-super-mucca-completata-3.md
 - 10+ documenti master creati
 - 35+ files totali
 
@@ -263,11 +248,8 @@ Durante l'analisi ho anche **IMPLEMENTATO** tutto quello che era stato documenta
 1. docs/analisi-metodi-duplicati.md
 2. ../../../analisi-metodi-duplicati-master-2.md (100+ pagine)
 3. docs/analisi-metodi-duplicati-INDEX.md
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/MISSIONE-SUPER-MUCCA-COMPLETATA.md
 4. 18× metodi_duplicati_analisi.md aggiornati
-=======
 4. 18× metodi-duplicati-analisi-2.md aggiornati
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/missione-super-mucca-completata-3.md
 5. 4× analisi-metodi-duplicati.md per moduli chiave
 6. 2× analisi-metodi-duplicati.md per temi
 

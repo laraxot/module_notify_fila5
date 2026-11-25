@@ -1,25 +1,8 @@
 ---
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_udegDW
-<<<<<<< .merge_file_iulmEg
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_Q42XLC
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_udegDW
->>>>>>> .merge_file_jmXz5D
-=======
->>>>>>> .merge_file_Q42XLC
 qmd: "git status fleet merge markers notify.story"
 issues: []
 discussions: []
@@ -68,11 +51,7 @@ Dettaglio:
   verifica con detection estesa (`=`, `|` inclusi). Tutti ripristinati dal
   blob pulito `604a432b` (commits_reverted=1 ciascuno):
   `docs/phpstan-fixes.md`, `docs/correzioni-phpstan-completate-3.md`,
-<<<<<<< HEAD
   `docs/archive/email-backup.md`, `docs/reports/{FINAL_DOCUMENTATION_REPORT,
-=======
-  `../../email-backup-2.md`, `docs/reports/{FINAL_DOCUMENTATION_REPORT,
->>>>>>> laraxot/dev
   FINAL_SUCCESS_REPORT, DOCUMENTATION_UPDATE_COMPLETE,
   DOCUMENT_ROOT_UPDATE_SUMMARY, THEME_UPDATE_FINAL_REPORT,
   MULTI_AGENT_FINAL_REPORT, TRANSLATION_AUDIT_SUMMARY,

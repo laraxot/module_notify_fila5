@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/BOOST-SKILL-INSTALLATION-SUCCESS.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_0NEo3p
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_XXJ728
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/boost-skill-installation-success-3.md
 ---
 
 # Boost Skill Installation - Success Report

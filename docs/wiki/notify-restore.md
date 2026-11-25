@@ -9,11 +9,7 @@ updated: 2026-11-23
 qmd: "notify-restore-2026-04-21 deprecated"
 status: deprecated
 related:
-<<<<<<< HEAD
   - "./AGENTS.md"
-=======
-  - "./agents-2.md"
->>>>>>> laraxot/dev
   - "./bmad-method.md"
   - "./index.md"
   - "./log.md"

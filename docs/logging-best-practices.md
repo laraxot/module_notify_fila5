@@ -3,19 +3,7 @@ title: "logging best practices"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_VHGtpX
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_gEDc4l
->>>>>>> laraxot/dev
 qmd: "logging best practices"
 issues: []
 discussions: []
@@ -29,10 +17,6 @@ discussions: []
 
 **Action Required:** Remove all routine logging. Use only for errors/warnings.
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 ---
 
 title: "logging best practices"
@@ -60,14 +44,6 @@ With proper logging:          100-150ms per request
 5. **Noise:** Makes actual errors hard to find
 
 ---
-<<<<<<< HEAD
-=======
-=======
-## The Problem
-### Performance Impact
-### Why It's Slow
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 
 ## Rules: What NOT To Do
 

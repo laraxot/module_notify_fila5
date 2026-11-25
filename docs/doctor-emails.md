@@ -3,25 +3,8 @@ title: "doctor emails"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_Yg2oFs
-<<<<<<< .merge_file_dkuBFt
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_NM7fDl
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_Yg2oFs
->>>>>>> .merge_file_sIerit
-=======
->>>>>>> .merge_file_NM7fDl
 qmd: "doctor emails"
 issues: []
 discussions: []
@@ -199,11 +182,6 @@ try {
 
 - [Documentazione Root](../../../../docs/README.md)
 - [Documentazione Modulo Notify](./README.md)
-<<<<<<< HEAD
 - [Documentazione Template Email](./email_templates.md)
 - [Guida all'utilizzo di SpatieEmail](./spatie_email_usage_guide.md)
-=======
-- [Documentazione Template Email](./email-templates-2.md)
-- [Guida all'utilizzo di SpatieEmail](./spatie-email-usage-guide-2.md)
->>>>>>> laraxot/dev
 - [Documentazione Filament Resources](./filament-resources.md)

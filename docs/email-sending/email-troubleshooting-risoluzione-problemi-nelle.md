@@ -1,17 +1,8 @@
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 ---
 title: "Risoluzione dei Problemi nelle Email"
 type: guide
 qmd: "email troubleshooting risoluzione problemi nelle"
 ---
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 # Risoluzione dei Problemi nelle Email
 
 Questa documentazione fornisce soluzioni per i problemi comuni che possono verificarsi durante l'invio di email nel modulo Notify.
@@ -59,11 +50,7 @@ L'implementazione attuale include:
 3. **Gestione opzionale di nome e MIME type**: Personalizzazione flessibile degli allegati
 4. **Documentazione PHPDoc completa**: Miglior supporto IDE e type hints
 
-<<<<<<< HEAD
 Per maggiori dettagli, consultare [ATTACHMENTS_USAGE.md](./attachments_usage.md).
-=======
-Per maggiori dettagli, consultare [attachments-usage-2.md](./attachments-usage-2.md).
->>>>>>> laraxot/dev
 
 ### 2. Errore: "View [notify::emails.template-name] not found"
 
@@ -222,12 +209,6 @@ public function test_can_send_email_with_attachments()
 
 ## Collegamenti alla Documentazione Correlata
 
-<<<<<<< HEAD
 - [ATTACHMENTS_USAGE.md](./attachments_usage.md)
 - [EMAIL_LAYOUTS_BEST_PRACTICES.md](../mail-templates/email_layouts_best_practices.md)
 - [SPATIE_MAIL_TEMPLATES_STRUCTURE.md](../mail-templates/spatie_mail_templates_structure.md)
-=======
-- [attachments-usage-2.md](./attachments-usage-2.md)
-- [email-layouts-best-practices-2.md](../mail-templates/email-layouts-best-practices-2.md)
-- [spatie-mail-templates-structure-2.md](../mail-templates/spatie-mail-templates-structure-2.md)
->>>>>>> laraxot/dev

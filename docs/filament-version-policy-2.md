@@ -2,44 +2,12 @@
 title: "filament version policy"
 type: note
 tags: [documentation]
-created: 2026-09-26
-<<<<<<< HEAD
-<<<<<<< .merge_file_N0SluW
-updated: 2026-11-23
-=======
-=======
-<<<<<<< .merge_file_f20v43
-<<<<<<< .merge_file_C8gfLQ
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_PvM6vD
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< HEAD
->>>>>>> .merge_file_tzVYSK
-=======
-<<<<<<< .merge_file_f20v43
->>>>>>> .merge_file_vxy1xs
-=======
->>>>>>> .merge_file_PvM6vD
->>>>>>> laraxot/dev
 qmd: "filament version policy"
 issues: []
 discussions: []
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/filament_version_policy.md
-title: "Filament Version Policy - ALWAYS LATEST"
 module: notify
-type: integration
-tags: [integrations, modules, notify]
 created: 2026-08-24
 updated: 2026-11-23
-=======
->>>>>>> laraxot/dev:docs/filament-version-policy-2.md
 ---
 
 # 🎯 Filament Version Policy - ALWAYS LATEST
@@ -275,13 +243,10 @@ composer update "filament/*" -W
 - [GitHub Releases](https://github.com/filamentphp/filament/releases)
 
 ### Project Documentation
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/filament_version_policy.md
 - [COMPOSER_STRATEGY.md](composer_strategy.md)
 - [COMPOSER_UPDATE_REPORT.md](COMPOSER_UPDATE_REPORT.md)
-=======
 - [composer-strategy-2.md](composer-strategy-2.md)
 - [composer-update-report-2.md](composer-update-report-2.md)
->>>>>>> laraxot/dev:docs/filament-version-policy-2.md
 
 ## ✅ Checklist
 
@@ -304,10 +269,6 @@ composer update "filament/*" -W
 - [ ] Check all modules use ^5.0
 - [ ] No mixed versions
 - [ ] No old versions
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 
 ---
 
@@ -323,8 +284,3 @@ discussions: []
 **Versione Attuale**: **Filament 5.x**  
 **Prossimo Aggiornamento**: **Quando esce Filament 6**  
 **Regola**: **MAI versioni vecchie, SEMPRE ultima stabile**
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev

@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/COMPLETE-SUCCESS.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_tNBkwe
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_3G3kx3
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/complete-success-2.md
 ---
 
 # 🏆 NOTIFY - COMPLETE SUCCESS

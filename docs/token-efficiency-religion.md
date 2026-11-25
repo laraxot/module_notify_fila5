@@ -3,19 +3,7 @@ title: "token efficiency religion"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_LRk2RC
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_BdCU6L
->>>>>>> laraxot/dev
 qmd: "token efficiency religion"
 issues: []
 discussions: []
@@ -38,36 +26,6 @@ discussions: []
 **Category**: AI Efficiency / System / Religion  
 **Audience**: All AI agents + developers
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
----
-
-title: "token efficiency religion"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "token efficiency religion"
-issues: []
-discussions: []
-## LA REGOLA AUREA
-
-**Massimizzare risultato, minimizzare token.**  
-**Ogni token sprecato e un furto.**  
-**Sempre.**  
-**Senza eccezioni.**
-
----
-
-<<<<<<< HEAD
-=======
-=======
-## LA REGOLA AUREA
-
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Perche (Filosofia Profonda)
 
 ### 1. Costo Reale
@@ -384,7 +342,7 @@ grep -r "->label(" Modules/ --include="*.php" | wc -l
 
 ### 1. AI Memory (Persistente)
 
-**File**: `.qwen/memories/token-efficiency.md`
+**File**: `bashscripts/ai/wiki/memories/agent-conduct-tooling.md`
 
 Contiene:
 - Regole CRITICHE (sempre applicate)
@@ -547,7 +505,7 @@ Amen.
 ### Documenti Progetto
 - [docs/token-optimization.md](../../docs/token-optimization.md) — Tecniche generali
 - [docs/ai-agents/token-efficiency.md](../../docs/ai-agents/token-efficiency.md) — Regole OpenAI
-- [.qwen/memories/auto-label-religion.md](../memories/auto-label-religion.md) — Regola auto-label
+- [../../../../bashscripts/ai/wiki/memories/translations.md#auto-label-religion](../../../../bashscripts/ai/wiki/memories/translations.md#auto-label-religion) — Regola auto-label
 
 ### Fonti Esterne
 - [Branch8 — Claude Code Token Limits](https://branch8.com/posts/claude-code-token-limits-cost-optimization-apac-teams)

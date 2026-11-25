@@ -1,14 +1,3 @@
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
----
-title: "Task: Notify Docs Cleanup"
-type: note
-qmd: "notify cleanup task"
----
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 # Task: Notify Docs Cleanup
 
 ## 📋 Obiettivo
@@ -16,11 +5,7 @@ Pulire l'immensa quantità di file spazzatura (560+ file) nella cartella docs de
 
 ## 🚨 Problemi Identificati
 - File di ridenominazione accumulati (`module_notify_root_symlink.md~...`).
-<<<<<<< HEAD
 - Analisi dettagliate ripetute 8 volte (`analisi-dettagliata-8.md`).
-=======
-- Analisi dettagliate ripetute 8 volte (`analisi-dettagliata-8-2.md`).
->>>>>>> laraxot/dev
 - Changelog duplicati (`CHANGELOG.MD` vs `CHANGELOG.md`).
 
 ## ✅ Checklist

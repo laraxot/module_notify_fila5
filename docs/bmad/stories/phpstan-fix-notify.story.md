@@ -1,17 +1,8 @@
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 ---
 title: "Story: PHPStan fix Notify: NotificationsTable columns/filters"
 type: story
 qmd: "phpstan fix notify story notificationstable columnsfilters"
 ---
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 # Story: PHPStan fix Notify: NotificationsTable columns/filters
 
 ## Status

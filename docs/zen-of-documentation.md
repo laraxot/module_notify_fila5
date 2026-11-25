@@ -14,14 +14,7 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-=======
-<<<<<<< HEAD
-  - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -395,11 +388,7 @@ python scripts/run.py ask_question.py \
 
 - [Documentation Governance](../../docs/documentation-governance.md)
 - [Multi-Agent Collaboration](../../docs/multi-agent-collaboration.md)
-<<<<<<< HEAD
 - [Filament Blocks System](../blocks/content-blocks-system.md)
-=======
-- [Filament Blocks System](../../Cms/docs/content-blocks-system-2.md)
->>>>>>> laraxot/dev
 - [OpenViking Global Context](../../bashscripts/ai/openviking.md)
 
 ---

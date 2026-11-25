@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/BOOST-SKILL-SOLUTION-PLAN.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_2kIWPk
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_uWWBab
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/boost-skill-solution-plan-3.md
 ---
 
 # Boost Skill Installation - Solution Plan

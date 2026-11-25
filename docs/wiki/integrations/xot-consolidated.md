@@ -33,11 +33,7 @@ Consolidated from **11** individual files.
 
 ## xot-base-classes-analysis-1
 
-<<<<<<< HEAD
 *Consolidated from: `xot-base-classes-analysis.md`*
-=======
-*Consolidated from: `xot-base-classes-analysis-2.md`*
->>>>>>> laraxot/dev
 
 title: "Analisi: Utilizzo delle Classi Base Xot"
 type: concept
@@ -52,32 +48,12 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-=======
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-=======
-  - "../../acronym-naming-conventions-2.md"
-<<<<<<< HEAD
-  - "../../acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
-=======
-<<<<<<< HEAD
-  - "../../acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -244,14 +220,6 @@ Questa convenzione dovrebbe essere seguita rigorosamente in tutto il progetto pe
 
 *Consolidated from: `xot-base-classes-analysis-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Contesto
 Nel nostro progetto, abbiamo deciso di non estendere direttamente le classi Filament, ma di utilizzare classi base personalizzate nel modulo Xot. Questo approccio ha diverse implicazioni e vantaggi.
 
@@ -411,11 +379,7 @@ Questa convenzione dovrebbe essere seguita rigorosamente in tutto il progetto pe
 
 ## xot-base-classes-checklist-1
 
-<<<<<<< HEAD
 *Consolidated from: `xot-base-classes-checklist.md`*
-=======
-*Consolidated from: `xot-base-classes-checklist-2.md`*
->>>>>>> laraxot/dev
 
 title: "Checklist: Verifica Classi Base Xot"
 type: concept
@@ -430,32 +394,12 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-=======
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-=======
-  - "../../acronym-naming-conventions-2.md"
-<<<<<<< HEAD
-  - "../../acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
-=======
-<<<<<<< HEAD
-  - "../../acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -545,14 +489,6 @@ Per correggere automaticamente i file che non seguono queste convenzioni:
 
 *Consolidated from: `xot-base-classes-checklist-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 1. Import
 - [ ] Non importare mai direttamente le classi Filament
 - [ ] Usare sempre l'import da `Modules\Xot\Filament\Pages\XotBasePage`
@@ -635,11 +571,7 @@ Per correggere automaticamente i file che non seguono queste convenzioni:
 
 ## xot-base-classes-convention-1
 
-<<<<<<< HEAD
 *Consolidated from: `xot-base-classes-convention.md`*
-=======
-*Consolidated from: `xot-base-classes-convention-2.md`*
->>>>>>> laraxot/dev
 
 title: "Convenzioni per le Classi Base Xot"
 type: concept
@@ -654,32 +586,12 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-=======
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-=======
-  - "../../acronym-naming-conventions-2.md"
-<<<<<<< HEAD
-  - "../../acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
-=======
-<<<<<<< HEAD
-  - "../../acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -783,14 +695,6 @@ class SendSMSPage extends XotBasePage implements HasForms  // Estensione corrett
 
 *Consolidated from: `xot-base-classes-convention-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Regola di Estensione
 Tutte le classi che normalmente estenderebbero direttamente una classe Filament devono invece estendere la corrispondente classe base Xot. Questo è un requisito per mantenere la coerenza e la manutenibilità del codice.
 
@@ -891,14 +795,6 @@ class SendSMSPage extends XotBasePage implements HasForms  // Estensione corrett
 
 *Consolidated from: `xot-base-classes.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Contesto
 Nel nostro progetto, abbiamo deciso di non estendere direttamente le classi Filament, ma di utilizzare classi base personalizzate nel modulo Xot. Questo approccio ha diverse implicazioni e vantaggi.
 
@@ -1062,14 +958,6 @@ Questa convenzione dovrebbe essere seguita rigorosamente in tutto il progetto pe
 
 *Consolidated from: `xot-base-classes-analysis-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Contesto
 Nel nostro progetto, abbiamo deciso di non estendere direttamente le classi Filament, ma di utilizzare classi base personalizzate nel modulo Xot. Questo approccio ha diverse implicazioni e vantaggi.
 
@@ -1231,14 +1119,6 @@ Questa convenzione dovrebbe essere seguita rigorosamente in tutto il progetto pe
 
 *Consolidated from: `xot-base-classes-checklist-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 1. Import
 - [ ] Non importare mai direttamente le classi Filament
 - [ ] Usare sempre l'import da `Modules\Xot\Filament\Pages\XotBasePage`
@@ -1323,14 +1203,6 @@ Per correggere automaticamente i file che non seguono queste convenzioni:
 
 *Consolidated from: `xot-base-classes-convention-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Regola di Estensione
 Tutte le classi che normalmente estenderebbero direttamente una classe Filament devono invece estendere la corrispondente classe base Xot. Questo è un requisito per mantenere la coerenza e la manutenibilità del codice.
 
@@ -1442,32 +1314,12 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-=======
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-=======
-  - "../../acronym-naming-conventions-2.md"
-<<<<<<< HEAD
-  - "../../acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
-=======
-<<<<<<< HEAD
-  - "../../acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1829,14 +1681,6 @@ Post-mortem meeting per lessons learned.
 
 **TL;DR:** Implementare XotBasePivot elimina 2.340+ righe duplicate, migliora manutenibilità 26x, richiede solo 3-4 ore, ROI 58.500% in 1 anno. Pattern già validato (XotBaseModel). Risk basso. **APPROVATO ⭐⭐⭐⭐⭐**
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ---
 
 **Consolidated by:** Phase 2f intelligent merging

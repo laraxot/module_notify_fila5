@@ -4,79 +4,24 @@ type: index
 module: Notify
 tags: [notify, wiki, index, qmd]
 created: 2026-04-15
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_bQ0lVV
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_xIe7bK
-updated: 2026-06-05
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_bQ0lVV
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_xIe7bK
->>>>>>> laraxot/dev
 qmd: "notify module wiki index notifications qmd second brain"
 issues:
   - "https://github.com/laraxot/base_fixcity_fila5/issues/272"
 discussions:
   - "https://github.com/laraxot/base_fixcity_fila5/discussions/273"
 related:
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_bQ0lVV
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-  - ../../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md
   - ../../../../../docs/wiki/bmad/architecture.md
   - ../../../../../docs/wiki/rules/wiki-markdown-frontmatter-mandatory.md
   - ../../docs/wiki/concepts/ai-harness-module-discipline.md
 status: stale
-=======
-  - ../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md
-<<<<<<< HEAD
-discussions:
-  - "https://github.com/laraxot/base_fixcity_fila5/discussions/273"
-related:
-  - ../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md
-  - ../../../../docs/wiki/bmad/architecture.md
-  - ../../../../docs/wiki/rules/wiki-markdown-frontmatter-mandatory.md
-  - ../../docs/wiki/concepts/ai-harness-module-discipline.md
-=======
-  - ../../../../docs/wiki/bmad/architecture.md
-  - ../../../../docs/wiki/rules/wiki-markdown-frontmatter-mandatory.md
-  - ../../docs/wiki/concepts/ai-harness-module-discipline.md
-  - "https://github.com/laraxot/base_fixcity_fila5/discussions/273"
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-  - ../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md
-discussions:
-  - "https://github.com/laraxot/base_fixcity_fila5/discussions/273"
-related:
-  - ../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md
-  - ../../../../docs/wiki/bmad/architecture.md
-  - ../../../../docs/wiki/rules/wiki-markdown-frontmatter-mandatory.md
-  - ../../docs/wiki/concepts/ai-harness-module-discipline.md
->>>>>>> .merge_file_xIe7bK
 ---
 
 # Knowledge Base Index
 
 ## AI / second brain
 
-- [hackernoon-ai-coding-tips-fixcity-map](../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md)
+- [hackernoon-ai-coding-tips-fixcity-map](../../../../../bashscripts/ai/wiki/concepts/agents-harness-tooling.md#hackernoon-ai-coding-tips-fixcity-map)
 - [hackernoon-ai-coding-tips-laraxot-map](../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-laraxot-map.md)
 - [bmad/architecture](../../../../docs/wiki/bmad/architecture.md)
 - [frontmatter + GitHub](../../../../docs/wiki/rules/wiki-markdown-frontmatter-mandatory.md)
@@ -134,7 +79,7 @@ QMD è configurato per ricerca locale su tutto il corpus markdown (14.177+ file 
 # Ricerca keyword (BM25, veloce ~30ms)
 ## AI / second brain
 
-- [hackernoon-ai-coding-tips-fixcity-map](../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md)
+- [hackernoon-ai-coding-tips-fixcity-map](../../../../../bashscripts/ai/wiki/concepts/agents-harness-tooling.md#hackernoon-ai-coding-tips-fixcity-map)
 - [hackernoon-ai-coding-tips-laraxot-map](../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-laraxot-map.md)
 - [bmad/architecture](../../../../docs/wiki/bmad/architecture.md)
 - [frontmatter + GitHub](../../../../docs/wiki/rules/wiki-markdown-frontmatter-mandatory.md)
@@ -159,7 +104,7 @@ qmd update
 ## Concepts
 
 - [llm-wiki-governance](./concepts/llm-wiki-governance.md): repository mapping, ingest/query/lint, and source-of-truth rules
-- [phpstan-central-config-rule](./concepts/phpstan-central-config-rule.md): always run module PHPStan via `laravel/phpstan.neon`, never via module-local config
+- [phpstan-central-config-rule](../../../../../bashscripts/ai/wiki/concepts/quality-testing-verification.md#phpstan-central-config-rule): always run module PHPStan via `laravel/phpstan.neon`, never via module-local config
 
 ## Modules
 
@@ -202,7 +147,7 @@ Separate git repository with shell scripts and utilities:
 
 ## Karpathy LLM Wiki Standard
 
-- [forbidden-folders-rule](../../../../docs/wiki/concepts/forbidden-folders.md): Strict structural constraints.
+- [forbidden-folders-rule](../../../../../bashscripts/ai/wiki/concepts/modules-structure-rules.md#forbidden-folders): Strict structural constraints.
 - [llm-wiki-standard](../../../../docs/wiki/concepts/karpathy-wiki.md): Repository mapping and knowledge lifecycle.
 
 ## Sacred Hierarchy
@@ -223,9 +168,8 @@ Separate git repository with shell scripts and utilities:
 | [.gitkeep](./concepts/.gitkeep) | Concept | - | 2026-04-21 |
 | [llm-wiki-governance](./concepts/llm-wiki-governance.md) | Concept | - | 2026-04-21 |
 | [module-test-location-rule](./concepts/module-test-location-rule.md) | Concept | - | 2026-04-21 |
-| [phpstan-central-config-rule](./concepts/phpstan-central-config-rule.md) | Concept | - | 2026-04-21 |
+| [phpstan-central-config-rule](../../../../../bashscripts/ai/wiki/concepts/quality-testing-verification.md#phpstan-central-config-rule) | Concept | - | 2026-04-21 |
 | [xotbase-table-columns-enforcement](./concepts/xotbase-table-columns-enforcement.md) | Concept | 5 Table files populated — XotBaseResourceTable enforcement | 2026-05-07 |
-
 
 ---
 
@@ -315,7 +259,7 @@ qmd update
 ## Concepts
 
 - [llm-wiki-governance](./concepts/llm-wiki-governance.md): repository mapping, ingest/query/lint, and source-of-truth rules
-- [phpstan-central-config-rule](./concepts/phpstan-central-config-rule.md): always run module PHPStan via `laravel/phpstan.neon`, never via module-local config
+- [phpstan-central-config-rule](../../../../../bashscripts/ai/wiki/concepts/quality-testing-verification.md#phpstan-central-config-rule): always run module PHPStan via `laravel/phpstan.neon`, never via module-local config
 
 ## Modules
 
@@ -358,7 +302,7 @@ Separate git repository with shell scripts and utilities:
 
 ## Karpathy LLM Wiki Standard
 
-- [forbidden-folders-rule](../../../../docs/wiki/concepts/forbidden-folders.md): Strict structural constraints.
+- [forbidden-folders-rule](../../../../../bashscripts/ai/wiki/concepts/modules-structure-rules.md#forbidden-folders): Strict structural constraints.
 - [llm-wiki-standard](../../../../docs/wiki/concepts/karpathy-wiki.md): Repository mapping and knowledge lifecycle.
 
 ## Sacred Hierarchy
@@ -379,5 +323,5 @@ Separate git repository with shell scripts and utilities:
 | [.gitkeep](./concepts/.gitkeep) | Concept | - | 2026-04-21 |
 | [llm-wiki-governance](./concepts/llm-wiki-governance.md) | Concept | - | 2026-04-21 |
 | [module-test-location-rule](./concepts/module-test-location-rule.md) | Concept | - | 2026-04-21 |
-| [phpstan-central-config-rule](./concepts/phpstan-central-config-rule.md) | Concept | - | 2026-04-21 |
+| [phpstan-central-config-rule](../../../../../bashscripts/ai/wiki/concepts/quality-testing-verification.md#phpstan-central-config-rule) | Concept | - | 2026-04-21 |
 | [xotbase-table-columns-enforcement](./concepts/xotbase-table-columns-enforcement.md) | Concept | 5 Table files populated — XotBaseResourceTable enforcement | 2026-05-07 |

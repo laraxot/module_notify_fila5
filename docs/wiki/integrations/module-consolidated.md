@@ -30,14 +30,6 @@ Consolidated from **6** individual files.
 
 *Consolidated from: `module-analysis-complete.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 📊 Panoramica Generale
 
 Il modulo Notify è il sistema di gestione notifiche e comunicazioni riutilizzabile per progetti Laraxot, fornendo modelli e funzionalità per la gestione di template email, notifiche, contatti e temi di notifica. Questo documento fornisce un'analisi completa dello stato attuale di factory, seeder e test, con focus sulla business logic.
@@ -305,14 +297,6 @@ Il modulo Notify è il sistema di gestione notifiche e comunicazioni riutilizzab
 
 *Consolidated from: `module-analysis-3.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Module Overview
 **Module Name**: Notify
 **Type**: Notification & Communication Module
@@ -422,32 +406,14 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-=======
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "../../acronym-naming-conventions-2.md"
-<<<<<<< HEAD
-  - "../../acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
-=======
-<<<<<<< HEAD
-  - "../../acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -492,11 +458,7 @@ Notify Fila5 Documentation
 │   │   └── BMAD-WORKFLOW-COMPLETE.md
 │   │
 │   └── Design Comuni Italia Project:
-<<<<<<< HEAD
 │       ├── design_comuni_index.md - Index for all Design Comuni docs
-=======
-│       ├── design-comuni-index-3.md - Index for all Design Comuni docs
->>>>>>> laraxot/dev
 │       ├── design-comuni-prd.md - Product Requirements Document
 │       ├── design-comuni-architecture.md - Architecture Design
 │       ├── design-comuni-ui-spec.md - UI Specification
@@ -701,11 +663,7 @@ Notify Fila5 Documentation
 
 | Document | File | Lines | Purpose |
 |----------|------|-------|---------|
-<<<<<<< HEAD
 | **Index** | `_bmad-output/design_comuni_index.md` | 300+ | Central navigation for Design Comuni docs |
-=======
-| **Index** | `_bmad-output/design-comuni-index-3.md` | 300+ | Central navigation for Design Comuni docs |
->>>>>>> laraxot/dev
 | **PRD** | `_bmad-output/design-comuni-prd.md` | 800+ | Product requirements (38 pages, WCAG 2.1 AA) |
 | **Architecture** | `_bmad-output/design-comuni-architecture.md` | 900+ | System architecture, data flow, security |
 | **UI Spec** | `_bmad-output/design-comuni-ui-spec.md` | 700+ | Component specs, design tokens, accessibility |
@@ -733,11 +691,7 @@ Notify Fila5 Documentation
 | **Sprint 6** | Week 11-12 | QA & Documentation | 9 |
 
 **Cross-References:**
-<<<<<<< HEAD
 - → [Design Comuni Index](_bmad-output/design_comuni_index.md) - Central navigation
-=======
-- → [Design Comuni Index](_bmad-output/design-comuni-index-3.md) - Central navigation
->>>>>>> laraxot/dev
 - → [PRD](_bmad-output/design-comuni-prd.md) - Requirements
 - → [Architecture](_bmad-output/design-comuni-architecture.md) - System design
 - → [UI Spec](_bmad-output/design-comuni-ui-spec.md) - Component specs
@@ -931,28 +885,13 @@ Main content here.
 
 *Consolidated from: `module-notify-root-symlink.md`*
 
-<<<<<<< HEAD
 
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ---
 
 ## module-notify
 
 *Consolidated from: `module-notify.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Informazioni Generali
 - **Nome**: `laraxot/module_notify_fila5`
 - **Descrizione**: Modulo dedicato alla gestione delle notifiche
@@ -1071,14 +1010,7 @@ Le modifiche vengono tracciate nel repository GitHub.
 * [module_notify.md](docs/module_notify.md)
 * [module_notify.md](../../../notify/docs/module_notify.md)
 
-<<<<<<< HEAD
 
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ### Versione Incoming
 
 Le modifiche vengono tracciate nel repository GitHub.
@@ -1089,14 +1021,6 @@ Le modifiche vengono tracciate nel repository GitHub.
 
 *Consolidated from: `module.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Module Overview
 **Module Name**: Notify
 **Type**: Notification & Communication Module

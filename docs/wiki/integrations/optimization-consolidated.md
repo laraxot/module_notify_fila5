@@ -43,17 +43,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -173,14 +166,6 @@ docs/
 
 *Consolidated from: `optimization-analysis.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 🎯 Principi Applicati: DRY + KISS + SOLID + ROBUST + Laraxot
 
 ### 📊 Stato Attuale
@@ -248,28 +233,13 @@ class NotificationTemplateCache
 ---
 *Stato: 🟡 Funzionale ma Necessita Reliability Enhancement*
 
-<<<<<<< HEAD
 
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ---
 
 ## optimization-recommendations-1
 
 *Consolidated from: `optimization-recommendations-1-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 🎯 Stato Attuale e Problemi Critici
 
 ### ❌ PROBLEMI CRITICI IDENTIFICATI
@@ -491,11 +461,7 @@ php artisan notify:benchmark
 
 ## Collegamenti
 
-<<<<<<< HEAD
 - [Linee Guida Riusabilità](reusability_guidelines.md)
-=======
-- [Linee Guida Riusabilità](reusability-guidelines-2.md)
->>>>>>> laraxot/dev
 - [Piano Implementazione](../../../../docs/module_reusability_implementation_plan.md)
 - [Script Controllo](../../../bashscripts/check_module_reusability.sh)
 
@@ -518,17 +484,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -771,14 +730,7 @@ php artisan notify:benchmark
 
 *Consolidated from: `optimization-recommendations.md`*
 
-<<<<<<< HEAD
 
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 🎯 Stato Attuale e Problemi Critici
 
 ### ❌ PROBLEMI CRITICI IDENTIFICATI
@@ -1000,11 +952,7 @@ php artisan notify:benchmark
 
 ## Collegamenti
 
-<<<<<<< HEAD
 - [Linee Guida Riusabilità](reusability_guidelines.md)
-=======
-- [Linee Guida Riusabilità](reusability-guidelines-2.md)
->>>>>>> laraxot/dev
 - [Piano Implementazione](../../../../docs/module_reusability_implementation_plan.md)
 - [Script Controllo](../../../bashscripts/check_module_reusability.sh)
 
@@ -1232,11 +1180,7 @@ php artisan notify:benchmark
 
 ## Collegamenti
 
-<<<<<<< HEAD
 - [Linee Guida Riusabilità](reusability_guidelines.md)
-=======
-- [Linee Guida Riusabilità](reusability-guidelines-2.md)
->>>>>>> laraxot/dev
 - [Piano Implementazione](../../../../docs/module_reusability_implementation_plan.md)
 - [Script Controllo](../../../bashscripts/check_module_reusability.sh)
 
@@ -1248,14 +1192,6 @@ php artisan notify:benchmark
 
 *Consolidated from: `optimization.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 🎯 Principi Applicati: DRY + KISS + SOLID + ROBUST + Laraxot
 
 ### 📊 Stato Attuale
@@ -1323,28 +1259,13 @@ class NotificationTemplateCache
 ---
 *Stato: 🟡 Funzionale ma Necessita Reliability Enhancement*
 
-<<<<<<< HEAD
 
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ---
 
 ## optimization_analysis
 
 *Consolidated from: `optimization_analysis.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## current state analysis
 - **total md files**: 644
 - **significant duplication**: multiple notification system documentation versions
@@ -1459,14 +1380,6 @@ docs/
 
 *Consolidated from: `optimization_recommendations.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 > ⚠️ **Historical Document**: Questo documento contiene riferimenti a progetti legacy (<nome progetto>) non più presenti nel codebase. Le raccomandazioni di ottimizzazione rimangono valide, ma adattare al contesto del progetto corrente (ptvx).
 
 ## 🎯 Stato Attuale e Problemi Critici
@@ -1698,11 +1611,7 @@ php artisan notify:benchmark
 
 ## Collegamenti
 
-<<<<<<< HEAD
 - [Linee Guida Riusabilità](reusability_guidelines.md)
-=======
-- [Linee Guida Riusabilità](reusability-guidelines-2.md)
->>>>>>> laraxot/dev
 - [Piano Implementazione](../../../docs/module_reusability_implementation_plan.md)
 - [Script Controllo](../../../bashscripts/check_module_reusability.sh)
 

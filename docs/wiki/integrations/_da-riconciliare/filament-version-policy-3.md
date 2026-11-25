@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/FILAMENT-VERSION-POLICY.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_eaQmoa
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_jy6iyZ
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/filament-version-policy-3.md
 ---
 
 # 🎯 Filament Version Policy - ALWAYS LATEST
@@ -255,13 +243,9 @@ composer update "filament/*" -W
 - [GitHub Releases](https://github.com/filamentphp/filament/releases)
 
 ### Project Documentation
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/FILAMENT-VERSION-POLICY.md
 - [COMPOSER_STRATEGY.md](composer_strategy.md)
 - [COMPOSER_UPDATE_REPORT.md](composer_update_report.md)
-=======
-- [COMPOSER_STRATEGY.md](composer-strategy-3.md)
 - [composer-update-report-2.md](composer-update-report-2.md)
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/filament-version-policy-3.md
 
 ## ✅ Checklist
 

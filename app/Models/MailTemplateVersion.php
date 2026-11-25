@@ -69,10 +69,6 @@ class MailTemplateVersion extends BaseModel
     use MailTemplateVersionRelations;
     use SoftDeletes;
     use Updater;
-<<<<<<< HEAD
-=======
-
->>>>>>> laraxot/dev
 
     protected $connection = 'notify';
 

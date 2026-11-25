@@ -7,45 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/QUICK-START.md
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< .merge_file_kyj9E6
-=======
-<<<<<<< .merge_file_7s1Ppz
->>>>>>> laraxot/dev
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_bGJ6JJ
-=======
->>>>>>> .merge_file_4pVYtN
->>>>>>> laraxot/dev
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-<<<<<<< .merge_file_kyj9E6
-=======
-<<<<<<< .merge_file_7s1Ppz
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_bGJ6JJ
-=======
->>>>>>> .merge_file_4pVYtN
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/quick-start-2.md
 ---
 
 # 🚀 NOTIFY - GUIDA RAPIDA SVILUPPATORI
@@ -545,57 +507,9 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 ## 🔗 LINK UTILI
 
 ### Documentazione
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/QUICK-START.md
 - **[Indice Documentazione](./documentation_index.md)**
-- **[Roadmap Status](./roadmap_status_summary.md)**
 - **[Documentation Status](./project_docs/documentation_status.md)**
-=======
-- **[Indice Documentazione](./documentation-index-3.md)**
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< .merge_file_kyj9E6
-=======
-<<<<<<< .merge_file_7s1Ppz
->>>>>>> laraxot/dev
-- **[Roadmap Status](./roadmap-status-summary-2.md)**
-- **[Documentation Status](./project_docs/documentation-status-3.md)**
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_bGJ6JJ
-=======
->>>>>>> .merge_file_4pVYtN
->>>>>>> laraxot/dev
 - **[Roadmap Status](../../../roadmap-status-summary-2.md)**
-- **[Documentation Status](./project_docs/DOCUMENTATION_STATUS.md)**
-=======
-<<<<<<< HEAD
-- **[Roadmap Status](./roadmap-status-summary-2.md)**
-- **[Documentation Status](./project_docs/documentation-status-3.md)**
-=======
-- **[Roadmap Status](../../../roadmap-status-summary-2.md)**
-- **[Documentation Status](./project_docs/DOCUMENTATION_STATUS.md)**
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-<<<<<<< .merge_file_kyj9E6
-=======
-<<<<<<< .merge_file_7s1Ppz
->>>>>>> laraxot/dev
-=======
-- **[Roadmap Status](./roadmap-status-summary-2.md)**
-- **[Documentation Status](./project_docs/documentation-status-3.md)**
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_bGJ6JJ
-=======
->>>>>>> .merge_file_4pVYtN
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/quick-start-2.md
 
 ### Framework
 - **[Laravel Docs](https://laravel.com/docs/11.x)**
@@ -604,8 +518,8 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 
 ### Regole Progetto
 - **[Laraxot Rules](./.windsurf/rules/user_15338591596331277449.md)**
-- **[Code Quality](./.windsurf/rules/code-quality.md)**
-- **[Project Rules](./.windsurf/rules/project-rules.md)**
+- **[Code Quality](./.windsurf/rules/quality-gates.md)**
+- **[Project Rules](./.windsurf/rules/architecture.md)**
 
 ---
 

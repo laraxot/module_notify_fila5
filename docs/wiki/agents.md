@@ -3,19 +3,7 @@ title: "agents"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_FclfId
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_kWilLf
->>>>>>> laraxot/dev
 qmd: "agents"
 issues: []
 discussions: []
@@ -105,10 +93,6 @@ Themes/{Name}/docs/llm-wiki/
 **Required Schema**:
 
 ```yaml
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 ---
 qmd: "agents"
 issues: []
@@ -124,15 +108,6 @@ related:
   - concepts/related-concept.md
   - entities/some-entity.md
 ---
-<<<<<<< HEAD
-=======
-=======
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ```
 
 **Field Definitions**:
@@ -243,7 +218,7 @@ LLM Agent Actions:
    - Ingest/Query/Lint workflows
    - Tool chain (Obsidian, qmd, Marp)
 3. Create pages:
-   - wiki/concepts/llm-wiki-architecture.md
+   - wiki/concepts/second-brain-llm-wiki.md#llm-wiki-architecture
    - wiki/concepts/ingest-query-lint-workflows.md
    - wiki/entities/andrej-karpathy.md
    - wiki/sources/karpathy-llm-wiki.md
@@ -533,10 +508,6 @@ git merge --no-ff wiki-experiments  # Preserve experiment history
 ### Example: Valid Wiki Page
 
 ```markdown
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 ---
 title: "LMSR Market Mechanics"
 type: concept
@@ -550,15 +521,6 @@ related:
   - entities/forecast-module.md
   - sources/karpathy-llm-wiki.md
 ---
-<<<<<<< HEAD
-=======
-=======
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 
 # LMSR Market Mechanics
 
@@ -616,7 +578,7 @@ Logarithmic Market Scoring Rule (LMSR) is the core pricing mechanism...
 # Wiki Activity Log
 
 ## [2026-04-15] ingest | Karpathy LLM Wiki Article
-- Created: concepts/llm-wiki-architecture.md
+- Created: bashscripts/ai/wiki/concepts/second-brain-llm-wiki.md#llm-wiki-architecture
 - Created: entities/andrej-karpathy.md
 - Created: sources/karpathy-llm-wiki.md
 - Updated: index.md, log.md
@@ -640,9 +602,5 @@ Logarithmic Market Scoring Rule (LMSR) is the core pricing mechanism...
 
 - [Token Efficiency Religion](../token-efficiency-religion.md)
 - [Documentation Standards](../rules/docs-standards.md)
-<<<<<<< HEAD
 - [Multi-Agent Collaboration](../multi_agent_collaboration.md)
-=======
-- [Multi-Agent Collaboration](../multi-agent-collaboration-2.md)
->>>>>>> laraxot/dev
 - [Karpathy's Original Gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)

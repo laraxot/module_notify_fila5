@@ -7,26 +7,8 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD
 updated: 2026-11-23
 updated: 2026-08-24
-=======
-<<<<<<< .merge_file_jozeoF
-<<<<<<< .merge_file_AxP0xv
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_zOZLD8
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_jozeoF
->>>>>>> .merge_file_ivwTQu
-=======
->>>>>>> .merge_file_zOZLD8
->>>>>>> laraxot/dev
 ---
 
 # Stato Attuale del Lavoro - 12 Maggio 2025

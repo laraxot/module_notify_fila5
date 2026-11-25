@@ -3,36 +3,8 @@ title: "files created session 007"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_926hJl
-updated: 2026-11-23
-=======
-=======
-<<<<<<< .merge_file_ipIExu
-<<<<<<< .merge_file_2nnF3d
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_OK1215
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< HEAD
->>>>>>> .merge_file_V7AmsB
-=======
-<<<<<<< .merge_file_ipIExu
->>>>>>> .merge_file_cqlYqh
-=======
->>>>>>> .merge_file_OK1215
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 qmd: "files created session 007"
 issues: []
 discussions: []
@@ -210,42 +182,8 @@ Project Root/
 - Reference: PRIORITY-MATRIX.json (for timeline/effort)
 
 **For Developers**:
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_926hJl
-=======
->>>>>>> laraxot/dev
 - Read: laravel/Themes/Sixteen/docs/index.md
 - Reference: bashscripts/docs/index.md (for tools)
->>>>>>> .merge_file_V7AmsB
-=======
-<<<<<<< .merge_file_ipIExu
-<<<<<<< .merge_file_2nnF3d
-=======
-- Read: laravel/Themes/Sixteen/docs/index.md
-- Reference: bashscripts/docs/index.md (for tools)
->>>>>>> .merge_file_cqlYqh
->>>>>>> laraxot/dev
-- Read: laravel/Themes/Sixteen/docs/index.md
-- Reference: bashscripts/docs/index.md (for tools)
-<<<<<<< HEAD
-- Read: laravel/Themes/Sixteen/docs/index.md
-- Reference: bashscripts/docs/index.md (for tools)
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-=======
-- Read: laravel/Themes/Sixteen/docs/index.md
-- Reference: bashscripts/docs/index.md (for tools)
->>>>>>> .merge_file_OK1215
->>>>>>> laraxot/dev
-- Read: laravel/Themes/Sixteen/docs/index.md
-- Reference: bashscripts/docs/index.md (for tools)
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 - Analyze: pages/<page-name>/DETAILED-ANALYSIS.md (per page)
 
 **For DevOps/CI-CD**:
@@ -366,11 +304,7 @@ diff <(cat laravel/Themes/Sixteen/docs/visual-parity-data.json) <(previous.json)
 - batch-visual-assessment-parallel.mjs (reusable)
 - page-detailed-analysis.mjs (reusable)
 - PRIORITY-MATRIX.json (reference)
-<<<<<<< HEAD
 - DESIGN-CONVERSION-ROADMAP.md (historical)
-=======
-- design-conversion-roadmap-2.md (historical)
->>>>>>> laraxot/dev
 - Per-page detailed-analysis.md (proof of work)
 
 ### Update Regularly

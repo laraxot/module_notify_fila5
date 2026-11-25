@@ -1,18 +1,10 @@
 ---
-<<<<<<<< HEAD:docs/project_docs/roadmaps/agid-analysis-implementation-oct-historical.md
 title: "agid analysis implementation 2025 10 02"
-========
-title: "AGID ANALYSIS IMPLEMENTATION 2025 10 02"
->>>>>>>> laraxot/dev:docs/project_docs/roadmaps/agid-analysis-implementation-2.md
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-<<<<<<<< HEAD:docs/project_docs/roadmaps/agid-analysis-implementation-oct-historical.md
 qmd: "agid analysis implementation 2025 10 02"
-========
-qmd: "AGID ANALYSIS IMPLEMENTATION 2025 10 02"
->>>>>>>> laraxot/dev:docs/project_docs/roadmaps/agid-analysis-implementation-2.md
 issues: []
 discussions: []
 ---

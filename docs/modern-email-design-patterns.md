@@ -3,19 +3,7 @@ title: "modern email design patterns"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_U0si4H
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_xBVfjr
->>>>>>> laraxot/dev
 qmd: "modern email design patterns"
 issues: []
 discussions: []
@@ -370,7 +358,6 @@ return [
 
 ## Riferimenti
 
-<<<<<<< HEAD
 - [Responsive Email Templates](./responsive_email_templates.md)
 - [Email Best Practices](./mail-templates/email_best_practices.md)
 - [HTML Email Compatibility](mail-templates/html_email_compatibility.md)
@@ -379,13 +366,3 @@ return [
 - [Email Best Practices](./mail-templates/email_best_practices.md)
 - [HTML Email Compatibility](./mail-templates/html_email_compatibility.md)
 - [Spatie Email Integration](./spatie_email_usage_guide.md)
-=======
-- [Responsive Email Templates](./responsive-email-templates-2.md)
-- [Email Best Practices](./mail-templates/email-best-practices-2.md)
-- [HTML Email Compatibility](mail-templates/html-email-compatibility-2.md)
-- [Spatie Email Integration](./spatie-email-usage-guide-2.md)
-- [Responsive Email Templates](./responsive-email-templates-2.md)
-- [Email Best Practices](./mail-templates/email-best-practices-2.md)
-- [HTML Email Compatibility](./mail-templates/html-email-compatibility-2.md)
-- [Spatie Email Integration](./spatie-email-usage-guide-2.md)
->>>>>>> laraxot/dev

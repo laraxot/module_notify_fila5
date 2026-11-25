@@ -1,15 +1,4 @@
 ---
-<<<<<<< HEAD:docs/wiki/.schema/WIKI_SCHEMA.md
-title: Nome Visualizzato
-type: concept|entity|summary|comparison|overview
-tags: [tag1, tag2]
-sources: [relative/path/to/source.md]
-created: 2026-04-15
-updated: 2026-04-15
-related: [altra-pagina.md, ancora-un-altra.md]
-qmd: "wiki schema nome visualizzato"
----
-=======
 title: "WIKI SCHEMA"
 type: note
 tags: [documentation]
@@ -20,7 +9,6 @@ issues: []
 discussions: []
 ---
 
->>>>>>> laraxot/dev:docs/.schema/wiki-schema-2.md
 # LLM Wiki Schema
 
 Questo documento istruisce l'LLM su come costruire e mantenere la Wiki Knowledge Base secondo il pattern Karpathy.

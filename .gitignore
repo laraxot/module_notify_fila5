@@ -1,205 +1,153 @@
+# LARAXOT MODULE: NOTIFY — .gitignore
+# Unione bonificata dei due lati del merge (HEAD + laraxot/dev), dedup e gruppi.
+# Regole: una sezione per tema, nessun marker di conflitto.
 
+# --- File di sistema ---
 ._*
-agentdb.rvf
-archive/
-audit-coverage/
-# --- Audit coverage bridge (never commit) ---
-*.backup
-*.backup.*
-*.lock
-# --- Backup files ---
-*.bak
-*.bakcup
-/build/
-# --- Build & compiled ---
-*.cache
-cache/
-# --- Cache & temporary ---
-composer.lock
-config/development.php
-config/local.php
-.cursor/
-database/Factories_old/
-database/Migrations_old/
-database_old/
-database/Seeders_old/
-# --- Dependencies & packages ---
-.devcontainer/
-# --- Development tools / quality configs (forbidden at module root) ---
-/dist/
-_docs/
-docs/archive/
-docs/cache/
-docs/phpstan/
 .DS_Store
 .DS_Store?
+.Spotlight-V100
+.Trashes
+Thumbs.db
 ehthumbs.db
-# --- End of NOTIFY .gitignore ---
+*:Zone.Identifier
+
+# --- Editor / IDE ---
+/.idea
+.vscode/
+.windsurf/
+*.swp
+*.swo
+*.stackdump
+
+# --- Agenti / tool locali ---
+.agents/
+.claude/
+.claude-audit/
+.codex/
+.cursor/
+.opencode/
+.qwen/
+.devcontainer/
+/.vagrant
+notify.code-workspace
+
+# --- Ambiente ---
 .env
 .env.*
 !.env.example
-# --- Environment & configuration ---
-error_log
-*.fila2
-.git-blame-ignore-revs
-.git-rewrite/
-# --- Git specific ---
-# Grouped, deduped. See docs/wiki/rules/module-theme-root-cleanup.md
 Homestead.json
 Homestead.yaml
-/.idea
-# --- IDE / dev folders (personal, never commit) ---
-*.jar
-lang/lang/
-# LARAXOT MODULE: NOTIFY — .gitignore (organized)
-legacy/
-lerna-debug.log*
-*.log
-# --- Log files ---
-# --- Module specific ---
-*.new
+config/development.php
+config/local.php
+
+# --- Dipendenze / build ---
+/build/
+/dist/
 /node_modules/
-notification_test_data.json
+/vendor/
+package-lock.json
+yarn.lock
+composer.lock
+*.phar
+
+# --- Cache / temporanei ---
+*.cache
+cache/
+*.tmp
+v8-compile-cache-*
+lerna-debug.log*
 npm-debug.log*
+yarn-error.log*
+error_log
+agentdb.rvf
+notify_test_data.json
+notification_test_data.json
+
+# --- Log ---
+*.log
+
+# --- Backup / file morti ---
+*.backup
+*.backup.*
+*.bak
+*.bakcup
 *.old
 *.old*
 *.old1
 *.old2
-# --- Old directories (legacy cleanup) ---
 *.orig
-package-lock.json
-*.phar
+*.rej
+*.new
+database/Factories_old/
+database/Migrations_old/
+database/Seeders_old/
+database_old/
+resources/views/Components_old/
+
+# --- Archivi / scratch locali ---
+archive/
+audit-coverage/
+legacy/
+_docs/
+docs/archive/
+docs/cache/
+docs/phpstan/
+docs/screenshots/
+docs/graphify
+docs/project/visual-comparison/
+docs/visual-comparison/
+
+# --- Coverage / risultati test ---
+tests/AuditCoverage/
+tests/coverage-*.*
+tests/graphify-out/
+test-results/
+test-results/
+test_notifications.sql
+
+# --- Storage runtime ---
+storage/notifications/
+storage/queue/
+
+# --- Qualita' / tooling (mai al root del modulo) ---
 .php-cs-fixer.cache
-phpinsights.php
+.php-cs-fixer.php
+.php-cs-fixer.dist.php
 .phpintel
+.phpstorm.meta.php
+.phpunit.result.cache
+phpinsights.php
 phpmd*
 phpmd.ruleset.xml
 phpmd.ruleset.xml.bak
 phpstan*
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-# BMAD stories/docs named phpstan-* must remain trackable
+# ...ma le story/doc phpstan del modulo restano tracciabili
 !docs/**/phpstan*.md
 !docs/**/phpstan*.story.md
->>>>>>> laraxot/dev
-=======
-# BMAD stories/docs named phpstan-* must remain trackable
-!docs/**/phpstan*.md
-!docs/**/phpstan*.story.md
->>>>>>> laraxot/dev
-.phpstorm.meta.php
-.phpunit.result.cache
 phpunit.xml
 phpunit.xml.dist
-# --- Project scratch ---
 rector.php
-*.rej
-resources/views/Components_old/
-# --- Second brain: docs/archive never tracked ---
-.Spotlight-V100
-*.stackdump
-storage/notifications/
-storage/queue/
-*.swo
-*.swp
-# --- System files ---
-test_notifications.sql
-tests/AuditCoverage/
-Thumbs.db
-*.tmp
-.Trashes
-v8-compile-cache-*
-/.vagrant
-/vendor/
-.vscode/
-.windsurf/
-yarn-error.log*
-yarn.lock
-*:Zone.Identifier
-# graphify-out: generated AST/knowledge graph — never commit (no git-lfs; rebuild with graphify update)
-graphify-out/
-.claude/
-.claude-audit/
-test-results/
-notify.code-workspace
 
-# module-root-hygiene (story module-root-hygiene)
-/.github/skills/
-/.github/ISSUE_CONTENT/
-/.github/agents/
-docs/graphify
-resources/lang
-.github/issue_content/
-
-<<<<<<< HEAD
-<<<<<<< .merge_file_CKCHaW
-<<<<<<< .merge_file_FifGI9
-<<<<<<< HEAD
-# Regole portate dal remoto laraxot/dev (sync del 24/11), unite alla base senza perdere nulla
-!docs/**/phpstan*.md
-!docs/**/phpstan*.story.md
-=======
-# Tooling/configurazione locale (module-theme-root-hygiene)
->>>>>>> laraxot/dev
-=======
-# Regole portate dal remoto laraxot/dev (sync del 24/11), unite alla base senza perdere nulla
-!docs/**/phpstan*.md
-!docs/**/phpstan*.story.md
->>>>>>> .merge_file_ICtv50
-=======
-# Regole portate dal remoto laraxot/dev (sync del 24/11), unite alla base senza perdere nulla
-!docs/**/phpstan*.md
-!docs/**/phpstan*.story.md
->>>>>>> .merge_file_KA0TRr
-=======
-# Tooling/configurazione locale (module-theme-root-hygiene)
->>>>>>> laraxot/dev
-.agents/
-.codex/
-.opencode/
-.qwen/
-.php-cs-fixer.php
-<<<<<<< HEAD
-<<<<<<< .merge_file_CKCHaW
-<<<<<<< .merge_file_FifGI9
-<<<<<<< HEAD
-tests/coverage-*.*
-.github/ISSUE_CONTENT/
-tests/graphify-out/
-=======
-.php-cs-fixer.dist.php
->>>>>>> laraxot/dev
-<<<<<<< HEAD
+# --- Git ---
+.git-blame-ignore-revs
+.git-rewrite/
 .git.polluted*
-=======
->>>>>>> laraxot/dev
-=======
-tests/coverage-*.*
-.github/ISSUE_CONTENT/
-tests/graphify-out/
->>>>>>> .merge_file_ICtv50
-=======
-tests/coverage-*.*
-.github/ISSUE_CONTENT/
-tests/graphify-out/
->>>>>>> .merge_file_KA0TRr
-=======
-.php-cs-fixer.dist.php
-tests/coverage-*.*
-docs/screenshots/
-.github/ISSUE_CONTENT/
+*.lock
 
-# graphify lanciato su tests/ scrive tests/graphify-out/: output rigenerabile, mai committare
-tests/graphify-out/
->>>>>>> laraxot/dev
+# --- GitHub ---
+/.github/agents/
+/.github/ISSUE_CONTENT/
+/.github/issue_content/
+/.github/skills/
 
-# screenshot di comparazione visiva (artefatti locali)
-docs/project/visual-comparison/
-docs/visual-comparison/
-
-# fila5-guard: mai nel repo di un modulo/tema
+# --- Laraxot / guardia repo annidati ---
 /laravel/
 /tests/coverage/
 /tests/coverage.xml/
 /tests/*coverage*.xml
+lang/lang/
+resources/lang
+
+# --- Output generati ---
+graphify-out/

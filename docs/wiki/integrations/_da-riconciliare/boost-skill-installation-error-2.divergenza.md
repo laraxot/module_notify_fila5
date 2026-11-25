@@ -7,19 +7,7 @@ module: Notify
 type: note
 tags: [xot-5.39, riconciliazione, docs-ownership]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/BOOST-SKILL-INSTALLATION-ERROR.DIVERGENZA.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_WJQyMb
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_QsF302
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/boost-skill-installation-error-2.divergenza.md
 ---
 
 # Divergenza: `BOOST_SKILL_INSTALLATION_ERROR.md`

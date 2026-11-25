@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_04YUnj
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_zotBrM
->>>>>>> laraxot/dev
 ---
 
 # NotebookLM Integration
@@ -105,11 +93,7 @@ Once authenticated, you can ask Claude Code to:
 
 Recommended notebooks to create:
 
-<<<<<<< HEAD
 1. **Notify Architecture** - AGENTS.md, docs/architecture/*
-=======
-1. **Notify Architecture** - agents-2.md, docs/architecture/*
->>>>>>> laraxot/dev
 2. **Notify Modules** - laravel/Modules/*/docs/README.md
 3. **Notify API** - API documentation, Swagger specs
 "NotebookLM: What's in my <nome progetto> Research notebook?"
@@ -120,11 +104,7 @@ Recommended notebooks to create:
 
 Recommended notebooks to create:
 
-<<<<<<< HEAD
 1. **<nome progetto> Architecture** - AGENTS.md, docs/architecture/*
-=======
-1. **<nome progetto> Architecture** - agents-2.md, docs/architecture/*
->>>>>>> laraxot/dev
 2. **<nome progetto> Modules** - laravel/Modules/*/docs/README.md
 3. **<nome progetto> API** - API documentation, Swagger specs
 

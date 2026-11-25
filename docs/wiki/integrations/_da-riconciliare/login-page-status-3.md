@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/LOGIN-PAGE-STATUS.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_at5fJz
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_v3db7S
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/login-page-status-3.md
 ---
 
 # 📊 Status Pagina Login - Verifica Tecnica
@@ -310,29 +298,17 @@ Password: password
 
 ## 📚 Documentazione Correlata
 
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/LOGIN-PAGE-STATUS.md
 1. **[Widget Rendering Analysis](../laravel/Modules/User/docs/widget_rendering_analysis.md)**
-=======
-1. **[Widget Rendering Analysis](../laravel/Modules/User/docs/widget-rendering-analysis-3.md)**
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/login-page-status-3.md
    - Analisi completa architettura LoginWidget
    - Diagrammi flusso
    - Best practices
 
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/LOGIN-PAGE-STATUS.md
 2. **[Super Mucca Final Summary](./super_mucca_final_summary.md)**
-=======
-2. **[Super Mucca Final Summary](./super-mucca-final-summary-3.md)**
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/login-page-status-3.md
    - Report completo missione
    - Tutti i file modificati
    - Problemi risolti
 
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/LOGIN-PAGE-STATUS.md
 3. **[Documentation Index](./documentation_index.md)**
-=======
-3. **[Documentation Index](./documentation-index-3.md)**
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/login-page-status-3.md
    - Indice generale documentazione
    - Collegamenti a tutti i moduli
 
@@ -358,7 +334,4 @@ Password: password
 **Verificato da**: Super Mucca AI Team  
 **Data**: 14 Ottobre 2025  
 **Confidence**: 💯 MASSIMA
-
-
-
 

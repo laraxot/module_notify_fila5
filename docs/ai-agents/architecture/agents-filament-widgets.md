@@ -3,21 +3,7 @@ title: "agents filament widgets"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< .merge_file_ZmnmSm
-<<<<<<< .merge_file_EbXscl
 updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_b4Sxl3
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_ZmnmSm
->>>>>>> .merge_file_L3GKtt
-=======
->>>>>>> .merge_file_b4Sxl3
 qmd: "agents filament widgets"
 issues: []
 discussions: []
@@ -25,38 +11,10 @@ discussions: []
 
 # 🏛 Filament Widgets Architecture
 
-**File**: `.agents/docs/architecture/agents-filament-widgets.md`  
+**File**: `bashscripts/ai/.agents/docs/filament-charts.md#agents-filament-widgets`  
 **Ultimo Aggiornamento**: 2026-03-20  
 **Stato**: ✅ CRITICAL RULE
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
----
-
-title: "agents filament widgets"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agents filament widgets"
-issues: []
-discussions: []
-## 🔴 REGOLA FONDAMENTALE
-
-> **SEMPRE usare Filament Table Widgets per le liste**  
-> **MAI usare `foreach` in blade per le liste**
-
----
-
-<<<<<<< HEAD
-=======
-=======
-## 🔴 REGOLA FONDAMENTALE
-
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## ❌ SBAGLIATO (VIETATO!)
 
 ### Blade Custom con foreach

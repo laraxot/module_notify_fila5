@@ -152,11 +152,7 @@ laravel/Themes/Sixteen/docs/pages/<page-name>/
 ### Theme-Level
 ```
 laravel/Themes/Sixteen/docs/
-<<<<<<< HEAD:docs/DESIGN-CONVERSION-ROADMAP.md
-├── INDEX.md                                    # Main index
-=======
 ├── index-2.md                                    # Main index
->>>>>>> laraxot/dev:docs/design-conversion-roadmap-2.md
 ├── complete-visual-parity-report.md          # All 54 pages
 ├── PRIORITY-MATRIX.json                       # Workload planning
 ├── visual-parity-data.json                    # Machine-readable data

@@ -1,19 +1,10 @@
 ---
-<<<<<<< HEAD:docs/.schema/wiki_schema.md
-title: "Wiki Schema"
-=======
 title: "WIKI SCHEMA"
->>>>>>> laraxot/dev:docs/.schema/wiki-schema-4.md
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-<<<<<<< HEAD:docs/.schema/wiki_schema.md
-updated: 2026-09-26
-qmd: "Wiki Schema"
-=======
 qmd: "WIKI SCHEMA"
->>>>>>> laraxot/dev:docs/.schema/wiki-schema-4.md
 issues: []
 discussions: []
 ---
@@ -86,22 +77,6 @@ nome-panoramica.md
 
 ### Frontmatter
 ```yaml
-<<<<<<< HEAD:docs/.schema/wiki_schema.md
----
-qmd: "WIKI SCHEMA"
-issues: []
-discussions: []
-title: Nome Visualizzato
-type: concept|entity|summary|comparison|overview
-tags: [tag1, tag2]
-sources: [relative/path/to/source.md]
-created: 2026-04-15
-updated: 2026-04-15
-related: [altra-pagina.md, ancora-un-altra.md]
----
-=======
-=======
->>>>>>> laraxot/dev:docs/.schema/wiki-schema-4.md
 ```
 
 ### Link Interni

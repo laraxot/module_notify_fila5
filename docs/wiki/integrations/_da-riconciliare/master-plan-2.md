@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/MASTER-PLAN.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_PW38K8
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_iKNW4K
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/master-plan-2.md
 ---
 
 # Notify Platform - Master Plan 🚀

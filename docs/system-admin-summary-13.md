@@ -3,19 +3,7 @@ title: "system admin summary 2026 03 13"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_7VrMMl
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_F5axc1
->>>>>>> laraxot/dev
 qmd: "system admin summary 2026 03 13"
 issues: []
 discussions: []
@@ -27,58 +15,6 @@ discussions: []
 **Status**: ✅ All Tasks Complete  
 **Administrator**: AI Assistant
 
-<<<<<<< .merge_file_7VrMMl
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_F5axc1
----
-
-title: "system admin summary 2026 03 13"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "system admin summary 2026 03 13"
-issues: []
-discussions: []
-## 📋 Tasks Completed
-
-### 1. ✅ Copy Files Cleanup
-
-**Problem**: Backup copy files scattered in the project
-
-**Solution**:
-- Updated `.gitignore` (root) to ignore all copy files
-- Updated `laravel/Modules/Xot/.gitignore` to ignore copy files
-- Deleted existing copy files:
-  - `laravel/Modules/Xot/.gitattributes copy` ✅
-  - `laravel/Modules/UI/resources/svg/bottlecap copy.svg` ✅
-
-**Patterns Added**:
-```gitignore
-* copy*
-*copy
-*.copy
-* copy.*
-copy_*
-```
-
----
-
-<<<<<<< .merge_file_7VrMMl
-<<<<<<< HEAD
-=======
-=======
-## 📋 Tasks Completed
-### 1. ✅ Copy Files Cleanup
-
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_F5axc1
 ### 2. ✅ Apache2 Service Fix
 
 **Problem**: Apache2 failed to start with error

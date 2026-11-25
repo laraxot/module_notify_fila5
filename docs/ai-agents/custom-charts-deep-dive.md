@@ -3,19 +3,7 @@ title: "custom charts deep dive"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_pmCZrm
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_qMEDgN
->>>>>>> laraxot/dev
 qmd: "custom charts deep dive"
 issues: []
 discussions: []
@@ -923,7 +911,7 @@ it('calculates mail response rate correctly', function (): void {
 ### Internal Documentation
 - `.kilo/docs/custom-charts-complete-guide.md`
 - `.kilo/rules/custom-charts-rules.mdc`
-- `.kilo/memories/session-2026-03-17-custom-charts.md`
+- `../../../../../bashscripts/ai/wiki/memories/charts-custom-question.md`
 
 ### GitHub
 - Issue #97: https://github.com/laraxot/base_<nome progetto>_fila5/issues/97

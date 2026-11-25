@@ -3,25 +3,8 @@ title: "email troubleshooting"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_Bvurz8
-<<<<<<< .merge_file_8SHX6s
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_1ienMt
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_Bvurz8
->>>>>>> .merge_file_psVlWc
-=======
->>>>>>> .merge_file_1ienMt
 qmd: "email troubleshooting"
 issues: []
 discussions: []
@@ -235,14 +218,7 @@ public function test_can_send_email_with_attachments()
 
 ## Collegamenti alla Documentazione Correlata
 
-<<<<<<< HEAD
 - [ATTACHMENTS_USAGE.md](./attachments_usage.md)
 - [EMAIL_LAYOUTS_BEST_PRACTICES.md](../mail-templates/email_layouts_best_practices.md)
 - [SPATIE_MAIL_TEMPLATES_STRUCTURE.md](../mail-templates/spatie_mail_templates_structure.md)
 - [SPATIE_MAIL_TEMPLATES_STRUCTURE.md](../mail-templates/spatie-mail-templates-structure.md)
-=======
-- [attachments-usage-2.md](./attachments-usage-2.md)
-- [email-layouts-best-practices-2.md](../mail-templates/email-layouts-best-practices-2.md)
-- [spatie-mail-templates-structure-2.md](../mail-templates/spatie-mail-templates-structure-2.md)
-- [spatie-mail-templates-structure-2.md](../mail-templates/spatie-mail-templates-structure.md)
->>>>>>> laraxot/dev

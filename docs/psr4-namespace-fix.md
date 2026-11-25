@@ -3,19 +3,7 @@ title: "psr4 namespace fix"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_zsyB9N
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_y9Vvhn
->>>>>>> laraxot/dev
 qmd: "psr4 namespace fix"
 issues: []
 discussions: []

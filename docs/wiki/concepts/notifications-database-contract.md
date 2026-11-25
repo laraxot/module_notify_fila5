@@ -5,19 +5,7 @@ title: "notifications — schema Notify, runtime User"
 type: concept
 tags: [notify, notifications, migration, database, user-connection, xotbasemigration]
 created: 2026-06-10
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_t296V7
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-06-10
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_Y4lM2D
->>>>>>> laraxot/dev
 qmd: notifications database notify owner xotbasemigration user forbidden
 ---
 
@@ -77,7 +65,7 @@ php artisan migrate
 
 - [no-notifications-migration-in-user-module](../../User/docs/wiki/rules/no-notifications-migration-in-user-module.md)
 - [notifications-runtime-model](../../User/docs/wiki/concepts/notifications-runtime-model.md)
-- [one-migration-per-model](../../../../../docs/wiki/memories/one-migration-per-model-bump-timestamp.md)
+- [one-migration-per-model](../../../../../../bashscripts/ai/wiki/memories/migrations-composer-modules.md#one-migration-per-model-bump-timestamp)
 
 
 ## Pagina FO collegata (User + Sixteen)

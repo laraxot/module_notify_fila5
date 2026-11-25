@@ -3,19 +3,7 @@ title: "gsd bmad comprehensive guide"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_dLOkkn
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_ZaaKZO
->>>>>>> laraxot/dev
 qmd: "gsd bmad comprehensive guide"
 issues: []
 discussions: []
@@ -29,40 +17,6 @@ discussions: []
 > **Stato**: ✅ Attivo e verificato  
 > **Versione**: 2.0 (GSD v1.26.0 + BMAD v6)
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
----
-
-title: "gsd bmad comprehensive guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "gsd bmad comprehensive guide"
-issues: []
-discussions: []
-## 📖 Indice
-
-1. [Introduzione](#introduzione)
-2. [GSD - Get Shit Done](#gsd---get-shit-done)
-3. [BMAD Method](#bmad-method)
-4. [Coordinamento Multi-Agente](#coordinamento-multi-agente)
-5. [Installazione e Setup](#installazione-e-setup)
-6. [Best Practices](#best-practices)
-7. [Troubleshooting](#troubleshooting)
-8. [Risorse](#risorse)
-
----
-
-<<<<<<< HEAD
-=======
-=======
-## 📖 Indice
-
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Introduzione
 
 ### Perché GSD + BMAD?
@@ -213,15 +167,9 @@ Ogni task: Contesto fresco (200k token) → Qualità costante ✅
 ```
 .planning/
 ├── PROJECT.md           # Visione (sempre caricata)
-<<<<<<< HEAD
 ├── REQUIREMENTS.md      # Requisiti v1/v2
 ├── roadmap.md           # Fasi + dipendenze
 ├── STATE.md             # Decisioni, blocker, memoria
-=======
-├── requirements-2.md      # Requisiti v1/v2
-├── roadmap.md           # Fasi + dipendenze
-├── state-2.md             # Decisioni, blocker, memoria
->>>>>>> laraxot/dev
 ├── research/
 │   ├── STACK.md         # Stack tecnologico
 │   ├── FEATURES.md      # Feature research
@@ -505,11 +453,7 @@ state-2.md:
 - Blocker identificati
 - Next steps chiari
 
-<<<<<<< HEAD
 summary.md:
-=======
-summary-2.md:
->>>>>>> laraxot/dev
 - Cosa è successo nella fase
 - Cosa è cambiato
 - Lessons learned

@@ -335,7 +335,7 @@ class ContactColumn extends ViewColumn
 - Forniti pattern corretti per ogni scenario
 
 ### 2. **Memoria Errori**
-- Creata memoria `.cursor/memories/contact-column-errors.md`
+- Creata memoria `../../../../../../bashscripts/ai/wiki/memories/filament-tables-forms-xotbase.md`
 - Documentati tutti gli errori commessi
 - Analizzate le cause e le soluzioni
 
@@ -1200,7 +1200,7 @@ class ContactColumn extends ViewColumn
 - Forniti pattern corretti per ogni scenario
 
 ### 2. **Memoria Errori**
-- Creata memoria `.cursor/memories/contact-column-errors.md`
+- Creata memoria `../../../../../../bashscripts/ai/wiki/memories/filament-tables-forms-xotbase.md`
 - Documentati tutti gli errori commessi
 - Analizzate le cause e le soluzioni
 

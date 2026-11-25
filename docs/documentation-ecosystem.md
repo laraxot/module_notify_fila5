@@ -3,32 +3,11 @@ title: "FixCity Documentation Ecosystem - Visual Map"
 type: concept
 tags: [documentation, ecosystem]
 created: 2026-07-14
-<<<<<<< HEAD
 updated: 2026-11-23
 qmd: "documentation-ecosystem fixcity documentation ecosystem - visual map"
 updated: 2026-07-14
 qmd: "documentation-ecosystem fixcity documentation ecosystem - visual map"
-=======
-<<<<<<< .merge_file_1hQeFp
-<<<<<<< .merge_file_6QnOqG
-updated: 2026-11-23
-qmd: "documentation-ecosystem fixcity documentation ecosystem - visual map"
-=======
-=======
->>>>>>> .merge_file_FMlu1d
-<<<<<<< HEAD
-updated: 2026-07-14
-qmd: "documentation-ecosystem fixcity documentation ecosystem - visual map"
->>>>>>> laraxot/dev
 qmd: "documentation-ecosystem ptv documentation ecosystem - visual map"
-=======
-updated: 2026-11-23
-qmd: "documentation-ecosystem fixcity documentation ecosystem - visual map"
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_1hQeFp
->>>>>>> .merge_file_KIEHLG
-=======
->>>>>>> .merge_file_FMlu1d
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
@@ -36,38 +15,14 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_1hQeFp
-<<<<<<< .merge_file_6QnOqG
->>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-<<<<<<< HEAD
-  - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
-=======
-=======
-<<<<<<< HEAD
-=======
   - "./acronym-naming-conventions.md"
->>>>>>> laraxot/dev
   - "./acronym-naming-conventions-2.md"
->>>>>>> .merge_file_KIEHLG
-=======
   - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-=======
-  - "./acronym-naming-conventions-2.md"
->>>>>>> .merge_file_FMlu1d
-  - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -327,11 +282,7 @@ Xot (Core) ◄──────────────────────
 | Handle files | [Media Docs](../laravel/Modules/Media/docs/) | [File Upload](../laravel/Modules/Media/docs/guides/) | Examples |
 | Send notifications | [Notify Docs](../laravel/Modules/Notify/docs/) | [Channels](../laravel/Modules/Notify/docs/guides/) | Examples |
 | Track changes | [Activity Docs](../laravel/Modules/Activity/docs/) | [Audit Trail](../laravel/Modules/Activity/docs/guides/) | Examples |
-<<<<<<< HEAD
 | Code standards | [CLAUDE.md](../laravel/CLAUDE.md) | [Copilot Inst.](../../.github/copilot-instructions.md) | Review |
-=======
-| Code standards | [CLAUDE.md](../../Geo/docs/root-md-files/claude.md) | [Copilot Inst.](../../.github/copilot-instructions.md) | Review |
->>>>>>> laraxot/dev
 | Architecture | [Architecture](architecture-diagrams.md) | [Design Comuni](../laravel/Themes/Sixteen/docs/design-comuni/) | Deep dive |
 
 ---
@@ -437,11 +388,7 @@ docs/
 ```
 .github/
 ├── copilot-instructions.md         ← Copilot guide
-<<<<<<< HEAD
 ├── CONTRIBUTING.md
-=======
-├── contributing-2.md
->>>>>>> laraxot/dev
 ├── README.md
 └── skills/                         (GSD skills)
 
@@ -501,11 +448,7 @@ laravel/Themes/
 - **Module Development** → [module-docs-index.md](module-docs-index.md)
 - **Theme Development** → [themes-documentation-index-2.md](themes-documentation-index-2.md)
 - **Code Quality** → [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
-<<<<<<< HEAD
 - **Framework Rules** → [laravel/CLAUDE.md](../laravel/CLAUDE.md)
-=======
-- **Framework Rules** → [laravel/Modules/Geo/docs/root-md-files/claude.md](../../Geo/docs/root-md-files/claude.md)
->>>>>>> laraxot/dev
 - **Copilot Usage** → [.github/copilot-instructions.md](../../.github/copilot-instructions.md)
 - **Design Comuni** → Search for `DESIGN_COMUNI_` files
 

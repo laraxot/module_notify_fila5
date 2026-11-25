@@ -3,30 +3,14 @@ title: "FixCity Improvement Plan - OpenViking + BMAD + GSD + Ralph Loop"
 type: concept
 tags: [fixcity, improvement, plan]
 created: 2026-07-14
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_V3SdUQ
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-07-14
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_0PCSkY
->>>>>>> laraxot/dev
 qmd: "fixcity-improvement-plan fixcity improvement plan - openviking + bmad + gsd + ralph loop"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./2-1-1-plan.md"
   - "./2-1-context.md"
-<<<<<<< HEAD
   - "./AGENTS.md"
-=======
-  - "./agents-2.md"
->>>>>>> laraxot/dev
   - "./ai-agent-lessons-learned.md"
   - "./ai-skills-and-plugins-complete.md"
   - "./commit-message.md"

@@ -16,7 +16,7 @@ status: draft
 - `00-index.md`: tolta la "Module Version 2.1.0" senza fonte; dichiarate directory canoniche/evidence/legacy con conteggi (3.465 file, 1.552 nella radice); famiglie dei 1.551 `.md` della radice per nome file; corrette le descrizioni errate (roadmap.md e' del FixCity Design System, `SendNotificationBulkAction` e `TrackNotificationEventAction` non esistono, consolidamento SMS non corrisponde al codice).
 - `index.md`, `index.md`, `wiki/00-index.md`, `wiki/00-index.md`, `wiki/index.md`, `wiki/index.md` marcati `stale` con la ragione; nessun file spostato o cancellato.
 - Verifica oggi su voci di questo log: la voce 2026-09-11 (compliance) dice rimosso il duplicato `app/Contracts/SmsActionContract.php`; il 2026-10-14 `SmsActionContract.php` esiste in tre posizioni (`app/Contracts/`, `app/Contracts/SMS/`, `app/Models/Contracts/`).
-- Story: [2026-10-14-docs-ingressi-notify](../stories/docs-ingressi-notify.story.md). Nota durevole: `bashscripts/ai/wiki/memories/docs-notify-activity-media-job-studio.md`.
+- Story: [2026-10-14-docs-ingressi-notify](../stories/docs-ingressi-notify.story.md). Nota durevole: `bashscripts/ai/wiki/memories/docs-second-brain.md#docs-notify-activity-media-job-studio`.
 
 ## [2026-09-11] fix | invito automatico: Difetto 11/12, regola un-canale
 
@@ -50,13 +50,13 @@ status: draft
 
 ## [2026-06-05] docs | HackerNoon harness: tips 001-022 in wiki locale
 
-- Stub/checklist: second-brain → canon Xot, ai-harness, [hackernoon map](../../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md), [llm-wiki.txt](../../../../../bashscripts/tools/prompts/llm-wiki.txt)
+- Stub/checklist: second-brain → canon Xot, ai-harness, [hackernoon map](../../../../../bashscripts/ai/wiki/concepts/agents-harness-tooling.md#hackernoon-ai-coding-tips-fixcity-map), [llm-wiki.txt](../../../../../bashscripts/tools/prompts/llm-wiki.txt)
 - GitHub: [#272](https://github.com/laraxot/base_fixcity_fila5/issues/272) / [D#273](https://github.com/laraxot/base_fixcity_fila5/discussions/273)
 - Stub/checklist: second-brain → canon Xot, ai-harness, [hackernoon map](../../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-laraxot-map.md), [llm-wiki.txt](../../../../../bashscripts/tools/prompts/llm-wiki.txt)
 - GitHub: [#272](https://github.com/laraxot/platform/issues/272) / [D#273](https://github.com/laraxot/platform/discussions/273)
 
 ---
-- Stub/checklist: second-brain → canon Xot, ai-harness, [hackernoon map](../../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md), `llm-wiki.txt` (file `bashscripts/tools/prompts/llm-wiki.txt` non presente il 2026-10-14)
+- Stub/checklist: second-brain → canon Xot, ai-harness, [hackernoon map](../../../../../bashscripts/ai/wiki/concepts/agents-harness-tooling.md#hackernoon-ai-coding-tips-fixcity-map), `llm-wiki.txt` (file `bashscripts/tools/prompts/llm-wiki.txt` non presente il 2026-10-14)
 - GitHub: [#272](https://github.com/laraxot/base_fixcity_fila5/issues/272) / [D#273](https://github.com/laraxot/base_fixcity_fila5/discussions/273)
 - Stub/checklist: second-brain → canon Xot, ai-harness, hackernoon map (`docs/wiki/concepts/hackernoon-ai-coding-tips-laraxot-map.md`: file non presente il 2026-10-14), `llm-wiki.txt` (non presente)
 - GitHub: [#272](https://github.com/laraxot/platform/issues/272) / [D#273](https://github.com/laraxot/platform/discussions/273)
@@ -70,19 +70,8 @@ module: "Notify"
 ## [2026-05-11] Wiki Structure Created
 
 - Created wiki structure: rules/, skills/, commands/, memories/, concepts/
-<<<<<<< HEAD
 - Created index.md for each section
-=======
->>>>>>> laraxot/dev
 - Created index.md for each section
-<<<<<<< HEAD
-- Created index.md for each section
-=======
-<<<<<<< HEAD
-- Created index.md for each section
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 - Created module index.md
 - Ready for on-demand loading via QMD
 

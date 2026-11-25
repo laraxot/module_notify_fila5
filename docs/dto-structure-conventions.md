@@ -3,25 +3,7 @@ title: "dto structure conventions"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_tXQ0LW
-<<<<<<< .merge_file_XnW9eY
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_k11K96
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_tXQ0LW
->>>>>>> .merge_file_dqS78l
-=======
->>>>>>> .merge_file_k11K96
 qmd: "dto structure conventions"
 issues: []
 discussions: []
@@ -186,10 +168,6 @@ Prima di creare un nuovo DTO, verificare che:
 
 - [PHP 8.2 Readonly Properties](https://www.php.net/manual/en/language.oop5.properties.php#language.oop5.properties.readonly-properties)
 - [Laravel Data Transfer Objects Best Practices](https://laravel.com/docs/10.x/eloquent-serialization#data-transfer-objects)
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 
 ---
 
@@ -202,12 +180,3 @@ qmd: "dto structure conventions"
 issues: []
 discussions: []
 *Ultimo aggiornamento: [DATE]*
-<<<<<<< HEAD
-=======
-=======
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev

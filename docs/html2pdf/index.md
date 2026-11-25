@@ -6,19 +6,7 @@ issues: []
 discussions: []
 title: "html2pdf index: puntatore"
 type: reference
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_7Rq7OC
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-05-21
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_5D6wzc
->>>>>>> laraxot/dev
 related:
   - "../../../Media/docs/html2pdf/index.md"
 status: draft

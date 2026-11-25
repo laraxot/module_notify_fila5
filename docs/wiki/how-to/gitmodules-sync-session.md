@@ -3,27 +3,15 @@ title: "Gitmodules sync session — note modulo/tema"
 type: how-to
 tags: [git, gitmodules, sync, quality-gates, merge-conflict]
 created: 2026-07-21
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_vAeBNQ
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-21
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_8LJ3Sc
->>>>>>> laraxot/dev
 qmd: "gitmodules sync session module theme git-C nested repo not submodule"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/115"
 discussions: []
 related:
-  - "../../../../../../docs/wiki/memories/no-git-submodules-module-repos.md"
+  - "../../../../../../bashscripts/ai/wiki/memories/git-sync-fleet-remotes.md#no-git-submodules-module-repos"
   - "../../../../../../docs/wiki/rules/gitmodules-ini-paths-only.md"
-  - "../../../../../../docs/wiki/how-to/per-module-git-sync-verification.md"
+  - "../../../../../../bashscripts/ai/wiki/how-to/git-github.md#per-module-git-sync-verification"
 ---
 
 # Gitmodules sync session
@@ -41,5 +29,5 @@ Mai Shell `working_directory`. Git solo avanti: fetch + merge (no rebase, no res
 
 ## Canon
 
-- [no-git-submodules-module-repos.md](../../../../../../docs/wiki/memories/no-git-submodules-module-repos.md)
+- [git-sync-fleet-remotes.md#no-git-submodules-module-repos](../../../../../../bashscripts/ai/wiki/memories/git-sync-fleet-remotes.md#no-git-submodules-module-repos)
 - Prompt: [17-gitmodules-path-iteration.md](../../../../../../bashscripts/docs/prompts/17-gitmodules-path-iteration.md)

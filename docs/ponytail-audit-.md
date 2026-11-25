@@ -27,7 +27,7 @@ Discussion [#82](https://github.com/laraxot/base_quaeris_fila5/discussions/82) /
 
 1. Delete `NotificationManager`; call `app(SendNotificationAction::class)->execute(...)` directly at call sites (or `->onQueue()->execute(...)` for async).
 2. Inside `SendNotificationAction`, replace the manual template lookup + generic `Exception` with `NotificationTemplate::where('code', $templateCode)->firstOrFail()` and a typed domain exception (e.g. `NotificationTemplateNotFoundException`).
-3. Follow the pattern documented in `.claude/skills/create-action/SKILL.md` and `.claude/docs/spatie-queueable-action.md`.
+3. Follow the pattern documented in `.claude/skills/create-action/SKILL.md` and `bashscripts/ai/.agents/docs/architecture-rules.md#spatie-queueable-action`.
 
 ## Related
 

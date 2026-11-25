@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/CONFERMA-CLASSI-BOOTSTRAP.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_Dggo5P
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_KaSBrF
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/conferma-classi-bootstrap-2.md
 ---
 
 # ✅ Conferma: Classi Bootstrap Italia Corrette

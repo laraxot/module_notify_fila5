@@ -3,25 +3,8 @@ title: "chaos monkey readiness"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_YRvVcl
-<<<<<<< .merge_file_jHF8MK
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_GYdzO2
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_YRvVcl
->>>>>>> .merge_file_P19Xtk
-=======
->>>>>>> .merge_file_GYdzO2
 qmd: "chaos monkey readiness"
 issues: []
 discussions: []
@@ -239,7 +222,7 @@ Quando bug o file infetti sono introdotti deliberatamente:
 1. **Applicare** [bug-injection-recovery-playbook](../../../../laravel/docs/bug-injection-recovery-playbook.md)
 2. **Seguire** laraxot-bugfix-workflow e systematic-debugging-laravel
 3. **Regola** `.cursor/rules/bug-injection-readiness.mdc`
-4. **Memoria** `.cursor/memories/bug-injection-readiness.md`
+4. **Memoria** `../../../../../../../bashscripts/ai/wiki/memories/quality-gates-tooling.md`
 
 **Principio**: NO FIX SENZA ANALISI CAUSA RADICE.
 

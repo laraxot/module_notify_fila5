@@ -3,26 +3,8 @@ title: "08 Verified Commit Governance"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
 updated: 2026-09-26
-=======
-<<<<<<< .merge_file_Y7Atss
-<<<<<<< .merge_file_ex3swN
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_Uk9put
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_Y7Atss
->>>>>>> .merge_file_PTGVFY
-=======
->>>>>>> .merge_file_Uk9put
->>>>>>> laraxot/dev
 qmd: "08 Verified Commit Governance"
 issues: []
 discussions: []
@@ -57,6 +39,6 @@ Per i moduli o temi toccati bisogna avere:
 - `AGENTS.md`
 - `bashscripts/ai/.agents/rules/001-no-commit-without-testing.md`
 - `bashscripts/ai/.agents/rules/common/git-workflow.md`
-- `bashscripts/ai/.agents/guidelines/development-workflow.md`
+- `bashscripts/ai/wiki/guidelines/development-workflow.md`
 - `bashscripts/docs/COMMIT_AND_PUSH_RULE.md`
-- `bashscripts/ai/.agents/memories/verified-work-must-be-committed.md`
+- `bashscripts/ai/wiki/memories/git-hygiene-incidents.md`

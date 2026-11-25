@@ -69,11 +69,7 @@ updated: 2026-11-23
 
 Mantenere ≤ 2,000 token (≈ 1,500 parole). Il file root `CLAUDE.md` attuale è ~200 parole: dentro il limite.
 
-<<<<<<< HEAD
 `laravel/CLAUDE.md` è ~10,000 token ma è auto-generato da Laravel Boost — non modificabile.
-=======
-`laravel/Modules/Geo/docs/root-md-files/claude.md` è ~10,000 token ma è auto-generato da Laravel Boost — non modificabile.
->>>>>>> laraxot/dev
 
 ## Fonti
 

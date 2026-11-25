@@ -7,23 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ---
 
 # email — Consolidated Documentation
@@ -93,17 +77,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -547,15 +524,9 @@ class MailTrackingService
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Analytics](https://github.com/spatie/laravel-analytics)
@@ -567,17 +538,6 @@ class MailTrackingService
 
 *Consolidated from: `email-analytics-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Sistema di tracciamento e analisi per le email in il progetto.
@@ -1016,15 +976,9 @@ class MailTrackingService
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Analytics](https://github.com/spatie/laravel-analytics)
@@ -1036,17 +990,6 @@ class MailTrackingService
 
 *Consolidated from: `email-backup-1.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Sistema di backup per preservare e ripristinare i template email.
@@ -1674,357 +1617,14 @@ class MailBackupDebugger
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Storage](https://laravel.com/docs/storage)
 - [Laravel Encryption](https://laravel.com/docs/encryption)
 - [Laravel Commands](https://laravel.com/docs/artisan)
-<<<<<<< HEAD
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
->>>>>>> laraxot/dev
-=======
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-<<<<<<< HEAD
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-=======
-<<<<<<< HEAD
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
-=======
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/project_docs/storage)
-- [Laravel Encryption](https://laravel.com/project_docs/encryption)
-- [Laravel Commands](https://laravel.com/project_docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
 - [Laravel Storage](https://laravel.com/docs/storage)
 - [Laravel Encryption](https://laravel.com/docs/encryption)
 - [Laravel Commands](https://laravel.com/docs/artisan)
@@ -2043,68 +1643,15 @@ class MailBackupDebugger
 - [Laravel Storage](https://laravel.com/docs/storage)
 - [Laravel Encryption](https://laravel.com/docs/encryption)
 - [Laravel Commands](https://laravel.com/docs/artisan)
+- [Laravel Storage](https://laravel.com/project_docs/storage)
+- [Laravel Encryption](https://laravel.com/project_docs/encryption)
+- [Laravel Commands](https://laravel.com/project_docs/artisan)
 - [Laravel Storage](https://laravel.com/docs/storage)
 - [Laravel Encryption](https://laravel.com/docs/encryption)
 - [Laravel Commands](https://laravel.com/docs/artisan)
 - [Laravel Storage](https://laravel.com/docs/storage)
 - [Laravel Encryption](https://laravel.com/docs/encryption)
 - [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-- [Laravel Storage](https://laravel.com/docs/storage)
-- [Laravel Encryption](https://laravel.com/docs/encryption)
-- [Laravel Commands](https://laravel.com/docs/artisan)
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 
 ---
 
@@ -2124,17 +1671,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -2767,15 +2307,9 @@ class MailBackupDebugger
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Storage](https://laravel.com/project_docs/storage)
@@ -2787,17 +2321,6 @@ class MailBackupDebugger
 
 *Consolidated from: `email-backup-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Sistema di backup per preservare e ripristinare i template email.
@@ -3425,15 +2948,9 @@ class MailBackupDebugger
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Storage](https://laravel.com/docs/storage)
@@ -3457,17 +2974,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -3496,17 +3006,6 @@ related:
 
 *Consolidated from: `email-best-practices.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Migrazioni Database
 
 ### Struttura Standard
@@ -3542,17 +3041,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -4027,15 +3519,9 @@ class MailCacheDebugger
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Cache](https://laravel.com/project_docs/cache)
@@ -4047,17 +3533,6 @@ class MailCacheDebugger
 
 *Consolidated from: `email-cache-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Sistema di cache per ottimizzare le performance delle email.
@@ -4527,15 +4002,9 @@ class MailCacheDebugger
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Cache](https://laravel.com/project_docs/cache)
@@ -4563,17 +4032,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -4796,17 +4258,8 @@ Questo documento definisce le best practices per la creazione di template HTML p
 ## Collegamenti Correlati
 
 - [Documentazione MailPace](https://github.com/mailpace/templates)
-<<<<<<< HEAD
 - [Struttura Template](./mail-templates-structure.md)
 - [Template Base](./base-templates.md)
-- [Struttura Template](./mail-templates-structure-1.md)
-- [Template Base](./base-templates.md)
-=======
-- [Struttura Template](../../mail-templates-structure-2.md)
-- [Template Base](../../base-templates-2.md)
-- [Struttura Template](./mail-templates-structure-1.md)
-- [Template Base](../../base-templates-2.md)
->>>>>>> laraxot/dev
 
 ## Supporto
 
@@ -4820,17 +4273,6 @@ Per supporto tecnico:
 
 *Consolidated from: `email-html-best-practices-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Introduzione
 
 Questo documento definisce le best practices per la creazione di template HTML per email, basate sulle esperienze di [MailPace](https://github.com/mailpace/templates) e altre fonti autorevoli.
@@ -5048,13 +4490,8 @@ Questo documento definisce le best practices per la creazione di template HTML p
 ## Collegamenti Correlati
 
 - [Documentazione MailPace](https://github.com/mailpace/templates)
-<<<<<<< HEAD
 - [Struttura Template](./MAIL_TEMPLATES_STRUCTURE.md)
 - [Template Base](./BASE_TEMPLATES.md)
-=======
-- [Struttura Template](../../mail-templates-structure-2.md)
-- [Template Base](../../base-templates-2.md)
->>>>>>> laraxot/dev
 
 ## Supporto
 
@@ -5069,17 +4506,6 @@ Per supporto tecnico:
 
 *Consolidated from: `email-integration.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ---
 
 ## email-logs-1
@@ -5098,17 +4524,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -5617,15 +5036,9 @@ class MailLogDebugger
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Logging](https://laravel.com/project_docs/logging)
@@ -5637,17 +5050,6 @@ class MailLogDebugger
 
 *Consolidated from: `email-logs-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Sistema di log per tracciare e monitorare le attività del sistema email.
@@ -6151,15 +5553,9 @@ class MailLogDebugger
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Logging](https://laravel.com/project_docs/logging)
@@ -6187,17 +5583,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -7013,15 +6402,9 @@ class MailMonitoringDebugger
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Cache](https://laravel.com/project_docs/cache)
@@ -7034,17 +6417,6 @@ class MailMonitoringDebugger
 
 *Consolidated from: `email-monitoring-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Sistema di monitoraggio per analizzare e ottimizzare le performance delle email.
@@ -7855,15 +7227,9 @@ class MailMonitoringDebugger
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Cache](https://laravel.com/project_docs/cache)
@@ -7893,17 +7259,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -8267,15 +7626,9 @@ class NotificationDebugger
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Notifications](https://laravel.com/project_docs/notifications)
@@ -8287,17 +7640,6 @@ class NotificationDebugger
 
 *Consolidated from: `email-notifications-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Sistema di notifiche per eventi e azioni in il progetto.
@@ -8656,15 +7998,9 @@ class NotificationDebugger
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Notifications](https://laravel.com/project_docs/notifications)
@@ -8692,17 +8028,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -8971,15 +8300,9 @@ class MailAnalytics
    - [ ] Integrazioni
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Database Mail System](database-mail-system.md)
 - [Mail Queue](database-mail-queue.md)
 - [Testing](database-mail-system-tests.md)
-=======
-- [Database Mail System](database-mail-system-2.md)
-- [Mail Queue](database-mail-queue-2.md)
-- [Testing](database-mail-system-tests-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Filament Documentation](https://filamentphp.com/docs)
@@ -8991,17 +8314,6 @@ class MailAnalytics
 
 *Consolidated from: `email-plugins-analysis-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Analisi comparativa dei principali plugin per la gestione email in Filament, con focus sulle funzionalità che possiamo integrare nel nostro sistema.
@@ -9265,15 +8577,9 @@ class MailAnalytics
    - [ ] Integrazioni
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Database Mail System](database-mail-system.md)
 - [Mail Queue](database-mail-queue.md)
 - [Testing](database-mail-system-tests.md)
-=======
-- [Database Mail System](database-mail-system-2.md)
-- [Mail Queue](database-mail-queue-2.md)
-- [Testing](database-mail-system-tests-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Filament Documentation](https://filamentphp.com/docs)
@@ -9286,17 +8592,6 @@ class MailAnalytics
 
 *Consolidated from: `email-plugins.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Analisi comparativa dei principali plugin per la gestione email in Filament, con focus sulle funzionalità che possiamo integrare nel nostro sistema.
@@ -9560,15 +8855,9 @@ class MailAnalytics
    - [ ] Integrazioni
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Database Mail System](database-mail-system.md)
 - [Mail Queue](database-mail-queue.md)
 - [Testing](database-mail-system-tests.md)
-=======
-- [Database Mail System](database-mail-system-2.md)
-- [Mail Queue](database-mail-queue-2.md)
-- [Testing](database-mail-system-tests-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Filament Documentation](https://filamentphp.com/docs)
@@ -9593,17 +8882,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -10004,15 +9286,9 @@ class MailQueueManager
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Queue](https://laravel.com/project_docs/queues)
@@ -10024,17 +9300,6 @@ class MailQueueManager
 
 *Consolidated from: `email-queue-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Sistema di gestione code per l'invio di email in il progetto.
@@ -10430,15 +9695,9 @@ class MailQueueManager
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Queue](https://laravel.com/project_docs/queues)
@@ -10844,15 +10103,9 @@ class MailQueueManager
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Queue](https://laravel.com/project_docs/queues)
@@ -10877,17 +10130,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -11083,31 +10329,12 @@ Un esempio completo di implementazione è disponibile in `TestSmtpPage.php`. Si 
 - [Documentazione Laravel Mail](https://laravel.com/docs/10.x/mail)
 - [Documentazione Filament](https://filamentphp.com/docs)
 - [Modulo Xot - XotBasePage](mdc:../../Xot/docs/pages.md)
-<<<<<<< HEAD
-- [Modulo Xot - XotBasePage](mdc:../../Xot/docs/pages.md)
-=======
-<<<<<<< HEAD
-- [Modulo Xot - XotBasePage](mdc:../../Xot/docs/pages.md)
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ---
 
 ## email-sending-troubleshooting
 
 *Consolidated from: `email-sending-troubleshooting-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Problema: `SendEmail.php` vs `TestSmtpPage.php`
 
 È stato rilevato che nel modulo Notify:
@@ -11316,17 +10543,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -11706,15 +10926,9 @@ class TranslationValidator
    - Monitora uso
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Localization](https://laravel.com/project_docs/localization)
@@ -11726,17 +10940,6 @@ class TranslationValidator
 
 *Consolidated from: `email-translations-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Sistema di traduzione multilingua per i template email in il progetto.
@@ -12111,15 +11314,9 @@ class TranslationValidator
    - Monitora uso
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Localization](https://laravel.com/project_docs/localization)
@@ -12144,17 +11341,10 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
-<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
-=======
-  - "_da-riconciliare/absolute-completion-100.md"
-  - "../../acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions-2.md"
-  - "../../acronym-naming-conventions-2.md"
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -12585,15 +11775,9 @@ class TemplateValidator
    - Ottimizza storage
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
 - [Mail Queue](database-mail-queue.md)
-=======
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
-- [Mail Queue](database-mail-queue-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [TinyMCE Documentation](https://www.tiny.cloud/docs)
@@ -12605,17 +11789,6 @@ class TemplateValidator
 
 *Consolidated from: `email-wysiwyg-editor-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Implementazione di un editor WYSIWYG avanzato per la creazione e modifica dei template email in il progetto.
@@ -13041,15 +12214,9 @@ class TemplateValidator
    - Ottimizza storage
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
 - [Mail Queue](database-mail-queue.md)
-=======
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
-- [Mail Queue](database-mail-queue-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [TinyMCE Documentation](https://www.tiny.cloud/docs)
@@ -13061,17 +12228,6 @@ class TemplateValidator
 
 *Consolidated from: `email-analytics-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Sistema di tracciamento e analisi per le email in il progetto.
@@ -13510,15 +12666,9 @@ class MailTrackingService
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Analytics](https://github.com/spatie/laravel-analytics)
@@ -13530,17 +12680,6 @@ class MailTrackingService
 
 *Consolidated from: `email-backup-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Sistema di backup per preservare e ripristinare i template email.
@@ -14168,15 +13307,9 @@ class MailBackupDebugger
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Storage](https://laravel.com/project_docs/storage)
@@ -14188,17 +13321,6 @@ class MailBackupDebugger
 
 *Consolidated from: `email_best_practices.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Migrazioni Database
 
 ### Struttura Standard
@@ -14222,17 +13344,6 @@ class MailBackupDebugger
 
 *Consolidated from: `email-cache-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Sistema di cache per ottimizzare le performance delle email.
@@ -14702,15 +13813,9 @@ class MailCacheDebugger
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Cache](https://laravel.com/project_docs/cache)
@@ -14722,17 +13827,6 @@ class MailCacheDebugger
 
 *Consolidated from: `email-html-best-practices-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Introduzione
 
 Questo documento definisce le best practices per la creazione di template HTML per email, basate sulle esperienze di [MailPace](https://github.com/mailpace/templates) e altre fonti autorevoli.
@@ -14950,13 +14044,8 @@ Questo documento definisce le best practices per la creazione di template HTML p
 ## Collegamenti Correlati
 
 - [Documentazione MailPace](https://github.com/mailpace/templates)
-<<<<<<< HEAD
 - [Struttura Template](./MAIL_TEMPLATES_STRUCTURE.md)
 - [Template Base](./BASE_TEMPLATES.md)
-=======
-- [Struttura Template](../../mail-templates-structure-2.md)
-- [Template Base](../../base-templates-2.md)
->>>>>>> laraxot/dev
 
 ## Supporto
 
@@ -14971,17 +14060,6 @@ Per supporto tecnico:
 
 *Consolidated from: `email-logs-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Sistema di log per tracciare e monitorare le attività del sistema email.
@@ -15485,15 +14563,9 @@ class MailLogDebugger
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Logging](https://laravel.com/project_docs/logging)
@@ -15505,17 +14577,6 @@ class MailLogDebugger
 
 *Consolidated from: `email-monitoring-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Sistema di monitoraggio per analizzare e ottimizzare le performance delle email.
@@ -16326,15 +15387,9 @@ class MailMonitoringDebugger
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Cache](https://laravel.com/project_docs/cache)
@@ -16347,17 +15402,6 @@ class MailMonitoringDebugger
 
 *Consolidated from: `email-notifications-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Sistema di notifiche per eventi e azioni in il progetto.
@@ -16716,15 +15760,9 @@ class NotificationDebugger
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Notifications](https://laravel.com/project_docs/notifications)
@@ -16736,17 +15774,6 @@ class NotificationDebugger
 
 *Consolidated from: `email-plugins-analysis-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Analisi comparativa dei principali plugin per la gestione email in Filament, con focus sulle funzionalità che possiamo integrare nel nostro sistema.
@@ -17010,15 +16037,9 @@ class MailAnalytics
    - [ ] Integrazioni
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Database Mail System](database-mail-system.md)
 - [Mail Queue](database-mail-queue.md)
 - [Testing](database-mail-system-tests.md)
-=======
-- [Database Mail System](database-mail-system-2.md)
-- [Mail Queue](database-mail-queue-2.md)
-- [Testing](database-mail-system-tests-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Filament Documentation](https://filamentphp.com/docs)
@@ -17030,17 +16051,6 @@ class MailAnalytics
 
 *Consolidated from: `email-queue-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Sistema di gestione code per l'invio di email in il progetto.
@@ -17436,15 +16446,9 @@ class MailQueueManager
 ```
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Queue](https://laravel.com/project_docs/queues)
@@ -17456,17 +16460,6 @@ class MailQueueManager
 
 *Consolidated from: `email-sending-troubleshooting-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Problema: `SendEmail.php` vs `TestSmtpPage.php`
 
 È stato rilevato che nel modulo Notify:
@@ -17664,17 +16657,6 @@ Un esempio completo di implementazione è disponibile in `TestSmtpPage.php`. Si 
 
 *Consolidated from: `email-translations-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Sistema di traduzione multilingua per i template email in il progetto.
@@ -18049,15 +17031,9 @@ class TranslationValidator
    - Monitora uso
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Editor WYSIWYG](email-wysiwyg-editor.md)
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
-=======
-- [Editor WYSIWYG](email-wysiwyg-editor-2.md)
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [Laravel Localization](https://laravel.com/project_docs/localization)
@@ -18069,17 +17045,6 @@ class TranslationValidator
 
 *Consolidated from: `email-wysiwyg-editor-2.md`*
 
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## Panoramica
 
 Implementazione di un editor WYSIWYG avanzato per la creazione e modifica dei template email in il progetto.
@@ -18505,15 +17470,9 @@ class TemplateValidator
    - Ottimizza storage
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Database Mail System](database-mail-system.md)
 - [Email Plugins Analysis](email-plugins-analysis.md)
 - [Mail Queue](database-mail-queue.md)
-=======
-- [Database Mail System](database-mail-system-2.md)
-- [Email Plugins Analysis](email-plugins-analysis-2.md)
-- [Mail Queue](database-mail-queue-2.md)
->>>>>>> laraxot/dev
 
 ## Vedi Anche
 - [TinyMCE Documentation](https://www.tiny.cloud/docs)

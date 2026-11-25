@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/CONTRIBUTING.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_q0j5AI
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_mwAE70
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/contributing-2.md
 ---
 
 # Contributing to Notify
@@ -369,16 +357,9 @@ By contributing, you agree that your contributions will be licensed under the sa
 
 ---
 
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/CONTRIBUTING.md
 <!-- Merged from CONTRIBUTING.md, which collided with this file on case-insensitive filesystems. -->
-=======
 <!-- Merged from contributing-2.md, which collided with this file on case-insensitive filesystems. -->
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/contributing-2.md
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 ---
 title: "Contributing to <nome progetto>"
 type: concept
@@ -399,11 +380,6 @@ related:
   - "./action-plan-immediate.md"
 ---
 
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 # Contributing to <nome progetto>
 
 First off, thank you for considering contributing to <nome progetto>! 🎉

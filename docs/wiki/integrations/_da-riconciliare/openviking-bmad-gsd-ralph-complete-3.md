@@ -7,25 +7,9 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/OPENVIKING-BMAD-GSD-RALPH-COMPLETE.md
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-11-23
-=======
-<<<<<<< .merge_file_E8DFJO
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_jwXoFc
->>>>>>> laraxot/dev
 status: superseded
 superseded_by: openviking-bmad-gsd-ralph-complete.md
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/openviking-bmad-gsd-ralph-complete-3.md
 ---
 
 # OpenViking + BMAD + GSD + Ralph Loop - Setup Complete Report
@@ -377,19 +361,14 @@ cat .ralph/iteration-log.md
 ls -la _bmad/
 ls -la .planning/
 
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/OPENVIKING-BMAD-GSD-RALPH-COMPLETE.md
-=======
 # Review agents.md
 cat agents.md
 # Review agents.md
 cat agents.md
-=======
 # Review AGENTS.md
 cat AGENTS.md
-=======
 # Review agents-2.md
 cat agents-2.md
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/openviking-bmad-gsd-ralph-complete-3.md
 ```
 
 ## Resources

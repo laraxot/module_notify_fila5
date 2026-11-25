@@ -1,25 +1,8 @@
 ---
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_FIlT5u
-<<<<<<< .merge_file_bkOrPE
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_AkQ4Jj
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_FIlT5u
->>>>>>> .merge_file_ug5KYJ
-=======
->>>>>>> .merge_file_AkQ4Jj
 qmd: "livewire inventory"
 issues: []
 discussions: []

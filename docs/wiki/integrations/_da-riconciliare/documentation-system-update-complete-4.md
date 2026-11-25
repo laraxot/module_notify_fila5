@@ -7,28 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD
-<<<<<<< .merge_file_e1l9R6
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_Kctw5i
-updated: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/DOCUMENTATION_SYSTEM_UPDATE_COMPLETE.md
-=======
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_e1l9R6
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_Kctw5i
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/documentation-system-update-complete-4.md
 status: superseded
 superseded_by: documentation-system-update-complete.md
 ---
@@ -215,11 +194,8 @@ Notify Fila5 Documentation (7,299 files)
 
 | File | Purpose | Lines |
 |------|---------|-------|
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/DOCUMENTATION_SYSTEM_UPDATE_COMPLETE.md
 | `docs/MODULE_DOCS_INDEX.md` | Master documentation index | 400+ |
-=======
 | `../../../module-docs-index-2.md` | Master documentation index | 400+ |
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/documentation-system-update-complete-4.md
 | `Themes/Sixteen/docs/layout-architecture-map.md` | Layout navigation map | 350+ |
 | `Themes/Sixteen/docs/layout-fix-complete-bmad.md` | Layout fix summary | 400+ |
 | `Themes/Sixteen/docs/VITE_MANIFEST_FIX_COMPLETE.md` | Vite build fix | 300+ |
@@ -256,73 +232,19 @@ export default defineConfig({
 **Why This is Correct:**
 
 1. **Build Target:** `./public` (local theme public folder)
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/DOCUMENTATION_SYSTEM_UPDATE_COMPLETE.md
 2. niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 2. **Nessuna copia:** `public_html/themes/Sixteen` e' un symlink a `laravel/Themes/Sixteen/public` (`npm run copy` obsoleto)
-=======
-<<<<<<< HEAD
-2. niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
-2. **Nessuna copia:** `public_html/themes/Sixteen` e' un symlink a `laravel/Themes/Sixteen/public` (`npm run copy` obsoleto)
-=======
-<<<<<<< .merge_file_e1l9R6
-<<<<<<< HEAD
-<<<<<<< HEAD
-2. niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
-2. **Nessuna copia:** `public_html/themes/Sixteen` e' un symlink a `laravel/Themes/Sixteen/public` (`npm run copy` obsoleto)
-=======
-=======
->>>>>>> .merge_file_Kctw5i
-<<<<<<< .merge_file_x5nJLb
 2. **Copy Step:** `symlink public_html/themes (npm run copy obsoleto)` copies to `../../public_html/themes/Sixteen/`
 2. **Nessuna copia:** `public_html/themes/Sixteen` e' un symlink a `laravel/Themes/Sixteen/public` (`npm run copy` obsoleto)
-=======
-2. niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
->>>>>>> .merge_file_Z0TGJh
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_e1l9R6
-=======
-2. niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_Kctw5i
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/documentation-system-update-complete-4.md
 3. **Manifest Location:** Both locations have manifest.json after build
 4. **Laravel Vite:** Reads from `public_html/themes/Sixteen/manifest.json`
 
 **Build Flow:**
 ```
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/DOCUMENTATION_SYSTEM_UPDATE_COMPLETE.md
 niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 resources/ → Vite Build → public/ ← symlink ← public_html/themes/Sixteen
-=======
-<<<<<<< HEAD
-niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
-resources/ → Vite Build → public/ ← symlink ← public_html/themes/Sixteen
-=======
-<<<<<<< .merge_file_e1l9R6
-<<<<<<< HEAD
-<<<<<<< HEAD
-niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
-resources/ → Vite Build → public/ ← symlink ← public_html/themes/Sixteen
-=======
-=======
->>>>>>> .merge_file_Kctw5i
-<<<<<<< .merge_file_x5nJLb
 resources/ → Vite Build → public/ → symlink public_html/themes (npm run copy obsoleto) → public_html/themes/Sixteen/
 resources/ → Vite Build → public/ ← symlink ← public_html/themes/Sixteen
-=======
-niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
->>>>>>> .merge_file_Z0TGJh
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_e1l9R6
-=======
-niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_Kctw5i
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/documentation-system-update-complete-4.md
 ```
 
 ---
@@ -488,13 +410,8 @@ Start at theme index:
 
 ### Finding Documentation
 
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/DOCUMENTATION_SYSTEM_UPDATE_COMPLETE.md
 1. **Start Here:** [docs/MODULE_DOCS_INDEX.md](docs/MODULE_DOCS_INDEX.md)
-1. **Start Here:** [docs/MODULE_DOCS_INDEX.md](../../../MODULE_DOCS_INDEX.md)
-=======
 1. **Start Here:** [../../../module-docs-index-2.md](../../../module-docs-index-2.md)
-1. **Start Here:** [../../../module-docs-index-2.md](../../../module-docs-index-3.md)
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/documentation-system-update-complete-4.md
 2. **Navigate to:** Module or theme category
 3. **Use Search:** Ctrl+F for keywords
 4. **Follow Links:** Cross-references guide you
@@ -518,13 +435,7 @@ Start at theme index:
 
 ## 📋 Related Documents
 
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/DOCUMENTATION_SYSTEM_UPDATE_COMPLETE.md
 - [Master Index](docs/MODULE_DOCS_INDEX.md) - Central navigation
-- [Master Index](../../../MODULE_DOCS_INDEX.md) - Central navigation
-=======
-- [Master Index](../../../module-docs-index-2.md) - Central navigation
-- [Master Index](../../../module-docs-index-3.md) - Central navigation
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/documentation-system-update-complete-4.md
 - [BMad Workflow](_bmad-output/BMAD-WORKFLOW-COMPLETE.md) - BMad summary
 - [Layout Architecture](Themes/Sixteen/docs/layout-architecture.md) - Theme layouts
 - [Vite Manifest Fix](Themes/Sixteen/docs/VITE_MANIFEST_FIX_COMPLETE.md) - Build fix

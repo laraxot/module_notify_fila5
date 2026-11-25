@@ -1,19 +1,4 @@
 ---
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_kskv4N
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_79YL04
->>>>>>> laraxot/dev
 title: "system admin summary 2026 03"
 type: note
 tags: [documentation]
@@ -145,11 +130,7 @@ vm.dirty_background_ratio=5     # Background writeback
 ## 📝 Files Created
 
 ### Documentation
-<<<<<<< HEAD
 1. **[docs/OLLAMA_OPTIMIZATION_GUIDE.md](docs/ollama_optimization_guide.md)**
-=======
-1. **[ollama-optimization-guide-2.md](docs/ollama-optimization-guide-2.md)**
->>>>>>> laraxot/dev
    - Complete optimization guide
    - Model recommendations
    - Performance tips
@@ -309,15 +290,9 @@ systemctl is-active apache2 ollama
 
 ## 📚 Documentation References
 
-<<<<<<< HEAD
 - [Ollama Optimization Guide](docs/ollama_optimization_guide.md)
 - [Documentation Governance](docs/documentation_governance.md)
 - [Master Documentation Index](docs/master_documentation_index.md)
-=======
-- [Ollama Optimization Guide](docs/ollama-optimization-guide-2.md)
-- [Documentation Governance](docs/documentation-governance-2.md)
-- [Master Documentation Index](docs/master-documentation-index-2.md)
->>>>>>> laraxot/dev
 
 ---
 
@@ -339,49 +314,3 @@ systemctl is-active apache2 ollama
 **Administrator**: AI Assistant
 
 *This summary is maintained in git. For latest status, check repository.*
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_kskv4N
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
-=======
-=======
->>>>>>> .merge_file_79YL04
->>>>>>> laraxot/dev
-issues: []
-discussions: []
-title: "SYSTEM_ADMIN_SUMMARY_2026-03-13"
-type: concept
-tags: [deprecated]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "system_admin_summary_2026-03-13 deprecated"
-status: deprecated
-related:
-  - "./00-index-1.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
-  - "./absolute-completion-100.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
-  - "./action-plan-immediate.md"
----
-
-> Questo file è stato rinominato in [system-admin-summary.md](system-admin-summary.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_kskv4N
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-=======
->>>>>>> .merge_file_79YL04
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev

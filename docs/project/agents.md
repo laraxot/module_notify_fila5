@@ -3,19 +3,7 @@ title: "Agent instructions"
 type: reference
 tags: [agents, coding-agent, llm-wiki]
 created: 2026-07-01
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_PaPfzG
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-07-01
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_qa4vlZ
->>>>>>> laraxot/dev
 qmd: "istruzioni agenti LLM wiki modulo"
 issues: []
 discussions: []
@@ -136,11 +124,7 @@ This file contains comprehensive guidelines and commands for AI agents working o
   - `GITHUB_TOKEN`: Automatico (opzionale, fallback)
 - **Subtrees Synced**: 18+ (bashscripts, modules, etc.)
 - **Docs**: `bashscripts/docs/git/sync-remote-repo-guide.md`
-<<<<<<< HEAD
 - **Coordination**: `bashscripts/docs/git/sync_remote_repo_coordination.md`
-=======
-- **Coordination**: `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> laraxot/dev
 
 #### Sync Subtrees Workflow
 
@@ -186,11 +170,7 @@ bashscripts/git/subtrees/sync_remote_repo.sh laraxot
 **CRITICAL**: Multiple AI agents may work on this script simultaneously.
 
 **BEFORE Making Changes**:
-<<<<<<< HEAD
 1. Read coordination log: `bashscripts/docs/git/sync_remote_repo_coordination.md`
-=======
-1. Read coordination log: `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> laraxot/dev
 2. Check GitHub Issues: `gh issue list --repo laraxot/bashscripts_fila5`
 3. Add your entry to coordination log
 4. Create feature branch (never work on `dev` directly)
@@ -209,17 +189,10 @@ bashscripts/git/subtrees/sync_remote_repo.sh laraxot
 **Lock File Protocol**:
 ```bash
 # Create lock (exclusive work)
-<<<<<<< HEAD
 echo "Agent-XYZ-$(date -I)" > bashscripts/docs/git/sync_remote_repo_coordination.md.lock
 
 # Remove lock
 rm bashscripts/docs/git/sync_remote_repo_coordination.md.lock
-=======
-echo "Agent-XYZ-$(date -I)" > bashscripts/docs/git/sync-remote-repo-coordination-2.md.lock
-
-# Remove lock
-rm bashscripts/docs/git/sync-remote-repo-coordination-2.md.lock
->>>>>>> laraxot/dev
 ```
 
 **Agent Teams**:
@@ -228,11 +201,7 @@ rm bashscripts/docs/git/sync-remote-repo-coordination-2.md.lock
 - **Documentation**: Guides, examples
 - **Testing**: Validation, edge cases
 
-<<<<<<< HEAD
 **See**: `bashscripts/docs/git/sync_remote_repo_coordination.md` for complete coordination guidelines
-=======
-**See**: `bashscripts/docs/git/sync-remote-repo-coordination-2.md` for complete coordination guidelines
->>>>>>> laraxot/dev
 
 ## 🚀 BUILD/LINT/TEST COMMANDS
 
@@ -1723,15 +1692,9 @@ gh run list --limit 10
 
 ### Resources
 
-<<<<<<< HEAD
 - **[docs/MULTI_AGENT_COLLABORATION.md](docs/MULTI_AGENT_COLLABORATION.md)** - Complete guide
 - **[Issue #12](https://github.com/laraxot/base_fixcity_fila5/issues/12)** - AI Agent Collaboration
 - **[docs/AI_AGENT_TEAMS.md](docs/AI_AGENT_TEAMS.md)** - Team organization
-=======
-- **[../multi-agent-collaboration-2.md](../multi-agent-collaboration-2.md)** - Complete guide
-- **[Issue #12](https://github.com/laraxot/base_fixcity_fila5/issues/12)** - AI Agent Collaboration
-- **[../ai-agent-teams-2.md](../ai-agent-teams-2.md)** - Team organization
->>>>>>> laraxot/dev
 
 ### Success Story: 2026-03-13 Sync Fix
 
@@ -1821,7 +1784,6 @@ git push origin dev
 - Other AI agents can't see unpushed changes
 - Working code ≠ saved code until pushed
 
-<<<<<<< HEAD
 **REFERENCE**: [Git Commit & Push Rule](docs/GIT_COMMIT_PUSH_RULE.md)
 
 ### Documentation Resources
@@ -1829,15 +1791,6 @@ git push origin dev
 - [Master Documentation Index](docs/MASTER_DOCUMENTATION_INDEX.md)
 - [Documentation Governance](docs/DOCUMENTATION_GOVERNANCE.md)
 - [Documentation Improvement Plan](docs/DOCUMENTATION_ANALYSIS_AND_IMPROVEMENT_PLAN.md)
-=======
-**REFERENCE**: [Git Commit & Push Rule](../git-commit-push-rule-2.md)
-
-### Documentation Resources
-
-- [Master Documentation Index](../master-documentation-index-2.md)
-- [Documentation Governance](../documentation-governance-2.md)
-- [Documentation Improvement Plan](../documentation-analysis-and-improvement-plan-2.md)
->>>>>>> laraxot/dev
 
 ---
 

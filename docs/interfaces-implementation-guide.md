@@ -3,19 +3,7 @@ title: "interfaces implementation guide"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_Nk71nc
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_EJlbeY
->>>>>>> laraxot/dev
 qmd: "interfaces implementation guide"
 issues: []
 discussions: []
@@ -120,15 +108,9 @@ Se si verifica l'errore `Interface "Modules\Notify\Contracts\SMS\SmsActionContra
 
 ## Collegamenti Correlati
 
-<<<<<<< HEAD
 - [Convenzioni di Naming per le Interfacce](./interface_naming_convention.md)
 - [Chiarimento sulla Struttura delle Interfacce](./interface_structure_clarification.md)
 - [Architettura dei Contratti](./contracts_architecture.md)
-=======
-- [Convenzioni di Naming per le Interfacce](./interface-naming-convention-2.md)
-- [Chiarimento sulla Struttura delle Interfacce](./interface-structure-clarification-2.md)
-- [Architettura dei Contratti](./contracts-architecture-2.md)
->>>>>>> laraxot/dev
 # Guida all'Implementazione delle Interfacce nel Modulo Notify
 
 ## Struttura delle Interfacce
@@ -224,12 +206,6 @@ Se si verifica l'errore `Interface "Modules\Notify\Contracts\SMS\SmsActionContra
 
 ## Collegamenti Correlati
 
-<<<<<<< HEAD
 - [Convenzioni di Naming per le Interfacce](./interface_naming_convention.md)
 - [Chiarimento sulla Struttura delle Interfacce](./interface_structure_clarification.md)
 - [Architettura dei Contratti](./contracts_architecture.md)
-=======
-- [Convenzioni di Naming per le Interfacce](./interface-naming-convention-2.md)
-- [Chiarimento sulla Struttura delle Interfacce](./interface-structure-clarification-2.md)
-- [Architettura dei Contratti](./contracts-architecture-2.md)
->>>>>>> laraxot/dev

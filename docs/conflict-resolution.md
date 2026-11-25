@@ -3,25 +3,8 @@ title: "conflict resolution"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_LK6UIj
-<<<<<<< .merge_file_jgX8JR
-updated: 2026-11-23
-=======
-=======
->>>>>>> .merge_file_yKfeg5
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_LK6UIj
->>>>>>> .merge_file_j7iWnK
-=======
->>>>>>> .merge_file_yKfeg5
 qmd: "conflict resolution"
 issues: []
 discussions: []

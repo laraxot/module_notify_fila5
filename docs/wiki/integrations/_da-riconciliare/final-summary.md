@@ -1,36 +1,10 @@
 ---
 title: "📊 NOTIFY - RIEPILOGO FINALE COMPLETAMENTO"
-<<<<<<< HEAD
 type: concept
 tags: [final, summary]
 created: 2026-07-14
 updated: 2026-11-23
 qmd: "final-summary 📊 laraxot - riepilogo finale completamento"
-=======
-<<<<<<< .merge_file_Psy3w9
-type: concept
-tags: [final, summary]
-created: 2026-07-14
-updated: 2026-11-23
-qmd: "final-summary 📊 laraxot - riepilogo finale completamento"
-=======
-<<<<<<< HEAD
-title: "📊 <nome progetto> - RIEPILOGO FINALE COMPLETAMENTO"
-type: concept
-tags: [final, summary]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "final-summary 📊 laraxot - riepilogo finale completamento"
-qmd: "final-summary 📊 <nome progetto> - riepilogo finale completamento"
-=======
-type: concept
-tags: [final, summary]
-created: 2026-07-14
-updated: 2026-11-23
-qmd: "final-summary 📊 laraxot - riepilogo finale completamento"
->>>>>>> laraxot/dev
->>>>>>> .merge_file_dNQFB4
->>>>>>> laraxot/dev
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
@@ -40,21 +14,8 @@ related:
   - "./absolute-completion-notify-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-<<<<<<< .merge_file_Psy3w9
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
-=======
-=======
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_dNQFB4
-  - "./acronym-naming-conventions.md"
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -83,11 +44,7 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 3. ✅ **quick-start.md** - Guida rapida sviluppatori con regole Laraxot
 4. ✅ **project-completion-status.md** - Tracking avanzamento progetto
 5. ✅ **excellence-year-note-snake.md** - Visione eccellenza e obiettivi
-<<<<<<< HEAD
 6. ✅ **WORK-COMPLETED-.md.md** - Riepilogo tecnico aggiornamenti
-=======
-6. ✅ **work-completed-4.md** - Riepilogo tecnico aggiornamenti
->>>>>>> laraxot/dev
 
 ### 🎫 Modulo App (4)
 ### 🎫 Modulo <nome progetto> (4)
@@ -174,11 +131,7 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 ├── 📊 ROOT LEVEL (11 docs strategici)
 │   ├── documentation-index.md          ✅ Indice generale
 │   ├── quick-start.md                  ✅ Guida rapida
-<<<<<<< HEAD
 │   ├── roadmap-status-summary.md       ✅ Status master
-=======
-│   ├── roadmap-status-summary-2.md       ✅ Status master
->>>>>>> laraxot/dev
 │   ├── excellence-year-note-snake.md              ✅ Visione eccellenza
 │   ├── project-completion-status.md    ✅ Tracking progetto
 │   ├── final-summary.md                ✅ Questo file

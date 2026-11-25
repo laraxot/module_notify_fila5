@@ -3,19 +3,7 @@ title: "custom charts troubleshooting"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_PwgROa
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_rljEd7
->>>>>>> laraxot/dev
 qmd: "custom charts troubleshooting"
 issues: []
 discussions: []
@@ -575,7 +563,7 @@ fi
 ### Documentation
 - Deep Dive Guide: `.kilo/docs/custom-charts-deep-dive.md`
 - Comprehensive Rules: `.kilo/rules/custom-charts-comprehensive-rules.mdc`
-- Session Memory: `.kilo/memories/session-2026-03-17-custom-charts-deep.md`
+- Session Memory: `../../../../../bashscripts/ai/wiki/memories/charts-custom-question.md`
 
 ### GitHub
 - Issue #97: https://github.com/laraxot/base_<nome progetto>_fila5/issues/97

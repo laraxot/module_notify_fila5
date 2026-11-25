@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_Tj64kD
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_AP0nmx
->>>>>>> laraxot/dev
 ---
 
 # Pattern di Design per Email Moderne
@@ -370,14 +358,7 @@ return [
 
 ## Riferimenti
 
-<<<<<<< HEAD
 - [Responsive Email Templates](./responsive_email_templates.md)
 - [Email Best Practices](./mail-templates/email_best_practices.md)
 - [HTML Email Compatibility](./mail-templates/html_email_compatibility.md)
 - [Spatie Email Integration](./spatie_email_usage_guide.md)
-=======
-- [Responsive Email Templates](./responsive-email-templates-2.md)
-- [Email Best Practices](./mail-templates/email-best-practices-2.md)
-- [HTML Email Compatibility](./mail-templates/html-email-compatibility-2.md)
-- [Spatie Email Integration](./spatie-email-usage-guide-2.md)
->>>>>>> laraxot/dev

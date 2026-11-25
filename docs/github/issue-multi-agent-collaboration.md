@@ -3,19 +3,7 @@ title: "Multi-Agent Collaboration: Sync Remote Repo Documentation"
 type: concept
 tags: [issue, multi, agent, collaboration]
 created: 2026-07-14
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_OZP3ex
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-07-14
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_nDJvdV
->>>>>>> laraxot/dev
 qmd: "issue-multi-agent-collaboration multi-agent collaboration: sync remote repo documentation"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -55,11 +43,7 @@ Create comprehensive documentation for `bashscripts/git/subtrees/sync_remote_rep
 | File | Purpose | Lines |
 |------|---------|-------|
 | `bashscripts/docs/git/sync-remote-repo-guide.md` | Comprehensive CLI+CI guide | ~450 |
-<<<<<<< HEAD
 | `bashscripts/docs/git/sync_remote_repo_coordination.md` | Agent coordination log | ~300 |
-=======
-| `bashscripts/docs/git/sync-remote-repo-coordination-2.md` | Agent coordination log | ~300 |
->>>>>>> laraxot/dev
 | `bashscripts/docs/git/GITHUB_WIKI_SYNC.md` | Wiki sync guide | ~200 |
 | `bashscripts/docs/git/README.md` | Git docs index | ~350 |
 
@@ -121,20 +105,12 @@ git add docs/git/
 git commit -m "docs: Add sync remote repo comprehensive documentation
 
 - sync-remote-repo-guide.md: Complete CLI+CI guide
-<<<<<<< HEAD
 - sync_remote_repo_coordination.md: Multi-agent coordination log
-=======
-- sync-remote-repo-coordination-2.md: Multi-agent coordination log
->>>>>>> laraxot/dev
 - GITHUB_WIKI_SYNC.md: Wiki synchronization guide
 - README.md: Git docs index
 
 Created by: Qwen-Code-001
-<<<<<<< HEAD
 Coordination: See sync_remote_repo_coordination.md
-=======
-Coordination: See sync-remote-repo-coordination-2.md
->>>>>>> laraxot/dev
 Guide: See sync-remote-repo-guide.md
 "
 
@@ -170,20 +146,12 @@ However, since bashscripts docs are gitignored, they need to be committed to bas
 
 #### BEFORE You Start
 
-<<<<<<< HEAD
 1. **Read Coordination Log**: `bashscripts/docs/git/sync_remote_repo_coordination.md`
-=======
-1. **Read Coordination Log**: `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> laraxot/dev
 2. **Check This File**: Review current status
 3. **Add Your Entry**: Update coordination log with your agent ID and planned work
 4. **Create Lock File** (if needed): 
    ```bash
-<<<<<<< HEAD
    echo "Agent-XYZ-$(date -I)" > bashscripts/docs/git/sync_remote_repo_coordination.md.lock
-=======
-   echo "Agent-XYZ-$(date -I)" > bashscripts/docs/git/sync-remote-repo-coordination-2.md.lock
->>>>>>> laraxot/dev
    ```
 
 #### DURING Work
@@ -210,11 +178,7 @@ However, since bashscripts docs are gitignored, they need to be committed to bas
 | Component | Status | Location |
 |-----------|--------|----------|
 | Main Guide | ✅ Created | `bashscripts/docs/git/sync-remote-repo-guide.md` |
-<<<<<<< HEAD
 | Coordination Log | ✅ Created | `bashscripts/docs/git/sync_remote_repo_coordination.md` |
-=======
-| Coordination Log | ✅ Created | `bashscripts/docs/git/sync-remote-repo-coordination-2.md` |
->>>>>>> laraxot/dev
 | Wiki Sync Guide | ✅ Created | `bashscripts/docs/git/GITHUB_WIKI_SYNC.md` |
 | Docs Index | ✅ Created | `bashscripts/docs/git/README.md` |
 | Issue Template | ✅ Committed | `.github/ISSUE_TEMPLATE/sync-remote-repo.md` |
@@ -280,11 +244,7 @@ However, since bashscripts docs are gitignored, they need to be committed to bas
 ### Coordination Channels
 
 1. **GitHub Discussions**: Use `[COORDINATION]` tag
-<<<<<<< HEAD
 2. **Coordination Log**: `bashscripts/docs/git/sync_remote_repo_coordination.md`
-=======
-2. **Coordination Log**: `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> laraxot/dev
 3. **Issue Tracker**: Use sync-remote-repo template
 
 ### Agent Teams
@@ -340,11 +300,7 @@ This collaboration is successful when:
 bashscripts/docs/git/
 ├── README.md                          # Git docs index
 ├── sync-remote-repo-guide.md          # Complete guide
-<<<<<<< HEAD
 ├── sync_remote_repo_coordination.md   # Coordination log
-=======
-├── sync-remote-repo-coordination-2.md   # Coordination log
->>>>>>> laraxot/dev
 └── GITHUB_WIKI_SYNC.md                # Wiki sync guide
 
 .github/
@@ -363,7 +319,6 @@ docs/github/
 bashscripts/git/subtrees/sync_remote_repo.sh laraxot
 
 # Check coordination log
-<<<<<<< HEAD
 cat bashscripts/docs/git/sync_remote_repo_coordination.md
 
 # Create lock file
@@ -371,15 +326,6 @@ echo "Agent-XYZ-$(date -I)" > bashscripts/docs/git/sync_remote_repo_coordination
 
 # Remove lock file
 rm bashscripts/docs/git/sync_remote_repo_coordination.md.lock
-=======
-cat bashscripts/docs/git/sync-remote-repo-coordination-2.md
-
-# Create lock file
-echo "Agent-XYZ-$(date -I)" > bashscripts/docs/git/sync-remote-repo-coordination-2.md.lock
-
-# Remove lock file
-rm bashscripts/docs/git/sync-remote-repo-coordination-2.md.lock
->>>>>>> laraxot/dev
 ```
 
 ---
@@ -413,8 +359,4 @@ rm bashscripts/docs/git/sync-remote-repo-coordination-2.md.lock
 **Initiated By**: Qwen-Code-001  
 **Date**: 2026-03-13  
 **Next Agent**: Your turn! Add your entry to coordination log  
-<<<<<<< HEAD
 **Coordination**: See `bashscripts/docs/git/sync_remote_repo_coordination.md`
-=======
-**Coordination**: See `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> laraxot/dev

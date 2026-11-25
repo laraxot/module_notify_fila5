@@ -3,19 +3,7 @@ title: "analisi metodi duplicati master"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_ifGjUu
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_Am9Xzd
->>>>>>> laraxot/dev
 qmd: "analisi metodi duplicati master"
 issues: []
 discussions: []
@@ -30,10 +18,6 @@ discussions: []
 **Files Analizzati:** 753  
 **Linee di Codice Totali:** ~2,777 (solo Models)  
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
 ---
 
 title: "analisi metodi duplicati master"
@@ -101,16 +85,6 @@ TOTALE METODI: 252 occorrenze duplicate
 
 ---
 
-<<<<<<< HEAD
-=======
-=======
-## 🎯 Executive Summary Ultra-Preciso
-### Dati Reali dal Codebase
-### Duplicazione QUANTIFICATA
-### ROI PRECISISSIMO
-
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 ## 📊 PARTE 1: BASEMODEL - ANALISI DETTAGLIATA
 
 ### 1.1 Proprietà Duplicate - Analisi File per File
@@ -197,11 +171,7 @@ protected function casts(): array
 
 ### 2.1 Distribuzione ESATTA per Modulo
 
-<<<<<<< HEAD
 **Dati Reali dai metodi_duplicati_analisi.md:**
-=======
-**Dati Reali dai metodi-duplicati-analisi-2.md:**
->>>>>>> laraxot/dev
 
 | Modulo | getTableColumns | getTableFilters | getTableActions | getTableBulkActions | getHeaderActions | TOTALE |
 |--------|-----------------|-----------------|-----------------|---------------------|------------------|--------|
@@ -1218,14 +1188,3 @@ Dopo analisi approfondita con **dati REALI dal codebase**, la Super Mucca Divina
 *Versione: 2.0 ULTIMATE*  
 *Data: 2025-10-15*  
 *Status: READY FOR PRODUCTION*
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-
-=======
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev

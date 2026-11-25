@@ -1,14 +1,8 @@
-<<<<<<< HEAD
 ---
 title: "Analisi e Miglioramenti Modulo Notify"
 type: analysis
 qmd: "analisi miglioramenti notify"
 ---
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 # Analisi e Miglioramenti Modulo Notify
 
 ## Analisi delle Soluzioni Esistenti

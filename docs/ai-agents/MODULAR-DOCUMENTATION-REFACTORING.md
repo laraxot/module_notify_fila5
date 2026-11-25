@@ -86,20 +86,20 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 ## 📋 FILE CREATI/AGGIORNATI
 
 ### Hub Centrale
-- ✅ `.agents/docs/README.md` - Hub di navigazione con link a tutti i moduli
+- ✅ `bashscripts/ai/.agents/docs/00-INDEX.md` - Hub di navigazione con link a tutti i moduli
 
 ### Overview (Contesto)
-- ✅ `.agents/docs/overview/agents-overview.md` - Stack tecnologico, preferenze utente
+- ✅ `bashscripts/ai/.agents/docs/agents-guide.md#agents-overview` - Stack tecnologico, preferenze utente
 - ✅ `.agents/docs/overview/agents-memory.md` - Lessons learned, incident report
 
 ### Workflow (Metodologia)
-- ✅ `.agents/docs/workflow/agents-gsd-bmad.md` - GSD + BMAD workflow
+- ✅ `bashscripts/ai/.agents/docs/workflow-methods.md#agents-gsd-bmad` - GSD + BMAD workflow
 - ✅ `.agents/docs/workflow/agents-quality-gate.md` - Quality gate (PHPStan, PHPMD, Pest)
 - ✅ `.agents/docs/workflow/agents-multi-agent-coordination.md` - Coordinamento AI agents
 
 ### Architecture (Struttura)
 - ✅ `.agents/docs/architecture/agents-module-architecture.md` - Moduli, Filament, Folio
-- ✅ `.agents/docs/architecture/agents-filament-widgets.md` - Filament Widgets (CRITICAL RULE)
+- ✅ `bashscripts/ai/.agents/docs/filament-charts.md#agents-filament-widgets` - Filament Widgets (CRITICAL RULE)
 - ✅ `.agents/docs/architecture/agents-theme-architecture.md` - Temi agnostici, JSON CMS
 
 ### Standards (Coding)
@@ -123,14 +123,14 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 ## Contenuto Diviso
 | Sezione | File |
 |---------|------|
-| Panoramica | [.agents/docs/overview/agents-overview.md](./.agents/docs/overview/agents-overview.md) |
-| Workflow | [.agents/docs/workflow/agents-gsd-bmad.md](./.agents/docs/workflow/agents-gsd-bmad.md) |
+| Panoramica | [bashscripts/ai/.agents/docs/agents-guide.md#agents-overview](./.agents/docs/overview/agents-overview.md) |
+| Workflow | [bashscripts/ai/.agents/docs/workflow-methods.md#agents-gsd-bmad](./.agents/docs/workflow/agents-gsd-bmad.md) |
 | Architecture | [.agents/docs/architecture/agents-module-architecture.md](./.agents/docs/architecture/agents-module-architecture.md) |
 ```
 
 ### Da Moduli a File Originali
 ```markdown
-# .agents/docs/overview/agents-overview.md
+# bashscripts/ai/.agents/docs/agents-guide.md#agents-overview
 ## Riferimenti
 - [agents.md](../../agents.md) - File originale compatto
 - [QWEN.md](../../qwen.md) - Contesto Qwen Code
@@ -142,7 +142,7 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 
 ### Cross-Link tra Moduli
 ```markdown
-# .agents/docs/architecture/agents-filament-widgets.md
+# bashscripts/ai/.agents/docs/filament-charts.md#agents-filament-widgets
 ## Riferimenti
 - [Coding Standards](../standards/agents-coding-standards.md)
 - [Module Architecture](./agents-module-architecture.md)
@@ -205,7 +205,7 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 ## 📚 RIFERIMENTI
 
 ### Documentazione AI Agents
-- `.agents/docs/README.md` - Hub centrale
+- `bashscripts/ai/.agents/docs/00-INDEX.md` - Hub centrale
 - `.agents/docs/overview/` - Contesto e preferenze
 - `.agents/docs/workflow/` - GSD/BMAD, quality gate
 - `.agents/docs/architecture/` - Moduli, Filament, temi

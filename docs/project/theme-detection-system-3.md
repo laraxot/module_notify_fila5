@@ -400,18 +400,11 @@ new class extends Component {
 
 ### Internal Documents
 
-<<<<<<< HEAD:docs/project/THEME-DETECTION-SYSTEM.md
-- → [Layout Architecture](Themes/Sixteen/docs/layout_architecture_and_namespace.md) - Layout hierarchy
-- → [Page Component Architecture](Modules/Cms/docs/page_component_architecture.md) - Page component
-- → [Vite Build System](Themes/Sixteen/docs/vite_manifest_fix_complete.md) - Build process
-- → [Master Index](docs/module_docs_index.md) - Central navigation
-=======
 - → [Layout Architecture](Themes/Sixteen/docs/layout-architecture-and-namespace.md) - Layout hierarchy
 - → [Page Component Architecture](Modules/Cms/docs/page-component-architecture-2.md) - Page component
 - → [Vite Build System](Themes/Sixteen/docs/VITE_MANIFEST_FIX_COMPLETE.md) - Build process
 - → [Master Index](../module-docs-index-2.md) - Central navigation
 - → [Master Index](../module-docs-index-2.md) - Central navigation
->>>>>>> laraxot/dev:docs/project/theme-detection-system-3.md
 
 ### External Resources
 

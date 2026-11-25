@@ -3,19 +3,7 @@ title: "telegram channel"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_eg8L2D
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-09-26
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_5vtEpy
->>>>>>> laraxot/dev
 qmd: "telegram channel"
 issues: []
 discussions: []
@@ -460,11 +448,4 @@ class TelegramTest extends TestCase
 - [Laravel Testing](https://laravel.com/docs/testing)
 - [Laravel Logging](https://laravel.com/docs/logging)
 - [Laravel Cache](https://laravel.com/docs/cache) 
-<<<<<<< HEAD
 - [Laravel Cache](https://laravel.com/docs/cache) 
-=======
-<<<<<<< HEAD
-- [Laravel Cache](https://laravel.com/docs/cache) 
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev

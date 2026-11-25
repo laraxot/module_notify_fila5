@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_sU1Vby
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_2fPV6F
->>>>>>> laraxot/dev
 ---
 
 # Wiki Log
@@ -60,12 +48,12 @@ Quando esegui un'operazione:
 
 ## [2026-04-16] update | PHPStan module workflow governance
 
-- Aggiunto [[wiki/concepts/phpstan-central-config-rule.md]]
+- Aggiunto [[wiki/concepts/quality-testing-verification.md#phpstan-central-config-rule]]
 - Aggiornato [[wiki/index.md]]
 - Registrata la regola operativa: usare sempre `cd laravel && ./vendor/bin/phpstan analyse Modules/<ModuleName>` con config centrale `laravel/phpstan.neon`
 
 ## [2026-04-16] update | PHPStan full-project-first rule
 
-- Aggiornato [[wiki/concepts/phpstan-central-config-rule.md]]
+- Aggiornato [[wiki/concepts/quality-testing-verification.md#phpstan-central-config-rule]]
 - Registrata la regola operativa: validare prima l'intero progetto con `cd laravel && ./vendor/bin/phpstan analyse`
 - Solo se il rumore è troppo alto, scendere a validazione modulo per modulo

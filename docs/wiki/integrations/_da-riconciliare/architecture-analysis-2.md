@@ -7,30 +7,8 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/architecture_analysis.md
 updated: 2026-11-23
 status: draft
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_IYvcZo
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_6ES1SW
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_IYvcZo
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_6ES1SW
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/architecture-analysis-2.md
 ---
 
 # NOTIFY ARCHITECTURE DEEP DIVE ANALYSIS
@@ -1685,33 +1663,8 @@ Tasks:
 
 ### Recommended New Documentation
 ```
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/architecture_analysis.md
 1. architecture.md
-=======
-<<<<<<< HEAD
-<<<<<<< .merge_file_IYvcZo
 1. architecture-2.md
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_6ES1SW
-1. architecture.md
-=======
-<<<<<<< HEAD
-1. architecture-2.md
-=======
-1. architecture.md
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_IYvcZo
-=======
-1. architecture-2.md
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_6ES1SW
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/architecture-analysis-2.md
    - System architecture diagrams
    - Module dependency graph
    - Database schema diagrams
@@ -1876,11 +1829,8 @@ Monitoring:
 
 Frontend:
 [ ] Theme built (npm run build)
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/architecture_analysis.md
 niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
-=======
 [ ] Assets deployed (symlink public_html/themes (npm run copy obsoleto))
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/architecture-analysis-2.md
 [ ] Asset buildati (`npm run build`) e serviti via symlink in `public_html/themes` (`npm run copy` obsoleto)
 [ ] Dark mode tested
 [ ] Responsive design tested

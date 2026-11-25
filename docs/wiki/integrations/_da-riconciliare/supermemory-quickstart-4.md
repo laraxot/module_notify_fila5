@@ -7,23 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/supermemory_quickstart.md
 updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/supermemory-quickstart-4.md
 status: superseded
 superseded_by: supermemory-quickstart.md
 ---
@@ -51,11 +35,7 @@ superseded_by: supermemory-quickstart.md
 SuperMemory is the long-term and short-term memory and context infrastructure for AI agents. It provides persistent memory across conversations, semantic search, and knowledge graph capabilities.
 
 **Master MCP Docs**: [Project MCP Servers](../../../docs/MCP_SERVERS.md)
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/supermemory_quickstart.md
 **Master MCP Docs**: [Project MCP Servers](../../../mcp_servers.md)
-=======
-**Master MCP Docs**: [Project MCP Servers](../../../mcp-servers-3.md)
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/supermemory-quickstart-4.md
 
 ## Quick Start
 
@@ -138,43 +118,14 @@ supermemory add --tag <nome progetto> --content "<nome progetto> module: Ticket 
 ### 3. Theme Conventions
 Store theme development patterns:
 ```bash
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/supermemory_quickstart.md
-=======
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/supermemory-quickstart-4.md
 niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 supermemory add --tag laraxot --content "Sixteen theme: Bootstrap Italia classes replicated with Tailwind @apply. Vite outDir: './public', served via symlink public_html/themes/Sixteen (no copy)."
 supermemory add --tag <nome progetto> --content "Sixteen theme: Bootstrap Italia classes replicated with Tailwind @apply. Vite outDir: './public', served via symlink public_html/themes/Sixteen (no copy)."
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/supermemory_quickstart.md
-=======
-=======
-<<<<<<< HEAD
-=======
-=======
-<<<<<<< .merge_file_QvpHf5
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/supermemory-quickstart-4.md
 supermemory add --tag laraxot --content "Sixteen theme: Bootstrap Italia classes replicated with Tailwind @apply. Vite outDir: './public', then symlink public_html/themes (npm run copy obsoleto) to public_html/themes/Sixteen/."
 supermemory add --tag <nome progetto> --content "Sixteen theme: Bootstrap Italia classes replicated with Tailwind @apply. Vite outDir: './public', then symlink public_html/themes (npm run copy obsoleto) to public_html/themes/Sixteen/."
 supermemory add --tag laraxot --content "Sixteen theme: Bootstrap Italia classes replicated with Tailwind @apply. Vite outDir: './public', served via symlink public_html/themes/Sixteen (no copy)."
 supermemory add --tag <nome progetto> --content "Sixteen theme: Bootstrap Italia classes replicated with Tailwind @apply. Vite outDir: './public', served via symlink public_html/themes/Sixteen (no copy)."
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/supermemory_quickstart.md
-=======
-=======
-niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
-niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
->>>>>>> .merge_file_TAWzRM
->>>>>>> laraxot/dev
-=======
-niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
-niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/supermemory-quickstart-4.md
 ```
 
 ### 4. Development Workflows
@@ -313,11 +264,7 @@ supermemory init --api-key YOUR_KEY --container-tag <nome progetto> --scope proj
 ## Related Documentation
 
 - **Master MCP Docs**: [Project MCP Servers](../../../docs/MCP_SERVERS.md)
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/supermemory_quickstart.md
 - **Master MCP Docs**: [Project MCP Servers](../../../mcp_servers.md)
-=======
-- **Master MCP Docs**: [Project MCP Servers](../../../mcp-servers-3.md)
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/supermemory-quickstart-4.md
 - **Xot Module MCP**: [Xot MCP Guide](../../Modules/Xot/docs/MCP_SERVERS.md)
 - **Theme MCP**: [Sixteen Theme MCP](../../Themes/Sixteen/docs/mcp-servers.md)
 - **SuperMemory Skill**: [.qwen/skills/supermemory/](.qwen/skills/supermemory/)

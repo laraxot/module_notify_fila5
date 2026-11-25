@@ -3,30 +3,14 @@ title: "✅ Kilo (OpenCode) Configuration - COMPLETE"
 type: concept
 tags: [kilo, configuration, complete]
 created: 2026-07-14
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_12zuCT
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-07-14
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_ZU4g1b
->>>>>>> laraxot/dev
 qmd: "kilo-configuration-complete ✅ kilo (opencode) configuration - complete"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./2-1-1-plan.md"
   - "./2-1-context.md"
-<<<<<<< HEAD
   - "./AGENTS.md"
-=======
-  - "./agents-2.md"
->>>>>>> laraxot/dev
   - "./ai-agent-lessons-learned.md"
   - "./ai-skills-and-plugins-complete.md"
   - "./commit-message.md"
@@ -86,13 +70,8 @@ related:
   
   // Documentazione per contesto AI
   "instructions": [
-<<<<<<< HEAD
     "AGENTS.md",
     "laravel/AGENTS.md"
-=======
-    "agents-2.md",
-    "laravel/agents-2.md"
->>>>>>> laraxot/dev
   ],
   
   // Tool abilitati
@@ -134,11 +113,7 @@ related:
 | `autoupdate` | boolean | Auto-update | `true` |
 | `snapshot` | boolean | Snapshot | `true` |
 | `mcp` | object | MCP servers | `{}` |
-<<<<<<< HEAD
 | `instructions` | array | Docs contesto | `["AGENTS.md", ...]` |
-=======
-| `instructions` | array | Docs contesto | `["agents-2.md", ...]` |
->>>>>>> laraxot/dev
 | `tools` | object | Tool abilitati | `{write, edit, bash...}` |
 | `permission` | object | Permessi | `{bash: "ask", ...}` |
 | `experimental` | object | Feature sperimentali | `{}` |
@@ -221,13 +196,8 @@ Ctrl+Q         - Esci
 
 Kilo legge automaticamente:
 
-<<<<<<< HEAD
 1. **AGENTS.md** - Contesto principale
 2. **laravel/AGENTS.md** - Contesto Laravel
-=======
-1. **agents-2.md** - Contesto principale
-2. **laravel/agents-2.md** - Contesto Laravel
->>>>>>> laraxot/dev
 
 ### Per Aggiungere Altra Docs
 
@@ -236,13 +206,8 @@ Modifica `.kilo/kilo.jsonc`:
 ```jsonc
 {
   "instructions": [
-<<<<<<< HEAD
     "AGENTS.md",
     "laravel/AGENTS.md",
-=======
-    "agents-2.md",
-    "laravel/agents-2.md",
->>>>>>> laraxot/dev
     "docs/**/*.md",                    // Tutta la docs
     "laravel/Modules/docs/README.md",  // Index moduli
     "laravel/Themes/docs/README.md",   // Index temi

@@ -13,16 +13,11 @@ use function Safe\preg_replace_callback;
 /**
  * Tracking HTML delle notifiche (pixel + rewrite link, config `notify.tracking`).
  *
-<<<<<<< HEAD
- * Fornisce funzionalità per la gestione del tracking delle notifiche.
- *
- * Usato da test/unit helpers (es. NotifyTrackingDummy); non ignorare trait.unused.
-=======
  * Consumer di dominio: {@see GenericNotification}
  * (mail/HTML che devono strumentare aperture e click senza controller legacy).
+ * Usato anche da helper di test (es. NotifyTrackingDummy): non ignorare trait.unused.
  *
  * @see Modules/Notify/docs/contracts/has-notification-tracking.md
->>>>>>> laraxot/dev
  */
 trait HasNotificationTracking
 {

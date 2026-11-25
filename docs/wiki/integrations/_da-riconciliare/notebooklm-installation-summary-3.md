@@ -7,19 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-<<<<<<< HEAD:docs/wiki/integrations/_da-riconciliare/NOTEBOOKLM-INSTALLATION-SUMMARY.md
 updated: 2026-11-23
-=======
-<<<<<<< .merge_file_3rpmLi
-updated: 2026-11-23
-=======
-<<<<<<< HEAD
-updated: 2026-08-24
-=======
-updated: 2026-11-23
->>>>>>> laraxot/dev
->>>>>>> .merge_file_WgQUPr
->>>>>>> laraxot/dev:docs/wiki/integrations/_da-riconciliare/notebooklm-installation-summary-3.md
 ---
 
 # NotebookLM Skill - Installation & Integration Summary
