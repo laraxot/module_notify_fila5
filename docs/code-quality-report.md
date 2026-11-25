@@ -3,8 +3,25 @@ title: "code quality report"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_15zwDw
+<<<<<<< .merge_file_K7FK6w
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_VELWKe
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_15zwDw
+>>>>>>> .merge_file_VNVBxG
+=======
+>>>>>>> .merge_file_VELWKe
 qmd: "code quality report"
 issues: []
 discussions: []

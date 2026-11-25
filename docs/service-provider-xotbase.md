@@ -3,7 +3,19 @@ title: "service provider xotbase"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_L0Lm6A
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_oOweSz
+>>>>>>> laraxot/dev
 qmd: "service provider xotbase"
 issues: []
 discussions: []
@@ -101,6 +113,10 @@ class NotifyServiceProvider extends XotBaseServiceProvider
 - [Best Practices](Modules/Xot/project_docs/service-provider-best-practices.md)
 - [Best Practices](Modules/Xot/docs/service-provider-best-practices.md)
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 ---
 
 title: "service provider xotbase"
@@ -204,5 +220,18 @@ class NotifyServiceProvider extends XotBaseServiceProvider
 - [Best Practices](Modules/Xot/project_docs/service-provider-best-practices.md)
 
 ---
+<<<<<<< HEAD
+=======
+=======
+# XotBaseServiceProvider: Analisi, Regole e Best Practice
+## 1. Cos'è XotBaseServiceProvider
+## 2. Proprietà e Metodi Fondamentali
+## 3. Come si Estende Correttamente
+## 4. Errori Comuni da NON Fare Mai Più
+## 5. Esempio Corretto
+## 6. Checklist per PR e Revisione
+## 7. Riferimenti
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 
 > **Questa documentazione è stata aggiornata dopo un errore di override errato del metodo boot. Seguire SEMPRE queste regole per evitare errori futuri.**

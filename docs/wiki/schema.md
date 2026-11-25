@@ -11,11 +11,23 @@ discussions: []
 
 # LLM Wiki Schema — FixCity
 
+<<<<<<< HEAD
 Questo file è il "AGENTS.md" della wiki: istruzioni per l'LLM su come mantenere la wiki.
 # LLM Wiki Schema — Notify
 
 Questo file è il "AGENTS.md" della wiki: istruzioni per l'LLM su come mantenere la wiki.
 
+=======
+Questo file è il "agents-2.md" della wiki: istruzioni per l'LLM su come mantenere la wiki.
+# LLM Wiki Schema — Notify
+
+Questo file è il "agents-2.md" della wiki: istruzioni per l'LLM su come mantenere la wiki.
+
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 title: "schema"
@@ -53,6 +65,18 @@ No duplicati. Se esiste già una pagina per un concetto, aggiornarla.
 Prima di creare una nuova pagina, cercare in `index.md`.
 
 ---
+<<<<<<< HEAD
+=======
+=======
+## Regole Fondamentali
+### R1 — Raw è Immutabile
+### R2 — Wiki è Proprietà dell'LLM
+### R3 — Log è Append-Only
+### R4 — Index è la Porta d'Ingresso
+### R5 — Wikilink per Cross-Reference
+### R6 — Una Pagina per Entità
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 
 ## Formato Pagina Wiki
 
@@ -154,7 +178,7 @@ Per wiki di **modulo** (`Modules/<Name>/docs/wiki/`):
 | `index.md`        | Indice del modulo                           |
 | `overview.md`     | Panoramica, scopo, dipendenze               |
 | `architecture.md` | Struttura interna, pattern usati            |
-| `api.md`          | Interfacce pubbliche (Actions, Models, API) |
+| `api-2.md`          | Interfacce pubbliche (Actions, Models, API) |
 | `guides/`         | How-to specifici del modulo                 |
 | `log.md`          | Log append-only del modulo                  |
 

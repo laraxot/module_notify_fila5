@@ -4,8 +4,25 @@ type: concept
 tags: [notify, docs, architecture, standardized, sms, config]
 module: Notify
 created: 2026-07-20
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_PURpLh
+<<<<<<< .merge_file_h0ZhvG
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_Sm76ld
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-07-20
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_PURpLh
+>>>>>>> .merge_file_4nCuBO
+=======
+>>>>>>> .merge_file_Sm76ld
 qmd: "notify documentazione architecture standardized sms config structure struttura standardizzata della configurazione sms frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -176,8 +193,13 @@ $debug = $config['drivers'][$driver]['debug'] ?? $config['debug'];
 
 ## Collegamenti
 
+<<<<<<< HEAD
 - [Configurazione Netfun](./netfun_config_requirements.md)
 - [Provider SMS Supportati](./notifications/sms_provider_configuration.md)
+=======
+- [Configurazione Netfun](../netfun-config-requirements-2.md)
+- [Provider SMS Supportati](./notifications/sms-provider-configuration-2.md)
+>>>>>>> laraxot/dev
 
 ---
 

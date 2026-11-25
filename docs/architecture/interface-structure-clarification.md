@@ -4,8 +4,25 @@ type: concept
 tags: [notify, docs, architecture, interface, structure, clarification]
 module: Notify
 created: 2026-07-20
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_DqO2CV
+<<<<<<< .merge_file_6tqOig
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_CWnDKa
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-07-20
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_DqO2CV
+>>>>>>> .merge_file_ioMSTa
+=======
+>>>>>>> .merge_file_CWnDKa
 qmd: "notify documentazione architecture interface structure clarification chiarimento sulla struttura delle interfacce frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -53,10 +70,10 @@ final class SendNetfunSMSAction implements SmsActionContract
 
 Si noti che esiste una discrepanza nella documentazione del progetto:
 
-1. **PATH_AND_INTERFACE_RULES.md** indica che le interfacce dovrebbero essere nella directory principale `Contracts` e non in sottodirectory.
-2. **SMS_ACTIONS.md** indica che le interfacce SMS sono definite in `app/Contracts/SMS/`.
+1. **path-and-interface-rules-2.md** indica che le interfacce dovrebbero essere nella directory principale `Contracts` e non in sottodirectory.
+2. **sms-actions-2.md** indica che le interfacce SMS sono definite in `app/Contracts/SMS/`.
 
-**La struttura corretta e funzionante è quella indicata in SMS_ACTIONS.md**, con le interfacce SMS posizionate nella sottodirectory `Contracts/SMS/`.
+**La struttura corretta e funzionante è quella indicata in sms-actions-2.md**, con le interfacce SMS posizionate nella sottodirectory `Contracts/SMS/`.
 
 ## Convenzioni di Naming
 

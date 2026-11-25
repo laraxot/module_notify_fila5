@@ -3,7 +3,19 @@ title: "token optimization"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_6gJ4YW
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_za0F8W
+>>>>>>> laraxot/dev
 qmd: "token optimization"
 issues: []
 discussions: []
@@ -17,6 +29,10 @@ discussions: []
 
 **Per regole attive e complete**: Leggi [docs/token-efficiency-religion.md](./token-efficiency-religion.md)
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 ---
 
 title: "token optimization"
@@ -68,14 +84,18 @@ discussions: []
 |------|-------|--------------------|
 | `segnalazione-parity.css` | ~3900 | `Grep pattern` → `Read offset+limit` |
 | `app.css` | ~700 | `Grep pattern` se basta |
-| `laravel/CLAUDE.md` | ~825 | Già in contesto automaticamente |
+| `laravel/Modules/Geo/docs/root-md-files/claude.md` | ~825 | Già in contesto automaticamente |
 | `sprint-status.yaml` | ~170 | `Read offset+limit` per epic specifico |
 
 ## Strategia CLAUDE.md/qwen.md ottimale
 
 Mantenere ≤ 2,000 token (≈ 1,500 parole). Il file root `CLAUDE.md` attuale è ~200 parole: dentro il limite.
 
+<<<<<<< HEAD
 `laravel/CLAUDE.md` è ~10,000 token ma è auto-generato da Laravel Boost — non modificabile.
+=======
+`laravel/Modules/Geo/docs/root-md-files/claude.md` è ~10,000 token ma è auto-generato da Laravel Boost — non modificabile.
+>>>>>>> laraxot/dev
 
 ## Fonti
 
@@ -87,3 +107,22 @@ Mantenere ≤ 2,000 token (≈ 1,500 parole). Il file root `CLAUDE.md` attuale �
 - [Sitepoint — Claude API Token Optimization](https://www.sitepoint.com/claude-api-token-optimization/)
 - [Reddit — Practical Guide (Pochi)](https://www.reddit.com/r/AI_Agents/comments/1remock/wrote_a_practical_guide_on_reducing_token_usage/)
 - [LogRocket — 10 Ways to Cut Token Usage](https://blog.logrocket.com/stop-wasting-ai-tokens-10-ways-to-reduce-usage/)
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_6gJ4YW
+<<<<<<< HEAD
+=======
+=======
+## Ricerca effettuata: Aprile 2026
+## Tecniche e risparmio atteso
+## Regole di sessione per questo progetto
+### Prima di iniziare una story
+### Durante la sessione
+### File pesanti da NON leggere intero
+## Strategia CLAUDE.md/qwen.md ottimale
+## Fonti
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_za0F8W
+>>>>>>> laraxot/dev

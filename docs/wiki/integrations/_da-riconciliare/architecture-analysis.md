@@ -7,7 +7,29 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_lJrlY8
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_dcVCH2
+updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_lJrlY8
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_dcVCH2
+>>>>>>> laraxot/dev
 status: draft
 ---
 
@@ -1652,7 +1674,7 @@ Tasks:
 - CLAUDE.md (AI assistant instructions)
 - PROJECT_ROADMAP.md (high-level vision)
 - README.md (basic setup)
-- This document (ARCHITECTURE_ANALYSIS.md)
+- This document (architecture-analysis-3.md)
 
 ⚠️ Needs Improvement:
 - API documentation (OpenAPI spec)
@@ -1669,7 +1691,7 @@ Tasks:
    - Database schema diagrams
    - Workflow state machine diagram
 
-2. API.md
+2. api-2.md
    - REST API endpoints
    - Authentication
    - Request/response examples
@@ -1681,7 +1703,7 @@ Tasks:
    - Configuration guide
    - Troubleshooting
 
-4. CONTRIBUTING.md
+4. contributing-2.md
    - Development setup
    - Coding standards
    - Testing requirements
@@ -1828,8 +1850,37 @@ Monitoring:
 
 Frontend:
 [ ] Theme built (npm run build)
+<<<<<<< HEAD
 niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 [ ] Asset buildati (`npm run build`) e serviti via symlink in `public_html/themes` (`npm run copy` obsoleto)
+=======
+<<<<<<< HEAD
+niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+[ ] Asset buildati (`npm run build`) e serviti via symlink in `public_html/themes` (`npm run copy` obsoleto)
+=======
+<<<<<<< .merge_file_lJrlY8
+<<<<<<< HEAD
+<<<<<<< HEAD
+niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+[ ] Asset buildati (`npm run build`) e serviti via symlink in `public_html/themes` (`npm run copy` obsoleto)
+=======
+=======
+>>>>>>> .merge_file_dcVCH2
+<<<<<<< .merge_file_yYgJnq
+[ ] Assets deployed (symlink public_html/themes (npm run copy obsoleto))
+[ ] Asset buildati (`npm run build`) e serviti via symlink in `public_html/themes` (`npm run copy` obsoleto)
+=======
+niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+>>>>>>> .merge_file_ZvkS6i
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_lJrlY8
+=======
+niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_dcVCH2
+>>>>>>> laraxot/dev
 [ ] Dark mode tested
 [ ] Responsive design tested
 [ ] Accessibility tested

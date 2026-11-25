@@ -7,7 +7,19 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_pqY9N5
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_2jDP3L
+>>>>>>> laraxot/dev
 ---
 
 # Notify Module — Structure & Discipline
@@ -61,7 +73,7 @@ Configuration tools operate project-wide. Module-level overrides:
 
 ```
 docs/
-├── MODULE_STRUCTURE.md      # This file
+├── module-structure-2.md      # This file
 ├── CHANNELS.md              # Custom notification channels
 ├── QUICKSTART.md            # Usage examples
 └── DECISIONS.md             # Why we chose X over Y

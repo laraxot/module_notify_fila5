@@ -3,8 +3,25 @@ title: "email templates editor visuali"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_lIwyIe
+<<<<<<< .merge_file_qfTCDJ
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_kgtn5A
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_lIwyIe
+>>>>>>> .merge_file_u7bnNp
+=======
+>>>>>>> .merge_file_kgtn5A
 qmd: "email templates editor visuali"
 issues: []
 discussions: []

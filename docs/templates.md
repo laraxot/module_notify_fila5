@@ -3,7 +3,19 @@ title: "templates"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_ta8bfL
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_kuu3fI
+>>>>>>> laraxot/dev
 qmd: "templates"
 issues: []
 discussions: []

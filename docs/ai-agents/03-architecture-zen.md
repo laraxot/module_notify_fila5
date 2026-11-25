@@ -3,7 +3,35 @@ title: "03 Architecture Zen"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_W1qS8B
+<<<<<<< .merge_file_fwll6d
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_cOilpE
+=======
+>>>>>>> .merge_file_tu15mB
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_W1qS8B
+<<<<<<< .merge_file_fwll6d
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_cOilpE
+=======
+>>>>>>> .merge_file_tu15mB
+>>>>>>> laraxot/dev
 qmd: "03 Architecture Zen"
 issues: []
 discussions: []
@@ -11,6 +39,7 @@ discussions: []
 
 # 🏛️ Architecture Zen Philosophy
 
+<<<<<<< HEAD
 **Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
 **Related**: [04-FILAMENT-PHILOSOPHY.md](04-filament-philosophy.md) — Filament Widgets
 
@@ -22,12 +51,54 @@ title: "03 architecture zen"
 
 ---
 
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_W1qS8B
+<<<<<<< .merge_file_fwll6d
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_cOilpE
+=======
+>>>>>>> .merge_file_tu15mB
+**Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
+**Related**: [04-filament-philosophy-2.md](04-filament-philosophy.md) — Filament Widgets
+
+## 🔴 Fundamental Rules
+### 1. **NO Themes/*/Http/Livewire/**
+
+<<<<<<< .merge_file_W1qS8B
+<<<<<<< .merge_file_fwll6d
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_cOilpE
+=======
+=======
+>>>>>>> .merge_file_tu15mB
+>>>>>>> laraxot/dev
+**Part of**: [00-index.md](00-index.md) — AI Agents Coordination  
+**Related**: [04-filament-philosophy.md](04-filament-philosophy.md) — Filament Widgets
+
+---
+
+>>>>>>> laraxot/dev
 title: "03 ARCHITECTURE ZEN"
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
-qmd: "03 architecture zen"
+qmd: "03 ARCHITECTURE ZEN"
 issues: []
 discussions: []
 ## 🔴 Fundamental Rules
@@ -54,6 +125,21 @@ Modules/UI/app/Filament/Widgets/
 
 ---
 
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_W1qS8B
+<<<<<<< .merge_file_fwll6d
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_cOilpE
+=======
+>>>>>>> .merge_file_tu15mB
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ### 2. **NO laravel/docs/**
 
 **Philosophy**: Documentation distributed, close to code.
@@ -67,10 +153,14 @@ laravel/docs/
 ✅ CORRECT
 docs/                          # Only CROSS-MODULE documents
   ├── ARCHITECTURE_ZEN.md
+<<<<<<< HEAD
   └── multi_agent_coordination.md
+=======
+  └── multi-agent-coordination-2.md
+>>>>>>> laraxot/dev
 
 Modules/Predict/docs/          # Predict-specific docs
-  ├── PHILOSOPHY.md
+  ├── philosophy-3.md
   ├── WIDGETS.md
   └── SEEDERS.md
 
@@ -205,7 +295,7 @@ Modules/Predict/
 │   ├── Filament/
 │   └── Actions/
 ├── docs/              ← Treasure map of Predict
-│   ├── PHILOSOPHY.md
+│   ├── philosophy-3.md
 │   ├── WIDGETS.md
 │   └── SEEDERS.md
 └── database/

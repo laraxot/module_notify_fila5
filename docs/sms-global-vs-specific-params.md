@@ -3,7 +3,19 @@ title: "sms global vs specific params"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_UXd9Cm
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_vxXm7P
+>>>>>>> laraxot/dev
 qmd: "sms global vs specific params"
 issues: []
 discussions: []
@@ -182,9 +194,18 @@ Prima di modificare la configurazione SMS, verificare che:
 
 ## Riferimenti
 
+<<<<<<< HEAD
 - [Struttura Standardizzata della Configurazione SMS](./standardized_sms_config_structure.md)
 - [Configurazione Netfun](./netfun_config_requirements.md)
+=======
+- [Struttura Standardizzata della Configurazione SMS](./standardized-sms-config-structure-2.md)
+- [Configurazione Netfun](./netfun-config-requirements-2.md)
+>>>>>>> laraxot/dev
 - [Laravel Configuration Best Practices](https://laravel.com/docs/configuration)
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 
 ---
 
@@ -197,4 +218,12 @@ qmd: "sms global vs specific params"
 issues: []
 discussions: []
 *Ultimo aggiornamento: [DATE]*
+<<<<<<< HEAD
 =======
+=======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev

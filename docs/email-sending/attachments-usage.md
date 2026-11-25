@@ -3,8 +3,25 @@ title: "attachments usage"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_RXxXbO
+<<<<<<< .merge_file_TO2MD1
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_kXLCKY
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_RXxXbO
+>>>>>>> .merge_file_gv6jDv
+=======
+>>>>>>> .merge_file_kXLCKY
 qmd: "attachments usage"
 issues: []
 discussions: []
@@ -302,10 +319,17 @@ foreach ($records as $record) {
 ### Documentazione Interna
 - [Ptv - Complete PDF Email Guide](../../../ptv/docs/pdf-email-attachments-complete-guide.md)
 - [Xot - PDF Generation Technical](../../../xot/docs/actions/pdf-content-generation-technical.md)
+<<<<<<< HEAD
 - [EMAIL_LAYOUTS_BEST_PRACTICES.md](../mail-templates/email_layouts_best_practices.md)
 - [SPATIE_MAIL_TEMPLATES_STRUCTURE.md](../mail-templates/spatie_mail_templates_structure.md)
 - [SPATIE_MAIL_TEMPLATES_STRUCTURE.md](../mail-templates/spatie-mail-templates-structure.md)
 - [EMAIL_TROUBLESHOOTING.md](./email_troubleshooting.md)
+=======
+- [email-layouts-best-practices-2.md](../mail-templates/email-layouts-best-practices-2.md)
+- [spatie-mail-templates-structure-2.md](../mail-templates/spatie-mail-templates-structure-2.md)
+- [spatie-mail-templates-structure-2.md](../mail-templates/spatie-mail-templates-structure.md)
+- [email-troubleshooting-2.md](./email-troubleshooting-2.md)
+>>>>>>> laraxot/dev
 
 ### File Correlati
 - `Modules/Notify/app/Emails/SpatieEmail.php` - Gestione allegati

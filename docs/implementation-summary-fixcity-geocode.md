@@ -3,7 +3,19 @@ title: "implementation summary fixcity geocode"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_K1tbcZ
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_2i4i31
+>>>>>>> laraxot/dev
 qmd: "implementation summary fixcity geocode"
 issues: []
 discussions: []
@@ -13,6 +25,10 @@ discussions: []
 
 > **Sessione di implementazione priorità critiche Fixcity Module**
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 ---
 
 title: "implementation summary fixcity geocode"
@@ -64,6 +80,16 @@ discussions: []
 7. ✅ Retry on failure
 
 ---
+<<<<<<< HEAD
+=======
+=======
+## ✅ COMPLETED TASKS
+### 🎯 Task #1: GeocodeTicketAddressJob + Migration (CRITICAL)
+#### Implementation Details:
+#### Benefits:
+#### Test Coverage:
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 
 ### 🎯 Task #2: Eager Loading in ListTickets (CRITICAL)
 **Status**: ✅ COMPLETATO
@@ -261,7 +287,7 @@ protected function getTableQuery(): Builder|Relation|null
 1. ✅ `Modules/Fixcity/docs/roadmap.md` - Progress tracking
 2. ✅ `implementation-summary-fixcity-geocode.md` - This file
 3. 🔄 `Modules/Fixcity/docs/performance-issues.md` - Needs update with results
-4. 🔄 `MASTER_ROADMAP.md` - Needs sync with Fixcity progress
+4. 🔄 `master-roadmap-2.md` - Needs sync with Fixcity progress
 
 ---
 

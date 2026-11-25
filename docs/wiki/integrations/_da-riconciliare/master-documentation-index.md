@@ -3,13 +3,35 @@ title: "📚 Master Documentation Index"
 type: concept
 tags: [master, documentation, index]
 created: 2026-07-14
+<<<<<<< HEAD
+<<<<<<< .merge_file_yJcofu
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_V4WWbZ
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_yJcofu
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_V4WWbZ
 qmd: "master-documentation-index 📚 master documentation index"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
   - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
@@ -20,6 +42,16 @@ related:
   - "../../../acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
+=======
+=======
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "../../../00-index-documentation.md"
+  - "./absolute-completion-notify-completamento-assoluto.md"
+  - "../../../acronym-naming-conventions.md"
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 status: draft
 ---
@@ -41,18 +73,87 @@ status: draft
 
 ### Per Sviluppatori
 - [Architecture Overview](./architecture/README.md)
+<<<<<<< HEAD
 - [Getting Started](../../../GETTING_STARTED.md)
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_yJcofu
+- [Getting Started](./getting-started-2.md)
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_V4WWbZ
+=======
+<<<<<<< .merge_file_sgGvbU
+- [Getting Started](./getting-started-2.md)
+=======
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_yJcofu
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_V4WWbZ
+- [Getting Started](../../../getting-started-2.md)
+>>>>>>> laraxot/dev
 3. [Multi-Agent Collaboration](../../../multi-agent-collaboration.md) - Come lavorare con AI agents
 
 ### Per Sviluppatori
 - [Architecture Overview](./architecture/README.md)
+<<<<<<< HEAD
 - [Getting Started](../../../GETTING_STARTED.md)
+=======
+- [Getting Started](../../../getting-started-2.md)
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_yJcofu
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_rGUzFu
+>>>>>>> laraxot/dev
+=======
+- [Getting Started](../../../getting-started-2.md)
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_rGUzFu
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_V4WWbZ
+>>>>>>> laraxot/dev
 - [Coding Standards](./conventions/README.md)
 
 ### Per AI Agents
 - [Project Context](./project/project.md)
+<<<<<<< HEAD
 - [Agent Coordination](../../../multi-agent-collaboration.md)
 - [Agent Coordination](../../../multi-agent-collaboration.md)
+=======
+<<<<<<< HEAD
+- [Agent Coordination](../../../multi-agent-collaboration.md)
+- [Agent Coordination](../../../multi-agent-collaboration.md)
+=======
+<<<<<<< .merge_file_yJcofu
+<<<<<<< HEAD
+<<<<<<< HEAD
+- [Agent Coordination](../../../multi-agent-collaboration.md)
+- [Agent Coordination](../../../multi-agent-collaboration.md)
+=======
+=======
+>>>>>>> .merge_file_V4WWbZ
+<<<<<<< .merge_file_sgGvbU
+- [Agent Coordination](../../../multi-agent-collaboration-2.md)
+=======
+- [Agent Coordination](../../../multi-agent-collaboration.md)
+- [Agent Coordination](../../../multi-agent-collaboration.md)
+>>>>>>> .merge_file_rGUzFu
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_yJcofu
+=======
+- [Agent Coordination](../../../multi-agent-collaboration.md)
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_V4WWbZ
+>>>>>>> laraxot/dev
 - [OpenViking Context](../bashscripts/ai/openviking.md)
 
 ---
@@ -78,8 +179,39 @@ status: draft
 - [Naming Conventions](./conventions/naming.md)
 
 ### 🤖 AI Tools
+<<<<<<< HEAD
 - [Multi-Agent Guide](../../../multi-agent-collaboration.md)
 - [Multi-Agent Guide](../../../multi-agent-collaboration.md)
+=======
+<<<<<<< HEAD
+- [Multi-Agent Guide](../../../multi-agent-collaboration.md)
+- [Multi-Agent Guide](../../../multi-agent-collaboration.md)
+=======
+<<<<<<< .merge_file_yJcofu
+<<<<<<< HEAD
+<<<<<<< HEAD
+- [Multi-Agent Guide](../../../multi-agent-collaboration.md)
+- [Multi-Agent Guide](../../../multi-agent-collaboration.md)
+=======
+=======
+>>>>>>> .merge_file_V4WWbZ
+<<<<<<< .merge_file_sgGvbU
+- [Multi-Agent Guide](../../../multi-agent-collaboration-2.md)
+=======
+- [Multi-Agent Guide](../../../multi-agent-collaboration.md)
+<<<<<<< .merge_file_yJcofu
+- [Multi-Agent Guide](../../../multi-agent-collaboration.md)
+>>>>>>> .merge_file_rGUzFu
+>>>>>>> laraxot/dev
+=======
+- [Multi-Agent Guide](../../../multi-agent-collaboration.md)
+>>>>>>> laraxot/dev
+=======
+- [Multi-Agent Guide](../../../multi-agent-collaboration.md)
+>>>>>>> .merge_file_rGUzFu
+>>>>>>> .merge_file_V4WWbZ
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 - [BMAD Framework](./bmad/README.md)
 - [GSD Workflow](./gsd/README.md)
 - [NotebookLM](./notebooklm/README.md)
@@ -87,8 +219,39 @@ status: draft
 
 ### 📊 Reports
 - [Status Reports](./reports/README.md)
+<<<<<<< HEAD
 - [Quality Reports](../../../roadmap/quality.md)
 - [Quality Reports](../../../roadmap/quality.md)
+=======
+<<<<<<< HEAD
+- [Quality Reports](../../../roadmap/quality.md)
+- [Quality Reports](../../../roadmap/quality.md)
+=======
+<<<<<<< .merge_file_yJcofu
+<<<<<<< HEAD
+<<<<<<< HEAD
+- [Quality Reports](../../../roadmap/quality.md)
+- [Quality Reports](../../../roadmap/quality.md)
+=======
+=======
+>>>>>>> .merge_file_V4WWbZ
+<<<<<<< .merge_file_sgGvbU
+- [Quality Reports](./reports/quality.md)
+=======
+- [Quality Reports](../../../roadmap/quality.md)
+<<<<<<< .merge_file_yJcofu
+- [Quality Reports](../../../roadmap/quality.md)
+>>>>>>> .merge_file_rGUzFu
+>>>>>>> laraxot/dev
+=======
+- [Quality Reports](../../../roadmap/quality.md)
+>>>>>>> laraxot/dev
+=======
+- [Quality Reports](../../../roadmap/quality.md)
+>>>>>>> .merge_file_rGUzFu
+>>>>>>> .merge_file_V4WWbZ
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 - [Performance Reports](./reports/performance.md)
 
 ---
@@ -195,7 +358,7 @@ openviking get-context --query="documentation"
 ### BMAD Threads
 - **Thread Principale**: `_bmad/threads/zen-documentation.md`
 - **PRD**: `_bmad/prd/documentation-system.md`
-- **Architecture**: `_bmad/architecture/documentation.md`
+- **Architecture**: `../../../../../Activity/docs/documentation-2.md`
 
 ### GSD Phases
 - **Phase 1**: `.planning/phases/01-doc-audit/`

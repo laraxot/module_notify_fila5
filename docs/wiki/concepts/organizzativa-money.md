@@ -6,7 +6,19 @@ issues: []
 discussions: []
 title: "organizzativa-money — puntatore"
 type: reference
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_PP6RYx
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-05-21
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_3ISgby
+>>>>>>> laraxot/dev
 related:
   - "../../../../Xot/docs/wiki/concepts/organizzativa-money.md"
 ---

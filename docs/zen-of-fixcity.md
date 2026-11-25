@@ -14,7 +14,14 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+<<<<<<< HEAD
+  - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -230,7 +237,7 @@ new class extends Component {
 **Struttura**:
 ```
 docs/                              # Root (SSOT)
-├── MASTER_documentation-index.md
+├── master-documentation-index-2.md
 ├── zen-of-documentation.md
 ├── architecture/
 ├── guides/

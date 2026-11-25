@@ -3,8 +3,24 @@ title: "📊 Report Finale - FixCity Sixteen Theme"
 type: concept
 tags: [report, finale]
 created: 2026-07-14
+<<<<<<< HEAD
 updated: 2026-11-23
 qmd: "report-finale 📊 report finale - fixcity sixteen theme"
+=======
+<<<<<<< .merge_file_fgVAw8
+updated: 2026-11-23
+qmd: "report-finale 📊 report finale - fixcity sixteen theme"
+=======
+<<<<<<< HEAD
+updated: 2026-07-14
+qmd: "report-finale 📊 report finale - fixcity sixteen theme"
+qmd: "report-finale 📊 report finale - ptv sixteen theme"
+=======
+updated: 2026-11-23
+qmd: "report-finale 📊 report finale - fixcity sixteen theme"
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_T3aHIK
+>>>>>>> laraxot/dev
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
@@ -12,12 +28,30 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+=======
+<<<<<<< .merge_file_fgVAw8
+>>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
+=======
+=======
+<<<<<<< HEAD
+=======
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
+>>>>>>> .merge_file_T3aHIK
+  - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -177,7 +211,7 @@ Themes/Sixteen/resources/views/pages/
 ## 📚 Documentazione Creata
 
 1. **`docs/pagine-create.md`** - Elenco completo pagine
-2. **`Modules/UI/docs/BRANDS_ICONS.md`** - Guida icone UI brands
+2. **`Modules/UI/docs/brands-icons-2.md`** - Guida icone UI brands
 3. **`docs/report-finale.md`** - Questo documento
 
 ---

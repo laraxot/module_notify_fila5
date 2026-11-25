@@ -3,7 +3,19 @@ title: "migrations changelog"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_fZaAPJ
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_X924SS
+>>>>>>> laraxot/dev
 qmd: "migrations changelog"
 issues: []
 discussions: []
@@ -40,6 +52,12 @@ discussions: []
 - Mantenuta compatibilità con codice esistente
 
 ### Collegamenti Correlati
+<<<<<<< HEAD
 - [Proposta Slug](./spatie_email_slug_proposal.md)
 - [Sistema Template Email](./email_templates.md)
 - [Email Dottori](./doctor_emails.md) 
+=======
+- [Proposta Slug](./spatie-email-slug-proposal-2.md)
+- [Sistema Template Email](./email-templates-2.md)
+- [Email Dottori](./doctor-emails-2.md) 
+>>>>>>> laraxot/dev

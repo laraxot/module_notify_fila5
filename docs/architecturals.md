@@ -7,8 +7,26 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
+<<<<<<< HEAD
 updated: 2026-11-23
 updated: 2026-08-24
+=======
+<<<<<<< .merge_file_FmngF2
+<<<<<<< .merge_file_90N3dc
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_0PAldc
+<<<<<<< HEAD
+updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_FmngF2
+>>>>>>> .merge_file_N39bSX
+=======
+>>>>>>> .merge_file_0PAldc
+>>>>>>> laraxot/dev
 ---
 
 # Pattern Architetturali per le Notifiche

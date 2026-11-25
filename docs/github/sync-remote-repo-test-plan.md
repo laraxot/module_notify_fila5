@@ -3,7 +3,19 @@ title: "Sync Remote Repo - Test Plan"
 type: concept
 tags: [sync, remote, repo, test]
 created: 2026-07-14
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_8TO9PX
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_cIETCU
+>>>>>>> laraxot/dev
 qmd: "sync-remote-repo-test-plan sync remote repo - test plan"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]

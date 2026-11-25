@@ -35,9 +35,20 @@ Consolidated from **14** individual files.
 
 ## path-and-interface-rules-1
 
+<<<<<<< HEAD
 *Consolidated from: `path-and-interface-rules.md`*
+=======
+*Consolidated from: `path-and-interface-rules-2.md`*
+>>>>>>> laraxot/dev
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Principi Fondamentali
 
 1. **Regola Principale per le Interfacce**
@@ -147,10 +158,17 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
+<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "_da-riconciliare/absolute-completion-100.md"
+  - "../../acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -250,9 +268,16 @@ Questa struttura garantisce:
 
 ## path-and-interface-rules
 
-*Consolidated from: `path-and-interface-rules.md`*
+*Consolidated from: `path-and-interface-rules-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Principi Fondamentali
 
 1. **Regola Principale per le Interfacce**
@@ -444,7 +469,14 @@ Questa struttura garantisce:
 
 *Consolidated from: `path-and-interface.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Principi Fondamentali
 
 1. **Regola Principale per le Interfacce**
@@ -634,9 +666,20 @@ Questa struttura garantisce:
 
 ## path-and-namespace-rules-1
 
+<<<<<<< HEAD
 *Consolidated from: `path-and-namespace-rules.md`*
+=======
+*Consolidated from: `path-and-namespace-rules-2.md`*
+>>>>>>> laraxot/dev
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 > **ATTENZIONE:** In nessun caso il namespace deve contenere il segmento `App`, anche se il file si trova nella cartella `app/`. Questa è una regola fondamentale e ogni violazione può causare errori di autoloading, incompatibilità con PSR-4 e problemi di coerenza nel progetto. Consulta sempre questa sezione prima di creare nuovi file o correggere errori di namespace.
 
 ## Struttura Corretta dei Path
@@ -763,14 +806,22 @@ namespace Modules\Notify\Datas; // CORRETTO
 ## Collegamento alle Regole Generali
 
 Per le regole generali e condivise tra tutti i moduli, consulta anche:
+<<<<<<< HEAD
 - [Regole generali per i namespace (Xot)](../../Xot/docs/NAMESPACE-RULES.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+=======
+- [Regole generali per i namespace (Xot)](../../namespace-rules-2.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+>>>>>>> laraxot/dev
 
 ## Collegamenti
 
-- [Regole Generali per i Namespace](/laravel/Modules/Xot/docs/NAMESPACE-RULES.md)
-- [Convenzioni di Codice](/laravel/Modules/Xot/docs/CODE-CONVENTIONS.md)
+- [Regole Generali per i Namespace](/laravel/Modules/Notify/docs/namespace-rules-2.md)
+- [Convenzioni di Codice](/laravel/Modules/User/docs/code-conventions-3.md)
 - [Struttura dei Moduli](/laravel/Modules/Xot/docs/MODULE-STRUCTURE.md)
+<<<<<<< HEAD
 - [Collegamento Bidirezionale: Documentazione Root](../../../../../docs/links.md)
+=======
+- [Collegamento Bidirezionale: Documentazione Root](../../../../Gdpr/docs/links-2.md)
+>>>>>>> laraxot/dev
 
 ### Esempio 5: Console Command
 
@@ -812,10 +863,17 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
+<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "_da-riconciliare/absolute-completion-100.md"
+  - "../../acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -947,22 +1005,35 @@ namespace Modules\Notify\Datas; // CORRETTO
 ## Collegamento alle Regole Generali
 
 Per le regole generali e condivise tra tutti i moduli, consulta anche:
+<<<<<<< HEAD
 - [Regole generali per i namespace (Xot)](../../xot/docs/namespace-rules.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+=======
+- [Regole generali per i namespace (Xot)](../../namespace-rules-2.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+>>>>>>> laraxot/dev
 
 ## Collegamenti
 
-- [Regole Generali per i Namespace](/laravel/modules/xot/docs/namespace-rules.md)
-- [Convenzioni di Codice](/laravel/modules/xot/docs/code-conventions.md)
+- [Regole Generali per i Namespace](/laravel/Modules/Notify/docs/namespace-rules-2.md)
+- [Convenzioni di Codice](/laravel/Modules/User/docs/code-conventions-3.md)
 - [Struttura dei Moduli](/laravel/modules/xot/docs/module-structure.md)
+<<<<<<< HEAD
 - [Regole generali per i namespace (Xot)](../../Xot/docs/NAMESPACE-RULES.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+=======
+- [Regole generali per i namespace (Xot)](../../namespace-rules-2.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+>>>>>>> laraxot/dev
 
 ## Collegamenti
 
-- [Regole Generali per i Namespace](/laravel/Modules/Xot/docs/NAMESPACE-RULES.md)
-- [Convenzioni di Codice](/laravel/Modules/Xot/docs/CODE-CONVENTIONS.md)
+- [Regole Generali per i Namespace](/laravel/Modules/Notify/docs/namespace-rules-2.md)
+- [Convenzioni di Codice](/laravel/Modules/User/docs/code-conventions-3.md)
 - [Struttura dei Moduli](/laravel/Modules/Xot/docs/MODULE-STRUCTURE.md)
+<<<<<<< HEAD
 - [Collegamento Bidirezionale: Documentazione Root](../../../../docs/links.md)
 - [Collegamento Bidirezionale: Documentazione Root](../../../../../docs/links.md)
+=======
+- [Collegamento Bidirezionale: Documentazione Root](../../../../Gdpr/docs/links-2.md)
+- [Collegamento Bidirezionale: Documentazione Root](../../../../Gdpr/docs/links-2.md)
+>>>>>>> laraxot/dev
 
 ### Esempio 5: Console Command
 
@@ -991,9 +1062,16 @@ namespace Modules\Notify\App\Console\Commands;
 
 ## path-and-namespace-rules
 
-*Consolidated from: `path-and-namespace-rules.md`*
+*Consolidated from: `path-and-namespace-rules-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 > **ATTENZIONE:** In nessun caso il namespace deve contenere il segmento `App`, anche se il file si trova nella cartella `app/`. Questa è una regola fondamentale e ogni violazione può causare errori di autoloading, incompatibilità con PSR-4 e problemi di coerenza nel progetto. Consulta sempre questa sezione prima di creare nuovi file o correggere errori di namespace.
 
 ## Struttura Corretta dei Path
@@ -1140,14 +1218,22 @@ namespace Modules\Notify\Datas; // CORRETTO
 ## Collegamento alle Regole Generali
 
 Per le regole generali e condivise tra tutti i moduli, consulta anche:
+<<<<<<< HEAD
 - [Regole generali per i namespace (Xot)](../../Xot/docs/NAMESPACE-RULES.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+=======
+- [Regole generali per i namespace (Xot)](../../namespace-rules-2.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+>>>>>>> laraxot/dev
 
 ## Collegamenti
 
-- [Regole Generali per i Namespace](/laravel/Modules/Xot/docs/NAMESPACE-RULES.md)
-- [Convenzioni di Codice](/laravel/Modules/Xot/docs/CODE-CONVENTIONS.md)
+- [Regole Generali per i Namespace](/laravel/Modules/Notify/docs/namespace-rules-2.md)
+- [Convenzioni di Codice](/laravel/Modules/User/docs/code-conventions-3.md)
 - [Struttura dei Moduli](/laravel/Modules/Xot/docs/MODULE-STRUCTURE.md)
+<<<<<<< HEAD
 - [Collegamento Bidirezionale: Documentazione Root](../../../../../docs/links.md)
+=======
+- [Collegamento Bidirezionale: Documentazione Root](../../../../Gdpr/docs/links-2.md)
+>>>>>>> laraxot/dev
 
 ### Esempio 5: Console Command
 
@@ -1301,14 +1387,22 @@ namespace Modules\Notify\Datas; // CORRETTO
 ## Collegamento alle Regole Generali
 
 Per le regole generali e condivise tra tutti i moduli, consulta anche:
+<<<<<<< HEAD
 - [Regole generali per i namespace (Xot)](../../Xot/docs/NAMESPACE-RULES.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+=======
+- [Regole generali per i namespace (Xot)](../../namespace-rules-2.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+>>>>>>> laraxot/dev
 
 ## Collegamenti
 
-- [Regole Generali per i Namespace](/laravel/Modules/Xot/docs/NAMESPACE-RULES.md)
-- [Convenzioni di Codice](/laravel/Modules/Xot/docs/CODE-CONVENTIONS.md)
+- [Regole Generali per i Namespace](/laravel/Modules/Notify/docs/namespace-rules-2.md)
+- [Convenzioni di Codice](/laravel/Modules/User/docs/code-conventions-3.md)
 - [Struttura dei Moduli](/laravel/Modules/Xot/docs/MODULE-STRUCTURE.md)
+<<<<<<< HEAD
 - [Collegamento Bidirezionale: Documentazione Root](../../../../../docs/links.md)
+=======
+- [Collegamento Bidirezionale: Documentazione Root](../../../../Gdpr/docs/links-2.md)
+>>>>>>> laraxot/dev
 
 ### Esempio 5: Console Command
 
@@ -1339,7 +1433,14 @@ namespace Modules\Notify\App\Console\Commands;
 
 *Consolidated from: `path-and-namespace.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 > **ATTENZIONE:** In nessun caso il namespace deve contenere il segmento `App`, anche se il file si trova nella cartella `app/`. Questa è una regola fondamentale e ogni violazione può causare errori di autoloading, incompatibilità con PSR-4 e problemi di coerenza nel progetto. Consulta sempre questa sezione prima di creare nuovi file o correggere errori di namespace.
 
 ## Struttura Corretta dei Path
@@ -1486,14 +1587,22 @@ namespace Modules\Notify\Datas; // CORRETTO
 ## Collegamento alle Regole Generali
 
 Per le regole generali e condivise tra tutti i moduli, consulta anche:
+<<<<<<< HEAD
 - [Regole generali per i namespace (Xot)](../../xot/docs/namespace-rules.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+=======
+- [Regole generali per i namespace (Xot)](../../namespace-rules-2.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+>>>>>>> laraxot/dev
 
 ## Collegamenti
 
-- [Regole Generali per i Namespace](/laravel/modules/xot/docs/namespace-rules.md)
-- [Convenzioni di Codice](/laravel/modules/xot/docs/code-conventions.md)
+- [Regole Generali per i Namespace](/laravel/Modules/Notify/docs/namespace-rules-2.md)
+- [Convenzioni di Codice](/laravel/Modules/User/docs/code-conventions-3.md)
 - [Struttura dei Moduli](/laravel/modules/xot/docs/module-structure.md)
+<<<<<<< HEAD
 - [Collegamento Bidirezionale: Documentazione Root](../../../../../docs/links.md)
+=======
+- [Collegamento Bidirezionale: Documentazione Root](../../../../Gdpr/docs/links-2.md)
+>>>>>>> laraxot/dev
 
 ### Esempio 5: Console Command
 
@@ -1646,14 +1755,22 @@ namespace Modules\Notify\Datas; // CORRETTO
 ## Collegamento alle Regole Generali
 
 Per le regole generali e condivise tra tutti i moduli, consulta anche:
+<<<<<<< HEAD
 - [Regole generali per i namespace (Xot)](../../xot/docs/namespace-rules.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+=======
+- [Regole generali per i namespace (Xot)](../../namespace-rules-2.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+>>>>>>> laraxot/dev
 
 ## Collegamenti
 
-- [Regole Generali per i Namespace](/laravel/modules/xot/docs/namespace-rules.md)
-- [Convenzioni di Codice](/laravel/modules/xot/docs/code-conventions.md)
+- [Regole Generali per i Namespace](/laravel/Modules/Notify/docs/namespace-rules-2.md)
+- [Convenzioni di Codice](/laravel/Modules/User/docs/code-conventions-3.md)
 - [Struttura dei Moduli](/laravel/modules/xot/docs/module-structure.md)
+<<<<<<< HEAD
 - [Collegamento Bidirezionale: Documentazione Root](../../../../../docs/links.md)
+=======
+- [Collegamento Bidirezionale: Documentazione Root](../../../../Gdpr/docs/links-2.md)
+>>>>>>> laraxot/dev
 
 ### Esempio 5: Console Command
 
@@ -1676,14 +1793,28 @@ namespace Modules\Notify\App\Console\Commands;
 
 ---
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 ## path-conventions-1
 
 *Consolidated from: `path-conventions-1.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Regole Fondamentali
 
 1. **Directory vs Namespace**
@@ -1757,10 +1888,17 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
+<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "_da-riconciliare/absolute-completion-100.md"
+  - "../../acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1773,7 +1911,14 @@ This document outlines the path and directory structure conventions for the Noti
 
 *Consolidated from: `path-conventions.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Regole Fondamentali
 
 1. **Directory vs Namespace**
@@ -1793,8 +1938,16 @@ This document outlines the path and directory structure conventions for the Noti
    - `Modules/Notify/App/Datas/` (ERRATO)
    - `Modules/Notify/app/` (CORRETTO)
    - `Modules/Notify/App/` (ERRATO)
+<<<<<<< HEAD
    - `Modules/Notify/app/` (CORRETTO)
    - `Modules/Notify/App/` (ERRATO)
+=======
+<<<<<<< HEAD
+   - `Modules/Notify/app/` (CORRETTO)
+   - `Modules/Notify/App/` (ERRATO)
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 
 3. **Struttura Directory Actions**
    - `Modules/Notify/app/Actions/` (CORRETTO)
@@ -1803,8 +1956,16 @@ This document outlines the path and directory structure conventions for the Noti
 4. **Struttura Directory Datas**
    - `Modules/Notify/app/Datas/` (CORRETTO)
    - `Modules/Notify/App/Datas/` (ERRATO)
+<<<<<<< HEAD
    - `Modules/Notify/app/Datas/` (CORRETTO)
    - `Modules/Notify/App/Datas/` (ERRATO)
+=======
+<<<<<<< HEAD
+   - `Modules/Notify/app/Datas/` (CORRETTO)
+   - `Modules/Notify/App/Datas/` (ERRATO)
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 
 ## Namespace vs Directory
 
@@ -1820,10 +1981,19 @@ This document outlines the path and directory structure conventions for the Noti
 1. **Mai utilizzare la "A" maiuscola nel percorso fisico della directory app**
    - ✅ CORRETTO: `Modules/Notify/app/Actions/`
    - ❌ ERRATO: `Modules/Notify/App/Actions/`
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
    - ✅ CORRETTO: `Modules/Notify/app/Actions/`
    - ❌ ERRATO: `Modules/Notify/App/Actions/`
    - ✅ CORRETTO: `Modules/Notify/app/Actions/`
    - ❌ ERRATO: `Modules/Notify/App/Actions/`
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 
 2. **Mai aggiungere "App" nel namespace se non definito nel composer.json del modulo**
    - ✅ CORRETTO: `namespace Modules\Notify\Actions;`
@@ -1907,9 +2077,16 @@ Questo significa che il namespace `Modules\Notify` mappa alla directory `app/` d
 
 ## path_and_interface_rules
 
-*Consolidated from: `path_and_interface_rules.md`*
+*Consolidated from: `path-and-interface-rules-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Principi Fondamentali
 
 1. **Regola Principale per le Interfacce**
@@ -2005,9 +2182,16 @@ Questa struttura garantisce:
 
 ## path_and_namespace_rules
 
-*Consolidated from: `path_and_namespace_rules.md`*
+*Consolidated from: `path-and-namespace-rules-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 > **ATTENZIONE:** In nessun caso il namespace deve contenere il segmento `App`, anche se il file si trova nella cartella `app/`. Questa è una regola fondamentale e ogni violazione può causare errori di autoloading, incompatibilità con PSR-4 e problemi di coerenza nel progetto. Consulta sempre questa sezione prima di creare nuovi file o correggere errori di namespace.
 
 ## Struttura Corretta dei Path
@@ -2134,14 +2318,22 @@ namespace Modules\Notify\Datas; // CORRETTO
 ## Collegamento alle Regole Generali
 
 Per le regole generali e condivise tra tutti i moduli, consulta anche:
+<<<<<<< HEAD
 - [Regole generali per i namespace (Xot)](../../Xot/docs/NAMESPACE-RULES.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+=======
+- [Regole generali per i namespace (Xot)](../../namespace-rules-2.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+>>>>>>> laraxot/dev
 
 ## Collegamenti
 
-- [Regole Generali per i Namespace](/laravel/Modules/Xot/docs/NAMESPACE-RULES.md)
-- [Convenzioni di Codice](/laravel/Modules/Xot/docs/CODE-CONVENTIONS.md)
+- [Regole Generali per i Namespace](/laravel/Modules/Notify/docs/namespace-rules-2.md)
+- [Convenzioni di Codice](/laravel/Modules/User/docs/code-conventions-3.md)
 - [Struttura dei Moduli](/laravel/Modules/Xot/docs/MODULE-STRUCTURE.md)
+<<<<<<< HEAD
 - [Collegamento Bidirezionale: Documentazione Root](../../../../docs/links.md)
+=======
+- [Collegamento Bidirezionale: Documentazione Root](../../../../Gdpr/docs/links-2.md)
+>>>>>>> laraxot/dev
 
 ### Esempio 5: Console Command
 
@@ -2172,7 +2364,14 @@ namespace Modules\Notify\App\Console\Commands;
 
 *Consolidated from: `path_conventions.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Regole Fondamentali
 
 1. **Directory vs Namespace**

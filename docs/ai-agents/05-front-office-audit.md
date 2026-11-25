@@ -3,7 +3,35 @@ title: "05 Front Office Audit"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_PNJXmF
+<<<<<<< .merge_file_QnkNwu
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_qldbCM
+=======
+>>>>>>> .merge_file_sEt5HI
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_PNJXmF
+<<<<<<< .merge_file_QnkNwu
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_qldbCM
+=======
+>>>>>>> .merge_file_sEt5HI
+>>>>>>> laraxot/dev
 qmd: "05 Front Office Audit"
 issues: []
 discussions: []
@@ -11,6 +39,7 @@ discussions: []
 
 # 📋 Front Office Pages Audit Checklist
 
+<<<<<<< HEAD
 **Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
 **Related**: [03-ARCHITECTURE-ZEN.md](03-architecture-zen.md) — Architecture
 
@@ -22,12 +51,59 @@ title: "05 front office audit"
 
 ---
 
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_PNJXmF
+<<<<<<< .merge_file_QnkNwu
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_qldbCM
+=======
+>>>>>>> .merge_file_sEt5HI
+**Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
+**Related**: [03-architecture-zen-2.md](03-architecture-zen.md) — Architecture
+
+## 🔍 Mandatory Checklist (Before Commit)
+### 1. Routing Multilingual
+### 2. Filament Forms & Tables
+### 3. NO /tmp Folder
+### 4. NO Emoji Front Office
+### 5. Real Data (NO Mock)
+### 6. Web Design Checklist (31 sources)
+### 7. Quality Gate
+<<<<<<< .merge_file_PNJXmF
+<<<<<<< .merge_file_QnkNwu
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_qldbCM
+=======
+=======
+>>>>>>> .merge_file_sEt5HI
+>>>>>>> laraxot/dev
+**Part of**: [00-index.md](00-index.md) — AI Agents Coordination  
+**Related**: [03-architecture-zen.md](03-architecture-zen.md) — Architecture
+
+---
+
+>>>>>>> laraxot/dev
 title: "05 FRONT OFFICE AUDIT"
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
-qmd: "05 front office audit"
+qmd: "05 FRONT OFFICE AUDIT"
 issues: []
 discussions: []
 ## 🔍 Mandatory Checklist (Before Commit)
@@ -68,6 +144,21 @@ discussions: []
 - [ ] ✅ Pest: Test passing
 
 ---
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PNJXmF
+<<<<<<< .merge_file_QnkNwu
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_qldbCM
+=======
+>>>>>>> .merge_file_sEt5HI
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 
 ## 📁 Pages to Audit
 

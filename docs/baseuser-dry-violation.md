@@ -1,4 +1,49 @@
 ---
+<<<<<<< HEAD
+title: "baseuser dry violation 2025 10"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-11-23
+qmd: "baseuser dry violation 2025 10"
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_B5eCBq
+<<<<<<< .merge_file_9k1dbg
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_3z2QnL
+=======
+>>>>>>> .merge_file_WEOykv
+>>>>>>> laraxot/dev
+issues: []
+discussions: []
+title: "baseuser-dry-violation-2025-10-15"
+type: concept
+tags: [deprecated]
+created: 2026-07-14
+<<<<<<< HEAD
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-11-23
+qmd: "baseuser-dry-violation-2025-10-15 deprecated"
+=======
+updated: 2026-07-14
+>>>>>>> laraxot/dev
+qmd: "baseuser-dry-violation-2025-10-15 deprecated"
+=======
+<<<<<<< .merge_file_B5eCBq
+<<<<<<< .merge_file_9k1dbg
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_3z2QnL
+=======
+>>>>>>> .merge_file_WEOykv
 title: "baseuser dry violation 2025 10"
 type: note
 tags: [documentation]
@@ -7,12 +52,17 @@ updated: 2026-11-23
 qmd: "baseuser dry violation 2025 10"
 issues: []
 discussions: []
-title: "baseuser-dry-violation-2025-10-15"
-type: concept
-tags: [deprecated]
-created: 2026-07-14
-updated: 2026-11-23
-qmd: "baseuser-dry-violation-2025-10-15 deprecated"
+<<<<<<< .merge_file_B5eCBq
+<<<<<<< .merge_file_9k1dbg
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_3z2QnL
+=======
+>>>>>>> .merge_file_WEOykv
+>>>>>>> laraxot/dev
 status: deprecated
 related:
   - "./00-index-1.md"
@@ -21,7 +71,25 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_B5eCBq
+<<<<<<< .merge_file_9k1dbg
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_3z2QnL
+=======
+>>>>>>> .merge_file_WEOykv
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -348,11 +416,15 @@ test('hasRole con pipe syntax', function () {
 ### Modulo User
 - [Analisi Completa DRY Violation](../Modules/User/docs/baseuser-dry-violation-analysis.md)
 - [BaseUser Model](../Modules/User/docs/models/baseuser.md)
-- [Roles & Permissions](../Modules/User/docs/roles-permissions.md)
+- [Roles & Permissions](../../User/docs/roles-permissions-2.md)
 
 ### Root Progetto
 - [DRY Violations Analysis](./dry-violations-analysis.md)
+<<<<<<< HEAD
 - [Code Quality](./code-quality-analysis.md)
+=======
+- [Code Quality](../../Activity/docs/code-quality-analysis-3.md)
+>>>>>>> laraxot/dev
 - [Super Admin Setup](./super-admin-setup-fix-2025-10-15.md)
 
 ### Spatie Documentation
@@ -408,3 +480,40 @@ Il refactoring di `BaseUser` per rimuovere i metodi duplicati è:
 
 **Procedere con implementazione!** 🚀
 
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_B5eCBq
+<<<<<<< .merge_file_9k1dbg
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_3z2QnL
+=======
+=======
+>>>>>>> .merge_file_WEOykv
+>>>>>>> laraxot/dev
+  - "./acronym-naming-conventions.md"
+  - "./action-plan-immediate.md"
+---
+
+> Questo file è stato rinominato in [baseuser-dry-violation.md](baseuser-dry-violation.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_B5eCBq
+<<<<<<< .merge_file_9k1dbg
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_3z2QnL
+=======
+>>>>>>> .merge_file_WEOykv
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev

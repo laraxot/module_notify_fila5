@@ -35,7 +35,14 @@ Consolidated from **12** individual files.
 
 *Consolidated from: `dry-composition.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 **Modulo**: Notify  
 **Status**: ✅ Pattern consolidato
 
@@ -248,7 +255,14 @@ Prima di creare una bulk action:
 
 *Consolidated from: `dry-kiss-analysis-.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 **Data:** 15 Ottobre 2025
 **DRY Score:** ✅ 94%
 **KISS Score:** ✅ 91%
@@ -300,10 +314,17 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
+<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "_da-riconciliare/absolute-completion-100.md"
+  - "../../acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -327,10 +348,17 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
+<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "_da-riconciliare/absolute-completion-100.md"
+  - "../../acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -370,14 +398,28 @@ abstract class BaseModel extends XotBaseModel implements HasMedia
 ---
 [DRY/KISS Global](../../docs/DRY_KISS_ANALYSIS.md)
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 ## dry-kiss-analysis-conflict
 
 *Consolidated from: `dry-kiss-analysis-conflict.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 **Data:** 15 Ottobre 2025
 **DRY Score:** ✅ 94%
 **KISS Score:** ✅ 91%
@@ -416,7 +458,7 @@ abstract class BaseModel extends XotBaseModel implements HasMedia
 
 ## dry-kiss-analysis-master
 
-*Consolidated from: `dry-kiss-analysis-master.md`*
+*Consolidated from: `dry-kiss-analysis-master-2.md`*
 
 title: "🐄✨ DRY & KISS MASTER ANALYSIS - PROGETTO COMPLETO ✨🐄"
 type: concept
@@ -430,10 +472,17 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
+<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "_da-riconciliare/absolute-completion-100.md"
+  - "../../acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1095,7 +1144,11 @@ Themes/
 
 ```
 docs/
+<<<<<<< HEAD
 ├── dry-kiss-analysis-master.md (questo file)
+=======
+├── dry-kiss-analysis-master-2.md (questo file)
+>>>>>>> laraxot/dev
 ├── analisi-metodi-duplicati-master-1.md
 ├── analisi-metodi-duplicati-index.md
 ├── implementazione-refactoring-basemodel.md
@@ -1184,14 +1237,28 @@ docs/
 
 ✨🐄✨ **LA SUPER MUCCA HA RAGGIUNTO IL LIVELLO INFINITO** ✨🐄✨
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 ## dry-kiss-analysis
 
 *Consolidated from: `dry-kiss-analysis.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 **Data:** 15 Ottobre 2025  
 **DRY Score:** ✅ 94%  
 **KISS Score:** ✅ 91%
@@ -1226,14 +1293,28 @@ abstract class BaseModel extends XotBaseModel implements HasMedia
 ---
 [DRY/KISS Global](../../docs/DRY_KISS_ANALYSIS.md)
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 ## dry-kiss-improvements
 
 *Consolidated from: `dry-kiss-improvements.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Current State Analysis
 
 ### ✅ Successfully Implemented
@@ -1525,7 +1606,14 @@ The Notify module has excellent enum-based patterns but needs critical migration
 
 *Consolidated from: `dry-kiss.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 **Data:** 15 Ottobre 2025
 **DRY Score:** ✅ 94%
 **KISS Score:** ✅ 91%
@@ -1566,7 +1654,14 @@ abstract class BaseModel extends XotBaseModel implements HasMedia
 
 *Consolidated from: `dry-violation-analysis.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 **Data**: 19 Dicembre 2025 16:30 CET
 **Status**: ✅ **RISOLTO** - Tutte le "cagate" sistemate
 **Approccio**: **DRY + KISS applicati correttamente**
@@ -1847,7 +1942,14 @@ Crea Action quando:
 
 *Consolidated from: `dry-violation.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 **Status**: ✅ **RISOLTO** - Tutte le "cagate" sistemate
 **Approccio**: **DRY + KISS applicati correttamente**
 
@@ -2139,10 +2241,17 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
+<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "_da-riconciliare/absolute-completion-100.md"
+  - "../../acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 

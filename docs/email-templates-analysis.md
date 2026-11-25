@@ -3,8 +3,25 @@ title: "email templates analysis"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_od9aV7
+<<<<<<< .merge_file_eidzxl
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_EYEie3
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_od9aV7
+>>>>>>> .merge_file_kCjEze
+=======
+>>>>>>> .merge_file_EYEie3
 qmd: "email templates analysis"
 issues: []
 discussions: []
@@ -132,6 +149,10 @@ Sono state analizzate le principali soluzioni open source, best practice e patte
 - Implementare preview e fallback
 - Valutare builder visuali per template avanzati
 - Automatizzare test rendering
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 
 ---
 
@@ -144,4 +165,12 @@ qmd: "email templates analysis"
 issues: []
 discussions: []
 _Analisi aggiornata al [DATE]. Per dettagli e approfondimenti, consultare i README specifici delle soluzioni nella cartella email-templates._
+<<<<<<< HEAD
 =======
+=======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev

@@ -3,8 +3,25 @@ title: "baseuser dry violation 2025 10 15"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_cNaFLt
+<<<<<<< .merge_file_1s3rzm
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_zyMtxZ
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_cNaFLt
+>>>>>>> .merge_file_Bn1cDC
+=======
+>>>>>>> .merge_file_zyMtxZ
 qmd: "baseuser dry violation 2025 10 15"
 issues: []
 discussions: []
@@ -333,11 +350,11 @@ test('hasRole con pipe syntax', function () {
 ### Modulo User
 - [Analisi Completa DRY Violation](../Modules/User/docs/baseuser-dry-violation-analysis.md)
 - [BaseUser Model](../Modules/User/docs/models/baseuser.md)
-- [Roles & Permissions](../Modules/User/docs/roles-permissions.md)
+- [Roles & Permissions](../../User/docs/roles-permissions-2.md)
 
 ### Root Progetto
 - [DRY Violations Analysis](./dry-violations-analysis.md)
-- [Code Quality](./code-quality-analysis.md)
+- [Code Quality](../../Activity/docs/code-quality-analysis-3.md)
 - [Super Admin Setup](./super-admin-setup-fix-2025-10-15.md)
 
 ### Spatie Documentation

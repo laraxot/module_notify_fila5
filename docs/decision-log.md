@@ -3,13 +3,38 @@ type: decision-log
 title: "Decision Log: Notify"
 links: {github_issue: "#XXX", discussion: "#XXX"}
 status: draft
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_Z7mkvS
+<<<<<<< .merge_file_hpiMWp
+>>>>>>> laraxot/dev
 updated: 2026-11-23
 tags: [docs, notify]
 qmd: "decision log   notify notify"
 created: 2026-11-23
+<<<<<<< HEAD
 updated: 2026-10-08
 tags: [docs, notify]
 qmd: "decision log   notify notify"
+=======
+=======
+=======
+>>>>>>> .merge_file_ZdIFOg
+<<<<<<< HEAD
+updated: 2026-10-08
+tags: [docs, notify]
+qmd: "decision log   notify notify"
+=======
+updated: 2026-11-23
+tags: [docs, notify]
+qmd: "decision log   notify notify"
+created: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_Z7mkvS
+>>>>>>> .merge_file_sSwX1E
+=======
+>>>>>>> .merge_file_ZdIFOg
+>>>>>>> laraxot/dev
 ---
 # Decision Log: Notify
 

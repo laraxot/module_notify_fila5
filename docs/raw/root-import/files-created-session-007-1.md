@@ -3,7 +3,19 @@ title: "files created session 007 1"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_Lws2Uj
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_9OqgnY
+>>>>>>> laraxot/dev
 qmd: "files created session 007 1"
 issues: []
 discussions: []
@@ -21,6 +33,10 @@ discussions: []
 **Date**: 2026-04-03
 **Total Files**: 13+ (scripts, docs, analysis files)
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 ---
 
 title: "files created session 007 1"
@@ -49,6 +65,13 @@ bashscripts/
 **Total**: 4 analysis scripts + 1 GitHub integration script = **5 new executable scripts**
 
 ---
+<<<<<<< HEAD
+=======
+=======
+## 📊 File Inventory
+### Scripts (Executable)
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 
 ### Documentation (Theme Level)
 ```
@@ -102,7 +125,7 @@ laravel/Themes/Sixteen/docs/pages/segnalazioni-elenco/
 ### Project Root Documentation
 ```
 Project Root/
-├── DESIGN-CONVERSION-ROADMAP.md                ✨ NEW (executive summary)
+├── design-conversion-roadmap-2.md                ✨ NEW (executive summary)
 ├── FILES-CREATED-SESSION-007.md                ✨ NEW (this file)
 └── [existing files unchanged]
 ```
@@ -161,7 +184,7 @@ Project Root/
 
 ### Most Important Files (Must Read)
 
-1. **DESIGN-CONVERSION-ROADMAP.md** (Project Root)
+1. **design-conversion-roadmap-2.md** (Project Root)
    - Executive summary for all stakeholders
    - Phase breakdown (1-3) with timelines
    - Start here if new to the project
@@ -188,7 +211,7 @@ Project Root/
 ### Usage Recommendations
 
 **For Project Managers**:
-- Read: DESIGN-CONVERSION-ROADMAP.md
+- Read: design-conversion-roadmap-2.md
 - Reference: PRIORITY-MATRIX.json (for timeline/effort)
 
 **For Developers**:
@@ -225,7 +248,7 @@ COMPLETE-VISUAL-PARITY-REPORT.md
     ↓ (analyzed to create)
 PRIORITY-MATRIX.json
     ↓ (used for)
-DESIGN-CONVERSION-ROADMAP.md
+design-conversion-roadmap-2.md
     ↓ (communicates)
 GitHub Issues (created by script)
 ```
@@ -314,7 +337,7 @@ diff <(cat laravel/Themes/Sixteen/docs/visual-parity-data.json) <(previous.json)
 - batch-visual-assessment-parallel.mjs (reusable)
 - page-detailed-analysis.mjs (reusable)
 - PRIORITY-MATRIX.json (reference)
-- DESIGN-CONVERSION-ROADMAP.md (historical)
+- design-conversion-roadmap-2.md (historical)
 - Per-page DETAILED-ANALYSIS.md (proof of work)
 
 ### Update Regularly

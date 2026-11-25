@@ -3,7 +3,19 @@ title: "notification templates"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_AThcGM
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_mR8qhC
+>>>>>>> laraxot/dev
 qmd: "notification templates"
 issues: []
 discussions: []

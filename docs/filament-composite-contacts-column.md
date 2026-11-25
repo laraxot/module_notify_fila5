@@ -3,8 +3,25 @@ title: "filament composite contacts column"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_jGv3Bt
+<<<<<<< .merge_file_KIa9sa
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_EueOqs
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_jGv3Bt
+>>>>>>> .merge_file_d8pzWf
+=======
+>>>>>>> .merge_file_EueOqs
 qmd: "filament composite contacts column"
 issues: []
 discussions: []
@@ -217,9 +234,9 @@ Questo pattern può essere applicato a:
 ## Documentazione Correlata
 
 ### Modulo Notify
-- [Filament Resources](filament_resources.md)
-- [Translation Standards](translation_standards.md)
-- [Best Practices](best_practices.md)
+- [Filament Resources](filament-resources-2.md)
+- [Translation Standards](translation-standards-2.md)
+- [Best Practices](best-practices-3.md)
 
 ### Root Documentation
 - [Filament Table Columns Best Practices](../../../../docs/filament-table-columns-best-practices.md)
@@ -236,6 +253,10 @@ Questo pattern può essere applicato a:
 - **Creazione**: Documentazione iniziale del pattern
 - **Standardizzazione**: Pattern derivato da TechPlanner
 - **Best Practices**: Definite regole architetturali
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 
 ---
 
@@ -250,4 +271,12 @@ discussions: []
 *Ultimo aggiornamento: [DATE]*  
 *Autore: Sistema Laraxot*  
 *Versione: 1.0*
+<<<<<<< HEAD
 =======
+=======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev

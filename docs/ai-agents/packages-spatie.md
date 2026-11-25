@@ -3,8 +3,25 @@ title: "packages spatie"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_DCOmdA
+<<<<<<< .merge_file_RWNmQy
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_6md0UL
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_DCOmdA
+>>>>>>> .merge_file_IEnewC
+=======
+>>>>>>> .merge_file_6md0UL
 qmd: "packages spatie"
 issues: []
 discussions: []

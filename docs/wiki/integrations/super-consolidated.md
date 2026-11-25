@@ -7,7 +7,23 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 status: draft
 ---
 
@@ -37,7 +53,7 @@ Consolidated from **9** individual files.
 
 ## super-admin-setup-fix-
 
-*Consolidated from: `super-admin-setup-fix-.md`*
+*Consolidated from: `super-admin-setup-fix-2.md`*
 
 title: "super-admin-setup-fix-2025-10-15.deprecated"
 type: concept
@@ -51,14 +67,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -83,14 +117,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -465,15 +517,44 @@ Questa è la **terza implementazione** della giornata:
 
 ### Modulo User
 - [Setup Super Admin - Guida Dettagliata](../Modules/User/docs/setup-super-admin.md)
-- [Roles & Permissions](../Modules/User/docs/roles-permissions.md)
+- [Roles & Permissions](../../../../User/docs/roles-permissions-2.md)
 - [User Module README](../Modules/User/docs/README.md)
 
 ### Root Progetto
 - [View Cache Fix](./view-cache-components-fix.md)
 - [Transaction Fix](./transaction-removal-fix.md)
+<<<<<<< HEAD
 - [Setup Guide](../../bmad/setup-guide.md)
 - [View Cache Fix](../../view-cache-components-fix.md)
 - [Transaction Fix](../../transaction-removal-fix.md)
+=======
+<<<<<<< HEAD
+- [Setup Guide](../../bmad/setup-guide.md)
+- [View Cache Fix](../../view-cache-components-fix.md)
+- [Transaction Fix](../../transaction-removal-fix.md)
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_Cydbn8
+- [Setup Guide](./setup-guide.md)
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+- [Setup Guide](../../bmad/setup-guide.md)
+- [View Cache Fix](../../view-cache-components-fix.md)
+- [Transaction Fix](../../transaction-removal-fix.md)
+- [Setup Guide](../../bmad/setup-guide.md)
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_FBPZgT
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 
 ### Package Documentation
 - [Spatie Laravel Permission](https://spatie.be/docs/laravel-permission)
@@ -560,7 +641,17 @@ Il setup del super-admin è un passaggio critico per iniziare a utilizzare l'app
 > **"Automatizza ciò che ripeti"**  
 > Script di setup per velocizzare il processo
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 ## super-admin-setup-fix
@@ -579,14 +670,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -597,7 +706,7 @@ related:
 
 ## super-mucca-completion
 
-*Consolidated from: `super-mucca-completion.md`*
+*Consolidated from: `super-mucca-completion-2.md`*
 
 title: "🐄⚡ SUPER MUCCA MODE - COMPLETAMENTO TOTALE"
 type: concept
@@ -612,14 +721,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -730,14 +857,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -885,10 +1030,10 @@ touch laravel/Modules/Seo/docs/README.md
 
 1. README.md (56 occorrenze)
 2. structure.md (34 occorrenze)
-3. links.md (32 occorrenze)
+3. links-2.md (32 occorrenze)
 4. roadmap.md (31 occorrenze)
-5. best-practices.md (24 occorrenze)
-6. filament.md (22 occorrenze)
+5. best-practices-3.md (24 occorrenze)
+6. filament-3.md (22 occorrenze)
 7. phpstan-fixes.md (17 occorrenze)
 
 ---
@@ -947,7 +1092,17 @@ touch laravel/Modules/Seo/docs/README.md
 
 *"Non avrai altro path all'infuori del relativo"* - Commandamento Laraxot
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 ## super-mucca-final-summary
@@ -967,14 +1122,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1179,7 +1352,7 @@ class LoginWidget extends XotBaseWidget
 
 1. `docs/super-mucca-docs-analysis.md` - Report analisi completa
 2. `docs/documentation-index.md` - Indice generale
-3. `docs/SUPER_MUCCA_final-summary.md` - Questo file
+3. `../../super-mucca-final-summary-2.md` - Questo file
 4. `laravel/Modules/Comment/docs/README.md` - Doc Comment module
 5. `laravel/Modules/Seo/docs/README.md` - Doc SEO module
 6. `laravel/Themes/One/docs/README.md` - Doc Theme One
@@ -1347,12 +1520,22 @@ Con questi miglioramenti, la documentazione raggiungerà **livello ECCELLENTE**.
 
 **#SuperMucca #DocumentationMatters #MissionCompleted #MUUUU** 🐄✨
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 ## super-mucca-login-completed
 
-*Consolidated from: `super-mucca-login-completed.md`*
+*Consolidated from: `super-mucca-login-completed-2.md`*
 
 title: "🐄 SUPER MUCCA - LOGIN PAGE COMPLETATA!"
 type: concept
@@ -1367,14 +1550,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1725,8 +1926,8 @@ Premi **CTRL+F5** (hard refresh) per svuotare cache browser
 3. **documentation-index.md** - Indice navigazione completa
 4. **login-timeout-issue.md** - Diagnosi problema timeout
 5. **login-page-status.md** - Status tecnico pagina
-6. **login-page-translation-fix.md** - Fix traduzioni
-7. **super-mucca-login-completed.md** - Questo file
+6. **login-page-translation-fix-2.md** - Fix traduzioni
+7. **super-mucca-login-completed-2.md** - Questo file
 
 ### Documentazione Moduli
 8. **User/docs/WIDGET_RENDERING_analysis.md** - Analisi architettura widget
@@ -1936,7 +2137,17 @@ Password: password
 
 **#SuperMucca #MissionAccomplished #MUUUU #FilamentMaster #AGIDCompliant**
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 ## supermemory-quickstart
@@ -1956,14 +2167,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -2066,14 +2295,42 @@ supermemory add --tag <nome progetto> --content "<nome progetto> module: Ticket 
 ### 3. Theme Conventions
 Store theme development patterns:
 ```bash
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 supermemory add --tag laraxot --content "Sixteen theme: Bootstrap Italia classes replicated with Tailwind @apply. Vite outDir: './public', served via symlink public_html/themes/Sixteen (no copy)."
 supermemory add --tag <nome progetto> --content "Sixteen theme: Bootstrap Italia classes replicated with Tailwind @apply. Vite outDir: './public', served via symlink public_html/themes/Sixteen (no copy)."
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+=======
+<<<<<<< .merge_file_Cydbn8
+>>>>>>> laraxot/dev
 supermemory add --tag laraxot --content "Sixteen theme: Bootstrap Italia classes replicated with Tailwind @apply. Vite outDir: './public', then symlink public_html/themes (npm run copy obsoleto) to public_html/themes/Sixteen/."
 supermemory add --tag <nome progetto> --content "Sixteen theme: Bootstrap Italia classes replicated with Tailwind @apply. Vite outDir: './public', then symlink public_html/themes (npm run copy obsoleto) to public_html/themes/Sixteen/."
 supermemory add --tag laraxot --content "Sixteen theme: Bootstrap Italia classes replicated with Tailwind @apply. Vite outDir: './public', served via symlink public_html/themes/Sixteen (no copy)."
 supermemory add --tag <nome progetto> --content "Sixteen theme: Bootstrap Italia classes replicated with Tailwind @apply. Vite outDir: './public', served via symlink public_html/themes/Sixteen (no copy)."
+<<<<<<< HEAD
+=======
+=======
+niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+>>>>>>> .merge_file_FBPZgT
+>>>>>>> laraxot/dev
+=======
+niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ```
 
 ### 4. Development Workflows
@@ -2121,8 +2378,8 @@ supermemory search "file upload Livewire" --tag <nome progetto>
 ### After Completion
 ```bash
 # Store completed work summary
-supermemory add --tag laraxot --file path/to/session-summary.md
-supermemory add --tag <nome progetto> --file path/to/session-summary.md
+supermemory add --tag laraxot --file ../session-summary-2.md
+supermemory add --tag <nome progetto> --file ../session-summary-2.md
 
 # Update project context if needed
 supermemory update <context-memory-id> --content "Updated architecture..."
@@ -2227,7 +2484,17 @@ supermemory init --api-key YOUR_KEY --container-tag <nome progetto> --scope proj
 
 *Consolidated from: `superpowers.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 **Source**: https://github.com/obra/superpowers  
 **Stars**: 126K  
 **Version**: v5.0.6  

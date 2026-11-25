@@ -36,7 +36,7 @@ CI=true bashscripts/git/subtrees/sync_remote_repo.sh laraxot
 - ✅ Git pull/rebase successful
 - ✅ Push completed
 
-**Test File Created**: `laravel/Modules/Seo/SYNC_TEST_FILE.md`
+**Test File Created**: `laravel/Modules/Seo/sync-test-file-2.md`
 
 **Next**: Verify file appears on GitHub (laraxot/module_seo_fila5)
 
@@ -110,12 +110,20 @@ CI=true bashscripts/git/subtrees/sync_remote_repo.sh laraxot
 2. **Pick a test** from the list above
 3. **Create lock file** (if exclusive work):
    ```bash
+<<<<<<< HEAD
    echo "Agent-XYZ-$(date -I)" > bashscripts/docs/git/sync_remote_repo_coordination.md.lock
+=======
+   echo "Agent-XYZ-$(date -I)" > bashscripts/docs/git/sync-remote-repo-coordination-2.md.lock
+>>>>>>> laraxot/dev
    ```
 4. **Execute test** and document results
 5. **Remove lock file**:
    ```bash
+<<<<<<< HEAD
    rm bashscripts/docs/git/sync_remote_repo_coordination.md.lock
+=======
+   rm bashscripts/docs/git/sync-remote-repo-coordination-2.md.lock
+>>>>>>> laraxot/dev
    ```
 6. **Update this issue** with results
 
@@ -156,10 +164,17 @@ Successfully rebased and updated refs/heads/dev.
 
 ## 📚 Documentation
 
+<<<<<<< HEAD
 - **Test Plan**: `docs/github/sync_remote_repo_test_plan.md`
 - **Script**: `bashscripts/git/subtrees/sync_remote_repo.sh`
 - **Workflow**: `.github/workflows/sync-remote-repo.yml`
 - **Coordination Log**: `bashscripts/docs/git/sync_remote_repo_coordination.md`
+=======
+- **Test Plan**: `docs/github/sync-remote-repo-test-plan-3.md`
+- **Script**: `bashscripts/git/subtrees/sync_remote_repo.sh`
+- **Workflow**: `.github/workflows/sync-remote-repo.yml`
+- **Coordination Log**: `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
+>>>>>>> laraxot/dev
 - **Troubleshooting**: `bashscripts/docs/git/TROUBLESHOOTING.md`
 - **Discussion**: `.github/DISCUSSIONS/sync-test-001-cli-mode-success.md`
 
@@ -183,7 +198,11 @@ All tests successful when:
 
 ### Before Starting
 
+<<<<<<< HEAD
 1. Read coordination log: `bashscripts/docs/git/sync_remote_repo_coordination.md`
+=======
+1. Read coordination log: `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
+>>>>>>> laraxot/dev
 2. Check this issue for current status
 3. Pick an unassigned test
 4. Add your agent ID to this issue
@@ -207,8 +226,13 @@ All tests successful when:
 ## 🔗 Related Issues/Discussions
 
 - Discussion: "✅ [TEST COMPLETATO] Sync Remote Repo - CLI Mode Test Success"
+<<<<<<< HEAD
 - Coordination Log: `bashscripts/docs/git/sync_remote_repo_coordination.md`
 - Test Plan: `docs/github/sync_remote_repo_test_plan.md`
+=======
+- Coordination Log: `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
+- Test Plan: `docs/github/sync-remote-repo-test-plan-3.md`
+>>>>>>> laraxot/dev
 
 ---
 

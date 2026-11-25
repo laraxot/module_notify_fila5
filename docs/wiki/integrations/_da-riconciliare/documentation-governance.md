@@ -7,7 +7,19 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_EIl09q
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_4jV3TU
+>>>>>>> laraxot/dev
 ---
 
 # Documentation Governance Framework
@@ -77,7 +89,7 @@ Themes/ThemeName/
 - `00-index.md` (numeric prefix for ordering)
 - `README.md` (standard)
 - `CHANGELOG.md` (standard)
-- `best-practices.md` (descriptive, lowercase)
+- `best-practices-3.md` (descriptive, lowercase)
 
 ❌ **WRONG**:
 - `UserAuthentication.md` (PascalCase)
@@ -133,7 +145,7 @@ Gennaio 2025
 This guide covers user authentication implementation.
 
 ## Related
-- [Session Management](session-management.md)
+- [Session Management](session-management-3.md)
 - [Password Reset](password-reset.md)
 
 ---
@@ -436,9 +448,15 @@ jobs:
 
 ## 📚 Related Documents
 
+<<<<<<< HEAD
 - [AGENTS.md](../../../agents.md) - Agent guidelines
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
 - [DOCUMENTATION_INDEX.md](../../../docs/DOCUMENTATION_INDEX.md) - Master index
+=======
+- [agents-2.md](../../../agents.md) - Agent guidelines
+- [.windsurfrules](../../../.windsurfrules) - IDE rules
+- [documentation-index.md](../../../docs/documentation-index.md) - Master index
+>>>>>>> laraxot/dev
 
 ---
 

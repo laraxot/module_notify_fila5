@@ -5,7 +5,19 @@ status: done
 priority: high
 module: Notify
 created: 2026-10-08
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_ZlVVTq
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-10-08
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_EpmvgT
+>>>>>>> laraxot/dev
 tags: [notify, services-to-actions, queueable-action, enum, push, dedup, swarm]
 related:
   - ./4.29.notify-services-to-actions.story.md
@@ -13,7 +25,14 @@ related:
   - ./2026-10-06-phpstan-cleanup-notify.dev.md
   - ../wiki/concepts/services-to-actions-migration.md
   - ../../../../../bmad-output/epic-code-standards-services-mixed-const.md
+<<<<<<< HEAD
 qmd: "services to actions notify story elimina"
+=======
+<<<<<<< HEAD
+qmd: "services to actions notify story elimina"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 # [STORY] Notify: niente Services

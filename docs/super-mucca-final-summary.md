@@ -3,7 +3,19 @@ title: "🐄 SUPER MUCCA - Missione Completata"
 type: concept
 tags: [super, mucca, final, summary]
 created: 2026-07-14
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_2Bkq9i
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_jw2jI7
+>>>>>>> laraxot/dev
 qmd: "super-mucca-final-summary 🐄 super mucca - missione completata"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -12,12 +24,30 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+=======
+<<<<<<< .merge_file_2Bkq9i
+>>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
+=======
+=======
+<<<<<<< HEAD
+=======
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
+>>>>>>> .merge_file_jw2jI7
+  - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -221,7 +251,7 @@ class LoginWidget extends XotBaseWidget
 
 1. `docs/super-mucca-docs-analysis.md` - Report analisi completa
 2. `docs/documentation-index.md` - Indice generale
-3. `docs/SUPER_MUCCA_final-summary.md` - Questo file
+3. `super-mucca-final-summary-2.md` - Questo file
 4. `laravel/Modules/Comment/docs/README.md` - Doc Comment module
 5. `laravel/Modules/Seo/docs/README.md` - Doc SEO module
 6. `laravel/Themes/One/docs/README.md` - Doc Theme One

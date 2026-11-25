@@ -3,8 +3,25 @@ title: "appointment field naming issues"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_IbKfDc
+<<<<<<< .merge_file_dFgj9P
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_EUmI0N
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_IbKfDc
+>>>>>>> .merge_file_PQKjMI
+=======
+>>>>>>> .merge_file_EUmI0N
 qmd: "appointment field naming issues"
 issues: []
 discussions: []

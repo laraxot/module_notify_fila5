@@ -3,8 +3,25 @@ title: "🐄 Analisi Metodi Duplicati - Guida Rapida"
 type: concept
 tags: [readme, analisi, duplicati]
 created: 2026-07-14
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_OVC0W9
+<<<<<<< .merge_file_LFX8m6
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_T20z5z
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_OVC0W9
+>>>>>>> .merge_file_YTd8TC
+=======
+>>>>>>> .merge_file_T20z5z
 qmd: "readme-analisi-duplicati 🐄 analisi metodi duplicati - guida rapida"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -12,6 +29,7 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
+<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
@@ -21,6 +39,29 @@ related:
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../wiki/integrations/_da-riconciliare/absolute-completion-100.md"
+<<<<<<< .merge_file_OVC0W9
+<<<<<<< .merge_file_LFX8m6
+  - "../acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+=======
+  - "../acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions-2.md"
+>>>>>>> .merge_file_YTd8TC
+=======
+  - "../acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions-2.md"
+>>>>>>> .merge_file_T20z5z
+  - "../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 

@@ -3,7 +3,35 @@ title: "one migration per model"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_0UD8NX
+<<<<<<< .merge_file_BYQp00
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_E6Wfv4
+=======
+>>>>>>> .merge_file_NQNdiS
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_0UD8NX
+<<<<<<< .merge_file_BYQp00
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_E6Wfv4
+=======
+>>>>>>> .merge_file_NQNdiS
+>>>>>>> laraxot/dev
 qmd: "one migration per model"
 issues: []
 discussions: []
@@ -200,9 +228,45 @@ Tutto il resto è **RUMORE**.
 
 ### AI Agents Docs
 - **[Rules Index](00-index.md)** - All rules
+<<<<<<< HEAD
 - **[Rules Index](00-index.md)** - All rules
 - **[DRY Principle](../../dry-kiss.md)** - DRY + KISS
 - **[DRY Principle](../../dry-kiss.md)** - DRY + KISS
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_0UD8NX
+<<<<<<< .merge_file_BYQp00
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_E6Wfv4
+=======
+>>>>>>> .merge_file_NQNdiS
+- **[Rules Index](00-index.md)** - All rules
+- **[DRY Principle](../../dry-kiss.md)** - DRY + KISS
+- **[DRY Principle](../../dry-kiss.md)** - DRY + KISS
+=======
+<<<<<<< .merge_file_tC8GUu
+- **[DRY Principle](../guidelines/dry-kiss.md)** - DRY + KISS
+=======
+- **[Rules Index](00-index.md)** - All rules
+- **[DRY Principle](../../dry-kiss.md)** - DRY + KISS
+<<<<<<< .merge_file_0UD8NX
+<<<<<<< .merge_file_BYQp00
+- **[DRY Principle](../../dry-kiss.md)** - DRY + KISS
+>>>>>>> .merge_file_no9qeo
+>>>>>>> laraxot/dev
+=======
+- **[DRY Principle](../../dry-kiss.md)** - DRY + KISS
+=======
+- **[DRY Principle](../../dry-kiss.md)** - DRY + KISS
+>>>>>>> .merge_file_no9qeo
+>>>>>>> .merge_file_E6Wfv4
+=======
+- **[DRY Principle](../../dry-kiss.md)** - DRY + KISS
+>>>>>>> .merge_file_no9qeo
+>>>>>>> .merge_file_NQNdiS
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 - **[Translation Structure](translation-structure-5-levels.md)** - 5 levels rule
 
 ### Module Docs

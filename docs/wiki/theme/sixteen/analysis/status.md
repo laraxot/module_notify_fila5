@@ -7,6 +7,13 @@ scope: documentation
 bmad_version: 1.0
 updated: 2026-11-23
 created: 2026-11-23
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+qmd: "status notify document"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 # Homepage CSS/JS Fix - Status

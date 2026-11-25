@@ -1,10 +1,18 @@
 ---
+<<<<<<<< HEAD:docs/project_docs/roadmaps/modules-validation-report-oct-historical.md
 title: "modules validation report 2025 10 02"
+========
+title: "MODULES VALIDATION REPORT 2025 10 02"
+>>>>>>>> laraxot/dev:docs/project_docs/roadmaps/modules-validation-report-2.md
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
+<<<<<<<< HEAD:docs/project_docs/roadmaps/modules-validation-report-oct-historical.md
 qmd: "modules validation report 2025 10 02"
+========
+qmd: "MODULES VALIDATION REPORT 2025 10 02"
+>>>>>>>> laraxot/dev:docs/project_docs/roadmaps/modules-validation-report-2.md
 issues: []
 discussions: []
 ---

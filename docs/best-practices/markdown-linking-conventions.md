@@ -4,8 +4,25 @@ type: concept
 tags: [notify, docs, best-practices, markdown, linking, conventions]
 module: Notify
 created: 2026-07-20
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_N8OaWW
+<<<<<<< .merge_file_U1tijI
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_HDi9dg
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-07-20
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_N8OaWW
+>>>>>>> .merge_file_ZybUgj
+=======
+>>>>>>> .merge_file_HDi9dg
 qmd: "notify documentazione best practices markdown linking conventions convenzioni per i collegamenti nei file markdown frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -29,30 +46,30 @@ related:
 ### ❌ ERRATO: Percorsi Assoluti
 
 ```markdown
-[Convenzioni di Naming per le Interfacce](Modules/Notify/docs/INTERFACE_NAMING_CONVENTION.md)
-[Chiarimento sulla Struttura delle Interfacce](Modules/Notify/docs/INTERFACE_STRUCTURE_CLARIFICATION.md)
-[Architettura dei Contratti](Modules/Notify/docs/CONTRACTS_ARCHITECTURE.md)
-[Convenzioni di Naming per le Interfacce](Modules/Notify/docs/INTERFACE_NAMING_CONVENTION.md)
-[Chiarimento sulla Struttura delle Interfacce](Modules/Notify/docs/INTERFACE_STRUCTURE_CLARIFICATION.md)
-[Architettura dei Contratti](Modules/Notify/docs/CONTRACTS_ARCHITECTURE.md)
-[Convenzioni di Naming per le Interfacce](Modules/Notify/docs/INTERFACE_NAMING_CONVENTION.md)
-[Chiarimento sulla Struttura delle Interfacce](Modules/Notify/docs/INTERFACE_STRUCTURE_CLARIFICATION.md)
-[Architettura dei Contratti](Modules/Notify/docs/CONTRACTS_ARCHITECTURE.md)
+[Convenzioni di Naming per le Interfacce](Modules/Notify/docs/interface-naming-convention-2.md)
+[Chiarimento sulla Struttura delle Interfacce](Modules/Notify/docs/interface-structure-clarification-2.md)
+[Architettura dei Contratti](Modules/Notify/docs/contracts-architecture-2.md)
+[Convenzioni di Naming per le Interfacce](Modules/Notify/docs/interface-naming-convention-2.md)
+[Chiarimento sulla Struttura delle Interfacce](Modules/Notify/docs/interface-structure-clarification-2.md)
+[Architettura dei Contratti](Modules/Notify/docs/contracts-architecture-2.md)
+[Convenzioni di Naming per le Interfacce](Modules/Notify/docs/interface-naming-convention-2.md)
+[Chiarimento sulla Struttura delle Interfacce](Modules/Notify/docs/interface-structure-clarification-2.md)
+[Architettura dei Contratti](Modules/Notify/docs/contracts-architecture-2.md)
 ```
 
 ### ✅ CORRETTO: Percorsi Relativi
 
 ```markdown
-[Convenzioni di Naming per le Interfacce](./INTERFACE_NAMING_CONVENTION.md)
-[Chiarimento sulla Struttura delle Interfacce](./INTERFACE_STRUCTURE_CLARIFICATION.md)
-[Architettura dei Contratti](./CONTRACTS_ARCHITECTURE.md)
+[Convenzioni di Naming per le Interfacce](../interface-naming-convention-2.md)
+[Chiarimento sulla Struttura delle Interfacce](../interface-structure-clarification-2.md)
+[Architettura dei Contratti](../contracts-architecture-2.md)
 ```
 
 Per collegamenti a documenti in altre directory:
 
 ```markdown
-[Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
-[Best Practices per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
+[Regole Generali per le Chiavi di Traduzione](../../../Lang/docs/translation-keys-rules-3.md)
+[Best Practices per le Chiavi di Traduzione](../../../Lang/docs/translation-keys-best-practices-2.md)
 ```
 
 ## Motivazione

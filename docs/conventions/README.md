@@ -4,8 +4,25 @@ type: index
 tags: [notify, docs, conventions]
 module: Notify
 created: 2026-07-20
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_4NsvTI
+<<<<<<< .merge_file_7OOmkG
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_5vOEOB
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-07-20
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_4NsvTI
+>>>>>>> .merge_file_icjNEw
+=======
+>>>>>>> .merge_file_5vOEOB
 qmd: "notify documentazione conventions readme 📏 coding conventions index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -126,8 +143,8 @@ Modules/ModuleName/
 **Markdown**: lowercase with hyphens
 ```
 ✅ database-naming.md
-✅ getting-started.md
-✅ best-practices.md
+✅ ../getting-started.md
+✅ best-practices-3.md
 ❌ DatabaseNaming.md
 ❌ database_naming.md
 ❌ DATABASE-NAMING.md

@@ -3,7 +3,19 @@ title: "smsriver selection specific"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_qSnlwr
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_fKuKEB
+>>>>>>> laraxot/dev
 qmd: "smsriver selection specific"
 issues: []
 discussions: []

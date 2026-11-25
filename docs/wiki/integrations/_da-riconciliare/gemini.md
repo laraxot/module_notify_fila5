@@ -7,7 +7,19 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_V44p1W
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_Hu5bgH
+>>>>>>> laraxot/dev
 ---
 
 # Gemini Rules (Modular)
@@ -27,7 +39,11 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 ---
 **See also:**
 - [CLAUDE.md](./CLAUDE.md)
+<<<<<<< HEAD
 - [AGENTS.md](./AGENTS.md)
+=======
+- [agents-2.md](./agents-2.md)
+>>>>>>> laraxot/dev
 - [qwen.md](./qwen.md)
 
 *Ultimo aggiornamento: Aprile 2026*
@@ -36,6 +52,10 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 
 <!-- Merged from gemini.md, which collided with this file on case-insensitive filesystems. -->
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 ---
 title: "Gemini Rules (Modular)"
 type: concept
@@ -56,6 +76,11 @@ related:
   - "./action-plan-immediate.md"
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 # Gemini Rules (Modular)
 
 Questa documentazione è stata divisa in moduli per una gestione più efficiente del contesto.
@@ -73,7 +98,11 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 ---
 **See also:**
 - [CLAUDE.md](./CLAUDE.md)
+<<<<<<< HEAD
 - [AGENTS.md](./AGENTS.md)
+=======
+- [agents-2.md](./agents-2.md)
+>>>>>>> laraxot/dev
 - [qwen.md](./qwen.md)
 
 *Ultimo aggiornamento: Aprile 2026*

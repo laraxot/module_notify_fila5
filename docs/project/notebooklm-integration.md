@@ -3,7 +3,19 @@ title: "notebooklm integration"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_5fjZaF
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_KGqZ5s
+>>>>>>> laraxot/dev
 qmd: "notebooklm integration"
 issues: []
 discussions: []
@@ -262,7 +274,11 @@ Create these NotebookLM notebooks for Notify:
    - Use: Admin panel development
 
 4. **Project Documentation**
+<<<<<<< HEAD
    - Upload: Notify docs, AGENTS.md, .windsurfrules
+=======
+   - Upload: Notify docs, agents-2.md, .windsurfrules
+>>>>>>> laraxot/dev
    - Topics: laraxot, project, conventions
    - Use: Project-specific queries
 
@@ -403,6 +419,10 @@ python scripts/run.py ask_question.py \
 4. ⏳ Upload project documentation
 5. ⏳ Integrate with BMAD workflow
 6. ⏳ Store insights in OpenViking
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 
 ---
 
@@ -416,4 +436,12 @@ issues: []
 discussions: []
 **Last Updated**: 2026-03-30  
 **Status**: Ready for authentication and notebook creation
+<<<<<<< HEAD
 =======
+=======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev

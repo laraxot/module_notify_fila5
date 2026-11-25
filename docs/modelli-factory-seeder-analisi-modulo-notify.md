@@ -1,8 +1,17 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 ---
 title: "Analisi Modelli, Factory e Seeder - Modulo Notify"
 type: analysis
 qmd: "modelli factory seeder analisi notify"
 ---
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 # Analisi Modelli, Factory e Seeder - Modulo Notify
 
 ## Panoramica
@@ -270,11 +279,12 @@ Tutti i file factory devono essere validati con PHPStan livello 9:
 
 ### Documentazione Correlata
 - [Notification System](./notification_system.md)
-- [Email Templates](./email_templates.md)
+- [Email Templates](./email-templates-2.md)
 - [Multi-Channel Delivery](./multi_channel_delivery.md)
 - [Template Versioning](./template_versioning.md)
 
 ### Moduli Collegati
+<<<<<<< HEAD
 - [<nome progetto> Module](../../<nome progetto>/docs/modelli_factory_seeder_analisi.md) - Notifiche mediche
 =======
 - [<nome progetto> Module](../../<nome progetto>/docs/modelli_factory_seeder_analisi.md) - Notifiche mediche
@@ -294,6 +304,40 @@ Tutti i file factory devono essere validati con PHPStan livello 9:
 - [User Module](../../User/docs/modelli_factory_seeder_analisi.md) - Notifiche utente
 - [Media Module](../../Media/docs/modelli_factory_seeder_analisi.md) - Allegati notifiche
 - [Lang Module](../../Lang/docs/modelli_factory_seeder_analisi.md) - Localizzazione
+=======
+- [<nome progetto> Module](../../<nome progetto>/docs/modelli-factory-seeder-analisi-2.md) - Notifiche mediche
+<<<<<<< .merge_file_mkW9lQ
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_nOO0I6
+- [<nome progetto> Module](../../<nome progetto>/docs/modelli-factory-seeder-analisi-2.md) - Notifiche mediche
+- [<nome progetto> Module](../../<nome progetto>/docs/modelli-factory-seeder-analisi-2.md) - Notifiche mediche
+- [<nome progetto> Module](../../<nome progetto>/docs/modelli-factory-seeder-analisi-2.md) - Notifiche mediche
+- [<nome progetto> Module](../../<nome progetto>/docs/modelli-factory-seeder-analisi-2.md) - Notifiche mediche
+- [<nome progetto> Module](../../../../docs/modelli-factory-seeder-analisi-2.md) - Notifiche mediche
+- [<nome progetto> Module](../../<nome progetto>/docs/modelli-factory-seeder-analisi-2.md) - Notifiche mediche
+- [<nome progetto> Module](../../<nome progetto>/docs/modelli-factory-seeder-analisi-2.md) - Notifiche mediche
+- [<nome progetto> Module](../../<nome progetto>/docs/modelli-factory-seeder-analisi-2.md) - Notifiche mediche
+- [<nome progetto> Module](../../<nome progetto>/docs/modelli-factory-seeder-analisi-2.md) - Notifiche mediche
+- [<nome progetto> Module](../../<nome progetto>/docs/modelli-factory-seeder-analisi-2.md) - Notifiche mediche
+- [<nome progetto> Module](../../<nome progetto>/docs/modelli-factory-seeder-analisi-2.md) - Notifiche mediche
+<<<<<<< .merge_file_mkW9lQ
+<<<<<<< HEAD
+=======
+=======
+- [<nome progetto> Module](../../../../docs/modelli-factory-seeder-analisi-2.md) - Notifiche mediche
+- [<nome progetto> Module](../../<nome progetto>/docs/modelli-factory-seeder-analisi-2.md) - Notifiche mediche
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_nOO0I6
+- [User Module](../../User/docs/modelli-factory-seeder-analisi-3.md) - Notifiche utente
+- [Media Module](../../Media/docs/modelli-factory-seeder-analisi-2.md) - Allegati notifiche
+- [Lang Module](../../Lang/docs/modelli-factory-seeder-analisi-2.md) - Localizzazione
+>>>>>>> laraxot/dev
 
 ### Servizi Esterni
 - [Mailgun](https://www.mailgun.com/) - Email delivery service

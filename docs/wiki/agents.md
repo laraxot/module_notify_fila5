@@ -3,7 +3,19 @@ title: "agents"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_FclfId
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_kWilLf
+>>>>>>> laraxot/dev
 qmd: "agents"
 issues: []
 discussions: []
@@ -93,6 +105,10 @@ Themes/{Name}/docs/llm-wiki/
 **Required Schema**:
 
 ```yaml
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 ---
 qmd: "agents"
 issues: []
@@ -108,7 +124,15 @@ related:
   - concepts/related-concept.md
   - entities/some-entity.md
 ---
+<<<<<<< HEAD
 =======
+=======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ```
 
 **Field Definitions**:
@@ -479,7 +503,7 @@ git merge --no-ff wiki-experiments  # Preserve experiment history
 - [ ] Frontmatter schema is valid
 - [ ] Filename is lowercase-kebab-case.md
 - [ ] Page has at least 1 outgoing link
-- [ ] Index.md is updated (if new page)
+- [ ] index-2.md is updated (if new page)
 - [ ] Log.md is updated (if ingestion)
 - [ ] No content duplication (DRY)
 - [ ] Commit message follows format: `docs: {action} {description}`
@@ -489,7 +513,7 @@ git merge --no-ff wiki-experiments  # Preserve experiment history
 - [ ] All concepts extracted from source
 - [ ] Source summary created in wiki/sources/
 - [ ] Cross-references added to existing pages
-- [ ] Index.md updated
+- [ ] index-2.md updated
 - [ ] Log.md updated
 - [ ] Changes committed and pushed
 
@@ -509,6 +533,10 @@ git merge --no-ff wiki-experiments  # Preserve experiment history
 ### Example: Valid Wiki Page
 
 ```markdown
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 ---
 title: "LMSR Market Mechanics"
 type: concept
@@ -522,7 +550,15 @@ related:
   - entities/forecast-module.md
   - sources/karpathy-llm-wiki.md
 ---
+<<<<<<< HEAD
 =======
+=======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 
 # LMSR Market Mechanics
 
@@ -543,7 +579,7 @@ Logarithmic Market Scoring Rule (LMSR) is the core pricing mechanism...
 - [[concepts/normalisation-patterns]]
 ```
 
-### Example: Index.md Entry
+### Example: index-2.md Entry
 
 ```markdown
 # Wiki Index
@@ -604,5 +640,9 @@ Logarithmic Market Scoring Rule (LMSR) is the core pricing mechanism...
 
 - [Token Efficiency Religion](../token-efficiency-religion.md)
 - [Documentation Standards](../rules/docs-standards.md)
+<<<<<<< HEAD
 - [Multi-Agent Collaboration](../multi_agent_collaboration.md)
+=======
+- [Multi-Agent Collaboration](../multi-agent-collaboration-2.md)
+>>>>>>> laraxot/dev
 - [Karpathy's Original Gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)

@@ -3,8 +3,25 @@ title: "current work status"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_IHTdYm
+<<<<<<< .merge_file_VIjLXy
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_KYTpxB
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_IHTdYm
+>>>>>>> .merge_file_S82pCg
+=======
+>>>>>>> .merge_file_KYTpxB
 qmd: "current work status"
 issues: []
 discussions: []
@@ -33,14 +50,14 @@ Durante il lavoro di oggi sono state identificate due problematiche principali n
 
 ### 1. Per le Interfacce
 
-- Creato il documento `INTERFACES_IMPLEMENTATION_GUIDE.md` che fornisce una guida completa all'implementazione delle interfacce nel modulo Notify
+- Creato il documento `interfaces-implementation-guide-2.md` che fornisce una guida completa all'implementazione delle interfacce nel modulo Notify
 - Chiarito che l'implementazione attuale con interfacce in sottodirectory è corretta e deve essere mantenuta
 - Documentato il processo di risoluzione dei problemi comuni relativi alle interfacce
 
 ### 2. Per le Traduzioni
 
-- Creato il documento `TRANSLATION_CONVENTIONS_CLARIFICATION.md` che spiega la discrepanza tra le convenzioni generali e quelle specifiche del modulo Notify
-- Creato il documento `TRANSLATIONS_IMPLEMENTATION_STATUS.md` che fornisce una panoramica completa dello stato attuale dell'implementazione delle traduzioni
+- Creato il documento `translation-conventions-clarification-2.md` che spiega la discrepanza tra le convenzioni generali e quelle specifiche del modulo Notify
+- Creato il documento `translations-implementation-status-2.md` che fornisce una panoramica completa dello stato attuale dell'implementazione delle traduzioni
 - Aggiornate le regole in `.windsurf/rules/translation-conventions-notify.md` e `.cursor/rules/translation-conventions-notify.md`
 
 ## Prossimi Passi
@@ -63,12 +80,12 @@ Durante il lavoro di oggi sono state identificate due problematiche principali n
 ## Documentazione Creata/Aggiornata
 
 ### Interfacce
-- `./INTERFACES_IMPLEMENTATION_GUIDE.md`
-- `./INTERFACE_STRUCTURE_CLARIFICATION.md`
+- `interfaces-implementation-guide-2.md`
+- `interface-structure-clarification-2.md`
 
 ### Traduzioni
-- `./TRANSLATION_CONVENTIONS_CLARIFICATION.md`
-- `./TRANSLATIONS_IMPLEMENTATION_STATUS.md`
+- `translation-conventions-clarification-2.md`
+- `translations-implementation-status-2.md`
 - `../../../.windsurf/rules/translation-conventions-notify.md`
 - `../../../.cursor/rules/translation-conventions-notify.md`
 
@@ -100,14 +117,14 @@ Durante il lavoro di oggi sono state identificate due problematiche principali n
 
 ### 1. Per le Interfacce
 
-- Creato il documento `INTERFACES_IMPLEMENTATION_GUIDE.md` che fornisce una guida completa all'implementazione delle interfacce nel modulo Notify
+- Creato il documento `interfaces-implementation-guide-2.md` che fornisce una guida completa all'implementazione delle interfacce nel modulo Notify
 - Chiarito che l'implementazione attuale con interfacce in sottodirectory è corretta e deve essere mantenuta
 - Documentato il processo di risoluzione dei problemi comuni relativi alle interfacce
 
 ### 2. Per le Traduzioni
 
-- Creato il documento `TRANSLATION_CONVENTIONS_CLARIFICATION.md` che spiega la discrepanza tra le convenzioni generali e quelle specifiche del modulo Notify
-- Creato il documento `TRANSLATIONS_IMPLEMENTATION_STATUS.md` che fornisce una panoramica completa dello stato attuale dell'implementazione delle traduzioni
+- Creato il documento `translation-conventions-clarification-2.md` che spiega la discrepanza tra le convenzioni generali e quelle specifiche del modulo Notify
+- Creato il documento `translations-implementation-status-2.md` che fornisce una panoramica completa dello stato attuale dell'implementazione delle traduzioni
 - Aggiornate le regole in `.windsurf/rules/translation-conventions-notify.md` e `.cursor/rules/translation-conventions-notify.md`
 
 ## Prossimi Passi
@@ -130,12 +147,12 @@ Durante il lavoro di oggi sono state identificate due problematiche principali n
 ## Documentazione Creata/Aggiornata
 
 ### Interfacce
-- `./INTERFACES_IMPLEMENTATION_GUIDE.md`
-- `./INTERFACE_STRUCTURE_CLARIFICATION.md`
+- `interfaces-implementation-guide-2.md`
+- `interface-structure-clarification-2.md`
 
 ### Traduzioni
-- `./TRANSLATION_CONVENTIONS_CLARIFICATION.md`
-- `./TRANSLATIONS_IMPLEMENTATION_STATUS.md`
+- `translation-conventions-clarification-2.md`
+- `translations-implementation-status-2.md`
 - `../../../.windsurf/rules/translation-conventions-notify.md`
 - `../../../.cursor/rules/translation-conventions-notify.md`
 

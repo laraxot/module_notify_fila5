@@ -3,8 +3,25 @@ title: "conflict resolution mailtemplate"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_OG5Pfi
+<<<<<<< .merge_file_EnUZW6
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_t8umBp
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_OG5Pfi
+>>>>>>> .merge_file_sWy3qw
+=======
+>>>>>>> .merge_file_t8umBp
 qmd: "conflict resolution mailtemplate"
 issues: []
 discussions: []
@@ -78,9 +95,9 @@ Verificare che:
 
 ## Collegamenti
 - [Notify Module Documentation](README.md)
-- [SMS Implementation Guide](sms_implementation.md)
-- [Mail Templates Structure](mail_templates_structure.md)
-- [Translation Standards](translation_standards.md)
+- [SMS Implementation Guide](sms-implementation-2.md)
+- [Mail Templates Structure](mail-templates-structure-2.md)
+- [Translation Standards](translation-standards-2.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
@@ -152,9 +169,9 @@ Verificare che:
 
 ## Collegamenti
 - [Notify Module Documentation](README.md)
-- [SMS Implementation Guide](sms_implementation.md)
-- [Mail Templates Structure](mail_templates_structure.md)
-- [Translation Standards](translation_standards.md)
+- [SMS Implementation Guide](sms-implementation-2.md)
+- [Mail Templates Structure](mail-templates-structure-2.md)
+- [Translation Standards](translation-standards-2.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*

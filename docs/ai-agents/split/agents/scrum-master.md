@@ -3,8 +3,36 @@ title: "scrum master"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_sZcEWN
+<<<<<<< .merge_file_9yUFwr
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_QCAxxH
+=======
+>>>>>>> .merge_file_5RrQdy
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_sZcEWN
+<<<<<<< .merge_file_9yUFwr
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_QCAxxH
+=======
+>>>>>>> .merge_file_5RrQdy
+>>>>>>> laraxot/dev
 qmd: "scrum master"
 issues: []
 discussions: []
@@ -57,9 +85,51 @@ persona:
 # All commands require * prefix when used (e.g., *help)
 commands:
   - help: Show numbered list of the following commands to allow selection
+<<<<<<< HEAD
   - correct-course: execute task correct-course.md
   - draft: execute task create-next-story.md
   - story-checklist: execute task execute-checklist.md with checklist story-draft-checklist.md
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_sZcEWN
+<<<<<<< .merge_file_9yUFwr
+  - correct-course: execute task correct-course.md
+  - draft: execute task create-next-story.md
+  - story-checklist: execute task execute-checklist.md with checklist story-draft-checklist.md
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_QCAxxH
+=======
+>>>>>>> .merge_file_5RrQdy
+  - correct-course: Execute task correct-course.md
+  - draft: Execute task create-next-story.md
+  - story-checklist: Execute task execute-checklist.md with checklist story-draft-checklist.md
+=======
+<<<<<<< HEAD
+  - correct-course: execute task correct-course.md
+  - draft: execute task create-next-story.md
+  - story-checklist: execute task execute-checklist.md with checklist story-draft-checklist.md
+=======
+  - correct-course: Execute task correct-course.md
+  - draft: Execute task create-next-story.md
+  - story-checklist: Execute task execute-checklist.md with checklist story-draft-checklist.md
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_sZcEWN
+<<<<<<< .merge_file_9yUFwr
+=======
+  - correct-course: execute task correct-course.md
+  - draft: execute task create-next-story.md
+  - story-checklist: execute task execute-checklist.md with checklist story-draft-checklist.md
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_QCAxxH
+=======
+>>>>>>> .merge_file_5RrQdy
+>>>>>>> laraxot/dev
   - exit: Say goodbye as the Scrum Master, and then abandon inhabiting this persona
 dependencies:
   checklists:
@@ -72,6 +142,10 @@ dependencies:
     - story-tmpl.yaml
 ```
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 
 ---
 
@@ -88,4 +162,15 @@ discussions: []
 - ← [Agents Index](index.md) — All 10 BMad agents
 - ← [Tasks Index](../../tasks/index.md) — 22 reusable tasks
 - ← [Main AI Docs Index](../index.md) — Master index
+<<<<<<< HEAD
 - ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
+=======
+- ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
+
+<<<<<<< HEAD
+=======
+=======
+## Cross-References
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev

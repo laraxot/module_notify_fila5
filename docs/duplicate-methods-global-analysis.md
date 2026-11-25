@@ -3,8 +3,25 @@ title: "duplicate methods global analysis"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_ytnK2Y
+<<<<<<< .merge_file_T7bkyp
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_CnKE01
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_ytnK2Y
+>>>>>>> .merge_file_E0lsaH
+=======
+>>>>>>> .merge_file_CnKE01
 qmd: "duplicate methods global analysis"
 issues: []
 discussions: []

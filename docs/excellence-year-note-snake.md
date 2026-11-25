@@ -1,8 +1,81 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_vB6s7o
+<<<<<<< .merge_file_OwqzZD
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_yWe9lP
+=======
+>>>>>>> .merge_file_tofh2d
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 title: "excellence year note snake"
 created: 2026-11-23
 updated: 2026-11-23
+<<<<<<< HEAD
 qmd: "excellence year note snake"
+=======
+<<<<<<< HEAD
+qmd: "excellence year note snake"
+=======
+<<<<<<< .merge_file_vB6s7o
+<<<<<<< .merge_file_OwqzZD
+<<<<<<< HEAD
+---title: "excellence 2025"
+type: note
+tags: [documentation]
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_yWe9lP
+=======
+>>>>>>> .merge_file_tofh2d
+=======
+>>>>>>> laraxot/dev
+---title: "excellence 2025"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+<<<<<<< .merge_file_vB6s7o
+<<<<<<< .merge_file_OwqzZD
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_yWe9lP
+=======
+>>>>>>> .merge_file_tofh2d
+qmd: "excellence 2025"
+issues: []
+discussions: []
+superseded_by: excellence.md
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_vB6s7o
+<<<<<<< .merge_file_OwqzZD
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_yWe9lP
+=======
+>>>>>>> .merge_file_tofh2d
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 # 🏆 FIXCITY - ECCELLENZA 2025
@@ -11,19 +84,71 @@ qmd: "excellence year note snake"
 **Status**: 🚀 BEST IN CLASS  
 **Obiettivo**: Piattaforma #1 per gestione segnalazioni urbane in Italia  
 
+<<<<<<< HEAD
 ## 🎯 VISIONE
 
+=======
+<<<<<<< HEAD
+## 🎯 VISIONE
+
+=======
+<<<<<<< .merge_file_vB6s7o
+<<<<<<< .merge_file_OwqzZD
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_yWe9lP
+=======
+>>>>>>> .merge_file_tofh2d
+---
+
+title: "excellence 2025"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "excellence 2025"
+issues: []
+discussions: []
+## 🎯 VISIONE
+
+FixCity è la piattaforma enterprise leader per la gestione delle segnalazioni urbane, progettata per essere:
+- **La più accessibile**: 100% AGID compliant
+- **La più sicura**: PHPStan Level 9, 2FA, SSO
+- **La più scalabile**: Architettura modulare, API-first
+- **La più documentata**: 90%+ coverage documentazione
+- **La più performante**: < 200ms response time
+
+---
+
+<<<<<<< .merge_file_vB6s7o
+<<<<<<< .merge_file_OwqzZD
+<<<<<<< HEAD
+=======
+=======
+## 🎯 VISIONE
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_yWe9lP
+=======
+>>>>>>> .merge_file_tofh2d
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## ✅ LAVORO COMPLETATO (2025-10-01)
 
 ### 📚 Documentazione Strategica (5 documenti)
 1. ✅ **DOCUMENTATION_STATUS.md** - Monitoraggio completo stato docs
-2. ✅ **DOCUMENTATION_INDEX.md** - Indice navigabile 400+ pagine
-3. ✅ **QUICK_START.md** - Onboarding sviluppatori < 30 minuti
-4. ✅ **PROJECT_COMPLETION_STATUS.md** - Tracking avanzamento
+2. ✅ **documentation-index.md** - Indice navigabile 400+ pagine
+3. ✅ **quick-start-2.md** - Onboarding sviluppatori < 30 minuti
+4. ✅ **project-completion-status-2.md** - Tracking avanzamento
 5. ✅ **EXCELLENCE_2025.md** - Questo documento
 
 ### 🎫 Modulo Fixcity - ECCELLENZA (90%)
-- ✅ **API.md** - REST API completa con 15+ endpoints
+- ✅ **api-2.md** - REST API completa con 15+ endpoints
 - ✅ **USER_GUIDE.md** - Guida cittadini 15 sezioni
 - ✅ **ADMIN_GUIDE.md** - Guida admin 18 sezioni
 - ✅ **ROADMAP_2025.md** - Timeline dettagliata Q4 2025-Q2 2026
@@ -32,8 +157,40 @@ qmd: "excellence year note snake"
 ### 👥 Modulo User - ECCELLENZA (92%)
 - ✅ **2FA_GUIDE.md** - Implementazione 2FA completa (NEW)
 - ✅ **SSO_GUIDE.md** - SAML 2.0 + OIDC completo (NEW)
+<<<<<<< HEAD
 - ✅ **ROADMAP.md** - Timeline Q4 2025-Q1 2026
-- 📋 **API.md** - Authentication API (TODO)
+=======
+<<<<<<< HEAD
+- ✅ **roadmap.md** - Timeline Q4 2025-Q1 2026
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_vB6s7o
+<<<<<<< .merge_file_OwqzZD
+<<<<<<< HEAD
+- ✅ **roadmap.md** - Timeline Q4 2025-Q1 2026
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_yWe9lP
+=======
+>>>>>>> .merge_file_tofh2d
+- ✅ **ROADMAP.md** - Timeline Q4 2025-Q1 2026
+=======
+- ✅ **roadmap.md** - Timeline Q4 2025-Q1 2026
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_vB6s7o
+<<<<<<< .merge_file_OwqzZD
+=======
+- ✅ **ROADMAP.md** - Timeline Q4 2025-Q1 2026
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_yWe9lP
+=======
+>>>>>>> .merge_file_tofh2d
+>>>>>>> laraxot/dev
+- 📋 **api-2.md** - Authentication API (TODO)
 
 ### 🎨 Tema Sixteen - ECCELLENZA (78%)
 - ✅ **ROADMAP_2025.md** - Timeline aggiornata
@@ -394,9 +551,15 @@ FixCity è orgogliosamente open source:
 ## 📚 RISORSE
 
 ### Documentazione
+<<<<<<< HEAD
 - **[DOCUMENTATION_INDEX.md](./documentation_index.md)** - Indice completo
 - **[QUICK_START.md](./quick_start.md)** - Guida rapida
 - **[PROJECT_COMPLETION_STATUS.md](./project_completion_status.md)** - Status
+=======
+- **[documentation-index.md](./documentation-index-2.md)** - Indice completo
+- **[quick-start-2.md](./quick-start-2.md)** - Guida rapida
+- **[project-completion-status-2.md](./project-completion-status-2.md)** - Status
+>>>>>>> laraxot/dev
 
 ### Moduli Principali
 - **[Fixcity Docs](./laravel/Modules/Fixcity/docs/)** - Core business
@@ -404,9 +567,57 @@ FixCity è orgogliosamente open source:
 - **[Sixteen Docs](./laravel/Themes/Sixteen/docs/)** - Frontend theme
 
 ### API
+<<<<<<< HEAD
 - **[Fixcity API](./laravel/Modules/Fixcity/docs/api.md)** - REST API
 - **[User 2FA](./laravel/Modules/User/docs/2fa_guide.md)** - 2FA Guide
 - **[User SSO](./laravel/Modules/User/docs/sso_guide.md)** - SSO Guide
+=======
+<<<<<<< HEAD
+- **[Fixcity API](./laravel/Modules/Fixcity/docs/api.md)** - REST API
+- **[User 2FA](./laravel/Modules/User/docs/2fa_guide.md)** - 2FA Guide
+- **[User SSO](./laravel/Modules/User/docs/sso_guide.md)** - SSO Guide
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_vB6s7o
+<<<<<<< .merge_file_OwqzZD
+- **[Fixcity API](./laravel/Modules/Fixcity/docs/api.md)** - REST API
+- **[User 2FA](./laravel/Modules/User/docs/2fa_guide.md)** - 2FA Guide
+- **[User SSO](./laravel/Modules/User/docs/sso_guide.md)** - SSO Guide
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_yWe9lP
+=======
+>>>>>>> .merge_file_tofh2d
+- **[Fixcity API](./laravel/Modules/Fixcity/docs/api-2.md)** - REST API
+- **[User 2FA](./laravel/Modules/User/docs/2FA_GUIDE.md)** - 2FA Guide
+- **[User SSO](./laravel/Modules/User/docs/SSO_GUIDE.md)** - SSO Guide
+=======
+<<<<<<< HEAD
+- **[Fixcity API](./laravel/Modules/Fixcity/docs/api.md)** - REST API
+- **[User 2FA](./laravel/Modules/User/docs/2fa_guide.md)** - 2FA Guide
+- **[User SSO](./laravel/Modules/User/docs/sso_guide.md)** - SSO Guide
+=======
+- **[Fixcity API](./laravel/Modules/Fixcity/docs/api-2.md)** - REST API
+- **[User 2FA](./laravel/Modules/User/docs/2FA_GUIDE.md)** - 2FA Guide
+- **[User SSO](./laravel/Modules/User/docs/SSO_GUIDE.md)** - SSO Guide
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_vB6s7o
+<<<<<<< .merge_file_OwqzZD
+=======
+- **[Fixcity API](./laravel/Modules/Fixcity/docs/api.md)** - REST API
+- **[User 2FA](./laravel/Modules/User/docs/2fa_guide.md)** - 2FA Guide
+- **[User SSO](./laravel/Modules/User/docs/sso_guide.md)** - SSO Guide
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_yWe9lP
+=======
+>>>>>>> .merge_file_tofh2d
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 
 ---
 

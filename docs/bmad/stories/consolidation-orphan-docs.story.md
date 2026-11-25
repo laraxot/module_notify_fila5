@@ -5,9 +5,35 @@ status: active
 module: Notify
 scope: documentation
 bmad_version: 1.0
+<<<<<<< HEAD
 updated: 2026-11-23
 created: 2026-11-23
 qmd: "consolidation orphan story notify document"
+=======
+<<<<<<< HEAD
+updated: 2026-11-23
+created: 2026-11-23
+qmd: "consolidation orphan story notify document"
+=======
+<<<<<<< .merge_file_p1BfCE
+<<<<<<< .merge_file_vcq2kw
+updated: 2026-11-23
+created: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_wj6vGQ
+<<<<<<< HEAD
+updated: 2026-10-06
+=======
+updated: 2026-11-23
+created: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_p1BfCE
+>>>>>>> .merge_file_qkvO58
+=======
+>>>>>>> .merge_file_wj6vGQ
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 # BMAD Story: Consolidate Orphan .md Files in Notify Docs
@@ -44,7 +70,7 @@ Audit showed 443+ orphan .md files in `/laravel/Modules/Notify/docs/` (root leve
 
 ### Phase 1: Duplicate & Stub Removal
 - Removed 19 files (304 → 285)
-  - Exact duplicates: DIAMOND_COVERAGE_REPORT.md, README-PHASE-1-EXECUTION.md, README_ANALISI_DUPLICATI.md
+  - Exact duplicates: DIAMOND_COVERAGE_REPORT.md, readme-phase-1-execution-2.md, README_ANALISI_DUPLICATI.md
   - Stub files: .md, -repos.md, -todo.md
   - Versioned duplicates: analisi-completa-1/2, phpstan-analysis variants
   - Backups: INDEX.md.bak

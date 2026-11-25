@@ -7,7 +7,19 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_hKDxoZ
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_ANG7MT
+>>>>>>> laraxot/dev
 ---
 
 # Best Practices per Migrazioni JSON
@@ -218,9 +230,13 @@ protected function rollback(): void
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Documentazione Migrazioni](./migration_rules.md)
+=======
+- [Documentazione Migrazioni](./migration-rules-2.md)
+>>>>>>> laraxot/dev
 - [Documentazione Migrazioni](./migration-rules.md)
-- [Gestione Errori](./error_handling.md)
+- [Gestione Errori](../../User/docs/error-handling-2.md)
 - [Best Practices Database](./database_best_practices.md)
 
 ## Note Importanti

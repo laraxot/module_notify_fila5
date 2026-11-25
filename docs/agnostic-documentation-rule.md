@@ -3,8 +3,25 @@ title: "Agnostic Documentation Rule"
 type: rule
 tags: [agnostic, documentation, rule]
 created: 2026-07-14
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_YK1cDK
+<<<<<<< .merge_file_OLDhoi
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_rV9KAN
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_YK1cDK
+>>>>>>> .merge_file_oyT3P9
+=======
+>>>>>>> .merge_file_rV9KAN
 qmd: "agnostic-documentation-rule agnostic documentation rule"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -13,14 +30,38 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_YK1cDK
+<<<<<<< .merge_file_OLDhoi
+>>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+=======
+<<<<<<< HEAD
+=======
   - "./acronym-naming-conventions.md"
+>>>>>>> laraxot/dev
   - "./acronym-naming-conventions-2.md"
+>>>>>>> .merge_file_oyT3P9
+=======
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "./acronym-naming-conventions-2.md"
+>>>>>>> .merge_file_rV9KAN
+  - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -159,7 +200,7 @@ Before committing documentation changes, verify:
 
 ## Related Documents
 
-- [Documentation Standards](../../../docs/documentation_standards.md)
+- [Documentation Standards](../../../docs/documentation-standards-2.md)
 - [Module Development Guidelines](./module-development.md)
 - [Naming Conventions](./naming-conventions.md)
 
@@ -178,7 +219,7 @@ Modules/
 │   └── docs/
 │       ├── README.md              # Generic CMS module docs
 │       ├── pages-content-blocks.md  # No "FixCity" references
-│       └── content-management.md  # Project-agnostic
+│       └── content-management-2.md  # Project-agnostic
 └── User/
     └── docs/
         └── README.md              # Generic user management docs

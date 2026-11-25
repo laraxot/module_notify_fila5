@@ -3,7 +3,19 @@ title: "strategies"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_Saz2RX
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_LGzUPK
+>>>>>>> laraxot/dev
 qmd: "strategies"
 issues: []
 discussions: []
@@ -259,10 +271,18 @@ php artisan translation:extract
 
 ## Collegamenti
 
+<<<<<<< HEAD
 - [Best Practices](./best-practices.md)
+=======
+- [Best Practices](../../../../../Activity/docs/best-practices-3.md)
+>>>>>>> laraxot/dev
 - [Filament Translations](../filament/translations.md)
 - [Troubleshooting Translations](../../troubleshooting/errors/translation-errors.md)
 - [Module Translations](../../modules/lang/)
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 
 ---
 
@@ -276,3 +296,14 @@ issues: []
 discussions: []
 *Ultimo aggiornamento: Agosto 2025*
 *Fonte: laravel/Modules/Lang/docs/TRANSLATION_STRATEGIES.md* 
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_Saz2RX
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_LGzUPK
+>>>>>>> laraxot/dev

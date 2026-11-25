@@ -3,8 +3,36 @@ title: "firebase"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_6JBAVk
+updated: 2026-11-23
+=======
+=======
+<<<<<<< .merge_file_AlwG3h
+<<<<<<< .merge_file_c0EyTk
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_8ebMaY
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+>>>>>>> .merge_file_ShVwbO
+=======
+<<<<<<< .merge_file_AlwG3h
+>>>>>>> .merge_file_rou8QC
+=======
+>>>>>>> .merge_file_8ebMaY
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 qmd: "firebase"
 issues: []
 discussions: []

@@ -3,8 +3,25 @@ title: "conflict resolution recordnotification"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_GkPcP6
+<<<<<<< .merge_file_du1Yrv
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_ZuVb0p
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_GkPcP6
+>>>>>>> .merge_file_0mNW8i
+=======
+>>>>>>> .merge_file_ZuVb0p
 qmd: "conflict resolution recordnotification"
 issues: []
 discussions: []
@@ -88,7 +105,11 @@ Verificare che:
 ## Collegamenti
 - [Notify Module Documentation](README.md)
 - [RecordNotification Implementation](notifications/record_notification.md)
+<<<<<<< HEAD
 - [SpatieEmail Integration](spatie_email_usage_guide.md)
+=======
+- [SpatieEmail Integration](spatie-email-usage-guide-2.md)
+>>>>>>> laraxot/dev
 - [SpatieEmail Integration](spatie-email-usage-guide.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/conflict-resolution-guidelines.md)
 
@@ -171,7 +192,11 @@ Verificare che:
 ## Collegamenti
 - [Notify Module Documentation](README.md)
 - [RecordNotification Implementation](notifications/record_notification.md)
+<<<<<<< HEAD
 - [SpatieEmail Integration](spatie_email_usage_guide.md)
+=======
+- [SpatieEmail Integration](spatie-email-usage-guide-2.md)
+>>>>>>> laraxot/dev
 - [SpatieEmail Integration](spatie-email-usage-guide.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 

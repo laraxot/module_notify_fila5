@@ -3,14 +3,30 @@ title: "STATE: Notify Platform"
 type: concept
 tags: [state]
 created: 2026-07-14
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_1Ho3nM
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_SdBkrM
+>>>>>>> laraxot/dev
 qmd: "state state: laraxot platform"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./2-1-1-plan.md"
   - "./2-1-context.md"
+<<<<<<< HEAD
   - "./AGENTS.md"
+=======
+  - "./agents-2.md"
+>>>>>>> laraxot/dev
   - "./ai-agent-lessons-learned.md"
   - "./ai-skills-and-plugins-complete.md"
   - "./commit-message.md"

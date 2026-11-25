@@ -3,7 +3,14 @@ title: "phpstan analysis early cycle"
 superseded_by: ../../phpstan-analysis.md
 created: 2026-11-23
 updated: 2026-11-23
+<<<<<<< HEAD
 qmd: "phpstan analysis early cycle"
+=======
+<<<<<<< HEAD
+qmd: "phpstan analysis early cycle"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 # Analisi PHPStan Completa - Gennaio 2025
@@ -22,7 +29,11 @@ Documentazione completa dell'analisi e correzione di tutti gli errori PHPStan ne
 ### 1. Modulo Cms
 - **File modificati**: 4
 - **Errori risolti**: 8
+<<<<<<< HEAD
 - **Documentazione**: [Cms PHPStan Fixes](../laravel/Modules/Cms/docs/phpstan-fixes-gennaio-2025.md)
+=======
+- **Documentazione**: [Cms PHPStan Fixes](../laravel/Modules/Cms/docs/phpstan-fixes-gennaio-2.md)
+>>>>>>> laraxot/dev
 
 **Principali correzioni**:
 - Controlli `is_object()` per metodi dinamici
@@ -51,7 +62,11 @@ Documentazione completa dell'analisi e correzione di tutti gli errori PHPStan ne
 ### 4. Modulo User
 - **File modificati**: 3
 - **Errori risolti**: 8
+<<<<<<< HEAD
 - **Documentazione**: [User PHPStan Fixes](../laravel/Modules/User/docs/phpstan-fixes-gennaio-2025.md)
+=======
+- **Documentazione**: [User PHPStan Fixes](../laravel/Modules/User/docs/phpstan-fixes-gennaio-4.md)
+>>>>>>> laraxot/dev
 
 **Principali correzioni**:
 - Controlli `property_exists()` e `method_exists()`

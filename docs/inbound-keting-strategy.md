@@ -3,7 +3,19 @@ title: "inbound keting strategy"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_3chaqN
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_BFDZhh
+>>>>>>> laraxot/dev
 qmd: "inbound keting strategy"
 issues: []
 discussions: []
@@ -13,6 +25,10 @@ discussions: []
 **Module**: Notify
 **Scope**: Strategia inbound marketing per lead generation
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 ---
 
 title: "inbound keting strategy"
@@ -29,6 +45,13 @@ Il sito target ha una base di inbound marketing decente con lead magnets e newsl
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+## 📋 Sommario Esecutivo
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## 🎯 Funnel di Conversione Inbound
 
 ### Stage 1: Attract (Attrazione)

@@ -3,7 +3,19 @@ title: "gsd bmad comprehensive guide"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_dLOkkn
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_ZaaKZO
+>>>>>>> laraxot/dev
 qmd: "gsd bmad comprehensive guide"
 issues: []
 discussions: []
@@ -17,6 +29,10 @@ discussions: []
 > **Stato**: ✅ Attivo e verificato  
 > **Versione**: 2.0 (GSD v1.26.0 + BMAD v6)
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 ---
 
 title: "gsd bmad comprehensive guide"
@@ -40,6 +56,13 @@ discussions: []
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+## 📖 Indice
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Introduzione
 
 ### Perché GSD + BMAD?
@@ -190,9 +213,15 @@ Ogni task: Contesto fresco (200k token) → Qualità costante ✅
 ```
 .planning/
 ├── PROJECT.md           # Visione (sempre caricata)
+<<<<<<< HEAD
 ├── REQUIREMENTS.md      # Requisiti v1/v2
 ├── roadmap.md           # Fasi + dipendenze
 ├── STATE.md             # Decisioni, blocker, memoria
+=======
+├── requirements-2.md      # Requisiti v1/v2
+├── roadmap.md           # Fasi + dipendenze
+├── state-2.md             # Decisioni, blocker, memoria
+>>>>>>> laraxot/dev
 ├── research/
 │   ├── STACK.md         # Stack tecnologico
 │   ├── FEATURES.md      # Feature research
@@ -397,7 +426,7 @@ Più agenti AI ricevono lo stesso task (es. da `bashscripts/ai/gsd.txt`).
 cat docs/project/gsd-and-bmad-workflow.md
 
 # 2. Verifica stato corrente
-cat .planning/STATE.md
+cat .planning/state-2.md
 
 # 3. Controlla coordinamento
 cat docs/project/gsd-agent-coordination.md
@@ -409,8 +438,8 @@ git pull origin dev
 #### 2. Durante il Lavoro
 
 ```bash
-# Aggiorna STATE.md con progress
-echo "## In Progress\n\nWorking on: [task]\nAgent: [name]\nTime: $(date)" >> .planning/STATE.md
+# Aggiorna state-2.md con progress
+echo "## In Progress\n\nWorking on: [task]\nAgent: [name]\nTime: $(date)" >> .planning/state-2.md
 
 # Commit frequenti e atomici
 git add .
@@ -421,8 +450,8 @@ git push origin dev
 #### 3. Dopo Completamento
 
 ```bash
-# Aggiorna STATE.md
-echo "## Complete\n\nCompleted by: [agent]\nNext: [next step]" >> .planning/STATE.md
+# Aggiorna state-2.md
+echo "## Complete\n\nCompleted by: [agent]\nNext: [next step]" >> .planning/state-2.md
 
 # Aggiorna coordinamento
 cat docs/project/gsd-agent-coordination.md
@@ -435,17 +464,17 @@ cat docs/project/gsd-agent-coordination.md
 Agent 1 (Researcher):
   Task: Research & Architecture
   Output: .planning/research/*.md
-  ↓ commit + STATE.md update
+  ↓ commit + state-2.md update
 
 Agent 2 (Architect):
   Task: Design architecture
-  Output: Architecture decisions in STATE.md
-  ↓ commit + STATE.md update
+  Output: Architecture decisions in state-2.md
+  ↓ commit + state-2.md update
 
 Agent 3 (Planner):
   Task: Create phase plans
   Output: phase-N-PLAN.md files
-  ↓ commit + STATE.md update
+  ↓ commit + state-2.md update
 
 Agent 4+ (Executors - paralleli):
   Task: Implement plans in waves
@@ -455,7 +484,7 @@ Agent 4+ (Executors - paralleli):
 Agent N (Verifier):
   Task: Verify deliverables
   Output: phase-N-UAT.md
-  ↓ commit + STATE.md update
+  ↓ commit + state-2.md update
 ```
 
 ### Communication via Git
@@ -471,12 +500,16 @@ Commit Messages:
 - "feat: add price chart component"
 - "test: verify phase 1 complete"
 
-STATE.md:
+state-2.md:
 - Decisioni architetturali
 - Blocker identificati
 - Next steps chiari
 
+<<<<<<< HEAD
 summary.md:
+=======
+summary-2.md:
+>>>>>>> laraxot/dev
 - Cosa è successo nella fase
 - Cosa è cambiato
 - Lessons learned
@@ -516,7 +549,7 @@ git pull origin dev
 git diff HEAD  # Vedi cambiamenti recenti
 
 # Se conflitto potenziale
-echo "Working on: [file]" >> .planning/STATE.md
+echo "Working on: [file]" >> .planning/state-2.md
 
 # DOPO aver modificato
 git add .
@@ -607,7 +640,7 @@ Per usare BMAD agents:
 
 **MAI** scrivere codice prima di:
 1. Leggere `gsd-and-bmad-workflow.md`
-2. Verificare `.planning/STATE.md`
+2. Verificare `.planning/state-2.md`
 3. Capire architecture decisions
 4. Avere piano chiaro
 
@@ -635,7 +668,7 @@ xyz7890 feat: added user registration, email, password, login, etc.
 
 # Ma tu devi:
 git pull origin dev  # Latest code
-cat .planning/STATE.md  # Current state
+cat .planning/state-2.md  # Current state
 cat docs/project/gsd-and-bmad-workflow.md  # Workflow
 ```
 
@@ -659,7 +692,7 @@ cat docs/project/gsd-and-bmad-workflow.md  # Workflow
 
 **SEMPRE**:
 1. Leggi coordination docs prima di iniziare
-2. Aggiorna STATE.md con tuo progress
+2. Aggiorna state-2.md con tuo progress
 3. Non duplicare lavoro di altri agenti
 4. Usa Git per comunicare (commit messages chiari)
 5. Fai handoff pulito se ti fermi
@@ -683,7 +716,7 @@ npx get-shit-done-cc --claude --global --force
 
 ```bash
 # Verifica che GSD stia usando fresh context
-cat .planning/STATE.md  # Deve essere aggiornato
+cat .planning/state-2.md  # Deve essere aggiornato
 
 # Resetta context
 rm -rf .planning/

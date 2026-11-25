@@ -3,7 +3,23 @@ title: "Base <nome progetto> Fila5 — project.md"
 type: concept
 tags: [project]
 created: 2026-07-14
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-11-23
+=======
+<<<<<<< .merge_file_zzMRUV
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_xjYQW0
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 qmd: "project base <nome progetto> fila5 — project.md"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
@@ -12,9 +28,30 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-notify-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_zzMRUV
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+  - "./acronym-naming-conventions.md"
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_xjYQW0
+>>>>>>> laraxot/dev
+  - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 

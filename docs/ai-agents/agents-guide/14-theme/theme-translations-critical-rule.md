@@ -3,8 +3,25 @@ title: "theme translations critical rule"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_RrLjBT
+<<<<<<< .merge_file_Amu1VD
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_gLJjEE
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_RrLjBT
+>>>>>>> .merge_file_ZIpNq8
+=======
+>>>>>>> .merge_file_gLJjEE
 qmd: "theme translations critical rule"
 issues: []
 discussions: []

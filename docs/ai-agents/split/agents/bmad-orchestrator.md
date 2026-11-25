@@ -3,7 +3,19 @@ title: "bmad orchestrator"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_OoEBwk
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_BrmhEO
+>>>>>>> laraxot/dev
 qmd: "bmad orchestrator"
 issues: []
 discussions: []
@@ -153,6 +165,10 @@ dependencies:
     - workflow-management.md
 ```
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 
 ---
 
@@ -169,4 +185,15 @@ discussions: []
 - ← [Agents Index](index.md) — All 10 BMad agents
 - ← [Tasks Index](../../tasks/index.md) — 22 reusable tasks
 - ← [Main AI Docs Index](../index.md) — Master index
+<<<<<<< HEAD
 - ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
+=======
+- ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
+
+<<<<<<< HEAD
+=======
+=======
+## Cross-References
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev

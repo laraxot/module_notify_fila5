@@ -3,8 +3,25 @@ title: "📚 DOCS MONITORING SYSTEM - Sistema di Monitoraggio Documentazione"
 type: concept
 tags: [docs, monitoring, system]
 created: 2026-07-14
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_P5qg17
+<<<<<<< .merge_file_SCPxZa
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_Ax4mnU
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_P5qg17
+>>>>>>> .merge_file_zzpkxz
+=======
+>>>>>>> .merge_file_Ax4mnU
 qmd: "docs-monitoring-system 📚 docs monitoring system - sistema di monitoraggio documentazione"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -13,14 +30,38 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_P5qg17
+<<<<<<< .merge_file_SCPxZa
+>>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+=======
+<<<<<<< HEAD
+=======
   - "./acronym-naming-conventions.md"
+>>>>>>> laraxot/dev
   - "./acronym-naming-conventions-2.md"
+>>>>>>> .merge_file_zzpkxz
+=======
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "./acronym-naming-conventions-2.md"
+>>>>>>> .merge_file_Ax4mnU
+  - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -185,7 +226,7 @@ find . -name "*.md" -exec sed -i 's/Laravel 11/Laravel 12/g' {} \;
 2. **README.md** (moduli principali)
 3. **performance-issues.md** (Fixcity, User)
 4. **phpstan-fixes-report.md** (Fixcity, User)
-5. **filament_4x_upgrade_report.md** (tutti i moduli)
+5. **filament-4x-upgrade-report-2.md** (tutti i moduli)
 
 ### ⚡ **High Priority**
 1. **API Documentation** (Fixcity, User, Geo)

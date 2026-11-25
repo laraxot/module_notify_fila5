@@ -7,7 +7,29 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_s0g8pg
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_C8392X
+updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_s0g8pg
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_C8392X
+>>>>>>> laraxot/dev
 status: draft
 ---
 
@@ -52,25 +74,52 @@ Supporta template dinamici, allegati binari, multi-canale e integrazione complet
 ### Guide Complete
 
 #### Email System
-- **[Email Attachments Usage](./email-sending/attachments_usage.md)** ⭐  
+- **[Email Attachments Usage](./email-sending/attachments-usage-2.md)** ⭐  
   Guida completa agli allegati email (path e binary data)
 
 - **[Spatie Mail Templates Deep Dive](./spatie-database-mail-templates-deep-dive.md)**  
   Sistema template email database
 
+<<<<<<< HEAD
 - **[Email Layouts Best Practices](mail-templates/email_layouts_best_practices.md)**  
 - **[Email Layouts Best Practices](./mail-templates/email_layouts_best_practices.md)**  
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_s0g8pg
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_C8392X
+- **[Email Layouts Best Practices](mail-templates/email-layouts-best-practices-2.md)**  
+- **[Email Layouts Best Practices](./mail-templates/email-layouts-best-practices-2.md)**  
+=======
+<<<<<<< .merge_file_S1yKcA
+- **[Email Layouts Best Practices](mail-templates/email-layouts-best-practices-2.md)**  
+=======
+- **[Email Layouts Best Practices](mail-templates/email-layouts-best-practices-2.md)**  
+<<<<<<< .merge_file_s0g8pg
+- **[Email Layouts Best Practices](./mail-templates/email-layouts-best-practices-2.md)**  
+>>>>>>> .merge_file_3naZmG
+>>>>>>> laraxot/dev
+=======
+- **[Email Layouts Best Practices](mail-templates/email-layouts-best-practices-2.md)**  
+- **[Email Layouts Best Practices](./mail-templates/email-layouts-best-practices-2.md)**  
+=======
+- **[Email Layouts Best Practices](./mail-templates/email-layouts-best-practices-2.md)**  
+>>>>>>> .merge_file_3naZmG
+>>>>>>> .merge_file_C8392X
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   Best practices layout email
 
 #### Notifications
-- **[Notifications Implementation Guide](./notifications/notifications_implementation_guide.md)**  
+- **[Notifications Implementation Guide](./notifications/notifications-implementation-guide-2.md)**  
   Come implementare notifiche custom
 
 - **[RecordNotification Usage](./notifications/record-notification.md)**  
   Notifiche basate su record Eloquent
 
 #### SMS & WhatsApp
-- **[WhatsApp Provider Architecture](./whatsapp_provider_architecture.md)**  
+- **[WhatsApp Provider Architecture](./whatsapp-provider-architecture-2.md)**  
   Architettura provider WhatsApp
 
 ---
@@ -107,7 +156,7 @@ Modules/Notify/
 └── docs/                                 # Documentazione
     ├── README.md                         ⭐ QUESTO FILE
     ├── email-sending/
-    │   └── attachments_usage.md
+    │   └── attachments-usage-2.md
     └── notifications/
         └── record-notification.md
 ```
@@ -274,15 +323,60 @@ Notification::route('mail', 'to@example.com')->notify($notify);
 ### Documentazione Interna
 
 #### Email System
+<<<<<<< HEAD
 - [Email Layouts Best Practices](mail-templates/email_layouts_best_practices.md)
 - [Spatie Mail Templates Structure](mail-templates/spatie_mail_templates_structure.md)
 - [Email Troubleshooting](email-sending/email_troubleshooting.md)
 - [Email Layouts Best Practices](./mail-templates/email_layouts_best_practices.md)
 - [Spatie Mail Templates Structure](./mail-templates/spatie_mail_templates_structure.md)
 - [Email Troubleshooting](./email-sending/email_troubleshooting.md)
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_s0g8pg
+- [Email Layouts Best Practices](./mail-templates/email-layouts-best-practices-2.md)
+- [Spatie Mail Templates Structure](./mail-templates/spatie-mail-templates-structure-2.md)
+- [Email Troubleshooting](./email-sending/email-troubleshooting-2.md)
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_C8392X
+=======
+<<<<<<< .merge_file_S1yKcA
+- [Email Layouts Best Practices](mail-templates/email-layouts-best-practices-2.md)
+- [Spatie Mail Templates Structure](mail-templates/spatie-mail-templates-structure-2.md)
+- [Email Troubleshooting](email-sending/email-troubleshooting-2.md)
+=======
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_s0g8pg
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_C8392X
+- [Email Layouts Best Practices](mail-templates/email-layouts-best-practices-2.md)
+- [Spatie Mail Templates Structure](mail-templates/spatie-mail-templates-structure-2.md)
+- [Email Troubleshooting](email-sending/email-troubleshooting-2.md)
+- [Email Layouts Best Practices](./mail-templates/email-layouts-best-practices-2.md)
+- [Spatie Mail Templates Structure](./mail-templates/spatie-mail-templates-structure-2.md)
+- [Email Troubleshooting](./email-sending/email-troubleshooting-2.md)
+<<<<<<< HEAD
+<<<<<<< .merge_file_s0g8pg
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_3naZmG
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_3naZmG
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_C8392X
+>>>>>>> laraxot/dev
 
 #### Notifications
-- [Notifications Implementation Guide](./notifications/notifications_implementation_guide.md)
+- [Notifications Implementation Guide](./notifications/notifications-implementation-guide-2.md)
 - [Notification Management Business Logic](./notifications/notification-management-business-logic.md)
 
 ---

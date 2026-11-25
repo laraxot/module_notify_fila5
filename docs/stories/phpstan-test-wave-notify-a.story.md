@@ -14,7 +14,14 @@ related:
   - ../../../Xot/docs/stories/phpstan-test-wave-regression.story.md
   - ./phpstan-test-wave-notify-b.story.md
   - ./4.29.notify-services-to-actions.story.md
+<<<<<<< HEAD
 qmd: "phpstan test wave notify story lane"
+=======
+<<<<<<< HEAD
+qmd: "phpstan test wave notify story lane"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 # PHPStan test wave Notify, lane notify-a
@@ -83,4 +90,8 @@ Nessun test e' stato neutralizzato con `->skip()`: la forma allineata dell'8 ott
 ## Note di processo
 
 - Una modifica a `tests/TestCase.php` (aggiunta di `notifyThemeForThemeable`) e' stata scritta subito dopo la mia precedente scrittura dello stesso file, quando il gate dei 120 secondi dava SKIP per il mio stesso mtime: nessuna scrittura altrui rilevata, file riletto e verificato prima e dopo.
+<<<<<<< HEAD
 - Docs aggiornate: vedi `00-INDEX.md` (link a questa story), `sms-driver-enum-translations.md` (nota sullo stato reale), `filament.md` (chiamata `handle()`).
+=======
+- Docs aggiornate: vedi `00-INDEX.md` (link a questa story), `sms-driver-enum-translations-2.md` (nota sullo stato reale), `filament-3.md` (chiamata `handle()`).
+>>>>>>> laraxot/dev

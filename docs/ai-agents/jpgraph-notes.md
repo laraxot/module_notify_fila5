@@ -3,8 +3,25 @@ title: "jpgraph notes"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_vwWz0e
+<<<<<<< .merge_file_orM5S0
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_YtJSyS
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_vwWz0e
+>>>>>>> .merge_file_HyYdgs
+=======
+>>>>>>> .merge_file_YtJSyS
 qmd: "jpgraph notes"
 issues: []
 discussions: []

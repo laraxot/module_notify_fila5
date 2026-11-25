@@ -3,7 +3,19 @@ title: "send email fix"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_2z0N5i
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_ovzag8
+>>>>>>> laraxot/dev
 qmd: "send email fix"
 issues: []
 discussions: []

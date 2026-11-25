@@ -3,7 +3,19 @@ title: "super admin setup fix 2025 10 15"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_ZR0W8Q
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_aMDF6W
+>>>>>>> laraxot/dev
 qmd: "super admin setup fix 2025 10 15"
 issues: []
 discussions: []
@@ -376,7 +388,7 @@ Questa è la **terza implementazione** della giornata:
 
 ### Modulo User
 - [Setup Super Admin - Guida Dettagliata](../Modules/User/docs/setup-super-admin.md)
-- [Roles & Permissions](../Modules/User/docs/roles-permissions.md)
+- [Roles & Permissions](../../User/docs/roles-permissions-2.md)
 - [User Module README](../Modules/User/docs/README.md)
 
 ### Root Progetto

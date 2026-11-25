@@ -4,7 +4,29 @@ type: index
 tags: [notify, docs, project]
 module: Notify
 created: 2026-07-20
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_8gFSEy
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_7byXVg
+updated: 2026-07-20
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_8gFSEy
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_7byXVg
+>>>>>>> laraxot/dev
 qmd: "notify documentazione project readme 📁 project documentation index index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -44,11 +66,58 @@ This directory contains project-wide configuration and setup documentation for t
 
 | File | Description | Category |
 |------|-------------|----------|
+<<<<<<< HEAD
 | [`AGENTS.md`](agents.md) | AI agents configuration | AI |
 | [`AI_AGENT_LESSONS_LEARNED.md`](ai_agent_lessons_learned.md) | AI agent learnings | AI |
 | [`AI_SKILLS_AND_PLUGINS_COMPLETE.md`](ai_skills_and_plugins_complete.md) | AI skills setup | AI |
 | [`COMMIT_MESSAGE.md`](commit_message.md) | Commit message guidelines | Git |
 | [`VITE_FIX_AND_EXECUTION_PLAN.md`](vite_fix_and_execution_plan.md) | Vite build fixes | Build |
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_8gFSEy
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_7byXVg
+| [`agents-2.md`](agents.md) | AI agents configuration | AI |
+| [`ai-agent-lessons-learned-2.md`](ai-agent-lessons-learned-2.md) | AI agent learnings | AI |
+| [`ai-skills-and-plugins-complete-2.md`](ai-skills-and-plugins-complete-2.md) | AI skills setup | AI |
+| [`commit-message-2.md`](commit-message-2.md) | Commit message guidelines | Git |
+| [`vite-fix-and-execution-plan-2.md`](vite_fix_and_execution_plan.md) | Vite build fixes | Build |
+<<<<<<< .merge_file_8gFSEy
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_7byXVg
+>>>>>>> laraxot/dev
+| [`agents-2.md`](agents-2.md) | AI agents configuration | AI |
+| [`ai-agent-lessons-learned-2.md`](ai-agent-lessons-learned-2.md) | AI agent learnings | AI |
+| [`ai-skills-and-plugins-complete-2.md`](ai-skills-and-plugins-complete-2.md) | AI skills setup | AI |
+| [`commit-message-2.md`](commit-message-2.md) | Commit message guidelines | Git |
+| [`vite-fix-and-execution-plan-2.md`](vite-fix-and-execution-plan-2.md) | Vite build fixes | Build |
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_8gFSEy
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_7byXVg
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 
 ### Infrastructure
 
@@ -60,26 +129,95 @@ This directory contains project-wide configuration and setup documentation for t
 
 | File | Description | Category |
 |------|-------------|----------|
+<<<<<<< HEAD
 | [`2-1-1-PLAN.md`](2-1-1-plan.md) | Sprint planning | Planning |
 | [`2-1-CONTEXT.md`](2-1-context.md) | Project context | Planning |
 | [`PROJECT.md`](project.md) | Project overview | Planning |
 | [`REQUIREMENTS.md`](requirements.md) | Requirements | Planning |
 | [`roadmap.md`](roadmap.md) | Project roadmap | Planning |
 | [`STATE.md`](state.md) | Current state | Planning |
+=======
+| [`2-1-1-plan-2.md`](2-1-1-plan.md) | Sprint planning | Planning |
+| [`2-1-context-2.md`](2-1-context.md) | Project context | Planning |
+| [`project-2.md`](project.md) | Project overview | Planning |
+| [`requirements-2.md`](requirements.md) | Requirements | Planning |
+| [`roadmap.md`](roadmap.md) | Project roadmap | Planning |
+| [`state-2.md`](state.md) | Current state | Planning |
+>>>>>>> laraxot/dev
 
 ### Philosophy
 
 | File | Description | Category |
 |------|-------------|----------|
 | [`philosophy.md`](philosophy.md) | Project philosophy | Guidelines |
+<<<<<<< HEAD
 | [`NOTIFY_IMPROVEMENT_PLAN.md`](notify_improvement_plan.md) | Improvement plan | Planning |
 | [`NOTIFY_IMPROVEMENT_START_HERE.md`](notify_improvement_start_here.md) | Where to start | Planning |
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_8gFSEy
+| [`NOTIFY_IMPROVEMENT_PLAN.md`](notify_improvement_plan.md) | Improvement plan | Planning |
+| [`NOTIFY_IMPROVEMENT_START_HERE.md`](notify_improvement_start_here.md) | Where to start | Planning |
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_7byXVg
+| [`NOTIFY_IMPROVEMENT_PLAN.md`](NOTIFY_IMPROVEMENT_PLAN.md) | Improvement plan | Planning |
+| [`NOTIFY_IMPROVEMENT_START_HERE.md`](NOTIFY_IMPROVEMENT_START_HERE.md) | Where to start | Planning |
+=======
+<<<<<<< HEAD
+| [`NOTIFY_IMPROVEMENT_PLAN.md`](notify_improvement_plan.md) | Improvement plan | Planning |
+| [`NOTIFY_IMPROVEMENT_START_HERE.md`](notify_improvement_start_here.md) | Where to start | Planning |
+=======
+| [`NOTIFY_IMPROVEMENT_PLAN.md`](NOTIFY_IMPROVEMENT_PLAN.md) | Improvement plan | Planning |
+| [`NOTIFY_IMPROVEMENT_START_HERE.md`](NOTIFY_IMPROVEMENT_START_HERE.md) | Where to start | Planning |
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_8gFSEy
+=======
+| [`NOTIFY_IMPROVEMENT_PLAN.md`](notify_improvement_plan.md) | Improvement plan | Planning |
+| [`NOTIFY_IMPROVEMENT_START_HERE.md`](notify_improvement_start_here.md) | Where to start | Planning |
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_7byXVg
+>>>>>>> laraxot/dev
 
 ### Integrations
 
 | File | Description | Category |
 |------|-------------|----------|
+<<<<<<< HEAD
 | [`NOTEBOOKLM_SETUP_COMPLETE.md`](notebooklm_setup_complete.md) | NotebookLM setup | AI |
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_8gFSEy
+| [`notebooklm-setup-complete-2.md`](notebooklm-setup-complete-2.md) | NotebookLM setup | AI |
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+| [`notebooklm-setup-complete-2.md`](notebooklm-setup-complete-2.md) | NotebookLM setup | AI |
+=======
+<<<<<<< HEAD
+| [`notebooklm-setup-complete-2.md`](notebooklm-setup-complete-2.md) | NotebookLM setup | AI |
+=======
+| [`notebooklm-setup-complete-2.md`](notebooklm-setup-complete-2.md) | NotebookLM setup | AI |
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+| [`notebooklm-setup-complete-2.md`](notebooklm-setup-complete-2.md) | NotebookLM setup | AI |
+=======
+| [`notebooklm-setup-complete-2.md`](notebooklm-setup-complete-2.md) | NotebookLM setup | AI |
+=======
+<<<<<<< HEAD
+| [`notebooklm-setup-complete-2.md`](notebooklm-setup-complete-2.md) | NotebookLM setup | AI |
+=======
+| [`notebooklm-setup-complete-2.md`](notebooklm-setup-complete-2.md) | NotebookLM setup | AI |
+>>>>>>> .merge_file_7byXVg
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 | [`notebooklm-integration.md`](notebooklm-integration.md) | NotebookLM integration | AI |
 
 ---
@@ -140,10 +278,55 @@ echo "127.0.0.1 laraxot.local" | sudo tee -a /etc/hosts
 - [`vhost-configuration.md`](vhost-configuration.md) - Apache vhost setup
 
 **AI & Agents:**
+<<<<<<< HEAD
 - [`AGENTS.md`](agents.md)
 - [`AI_AGENT_LESSONS_LEARNED.md`](ai_agent_lessons_learned.md)
 - [`AI_SKILLS_AND_PLUGINS_COMPLETE.md`](ai_skills_and_plugins_complete.md)
 - [`NOTEBOOKLM_SETUP_COMPLETE.md`](notebooklm_setup_complete.md)
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_8gFSEy
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_7byXVg
+- [`agents-2.md`](agents.md)
+- [`ai-agent-lessons-learned-2.md`](ai-agent-lessons-learned-2.md)
+- [`ai-skills-and-plugins-complete-2.md`](ai-skills-and-plugins-complete-2.md)
+- [`notebooklm-setup-complete-2.md`](notebooklm-setup-complete-2.md)
+<<<<<<< .merge_file_8gFSEy
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_7byXVg
+>>>>>>> laraxot/dev
+- [`agents-2.md`](agents-2.md)
+- [`ai-agent-lessons-learned-2.md`](ai-agent-lessons-learned-2.md)
+- [`ai-skills-and-plugins-complete-2.md`](ai-skills-and-plugins-complete-2.md)
+- [`notebooklm-setup-complete-2.md`](notebooklm-setup-complete-2.md)
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_8gFSEy
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_7byXVg
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 - [`notebooklm-integration.md`](notebooklm-integration.md)
 
 **Configuration:**
@@ -151,6 +334,7 @@ echo "127.0.0.1 laraxot.local" | sudo tee -a /etc/hosts
 - [`kilo-configuration.md`](kilo-configuration.md)
 
 **Planning:**
+<<<<<<< HEAD
 - [`PROJECT.md`](project.md)
 - [`REQUIREMENTS.md`](requirements.md)
 - [`roadmap.md`](roadmap.md)
@@ -166,6 +350,64 @@ echo "127.0.0.1 laraxot.local" | sudo tee -a /etc/hosts
 - [`philosophy.md`](philosophy.md)
 - [`NOTIFY_IMPROVEMENT_PLAN.md`](notify_improvement_plan.md)
 - [`NOTIFY_IMPROVEMENT_START_HERE.md`](notify_improvement_start_here.md)
+=======
+- [`project-2.md`](project.md)
+- [`requirements-2.md`](requirements.md)
+- [`roadmap.md`](roadmap.md)
+- [`state-2.md`](state.md)
+- [`2-1-1-plan-2.md`](2-1-1-plan.md)
+- [`2-1-context-2.md`](2-1-context.md)
+
+**Development:**
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_8gFSEy
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_7byXVg
+- [`commit-message-2.md`](commit-message-2.md)
+- [`vite-fix-and-execution-plan-2.md`](vite_fix_and_execution_plan.md)
+
+**Philosophy:**
+- [`philosophy.md`](philosophy.md)
+- [`NOTIFY_IMPROVEMENT_PLAN.md`](notify_improvement_plan.md)
+- [`NOTIFY_IMPROVEMENT_START_HERE.md`](notify_improvement_start_here.md)
+<<<<<<< .merge_file_8gFSEy
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_7byXVg
+>>>>>>> laraxot/dev
+- [`commit-message-2.md`](commit-message-2.md)
+- [`vite-fix-and-execution-plan-2.md`](vite-fix-and-execution-plan-2.md)
+
+**Philosophy:**
+- [`philosophy.md`](philosophy.md)
+- [`NOTIFY_IMPROVEMENT_PLAN.md`](NOTIFY_IMPROVEMENT_PLAN.md)
+- [`NOTIFY_IMPROVEMENT_START_HERE.md`](NOTIFY_IMPROVEMENT_START_HERE.md)
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_8gFSEy
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_7byXVg
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 
 ---
 
@@ -176,8 +418,39 @@ echo "127.0.0.1 laraxot.local" | sudo tee -a /etc/hosts
 1. Create markdown file in this directory
 2. Add to this index under appropriate category
 3. Update main index: [`../index.md`](../index.md)
+<<<<<<< HEAD
 4. Update modules index: [`../../Modules/docs/DOCUMENTATION_INDEX.md`](../../Modules/docs/documentation_index.md)
 5. Update themes index: [`../../Themes/docs/DOCUMENTATION_INDEX.md`](../../Themes/docs/documentation_index.md)
+=======
+<<<<<<< HEAD
+4. Update modules index: [`../../Modules/docs/documentation-index.md`](../../Modules/docs/documentation-index.md)
+5. Update themes index: [`../../../docs/documentation-index.md`](../../../docs/documentation-index.md)
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_8gFSEy
+<<<<<<< HEAD
+4. Update modules index: [`../../Modules/docs/documentation-index.md`](../../Modules/docs/documentation-index.md)
+5. Update themes index: [`../../../docs/documentation-index.md`](../../../docs/documentation-index.md)
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_7byXVg
+4. Update modules index: [`../../Modules/docs/documentation-index.md`](../../Modules/docs/documentation-index-2.md)
+5. Update themes index: [`../../../docs/documentation-index.md`](../../Themes/docs/documentation-index-2.md)
+=======
+4. Update modules index: [`../../Modules/docs/documentation-index.md`](../../Modules/docs/documentation-index.md)
+5. Update themes index: [`../../../docs/documentation-index.md`](../../../docs/documentation-index.md)
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_8gFSEy
+=======
+4. Update modules index: [`../../Modules/docs/documentation-index.md`](../../Modules/docs/documentation-index-2.md)
+5. Update themes index: [`../../../docs/documentation-index.md`](../../Themes/docs/documentation-index-2.md)
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_7byXVg
+>>>>>>> laraxot/dev
 
 ### Review Schedule
 

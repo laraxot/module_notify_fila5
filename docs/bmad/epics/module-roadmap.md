@@ -4,8 +4,25 @@ type: epic
 status: active
 module: Notify
 created: 2026-09-28
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_0vzcir
+<<<<<<< .merge_file_R9rW6J
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_SoqgI3
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-28
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_0vzcir
+>>>>>>> .merge_file_57xZXN
+=======
+>>>>>>> .merge_file_SoqgI3
 qmd: "Notify epic roadmap qualità architettura test documentazione"
 ---
 # Notify — epic roadmap

@@ -3,7 +3,19 @@ title: "docs governance"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_928FjF
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_jXfd09
+>>>>>>> laraxot/dev
 qmd: "docs governance"
 issues: []
 discussions: []
@@ -84,7 +96,7 @@ Indexes should be shallow and forecastable.
 
 When an agent needs context, read in this order:
 
-1. `AGENTS.md`
+1. `agents-2.md`
 2. relevant root index in `docs/`, `laravel/Modules/docs/`, `laravel/Themes/docs/`, or `bashscripts/docs/`
 3. the target module or theme `README.md`
 4. the specific topic file

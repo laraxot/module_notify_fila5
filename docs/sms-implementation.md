@@ -3,7 +3,19 @@ title: "sms implementation"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_Z2Xe3E
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_2Jro6B
+>>>>>>> laraxot/dev
 qmd: "sms implementation"
 issues: []
 discussions: []

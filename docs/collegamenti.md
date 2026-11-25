@@ -3,8 +3,25 @@ title: "collegamenti"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_rEVMIM
+<<<<<<< .merge_file_cejQcd
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_EtTHiC
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_rEVMIM
+>>>>>>> .merge_file_hdYtYS
+=======
+>>>>>>> .merge_file_EtTHiC
 qmd: "collegamenti"
 issues: []
 discussions: []

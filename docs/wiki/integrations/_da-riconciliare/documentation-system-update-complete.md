@@ -7,7 +7,29 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_DfbayF
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_PgClY9
+updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_DfbayF
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PgClY9
+>>>>>>> laraxot/dev
 status: draft
 ---
 
@@ -70,7 +92,7 @@ Notify Fila5 Documentation (7,299 files)
 <nome progetto> Fila5 Documentation (7,299 files)
 │
 ├── 📄 Master Index
-│   └── docs/MODULE_DOCS_INDEX.md (THIS FILE)
+│   └── ../../../module-docs-index-2.md (THIS FILE)
 │
 ├── 📁 BMad Output (9 files)
 │   ├── _bmad-output/index.md
@@ -193,7 +215,11 @@ Notify Fila5 Documentation (7,299 files)
 
 | File | Purpose | Lines |
 |------|---------|-------|
+<<<<<<< HEAD
 | `docs/MODULE_DOCS_INDEX.md` | Master documentation index | 400+ |
+=======
+| `../../../module-docs-index-2.md` | Master documentation index | 400+ |
+>>>>>>> laraxot/dev
 | `Themes/Sixteen/docs/layout-architecture-map.md` | Layout navigation map | 350+ |
 | `Themes/Sixteen/docs/layout-fix-complete-bmad.md` | Layout fix summary | 400+ |
 | `Themes/Sixteen/docs/VITE_MANIFEST_FIX_COMPLETE.md` | Vite build fix | 300+ |
@@ -230,15 +256,73 @@ export default defineConfig({
 **Why This is Correct:**
 
 1. **Build Target:** `./public` (local theme public folder)
+<<<<<<< HEAD
 2. niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 2. **Nessuna copia:** `public_html/themes/Sixteen` e' un symlink a `laravel/Themes/Sixteen/public` (`npm run copy` obsoleto)
+=======
+<<<<<<< HEAD
+2. niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+2. **Nessuna copia:** `public_html/themes/Sixteen` e' un symlink a `laravel/Themes/Sixteen/public` (`npm run copy` obsoleto)
+=======
+<<<<<<< .merge_file_DfbayF
+<<<<<<< HEAD
+<<<<<<< HEAD
+2. niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+2. **Nessuna copia:** `public_html/themes/Sixteen` e' un symlink a `laravel/Themes/Sixteen/public` (`npm run copy` obsoleto)
+=======
+=======
+>>>>>>> .merge_file_PgClY9
+<<<<<<< .merge_file_AV087S
+2. **Copy Step:** `symlink public_html/themes (npm run copy obsoleto)` copies to `../../public_html/themes/Sixteen/`
+2. **Nessuna copia:** `public_html/themes/Sixteen` e' un symlink a `laravel/Themes/Sixteen/public` (`npm run copy` obsoleto)
+=======
+2. niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+>>>>>>> .merge_file_2yp5g8
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_DfbayF
+=======
+2. niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PgClY9
+>>>>>>> laraxot/dev
 3. **Manifest Location:** Both locations have manifest.json after build
 4. **Laravel Vite:** Reads from `public_html/themes/Sixteen/manifest.json`
 
 **Build Flow:**
 ```
+<<<<<<< HEAD
 niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
 resources/ → Vite Build → public/ ← symlink ← public_html/themes/Sixteen
+=======
+<<<<<<< HEAD
+niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+resources/ → Vite Build → public/ ← symlink ← public_html/themes/Sixteen
+=======
+<<<<<<< .merge_file_DfbayF
+<<<<<<< HEAD
+<<<<<<< HEAD
+niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+resources/ → Vite Build → public/ ← symlink ← public_html/themes/Sixteen
+=======
+=======
+>>>>>>> .merge_file_PgClY9
+<<<<<<< .merge_file_AV087S
+resources/ → Vite Build → public/ → symlink public_html/themes (npm run copy obsoleto) → public_html/themes/Sixteen/
+resources/ → Vite Build → public/ ← symlink ← public_html/themes/Sixteen
+=======
+niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+>>>>>>> .merge_file_2yp5g8
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_DfbayF
+=======
+niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_PgClY9
+>>>>>>> laraxot/dev
 ```
 
 ---
@@ -404,8 +488,13 @@ Start at theme index:
 
 ### Finding Documentation
 
+<<<<<<< HEAD
 1. **Start Here:** [docs/MODULE_DOCS_INDEX.md](docs/MODULE_DOCS_INDEX.md)
 1. **Start Here:** [docs/MODULE_DOCS_INDEX.md](../../../module_docs_index.md)
+=======
+1. **Start Here:** [../../../module-docs-index-2.md](../../../module-docs-index-2.md)
+1. **Start Here:** [../../../module-docs-index-2.md](../../../module-docs-index-3.md)
+>>>>>>> laraxot/dev
 2. **Navigate to:** Module or theme category
 3. **Use Search:** Ctrl+F for keywords
 4. **Follow Links:** Cross-references guide you
@@ -429,8 +518,13 @@ Start at theme index:
 
 ## 📋 Related Documents
 
+<<<<<<< HEAD
 - [Master Index](docs/MODULE_DOCS_INDEX.md) - Central navigation
 - [Master Index](../../../module_docs_index.md) - Central navigation
+=======
+- [Master Index](../../../module-docs-index-2.md) - Central navigation
+- [Master Index](../../../module-docs-index-3.md) - Central navigation
+>>>>>>> laraxot/dev
 - [BMad Workflow](_bmad-output/BMAD-WORKFLOW-COMPLETE.md) - BMad summary
 - [Layout Architecture](Themes/Sixteen/docs/layout-architecture.md) - Theme layouts
 - [Vite Manifest Fix](Themes/Sixteen/docs/VITE_MANIFEST_FIX_COMPLETE.md) - Build fix

@@ -43,10 +43,17 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
+<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "_da-riconciliare/absolute-completion-100.md"
+  - "../../acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -99,11 +106,11 @@ reference/ → 12 files
 docs/
 ├── guides/
 │   ├── notification_system.md
-│   ├── getting_started.md
+│   ├── ../../getting-started.md
 │   ├── advanced_topics.md
 │   └── performance-optimization-2.md
 ├── channels/
-│   ├── email-notifications.md
+│   ├── email-notifications-2.md
 │   ├── sms_notifications.md
 │   ├── push_notifications.md
 │   └── webhook_notifications.md
@@ -130,7 +137,7 @@ docs/
 └── reference/
     ├── api_reference.md
     ├── configuration.md
-    ├── database_schema.md
+    ├── database-schema-2.md
     └;-> command_reference.md
 ```
 
@@ -166,7 +173,14 @@ docs/
 
 *Consolidated from: `optimization-analysis.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## 🎯 Principi Applicati: DRY + KISS + SOLID + ROBUST + Laraxot
 
 ### 📊 Stato Attuale
@@ -234,14 +248,28 @@ class NotificationTemplateCache
 ---
 *Stato: 🟡 Funzionale ma Necessita Reliability Enhancement*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 ## optimization-recommendations-1
 
-*Consolidated from: `optimization-recommendations-1.md`*
+*Consolidated from: `optimization-recommendations-1-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## 🎯 Stato Attuale e Problemi Critici
 
 ### ❌ PROBLEMI CRITICI IDENTIFICATI
@@ -304,7 +332,7 @@ Notify/docs/
 ├── core/
 │   ├── architecture.md
 │   ├── configuration.md
-│   └── best-practices.md
+│   └── best-practices-3.md
 ├── channels/
 │   ├── email.md
 │   ├── sms.md
@@ -312,7 +340,7 @@ Notify/docs/
 │   ├── whatsapp.md
 │   └── firebase.md
 ├── templates/
-│   ├── email-templates.md
+│   ├── email-templates-2.md
 │   ├── template-system.md
 │   └── spatie-integration.md
 ├── testing/
@@ -320,7 +348,7 @@ Notify/docs/
 │   ├── factory-usage.md
 │   └── business-logic-tests.md
 ├── integration/
-│   ├── filament-integration.md
+│   ├── filament-integration-3.md
 │   ├── providers.md
 │   └── tailwind-integration.md
 └── troubleshooting/
@@ -339,7 +367,7 @@ Notify/docs/
 - **Email**: 15+ file → `channels/email.md`
 - **SMS**: 10+ file → `channels/sms.md`
 - **Testing**: 8+ file → `testing/testing-guidelines.md`
-- **Filament**: 12+ file → `integration/filament-integration.md`
+- **Filament**: 12+ file → `../../../../Lang/docs/filament-integration-3.md`
 
 ### 3. Miglioramenti Codice (NORMALE - 1-2 giorni)
 
@@ -463,7 +491,11 @@ php artisan notify:benchmark
 
 ## Collegamenti
 
+<<<<<<< HEAD
 - [Linee Guida Riusabilità](reusability_guidelines.md)
+=======
+- [Linee Guida Riusabilità](reusability-guidelines-2.md)
+>>>>>>> laraxot/dev
 - [Piano Implementazione](../../../../docs/module_reusability_implementation_plan.md)
 - [Script Controllo](../../../bashscripts/check_module_reusability.sh)
 
@@ -486,10 +518,17 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
+<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "_da-riconciliare/absolute-completion-100.md"
+  - "../../acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -561,7 +600,7 @@ Notify/docs/
 ├── core/
 │   ├── architecture.md
 │   ├── configuration.md  
-│   └── best-practices.md
+│   └── best-practices-3.md
 ├── channels/
 │   ├── email.md
 │   ├── sms.md
@@ -569,7 +608,7 @@ Notify/docs/
 │   ├── whatsapp.md
 │   └── firebase.md
 ├── templates/
-│   ├── email-templates.md
+│   ├── email-templates-2.md
 │   ├── template-system.md
 │   └── spatie-integration.md
 ├── testing/
@@ -577,7 +616,7 @@ Notify/docs/
 │   ├── factory-usage.md
 │   └── business-logic-tests.md
 ├── integration/
-│   ├── filament-integration.md
+│   ├── filament-integration-3.md
 │   ├── providers.md
 │   └── tailwind-integration.md
 └── troubleshooting/
@@ -596,7 +635,7 @@ Notify/docs/
 - **Email**: 15+ file → `channels/email.md`
 - **SMS**: 10+ file → `channels/sms.md`  
 - **Testing**: 8+ file → `testing/testing-guidelines.md`
-- **Filament**: 12+ file → `integration/filament-integration.md`
+- **Filament**: 12+ file → `../../../../Lang/docs/filament-integration-3.md`
 
 ### 3. Miglioramenti Codice (NORMALE - 1-2 giorni)
 
@@ -732,7 +771,14 @@ php artisan notify:benchmark
 
 *Consolidated from: `optimization-recommendations.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## 🎯 Stato Attuale e Problemi Critici
 
 ### ❌ PROBLEMI CRITICI IDENTIFICATI
@@ -795,7 +841,7 @@ Notify/docs/
 ├── core/
 │   ├── architecture.md
 │   ├── configuration.md
-│   └── best-practices.md
+│   └── best-practices-3.md
 ├── channels/
 │   ├── email.md
 │   ├── sms.md
@@ -803,7 +849,7 @@ Notify/docs/
 │   ├── whatsapp.md
 │   └── firebase.md
 ├── templates/
-│   ├── email-templates.md
+│   ├── email-templates-2.md
 │   ├── template-system.md
 │   └── spatie-integration.md
 ├── testing/
@@ -811,7 +857,7 @@ Notify/docs/
 │   ├── factory-usage.md
 │   └── business-logic-tests.md
 ├── integration/
-│   ├── filament-integration.md
+│   ├── filament-integration-3.md
 │   ├── providers.md
 │   └── tailwind-integration.md
 └── troubleshooting/
@@ -830,7 +876,7 @@ Notify/docs/
 - **Email**: 15+ file → `channels/email.md`
 - **SMS**: 10+ file → `channels/sms.md`
 - **Testing**: 8+ file → `testing/testing-guidelines.md`
-- **Filament**: 12+ file → `integration/filament-integration.md`
+- **Filament**: 12+ file → `../../../../Lang/docs/filament-integration-3.md`
 
 ### 3. Miglioramenti Codice (NORMALE - 1-2 giorni)
 
@@ -954,7 +1000,11 @@ php artisan notify:benchmark
 
 ## Collegamenti
 
+<<<<<<< HEAD
 - [Linee Guida Riusabilità](reusability_guidelines.md)
+=======
+- [Linee Guida Riusabilità](reusability-guidelines-2.md)
+>>>>>>> laraxot/dev
 - [Piano Implementazione](../../../../docs/module_reusability_implementation_plan.md)
 - [Script Controllo](../../../bashscripts/check_module_reusability.sh)
 
@@ -1023,7 +1073,7 @@ Notify/docs/
 ├── core/
 │   ├── architecture.md
 │   ├── configuration.md
-│   └── best-practices.md
+│   └── best-practices-3.md
 ├── channels/
 │   ├── email.md
 │   ├── sms.md
@@ -1031,7 +1081,7 @@ Notify/docs/
 │   ├── whatsapp.md
 │   └── firebase.md
 ├── templates/
-│   ├── email-templates.md
+│   ├── email-templates-2.md
 │   ├── template-system.md
 │   └── spatie-integration.md
 ├── testing/
@@ -1039,7 +1089,7 @@ Notify/docs/
 │   ├── factory-usage.md
 │   └── business-logic-tests.md
 ├── integration/
-│   ├── filament-integration.md
+│   ├── filament-integration-3.md
 │   ├── providers.md
 │   └── tailwind-integration.md
 └── troubleshooting/
@@ -1058,7 +1108,7 @@ Notify/docs/
 - **Email**: 15+ file → `channels/email.md`
 - **SMS**: 10+ file → `channels/sms.md`
 - **Testing**: 8+ file → `testing/testing-guidelines.md`
-- **Filament**: 12+ file → `integration/filament-integration.md`
+- **Filament**: 12+ file → `../../../../Lang/docs/filament-integration-3.md`
 
 ### 3. Miglioramenti Codice (NORMALE - 1-2 giorni)
 
@@ -1182,7 +1232,11 @@ php artisan notify:benchmark
 
 ## Collegamenti
 
+<<<<<<< HEAD
 - [Linee Guida Riusabilità](reusability_guidelines.md)
+=======
+- [Linee Guida Riusabilità](reusability-guidelines-2.md)
+>>>>>>> laraxot/dev
 - [Piano Implementazione](../../../../docs/module_reusability_implementation_plan.md)
 - [Script Controllo](../../../bashscripts/check_module_reusability.sh)
 
@@ -1194,7 +1248,14 @@ php artisan notify:benchmark
 
 *Consolidated from: `optimization.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## 🎯 Principi Applicati: DRY + KISS + SOLID + ROBUST + Laraxot
 
 ### 📊 Stato Attuale
@@ -1262,14 +1323,28 @@ class NotificationTemplateCache
 ---
 *Stato: 🟡 Funzionale ma Necessita Reliability Enhancement*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 ## optimization_analysis
 
 *Consolidated from: `optimization_analysis.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## current state analysis
 - **total md files**: 644
 - **significant duplication**: multiple notification system documentation versions
@@ -1317,11 +1392,11 @@ reference/ → 12 files
 docs/
 ├── guides/
 │   ├── notification_system.md
-│   ├── getting_started.md
+│   ├── ../../getting-started.md
 │   ├── advanced_topics.md
 │   └── performance_optimization.md
 ├── channels/
-│   ├── email_notifications.md
+│   ├── email-notifications-2.md
 │   ├── sms_notifications.md
 │   ├── push_notifications.md
 │   └── webhook_notifications.md
@@ -1348,7 +1423,7 @@ docs/
 └── reference/
     ├── api_reference.md
     ├── configuration.md
-    ├── database_schema.md
+    ├── database-schema-2.md
     └;-> command_reference.md
 ```
 
@@ -1384,7 +1459,14 @@ docs/
 
 *Consolidated from: `optimization_recommendations.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 > ⚠️ **Historical Document**: Questo documento contiene riferimenti a progetti legacy (<nome progetto>) non più presenti nel codebase. Le raccomandazioni di ottimizzazione rimangono valide, ma adattare al contesto del progetto corrente (ptvx).
 
 ## 🎯 Stato Attuale e Problemi Critici
@@ -1455,7 +1537,7 @@ Notify/docs/
 │   ├── architecture.md
 │   ├── configuration.md
 │   ├── configuration.md  
-│   └── best-practices.md
+│   └── best-practices-3.md
 ├── channels/
 │   ├── email.md
 │   ├── sms.md
@@ -1463,7 +1545,7 @@ Notify/docs/
 │   ├── whatsapp.md
 │   └── firebase.md
 ├── templates/
-│   ├── email-templates.md
+│   ├── email-templates-2.md
 │   ├── template-system.md
 │   └── spatie-integration.md
 ├── testing/
@@ -1471,7 +1553,7 @@ Notify/docs/
 │   ├── factory-usage.md
 │   └── business-logic-tests.md
 ├── integration/
-│   ├── filament-integration.md
+│   ├── filament-integration-3.md
 │   ├── providers.md
 │   └── tailwind-integration.md
 └── troubleshooting/
@@ -1491,7 +1573,7 @@ Notify/docs/
 - **SMS**: 10+ file → `channels/sms.md`
 - **SMS**: 10+ file → `channels/sms.md`  
 - **Testing**: 8+ file → `testing/testing-guidelines.md`
-- **Filament**: 12+ file → `integration/filament-integration.md`
+- **Filament**: 12+ file → `../../../../Lang/docs/filament-integration-3.md`
 
 ### 3. Miglioramenti Codice (NORMALE - 1-2 giorni)
 
@@ -1616,7 +1698,11 @@ php artisan notify:benchmark
 
 ## Collegamenti
 
+<<<<<<< HEAD
 - [Linee Guida Riusabilità](reusability_guidelines.md)
+=======
+- [Linee Guida Riusabilità](reusability-guidelines-2.md)
+>>>>>>> laraxot/dev
 - [Piano Implementazione](../../../docs/module_reusability_implementation_plan.md)
 - [Script Controllo](../../../bashscripts/check_module_reusability.sh)
 

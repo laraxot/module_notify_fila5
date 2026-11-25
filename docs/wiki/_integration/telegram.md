@@ -5,9 +5,29 @@ status: active
 module: Notify
 scope: documentation
 bmad_version: 1.0
+<<<<<<< HEAD
 updated: 2026-11-23
 created: 2026-11-23
 qmd: "telegram notify document"
+=======
+<<<<<<< HEAD
+updated: 2026-11-23
+created: 2026-11-23
+qmd: "telegram notify document"
+=======
+<<<<<<< .merge_file_m7w4Vd
+updated: 2026-11-23
+created: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-10-06
+=======
+updated: 2026-11-23
+created: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_ZW5Vss
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 # telegram

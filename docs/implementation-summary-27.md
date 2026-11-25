@@ -3,7 +3,19 @@ title: "implementation summary 2025 01 27"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_IE4Azz
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_RiVmpU
+>>>>>>> laraxot/dev
 qmd: "implementation summary 2025 01 27"
 issues: []
 discussions: []
@@ -13,6 +25,13 @@ discussions: []
 
 > **Sessione di implementazione priorità critiche Fixcity Module**
 
+<<<<<<< .merge_file_IE4Azz
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_RiVmpU
 ---
 
 title: "implementation summary 2025 01 27"
@@ -64,6 +83,19 @@ discussions: []
 7. ✅ Retry on failure
 
 ---
+<<<<<<< .merge_file_IE4Azz
+<<<<<<< HEAD
+=======
+=======
+## ✅ COMPLETED TASKS
+### 🎯 Task #1: GeocodeTicketAddressJob + Migration (CRITICAL)
+#### Implementation Details:
+#### Benefits:
+#### Test Coverage:
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_RiVmpU
 
 ### 🎯 Task #2: Eager Loading in ListTickets (CRITICAL)
 **Status**: ✅ COMPLETATO
@@ -261,7 +293,7 @@ protected function getTableQuery(): Builder|Relation|null
 1. ✅ `Modules/Fixcity/docs/roadmap.md` - Progress tracking
 2. ✅ `IMPLEMENTATION_SUMMARY_2025-01-27.md` - This file
 3. 🔄 `Modules/Fixcity/docs/performance-issues.md` - Needs update with results
-4. 🔄 `MASTER_ROADMAP.md` - Needs sync with Fixcity progress
+4. 🔄 `master-roadmap-2.md` - Needs sync with Fixcity progress
 
 ---
 

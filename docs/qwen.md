@@ -3,7 +3,25 @@ title: "qwen"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
+<<<<<<< .merge_file_DAVAFE
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_2PDDLA
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_DAVAFE
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_2PDDLA
 qmd: "qwen"
 issues: []
 discussions: []
@@ -21,22 +39,77 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [Progetto Design Comuni](./.agents/docs/main-rules/qwen-design-comuni.md)
 - [Tema & Vite](./.agents/docs/main-rules/qwen-theme-vite.md)
 - [Architettura](./.agents/docs/main-rules/qwen-architecture.md)
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_DAVAFE
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_2PDDLA
+<<<<<<< .merge_file_IOul2C
+- [Regole Critiche](./.agents/docs/main-rules/qwen-critical-rules.md) — body plain, header parity, stepper responsive, multilingual
+- [Filament Wizard Rule](./laravel/Modules/Fixcity/docs/filament-wizard-rule.md) — NO Blade step management, use Filament Wizard Schema
+- [Module Boundary Philosophy](./laravel/Modules/Fixcity/docs/MODULE-BOUNDARY-PHILOSOPHY.md) — Geo OWNS geolocation, NO Blade::render hacks, use AddressInput
+- [Token Efficiency](./docs/token-efficiency-religion.md) — Reduce tokens 50-90% via grep-first, diffs, scoping, tables, batch
+- [LLM Wiki Pattern](./docs/wiki/README.md) — Karpathy-style persistent knowledge base with raw/wiki/AGENTS architecture
+=======
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_DAVAFE
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_2PDDLA
+>>>>>>> laraxot/dev
 - [Regole Critiche](ai-agents/qwen-critical-rules.md): body plain, header parity, stepper responsive, multilingual
 - [Filament Wizard Rule](./laravel/Modules/Fixcity/docs/filament-wizard-rule.md): NO Blade step management, use Filament Wizard Schema
 - [Module Boundary Philosophy](./laravel/Modules/Fixcity/docs/MODULE-BOUNDARY-PHILOSOPHY.md): Geo OWNS geolocation, NO Blade::render hacks, use AddressInput
 - [Token Efficiency](./docs/token-efficiency-religion.md): Reduce tokens 50-90% via grep-first, diffs, scoping, tables, batch
 - [LLM Wiki Pattern](./docs/wiki/README.md): Karpathy-style persistent knowledge base with raw/wiki/AGENTS architecture
+>>>>>>> laraxot/dev
 - [Regole Critiche](./ai-agents/qwen-critical-rules.md): body plain, header parity, stepper responsive, multilingual
 - [Filament Wizard Rule](./laravel/Modules/Fixcity/docs/filament-wizard-rule.md): NO Blade step management, use Filament Wizard Schema
 - [Module Boundary Philosophy](./laravel/Modules/Fixcity/docs/MODULE-BOUNDARY-PHILOSOPHY.md): Geo OWNS geolocation, NO Blade::render hacks, use AddressInput
 - [Token Efficiency](./token-efficiency-religion.md): Reduce tokens 50-90% via grep-first, diffs, scoping, tables, batch
 - [LLM Wiki Pattern](./wiki/README.md): Karpathy-style persistent knowledge base with raw/wiki/AGENTS architecture
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_DAVAFE
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_FfSDct
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_FfSDct
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_2PDDLA
 
 ---
 **See also:**
 - [CLAUDE.md](./claude.md)
 - [AGENTS.md](./agents.md)
+<<<<<<< HEAD
 - [AGENTS.md](./agents.md)
+=======
+<<<<<<< .merge_file_DAVAFE
+<<<<<<< HEAD
+- [AGENTS.md](./agents.md)
+=======
+<<<<<<< HEAD
+- [AGENTS.md](./agents.md)
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [AGENTS.md](./agents.md)
+>>>>>>> .merge_file_2PDDLA
+>>>>>>> laraxot/dev
 - [gemini.md](./gemini.md)
 
 *Ultimo aggiornamento: Aprile 2026*
@@ -55,15 +128,29 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - CONTAINER LOOP PREVENTION: Corrupted compiled view cache (null bytes). Fix: `php artisan view:clear && php artisan optimize:clear`. Doc: laravel/Modules/Xot/docs/filament/widgets/container-loop-prevention.md
 - Design Comuni Wizard Parity: Widget uses Section->aside()->compact() for Design Comuni card-like sections. Blade view has .cmp-wizard-widget wrapper. CSS parity file at Themes/Sixteen/resources/css/components/wizard-parity.css. Translation keys use fixcity::segnalazione.sections.* for section labels. Rebuild: cd Themes/Sixteen && npm run build. Docs: docs/design-comuni-wizard-parity.md
 - WORKFLOW POST-MODIFICA OBBLIGATORIO: Dopo OGNI modifica file: 1) Aggiornare docs moduli/temi (prima del codice), 2) Aggiornare indici docs, 3) Aggiornare rules/memories/skills (prevenire duplicati), 4) phpstan analyse sul file/modulo, 5) phpmd analyse, 6) phpinsights analyse, 7) pest tests, 8) Commit atomico. SEMPRE in questo ordine. DRY + KISS + anti-ridondanze. Task paralleli: coordinare con altri agenti AI, unire forze, non duplicare lavoro.
+<<<<<<< HEAD
 - LLM WIKI RELIGION: Karpathy-style persistent knowledge base. raw/ = IMMUTABLE (never modify), wiki/ = WRITE-ALLOWED (LLM-generated), AGENTS.md = schema file. Workflows: ingest (source→wiki pages), query (synthesize with citations), lint (resolve contradictions/orphans/stale). All pages MUST use frontmatter schema. DRY knowledge (one concept = one page). Link heavily (3+ incoming, 3+ outgoing). Atomic commits (one ingestion = one commit). Module wikis in Modules/{Name}/docs/llm-wiki/. Project wiki in ./docs/wiki/. Docs: docs/wiki/README.md, docs/wiki/AGENTS.md, docs/wiki/quick-reference.md
 - Design Comuni Wizard Parity: Widget uses Section->aside()->compact() for Design Comuni card-like sections. Blade view has .cmp-wizard-widget wrapper. CSS parity file at Themes/Sixteen/resources/css/components/wizard-parity.css. Translation keys use ptv::segnalazione.sections.* for section labels. Rebuild: cd Themes/Sixteen && npm run build. Docs: docs/design-comuni-wizard-parity.md
 - WORKFLOW POST-MODIFICA OBBLIGATORIO: Dopo OGNI modifica file: 1) Aggiornare docs moduli/temi (prima del codice), 2) Aggiornare indici docs, 3) Aggiornare rules/memories/skills (prevenire duplicati), 4) phpstan analyse sul file/modulo, 5) phpmd analyse, 6) phpinsights analyse, 7) pest tests, 8) Commit atomico. SEMPRE in questo ordine. DRY + KISS + anti-ridondanze. Task paralleli: coordinare con altri agenti AI, unire forze, non duplicare lavoro.
 - LLM WIKI RELIGION: Karpathy-style persistent knowledge base. raw/ = IMMUTABLE (never modify), wiki/ = WRITE-ALLOWED (LLM-generated), AGENTS.md = schema file. Workflows: ingest (source→wiki pages), query (synthesize with citations), lint (resolve contradictions/orphans/stale). All pages MUST use frontmatter schema. DRY knowledge (one concept = one page). Link heavily (3+ incoming, 3+ outgoing). Atomic commits (one ingestion = one commit). Module wikis in Modules/{Name}/docs/llm-wiki/. Project wiki in ./docs/wiki/. Docs: docs/wiki/README.md, docs/wiki/AGENTS.md, docs/wiki/quick-reference.md
+=======
+- LLM WIKI RELIGION: Karpathy-style persistent knowledge base. raw/ = IMMUTABLE (never modify), wiki/ = WRITE-ALLOWED (LLM-generated), AGENTS.md = schema file. Workflows: ingest (source→wiki pages), query (synthesize with citations), lint (resolve contradictions/orphans/stale). All pages MUST use frontmatter schema. DRY knowledge (one concept = one page). Link heavily (3+ incoming, 3+ outgoing). Atomic commits (one ingestion = one commit). Module wikis in Modules/{Name}/docs/llm-wiki/. Project wiki in ./docs/wiki/. Docs: docs/wiki/README.md, wiki/agents-2.md, docs/wiki/quick-reference.md
+- Design Comuni Wizard Parity: Widget uses Section->aside()->compact() for Design Comuni card-like sections. Blade view has .cmp-wizard-widget wrapper. CSS parity file at Themes/Sixteen/resources/css/components/wizard-parity.css. Translation keys use ptv::segnalazione.sections.* for section labels. Rebuild: cd Themes/Sixteen && npm run build. Docs: docs/design-comuni-wizard-parity.md
+- WORKFLOW POST-MODIFICA OBBLIGATORIO: Dopo OGNI modifica file: 1) Aggiornare docs moduli/temi (prima del codice), 2) Aggiornare indici docs, 3) Aggiornare rules/memories/skills (prevenire duplicati), 4) phpstan analyse sul file/modulo, 5) phpmd analyse, 6) phpinsights analyse, 7) pest tests, 8) Commit atomico. SEMPRE in questo ordine. DRY + KISS + anti-ridondanze. Task paralleli: coordinare con altri agenti AI, unire forze, non duplicare lavoro.
+- LLM WIKI RELIGION: Karpathy-style persistent knowledge base. raw/ = IMMUTABLE (never modify), wiki/ = WRITE-ALLOWED (LLM-generated), AGENTS.md = schema file. Workflows: ingest (source→wiki pages), query (synthesize with citations), lint (resolve contradictions/orphans/stale). All pages MUST use frontmatter schema. DRY knowledge (one concept = one page). Link heavily (3+ incoming, 3+ outgoing). Atomic commits (one ingestion = one commit). Module wikis in Modules/{Name}/docs/llm-wiki/. Project wiki in ./docs/wiki/. Docs: docs/wiki/README.md, wiki/agents-2.md, docs/wiki/quick-reference.md
+>>>>>>> laraxot/dev
 
 ---
 
 <!-- Merged from qwen.md, which collided with this file on case-insensitive filesystems. -->
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 title: "Qwen Added Memories (Modular)"
 type: concept
@@ -89,6 +176,11 @@ related:
   - "./action-plan-immediate.md"
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 # Qwen Added Memories (Modular)
 
 Questa documentazione è stata divisa in moduli per una gestione più efficiente del contesto.
@@ -100,16 +192,59 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [Progetto Design Comuni](./.agents/docs/main-rules/qwen-design-comuni.md)
 - [Tema & Vite](./.agents/docs/main-rules/qwen-theme-vite.md)
 - [Architettura](./.agents/docs/main-rules/qwen-architecture.md)
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_DAVAFE
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_2PDDLA
+<<<<<<< .merge_file_IOul2C
+- [Regole Critiche](./.agents/docs/main-rules/qwen-critical-rules.md) — body plain, header parity, stepper responsive, multilingual
+- [Filament Wizard Rule](./laravel/Modules/Fixcity/docs/filament-wizard-rule.md) — NO Blade step management, use Filament Wizard Schema
+- [Module Boundary Philosophy](./laravel/Modules/Fixcity/docs/MODULE-BOUNDARY-PHILOSOPHY.md) — Geo OWNS geolocation, NO Blade::render hacks, use AddressInput
+- [Token Efficiency](./docs/token-efficiency-religion.md) — Reduce tokens 50-90% via grep-first, diffs, scoping, tables, batch
+- [LLM Wiki Pattern](./docs/wiki/README.md) — Karpathy-style persistent knowledge base with raw/wiki/AGENTS architecture
+=======
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_DAVAFE
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_2PDDLA
+>>>>>>> laraxot/dev
 - [Regole Critiche](ai-agents/qwen-critical-rules.md): body plain, header parity, stepper responsive, multilingual
 - [Filament Wizard Rule](./laravel/Modules/Fixcity/docs/filament-wizard-rule.md): NO Blade step management, use Filament Wizard Schema
 - [Module Boundary Philosophy](./laravel/Modules/Fixcity/docs/MODULE-BOUNDARY-PHILOSOPHY.md): Geo OWNS geolocation, NO Blade::render hacks, use AddressInput
 - [Token Efficiency](./docs/token-efficiency-religion.md): Reduce tokens 50-90% via grep-first, diffs, scoping, tables, batch
 - [LLM Wiki Pattern](./docs/wiki/README.md): Karpathy-style persistent knowledge base with raw/wiki/AGENTS architecture
+>>>>>>> laraxot/dev
 - [Regole Critiche](./ai-agents/qwen-critical-rules.md): body plain, header parity, stepper responsive, multilingual
 - [Filament Wizard Rule](./laravel/Modules/Fixcity/docs/filament-wizard-rule.md): NO Blade step management, use Filament Wizard Schema
 - [Module Boundary Philosophy](./laravel/Modules/Fixcity/docs/MODULE-BOUNDARY-PHILOSOPHY.md): Geo OWNS geolocation, NO Blade::render hacks, use AddressInput
 - [Token Efficiency](./token-efficiency-religion.md): Reduce tokens 50-90% via grep-first, diffs, scoping, tables, batch
 - [LLM Wiki Pattern](./wiki/README.md): Karpathy-style persistent knowledge base with raw/wiki/AGENTS architecture
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_DAVAFE
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_FfSDct
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_FfSDct
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_2PDDLA
+>>>>>>> laraxot/dev
 
 ---
 **See also:**
@@ -132,4 +267,8 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - CONTAINER LOOP PREVENTION: Corrupted compiled view cache (null bytes). Fix: `php artisan view:clear && php artisan optimize:clear`. Doc: laravel/Modules/Xot/docs/filament/widgets/container-loop-prevention.md
 - Design Comuni Wizard Parity: Widget uses Section->aside()->compact() for Design Comuni card-like sections. Blade view has .cmp-wizard-widget wrapper. CSS parity file at Themes/Sixteen/resources/css/components/wizard-parity.css. Translation keys use ptv::segnalazione.sections.* for section labels. Rebuild: cd Themes/Sixteen && npm run build. Docs: docs/design-comuni-wizard-parity.md
 - WORKFLOW POST-MODIFICA OBBLIGATORIO: Dopo OGNI modifica file: 1) Aggiornare docs moduli/temi (prima del codice), 2) Aggiornare indici docs, 3) Aggiornare rules/memories/skills (prevenire duplicati), 4) phpstan analyse sul file/modulo, 5) phpmd analyse, 6) phpinsights analyse, 7) pest tests, 8) Commit atomico. SEMPRE in questo ordine. DRY + KISS + anti-ridondanze. Task paralleli: coordinare con altri agenti AI, unire forze, non duplicare lavoro.
+<<<<<<< HEAD
 - LLM WIKI RELIGION: Karpathy-style persistent knowledge base. raw/ = IMMUTABLE (never modify), wiki/ = WRITE-ALLOWED (LLM-generated), AGENTS.md = schema file. Workflows: ingest (source→wiki pages), query (synthesize with citations), lint (resolve contradictions/orphans/stale). All pages MUST use frontmatter schema. DRY knowledge (one concept = one page). Link heavily (3+ incoming, 3+ outgoing). Atomic commits (one ingestion = one commit). Module wikis in Modules/{Name}/docs/llm-wiki/. Project wiki in ./docs/wiki/. Docs: docs/wiki/README.md, docs/wiki/AGENTS.md, docs/wiki/quick-reference.md
+=======
+- LLM WIKI RELIGION: Karpathy-style persistent knowledge base. raw/ = IMMUTABLE (never modify), wiki/ = WRITE-ALLOWED (LLM-generated), AGENTS.md = schema file. Workflows: ingest (source→wiki pages), query (synthesize with citations), lint (resolve contradictions/orphans/stale). All pages MUST use frontmatter schema. DRY knowledge (one concept = one page). Link heavily (3+ incoming, 3+ outgoing). Atomic commits (one ingestion = one commit). Module wikis in Modules/{Name}/docs/llm-wiki/. Project wiki in ./docs/wiki/. Docs: docs/wiki/README.md, wiki/agents-2.md, docs/wiki/quick-reference.md
+>>>>>>> laraxot/dev

@@ -1,4 +1,43 @@
 ---
+<<<<<<< HEAD
+title: "super admin setup fix 2025 10"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-11-23
+qmd: "super admin setup fix 2025 10"
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_SyZZEB
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_WLWjL9
+>>>>>>> laraxot/dev
+issues: []
+discussions: []
+title: "super-admin-setup-fix-2025-10-15"
+type: concept
+tags: [deprecated]
+created: 2026-07-14
+<<<<<<< HEAD
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-11-23
+qmd: "super-admin-setup-fix-2025-10-15 deprecated"
+=======
+updated: 2026-07-14
+>>>>>>> laraxot/dev
+qmd: "super-admin-setup-fix-2025-10-15 deprecated"
+=======
+<<<<<<< .merge_file_SyZZEB
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_WLWjL9
 title: "super admin setup fix 2025 10"
 type: note
 tags: [documentation]
@@ -7,12 +46,14 @@ updated: 2026-11-23
 qmd: "super admin setup fix 2025 10"
 issues: []
 discussions: []
-title: "super-admin-setup-fix-2025-10-15"
-type: concept
-tags: [deprecated]
-created: 2026-07-14
-updated: 2026-11-23
-qmd: "super-admin-setup-fix-2025-10-15 deprecated"
+<<<<<<< .merge_file_SyZZEB
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_WLWjL9
+>>>>>>> laraxot/dev
 status: deprecated
 related:
   - "./00-index-1.md"
@@ -21,7 +62,22 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_SyZZEB
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_WLWjL9
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -392,7 +448,7 @@ Questa è la **terza implementazione** della giornata:
 
 ### Modulo User
 - [Setup Super Admin - Guida Dettagliata](../Modules/User/docs/setup-super-admin.md)
-- [Roles & Permissions](../Modules/User/docs/roles-permissions.md)
+- [Roles & Permissions](../../User/docs/roles-permissions-2.md)
 - [User Module README](../Modules/User/docs/README.md)
 
 ### Root Progetto
@@ -485,3 +541,33 @@ Il setup del super-admin è un passaggio critico per iniziare a utilizzare l'app
 > **"Automatizza ciò che ripeti"**  
 > Script di setup per velocizzare il processo
 
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_SyZZEB
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_WLWjL9
+>>>>>>> laraxot/dev
+  - "./acronym-naming-conventions.md"
+  - "./action-plan-immediate.md"
+---
+
+> Questo file è stato rinominato in [super-admin-setup-fix.md](super-admin-setup-fix.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_SyZZEB
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_WLWjL9
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev

@@ -3,7 +3,19 @@ title: "Multi-Agent Collaboration Rules & Guidelines"
 type: guide
 tags: [multi, agent, collaboration, guide]
 created: 2026-07-14
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_GObNmZ
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_PR4Hbr
+>>>>>>> laraxot/dev
 qmd: "multi-agent-collaboration-guide multi-agent collaboration rules & guidelines"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -12,12 +24,30 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+=======
+<<<<<<< .merge_file_GObNmZ
+>>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
+=======
+=======
+<<<<<<< HEAD
+=======
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
+>>>>>>> .merge_file_PR4Hbr
+  - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -38,7 +68,11 @@ related:
 
 ```bash
 # Check coordination logs
+<<<<<<< HEAD
 cat bashscripts/docs/git/sync_remote_repo_coordination.md
+=======
+cat bashscripts/docs/git/sync-remote-repo-coordination-2.md
+>>>>>>> laraxot/dev
 cat docs/documentation-improvement-plan-multi-agent.md
 
 # Check GitHub Issues
@@ -63,7 +97,11 @@ gh discussion list
 - ✅ Tests performed
 
 **Where**:
+<<<<<<< HEAD
 - Task-specific coordination logs (e.g., `sync_remote_repo_coordination.md`)
+=======
+- Task-specific coordination logs (e.g., `sync-remote-repo-coordination-2.md`)
+>>>>>>> laraxot/dev
 - GitHub Issues
 - GitHub Discussions
 - This document
@@ -437,7 +475,11 @@ labels: ['coordination', 'multi-agent']
 
 **When**: Ongoing work tracking
 
+<<<<<<< HEAD
 **Location**: Task-specific files (e.g., `sync_remote_repo_coordination.md`)
+=======
+**Location**: Task-specific files (e.g., `sync-remote-repo-coordination-2.md`)
+>>>>>>> laraxot/dev
 
 **Format**:
 ```markdown
@@ -589,9 +631,13 @@ title: [DECISION NEEDED] Approach for X
 
 ### Internal Resources
 
-- **Master Index**: `docs/MASTER_documentation-index.md`
+- **Master Index**: `master-documentation-index-2.md`
 - **Governance**: `docs/documentation-governance.md`
+<<<<<<< HEAD
 - **Coordination Logs**: `bashscripts/docs/git/sync_remote_repo_coordination.md`
+=======
+- **Coordination Logs**: `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
+>>>>>>> laraxot/dev
 - **Test Plans**: `docs/github/sync-remote-repo-test-plan.md`
 - **Troubleshooting**: `bashscripts/docs/git/TROUBLESHOOTING.md`
 

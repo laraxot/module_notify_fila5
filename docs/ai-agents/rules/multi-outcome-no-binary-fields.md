@@ -3,7 +3,21 @@ title: "multi outcome no binary fields"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_W84yqN
+<<<<<<< .merge_file_pCGhhm
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_FQ3xvS
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_W84yqN
+>>>>>>> .merge_file_CBEpco
+=======
+>>>>>>> .merge_file_FQ3xvS
 qmd: "multi outcome no binary fields"
 issues: []
 discussions: []
@@ -16,6 +30,10 @@ discussions: []
 **Status**: ✅ CRITICAL RULE  
 **Priority**: BLOCKER
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 ---
 
 title: "multi outcome no binary fields"
@@ -47,6 +65,13 @@ $pivot->percentage  // Unico campo valido
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+## 🎯 The Rule
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## 🧠 The WHY (Philosophy)
 
 ### Level 1: Domain Reality ❌
@@ -212,8 +237,27 @@ $pivot->percentage  // ✅ Unico campo valido
 ## 🔗 Related Documentation
 
 ### AI Agents Docs
+<<<<<<< HEAD
 - **[Rules Index](00-index.md)** - All rules
+=======
+<<<<<<< .merge_file_W84yqN
+<<<<<<< .merge_file_pCGhhm
+=======
+>>>>>>> laraxot/dev
 - **[Rules Index](00-index.md)** - All rules
+>>>>>>> .merge_file_CBEpco
+- **[Rules Index](00-index.md)** - All rules
+<<<<<<< HEAD
+- **[Rules Index](00-index.md)** - All rules
+=======
+<<<<<<< HEAD
+=======
+- **[Rules Index](00-index.md)** - All rules
+>>>>>>> .merge_file_FQ3xvS
+- **[Rules Index](00-index.md)** - All rules
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 - **[Multi-Outcome Universal](multi-outcome-universal.md)** - Core principle
 - **[Use Models Not DB::Table](use-models-not-db-table.md)** - Model usage
 

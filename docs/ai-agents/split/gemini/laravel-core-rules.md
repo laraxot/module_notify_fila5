@@ -3,7 +3,21 @@ title: "laravel core rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_SvMUty
+<<<<<<< .merge_file_K0YekB
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_OgZ23y
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_SvMUty
+>>>>>>> .merge_file_wriZZF
+=======
+>>>>>>> .merge_file_OgZ23y
 qmd: "laravel core rules"
 issues: []
 discussions: []
@@ -64,6 +78,10 @@ discussions: []
 
 - If you receive an "Illuminate\Foundation\ViteException: Unable to locate file in Vite manifest" error, you can run `npm run build` or ask the user to run `npm run dev` or `composer run dev`.
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 
 ---
 
@@ -81,5 +99,16 @@ discussions: []
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [GEMINI Index](index.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
+<<<<<<< HEAD
 - ← [../../../../laravel/gemini.md](../../../../laravel/../../../../laravel/gemini.md) — Original source
 
+=======
+- ← [../../../wiki/integrations/_da-riconciliare/gemini-2.md](../../../wiki/integrations/_da-riconciliare/gemini-2.md) — Original source
+
+<<<<<<< HEAD
+=======
+=======
+## Cross-References
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev

@@ -6,8 +6,34 @@ title: "Entity Name"
 type: entity
 sources: ["raw/articles/source-filename.md"]
 confidence: high
-created: {{date}}
+<<<<<<< HEAD
+created: "{{date}}"
 updated: 2026-11-23
+=======
+created: {{date}}
+<<<<<<< HEAD
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: {{date}}
+=======
+<<<<<<< .merge_file_7bFeOU
+<<<<<<< HEAD
+<<<<<<< HEAD
+updated: {{date}}
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_vXi5fP
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 tags: [person, organization, module]
 related: []
 ---

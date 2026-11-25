@@ -3,7 +3,19 @@ title: "roadmap business"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_aIaGx0
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_goia5U
+>>>>>>> laraxot/dev
 qmd: "roadmap business"
 issues: []
 discussions: []
@@ -502,6 +514,10 @@ EBITDA: €0 (Break-even Q4 2025)
 - **Local Focus**: Conoscenza mercato italiano
 - **Public Sector**: Specializzazione PA
 - **Compliance**: GDPR e normative italiane
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 
 ---
 
@@ -524,4 +540,12 @@ discussions: []
 **🔄 Ultimo Aggiornamento**: Gennaio 2025  
 **📊 Progresso**: 0% → 100% (Target Dicembre 2025)  
 **🎯 Prossimo Milestone**: Pilot Program (Marzo 2025)
+<<<<<<< HEAD
 =======
+=======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev

@@ -3,8 +3,25 @@ title: "filament"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_ncNfBb
+<<<<<<< .merge_file_KRUYqP
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_gag5C3
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_ncNfBb
+>>>>>>> .merge_file_TdRxGb
+=======
+>>>>>>> .merge_file_gag5C3
 qmd: "filament"
 issues: []
 discussions: []

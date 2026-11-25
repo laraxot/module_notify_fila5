@@ -3,18 +3,54 @@ title: "qwen split index"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_UurqPW
+<<<<<<< .merge_file_Sfcu84
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_NyU0uG
+=======
+>>>>>>> .merge_file_KYRZAu
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_UurqPW
+<<<<<<< .merge_file_Sfcu84
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_NyU0uG
+=======
+>>>>>>> .merge_file_KYRZAu
+>>>>>>> laraxot/dev
 qmd: "qwen split index"
 issues: []
 discussions: []
 ---
 
+<<<<<<< HEAD
 # qwen.md Split Index
 
 > Documentazione qwen.md spezzata in file più piccoli.
 
 ## 📚 File da qwen.md
+=======
+# qwen-2.md Split Index
+
+> Documentazione qwen-2.md spezzata in file più piccoli.
+
+## 📚 File da qwen-2.md
+>>>>>>> laraxot/dev
 
 | File | Contenuto | Righe |
 |------|-----------|-------|
@@ -26,6 +62,7 @@ discussions: []
 
 ## 🔗 Collegamento
 
+<<<<<<< HEAD
 - [QWEN.md originale](../../qwen.md)
 - [QWEN.md originale](../../qwen.md)
 - [Index principale](./index.md)
@@ -33,5 +70,41 @@ discussions: []
 ## Note
 
 - qwen.md è il file più grande (890 righe)
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_UurqPW
+<<<<<<< .merge_file_Sfcu84
+- [qwen-2.md originale](../wiki/integrations/_da-riconciliare/qwen-2.md)
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_NyU0uG
+=======
+>>>>>>> .merge_file_KYRZAu
+- [qwen-2.md originale](../wiki/integrations/_da-riconciliare/qwen-2.md)
+=======
+<<<<<<< HEAD
+- [qwen-2.md originale](../wiki/integrations/_da-riconciliare/qwen-2.md)
+=======
+- [qwen-2.md originale](../wiki/integrations/_da-riconciliare/qwen-2.md)
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_UurqPW
+<<<<<<< .merge_file_Sfcu84
+=======
+- [qwen-2.md originale](../wiki/integrations/_da-riconciliare/qwen-2.md)
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_NyU0uG
+=======
+>>>>>>> .merge_file_KYRZAu
+- [Index principale](../../../Lang/docs/wiki/integrations/_da-riconciliare/index-3.md)
+
+## Note
+
+- qwen-2.md è il file più grande (890 righe)
+>>>>>>> laraxot/dev
 - È stato diviso per argomento
 - Contiene molte memorie importanti

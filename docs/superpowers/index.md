@@ -4,7 +4,19 @@ type: index
 tags: [notify, docs, superpowers]
 module: Notify
 created: 2026-07-20
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_2yd6ig
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-07-20
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_LXPKbt
+>>>>>>> laraxot/dev
 qmd: "notify documentazione superpowers index 🦸 superpowers framework index index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"

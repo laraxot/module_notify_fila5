@@ -3,8 +3,25 @@ title: "ollama command"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_SVmLRC
+<<<<<<< .merge_file_5n3h0u
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_KAuh22
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_SVmLRC
+>>>>>>> .merge_file_bSmhZ4
+=======
+>>>>>>> .merge_file_KAuh22
 qmd: "ollama command"
 issues: []
 discussions: []

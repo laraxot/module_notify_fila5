@@ -3,7 +3,19 @@ title: "START HERE REPLIKATE PHASE2"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_GBpHSw
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_Z7HG2g
+>>>>>>> laraxot/dev
 qmd: "START HERE REPLIKATE PHASE2"
 issues: []
 discussions: []
@@ -21,6 +33,10 @@ discussions: []
 **Your Job**: Execute Phase 2 - HTML Structure Fixes ⏳  
 **Time Estimate**: ~50 minutes
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 ---
 
 title: "START HERE REPLIKATE PHASE2"
@@ -53,6 +69,13 @@ REPLIKATE Project Lifecycle
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+## 📍 You Are Here
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## 📖 What To Read (In Order)
 
 ### 1️⃣ Navigation Hub (5 min read)

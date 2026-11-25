@@ -7,7 +7,22 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
+<<<<<<< HEAD
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-08-24
+<<<<<<< HEAD
+=======
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 status: draft
 ---
 
@@ -60,7 +75,28 @@ Consolidated from **51** individual files.
 - [Piano di Implementazione per la Standardizzazione delle Traduzioni](#translation_implementation_plan)
 - [Best Practices per le Chiavi di Traduzione](#translation_keys_best_practices)
 - [---](#translation_keys_rules)
+<<<<<<< HEAD
 - [Translation Standards](#translation_standards)
+=======
+<<<<<<< HEAD
+- [translation standards](#translation_standards)
+- [<<<<<<< HEAD](#translation_standards)
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+- [<<<<<<< HEAD](#translation_standards)
+=======
+<<<<<<< HEAD
+- [translation standards](#translation_standards)
+=======
+- [<<<<<<< HEAD](#translation_standards)
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [translation standards](#translation_standards)
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 - [Progresso Standardizzazione Traduzioni](#translation_standards_progress)
 - [Stato dell'Implementazione delle Traduzioni nel Modulo Notify](#translations-implementation-status-1)
 - [---](#translations-implementation-status-2)
@@ -73,9 +109,23 @@ Consolidated from **51** individual files.
 
 ## translation-cleanup-plan-1
 
+<<<<<<< HEAD
 *Consolidated from: `translation-cleanup-plan.md`*
+=======
+*Consolidated from: `translation-cleanup-plan-2.md`*
+>>>>>>> laraxot/dev
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 Questo documento descrive il piano di pulizia e standardizzazione delle traduzioni italiane nel modulo Notify di <nome progetto>.
 
 ## Analisi della Situazione Attuale
@@ -177,7 +227,11 @@ L'implementazione di questo piano garantirà che le traduzioni nel modulo Notify
 
 ## translation-cleanup-plan-2
 
+<<<<<<< HEAD
 *Consolidated from: `translation-cleanup-plan.md`*
+=======
+*Consolidated from: `translation-cleanup-plan-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Translation Cleanup Plan"
 type: concept
@@ -192,14 +246,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -210,9 +282,19 @@ Plan for cleaning up and standardizing translations across the module.
 
 ## translation-cleanup-plan
 
-*Consolidated from: `translation-cleanup-plan.md`*
+*Consolidated from: `translation-cleanup-plan-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 Questo documento descrive il piano di pulizia e standardizzazione delle traduzioni italiane nel modulo Notify di App.
 
 ## Analisi della Situazione Attuale
@@ -319,9 +401,23 @@ L'implementazione di questo piano garantirà che le traduzioni nel modulo Notify
 
 ## translation-conventions-1
 
+<<<<<<< HEAD
 *Consolidated from: `translation-conventions.md`*
+=======
+*Consolidated from: `translation-conventions-2.md`*
+>>>>>>> laraxot/dev
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Regole Fondamentali
 - Le chiavi di traduzione devono essere in inglese, strutturate e gerarchiche (es. `notify.send_whatsapp.label`).
 - I valori devono essere localizzati in italiano naturale e descrittivo.
@@ -560,7 +656,11 @@ La traduzione perfetta è quella che non si nota: è naturale, fluida, non distr
 
 ## translation-conventions-2
 
+<<<<<<< HEAD
 *Consolidated from: `translation-conventions.md`*
+=======
+*Consolidated from: `translation-conventions-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Translation Conventions"
 type: concept
@@ -575,14 +675,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -593,14 +711,28 @@ Conventions for naming and structure of translation keys.
 
 ## translation-conventions-clarification-1
 
+<<<<<<< HEAD
 *Consolidated from: `translation-conventions-clarification.md`*
+=======
+*Consolidated from: `translation-conventions-clarification-2.md`*
+>>>>>>> laraxot/dev
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Identificazione di Convenzioni Contrastanti
 
  sono state identificate convenzioni contrastanti per le traduzioni:
 
-### Convenzioni Generali (Modules/Lang/docs/TRANSLATION_KEYS_RULES.md)
+### Convenzioni Generali (Modules/Lang/docs/translation-keys-rules-2.md)
 
 ```php
 // Struttura gerarchica espansa
@@ -616,7 +748,7 @@ Conventions for naming and structure of translation keys.
 // Esempio: user::auth.login.button.label
 ```
 
-### Convenzioni Specifiche del Modulo Notify (Modules/Notify/docs/TRANSLATION_CONVENTIONS.md)
+### Convenzioni Specifiche del Modulo Notify (Modules/Notify/docs/translation-conventions-2.md)
 
 ```php
 // Struttura con chiave 'navigation'
@@ -681,18 +813,31 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 
 ## Riferimenti
 
+<<<<<<< HEAD
 - [Convenzioni Generali di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Convenzioni Specifiche del Modulo Notify](./TRANSLATION_CONVENTIONS.md)
 - [Regole per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation_keys_rules.md)
 - [Convenzioni Specifiche del Modulo Notify](../../translation_conventions.md)
 - [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_best_practices.md)
+=======
+- [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
+- [Convenzioni Specifiche del Modulo Notify](../../translation-conventions-2.md)
+- [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
+- [Convenzioni Specifiche del Modulo Notify](../../translation-conventions-2.md)
+- [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+>>>>>>> laraxot/dev
 
 ---
 
 ## translation-conventions-clarification-2
 
+<<<<<<< HEAD
 *Consolidated from: `translation-conventions-clarification.md`*
+=======
+*Consolidated from: `translation-conventions-clarification-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Chiarimento sulle Convenzioni di Traduzione nel Modulo Notify"
 type: concept
@@ -707,14 +852,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -724,7 +887,7 @@ related:
 
  sono state identificate convenzioni contrastanti per le traduzioni:
 
-### Convenzioni Generali (Modules/Lang/docs/TRANSLATION_KEYS_RULES.md)
+### Convenzioni Generali (Modules/Lang/docs/translation-keys-rules-2.md)
 
 ```php
 // Struttura gerarchica espansa
@@ -740,7 +903,7 @@ related:
 // Esempio: user::auth.login.button.label
 ```
 
-### Convenzioni Specifiche del Modulo Notify (Modules/Notify/docs/TRANSLATION_CONVENTIONS.md)
+### Convenzioni Specifiche del Modulo Notify (Modules/Notify/docs/translation-conventions-2.md)
 
 ```php
 // Struttura con chiave 'navigation'
@@ -801,31 +964,56 @@ return [
 
 ## Conclusione
 
+<<<<<<< HEAD
 - [Convenzioni Generali di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Convenzioni Specifiche del Modulo Notify](./translation-conventions.md)
 - [Regole per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation_keys_rules.md)
 - [Convenzioni Specifiche del Modulo Notify](./translation-conventions.md)
 - [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_best_practices.md)
+=======
+- [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
+- [Convenzioni Specifiche del Modulo Notify](../../translation-conventions-2.md)
+- [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
+- [Convenzioni Specifiche del Modulo Notify](../../translation-conventions-2.md)
+- [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+>>>>>>> laraxot/dev
 Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono correttamente le convenzioni specifiche del modulo. Non è necessario modificare questi file per conformarsi alle convenzioni generali di App, poiché rappresentano un'eccezione documentata.
 
 ## Riferimenti
 
+<<<<<<< HEAD
 - [Convenzioni Generali di Traduzione](../../lang/docs/translation-keys-rules.md)
 - [Convenzioni Specifiche del Modulo Notify](./translation-conventions.md)
 - [Regole per le Chiavi di Traduzione](../../lang/docs/translation-keys-best-practices.md)
+=======
+- [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
+- [Convenzioni Specifiche del Modulo Notify](../../translation-conventions-2.md)
+- [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 ---
 
 ## translation-conventions-clarification
 
-*Consolidated from: `translation-conventions-clarification.md`*
+*Consolidated from: `translation-conventions-clarification-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Identificazione di Convenzioni Contrastanti
 
  sono state identificate convenzioni contrastanti per le traduzioni:
 
-### Convenzioni Generali (Modules/Lang/docs/TRANSLATION_KEYS_RULES.md)
+### Convenzioni Generali (Modules/Lang/docs/translation-keys-rules-2.md)
 
 ```php
 // Struttura gerarchica espansa
@@ -841,7 +1029,7 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 // Esempio: user::auth.login.button.label
 ```
 
-### Convenzioni Specifiche del Modulo Notify (Modules/Notify/docs/TRANSLATION_CONVENTIONS.md)
+### Convenzioni Specifiche del Modulo Notify (Modules/Notify/docs/translation-conventions-2.md)
 
 ```php
 // Struttura con chiave 'navigation'
@@ -908,19 +1096,28 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 
 ## Riferimenti
 
+<<<<<<< HEAD
 - [Convenzioni Generali di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Convenzioni Specifiche del Modulo Notify](./TRANSLATION_CONVENTIONS.md)
 - [Regole per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation_keys_rules.md)
 - [Convenzioni Specifiche del Modulo Notify](../../translation_conventions.md)
 - [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_best_practices.md)
+=======
+- [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
+- [Convenzioni Specifiche del Modulo Notify](../../translation-conventions-2.md)
+- [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
+- [Convenzioni Specifiche del Modulo Notify](../../translation-conventions-2.md)
+- [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+>>>>>>> laraxot/dev
 # Chiarimento sulle Convenzioni di Traduzione nel Modulo Notify
 
 ## Identificazione di Convenzioni Contrastanti
 
  sono state identificate convenzioni contrastanti per le traduzioni:
 
-### Convenzioni Generali (Modules/Lang/docs/TRANSLATION_KEYS_RULES.md)
+### Convenzioni Generali (Modules/Lang/docs/translation-keys-rules-2.md)
 
 ```php
 // Struttura gerarchica espansa
@@ -936,7 +1133,7 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 // Esempio: user::auth.login.button.label
 ```
 
-### Convenzioni Specifiche del Modulo Notify (Modules/Notify/docs/TRANSLATION_CONVENTIONS.md)
+### Convenzioni Specifiche del Modulo Notify (Modules/Notify/docs/translation-conventions-2.md)
 
 ```php
 // Struttura con chiave 'navigation'
@@ -1001,20 +1198,39 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 
 ## Riferimenti
 
+<<<<<<< HEAD
 - [Convenzioni Generali di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Convenzioni Specifiche del Modulo Notify](./TRANSLATION_CONVENTIONS.md)
 - [Regole per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation_keys_rules.md)
 - [Convenzioni Specifiche del Modulo Notify](../../translation_conventions.md)
 - [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_best_practices.md)
+=======
+- [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
+- [Convenzioni Specifiche del Modulo Notify](../../translation-conventions-2.md)
+- [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
+- [Convenzioni Specifiche del Modulo Notify](../../translation-conventions-2.md)
+- [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+>>>>>>> laraxot/dev
 
 ---
 
 ## translation-conventions
 
-*Consolidated from: `translation-conventions.md`*
+*Consolidated from: `translation-conventions-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Regole Fondamentali
 - Le chiavi di traduzione devono essere in inglese, strutturate e gerarchiche (es. `notify.send_whatsapp.label`).
 - I valori devono essere localizzati in italiano naturale e descrittivo.
@@ -1254,22 +1470,44 @@ La traduzione perfetta è quella che non si nota: è naturale, fluida, non distr
 
 ## translation-file-correction-guide-1
 
+<<<<<<< HEAD
 *Consolidated from: `translation-file-correction-guide.md`*
+=======
+*Consolidated from: `translation-file-correction-guide-2.md`*
+>>>>>>> laraxot/dev
 *Consolidated from: `translation-file-correction-guide-deprecated.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 This file is deprecated.
 
 Use:
 
+<<<<<<< HEAD
 - [translation-file-correction-guide](./translation-file-correction-guide.md)
+=======
+- [translation-file-correction-guide](../../translation-file-correction-guide-2.md)
+>>>>>>> laraxot/dev
 - [translation-file-correction-guide](../../translation-file-correction-guide.md)
 
 ---
 
 ## translation-file-correction-guide-2
 
+<<<<<<< HEAD
 *Consolidated from: `translation-file-correction-guide.md`*
+=======
+*Consolidated from: `translation-file-correction-guide-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Guida alla Correzione dei File di Traduzione"
 type: guide
@@ -1284,14 +1522,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -1456,25 +1712,53 @@ return [
 
 ## Riferimenti
 
+<<<<<<< HEAD
 - [Regole di Naming per i File di Traduzione](./translation-file-naming-rules.md)
 - [Guida alla Struttura dei File di Traduzione](./translation-file-structure-guide.md)
 - [Progresso della Standardizzazione](./translation-standards-progress.md)
 - [Regole di Naming per i File di Traduzione](./translation-file-naming-rules.md)
 - [Guida alla Struttura dei File di Traduzione](./translation-file-structure-guide.md)
 - [Progresso della Standardizzazione](./translation-standards-progress.md)
+=======
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+- [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+- [Progresso della Standardizzazione](../../translation-standards-progress-2.md)
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+- [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+- [Progresso della Standardizzazione](../../translation-standards-progress-2.md)
+>>>>>>> laraxot/dev
 - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules.md)
-- [Guida alla Struttura dei File di Traduzione](./translation-file-structure-guide.md)
+- [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
 - [Progresso della Standardizzazione](../../translation-standards-progress.md)
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules.md)
-- [Guida alla Struttura dei File di Traduzione](./translation-file-structure-guide.md)
+- [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
 - [Progresso della Standardizzazione](../../translation-standards-progress.md)
 ---
 
 ## translation-file-correction-guide
 
-*Consolidated from: `translation-file-correction-guide.md`*
+*Consolidated from: `translation-file-correction-guide-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Procedura Sistematica per la Standardizzazione
 
 Questo documento fornisce una procedura dettagliata per correggere sistematicamente i file di traduzione nel modulo Notify che non rispettano gli standard di .
@@ -1626,12 +1910,21 @@ return [
 
 ## Riferimenti
 
+<<<<<<< HEAD
 - [Regole di Naming per i File di Traduzione](./TRANSLATION_FILE_NAMING_RULES.md)
 - [Guida alla Struttura dei File di Traduzione](./TRANSLATION_FILE_STRUCTURE_GUIDE.md)
 - [Progresso della Standardizzazione](./TRANSLATION_STANDARDS_PROGRESS.md)
 - [Regole di Naming per i File di Traduzione](../../translation_file_naming_rules.md)
 - [Guida alla Struttura dei File di Traduzione](../../translation_file_structure_guide.md)
 - [Progresso della Standardizzazione](../../translation_standards_progress.md)
+=======
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+- [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+- [Progresso della Standardizzazione](../../translation-standards-progress-2.md)
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+- [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+- [Progresso della Standardizzazione](../../translation-standards-progress-2.md)
+>>>>>>> laraxot/dev
 # Guida alla Correzione dei File di Traduzione
 
 ## Procedura Sistematica per la Standardizzazione
@@ -1776,12 +2069,21 @@ declare(strict_types=1);
 
 ## Riferimenti
 
+<<<<<<< HEAD
 - [Regole di Naming per i File di Traduzione](./TRANSLATION_FILE_NAMING_RULES.md)
 - [Guida alla Struttura dei File di Traduzione](./TRANSLATION_FILE_STRUCTURE_GUIDE.md)
 - [Progresso della Standardizzazione](./TRANSLATION_STANDARDS_PROGRESS.md)
 - [Regole di Naming per i File di Traduzione](../../translation_file_naming_rules.md)
 - [Guida alla Struttura dei File di Traduzione](../../translation_file_structure_guide.md)
 - [Progresso della Standardizzazione](../../translation_standards_progress.md)
+=======
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+- [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+- [Progresso della Standardizzazione](../../translation-standards-progress-2.md)
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+- [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+- [Progresso della Standardizzazione](../../translation-standards-progress-2.md)
+>>>>>>> laraxot/dev
 
 ---
 
@@ -1789,7 +2091,17 @@ declare(strict_types=1);
 
 *Consolidated from: `translation-file-correction.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Procedura Sistematica per la Standardizzazione
 
 Questo documento fornisce una procedura dettagliata per correggere sistematicamente i file di traduzione nel modulo Notify che non rispettano gli standard di .
@@ -1941,12 +2253,21 @@ return [
 
 ## Riferimenti
 
+<<<<<<< HEAD
 - [Regole di Naming per i File di Traduzione](./translation-file-naming-rules.md)
 - [Guida alla Struttura dei File di Traduzione](./translation-file-structure-guide.md)
 - [Progresso della Standardizzazione](./translation_standards_progress.md)
 - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules.md)
 - [Guida alla Struttura dei File di Traduzione](./translation-file-structure-guide.md)
 - [Progresso della Standardizzazione](../../translation_standards_progress.md)
+=======
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+- [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+- [Progresso della Standardizzazione](../../translation-standards-progress-2.md)
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules.md)
+- [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+- [Progresso della Standardizzazione](../../translation-standards-progress-2.md)
+>>>>>>> laraxot/dev
 # Guida alla Correzione dei File di Traduzione
 
 ## Procedura Sistematica per la Standardizzazione
@@ -2091,18 +2412,31 @@ declare(strict_types=1);
 
 ## Riferimenti
 
+<<<<<<< HEAD
 - [Regole di Naming per i File di Traduzione](./translation-file-naming-rules.md)
 - [Guida alla Struttura dei File di Traduzione](./translation-file-structure-guide.md)
 - [Progresso della Standardizzazione](./translation_standards_progress.md)
 - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules.md)
 - [Guida alla Struttura dei File di Traduzione](./translation-file-structure-guide.md)
 - [Progresso della Standardizzazione](../../translation_standards_progress.md)
+=======
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+- [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+- [Progresso della Standardizzazione](../../translation-standards-progress-2.md)
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules.md)
+- [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+- [Progresso della Standardizzazione](../../translation-standards-progress-2.md)
+>>>>>>> laraxot/dev
 
 ---
 
 ## translation-file-naming-rules-1
 
+<<<<<<< HEAD
 *Consolidated from: `translation-file-naming-rules.md`*
+=======
+*Consolidated from: `translation-file-naming-rules-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Regole di Naming per i File di Traduzione"
 type: rule
@@ -2117,14 +2451,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -2164,6 +2516,7 @@ Se si identifica un file con naming non conforme:
 3. Rimuovere il file con naming errato
 
 ## Riferimenti
+<<<<<<< HEAD
 - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Best Practices per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [Convenzioni di Traduzione nel Modulo Notify](./translation-conventions.md)
@@ -2175,13 +2528,45 @@ Se si identifica un file con naming non conforme:
 - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation_keys_rules.md)
 - [Best Practices per le Traduzioni](../../../../Lang/docs/translation_keys_best_practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](./translation-conventions.md)
+=======
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
+- [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+- [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+- [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+<<<<<<< HEAD
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+- [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+=======
+<<<<<<< HEAD
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+- [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 ## translation-file-naming-rules
 
-*Consolidated from: `translation-file-naming-rules.md`*
+*Consolidated from: `translation-file-naming-rules-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Principi Fondamentali per il Naming dei File
 
 Le seguenti regole si applicano a tutti i file di traduzione nel modulo Notify:
@@ -2216,12 +2601,21 @@ Se si identifica un file con naming non conforme:
 3. Rimuovere il file con naming errato
 
 ## Riferimenti
+<<<<<<< HEAD
 - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Best Practices per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [Convenzioni di Traduzione nel Modulo Notify](./TRANSLATION_CONVENTIONS.md)
 - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation_keys_rules.md)
 - [Best Practices per le Traduzioni](../../../../Lang/docs/translation_keys_best_practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation_conventions.md)
+=======
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
+- [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+- [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+>>>>>>> laraxot/dev
 
 ---
 
@@ -2229,7 +2623,17 @@ Se si identifica un file con naming non conforme:
 
 *Consolidated from: `translation-file-naming.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Principi Fondamentali per il Naming dei File
 
 Le seguenti regole si applicano a tutti i file di traduzione nel modulo Notify:
@@ -2264,18 +2668,31 @@ Se si identifica un file con naming non conforme:
 3. Rimuovere il file con naming errato
 
 ## Riferimenti
+<<<<<<< HEAD
 - [Regole Generali per le Traduzioni](../../lang/docs/translation_keys_rules.md)
 - [Best Practices per le Traduzioni](../../lang/docs/translation-keys-best-practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](./translation_conventions.md)
 - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation_keys_rules.md)
 - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation_conventions.md)
+=======
+- [Regole Generali per le Traduzioni](../../lang/docs/translation-keys-rules-2.md)
+- [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-3.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+- [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+>>>>>>> laraxot/dev
 
 ---
 
 ## translation-file-structure-guide-1
 
+<<<<<<< HEAD
 *Consolidated from: `translation-file-structure-guide.md`*
+=======
+*Consolidated from: `translation-file-structure-guide-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Guida alla Struttura dei File di Traduzione"
 type: guide
@@ -2290,14 +2707,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -2451,21 +2886,51 @@ return [
 ```
 
 ## Riferimenti
+<<<<<<< HEAD
 - [Regole di Naming per i File di Traduzione](./translation-file-naming-rules.md)
 - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Regole di Naming per i File di Traduzione](./translation-file-naming-rules.md)
 - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
+=======
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+>>>>>>> laraxot/dev
 - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules.md)
-- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation_keys_rules.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules.md)
+<<<<<<< HEAD
 - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation_keys_rules.md)
+=======
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+>>>>>>> laraxot/dev
 ---
 
 ## translation-file-structure-guide
 
-*Consolidated from: `translation-file-structure-guide.md`*
+*Consolidated from: `translation-file-structure-guide-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Struttura Standard Obbligatoria
 
 Ogni file di traduzione nel modulo Notify deve seguire questa struttura gerarchica standardizzata:
@@ -2614,10 +3079,17 @@ return [
 ```
 
 ## Riferimenti
+<<<<<<< HEAD
 - [Regole di Naming per i File di Traduzione](./TRANSLATION_FILE_NAMING_RULES.md)
 - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Regole di Naming per i File di Traduzione](../../translation_file_naming_rules.md)
 - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation_keys_rules.md)
+=======
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+>>>>>>> laraxot/dev
 
 ---
 
@@ -2625,7 +3097,17 @@ return [
 
 *Consolidated from: `translation-file-structure.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Struttura Standard Obbligatoria
 
 Ogni file di traduzione nel modulo Notify deve seguire questa struttura gerarchica standardizzata:
@@ -2774,31 +3256,60 @@ return [
 ```
 
 ## Riferimenti
+<<<<<<< HEAD
 - [Regole di Naming per i File di Traduzione](./translation-file-naming-rules.md)
 - [Regole Generali per le Traduzioni](../../lang/docs/translation_keys_rules.md)
 - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules.md)
 - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation_keys_rules.md)
+=======
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+- [Regole Generali per le Traduzioni](../../lang/docs/translation-keys-rules-2.md)
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+>>>>>>> laraxot/dev
 
 ---
 
 ## translation-implementation-plan-1
 
+<<<<<<< HEAD
 *Consolidated from: `translation-implementation-plan.md`*
+=======
+*Consolidated from: `translation-implementation-plan-2.md`*
+>>>>>>> laraxot/dev
 *Consolidated from: `translation-implementation-plan-deprecated.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 This file is deprecated.
 
 Use:
 
+<<<<<<< HEAD
 - [translation-implementation-plan](./translation-implementation-plan.md)
+=======
+- [translation-implementation-plan](../../translation-implementation-plan-2.md)
+>>>>>>> laraxot/dev
 - [translation-implementation-plan](../../translation-implementation-plan.md)
 
 ---
 
 ## translation-implementation-plan-2
 
+<<<<<<< HEAD
 *Consolidated from: `translation-implementation-plan.md`*
+=======
+*Consolidated from: `translation-implementation-plan-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Piano di Implementazione per la Standardizzazione delle Traduzioni"
 type: concept
@@ -2813,14 +3324,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -2967,9 +3496,19 @@ L'implementazione di questo piano garantirà che le traduzioni nel modulo Notify
 
 ## translation-implementation-plan
 
-*Consolidated from: `translation-implementation-plan.md`*
+*Consolidated from: `translation-implementation-plan-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 Questo documento descrive il piano di implementazione per standardizzare le traduzioni nel modulo Notify di .
 Questo documento descrive il piano di implementazione per standardizzare le traduzioni nel modulo Notify di <nome progetto>.
 
@@ -3243,7 +3782,11 @@ L'implementazione di questo piano garantirà che le traduzioni nel modulo Notify
 
 ## translation-keys-best-practices-1
 
+<<<<<<< HEAD
 *Consolidated from: `translation-keys-best-practices.md`*
+=======
+*Consolidated from: `translation-keys-best-practices-3.md`*
+>>>>>>> laraxot/dev
 
 title: "Best Practices per le Chiavi di Traduzione"
 type: concept
@@ -3258,14 +3801,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -3290,9 +3851,19 @@ La chiave di traduzione perfetta è quella che non si nota: è naturale, fluida,
 
 ## translation-keys-best-practices
 
-*Consolidated from: `translation-keys-best-practices.md`*
+*Consolidated from: `translation-keys-best-practices-3.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Politica
 La politica del progetto è garantire inclusività, accessibilità e rispetto per tutte le culture e le diversità linguistiche. Ogni chiave di traduzione deve essere pensata per essere neutra, rispettosa e non discriminatoria.
 
@@ -3312,7 +3883,11 @@ La chiave di traduzione perfetta è quella che non si nota: è naturale, fluida,
 
 ## translation-keys-rules-1
 
+<<<<<<< HEAD
 *Consolidated from: `translation-keys-rules.md`*
+=======
+*Consolidated from: `translation-keys-rules-3.md`*
+>>>>>>> laraxot/dev
 
 title: "Translation Keys Rules 1"
 type: rule
@@ -3327,14 +3902,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -3386,6 +3979,7 @@ return [
 ```
 
 ### Riferimenti
+<<<<<<< HEAD
 - [TRANSLATION_KEYS_RULES.md](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [TRANSLATION_KEYS_BEST_PRACTICES.md](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [TRANSLATION_KEYS_RULES.md](../../lang/docs/translation-keys-rules.md)
@@ -3393,13 +3987,55 @@ return [
 - [TRANSLATION_KEYS_BEST_PRACTICES.md](../../../../Lang/docs/translation_keys_best_practices.md)
 - [TRANSLATION_KEYS_RULES.md](../../lang/docs/translation-keys-rules.md)
 - [TRANSLATION_KEYS_BEST_PRACTICES.md](../../lang/docs/translation-keys-best-practices.md)
+=======
+- [translation-keys-rules-3.md](../../../../Lang/docs/translation-keys-rules-3.md)
+<<<<<<< HEAD
+- [translation-keys-best-practices-2.md](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [translation-keys-rules-2.md](../../../../Lang/docs/translation-keys-rules-2.md)
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_txTLIp
+- [translation-keys-best-practices-2.md](../../../../Lang/docs/translation-keys-best-practices-2.md) 
+- [translation-keys-rules-2.md](../../lang/docs/translation-keys-rules-1.md)
+- [translation-keys-best-practices-2.md](../../lang/docs/translation-keys-best-practices-1.md) 
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+- [translation-keys-best-practices-2.md](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [translation-keys-rules-2.md](../../../../Lang/docs/translation-keys-rules-2.md)
+- [translation-keys-rules-2.md](../../../../Lang/docs/translation-keys-rules-2.md)
+- [translation-keys-best-practices-2.md](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [translation-keys-rules-2.md](../../../../Lang/docs/translation-keys-rules-2.md)
+- [translation-keys-best-practices-2.md](../../../../Lang/docs/translation-keys-best-practices-2.md)
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_P3FLVm
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 ## translation-keys-rules
 
-*Consolidated from: `translation-keys-rules.md`*
+*Consolidated from: `translation-keys-rules-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## [2024-07-07] Aggiornamento regole e best practice traduzioni modulo Notify
 
 ### Errori riscontrati
@@ -3446,17 +4082,34 @@ return [
 ```
 
 ### Riferimenti
+<<<<<<< HEAD
 - [TRANSLATION_KEYS_RULES.md](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [TRANSLATION_KEYS_BEST_PRACTICES.md](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [TRANSLATION_KEYS_RULES.md](../../../../Lang/docs/translation_keys_rules.md)
 - [TRANSLATION_KEYS_BEST_PRACTICES.md](../../../../Lang/docs/translation_keys_best_practices.md)
+=======
+- [translation-keys-rules-3.md](../../../../Lang/docs/translation-keys-rules-3.md)
+- [translation-keys-best-practices-2.md](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [translation-keys-rules-2.md](../../../../Lang/docs/translation-keys-rules-2.md)
+- [translation-keys-best-practices-2.md](../../../../Lang/docs/translation-keys-best-practices-2.md)
+>>>>>>> laraxot/dev
 ---
 
 ## translation-keys
 
 *Consolidated from: `translation-keys.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## [[DATE]] Aggiornamento regole e best practice traduzioni modulo Notify
 
 ### Errori riscontrati
@@ -3503,17 +4156,37 @@ return [
 ```
 
 ### Riferimenti
+<<<<<<< HEAD
 - [TRANSLATION_KEYS_RULES.md](../../lang/docs/translation_keys_rules.md)
 - [TRANSLATION_KEYS_BEST_PRACTICES.md](../../lang/docs/translation-keys-best-practices.md)
 - [TRANSLATION_KEYS_RULES.md](../../../../Lang/docs/translation_keys_rules.md)
 - [TRANSLATION_KEYS_BEST_PRACTICES.md](../../../../Lang/docs/translation-keys-best-practices.md)
+=======
+- [translation-keys-rules-3.md](../../lang/docs/translation-keys-rules-2.md)
+- [translation-keys-best-practices-3.md](../../../../Lang/docs/translation-keys-best-practices-3.md)
+- [translation-keys-rules-3.md](../../../../Lang/docs/translation-keys-rules-2.md)
+- [translation-keys-best-practices-2.md](../../../../Lang/docs/translation-keys-best-practices.md)
+>>>>>>> laraxot/dev
 ---
 
 ## translation-namespace-religion
 
 *Consolidated from: `translation-namespace-religion.md`*
 
+<<<<<<< HEAD
 
+<<<<<<< HEAD
+=======
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 **Status**: Active
 **Created**: 2026-04-14
 **Last Updated**: 2026-04-14
@@ -3838,8 +4511,31 @@ Amen.
 - [ticket.php (dominio corretto)](../../Modules/App/lang/it/ticket.php)
 - [ticket.php (dominio corretto)](../../Modules/<nome progetto>/lang/it/ticket.php)
 - [Laravel Localization](https://laravel.com/docs/localization)
+<<<<<<< HEAD
 - [No Hardcoded Language Religion](../../no-hardcoded-language-religion.md)
 - [No Hardcoded Language Religion](../../no-hardcoded-language-religion.md)
+=======
+<<<<<<< HEAD
+- [No Hardcoded Language Religion](../../no-hardcoded-language-religion.md)
+- [No Hardcoded Language Religion](../../no-hardcoded-language-religion.md)
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+- [No Hardcoded Language Religion](../../no-hardcoded-language-religion.md)
+- [No Hardcoded Language Religion](../../no-hardcoded-language-religion.md)
+=======
+<<<<<<< .merge_file_txTLIp
+- [No Hardcoded Language Religion](../../docs/no-hardcoded-language-religion.md)
+=======
+- [No Hardcoded Language Religion](../../no-hardcoded-language-religion.md)
+- [No Hardcoded Language Religion](../../no-hardcoded-language-religion.md)
+>>>>>>> .merge_file_P3FLVm
+>>>>>>> laraxot/dev
+=======
+- [No Hardcoded Language Religion](../../no-hardcoded-language-religion.md)
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 
 ---
 
@@ -3851,9 +4547,23 @@ Amen.
 
 ## translation-standards-1
 
+<<<<<<< HEAD
 *Consolidated from: `translation-standards.md`*
+=======
+*Consolidated from: `translation-standards-3.md`*
+>>>>>>> laraxot/dev
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 Questo documento definisce gli standard e le best practices per la gestione delle traduzioni all'interno dei moduli di <nome progetto>, con particolare attenzione al modulo Notify.
 
 ## Struttura delle Cartelle
@@ -3987,7 +4697,11 @@ protected static ?string $navigationLabel = 'Invio SMS'; // Hardcoded
 
 ## translation-standards-2
 
+<<<<<<< HEAD
 *Consolidated from: `translation-standards.md`*
+=======
+*Consolidated from: `translation-standards-3.md`*
+>>>>>>> laraxot/dev
 
 title: "Standard per le Traduzioni"
 type: rule
@@ -4002,14 +4716,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -4148,9 +4880,23 @@ protected static ?string $navigationLabel = 'Invio SMS'; // Hardcoded
 
 ## translation-standards-progress-1
 
+<<<<<<< HEAD
 *Consolidated from: `translation-standards-progress.md`*
+=======
+*Consolidated from: `translation-standards-progress-2.md`*
+>>>>>>> laraxot/dev
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Stato Attuale - 12/05/2025
 
 ### Problemi Identificati
@@ -4175,8 +4921,8 @@ protected static ?string $navigationLabel = 'Invio SMS'; // Hardcoded
 ### Correzioni Implementate
 
 1. **Documentazione Standard**
-   - Creato `Modules/Notify/docs/TRANSLATION_FILE_NAMING_RULES.md`
-   - Creato `Modules/Notify/docs/TRANSLATION_FILE_STRUCTURE_GUIDE.md`
+   - Creato `Modules/Notify/docs/translation-file-naming-rules-2.md`
+   - Creato `Modules/Notify/docs/translation-file-structure-guide-2.md`
 
 2. **File Corretti**
    - Creato `Modules/Notify/lang/it/send_whatsapp.php` con struttura corretta
@@ -4197,6 +4943,7 @@ protected static ?string $navigationLabel = 'Invio SMS'; // Hardcoded
 ## Documentazione di Riferimento
 
 1. **Standard di Traduzione**
+<<<<<<< HEAD
    - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
    - [Best Practices per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 
@@ -4211,6 +4958,22 @@ protected static ?string $navigationLabel = 'Invio SMS'; // Hardcoded
    - [Convenzioni di Traduzione nel Modulo Notify](../../translation_conventions.md)
    - [Regole di Naming per i File di Traduzione](../../translation_file_naming_rules.md)
    - [Guida alla Struttura dei File di Traduzione](../../translation_file_structure_guide.md)
+=======
+   - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
+   - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+
+2. **Guide Specifiche per Notify**
+   - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+   - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+   - [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+   - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+   - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+
+2. **Guide Specifiche per Notify**
+   - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+   - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+   - [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+>>>>>>> laraxot/dev
 
 ## Appendice: Elenco Completo dei File Non Conformi
 
@@ -4241,7 +5004,11 @@ Modules/Notify/lang/it/create_mail_template.php
 
 ## translation-standards-progress-2
 
+<<<<<<< HEAD
 *Consolidated from: `translation-standards-progress.md`*
+=======
+*Consolidated from: `translation-standards-progress-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Progresso Standardizzazione Traduzioni"
 type: rule
@@ -4256,14 +5023,32 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+<<<<<<< HEAD
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -4293,8 +5078,8 @@ related:
 ### Correzioni Implementate
 
 1. **Documentazione Standard**
-- Creato `/var/www/_bases/<nome repository>/laravel/Modules/Notify/docs/TRANSLATION_FILE_NAMING_RULES.md`
-   - Creato `/var/www/_bases/<nome repository>/laravel/Modules/Notify/docs/TRANSLATION_FILE_STRUCTURE_GUIDE.md`
+- Creato `/var/www/_bases/<nome repository>/laravel/Modules/Notify/docs/translation-file-naming-rules-2.md`
+   - Creato `/var/www/_bases/<nome repository>/laravel/Modules/Notify/docs/translation-file-structure-guide-2.md`
 
 2. **File Corretti**
    - Creato `/var/www/_bases/<nome repository>/laravel/Modules/Notify/lang/it/send_whatsapp.php` con struttura corretta
@@ -4315,6 +5100,7 @@ related:
 ## Documentazione di Riferimento
 
 1. **Standard di Traduzione**
+<<<<<<< HEAD
    - [Regole Generali per le Traduzioni](../../lang/docs/translation-keys-rules.md)
    - [Best Practices per le Traduzioni](../../lang/docs/translation-keys-best-practices.md)
 
@@ -4335,6 +5121,28 @@ related:
    - [Convenzioni di Traduzione nel Modulo Notify](./translation-conventions.md)
    - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules.md)
    - [Guida alla Struttura dei File di Traduzione](./translation-file-structure-guide.md)
+=======
+   - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
+   - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-3.md)
+
+2. **Guide Specifiche per Notify**
+   - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+   - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+   - [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+   - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
+   - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+
+2. **Guide Specifiche per Notify**
+   - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+   - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+   - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+   - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+
+2. **Guide Specifiche per Notify**
+   - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+   - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules.md)
+   - [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+>>>>>>> laraxot/dev
 
 ## Appendice: Elenco Completo dei File Non Conformi
 
@@ -4364,9 +5172,19 @@ related:
 
 ## translation-standards-progress
 
-*Consolidated from: `translation-standards-progress.md`*
+*Consolidated from: `translation-standards-progress-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Stato Attuale - 12/05/2025
 
 ### Problemi Identificati
@@ -4386,28 +5204,46 @@ related:
    - `Modules/Notify/lang/it/edit_mail_template.php`
    - `Modules/Notify/lang/it/send_netfun_sms.php`
    - `Modules/Notify/lang/it/notification_template.php`
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
    - `Modules/Notify/lang/it/send_aws_email.php`
    - `Modules/Notify/lang/it/setting.php`
    - `Modules/Notify/lang/it/edit_mail_template.php`
    - `Modules/Notify/lang/it/send_netfun_sms.php`
    - `Modules/Notify/lang/it/notification_template.php`
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
    - E altri 15 file (elenco completo in appendice)
 
 ### Correzioni Implementate
 
 1. **Documentazione Standard**
-   - Creato `Modules/Notify/docs/TRANSLATION_FILE_NAMING_RULES.md`
-   - Creato `Modules/Notify/docs/TRANSLATION_FILE_STRUCTURE_GUIDE.md`
+   - Creato `Modules/Notify/docs/translation-file-naming-rules-2.md`
+   - Creato `Modules/Notify/docs/translation-file-structure-guide-2.md`
 
 2. **File Corretti**
    - Creato `Modules/Notify/lang/it/send_whatsapp.php` con struttura corretta
    - Aggiornato `Modules/Notify/lang/it/send_netfun_sms.php` con struttura completa
-   - Creato `Modules/Notify/docs/TRANSLATION_FILE_NAMING_RULES.md`
-   - Creato `Modules/Notify/docs/TRANSLATION_FILE_STRUCTURE_GUIDE.md`
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+   - Creato `Modules/Notify/docs/translation-file-naming-rules-2.md`
+   - Creato `Modules/Notify/docs/translation-file-structure-guide-2.md`
 
 2. **File Corretti**
    - Creato `Modules/Notify/lang/it/send_whatsapp.php` con struttura corretta
    - Aggiornato `Modules/Notify/lang/it/send_netfun_sms.php` con struttura completa
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
    - Rimosso il file con naming errato `send_whats_app.php`
 
 ### Prossime Correzioni da Implementare
@@ -4419,17 +5255,27 @@ related:
 
 2. **Verifiche da Eseguire**
    - Analisi della cartella `Modules/Notify/lang/en/` per identificare problemi simili
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
    - `Modules/Notify/lang/it/send_email.php`
    - `Modules/Notify/lang/it/send_sms.php`
    - `Modules/Notify/lang/it/send_telegram.php`
 
 2. **Verifiche da Eseguire**
    - Analisi della cartella `Modules/Notify/lang/en/` per identificare problemi simili
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
    - Controllo dei riferimenti nel codice che potrebbero puntare ai vecchi file
 
 ## Documentazione di Riferimento
 
 1. **Standard di Traduzione**
+<<<<<<< HEAD
    - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
    - [Best Practices per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 
@@ -4444,6 +5290,22 @@ related:
    - [Convenzioni di Traduzione nel Modulo Notify](../../translation_conventions.md)
    - [Regole di Naming per i File di Traduzione](../../translation_file_naming_rules.md)
    - [Guida alla Struttura dei File di Traduzione](../../translation_file_structure_guide.md)
+=======
+   - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
+   - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+
+2. **Guide Specifiche per Notify**
+   - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+   - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+   - [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+   - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+   - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+
+2. **Guide Specifiche per Notify**
+   - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+   - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+   - [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+>>>>>>> laraxot/dev
 
 ## Appendice: Elenco Completo dei File Non Conformi
 
@@ -4515,8 +5377,8 @@ Modules/Notify/lang/it/create_mail_template.php
 ### Correzioni Implementate
 
 1. **Documentazione Standard**
-   - Creato `Modules/Notify/docs/TRANSLATION_FILE_NAMING_RULES.md`
-   - Creato `Modules/Notify/docs/TRANSLATION_FILE_STRUCTURE_GUIDE.md`
+   - Creato `Modules/Notify/docs/translation-file-naming-rules-2.md`
+   - Creato `Modules/Notify/docs/translation-file-structure-guide-2.md`
 
 2. **File Corretti**
    - Creato `Modules/Notify/lang/it/send_whatsapp.php` con struttura corretta
@@ -4537,6 +5399,7 @@ Modules/Notify/lang/it/create_mail_template.php
 ## Documentazione di Riferimento
 
 1. **Standard di Traduzione**
+<<<<<<< HEAD
    - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
    - [Best Practices per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 
@@ -4551,6 +5414,22 @@ Modules/Notify/lang/it/create_mail_template.php
    - [Convenzioni di Traduzione nel Modulo Notify](../../translation_conventions.md)
    - [Regole di Naming per i File di Traduzione](../../translation_file_naming_rules.md)
    - [Guida alla Struttura dei File di Traduzione](../../translation_file_structure_guide.md)
+=======
+   - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
+   - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+
+2. **Guide Specifiche per Notify**
+   - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+   - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+   - [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+   - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+   - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+
+2. **Guide Specifiche per Notify**
+   - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+   - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+   - [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+>>>>>>> laraxot/dev
 
 ## Appendice: Elenco Completo dei File Non Conformi
 
@@ -4581,9 +5460,19 @@ Modules/Notify/lang/it/create_mail_template.php
 
 ## translation-standards
 
-*Consolidated from: `translation-standards.md`*
+*Consolidated from: `translation-standards-3.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 Questo documento definisce gli standard e le best practices per la gestione delle traduzioni all'interno dei moduli di App, con particolare attenzione al modulo Notify.
 Questo documento definisce gli standard e le best practices per la gestione delle traduzioni all'interno dei moduli di <nome progetto>, con particolare attenzione al modulo Notify.
 
@@ -4718,9 +5607,19 @@ protected static ?string $navigationLabel = 'Invio SMS'; // Hardcoded
 
 ## translation_cleanup_plan
 
-*Consolidated from: `translation_cleanup_plan.md`*
+*Consolidated from: `translation-cleanup-plan-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 Questo documento descrive il piano di pulizia e standardizzazione delle traduzioni italiane nel modulo Notify di <nome progetto>.
 
 ## Analisi della Situazione Attuale
@@ -4827,9 +5726,19 @@ L'implementazione di questo piano garantirà che le traduzioni nel modulo Notify
 
 ## translation_conventions
 
-*Consolidated from: `translation_conventions.md`*
+*Consolidated from: `translation-conventions-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Regole Fondamentali
 - Le chiavi di traduzione devono essere in inglese, strutturate e gerarchiche (es. `notify.send_whatsapp.label`).
 - I valori devono essere localizzati in italiano naturale e descrittivo.
@@ -5069,14 +5978,24 @@ La traduzione perfetta è quella che non si nota: è naturale, fluida, non distr
 
 ## translation_conventions_clarification
 
-*Consolidated from: `translation_conventions_clarification.md`*
+*Consolidated from: `translation-conventions-clarification-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Identificazione di Convenzioni Contrastanti
 
  sono state identificate convenzioni contrastanti per le traduzioni:
 
-### Convenzioni Generali (Modules/Lang/docs/TRANSLATION_KEYS_RULES.md)
+### Convenzioni Generali (Modules/Lang/docs/translation-keys-rules-2.md)
 
 ```php
 // Struttura gerarchica espansa
@@ -5092,7 +6011,7 @@ La traduzione perfetta è quella che non si nota: è naturale, fluida, non distr
 // Esempio: user::auth.login.button.label
 ```
 
-### Convenzioni Specifiche del Modulo Notify (Modules/Notify/docs/TRANSLATION_CONVENTIONS.md)
+### Convenzioni Specifiche del Modulo Notify (Modules/Notify/docs/translation-conventions-2.md)
 
 ```php
 // Struttura con chiave 'navigation'
@@ -5159,20 +6078,39 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 
 ## Riferimenti
 
+<<<<<<< HEAD
 - [Convenzioni Generali di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Convenzioni Specifiche del Modulo Notify](./TRANSLATION_CONVENTIONS.md)
 - [Regole per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation_keys_rules.md)
 - [Convenzioni Specifiche del Modulo Notify](../../translation_conventions.md)
 - [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_best_practices.md)
+=======
+- [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
+- [Convenzioni Specifiche del Modulo Notify](../../translation-conventions-2.md)
+- [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Convenzioni Generali di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
+- [Convenzioni Specifiche del Modulo Notify](../../translation-conventions-2.md)
+- [Regole per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+>>>>>>> laraxot/dev
 
 ---
 
 ## translation_file_correction_guide
 
-*Consolidated from: `translation_file_correction_guide.md`*
+*Consolidated from: `translation-file-correction-guide-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Procedura Sistematica per la Standardizzazione
 
 Questo documento fornisce una procedura dettagliata per correggere sistematicamente i file di traduzione nel modulo Notify che non rispettano gli standard di <nome progetto>.
@@ -5344,20 +6282,39 @@ return [
 
 ## Riferimenti
 
+<<<<<<< HEAD
 - [Regole di Naming per i File di Traduzione](./TRANSLATION_FILE_NAMING_RULES.md)
 - [Guida alla Struttura dei File di Traduzione](./TRANSLATION_FILE_STRUCTURE_GUIDE.md)
 - [Progresso della Standardizzazione](./TRANSLATION_STANDARDS_PROGRESS.md)
 - [Regole di Naming per i File di Traduzione](../../translation_file_naming_rules.md)
 - [Guida alla Struttura dei File di Traduzione](../../translation_file_structure_guide.md)
 - [Progresso della Standardizzazione](../../translation_standards_progress.md)
+=======
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+- [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+- [Progresso della Standardizzazione](../../translation-standards-progress-2.md)
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+- [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+- [Progresso della Standardizzazione](../../translation-standards-progress-2.md)
+>>>>>>> laraxot/dev
 
 ---
 
 ## translation_file_naming_rules
 
-*Consolidated from: `translation_file_naming_rules.md`*
+*Consolidated from: `translation-file-naming-rules-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Principi Fondamentali per il Naming dei File
 
 Le seguenti regole si applicano a tutti i file di traduzione nel modulo Notify:
@@ -5392,20 +6349,39 @@ Se si identifica un file con naming non conforme:
 3. Rimuovere il file con naming errato
 
 ## Riferimenti
+<<<<<<< HEAD
 - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Best Practices per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [Convenzioni di Traduzione nel Modulo Notify](./TRANSLATION_CONVENTIONS.md)
 - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation_keys_rules.md)
 - [Best Practices per le Traduzioni](../../../../Lang/docs/translation_keys_best_practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation_conventions.md)
+=======
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
+- [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+- [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+>>>>>>> laraxot/dev
 
 ---
 
 ## translation_file_structure_guide
 
-*Consolidated from: `translation_file_structure_guide.md`*
+*Consolidated from: `translation-file-structure-guide-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Struttura Standard Obbligatoria
 
 Ogni file di traduzione nel modulo Notify deve seguire questa struttura gerarchica standardizzata:
@@ -5554,18 +6530,35 @@ return [
 ```
 
 ## Riferimenti
+<<<<<<< HEAD
 - [Regole di Naming per i File di Traduzione](./TRANSLATION_FILE_NAMING_RULES.md)
 - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Regole di Naming per i File di Traduzione](../../translation_file_naming_rules.md)
 - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation_keys_rules.md)
+=======
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
+- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+>>>>>>> laraxot/dev
 
 ---
 
 ## translation_implementation_plan
 
-*Consolidated from: `translation_implementation_plan.md`*
+*Consolidated from: `translation-implementation-plan-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 Questo documento descrive il piano di implementazione per standardizzare le traduzioni nel modulo Notify di <nome progetto>.
 Questo documento descrive il piano di implementazione per standardizzare le traduzioni nel modulo Notify di SaluteOra.
 
@@ -5722,9 +6715,19 @@ L'implementazione di questo piano garantirà che le traduzioni nel modulo Notify
 
 ## translation_keys_best_practices
 
-*Consolidated from: `translation_keys_best_practices.md`*
+*Consolidated from: `translation-keys-best-practices-3.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Politica
 La politica del progetto è garantire inclusività, accessibilità e rispetto per tutte le culture e le diversità linguistiche. Ogni chiave di traduzione deve essere pensata per essere neutra, rispettosa e non discriminatoria.
 
@@ -5744,9 +6747,19 @@ La chiave di traduzione perfetta è quella che non si nota: è naturale, fluida,
 
 ## translation_keys_rules
 
-*Consolidated from: `translation_keys_rules.md`*
+*Consolidated from: `translation-keys-rules-3.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## [2024-07-07] Aggiornamento regole e best practice traduzioni modulo Notify
 
 ### Errori riscontrati
@@ -5793,16 +6806,23 @@ return [
 ```
 
 ### Riferimenti
+<<<<<<< HEAD
 - [TRANSLATION_KEYS_RULES.md](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [TRANSLATION_KEYS_BEST_PRACTICES.md](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [TRANSLATION_KEYS_RULES.md](../../../../Lang/docs/translation_keys_rules.md)
 - [TRANSLATION_KEYS_BEST_PRACTICES.md](../../../../Lang/docs/translation_keys_best_practices.md)
+=======
+- [translation-keys-rules-3.md](../../../../Lang/docs/translation-keys-rules-3.md)
+- [translation-keys-best-practices-2.md](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [translation-keys-rules-2.md](../../../../Lang/docs/translation-keys-rules-2.md)
+- [translation-keys-best-practices-2.md](../../../../Lang/docs/translation-keys-best-practices-2.md)
+>>>>>>> laraxot/dev
 
 ---
 
 ## translation_standards
 
-*Consolidated from: `translation_standards.md`*
+*Consolidated from: `translation-standards-2.md`*
 
 # Standard per le Traduzioni
 
@@ -5945,9 +6965,19 @@ protected static ?string $navigationLabel = 'Invio SMS'; // Hardcoded
 
 ## translation_standards_progress
 
-*Consolidated from: `translation_standards_progress.md`*
+*Consolidated from: `translation-standards-progress-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Stato Attuale - 12/05/2025
 
 ### Problemi Identificati
@@ -5977,14 +7007,14 @@ protected static ?string $navigationLabel = 'Invio SMS'; // Hardcoded
 ### Correzioni Implementate
 
 1. **Documentazione Standard**
-   - Creato `[project-root]/laravel/Modules/Notify/docs/TRANSLATION_FILE_NAMING_RULES.md`
-   - Creato `[project-root]/laravel/Modules/Notify/docs/TRANSLATION_FILE_STRUCTURE_GUIDE.md`
+   - Creato `[project-root]/laravel/Modules/Notify/docs/translation-file-naming-rules-2.md`
+   - Creato `[project-root]/laravel/Modules/Notify/docs/translation-file-structure-guide-2.md`
 
 2. **File Corretti**
    - Creato `[project-root]/laravel/Modules/Notify/lang/it/send_whatsapp.php` con struttura corretta
    - Aggiornato `[project-root]/laravel/Modules/Notify/lang/it/send_netfun_sms.php` con struttura completa
-   - Creato `/var/www/html/saluteora/laravel/Modules/Notify/docs/TRANSLATION_FILE_NAMING_RULES.md`
-   - Creato `/var/www/html/saluteora/laravel/Modules/Notify/docs/TRANSLATION_FILE_STRUCTURE_GUIDE.md`
+   - Creato `/../../translation-file-naming-rules-2.md`
+   - Creato `/../../translation-file-structure-guide-2.md`
 
 2. **File Corretti**
    - Creato `/var/www/html/saluteora/laravel/Modules/Notify/lang/it/send_whatsapp.php` con struttura corretta
@@ -6011,6 +7041,7 @@ protected static ?string $navigationLabel = 'Invio SMS'; // Hardcoded
 ## Documentazione di Riferimento
 
 1. **Standard di Traduzione**
+<<<<<<< HEAD
    - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
    - [Best Practices per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 
@@ -6025,6 +7056,22 @@ protected static ?string $navigationLabel = 'Invio SMS'; // Hardcoded
    - [Convenzioni di Traduzione nel Modulo Notify](../../translation_conventions.md)
    - [Regole di Naming per i File di Traduzione](../../translation_file_naming_rules.md)
    - [Guida alla Struttura dei File di Traduzione](../../translation_file_structure_guide.md)
+=======
+   - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-3.md)
+   - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+
+2. **Guide Specifiche per Notify**
+   - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+   - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+   - [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+   - [Regole Generali per le Traduzioni](../../../../Lang/docs/translation-keys-rules-2.md)
+   - [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices-2.md)
+
+2. **Guide Specifiche per Notify**
+   - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+   - [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules-2.md)
+   - [Guida alla Struttura dei File di Traduzione](../../translation-file-structure-guide-2.md)
+>>>>>>> laraxot/dev
 
 ## Appendice: Elenco Completo dei File Non Conformi
 
@@ -6075,9 +7122,23 @@ protected static ?string $navigationLabel = 'Invio SMS'; // Hardcoded
 
 ## translations-implementation-status-1
 
+<<<<<<< HEAD
 *Consolidated from: `translations-implementation-status.md`*
+=======
+*Consolidated from: `translations-implementation-status-2.md`*
+>>>>>>> laraxot/dev
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Panoramica
 
 Questo documento fornisce una panoramica completa dello stato attuale dell'implementazione delle traduzioni nel modulo Notify, identificando le convenzioni in uso, le discrepanze con le convenzioni generali di <nome progetto> e le azioni necessarie per garantire la coerenza.
@@ -6123,7 +7184,7 @@ return [
 
 Esiste una discrepanza tra le convenzioni utilizzate nel modulo Notify e le convenzioni generali di <nome progetto>:
 
-1. **Convenzioni Generali (Modules/Lang/docs/TRANSLATION_KEYS_RULES.md)**:
+1. **Convenzioni Generali (Modules/Lang/docs/translation-keys-rules-2.md)**:
    - Struttura gerarchica espansa senza chiavi come `.navigation`
    - Formato: `modulo::risorsa.fields.campo.label`
    - Nessun uso di chiavi in italiano
@@ -6177,7 +7238,7 @@ Dopo un'analisi approfondita, è stato determinato che:
 Per chiarire questa situazione e prevenire confusioni future, sono state intraprese le seguenti azioni:
 
 1. **Documentazione Aggiornata**:
-   - Creato il documento `TRANSLATION_CONVENTIONS_CLARIFICATION.md` che spiega la discrepanza
+   - Creato il documento `translation-conventions-clarification-2.md` che spiega la discrepanza
    - Aggiornate le regole in `.windsurf/rules/translation-conventions-notify.md` e `.cursor/rules/translation-conventions-notify.md`
 
 2. **Mantenimento della Struttura Esistente**:
@@ -6198,6 +7259,7 @@ Per garantire la coerenza futura, si raccomanda di:
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Convenzioni di Traduzione nel Modulo Notify](./TRANSLATION_CONVENTIONS.md)
 - [Chiarimento sulle Convenzioni di Traduzione](./TRANSLATION_CONVENTIONS_CLARIFICATION.md)
 - [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
@@ -6206,12 +7268,26 @@ Per garantire la coerenza futura, si raccomanda di:
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation_conventions_clarification.md)
 - [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_rules.md)
 - [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_best_practices.md)
+=======
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+- [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
+- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+- [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
+- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+>>>>>>> laraxot/dev
 
 ---
 
 ## translations-implementation-status-2
 
+<<<<<<< HEAD
 *Consolidated from: `translations-implementation-status.md`*
+=======
+*Consolidated from: `translations-implementation-status-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Translations Implementation Status"
 type: concept
@@ -6226,11 +7302,16 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./00-index-documentation.md"
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
@@ -6243,16 +7324,52 @@ related:
 - [Best Practices per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_rules.md)
 - [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_best_practices.md)
+=======
+  - "../../acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+  - "../../acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+  - "./action-plan-immediate.md"
+---
+
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+- [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
+- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
+- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+>>>>>>> laraxot/dev
 # Translations Implementation Status
 
 Current status of translation implementation across the module.
 ---
 
+<<<<<<< HEAD
+=======
+=======
+  - "./action-plan-immediate.md"
+# Translations Implementation Status
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## translations-implementation-status
 
-*Consolidated from: `translations-implementation-status.md`*
+*Consolidated from: `translations-implementation-status-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Panoramica
 
 Questo documento fornisce una panoramica completa dello stato attuale dell'implementazione delle traduzioni nel modulo Notify, identificando le convenzioni in uso, le discrepanze con le convenzioni generali di  e le azioni necessarie per garantire la coerenza.
@@ -6300,7 +7417,7 @@ return [
 Esiste una discrepanza tra le convenzioni utilizzate nel modulo Notify e le convenzioni generali di :
 Esiste una discrepanza tra le convenzioni utilizzate nel modulo Notify e le convenzioni generali di <nome progetto>:
 
-1. **Convenzioni Generali (Modules/Lang/docs/TRANSLATION_KEYS_RULES.md)**:
+1. **Convenzioni Generali (Modules/Lang/docs/translation-keys-rules-2.md)**:
    - Struttura gerarchica espansa senza chiavi come `.navigation`
    - Formato: `modulo::risorsa.fields.campo.label`
    - Nessun uso di chiavi in italiano
@@ -6354,7 +7471,7 @@ Dopo un'analisi approfondita, è stato determinato che:
 Per chiarire questa situazione e prevenire confusioni future, sono state intraprese le seguenti azioni:
 
 1. **Documentazione Aggiornata**:
-   - Creato il documento `TRANSLATION_CONVENTIONS_CLARIFICATION.md` che spiega la discrepanza
+   - Creato il documento `translation-conventions-clarification-2.md` che spiega la discrepanza
    - Aggiornate le regole in `.windsurf/rules/translation-conventions-notify.md` e `.cursor/rules/translation-conventions-notify.md`
 
 2. **Mantenimento della Struttura Esistente**:
@@ -6375,6 +7492,7 @@ Per garantire la coerenza futura, si raccomanda di:
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Convenzioni di Traduzione nel Modulo Notify](./TRANSLATION_CONVENTIONS.md)
 - [Chiarimento sulle Convenzioni di Traduzione](./TRANSLATION_CONVENTIONS_CLARIFICATION.md)
 - [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
@@ -6383,6 +7501,16 @@ Per garantire la coerenza futura, si raccomanda di:
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation_conventions_clarification.md)
 - [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_rules.md)
 - [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_best_practices.md)
+=======
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+- [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
+- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+- [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
+- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+>>>>>>> laraxot/dev
 
 ---
 
@@ -6390,7 +7518,17 @@ Per garantire la coerenza futura, si raccomanda di:
 
 *Consolidated from: `translations-implementation.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Panoramica
 
 Questo documento fornisce una panoramica completa dello stato attuale dell'implementazione delle traduzioni nel modulo Notify, identificando le convenzioni in uso, le discrepanze con le convenzioni generali di  e le azioni necessarie per garantire la coerenza.
@@ -6438,7 +7576,7 @@ return [
 Esiste una discrepanza tra le convenzioni utilizzate nel modulo Notify e le convenzioni generali di :
 Esiste una discrepanza tra le convenzioni utilizzate nel modulo Notify e le convenzioni generali di <nome progetto>:
 
-1. **Convenzioni Generali (Modules/Lang/docs/TRANSLATION_KEYS_RULES.md)**:
+1. **Convenzioni Generali (Modules/Lang/docs/translation-keys-rules-2.md)**:
    - Struttura gerarchica espansa senza chiavi come `.navigation`
    - Formato: `modulo::risorsa.fields.campo.label`
    - Nessun uso di chiavi in italiano
@@ -6492,7 +7630,7 @@ Dopo un'analisi approfondita, è stato determinato che:
 Per chiarire questa situazione e prevenire confusioni future, sono state intraprese le seguenti azioni:
 
 1. **Documentazione Aggiornata**:
-   - Creato il documento `TRANSLATION_CONVENTIONS_CLARIFICATION.md` che spiega la discrepanza
+   - Creato il documento `translation-conventions-clarification-2.md` che spiega la discrepanza
    - Aggiornate le regole in `.windsurf/rules/translation-conventions-notify.md` e `.cursor/rules/translation-conventions-notify.md`
 
 2. **Mantenimento della Struttura Esistente**:
@@ -6513,6 +7651,7 @@ Per garantire la coerenza futura, si raccomanda di:
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Convenzioni di Traduzione nel Modulo Notify](./translation_conventions.md)
 - [Chiarimento sulle Convenzioni di Traduzione](./translation_conventions_clarification.md)
 - [Regole Generali per le Chiavi di Traduzione](../../lang/docs/translation_keys_rules.md)
@@ -6520,6 +7659,15 @@ Per garantire la coerenza futura, si raccomanda di:
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation_conventions.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation_conventions_clarification.md)
 - [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_rules.md)
+=======
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+- [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
+- [Regole Generali per le Chiavi di Traduzione](../../lang/docs/translation-keys-rules-2.md)
+- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-3.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+- [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
+>>>>>>> laraxot/dev
 - [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices.md)
 
 ---
@@ -6528,7 +7676,17 @@ Per garantire la coerenza futura, si raccomanda di:
 
 *Consolidated from: `translations.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Panoramica
 
 Il modulo Notify utilizza file di traduzione per gestire tutti i testi dell'interfaccia utente. Questo approccio garantisce la coerenza e la manutenibilità delle traduzioni.
@@ -6618,7 +7776,7 @@ Notification::make()
 - [Gestione Lingue](../../../../../docs/architecture/languages.md)
 
 ### Collegamenti ai Moduli
-- [LangServiceProvider](../../Lang/docs/service-provider.md)
+- [LangServiceProvider](../../service-provider-2.md)
 - [Regole Traduzioni](../../../../../docs/regole/traduzioni.md)
 
 ## Note Importanti
@@ -6670,9 +7828,19 @@ Notification::make()
 
 ## translations_implementation_status
 
-*Consolidated from: `translations_implementation_status.md`*
+*Consolidated from: `translations-implementation-status-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Panoramica
 
 Questo documento fornisce una panoramica completa dello stato attuale dell'implementazione delle traduzioni nel modulo Notify, identificando le convenzioni in uso, le discrepanze con le convenzioni generali di <nome progetto> e le azioni necessarie per garantire la coerenza.
@@ -6720,7 +7888,7 @@ return [
 Esiste una discrepanza tra le convenzioni utilizzate nel modulo Notify e le convenzioni generali di <nome progetto>:
 Esiste una discrepanza tra le convenzioni utilizzate nel modulo Notify e le convenzioni generali di SaluteOra:
 
-1. **Convenzioni Generali (Modules/Lang/docs/TRANSLATION_KEYS_RULES.md)**:
+1. **Convenzioni Generali (Modules/Lang/docs/translation-keys-rules-2.md)**:
    - Struttura gerarchica espansa senza chiavi come `.navigation`
    - Formato: `modulo::risorsa.fields.campo.label`
    - Nessun uso di chiavi in italiano
@@ -6774,7 +7942,7 @@ Dopo un'analisi approfondita, è stato determinato che:
 Per chiarire questa situazione e prevenire confusioni future, sono state intraprese le seguenti azioni:
 
 1. **Documentazione Aggiornata**:
-   - Creato il documento `TRANSLATION_CONVENTIONS_CLARIFICATION.md` che spiega la discrepanza
+   - Creato il documento `translation-conventions-clarification-2.md` che spiega la discrepanza
    - Aggiornate le regole in `.windsurf/rules/translation-conventions-notify.md` e `.cursor/rules/translation-conventions-notify.md`
 
 2. **Mantenimento della Struttura Esistente**:
@@ -6795,6 +7963,7 @@ Per garantire la coerenza futura, si raccomanda di:
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Convenzioni di Traduzione nel Modulo Notify](./TRANSLATION_CONVENTIONS.md)
 - [Chiarimento sulle Convenzioni di Traduzione](./TRANSLATION_CONVENTIONS_CLARIFICATION.md)
 - [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
@@ -6803,6 +7972,16 @@ Per garantire la coerenza futura, si raccomanda di:
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation_conventions_clarification.md)
 - [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_rules.md)
 - [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_best_practices.md)
+=======
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+- [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-3.md)
+- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
+- [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules-2.md)
+- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
+>>>>>>> laraxot/dev
 
 ---
 

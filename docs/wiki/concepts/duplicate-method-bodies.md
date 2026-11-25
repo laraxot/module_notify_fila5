@@ -6,7 +6,19 @@ type: analysis
 module: Notify
 tags: [dry, duplication, census, refactoring, notify]
 created: 2026-07-22
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_K3jBUz
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-07-22
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_fdvF8l
+>>>>>>> laraxot/dev
 qmd: "duplicate method bodies Notify identical hash DRY"
 
 related:

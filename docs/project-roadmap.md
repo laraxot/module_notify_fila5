@@ -3,7 +3,27 @@ title: "project roadmap"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_cc7cJA
+=======
+<<<<<<< .merge_file_ppMRGg
+>>>>>>> laraxot/dev
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+>>>>>>> .merge_file_2CpZSl
+=======
+>>>>>>> .merge_file_5rlvVu
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 qmd: "project roadmap"
 issues: []
 discussions: []

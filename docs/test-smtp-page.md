@@ -3,7 +3,19 @@ title: "test smtp page"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_KsQW8N
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_DfWdK6
+>>>>>>> laraxot/dev
 qmd: "test smtp page"
 issues: []
 discussions: []
@@ -28,6 +40,10 @@ Inseriti le varie impostazioni, si potrà verificare il funzionamento di una det
 * [test-smtp-page.md](../../../Notify/docs/test-smtp-page.md)
 * [test-smtp-page.md](../../../Cms/docs/test-smtp-page.md)
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 
 ### Versione Incoming
 
@@ -43,8 +59,21 @@ updated: 2026-09-26
 qmd: "test smtp page"
 issues: []
 discussions: []
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_KsQW8N
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 =======
 ### Versione Incoming
 
 Inseriti le varie impostazioni, si potrà verificare il funzionamento di una determinata configurazione email.
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_DfWdK6
+>>>>>>> laraxot/dev

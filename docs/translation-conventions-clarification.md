@@ -3,7 +3,19 @@ title: "translation conventions clarification"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_SZq450
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_itpuhD
+>>>>>>> laraxot/dev
 qmd: "translation conventions clarification"
 issues: []
 discussions: []
@@ -15,7 +27,7 @@ discussions: []
 
  sono state identificate convenzioni contrastanti per le traduzioni:
 
-### Convenzioni Generali (Modules/Lang/docs/TRANSLATION_KEYS_RULES.md)
+### Convenzioni Generali (Modules/Lang/docs/translation-keys-rules-2.md)
 
 ```php
 // Struttura gerarchica espansa
@@ -31,7 +43,7 @@ discussions: []
 // Esempio: user::auth.login.button.label
 ```
 
-### Convenzioni Specifiche del Modulo Notify (Modules/Notify/docs/TRANSLATION_CONVENTIONS.md)
+### Convenzioni Specifiche del Modulo Notify (Modules/Notify/docs/translation-conventions-2.md)
 
 ```php
 // Struttura con chiave 'navigation'
@@ -98,16 +110,22 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 
 ## Riferimenti
 
+<<<<<<< HEAD
 - [Convenzioni Generali di Traduzione](../../Lang/docs/translation_keys_rules.md)
 - [Convenzioni Specifiche del Modulo Notify](./translation_conventions.md)
 - [Regole per le Chiavi di Traduzione](../../Lang/docs/translation_keys_best_practices.md)
+=======
+- [Convenzioni Generali di Traduzione](../../Lang/docs/translation-keys-rules-2.md)
+- [Convenzioni Specifiche del Modulo Notify](./translation-conventions-2.md)
+- [Regole per le Chiavi di Traduzione](../../Lang/docs/translation-keys-best-practices-2.md)
+>>>>>>> laraxot/dev
 # Chiarimento sulle Convenzioni di Traduzione nel Modulo Notify
 
 ## Identificazione di Convenzioni Contrastanti
 
  sono state identificate convenzioni contrastanti per le traduzioni:
 
-### Convenzioni Generali (Modules/Lang/docs/TRANSLATION_KEYS_RULES.md)
+### Convenzioni Generali (Modules/Lang/docs/translation-keys-rules-2.md)
 
 ```php
 // Struttura gerarchica espansa
@@ -123,7 +141,7 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 // Esempio: user::auth.login.button.label
 ```
 
-### Convenzioni Specifiche del Modulo Notify (Modules/Notify/docs/TRANSLATION_CONVENTIONS.md)
+### Convenzioni Specifiche del Modulo Notify (Modules/Notify/docs/translation-conventions-2.md)
 
 ```php
 // Struttura con chiave 'navigation'
@@ -188,6 +206,12 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 
 ## Riferimenti
 
+<<<<<<< HEAD
 - [Convenzioni Generali di Traduzione](../../Lang/docs/translation_keys_rules.md)
 - [Convenzioni Specifiche del Modulo Notify](./translation_conventions.md)
 - [Regole per le Chiavi di Traduzione](../../Lang/docs/translation_keys_best_practices.md)
+=======
+- [Convenzioni Generali di Traduzione](../../Lang/docs/translation-keys-rules-2.md)
+- [Convenzioni Specifiche del Modulo Notify](./translation-conventions-2.md)
+- [Regole per le Chiavi di Traduzione](../../Lang/docs/translation-keys-best-practices-2.md)
+>>>>>>> laraxot/dev

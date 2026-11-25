@@ -3,7 +3,19 @@ title: "params badges feature"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_EqLujE
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_dPjpgn
+>>>>>>> laraxot/dev
 qmd: "params badges feature"
 issues: []
 discussions: []
@@ -173,10 +185,14 @@ Badge: [user_name] [reset_link] [expiry_time]
 
 ## Collegamenti
 
-- [Implementation Notes](./implementation_notes.md#visualizzazione-parametri-come-badge)
+- [Implementation Notes](./implementation-notes-2.md#visualizzazione-parametri-come-badge)
 - [Mail Templates Index](./index.md)
-- [Filament UI Enhancements](./filament_ui_enhancements.md)
-- [Email Templates Guide](./email_templates_guide.md)
+- [Filament UI Enhancements](./filament-ui-enhancements-2.md)
+- [Email Templates Guide](./email-templates-guide-2.md)
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 
 ---
 
@@ -191,3 +207,14 @@ discussions: []
 **Ultimo aggiornamento**: Gennaio 2025  
 **Versione**: 1.0  
 **Compatibilità**: Filament 3.x, Laravel 10+ 
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_EqLujE
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_dPjpgn
+>>>>>>> laraxot/dev

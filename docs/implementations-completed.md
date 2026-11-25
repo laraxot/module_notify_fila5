@@ -3,8 +3,24 @@ title: "✅ FIXCITY - IMPLEMENTAZIONI COMPLETATE"
 type: concept
 tags: [implementations, completed]
 created: 2026-07-14
+<<<<<<< HEAD
 updated: 2026-11-23
 qmd: "implementations-completed ✅ fixcity - implementazioni completate"
+=======
+<<<<<<< .merge_file_257O2B
+updated: 2026-11-23
+qmd: "implementations-completed ✅ fixcity - implementazioni completate"
+=======
+<<<<<<< HEAD
+updated: 2026-07-14
+qmd: "implementations-completed ✅ fixcity - implementazioni completate"
+qmd: "implementations-completed ✅ ptv - implementazioni completate"
+=======
+updated: 2026-11-23
+qmd: "implementations-completed ✅ fixcity - implementazioni completate"
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_pygBs4
+>>>>>>> laraxot/dev
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
@@ -12,12 +28,30 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+=======
+<<<<<<< .merge_file_257O2B
+>>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
+=======
+=======
+<<<<<<< HEAD
+=======
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
+>>>>>>> .merge_file_pygBs4
+  - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -73,7 +107,7 @@ Analizzato lo scopo del progetto, identificate le features mancanti e implementa
 12. ✅ **final-summary.md**
 
 ### 📖 Guide Complete (3 - da sessione precedente)
-13. ✅ **Fixcity/docs/API.md**
+13. ✅ **Fixcity/docs/api-2.md**
 14. ✅ **Fixcity/docs/USER_GUIDE.md**
 15. ✅ **Fixcity/docs/ADMIN_GUIDE.md**
 
@@ -83,7 +117,7 @@ Analizzato lo scopo del progetto, identificate le features mancanti e implementa
 
 ### 🗺️ Roadmap (3 - da sessione precedente)
 18. ✅ **roadmap-status-summary.md**
-19. ✅ **Fixcity/ROADMAP_2025.md**
+19. ✅ **../../User/docs/roadmap-3.md**
 20. ✅ **User/roadmap.md**
 
 ---
@@ -399,7 +433,7 @@ Modules/Fixcity/
 │       ├── TicketResource.php               ✅ NEW
 │       └── TicketCollection.php             ✅ NEW
 └── docs/
-    ├── API.md                               ✅ EXISTING
+    ├── api-2.md                               ✅ EXISTING
     ├── USER_GUIDE.md                        ✅ EXISTING
     └── ADMIN_GUIDE.md                       ✅ EXISTING
 ```

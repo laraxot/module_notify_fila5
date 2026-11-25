@@ -3,7 +3,19 @@ title: "optimization recommendations"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_bJUi5x
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_fd5lOS
+>>>>>>> laraxot/dev
 qmd: "optimization recommendations"
 issues: []
 discussions: []
@@ -89,7 +101,7 @@ Notify/docs/
 │   ├── factory-usage.md
 │   └── business-logic-tests.md
 ├── integration/
-│   ├── filament-integration.md
+│   ├── filament-integration-3.md
 │   ├── providers.md
 │   └── tailwind-integration.md
 └── troubleshooting/
@@ -108,7 +120,7 @@ Notify/docs/
 - **Email**: 15+ file → `channels/email.md`
 - **SMS**: 10+ file → `channels/sms.md`
 - **Testing**: 8+ file → `testing/testing-guidelines.md`
-- **Filament**: 12+ file → `integration/filament-integration.md`
+- **Filament**: 12+ file → `../../Lang/docs/filament-integration-3.md`
 
 ### 3. Miglioramenti Codice (NORMALE - 1-2 giorni)
 
@@ -232,7 +244,7 @@ php artisan notify:benchmark
 
 ## Collegamenti
 
-- [Linee Guida Riusabilità](reusability_guidelines.md)
+- [Linee Guida Riusabilità](reusability-guidelines-2.md)
 - [Piano Implementazione](../../../../docs/module_reusability_implementation_plan.md)
 - [Script Controllo](../../../bashscripts/check_module_reusability.sh)
 
@@ -245,7 +257,14 @@ php artisan notify:benchmark
 
 #### 1. Riusabilità Compromessa
 - **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
+<<<<<<< HEAD
 - **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
+=======
+<<<<<<< HEAD
+- **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 - **Import diretti** da moduli project-specific
 - **Configurazioni database** hardcoded nei test
 - **Email domains** hardcoded nei test
@@ -260,7 +279,14 @@ php artisan notify:benchmark
 - Test che utilizzano `User::factory()` invece di `XotData::make()->getUserClass()`
 - Configurazioni database hardcoded
 - Riferimenti diretti a modelli <nome progetto>
+<<<<<<< HEAD
 - Riferimenti diretti a modelli <nome progetto>
+=======
+<<<<<<< HEAD
+- Riferimenti diretti a modelli <nome progetto>
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 
 ## ✅ OTTIMIZZAZIONI IMPLEMENTATE
 
@@ -321,7 +347,7 @@ Notify/docs/
 │   ├── factory-usage.md
 │   └── business-logic-tests.md
 ├── integration/
-│   ├── filament-integration.md
+│   ├── filament-integration-3.md
 │   ├── providers.md
 │   └── tailwind-integration.md
 └── troubleshooting/
@@ -340,7 +366,7 @@ Notify/docs/
 - **Email**: 15+ file → `channels/email.md`
 - **SMS**: 10+ file → `channels/sms.md`
 - **Testing**: 8+ file → `testing/testing-guidelines.md`
-- **Filament**: 12+ file → `integration/filament-integration.md`
+- **Filament**: 12+ file → `../../Lang/docs/filament-integration-3.md`
 
 ### 3. Miglioramenti Codice (NORMALE - 1-2 giorni)
 
@@ -464,7 +490,7 @@ php artisan notify:benchmark
 
 ## Collegamenti
 
-- [Linee Guida Riusabilità](reusability_guidelines.md)
+- [Linee Guida Riusabilità](reusability-guidelines-2.md)
 - [Piano Implementazione](../../../../docs/module_reusability_implementation_plan.md)
 - [Script Controllo](../../../bashscripts/check_module_reusability.sh)
 

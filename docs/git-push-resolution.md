@@ -2,7 +2,19 @@
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_FG4V5F
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_eV3Sq9
+>>>>>>> laraxot/dev
 qmd: "git push resolution"
 issues: []
 discussions: []

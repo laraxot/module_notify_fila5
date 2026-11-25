@@ -3,7 +3,19 @@ title: "migration standards"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_kCTwK7
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_P25fbr
+>>>>>>> laraxot/dev
 qmd: "migration standards"
 issues: []
 discussions: []
@@ -147,9 +159,9 @@ if (! $this->hasIndex('nome_indice')) {
 
 Ogni modulo può avere best practices specifiche per le migrazioni. Consultare la documentazione del modulo per ulteriori dettagli:
 
-- [Best Practices Modulo User](../../modules/user/migration-best-practices.md)
-- [Best Practices Modulo Tenant](../../modules/tenant/migration-best-practices.md)
-- [Best Practices Modulo Patient](../../modules/patient/migration-best-practices.md)
+- [Best Practices Modulo User](../../../../../Lang/docs/migration-best-practices-3.md)
+- [Best Practices Modulo Tenant](../../../../../Lang/docs/migration-best-practices-3.md)
+- [Best Practices Modulo Patient](../../../../../Lang/docs/migration-best-practices-3.md)
 
 ## Errori Comuni e Come Evitarli
 
@@ -219,9 +231,17 @@ protected ?string $connection = 'user'; // Stessa connessione del modello
 ## Collegamenti
 
 - [Database Guidelines](./database-guidelines.md)
+<<<<<<< HEAD
 - [PHPStan Best Practices](../phpstan/best-practices.md)
+=======
+- [PHPStan Best Practices](../../../../../Activity/docs/best-practices-3.md)
+>>>>>>> laraxot/dev
 - [Troubleshooting Migrations](../../troubleshooting/errors/migration-errors.md)
 - [Architecture Standards](../../architecture/standards/)
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 
 ---
 
@@ -235,3 +255,14 @@ issues: []
 discussions: []
 *Ultimo aggiornamento: Agosto 2025*
 *Fonte: laravel/Modules/Xot/docs/MIGRATION_STANDARDS.md* 
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_kCTwK7
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_P25fbr
+>>>>>>> laraxot/dev

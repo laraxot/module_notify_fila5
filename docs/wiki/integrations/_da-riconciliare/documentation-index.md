@@ -7,7 +7,29 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_cUkXTK
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_S68HLd
+updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_cUkXTK
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_S68HLd
+>>>>>>> laraxot/dev
 status: draft
 ---
 
@@ -31,6 +53,7 @@ status: draft
 
 ### Documentazione Principale
 - [README Principale](./README.md) - Panoramica progetto completa
+<<<<<<< HEAD
 - [Analisi Super Mucca](./super_mucca_docs_analysis.md) - Report qualità documentazione
 - [Architecture](./architecture_analysis.md) - Analisi architetturale
 - [Roadmap](./MASTER_ROADMAP_2025.md) - Piano sviluppo 2025
@@ -38,6 +61,15 @@ status: draft
 ### Guide Rapide
 - [Quick Start](./quick_start.md) - Guida avvio rapido
 - [Contributing](./CONTRIBUTING.md) - Come contribuire
+=======
+- [Analisi Super Mucca](./super-mucca-docs-analysis-3.md) - Report qualità documentazione
+- [Architecture](./architecture-analysis-4.md) - Analisi architetturale
+- [Roadmap](./MASTER_ROADMAP_2025.md) - Piano sviluppo 2025
+
+### Guide Rapide
+- [Quick Start](./quick-start-3.md) - Guida avvio rapido
+- [Contributing](./contributing-2.md) - Come contribuire
+>>>>>>> laraxot/dev
 - [Troubleshooting](./troubleshooting/README.md) - Risoluzione problemi
 
 ---
@@ -46,12 +78,41 @@ status: draft
 
 ### Documentazione Architetturale
 - [Design Patterns](./architecture.md) - Pattern architetturali
+<<<<<<< HEAD
 - [Database Schema](../../schema.md) - Schema database
+=======
+<<<<<<< HEAD
+- [Database Schema](../../schema.md) - Schema database
+- [Database Schema](../../schema.md) - Schema database
+=======
+<<<<<<< .merge_file_cUkXTK
+<<<<<<< HEAD
+<<<<<<< HEAD
+- [Database Schema](../../schema.md) - Schema database
+- [Database Schema](../../schema.md) - Schema database
+=======
+=======
+>>>>>>> .merge_file_S68HLd
+<<<<<<< .merge_file_BMN64h
+- [Database Schema](../../../../../Lang/docs/wiki/schema-3.md) - Schema database
+=======
+- [Database Schema](../../schema.md) - Schema database
+- [Database Schema](../../schema.md) - Schema database
+>>>>>>> .merge_file_vDpII0
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_cUkXTK
+=======
+- [Database Schema](../../schema.md) - Schema database
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_S68HLd
+>>>>>>> laraxot/dev
 - [API Documentation](./api/README.md) - Documentazione API
 - [Security](./security/README.md) - Sicurezza e conformità
 
 ### Best Practices
-- [Coding Standards](./standards/coding-standards.md) - Standard codifica
+- [Coding Standards](../../../../../Geo/docs/development/coding-standards-2.md) - Standard codifica
 - [PHPStan Guidelines](./phpstan/README.md) - Analisi statica
 - [Testing Standards](./testing/README.md) - Standard testing
 - [Translation Guidelines](./translations/README.md) - Gestione traduzioni
@@ -203,6 +264,34 @@ status: draft
 ## 🛠️ Guide Sviluppo
 
 ### Development Setup
+<<<<<<< HEAD
+=======
+- [Environment Setup](../../../ai-agents/setup.md) - Configurazione ambiente
+- [Docker Setup](./development/docker.md) - Configurazione Docker
+- [Database Setup](../../../ai-agents/setup.md) - Setup database
+
+### Coding Guidelines
+- [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
+<<<<<<< HEAD
+<<<<<<< .merge_file_cUkXTK
+- [Laravel Best Practices](./standards/laravel.md) - Best practices Laravel
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_BMN64h
+- [Laravel Best Practices](./standards/laravel.md) - Best practices Laravel
+=======
+>>>>>>> laraxot/dev
+=======
+=======
+<<<<<<< .merge_file_BMN64h
+- [Laravel Best Practices](./standards/laravel.md) - Best practices Laravel
+=======
+>>>>>>> .merge_file_S68HLd
+>>>>>>> laraxot/dev
+- [Laravel Best Practices](../../../html2pdf/laravel.md) - Best practices Laravel
+>>>>>>> laraxot/dev
 - [Environment Setup](../../../ai-agents/setup.md) - Configurazione ambiente
 - [Docker Setup](./development/docker.md) - Configurazione Docker
 - [Database Setup](../../../ai-agents/setup.md) - Setup database
@@ -210,12 +299,60 @@ status: draft
 ### Coding Guidelines
 - [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
 - [Laravel Best Practices](../../../html2pdf/laravel.md) - Best practices Laravel
+<<<<<<< HEAD
 - [Filament Guidelines](./standards/filament.md) - Linee guida Filament
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_cUkXTK
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_vDpII0
+>>>>>>> laraxot/dev
+=======
+- [Laravel Best Practices](../../../html2pdf/laravel.md) - Best practices Laravel
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_vDpII0
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_S68HLd
+- [Filament Guidelines](../../../../../Activity/docs/filament-3.md) - Linee guida Filament
+>>>>>>> laraxot/dev
 - [Blade Components](./standards/blade.md) - Componenti Blade
 
 ### Quality Assurance
 - [PHPStan Configuration](./phpstan/README.md) - Analisi statica
+<<<<<<< HEAD
 - [Testing Strategy](../../../strategy.md) - Strategia testing
+=======
+<<<<<<< HEAD
+- [Testing Strategy](../../../strategy.md) - Strategia testing
+- [Testing Strategy](../../../strategy.md) - Strategia testing
+=======
+<<<<<<< .merge_file_cUkXTK
+<<<<<<< HEAD
+<<<<<<< HEAD
+- [Testing Strategy](../../../strategy.md) - Strategia testing
+- [Testing Strategy](../../../strategy.md) - Strategia testing
+=======
+=======
+>>>>>>> .merge_file_S68HLd
+<<<<<<< .merge_file_BMN64h
+- [Testing Strategy](./testing/strategy.md) - Strategia testing
+=======
+- [Testing Strategy](../../../strategy.md) - Strategia testing
+- [Testing Strategy](../../../strategy.md) - Strategia testing
+>>>>>>> .merge_file_vDpII0
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_cUkXTK
+=======
+- [Testing Strategy](../../../strategy.md) - Strategia testing
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_S68HLd
+>>>>>>> laraxot/dev
 - [CI/CD Pipeline](./ci-cd/README.md) - Continuous integration
 
 ---
@@ -256,7 +393,36 @@ status: draft
 - [Error Tracking](./monitoring/errors.md) - Tracking errori
 
 ### Analytics
+<<<<<<< HEAD
 - [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
+=======
+<<<<<<< HEAD
+- [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
+- [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
+=======
+<<<<<<< .merge_file_cUkXTK
+<<<<<<< HEAD
+<<<<<<< HEAD
+- [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
+- [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
+=======
+=======
+>>>>>>> .merge_file_S68HLd
+<<<<<<< .merge_file_BMN64h
+- [Usage Analytics](./analytics/usage.md) - Analisi utilizzo
+=======
+- [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
+- [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
+>>>>>>> .merge_file_vDpII0
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_cUkXTK
+=======
+- [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_S68HLd
+>>>>>>> laraxot/dev
 - [Business Metrics](./analytics/business.md) - Metriche business
 
 ---
@@ -264,7 +430,38 @@ status: draft
 ## 🔒 Security
 
 ### Security Documentation
+<<<<<<< HEAD
 - [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
+=======
+<<<<<<< HEAD
+- [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
+- [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
+=======
+<<<<<<< .merge_file_cUkXTK
+<<<<<<< HEAD
+<<<<<<< HEAD
+- [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
+- [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
+=======
+=======
+>>>>>>> .merge_file_S68HLd
+<<<<<<< .merge_file_BMN64h
+- [Security Guidelines](./security/guidelines.md) - Linee guida sicurezza
+=======
+- [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
+<<<<<<< .merge_file_cUkXTK
+- [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
+>>>>>>> .merge_file_vDpII0
+>>>>>>> laraxot/dev
+=======
+- [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
+>>>>>>> laraxot/dev
+=======
+- [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
+>>>>>>> .merge_file_vDpII0
+>>>>>>> .merge_file_S68HLd
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 - [GDPR Compliance](./security/gdpr.md) - Conformità GDPR
 - [Authentication](./security/authentication.md) - Sistema autenticazione
 - [Authorization](./security/authorization.md) - Sistema autorizzazioni
@@ -283,7 +480,7 @@ status: draft
 ## 🤝 Contributing
 
 ### Contribution Guidelines
-- [How to Contribute](./CONTRIBUTING.md) - Come contribuire
+- [How to Contribute](./contributing-2.md) - Come contribuire
 - [Code of Conduct](./CODE_OF_CONDUCT.md) - Codice condotta
 - [Pull Request Template](./.github/pull_request_template.md) - Template PR
 

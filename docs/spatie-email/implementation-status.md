@@ -3,7 +3,19 @@ title: "implementation status"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_kWLrCX
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_ajoQpt
+>>>>>>> laraxot/dev
 qmd: "implementation status"
 issues: []
 discussions: []
@@ -71,11 +83,15 @@ Potrebbero esserci altri modelli nel modulo Notify che utilizzano ancora la sint
 1. [Documentazione Laravel Translatable](../lang/docs/translatable/index.md)
 2. [Gestione Traduzioni Mancanti](../lang/docs/translatable/gestione-traduzioni-mancanti.md)
 3. [Implementazione nel Progetto](../lang/docs/translatable/implementazione-nel-progetto.md)
-4. [Best Practices](../lang/docs/translatable/best-practices.md)
+4. [Best Practices](../../../Activity/docs/best-practices-3.md)
 1. [Documentazione Laravel Translatable](modules/lang/docs/translatable/index.md)
 2. [Gestione Traduzioni Mancanti](modules/lang/docs/translatable/gestione-traduzioni-mancanti.md)
 3. [Implementazione nel Progetto](modules/lang/docs/translatable/implementazione-nel-progetto.md)
+<<<<<<< HEAD
 4. [Best Practices](modules/lang/docs/translatable/best-practices.md)
+=======
+4. [Best Practices](../../../Activity/docs/best-practices-3.md)
+>>>>>>> laraxot/dev
 
 ## Timeline
 

@@ -3,7 +3,19 @@ title: "karpathy llm wiki adoption"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_WHiept
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_7wtXRM
+>>>>>>> laraxot/dev
 qmd: "karpathy llm wiki adoption"
 issues: []
 discussions: []
@@ -115,9 +127,9 @@ Esempi di future topic pages ad alto ROI:
 
 Il nostro schema esiste gia in forma distribuita:
 
-- `AGENTS.md`
+- `agents-2.md`
 - `CLAUDE.md`
-- `PROJECT.md`
+- `project-2.md`
 - `docs/project/docs-governance.md`
 
 Il pattern Karpathy ci suggerisce di trattarli come configurazione del maintainer agent, non come semplice documentazione umana.

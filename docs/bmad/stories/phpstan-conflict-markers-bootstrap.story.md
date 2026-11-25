@@ -6,14 +6,23 @@ module: Notify
 epic: quality
 story_id: phpstan-conflict-markers-bootstrap
 created: 2026-11-16
+<<<<<<< HEAD
 updated: 2026-11-24
 tags: [notify, phpstan, git-conflict, bootstrap]
 qmd: "notify conflict markers php MailTemplateVersion lang phpstan bootstrap parse-bad"
+=======
+updated: 2026-11-16
+tags: [notify, phpstan, git-conflict, bootstrap]
+qmd: "notify conflict markers php MailTemplateVersion lang phpstan bootstrap"
+>>>>>>> laraxot/dev
 related:
   - ./netfun-conflict-markers.story.md
   - ./git-status-fleet-merge-markers-notify.story.md
   - ../../../Xot/docs/bmad/stories/phpstan-conflict-markers-bootstrap.story.md
+<<<<<<< HEAD
   - ../../../Xot/docs/bmad/stories/phpstan-modules-zero-swarm.story.md
+=======
+>>>>>>> laraxot/dev
   - ../../../Job/docs/bmad/stories/phpstan-conflict-markers-bootstrap.story.md
 ---
 
@@ -65,6 +74,7 @@ Debito docs: ~53 `.md` con marker + duplicati UPPER/kebab (`ARCHITECTURE_ANALYSI
 
 - Comando: `php -d memory_limit=2G ./vendor/bin/phpstan analyse Modules/Notify`
 - Exit: **0** — errori: **0**
+<<<<<<< HEAD
 
 ## Diario 2026-11-24e (parse-bad bootstrap)
 
@@ -87,3 +97,5 @@ mirror struttura `lang/it/template.php` + stringhe EN + campi modello
 | cold5 `/tmp/ptvx-phpstan/modules-cold5.json` | `errors=0`, `file_errors=9` (Tenant/User fuori scope; Notify assente) |
 
 Lock: `bashscripts/lock/lock.sh laravel/Modules/Notify` → unlock a chiusura.
+=======
+>>>>>>> laraxot/dev

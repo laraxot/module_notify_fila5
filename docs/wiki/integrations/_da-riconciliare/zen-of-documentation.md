@@ -3,11 +3,57 @@ title: "🧘 Zen of Documentation - Filosofia Unificata"
 type: concept
 tags: [zen, documentation]
 created: 2026-07-14
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 qmd: "zen-of-documentation 🧘 zen of documentation - filosofia unificata"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
+<<<<<<< HEAD
+=======
+  - "./00-index.md"
+  - "./00-index-2.md"
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+  - "./00-index.md"
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "../../../00-index-documentation.md"
+  - "./00-index-2.md"
+  - "./00-index.md"
+  - "./absolute-completion-notify-completamento-assoluto.md"
+  - "../../../acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
+=======
+=======
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "../../../00-index-documentation.md"
+  - "./absolute-completion-notify-completamento-assoluto.md"
+  - "../../../acronym-naming-conventions.md"
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+  - "./action-plan-immediate.md"
+>>>>>>> laraxot/dev
 status: draft
 ---
 
@@ -76,7 +122,7 @@ Ogni documento deve essere:
 # Hero Block
 
 **Posizione**: CMS → Blocks → Content Blocks
-**Genitore**: [Content Blocks System](../content-blocks-system.md)
+**Genitore**: [Content Blocks System](../../../../../Cms/docs/content-blocks-system-2.md)
 **Figli**: [Hero Block Test](../../tests/blocks/hero-block.md)
 **Correlati**: [BlockData Class](../../datas/BlockData.md)
 ```
@@ -132,13 +178,13 @@ La documentazione è progettata per **AI agents multipli**:
 
 ```
 livello-0/ (Root)
-└── docs/MASTER_documentation-index.md
+└── ../../../master-documentation-index-2.md
 
 livello-1/ (Module)
 └── Modules/Cms/docs/00-index.md
 
 livello-2/ (Category)
-└── Modules/Cms/docs/blocks/00-index.md
+└── Modules/Cms/docs/00-index-2.md
 
 livello-3/ (Specific)
 └── Modules/Cms/docs/blocks/hero-block.md
@@ -146,7 +192,7 @@ livello-3/ (Specific)
 
 ### Regole di Indicizzazione
 
-1. **Ogni livello ha UN indice** → `00-index.md`
+1. **Ogni livello ha UN indice** → `00-index-2.md`
 2. **L'indice punta ai figli** → Lista completa
 3. **I figli puntano al genitore** → Breadcrumb
 4. **Cross-reference laterali** → Documenti correlati
@@ -381,10 +427,39 @@ python scripts/run.py ask_question.py \
 ## 📚 Risorse Correlate
 
 - [Documentation Governance](../../docs/documentation-governance.md)
+<<<<<<< HEAD
 - [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
 - [Documentation Governance](../../../documentation-governance.md)
 - [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
 - [Filament Blocks System](../blocks/content-blocks-system.md)
+=======
+<<<<<<< HEAD
+- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
+- [Documentation Governance](../../../documentation-governance.md)
+- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
+- [Documentation Governance](../../../documentation-governance.md)
+- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
+=======
+<<<<<<< .merge_file_SRoiY0
+- [Multi-Agent Collaboration](../../../multi-agent-collaboration-2.md)
+=======
+- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
+- [Documentation Governance](../../../documentation-governance.md)
+- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
+>>>>>>> .merge_file_afshcs
+>>>>>>> laraxot/dev
+=======
+- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
+- [Documentation Governance](../../../documentation-governance.md)
+- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+- [Filament Blocks System](../../../../../Cms/docs/content-blocks-system-2.md)
+>>>>>>> laraxot/dev
 - [OpenViking Global Context](../../bashscripts/ai/openviking.md)
 
 ---

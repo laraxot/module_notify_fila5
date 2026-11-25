@@ -3,8 +3,36 @@ title: "file naming rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_pcCCya
+updated: 2026-11-23
+=======
+=======
+<<<<<<< .merge_file_a2fMPM
+<<<<<<< .merge_file_okJiaD
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_4G3siO
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+>>>>>>> .merge_file_c7F90H
+=======
+<<<<<<< .merge_file_a2fMPM
+>>>>>>> .merge_file_jUNgTD
+=======
+>>>>>>> .merge_file_4G3siO
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 qmd: "file naming rules"
 issues: []
 discussions: []
@@ -50,7 +78,7 @@ Su filesystem case-insensitive (Windows, macOS default), file con nomi che diffe
 - roadmap.md (maiuscolo - convenzione universale)
 - CHANGELOG.md (maiuscolo - convenzione universale)
 - LICENSE.md (maiuscolo - convenzione universale)
-- CONTRIBUTING.md (maiuscolo - convenzione universale)
+- contributing-2.md (maiuscolo - convenzione universale)
 - SECURITY.md (maiuscolo - convenzione universale)
 
 - Tutti gli altri: kebab-case minuscolo

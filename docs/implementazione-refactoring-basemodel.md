@@ -3,7 +3,19 @@ title: "implementazione refactoring basemodel"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_Eot6r4
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_mLgh1o
+>>>>>>> laraxot/dev
 qmd: "implementazione refactoring basemodel"
 issues: []
 discussions: []
@@ -15,6 +27,10 @@ discussions: []
 **Implementato da:** Super Mucca AI (Livello Divino)  
 **Status:** ✅ IN CORSO - 10/16 moduli completati
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 ---
 
 title: "implementazione refactoring basemodel"
@@ -62,6 +78,16 @@ discussions: []
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+## 📊 MODULI COMPLETATI
+### ✅ Moduli Refactorati (10)
+### ✅ Moduli GIÀ Ottimizzati (3)
+### ⏳ Moduli Rimanenti (2)
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## 📋 DETTAGLI CAMBIAMENTI
 
 ### Pattern Comune Applicato
@@ -341,7 +367,7 @@ abstract class BaseModel extends EloquentModel
 ## 📚 DOCUMENTAZIONE AGGIORNATA
 
 ### Documenti Creati
-1. ✅ `docs/analisi-metodi-duplicati-MASTER.md` - Guida completa
+1. ✅ `analisi-metodi-duplicati-master-2.md` - Guida completa
 2. ✅ `docs/analisi-metodi-duplicati-INDEX.md` - Indice navigabile
 3. ✅ `docs/implementazione-refactoring-basemodel.md` - Questo file
 
@@ -522,7 +548,7 @@ Activity, Blog, Cms, Fixcity, Geo, Job, Lang, Media, Notify, User
 - 4 moduli erano già ottimizzati (UI, Comment, Gdpr, Rating)
 
 📚 DOCUMENTAZIONE:
-docs/analisi-metodi-duplicati-MASTER.md
+analisi-metodi-duplicati-master-2.md
 docs/implementazione-refactoring-basemodel.md
 
 🚀 PROSSIMI STEP:
@@ -552,3 +578,14 @@ Il refactoring BaseModel è un **SUCCESSO TOTALE**:
 **MU-UU-UU! 🐄✨**
 
 *La Super Mucca approva questo refactoring!*
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev

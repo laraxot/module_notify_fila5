@@ -3,8 +3,25 @@ title: "contact extraction"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_Kwi8IJ
+<<<<<<< .merge_file_TBj1vX
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_WW2exy
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_Kwi8IJ
+>>>>>>> .merge_file_Ro8zyP
+=======
+>>>>>>> .merge_file_WW2exy
 qmd: "contact extraction"
 issues: []
 discussions: []
@@ -212,6 +229,10 @@ Utilizzo:
 - [DRY Composition Pattern](./dry-composition-pattern.md) - Pattern composizione Actions
 - [SendRecordNotificationAction](../../app/Actions/SendRecordNotificationAction.php) - Implementazione completa
 - [SendNotificationBulkAction](./send-notification-bulk-action.md) - Azione bulk che usa SendRecordNotificationAction
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 
 ---
 
@@ -226,4 +247,12 @@ discussions: []
 **Filosofia**: "Estrai una volta, usa ovunque" - DRY Principle  
 **Pattern**: Metodo generico + wrapper specifici  
 **Beneficio**: ~30 righe duplicate eliminate, codice più manutenibile
+<<<<<<< HEAD
 =======
+=======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev

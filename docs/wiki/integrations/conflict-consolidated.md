@@ -50,10 +50,17 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
+<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "_da-riconciliare/absolute-completion-100.md"
+  - "../../acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -83,7 +90,14 @@ dddx([
    // 'text' => $email->text(),
    'getHtmlLayout' => $email->getHtmlLayout(),
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ]);
 */
 ```
@@ -150,9 +164,16 @@ Verificare che:
 
 ## conflict-resolution-recordnotification
 
-*Consolidated from: `conflict-resolution-recordnotification.md`*
+*Consolidated from: `conflict-resolution-recordnotification-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Contesto del Conflitto
 **File**: `Modules/Notify/app/Notifications/RecordNotification.php`
 **Linee**: 77-91
@@ -229,7 +250,11 @@ Verificare che:
 ## Collegamenti
 - [Notify Module Documentation](README.md)
 - [RecordNotification Implementation](notifications/record_notification.md)
+<<<<<<< HEAD
 - [SpatieEmail Integration](spatie-email-usage-guide.md)
+=======
+- [SpatieEmail Integration](spatie-email-usage-guide-2.md)
+>>>>>>> laraxot/dev
 - [Root Conflict Resolution Guidelines](../../../../docs/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
@@ -311,7 +336,11 @@ Verificare che:
 ## Collegamenti
 - [Notify Module Documentation](README.md)
 - [RecordNotification Implementation](notifications/record_notification.md)
+<<<<<<< HEAD
 - [SpatieEmail Integration](spatie-email-usage-guide.md)
+=======
+- [SpatieEmail Integration](spatie-email-usage-guide-2.md)
+>>>>>>> laraxot/dev
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
@@ -334,10 +363,17 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
+<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "_da-riconciliare/absolute-completion-100.md"
+  - "../../acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -421,9 +457,16 @@ Verificare che:
 
 ## conflict-resolution-sendsmspage
 
-*Consolidated from: `conflict-resolution-sendsmspage.md`*
+*Consolidated from: `conflict-resolution-sendsmspage-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Contesto del Conflitto
 **File**: `Modules/Notify/app/Filament/Clusters/Test/Pages/SendSmsPage.php`
 **Linee**: 10-13, 20-23
@@ -488,7 +531,11 @@ Verificare che:
 ## Collegamenti
 - [Notify Module Documentation](README.md)
 - [SMS Testing Guide](sms/testing.md)
+<<<<<<< HEAD
 - [MailTemplate Integration](mail_templates_structure.md)
+=======
+- [MailTemplate Integration](mail-templates-structure-2.md)
+>>>>>>> laraxot/dev
 - [Root Conflict Resolution Guidelines](../../../../docs/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
@@ -558,7 +605,11 @@ Verificare che:
 ## Collegamenti
 - [Notify Module Documentation](README.md)
 - [SMS Testing Guide](sms/testing.md)
+<<<<<<< HEAD
 - [MailTemplate Integration](mail_templates_structure.md)
+=======
+- [MailTemplate Integration](mail-templates-structure-2.md)
+>>>>>>> laraxot/dev
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
@@ -581,10 +632,17 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
+<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "_da-riconciliare/absolute-completion-100.md"
+  - "../../acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -654,9 +712,16 @@ return $action->execute($smsData);
 
 ## conflict-resolution-smschannel
 
-*Consolidated from: `conflict-resolution-smschannel.md`*
+*Consolidated from: `conflict-resolution-smschannel-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Contesto del Conflitto
 **File**: `Modules/Notify/app/Channels/SmsChannel.php`
 **Linee**: 55-58
@@ -708,7 +773,11 @@ return $action->execute($smsData);
 
 ## Collegamenti
 - [Notify Module Documentation](README.md)
+<<<<<<< HEAD
 - [SMS Channel Architecture](sms-channel-action-resolution.md)
+=======
+- [SMS Channel Architecture](sms-channel-action-resolution-2.md)
+>>>>>>> laraxot/dev
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
@@ -765,7 +834,11 @@ return $action->execute($smsData);
 
 ## Collegamenti
 - [Notify Module Documentation](README.md)
+<<<<<<< HEAD
 - [SMS Channel Architecture](sms-channel-action-resolution.md)
+=======
+- [SMS Channel Architecture](sms-channel-action-resolution-2.md)
+>>>>>>> laraxot/dev
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
@@ -788,10 +861,17 @@ related:
   - "./00-index-1.md"
   - "./00-index-2.md"
   - "./00-index.md"
+<<<<<<< HEAD
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
+=======
+  - "_da-riconciliare/absolute-completion-100.md"
+  - "../../acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions-2.md"
+  - "../../acronym-naming-conventions-2.md"
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -920,7 +1000,14 @@ use Filament\Support\Contracts\HasColor;
 use Filament\Support\Contracts\HasLabel;
 use Modules\Xot\Filament\Traits\TransTrait;
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 // DOPO (risolto)
 use Filament\Support\Contracts\HasIcon;
 use Filament\Support\Contracts\HasColor;
@@ -1014,8 +1101,13 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 - [Notify Module](../README.md)
 - [SMS Configuration](../sms-configuration.md)
+<<<<<<< HEAD
 - [Translation Standards](../../Lang/project_docs/translation-standards.md)
 - [Filament Integration](../../Xot/project_docs/filament-translations.md)
+=======
+- [Translation Standards](../../../../Lang/docs/translation-standards-3.md)
+- [Filament Integration](../../../../Lang/docs/filament-translations-2.md)
+>>>>>>> laraxot/dev
 
 ## Note per Sviluppatori Futuri
 
@@ -1035,9 +1127,16 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 ## conflict-resolution-smsdriverenum
 
-*Consolidated from: `conflict-resolution-smsdriverenum.md`*
+*Consolidated from: `conflict-resolution-smsdriverenum-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Problema Identificato
 
 Il file `Modules/Notify/app/Enums/SmsDriverEnum.php` presenta conflitti Git complessi relativi a:
@@ -1161,7 +1260,14 @@ use Filament\Support\Contracts\HasColor;
 use Filament\Support\Contracts\HasLabel;
 use Modules\Xot\Filament\Traits\TransTrait;
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 // DOPO (risolto)
 use Filament\Support\Contracts\HasIcon;
 use Filament\Support\Contracts\HasColor;
@@ -1255,8 +1361,13 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 - [Notify Module](../README.md)
 - [SMS Configuration](../sms-configuration.md)
+<<<<<<< HEAD
 - [Translation Standards](../../lang/docs/translation-standards.md)
 - [Filament Integration](../../xot/docs/filament-translations.md)
+=======
+- [Translation Standards](../../../../Lang/docs/translation-standards-3.md)
+- [Filament Integration](../../../../Lang/docs/filament-translations-2.md)
+>>>>>>> laraxot/dev
 
 ## Note per Sviluppatori Futuri
 
@@ -1276,9 +1387,16 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 ## conflict-resolution
 
-*Consolidated from: `conflict-resolution.md`*
+*Consolidated from: `conflict-resolution-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Summary
 - **Files resolved**: 44
 - **Strategy**: Keep HEAD/local (ours) side
@@ -1330,20 +1448,34 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 - docs/translation-cleanup-plan.md
 - docs/translation-standards.md
 - docs/whatsapp-integration.md
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Config Files
 - composer.json
 
 ## Backlinks
-- [Root conflict resolution report](../../../../docs/conflict-resolution-report.md)
+- [Root conflict resolution report](../../../../User/docs/conflict-resolution-report-3.md)
 
 ---
 
 ## conflict_resolution_recordnotification
 
-*Consolidated from: `conflict_resolution_recordnotification.md`*
+*Consolidated from: `conflict-resolution-recordnotification-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Contesto del Conflitto
 **File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Notifications/RecordNotification.php`
 **Linee**: 77-91
@@ -1368,7 +1500,14 @@ dddx([
    // 'text' => $email->text(),
    'getHtmlLayout' => $email->getHtmlLayout(),
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ]);
 */
 ```
@@ -1421,7 +1560,11 @@ Verificare che:
 ## Collegamenti
 - [Notify Module Documentation](README.md)
 - [RecordNotification Implementation](notifications/record_notification.md)
+<<<<<<< HEAD
 - [SpatieEmail Integration](spatie-email-usage-guide.md)
+=======
+- [SpatieEmail Integration](spatie-email-usage-guide-2.md)
+>>>>>>> laraxot/dev
 - [Root Conflict Resolution Guidelines](../../../project_docs/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
@@ -1430,9 +1573,16 @@ Verificare che:
 
 ## conflict_resolution_sendsmspage
 
-*Consolidated from: `conflict_resolution_sendsmspage.md`*
+*Consolidated from: `conflict-resolution-sendsmspage-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Contesto del Conflitto
 **File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendSmsPage.php`
 **Linee**: 10-13, 20-23
@@ -1497,7 +1647,11 @@ Verificare che:
 ## Collegamenti
 - [Notify Module Documentation](README.md)
 - [SMS Testing Guide](sms/testing.md)
+<<<<<<< HEAD
 - [MailTemplate Integration](mail_templates_structure.md)
+=======
+- [MailTemplate Integration](mail-templates-structure-2.md)
+>>>>>>> laraxot/dev
 - [Root Conflict Resolution Guidelines](../../../project_docs/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
@@ -1506,9 +1660,16 @@ Verificare che:
 
 ## conflict_resolution_smschannel
 
-*Consolidated from: `conflict_resolution_smschannel.md`*
+*Consolidated from: `conflict-resolution-smschannel-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Contesto del Conflitto
 **File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Channels/SmsChannel.php`
 **Linee**: 55-58
@@ -1560,7 +1721,11 @@ return $action->execute($smsData);
 
 ## Collegamenti
 - [Notify Module Documentation](README.md)
+<<<<<<< HEAD
 - [SMS Channel Architecture](sms-channel-action-resolution.md)
+=======
+- [SMS Channel Architecture](sms-channel-action-resolution-2.md)
+>>>>>>> laraxot/dev
 - [Root Conflict Resolution Guidelines](../../../project_docs/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
@@ -1569,9 +1734,16 @@ return $action->execute($smsData);
 
 ## conflict_resolution_smsdriverenum
 
-*Consolidated from: `conflict_resolution_smsdriverenum.md`*
+*Consolidated from: `conflict-resolution-smsdriverenum-2.md`*
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Problema Identificato
 
 Il file `Modules/Notify/app/Enums/SmsDriverEnum.php` presenta conflitti Git complessi relativi a:
@@ -1695,7 +1867,14 @@ use Filament\Support\Contracts\HasColor;
 use Filament\Support\Contracts\HasLabel;
 use Modules\Xot\Filament\Traits\TransTrait;
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 // DOPO (risolto)
 use Filament\Support\Contracts\HasIcon;
 use Filament\Support\Contracts\HasColor;
@@ -1789,8 +1968,13 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 - [Notify Module](../README.md)
 - [SMS Configuration](../sms-configuration.md)
+<<<<<<< HEAD
 - [Translation Standards](../../Lang/project_docs/translation-standards.md)
 - [Filament Integration](../../Xot/project_docs/filament-translations.md)
+=======
+- [Translation Standards](../../../../Lang/docs/translation-standards-3.md)
+- [Filament Integration](../../../../Lang/docs/filament-translations-2.md)
+>>>>>>> laraxot/dev
 
 ## Note per Sviluppatori Futuri
 
@@ -1812,15 +1996,30 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 *Consolidated from: `conflicts-analysis.md`*
 
+<<<<<<< HEAD
 
 
+=======
+<<<<<<< HEAD
+
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Obiettivi Funzionali
 
 ## Decisioni Architetturali
 
 ## Impatto
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Collegamenti correlati
 - [[conflicts_overview]]
 
@@ -1830,13 +2029,28 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 *Consolidated from: `conflicts.md`*
 
+<<<<<<< HEAD
 
 
+=======
+<<<<<<< HEAD
+
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## File modificati
 
 ## Decisioni adottate
 
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 **Consolidated by:** Phase 2f intelligent merging

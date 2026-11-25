@@ -3,7 +3,35 @@ title: "agents module architecture"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_ENoLKc
+<<<<<<< .merge_file_5vfBwM
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_q2Kp8r
+=======
+>>>>>>> .merge_file_Kg9eNC
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_ENoLKc
+<<<<<<< .merge_file_5vfBwM
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_q2Kp8r
+=======
+>>>>>>> .merge_file_Kg9eNC
+>>>>>>> laraxot/dev
 qmd: "agents module architecture"
 issues: []
 discussions: []
@@ -31,8 +59,57 @@ $userClass::query()->count()
 
 Questo permette al modulo di funzionare in qualsiasi progetto senza dipendere da moduli specifici.
 
+<<<<<<< HEAD
 ## Module Directory Structure
 
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+---
+
+title: "agents module architecture"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "agents module architecture"
+issues: []
+discussions: []
+## Module Directory Structure
+
+Ogni modulo segue questa struttura:
+
+```
+ModuleName/
+├── Config/
+├── Console/
+├── Database/
+│   ├── Migrations/
+│   └── Seeders/
+├── Http/
+│   ├── Controllers/
+│   ├── Middleware/
+│   └── Requests/
+├── Models/
+├── Resources/
+│   ├── js/
+│   └── views/
+├── Routes/
+└── Services/
+```
+
+---
+
+<<<<<<< HEAD
+=======
+=======
+## Module Directory Structure
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Composer Merge Plugin Configuration
 
 Il progetto usa **Wikimedia Composer Merge Plugin** per gestire le dipendenze dei moduli:
@@ -120,6 +197,52 @@ git rm path/to/submodule
 - [Indice AGENTS](./agents-split-index.md)
 - [module-dependencies.md](./module-dependencies.md) - Più dettagliato
 - [git-submodules.md](./git-submodules.md) - Dettagli git
+<<<<<<< HEAD
 - [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_ENoLKc
+<<<<<<< .merge_file_5vfBwM
+=======
+>>>>>>> .merge_file_Kg9eNC
+- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](../../AGENTS.md)
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_ENoLKc
+<<<<<<< HEAD
+- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](../../AGENTS.md)
+=======
+<<<<<<< HEAD
+- [AGENTS.md originale](../../agents.md)
+- [agents.md originale](../../agents.md)
+=======
+- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](../../AGENTS.md)
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_Kg9eNC
+- [AGENTS.md originale](../../agents.md)
+- [agents.md originale](../../agents.md)
+=======
+- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](../../AGENTS.md)
+<<<<<<< .merge_file_ENoLKc
+=======
+<<<<<<< HEAD
+- [AGENTS.md originale](../../agents.md)
+- [agents.md originale](../../agents.md)
+=======
+- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](../../AGENTS.md)
+>>>>>>> .merge_file_q2Kp8r
+=======
+>>>>>>> .merge_file_Kg9eNC
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 - [Index principale](./index.md)

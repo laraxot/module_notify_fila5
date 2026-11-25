@@ -1,8 +1,14 @@
+<<<<<<< HEAD
 ---
 title: "Correzioni PHPStan Completate - Modulo Notify"
 type: note
 qmd: "correzioni phpstan completate notify"
 ---
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 # Correzioni PHPStan Completate - Modulo Notify
 
 ## 1. Introduzione

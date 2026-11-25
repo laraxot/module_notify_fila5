@@ -7,14 +7,31 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_iwYHGT
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-08-24
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_k7FkDs
+>>>>>>> laraxot/dev
 ---
 
 # Architecture Diagrams & Visual Reference
 
 **📍 Cross-References:**
+<<<<<<< HEAD
 - [← Back to Master Index](master_documentation_index.md)
 - [Code Quality Analysis](CODE_QUALITY_ANALYSIS.md)
+=======
+- [← Back to Master Index](master-documentation-index-3.md)
+- [Code Quality Analysis](code-quality-analysis-3.md)
+>>>>>>> laraxot/dev
 - [Module Dependencies](#module-dependencies)
 - [Theme Architecture](#theme-architecture)
 - [Data Flow](#data-flow)
@@ -442,10 +459,15 @@ Modules/ModuleName/
 
 ## See Also
 
+<<<<<<< HEAD
 - [→ Module Documentation Index](module_docs_index.md)
 - [→ Theme Documentation Index](themes_documentation_index.md)
+=======
+- [→ Module Documentation Index](module-docs-index-3.md)
+- [→ Theme Documentation Index](themes-documentation-index-3.md)
+>>>>>>> laraxot/dev
 - [→ Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
-- [→ Filament Integration Guide](../laravel/Themes/Sixteen/docs/filament-integration.md)
+- [→ Filament Integration Guide](../../../../../Lang/docs/filament-integration-3.md)
 - [→ Data Flow Analysis](COMPREHENSIVE_CODE_ANALYSIS.md#data-flow)
 
 ---

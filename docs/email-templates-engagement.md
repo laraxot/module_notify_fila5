@@ -3,8 +3,25 @@ title: "email templates engagement"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_uHjJFj
+<<<<<<< .merge_file_VfpSCv
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_lVP8Rp
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_uHjJFj
+>>>>>>> .merge_file_mgK8Jy
+=======
+>>>>>>> .merge_file_lVP8Rp
 qmd: "email templates engagement"
 issues: []
 discussions: []
@@ -233,9 +250,15 @@ Questo documento definisce le best practices per la creazione di template email 
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Struttura Template](./mail_templates_structure.md)
 - [Best Practices HTML](./email_html_best_practices.md)
 - [Template Base](./base_templates.md)
+=======
+- [Struttura Template](./mail-templates-structure-2.md)
+- [Best Practices HTML](./email-html-best-practices-2.md)
+- [Template Base](./base-templates-2.md)
+>>>>>>> laraxot/dev
 
 ## Supporto
 

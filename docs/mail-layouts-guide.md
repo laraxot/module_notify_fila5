@@ -3,7 +3,29 @@ title: "mail layouts guide"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_y98YRV
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_nSqASa
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_y98YRV
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_nSqASa
+>>>>>>> laraxot/dev
 qmd: "mail layouts guide"
 issues: []
 discussions: []
@@ -142,15 +164,87 @@ I CSS sono definiti inline all'interno di ciascun layout per massimizzare la com
 
 ## Integrazione con MailPace
 
+<<<<<<< HEAD
 I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](mail-templates/mailpace_templates_integration.md) per dettagli sull'integrazione.
 I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](./mail-templates/mailpace_templates_integration.md) per dettagli sull'integrazione.
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_y98YRV
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_nSqASa
+I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [mailpace-templates-integration-2.md](mail-templates/mailpace-templates-integration-2.md) per dettagli sull'integrazione.
+I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [mailpace-templates-integration-2.md](./mail-templates/mailpace-templates-integration-2.md) per dettagli sull'integrazione.
+=======
+<<<<<<< .merge_file_UVp1fr
+I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [mailpace-templates-integration-2.md](mail-templates/mailpace-templates-integration-2.md) per dettagli sull'integrazione.
+=======
+I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [mailpace-templates-integration-2.md](mail-templates/mailpace-templates-integration-2.md) per dettagli sull'integrazione.
+<<<<<<< .merge_file_y98YRV
+I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [mailpace-templates-integration-2.md](./mail-templates/mailpace-templates-integration-2.md) per dettagli sull'integrazione.
+>>>>>>> .merge_file_EShDkl
+>>>>>>> laraxot/dev
+=======
+I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [mailpace-templates-integration-2.md](mail-templates/mailpace-templates-integration-2.md) per dettagli sull'integrazione.
+I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [mailpace-templates-integration-2.md](./mail-templates/mailpace-templates-integration-2.md) per dettagli sull'integrazione.
+=======
+I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [mailpace-templates-integration-2.md](./mail-templates/mailpace-templates-integration-2.md) per dettagli sull'integrazione.
+>>>>>>> .merge_file_EShDkl
+>>>>>>> .merge_file_nSqASa
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 
 ## Riferimenti
 
 - [Laravel Mail Documentation](https://laravel.com/docs/mail)
+<<<<<<< HEAD
 - [Spatie Email Documentation](./spatie_email_usage_guide.md)
 - [Email Best Practices](./mail-templates/email_best_practices.md)
 - [HTML Email Compatibility Guide](mail-templates/html_email_compatibility.md)
 - [Spatie Email Documentation](./spatie_email_usage_guide.md)
 - [Email Best Practices](./mail-templates/email_best_practices.md)
 - [HTML Email Compatibility Guide](./mail-templates/html_email_compatibility.md)
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_y98YRV
+- [Spatie Email Documentation](./spatie-email-usage-guide-2.md)
+- [Email Best Practices](./mail-templates/email-best-practices-2.md)
+- [HTML Email Compatibility Guide](./mail-templates/html-email-compatibility-2.md)
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_nSqASa
+=======
+<<<<<<< .merge_file_UVp1fr
+- [Spatie Email Documentation](spatie-email-usage-guide-2.md)
+- [Email Best Practices](mail-templates/email-best-practices-2.md)
+- [HTML Email Compatibility Guide](mail-templates/html-email-compatibility-2.md)
+=======
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_y98YRV
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_nSqASa
+- [Spatie Email Documentation](./spatie-email-usage-guide-2.md)
+- [Email Best Practices](./mail-templates/email-best-practices-2.md)
+- [HTML Email Compatibility Guide](mail-templates/html-email-compatibility-2.md)
+- [Spatie Email Documentation](./spatie-email-usage-guide-2.md)
+- [Email Best Practices](./mail-templates/email-best-practices-2.md)
+- [HTML Email Compatibility Guide](./mail-templates/html-email-compatibility-2.md)
+<<<<<<< HEAD
+<<<<<<< .merge_file_y98YRV
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_EShDkl
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_EShDkl
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_nSqASa
+>>>>>>> laraxot/dev

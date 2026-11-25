@@ -5,7 +5,41 @@ discussions: []
 title: "Project Structure — Module Notify"
 type: documentation
 created: 2026-05-11
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
+>>>>>>> laraxot/dev
+updated: 2026-05-11
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 tags: [structure, architecture, module]
 related:
   - "./00-index-1.md"
@@ -14,6 +48,24 @@ related:
   - "./absolute-completion-notify-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_J6Av0c
+>>>>>>> laraxot/dev
+  - "./acronym-naming-conventions.md"
+=======
+<<<<<<< HEAD
+  - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 
@@ -44,7 +96,7 @@ related:
 │   ├── decisions/                # Architecture decision records
 │   └── troubleshooting/          # Bug fixes, error resolutions
 ├── on-demand-pattern.md          # 🌟 QUESTO FILE — Pattern on-demand
-├── qmd-setup.md                  # Configurazione QMD
+├── qmd-setup-3.md                  # Configurazione QMD
 ├── performance-optimization-1.md    # Metriche e best practice
 ├── architecture.md               # (opzionale) Architettura modulo
 └── README.md                     # (opzionale) Overview modulo
@@ -64,13 +116,71 @@ related:
 
 ### Naming
 
+<<<<<<< HEAD
 - **filenames**: lowercase-kebab-case.md
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
+- **filenames**: lowercase-kebab-case.md
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+- **Filenames**: lowercase-kebab-case.md
+=======
+<<<<<<< HEAD
+- **filenames**: lowercase-kebab-case.md
+=======
+- **Filenames**: lowercase-kebab-case.md
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- **filenames**: lowercase-kebab-case.md
+<<<<<<< HEAD
+=======
+=======
+- **Filenames**: lowercase-kebab-case.md
+=======
+<<<<<<< HEAD
+- **filenames**: lowercase-kebab-case.md
+=======
+- **Filenames**: lowercase-kebab-case.md
+>>>>>>> .merge_file_J6Av0c
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 - **Directories**: lowercase
 - **Titles**: Title Case
 
 ### Frontmatter Schema
 
 \`\`\`yaml
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+---
+title: "Page Title"
+type: concept|entity|source|comparison|decision|troubleshooting
+sources: []  # Solo per raw sources
+confidence: high|medium|low
+created: YYYY-MM-DD
+updated: YYYY-MM-DD
+tags: [tag1, tag2]
+related:
+  - ../concepts/related.md
+---
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 \`\`\`
 
 ### Link Rules
@@ -124,7 +234,43 @@ git commit -m "docs: add wiki structure for Notify"
 ---
 
 <!-- Merged from project-structure.md, which collided with this file on case-insensitive filesystems. -->
+<<<<<<< HEAD
+=======
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+---
+title: "Project Structure — Module Notify"
+type: documentation
+created: 2026-05-11
+updated: 2026-05-11
+tags: [structure, architecture, module]
+---
+<<<<<<< HEAD
+
+=======
+title: "Project Structure — Module Notify"
+type: documentation
+created: 2026-05-11
+updated: 2026-05-11
+tags: [structure, architecture, module]
+---
+>>>>>>> laraxot/dev
+
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
+>>>>>>> laraxot/dev
 # Project Structure — Module **Notify**
 
 ## Directory Structure
@@ -151,12 +297,54 @@ git commit -m "docs: add wiki structure for Notify"
 │   │   └── *.md
 │   ├── decisions/                # Architecture decision records
 │   └── troubleshooting/          # Bug fixes, error resolutions
+<<<<<<< HEAD
 ├── ON-DEMAND-PATTERN.md          # 🌟 QUESTO FILE — Pattern on-demand
 ├── QMD-SETUP.md                  # Configurazione QMD
 ├── PERFORMANCE-OPTIMIZATION.md    # Metriche e best practice
 ├── ARCHITECTURE.md               # (opzionale) Architettura modulo
 ├── on-demand-pattern.md          # 🌟 QUESTO FILE — Pattern on-demand
 ├── qmd-setup.md                  # Configurazione QMD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
+>>>>>>> laraxot/dev
+├── ON-DEMAND-PATTERN.md          # 🌟 QUESTO FILE — Pattern on-demand
+├── qmd-setup-3.md                  # Configurazione QMD
+├── PERFORMANCE-OPTIMIZATION.md    # Metriche e best practice
+├── architecture-2.md               # (opzionale) Architettura modulo
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+├── on-demand-pattern.md          # 🌟 QUESTO FILE — Pattern on-demand
+├── qmd-setup-3.md                  # Configurazione QMD
+>>>>>>> laraxot/dev
 ├── performance-optimization.md    # Metriche e best practice
 ├── architecture.md               # (opzionale) Architettura modulo
 └── README.md                     # (opzionale) Overview modulo
@@ -170,19 +358,118 @@ git commit -m "docs: add wiki structure for Notify"
 | `wiki/log.md` | Storico attività (ingest/query/lint) |
 | `wiki/rules/` | Regole + trigger map locale |
 | `wiki/concepts/` | Concetti specifici del modulo |
+<<<<<<< HEAD
 | `ON-DEMAND-PATTERN.md` | **Leggi prima** — pattern da seguire |
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
+| `ON-DEMAND-PATTERN.md` | **Leggi prima** — pattern da seguire |
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
+>>>>>>> laraxot/dev
+| `on-demand-pattern.md` | **Leggi prima** — pattern da seguire |
+=======
+<<<<<<< HEAD
+| `ON-DEMAND-PATTERN.md` | **Leggi prima** — pattern da seguire |
+=======
+| `on-demand-pattern.md` | **Leggi prima** — pattern da seguire |
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
+=======
+| `ON-DEMAND-PATTERN.md` | **Leggi prima** — pattern da seguire |
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 
 ## Convenzioni
 
 ### Naming
 
+<<<<<<< HEAD
 - **filenames**: lowercase-kebab-case.md
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
+- **filenames**: lowercase-kebab-case.md
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
+>>>>>>> laraxot/dev
+- **Filenames**: lowercase-kebab-case.md
+=======
+<<<<<<< HEAD
+- **filenames**: lowercase-kebab-case.md
+=======
+- **Filenames**: lowercase-kebab-case.md
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_PMWvsb
+>>>>>>> laraxot/dev
+=======
+- **filenames**: lowercase-kebab-case.md
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_J6Av0c
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 - **Directories**: lowercase
 - **Titles**: Title Case
 
 ### Frontmatter Schema
 
 \`\`\`yaml
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+---
+title: "Page Title"
+type: concept|entity|source|comparison|decision|troubleshooting
+sources: []  # Solo per raw sources
+confidence: high|medium|low
+created: YYYY-MM-DD
+updated: YYYY-MM-DD
+tags: [tag1, tag2]
+related:
+  - ../concepts/related.md
+---
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 \`\`\`
 
 ### Link Rules

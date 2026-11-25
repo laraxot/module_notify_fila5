@@ -4,7 +4,19 @@ type: index
 tags: [notify, docs, project_docs, architecture]
 module: Notify
 created: 2026-07-20
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_XJ5sqR
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-07-20
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_5UkDW0
+>>>>>>> laraxot/dev
 qmd: "notify documentazione project_docs architecture readme architettura del sistema index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"

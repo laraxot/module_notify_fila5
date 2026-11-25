@@ -15,6 +15,10 @@ discussions: []
 > **Scope**: Project-wide concepts, entities, and decisions
 > **Updated**: 2026-04-15
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 ---
 
 title: "overview"
@@ -41,7 +45,11 @@ This is a **Karpathy-style LLM Wiki** — a persistent, LLM-maintained knowledge
 
 1. **`raw/`** (Immutable) — Curated source documents, never modified by LLM
 2. **`wiki/`** (LLM-Owned) — Dynamically maintained knowledge pages
+<<<<<<< HEAD
 3. **`AGENTS.md`** (Schema) — Instructions that enforce structure and workflows
+=======
+3. **`agents-2.md`** (Schema) — Instructions that enforce structure and workflows
+>>>>>>> laraxot/dev
 
 ### Directory Structure
 
@@ -79,7 +87,7 @@ docs/
 |----------|---------|------|
 | `raw/` | `./docs/` + ogni `Modules/*/docs/` | Documenti sorgente (immutabili) |
 | `wiki/` | `./docs/wiki/` + ogni `Modules/*/docs/wiki/` | Conoscenza compilata dall'LLM |
-| `AGENTS.md` | `./docs/wiki/AGENTS.md` | Schema multi-agent |
+| `agents-2.md` | `./docs/wiki/agents-2.md` | Schema multi-agent |
 
 **Stack**: Laravel 11 + Filament 5 + Laraxot pattern  
 **Moduli**: 18 (Xot, Cms, UI, Lang, User, Fixcity, Blog, Geo, Media, Notify, Activity, Comment, Rating, Seo, Tenant, Job, Gdpr, AI)  
@@ -92,7 +100,11 @@ docs/
 |----------|---------|------|
 | `raw/` | `./docs/` + ogni `Modules/*/docs/` | Documenti sorgente (immutabili) |
 | `wiki/` | `./docs/wiki/` + ogni `Modules/*/docs/wiki/` | Conoscenza compilata dall'LLM |
+<<<<<<< HEAD
 | `AGENTS.md` | `./docs/wiki/AGENTS.md` | Schema multi-agent |
+=======
+| `agents-2.md` | `./docs/wiki/agents-2.md` | Schema multi-agent |
+>>>>>>> laraxot/dev
 | `index.md` | `./docs/wiki/index.md` | Catalogo globale |
 | `log.md` | `./docs/wiki/log.md` | Log append-only |
 
@@ -175,10 +187,34 @@ LLM: Scans for contradictions, orphans, stale claims → reports findings → ap
 ## Related Resources
 
 - [Integration Guide](README.md) - Complete setup and usage guide
-- [Agent Instructions](AGENTS.md) - Schema file for LLM agents
+- [Agent Instructions](agents-2.md) - Schema file for LLM agents
 - [Activity Log](log.md) - Chronological record of wiki activity
 - [Karpathy's Original Gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+## What is This Wiki?
+## Architecture
+### Three-Layer Model
+### Directory Structure
+## Progetto: FixCity (base_fixcity_fila5)
+### Mapping Karpathy → FixCity
+### Mapping Karpathy → FixCity
+## Current State
+## Next Steps
+### Priorità 1: Moduli rimanenti
+### Priorità 2: Moduli secondari
+### Priorità 3: Active Usage
+### Priorità 3: Active Usage
+## How to Use
+### Ingest a Source
+### Query the Wiki
+### Lint the Wiki
+## Related Resources
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 _This overview is synthesized from the wiki's current state and will be updated as knowledge compounds._

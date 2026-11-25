@@ -3,8 +3,25 @@ title: "communication systems architecture"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_ZUnFGa
+<<<<<<< .merge_file_Y1KaUO
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_6eSciP
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_ZUnFGa
+>>>>>>> .merge_file_y5FfVb
+=======
+>>>>>>> .merge_file_6eSciP
 qmd: "communication systems architecture"
 issues: []
 discussions: []

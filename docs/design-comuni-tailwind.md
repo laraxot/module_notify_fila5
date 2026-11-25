@@ -3,8 +3,25 @@ title: "🎨 Design Comuni con Tailwind CSS Puro"
 type: concept
 tags: [design, comuni, tailwind]
 created: 2026-07-14
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_FR00z8
+<<<<<<< .merge_file_8D2Hkw
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_F3UWtN
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_FR00z8
+>>>>>>> .merge_file_A4KkFm
+=======
+>>>>>>> .merge_file_F3UWtN
 qmd: "design-comuni-tailwind 🎨 design comuni con tailwind css puro"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -13,14 +30,38 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-100.md"
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_FR00z8
+<<<<<<< .merge_file_8D2Hkw
+>>>>>>> laraxot/dev
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+<<<<<<< HEAD
+  - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
+=======
+=======
+<<<<<<< HEAD
+=======
   - "./acronym-naming-conventions.md"
+>>>>>>> laraxot/dev
   - "./acronym-naming-conventions-2.md"
+>>>>>>> .merge_file_A4KkFm
+=======
   - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
   - "./acronym-naming-conventions.md"
+=======
+  - "./acronym-naming-conventions-2.md"
+>>>>>>> .merge_file_F3UWtN
+  - "./acronym-naming-conventions.md"
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./action-plan-immediate.md"
 ---
 

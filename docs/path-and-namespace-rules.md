@@ -3,7 +3,23 @@ title: "path and namespace rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
+<<<<<<< .merge_file_qJ2bym
+=======
+<<<<<<< .merge_file_BnoY4V
+>>>>>>> laraxot/dev
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+>>>>>>> .merge_file_0x8omB
+=======
+>>>>>>> .merge_file_SLs6wU
+>>>>>>> laraxot/dev
 qmd: "path and namespace rules"
 issues: []
 discussions: []
@@ -157,13 +173,19 @@ namespace Modules\Notify\Datas; // CORRETTO
 ## Collegamento alle Regole Generali
 
 Per le regole generali e condivise tra tutti i moduli, consulta anche:
-- [Regole generali per i namespace (Xot)](../../Xot/docs/NAMESPACE-RULES.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+- [Regole generali per i namespace (Xot)](namespace-rules-2.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
 
 ## Collegamenti
 
+<<<<<<< HEAD
 - [Regole Generali per i Namespace](/laravel/Modules/Xot/docs/NAMESPACE-RULES.md)
 - [Convenzioni di Codice](/laravel/Modules/Xot/docs/CODE-CONVENTIONS.md)
 - [Struttura dei Moduli](/laravel/Modules/Xot/docs/MODULE-STRUCTURE.md)
+=======
+- [Regole Generali per i Namespace](/laravel/Modules/Notify/docs/namespace-rules-2.md)
+- [Convenzioni di Codice](/laravel/Modules/User/docs/code-conventions-3.md)
+- [Struttura dei Moduli](/laravel/Modules/Notify/docs/module-structure-2.md)
+>>>>>>> laraxot/dev
 - [Collegamento Bidirezionale: Documentazione Root](../../../../../docs/links.md)
 
 ### Esempio 5: Console Command
@@ -187,6 +209,10 @@ namespace Modules\Notify\App\Console\Commands;
 
 > **Nota:** Anche per i comandi console, il namespace non deve mai includere il segmento `App`.
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 ---
 
 title: "path and namespace rules"
@@ -326,13 +352,19 @@ namespace Modules\Notify\Datas; // CORRETTO
 ## Collegamento alle Regole Generali
 
 Per le regole generali e condivise tra tutti i moduli, consulta anche:
-- [Regole generali per i namespace (Xot)](../../Xot/docs/NAMESPACE-RULES.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
+- [Regole generali per i namespace (Xot)](namespace-rules-2.md): linee guida ufficiali e motivazioni delle scelte di struttura dei namespace nei moduli Laraxot.
 
 ## Collegamenti
 
+<<<<<<< HEAD
 - [Regole Generali per i Namespace](/laravel/Modules/Xot/docs/NAMESPACE-RULES.md)
 - [Convenzioni di Codice](/laravel/Modules/Xot/docs/CODE-CONVENTIONS.md)
 - [Struttura dei Moduli](/laravel/Modules/Xot/docs/MODULE-STRUCTURE.md)
+=======
+- [Regole Generali per i Namespace](/laravel/Modules/Notify/docs/namespace-rules-2.md)
+- [Convenzioni di Codice](/laravel/Modules/User/docs/code-conventions-3.md)
+- [Struttura dei Moduli](/laravel/Modules/Notify/docs/module-structure-2.md)
+>>>>>>> laraxot/dev
 - [Collegamento Bidirezionale: Documentazione Root](../../../../../docs/links.md)
 
 ### Esempio 5: Console Command
@@ -356,4 +388,30 @@ namespace Modules\Notify\App\Console\Commands;
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+# Regole per Path e Namespace nel Modulo Notify
+## Struttura Corretta dei Path
+### ✅ Path Corretti
+### ❌ Path Errati
+## Struttura Corretta dei Namespace
+### ✅ Namespace Corretti
+### ❌ Namespace Errati
+## Regola Fondamentale
+## Esempi Concreti
+### Esempio 1: Action per invio SMS
+### Esempio 2: Controller
+### Esempio 3: Provider
+### Esempio 4: Data per SMS Netfun
+## Motivo di questa Regola
+## Esempio per Datas
+### ❌ Namespace Errato
+### ✅ Namespace Corretto
+## Collegamento alle Regole Generali
+## Collegamenti
+### Esempio 5: Console Command
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 *Ultimo aggiornamento: 2025-05-12*

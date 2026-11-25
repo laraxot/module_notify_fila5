@@ -3,7 +3,21 @@ title: "architecture"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< .merge_file_uryXfY
+<<<<<<< .merge_file_y9fp2p
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_PVzCvA
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_uryXfY
+>>>>>>> .merge_file_wcUCok
+=======
+>>>>>>> .merge_file_PVzCvA
 qmd: "architecture"
 issues: []
 discussions: []
@@ -17,7 +31,7 @@ For strict coding standards, Filament extension rules, and PHPStan guidelines, p
 
 -   [Super Cow Methodology](../../xot/docs/super_cow_methodology.md)
 -   [PHP Quality Guide](../../xot/docs/php_quality_guide.md)
--   [Filament Extension Rules](../../xot/docs/filament_extension_rules.md)
+-   [Filament Extension Rules](../../xot/docs/filament-extension-rules-2.md)
 
 **Key Principles:**
 1.  **DRY & KISS**: Don't repeat yourself, keep it simple.
@@ -66,11 +80,29 @@ This document outlines the architectural design of the Notify module, focusing o
 
 ## Links to Related Documentation
 - [Notify Module Index](./index.md)
+<<<<<<< HEAD
 - [Notification Channels Implementation](./notification_channels_implementation.md)
 - [Email Templates](./email_templates.md)
 - [SMS Implementation](./sms_implementation.md)
 - [Troubleshooting](./troubleshooting.md)
 - [Troubleshooting](./troubleshooting.md)
+=======
+- [Notification Channels Implementation](./notification-channels-implementation-2.md)
+- [Email Templates](./email-templates-2.md)
+- [SMS Implementation](./sms-implementation-2.md)
+- [Troubleshooting](./troubleshooting.md)
+<<<<<<< .merge_file_uryXfY
+<<<<<<< .merge_file_y9fp2p
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_wcUCok
+=======
+>>>>>>> .merge_file_PVzCvA
+- [Troubleshooting](./troubleshooting.md)
+>>>>>>> laraxot/dev
 
 ---
 
@@ -85,6 +117,18 @@ discussions: []
 <!-- Merged from architecture.md, which collided with this file on case-insensitive filesystems. -->
 
 ---
+<<<<<<< .merge_file_uryXfY
+<<<<<<< .merge_file_y9fp2p
+<<<<<<< HEAD
+=======
+=======
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_wcUCok
+=======
+>>>>>>> .merge_file_PVzCvA
 title: "Notify Module Architecture"
 type: architecture
 tags: [module, architecture, notify]

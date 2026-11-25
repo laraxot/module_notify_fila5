@@ -3,7 +3,19 @@ title: "architecture diagrams"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_dsAy8c
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_aGnNbF
+>>>>>>> laraxot/dev
 qmd: "architecture diagrams"
 issues: []
 discussions: []
@@ -12,12 +24,24 @@ discussions: []
 # Architecture Diagrams & Visual Reference
 
 **📍 Cross-References:**
+<<<<<<< HEAD
 - [← Back to Master Index](master_documentation_index.md)
 - [Code Quality Analysis](CODE_QUALITY_ANALYSIS.md)
+=======
+- [← Back to Master Index](master-documentation-index-2.md)
+- [Code Quality Analysis](code-quality-analysis-3.md)
+>>>>>>> laraxot/dev
 - [Module Dependencies](#module-dependencies)
 - [Theme Architecture](#theme-architecture)
 - [Data Flow](#data-flow)
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ---
 
 title: "architecture diagrams"
@@ -28,6 +52,8 @@ updated: 2026-09-26
 qmd: "architecture diagrams"
 issues: []
 discussions: []
+<<<<<<< HEAD
+=======
 ## System Architecture Overview
 
 ```
@@ -83,6 +109,14 @@ discussions: []
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+## System Architecture Overview
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Module Dependency Graph
 
 ```
@@ -442,10 +476,17 @@ Modules/ModuleName/
 
 ## See Also
 
+<<<<<<< HEAD
 - [→ Module Documentation Index](module_docs_index.md)
 - [→ Theme Documentation Index](themes_documentation_index.md)
 - [→ Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
 - [→ Filament Integration Guide](../laravel/Themes/Sixteen/docs/filament-integration.md)
+=======
+- [→ Module Documentation Index](module-docs-index-2.md)
+- [→ Theme Documentation Index](themes-documentation-index-2.md)
+- [→ Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
+- [→ Filament Integration Guide](../../Lang/docs/filament-integration-3.md)
+>>>>>>> laraxot/dev
 - [→ Data Flow Analysis](COMPREHENSIVE_CODE_ANALYSIS.md#data-flow)
 
 ---

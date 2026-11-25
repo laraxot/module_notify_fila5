@@ -3,18 +3,54 @@ title: "gemini split index"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
 updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_vpwbl7
+<<<<<<< .merge_file_iuCoUf
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_R300rw
+=======
+>>>>>>> .merge_file_SuuFrq
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_vpwbl7
+<<<<<<< .merge_file_iuCoUf
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_R300rw
+=======
+>>>>>>> .merge_file_SuuFrq
+>>>>>>> laraxot/dev
 qmd: "gemini split index"
 issues: []
 discussions: []
 ---
 
+<<<<<<< HEAD
 # gemini.md Split Index
 
 > Documentazione gemini.md spezzata in file più piccoli.
 
 ## 📚 File da gemini.md
+=======
+# gemini-2.md Split Index
+
+> Documentazione gemini-2.md spezzata in file più piccoli.
+
+## 📚 File da gemini-2.md
+>>>>>>> laraxot/dev
 
 | File | Contenuto |
 |------|-----------|
@@ -26,6 +62,39 @@ discussions: []
 
 ## 🔗 Collegamento
 
+<<<<<<< HEAD
 - [GEMINI.md originale](../../gemini.md)
 - [GEMINI.md originale](../../gemini.md)
 - [Index principale](./index.md)
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_vpwbl7
+<<<<<<< .merge_file_iuCoUf
+- [GEMINI.md originale](../wiki/integrations/_da-riconciliare/gemini-2.md)
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_R300rw
+=======
+>>>>>>> .merge_file_SuuFrq
+- [gemini-2.md originale](../wiki/integrations/_da-riconciliare/gemini-2.md)
+=======
+<<<<<<< HEAD
+- [GEMINI.md originale](../wiki/integrations/_da-riconciliare/gemini-2.md)
+=======
+- [gemini-2.md originale](../wiki/integrations/_da-riconciliare/gemini-2.md)
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_vpwbl7
+<<<<<<< .merge_file_iuCoUf
+=======
+- [GEMINI.md originale](../wiki/integrations/_da-riconciliare/gemini-2.md)
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_R300rw
+=======
+>>>>>>> .merge_file_SuuFrq
+- [Index principale](../../../Lang/docs/wiki/integrations/_da-riconciliare/index-3.md)
+>>>>>>> laraxot/dev

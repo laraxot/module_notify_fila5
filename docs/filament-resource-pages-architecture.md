@@ -3,7 +3,19 @@ title: "filament resource pages architecture"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_NdVOKy
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_5cCbT8
+>>>>>>> laraxot/dev
 qmd: "filament resource pages architecture"
 issues: []
 discussions: []
@@ -126,8 +138,13 @@ find Modules -type f -name "*.php" -path "*/Filament/Resources/*/Pages/*" -exec 
 ## Riferimenti
 
 - [Filament Resources Documentation](https://filamentphp.com/docs/3.x/panels/resources/getting-started)
+<<<<<<< HEAD
 - [ XotBase Architecture](./filament_xot_architecture.md)
 - [<nome progetto> XotBase Architecture](./filament_xot_architecture.md)
+=======
+- [ XotBase Architecture](./filament-xot-architecture-2.md)
+- [<nome progetto> XotBase Architecture](./filament-xot-architecture-2.md)
+>>>>>>> laraxot/dev
 - [Pattern Architetturali in Laravel](https://laravel.com/docs/architecture)
 # Architettura delle Pagine di Risorse Filament
 
@@ -244,5 +261,9 @@ find Modules -type f -name "*.php" -path "*/Filament/Resources/*/Pages/*" -exec 
 ## Riferimenti
 
 - [Filament Resources Documentation](https://filamentphp.com/docs/3.x/panels/resources/getting-started)
+<<<<<<< HEAD
 - [<main module> XotBase Architecture](./filament_xot_architecture.md)
+=======
+- [<main module> XotBase Architecture](./filament-xot-architecture-2.md)
+>>>>>>> laraxot/dev
 - [Pattern Architetturali in Laravel](https://laravel.com/docs/architecture)

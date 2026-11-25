@@ -1,4 +1,22 @@
 ---
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_pAzKss
+<<<<<<< .merge_file_DeE5j1
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_hANRuf
+=======
+>>>>>>> .merge_file_IpcmCE
+>>>>>>> laraxot/dev
 title: "documentation improvement summary 2026 03"
 type: note
 tags: [documentation]
@@ -35,19 +53,31 @@ discussions: []
 
 ### Core Documentation
 
+<<<<<<< HEAD
 1. **[DOCUMENTATION_GOVERNANCE.md](docs/documentation_governance.md)**
+=======
+1. **[documentation-governance-2.md](docs/documentation-governance-2.md)**
+>>>>>>> laraxot/dev
    - Comprehensive governance framework
    - Standards for all documentation
    - Quality metrics and KPIs
    - Maintenance workflows
 
+<<<<<<< HEAD
 2. **[MASTER_DOCUMENTATION_INDEX.md](docs/master_documentation_index.md)**
+=======
+2. **[master-documentation-index-2.md](docs/master-documentation-index-2.md)**
+>>>>>>> laraxot/dev
    - Central navigation hub
    - Links to all module docs
    - Links to all theme docs
    - Categorized by topic
 
+<<<<<<< HEAD
 3. **[DOCUMENTATION_ANALYSIS_AND_IMPROVEMENT_PLAN.md](docs/documentation_analysis_and_improvement_plan.md)**
+=======
+3. **[documentation-analysis-and-improvement-plan-2.md](docs/documentation-analysis-and-improvement-plan-2.md)**
+>>>>>>> laraxot/dev
    - Detailed analysis of current state
    - Identified issues across 3,646 files
    - Implementation plan with timelines
@@ -286,9 +316,15 @@ grep -r "Last Updated" laravel/Modules/*/docs/ --include="*.md" | wc -l
 ## 📚 Resources
 
 ### Documentation
+<<<<<<< HEAD
 - [Governance Framework](docs/documentation_governance.md)
 - [Master Index](docs/master_documentation_index.md)
 - [Improvement Plan](docs/documentation_analysis_and_improvement_plan.md)
+=======
+- [Governance Framework](docs/documentation-governance-2.md)
+- [Master Index](docs/master-documentation-index-2.md)
+- [Improvement Plan](docs/documentation-analysis-and-improvement-plan-2.md)
+>>>>>>> laraxot/dev
 
 ### Rules
 - [AGENTS.md](agents.md) - Full standards
@@ -340,10 +376,10 @@ grep -r "Last Updated" laravel/Modules/*/docs/ --include="*.md" | wc -l
 grep -r "Last Updated" laravel/Themes/*/docs/ --include="*.md" | wc -l
 
 # Governance doc exists: ✅
-ls docs/DOCUMENTATION_GOVERNANCE.md
+ls documentation-governance-2.md
 
 # Master index exists: ✅
-ls docs/MASTER_DOCUMENTATION_INDEX.md
+ls master-documentation-index-2.md
 
 # Skill created: ✅
 ls laravel/.github/skills/documentation-management/SKILL.md
@@ -359,3 +395,56 @@ ls laravel/.github/skills/documentation-management/SKILL.md
 **Priority**: High
 
 *This summary is maintained in git. For latest status, check repository.*
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_pAzKss
+<<<<<<< .merge_file_DeE5j1
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_hANRuf
+=======
+=======
+>>>>>>> .merge_file_IpcmCE
+>>>>>>> laraxot/dev
+issues: []
+discussions: []
+title: "DOCUMENTATION_IMPROVEMENT_SUMMARY_2026-03-13"
+type: concept
+tags: [deprecated]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "documentation_improvement_summary_2026-03-13 deprecated"
+status: deprecated
+related:
+  - "./00-index-1.md"
+  - "./00-index-2.md"
+  - "./00-index.md"
+  - "./absolute-completion-100.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions.md"
+  - "./action-plan-immediate.md"
+---
+
+> Questo file è stato rinominato in [documentation-improvement-summary.md](documentation-improvement-summary.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_pAzKss
+<<<<<<< .merge_file_DeE5j1
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+=======
+>>>>>>> .merge_file_hANRuf
+=======
+>>>>>>> .merge_file_IpcmCE
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev

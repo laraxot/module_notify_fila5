@@ -3,7 +3,23 @@ title: "path and namespace"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
+<<<<<<< .merge_file_kUhnon
+=======
+<<<<<<< .merge_file_IEMwX1
+>>>>>>> laraxot/dev
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+>>>>>>> .merge_file_tLFnZn
+=======
+>>>>>>> .merge_file_mGQVWw
+>>>>>>> laraxot/dev
 qmd: "path and namespace"
 issues: []
 discussions: []
@@ -162,7 +178,7 @@ Per le regole generali e condivise tra tutti i moduli, consulta anche:
 ## Collegamenti
 
 - [Regole Generali per i Namespace](/laravel/modules/xot/docs/namespace-rules.md)
-- [Convenzioni di Codice](/laravel/modules/xot/docs/code-conventions.md)
+- [Convenzioni di Codice](/laravel/Modules/User/docs/code-conventions-3.md)
 - [Struttura dei Moduli](/laravel/modules/xot/docs/module-structure.md)
 - [Collegamento Bidirezionale: Documentazione Root](../../../../../docs/links.md)
 
@@ -187,6 +203,10 @@ namespace Modules\Notify\App\Console\Commands;
 
 > **Nota:** Anche per i comandi console, il namespace non deve mai includere il segmento `App`.
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 ---
 
 title: "path and namespace"
@@ -330,7 +350,7 @@ Per le regole generali e condivise tra tutti i moduli, consulta anche:
 ## Collegamenti
 
 - [Regole Generali per i Namespace](/laravel/modules/xot/docs/namespace-rules.md)
-- [Convenzioni di Codice](/laravel/modules/xot/docs/code-conventions.md)
+- [Convenzioni di Codice](/laravel/Modules/User/docs/code-conventions-3.md)
 - [Struttura dei Moduli](/laravel/modules/xot/docs/module-structure.md)
 - [Collegamento Bidirezionale: Documentazione Root](../../../../../docs/links.md)
 
@@ -355,3 +375,28 @@ namespace Modules\Notify\App\Console\Commands;
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+# Regole per Path e Namespace nel Modulo Notify
+## Struttura Corretta dei Path
+### ✅ Path Corretti
+### ❌ Path Errati
+## Struttura Corretta dei Namespace
+### ✅ Namespace Corretti
+### ❌ Namespace Errati
+## Regola Fondamentale
+## Esempi Concreti
+### Esempio 1: Action per invio SMS
+### Esempio 2: Controller
+### Esempio 3: Provider
+### Esempio 4: Data per SMS Netfun
+## Motivo di questa Regola
+## Esempio per Datas
+### ❌ Namespace Errato
+### ✅ Namespace Corretto
+## Collegamento alle Regole Generali
+## Collegamenti
+### Esempio 5: Console Command
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev

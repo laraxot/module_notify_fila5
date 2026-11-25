@@ -7,8 +7,25 @@ type: source
 status: draft
 tags: [code-audit, redundancy, dry, second-brain, module]
 created: "2026-05-26"
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_rtv6gl
+<<<<<<< .merge_file_YNk9XL
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_iIdvS8
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: "2026-05-26"
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_rtv6gl
+>>>>>>> .merge_file_T5ooTd
+=======
+>>>>>>> .merge_file_iIdvS8
 owner: "Notify"
 issue: "https://github.com/provtv/base_ptv_fila5/issues/150"
 ---
@@ -88,7 +105,26 @@ Ridurre rumore, duplicazione e ambiguita' nel codice di questo module, senza per
 
 - Markdown locale + Git restano la base piu' portabile: gli agenti leggono/scrivono file senza database esterni.
 - AGENTS.md/SKILL.md devono restare manifest leggeri, con YAML/front matter e routing on-demand.
+<<<<<<< HEAD
 - AGENTS.md/SKILL.md devono restare manifest leggeri, con YAML/front matter e routing on-demand.
+=======
+<<<<<<< .merge_file_rtv6gl
+<<<<<<< .merge_file_YNk9XL
+<<<<<<< HEAD
+- AGENTS.md/SKILL.md devono restare manifest leggeri, con YAML/front matter e routing on-demand.
+=======
+<<<<<<< HEAD
+- AGENTS.md/SKILL.md devono restare manifest leggeri, con YAML/front matter e routing on-demand.
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- AGENTS.md/SKILL.md devono restare manifest leggeri, con YAML/front matter e routing on-demand.
+>>>>>>> .merge_file_T5ooTd
+=======
+- AGENTS.md/SKILL.md devono restare manifest leggeri, con YAML/front matter e routing on-demand.
+>>>>>>> .merge_file_iIdvS8
+>>>>>>> laraxot/dev
 - I descrittori architetturali navigabili riducono i passi di localizzazione: ogni owner dovrebbe avere mappa scopo -> file chiave.
 - AI utile = recupero mirato, non pre-caricamento: report atomici, QMD, issue e log.
 

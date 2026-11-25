@@ -1,8 +1,25 @@
 ---
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_RZTffn
+<<<<<<< .merge_file_nwlf30
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_LwFMJZ
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_RZTffn
+>>>>>>> .merge_file_j0sYgQ
+=======
+>>>>>>> .merge_file_LwFMJZ
 qmd: "continuazione domani"
 issues: []
 discussions: []
@@ -40,7 +57,11 @@ related:
 (esclusi vendor/node_modules/graphify-out) trova marker di merge **committati
 e non testuali per caso**, non toccati dalle pulizie sopra:
 
+<<<<<<< HEAD
 - `docs/wiki/AGENTS.md` — **20 blocchi** `<<<<<<<`/`=======`/`>>>>>>>`
+=======
+- `../../wiki/agents-2.md` — **20 blocchi** `<<<<<<<`/`=======`/`>>>>>>>`
+>>>>>>> laraxot/dev
   (conflitti annidati HEAD/HEAD su commit `3096f6ae` "sync dal prototipo
   canonico" vs `a988596b` "first"), righe 141-435+.
 - `docs/wiki/session-summary.md` — 1 blocco, marker da merge a 3 vie
@@ -81,7 +102,7 @@ esistente copre `docs/wiki/`.
 
 ## Continuazione — priorità
 
-1. **`docs/wiki/AGENTS.md` + `docs/wiki/session-summary.md`** — risolvere i
+1. **`../../wiki/agents-2.md` + `docs/wiki/session-summary.md`** — risolvere i
    marker committati (20+1 blocchi). Verificare prima con `git log -S` quale
    lato (`3096f6ae` vs `a988596b`, oppure i due `.merge_file_*`) è quello
    corretto prima di tagliare — non assumere "tieni HEAD" per default su

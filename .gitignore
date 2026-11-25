@@ -77,6 +77,12 @@ phpmd.ruleset.xml
 phpmd.ruleset.xml.bak
 phpstan*
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+# BMAD stories/docs named phpstan-* must remain trackable
+!docs/**/phpstan*.md
+!docs/**/phpstan*.story.md
+>>>>>>> laraxot/dev
 =======
 # BMAD stories/docs named phpstan-* must remain trackable
 !docs/**/phpstan*.md
@@ -126,6 +132,7 @@ docs/graphify
 resources/lang
 .github/issue_content/
 
+<<<<<<< HEAD
 <<<<<<< .merge_file_CKCHaW
 <<<<<<< .merge_file_FifGI9
 <<<<<<< HEAD
@@ -145,11 +152,15 @@ resources/lang
 !docs/**/phpstan*.md
 !docs/**/phpstan*.story.md
 >>>>>>> .merge_file_KA0TRr
+=======
+# Tooling/configurazione locale (module-theme-root-hygiene)
+>>>>>>> laraxot/dev
 .agents/
 .codex/
 .opencode/
 .qwen/
 .php-cs-fixer.php
+<<<<<<< HEAD
 <<<<<<< .merge_file_CKCHaW
 <<<<<<< .merge_file_FifGI9
 <<<<<<< HEAD
@@ -173,6 +184,15 @@ tests/coverage-*.*
 .github/ISSUE_CONTENT/
 tests/graphify-out/
 >>>>>>> .merge_file_KA0TRr
+=======
+.php-cs-fixer.dist.php
+tests/coverage-*.*
+docs/screenshots/
+.github/ISSUE_CONTENT/
+
+# graphify lanciato su tests/ scrive tests/graphify-out/: output rigenerabile, mai committare
+tests/graphify-out/
+>>>>>>> laraxot/dev
 
 # screenshot di comparazione visiva (artefatti locali)
 docs/project/visual-comparison/

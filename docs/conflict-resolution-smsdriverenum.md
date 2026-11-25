@@ -3,8 +3,25 @@ title: "conflict resolution smsdriverenum"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_U0iEJe
+<<<<<<< .merge_file_R93yVy
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_18rGcK
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_U0iEJe
+>>>>>>> .merge_file_lsuksy
+=======
+>>>>>>> .merge_file_18rGcK
 qmd: "conflict resolution smsdriverenum"
 issues: []
 discussions: []
@@ -229,11 +246,19 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 - [Notify Module](../README.md)
 - [SMS Configuration](../sms-configuration.md)
+<<<<<<< HEAD
 - [Translation Standards](../../lang/docs/translation-standards.md)
 - [Notify Module](../README.md)
 - [SMS Configuration](../sms-configuration.md)
 - [Translation Standards](../../Lang/docs/translation-standards.md)
 - [Filament Integration](../../xot/docs/filament-translations.md)
+=======
+- [Translation Standards](../../Lang/docs/translation-standards-2.md)
+- [Notify Module](../README.md)
+- [SMS Configuration](../sms-configuration.md)
+- [Translation Standards](../../Lang/docs/translation-standards.md)
+- [Filament Integration](../../Lang/docs/filament-translations-2.md)
+>>>>>>> laraxot/dev
 
 ## Note per Sviluppatori Futuri
 

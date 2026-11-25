@@ -3,8 +3,25 @@ title: "base templates"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_0O4rfL
+<<<<<<< .merge_file_eX5oSH
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_ZFP9wm
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_0O4rfL
+>>>>>>> .merge_file_h8Ge92
+=======
+>>>>>>> .merge_file_ZFP9wm
 qmd: "base templates"
 issues: []
 discussions: []
@@ -252,8 +269,13 @@ Ogni template accetta le seguenti variabili comuni:
 ## Collegamenti Correlati
 
 - [Documentazione MailPace](https://github.com/mailpace/templates)
+<<<<<<< HEAD
 - [Struttura Template](./mail_templates_structure.md)
 - [Best Practices](./email_html_best_practices.md)
+=======
+- [Struttura Template](./mail-templates-structure-2.md)
+- [Best Practices](./email-html-best-practices-2.md)
+>>>>>>> laraxot/dev
 
 ## Supporto
 

@@ -3,8 +3,25 @@ title: "foundation rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_hbAsHg
+<<<<<<< .merge_file_Mkc3BT
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_Y8xjts
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_hbAsHg
+>>>>>>> .merge_file_Ea2Awo
+=======
+>>>>>>> .merge_file_Y8xjts
 qmd: "foundation rules"
 issues: []
 discussions: []
@@ -14,8 +31,13 @@ status: draft
 # claudeMd
 Codebase and user instructions are shown below. Be sure to adhere to these instructions. IMPORTANT: These instructions OVERRIDE any default behavior and you MUST follow them exactly as written.
 
+<<<<<<< HEAD
 Contents of /var/www/html/_bases/base_fixcity_fila5/laravel/../../../../docs/CLAUDE.md (project instructions, checked into the codebase):
 Contents of /var/www/html/_bases/base_ptvx_fila5/laravel/../../../../docs/CLAUDE.md (project instructions, checked into the codebase):
+=======
+Contents of /../../../../../Geo/docs/root-md-files/claude.md (project instructions, checked into the codebase):
+Contents of /../../../../../Geo/docs/root-md-files/claude.md (project instructions, checked into the codebase):
+>>>>>>> laraxot/dev
 
 <laravel-boost-guidelines>
 === foundation rules ===
@@ -68,6 +90,7 @@ This application is a Laravel application and its main Laravel ecosystems packag
 ---
 ## Cross-References
 
+<<<<<<< HEAD
 =======
 - ← [CLAUDE Index](index.md): All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md): Master index
@@ -83,4 +106,29 @@ This application is a Laravel application and its main Laravel ecosystems packag
 - ← [CLAUDE Index](index.md): All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
+=======
+<<<<<<< .merge_file_hbAsHg
+<<<<<<< .merge_file_Mkc3BT
+=======
+=======
+- ← [CLAUDE Index](index.md): All Laravel Boost guidelines
+- ← [Main AI Docs Index](../index.md): Master index
+>>>>>>> .merge_file_Y8xjts
+- ← [CLAUDE Index](index.md): All Laravel Boost guidelines
+- ← [Main AI Docs Index](../index.md): Master index
+>>>>>>> .merge_file_Ea2Awo
+- ← [CLAUDE Index](index.md): All Laravel Boost guidelines
+- ← [Main AI Docs Index](../index.md): Master index
+<<<<<<< HEAD
+- ← [CLAUDE Index](index.md): All Laravel Boost guidelines
+- ← [Main AI Docs Index](../index.md): Master index
+=======
+<<<<<<< HEAD
+- ← [CLAUDE Index](index.md): All Laravel Boost guidelines
+- ← [Main AI Docs Index](../index.md): Master index
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+- ← [../../../../../Geo/docs/root-md-files/claude.md](../../../../../Geo/docs/root-md-files/claude.md): Original source
+>>>>>>> laraxot/dev
 

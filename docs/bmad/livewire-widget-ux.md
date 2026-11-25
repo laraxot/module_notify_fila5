@@ -1,8 +1,25 @@
 ---
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_xVZntA
+<<<<<<< .merge_file_6dzuAr
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_hxxLjh
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_xVZntA
+>>>>>>> .merge_file_1lAExb
+=======
+>>>>>>> .merge_file_hxxLjh
 qmd: "livewire widget ux"
 issues: []
 discussions: []

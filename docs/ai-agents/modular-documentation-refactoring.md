@@ -3,8 +3,25 @@ title: "📚 MODULAR DOCUMENTATION REFACTORING REPORT"
 type: concept
 tags: [modular, documentation, refactoring]
 created: 2026-07-14
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_ObNO3N
+<<<<<<< .merge_file_pU4bYA
+updated: 2026-11-23
+=======
+=======
+>>>>>>> .merge_file_3UxZn9
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 updated: 2026-07-14
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_ObNO3N
+>>>>>>> .merge_file_P9lqtc
+=======
+>>>>>>> .merge_file_3UxZn9
 qmd: "modular-documentation-refactoring 📚 modular documentation refactoring report"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -39,9 +56,15 @@ Organizzare la documentazione AI agents in file modulari più piccoli e gestibil
 ### Prima (File Grandi)
 ```
 AGENTS.md      - 104 righe  ❌ Troppo grande
+<<<<<<< HEAD
 qwen.md        - 890 righe  ❌ Enorme
 CLAUDE.md      - 592 righe  ❌ Difficile da navigare
 gemini.md      - 369 righe  ❌ Contenuti mischiati
+=======
+qwen-2.md        - 890 righe  ❌ Enorme
+CLAUDE.md      - 592 righe  ❌ Difficile da navigare
+gemini-2.md      - 369 righe  ❌ Contenuti mischiati
+>>>>>>> laraxot/dev
 IFLOW.md       - 312 righe  ❌ Duplicazioni
 ────────────────────────────────────────────
 TOTALE:        2,267 righe  ❌ Difficile da mantenere
@@ -130,8 +153,28 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 # .agents/docs/overview/agents-overview.md
 ## Riferimenti
 - [AGENTS.md](../../AGENTS.md) - File originale compatto
+<<<<<<< HEAD
 - [AGENTS.md](../../AGENTS.md) - File originale compatto
 - [qwen.md](../../qwen.md) - Contesto Qwen Code
+=======
+<<<<<<< .merge_file_ObNO3N
+<<<<<<< .merge_file_pU4bYA
+<<<<<<< HEAD
+- [AGENTS.md](../../AGENTS.md) - File originale compatto
+=======
+<<<<<<< HEAD
+- [AGENTS.md](../../AGENTS.md) - File originale compatto
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+- [AGENTS.md](../../AGENTS.md) - File originale compatto
+>>>>>>> .merge_file_P9lqtc
+=======
+- [AGENTS.md](../../AGENTS.md) - File originale compatto
+>>>>>>> .merge_file_3UxZn9
+- [qwen-2.md](../wiki/integrations/_da-riconciliare/qwen-2.md) - Contesto Qwen Code
+>>>>>>> laraxot/dev
 ```
 
 ### Cross-Link tra Moduli
@@ -213,10 +256,17 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 - `Themes/*/docs/` - Documentazione tema
 
 ### File Originali (Compatti)
+<<<<<<< HEAD
 - `AGENTS.md` - Link a tutti i moduli
 - `qwen.md` - Contesto Qwen Code
 - `CLAUDE.md` - Claude-specific patterns
 - `gemini.md` - Gemini-specific patterns
+=======
+- `agents-2.md` - Link a tutti i moduli
+- `qwen-2.md` - Contesto Qwen Code
+- `CLAUDE.md` - Claude-specific patterns
+- `gemini-2.md` - Gemini-specific patterns
+>>>>>>> laraxot/dev
 - `IFLOW.md` - iFlow-specific patterns
 
 ---

@@ -8,6 +8,36 @@ qmd: "start-here-replikate-phase2 🚀 start here - replikate phase 2"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
+<<<<<<< HEAD
+=======
+  - "./00-index.md"
+  - "./00-index-2.md"
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+  - "./00-index.md"
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "../../../00-index-documentation.md"
+  - "./00-index-2.md"
+  - "./00-index.md"
+  - "./absolute-completion-notify-completamento-assoluto.md"
+  - "../../../acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+<<<<<<< HEAD
+=======
+=======
+  - "./absolute-completion.md"
+  - "./acronym-naming-conventions.md"
+  - "../../../00-index-documentation.md"
+  - "./absolute-completion-notify-completamento-assoluto.md"
+  - "../../../acronym-naming-conventions.md"
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+  - "./action-plan-immediate.md"
+>>>>>>> laraxot/dev
 ---
 
 # 🚀 START HERE - REPLIKATE Phase 2
@@ -333,7 +363,7 @@ Maintained By: REPLIKATE System
 
 ---
 
-<!-- Merged from START-HERE-REPLIKATE-PHASE2.md, which collided with this file on case-insensitive filesystems. -->
+<!-- Merged from start-here-replikate-phase2-2.md, which collided with this file on case-insensitive filesystems. -->
 
 # 🚀 START HERE - REPLIKATE Phase 2
 

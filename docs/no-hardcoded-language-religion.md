@@ -3,7 +3,19 @@ title: "no hardcoded language religion"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_HWTRA6
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_iRA1f5
+>>>>>>> laraxot/dev
 qmd: "no hardcoded language religion"
 issues: []
 discussions: []
@@ -17,6 +29,10 @@ discussions: []
 **Category**: Architecture / Religion / i18n  
 **Audience**: All developers + AI agents
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 ---
 
 title: "no hardcoded language religion"
@@ -41,6 +57,13 @@ discussions: []
 
 ---
 
+<<<<<<< HEAD
+=======
+=======
+## LA REGOLA AUREA
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 ## Perche Succede (Il Problema Profondo)
 
 ### 1. Pigrizia dello Sviluppatore

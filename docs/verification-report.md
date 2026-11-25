@@ -3,7 +3,19 @@ title: "verification report"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_bclYms
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_e3ovpu
+>>>>>>> laraxot/dev
 qmd: "verification report"
 issues: []
 discussions: []
@@ -25,7 +37,7 @@ This report verifies the compliance of Bulk Actions with strict Filament extensi
 -   **Inheritance**: Now extends `Modules\Xot\Filament\Tables\Actions\XotBaseBulkAction` (was `Filament\Actions\BulkAction`).
 -   **Method Conflict**: Renamed internal notification methods to `dispatchSuccessNotification` / `dispatchErrorNotification` to avoid conflict with public `Action::sendSuccessNotification`.
 -   **Strict Typing**: Verified array return types and absence of `mixed`.
--   **Documentation**: Created `FILAMENT_EXTENSION_RULES.md` in `Modules/Geo/docs` and `Modules/Notify/docs`.
+-   **Documentation**: Created `filament-extension-rules-2.md` in `Modules/Geo/docs` and `Modules/Notify/docs`.
 
 ### ✅ SendRecordsNotificationBulkAction (Modules/Notify)
 -   **Inheritance**: Already compliant (`XotBaseBulkAction`).
@@ -47,6 +59,10 @@ This report verifies the compliance of Bulk Actions with strict Filament extensi
 ## Conclusion
 
 All active Bulk Actions in the scope are now compliant with the strict architectural rules imposed.
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 
 ---
 title: "verification report"
@@ -58,4 +74,12 @@ qmd: "verification report"
 issues: []
 discussions: []
 **Verified by**: iFlow CLI
+<<<<<<< HEAD
 =======
+=======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev

@@ -3,7 +3,19 @@ title: "spatie database mail templates deep dive"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+<<<<<<< .merge_file_unUaZa
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
+updated: 2026-09-26
+=======
+updated: 2026-11-23
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_PE2hcg
+>>>>>>> laraxot/dev
 qmd: "spatie database mail templates deep dive"
 issues: []
 discussions: []
@@ -937,6 +949,10 @@ test('welcome email is sent', function () {
 - [MailTemplateResource](../app/Filament/Resources/MailTemplateResource.php)
 - [Mail Layouts README](../resources/mail-layouts/README.md)
 - [Spatie Translatable Integration](./spatie-translatable-integration.md)
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 
 ---
 
@@ -952,4 +968,12 @@ discussions: []
 **Versione Pacchetto**: spatie/laravel-database-mail-templates 3.7.1  
 **Compatibilità**: Laravel 12.x, PHP 8.3+
 
+<<<<<<< HEAD
 =======
+=======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
