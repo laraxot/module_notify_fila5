@@ -5,6 +5,7 @@ tags: [notify, docs, architecture, structure, standards]
 module: Notify
 created: 2026-07-20
 updated: 2026-11-23
+updated: 2026-07-20
 qmd: "notify documentazione architecture structure standards standard di struttura nel modulo notify frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"

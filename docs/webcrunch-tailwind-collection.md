@@ -23,7 +23,36 @@ Le guide trattate:
 6. Button Components in Tailwind
 7. Card Components in Tailwind
 
+---
+title: "webcrunch tailwind collection"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "webcrunch tailwind collection"
+issues: []
+discussions: []
 ## 1. Tailwind CSS Border Gradients Tutorial
+URL: https://webcrunch.com/posts/tailwind-css-border-gradients
+**Obiettivo**: applicare gradient solo al bordo di un container.
+**Sintassi**: usa `border-transparent`, `bg-gradient-to-r` e `p-[px]` per padding interno.
+**Pro**:
+- Semplice, usa classi base.
+- Nessun CSS custom.
+- Compatibile con dark mode.
+**Contro**:
+- Gestione complessa dei padding.
+- Gradient non animato.
+
+**Snippet**:
+```html
+<div class="bg-white p-1 bg-gradient-to-r from-blue-500 to-green-500">
+  <div class="bg-white p-4">Contenuto</div>
+</div>
+```
+**Utilizzo in Notify**: per evidenziare notifiche critiche con bordo a gradiente.
+
+---
 ## 2. Create a Responsive Tailwind Navbar with Dropdowns
 URL: https://webcrunch.com/posts/responsive-tailwind-navbar
 **Obiettivo**: navbar mobile-first con dropdown a comparsa.

@@ -3,7 +3,7 @@ title: "email templates deep dive"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "email templates deep dive"
 issues: []
 discussions: []
@@ -13,9 +13,46 @@ discussions: []
 
 Un'analisi dettagliata delle risorse, pacchetti, editor e tecniche per gestire i template email in Laravel.
 
+---
+title: "email templates deep dive"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "email templates deep dive"
+issues: []
+discussions: []
 ## 1. Core Laravel Mail System
+
 ### 1.1 Blade Templates
+- **Architettura**: un `Mailable` chiama `$this->view('notify::emails.name')` per caricare una view Blade.
+- **Personalizzazione**: utilizzare `php artisan vendor:publish --tag=laravel-mail` per pubblicare gli stub e modificarli.
+
+```php
+class NotifyMail extends Mailable
+{
+    public function build()
+    {
+        return $this->from('noreply@<nome progetto>.it')
+                    ->subject(__('notify::mail.subject'))
+                    ->view('notify::emails.template', ['data' => $this->data]);
+    }
+}
+```
+
 ### 1.2 Markdown Mailables
+- Active via `$this->markdown('notify::emails.markdown')`. Genera HTML responsive con Tailwind CSS.
+- **Vantaggi**: struttura semplice, supporto per componenti (`@component('mail::button')`).
+- **Svantaggi**: limitazioni di stile inline.
+
+```php
+public function build()
+{
+    return $this->markdown('notify::emails.markdown', ['data' => $this->data]);
+}
+```
+
+---
 ## 2. Pacchetti GitHub
 
 ### 2.1 simplepleb/laravel-email-templates

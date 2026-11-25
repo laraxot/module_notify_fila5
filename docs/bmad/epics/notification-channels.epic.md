@@ -4,6 +4,7 @@ type: epic
 tags: [notify, epic, channels, sms, telegram, whatsapp, push, email]
 created: 2026-09-28
 updated: 2026-11-23
+updated: 2026-09-28
 qmd: "Notify epic canali provider SMS Telegram WhatsApp push email notifiche"
 related:
   - ../architecture.md

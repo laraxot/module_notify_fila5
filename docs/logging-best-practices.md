@@ -17,9 +17,33 @@ discussions: []
 
 **Action Required:** Remove all routine logging. Use only for errors/warnings.
 
+---
+
+title: "logging best practices"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "logging best practices"
+issues: []
+discussions: []
 ## The Problem
+
 ### Performance Impact
+```
+Without excessive logging:    100ms per request
+With Log::info() in loops:    3000-5000ms per request  (30-50x slower!)
+With proper logging:          100-150ms per request
+```
+
 ### Why It's Slow
+1. **Disk I/O:** Every log write hits disk
+2. **File Locking:** Multiple processes contend for log file
+3. **Memory Buffering:** Log buffers accumulate in memory
+4. **Serialization:** Context arrays must be serialized
+5. **Noise:** Makes actual errors hard to find
+
+---
 
 ## Rules: What NOT To Do
 

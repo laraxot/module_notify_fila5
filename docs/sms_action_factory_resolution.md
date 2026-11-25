@@ -15,7 +15,31 @@ discussions: []
 
 Nel factory `SmsActionFactory`, invece di usare un `match` esplicito per risolvere la classe action in base al driver, si può calcolare dinamicamente il nome della classe action tramite una formula.
 
+---
+
+title: "sms action factory resolution"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "sms action factory resolution"
+issues: []
+discussions: []
 ## 1. Esempio di match esplicito
+
+```php
+$action = match ($driver) {
+    'smsfactor' => app(SendSmsFactorSMSAction::class),
+    'twilio' => app(SendTwilioSMSAction::class),
+    'nexmo' => app(SendNexmoSMSAction::class),
+    'plivo' => app(SendPlivoSMSAction::class),
+    'gammu' => app(SendGammuSMSAction::class),
+    'netfun' => app(SendNetfunSMSAction::class),
+    default => throw new Exception("Unsupported SMS driver: {$driver}"),
+};
+```
+
+---
 
 ## 2. Esempio di risoluzione dinamica tramite formula
 
@@ -73,4 +97,4 @@ return app($class);
 
 ## 7. Conclusione
 
-La risoluzione dinamica tramite formula è **più scalabile e manutenibile** rispetto al match esplicito, ma richiede disciplina nella naming convention e test automatici di coerenza. In progetti modulari e in crescita è la scelta preferibile, purché ben documentata e sorvegliata.
+La risoluzione dinamica tramite formula è **più scalabile e manutenibile** rispetto al match esplicito, ma richiede disciplina nella naming convention e test automatici di coerenza. In progetti modulari e in crescita è la scelta preferibile, purché ben documentata e sorvegliata. 

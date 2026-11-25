@@ -43,8 +43,30 @@ Project Root:
 └── FILES-CREATED-SESSION-REPLIKATE.md  ✅ THIS FILE
 ```
 
+---
+
+title: "files created session replikate"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "files created session replikate"
+issues: []
+discussions: []
 ## 🧪 Analysis Output Files
+
 ### Temporary Analysis Directory
+```
+/tmp/replikate_analysis_homepage/
+├── reference.html                  ✅ Reference download
+├── reference-body.html             ✅ Reference body extracted
+├── local.html                      ✅ Local download
+├── local-body.html                 ✅ Local body extracted
+├── structure-comparison.json       ✅ Comparison data
+└── structure-analysis.txt          ✅ Detailed report
+```
+
+---
 
 ## 📊 Document Summary
 

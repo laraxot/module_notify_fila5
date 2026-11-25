@@ -245,6 +245,7 @@ php artisan notify:benchmark
 
 #### 1. Riusabilità Compromessa
 - **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
+- **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
 - **Import diretti** da moduli project-specific
 - **Configurazioni database** hardcoded nei test
 - **Email domains** hardcoded nei test
@@ -258,6 +259,7 @@ php artisan notify:benchmark
 #### 3. Testing Non Riutilizzabile
 - Test che utilizzano `User::factory()` invece di `XotData::make()->getUserClass()`
 - Configurazioni database hardcoded
+- Riferimenti diretti a modelli <nome progetto>
 - Riferimenti diretti a modelli <nome progetto>
 
 ## ✅ OTTIMIZZAZIONI IMPLEMENTATE

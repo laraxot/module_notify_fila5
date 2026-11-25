@@ -3,7 +3,7 @@ title: "ollama mcp rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "ollama mcp rules"
 issues: []
 discussions: []
@@ -16,11 +16,70 @@ discussions: []
 **Versione**: 1.0.0  
 **Status**: Active
 
+---
+
+title: "ollama mcp rules"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "ollama mcp rules"
+issues: []
+discussions: []
 ## 🚨 Regole Critiche
+
 ### 1. MCP-First Approach
+**CRITICAL**: Quando si lavora con Ollama, usare SEMPRE MCP invece di chiamate HTTP dirette.
+
+```php
+// ❌ MALE: Chiamata HTTP diretta
+$response = Http::post('http://localhost:11434/api/generate', [...]);
+
+// ✅ BENE: Tramite MCP
+$response = $ollamaMCP->generate([...]);
+```
+
+**Motivazione**: MCP fornisce:
+- Standardizzazione
+- Better error handling
+- Automatic logging
+- Caching integration
+
 ### 2. Routing Intelligence
+**CRITICAL**: Prima di usare Cloud API, valutare SEMPRE se Ollama è sufficiente.
+
+**Decision Tree**:
+```
+Task complexity?
+├─ Low (classification, parsing) → Ollama
+├─ Medium (code generation) → Ollama
+└─ High (complex reasoning) → Cloud API
+```
+
 ### 3. Token Efficiency Priority
+**CRITICAL**: Ogni richiesta deve essere ottimizzata per risparmiare token.
+
+**Parametri obbligatori**:
+```json
+{
+  "num_predict": 128-256,
+  "num_forecast": 128-256,
+  "temperature": 0.1-0.3,
+  "top_k": 10-20,
+  "top_p": 0.5-0.7
+}
+```
+
 ### 4. Docs-First Protocol
+**CRITICAL**: Prima di implementare, aggiornare SEMPRE la documentazione.
+
+**Workflow**:
+1. Leggi docs in `laravel/Modules/AI/docs/`
+2. Aggiorna docs con nuova funzionalità
+3. Implementa codice
+4. Aggiorna docs con risultati
+
+---
 
 ## 📋 Regole Tecniche
 

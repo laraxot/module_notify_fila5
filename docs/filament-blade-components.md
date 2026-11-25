@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
+updated: 2026-11-23
 qmd: "filament blade components"
 issues: []
 discussions: []
@@ -36,5 +37,5 @@ In <nome progetto>, la **prima scelta per i componenti Blade** sono SEMPRE i [co
 ## Collegamenti
 - [Documentazione Filament Blade Components](https://filamentphp.com/project_docs/3.x/support/blade-components/overview)
 - [Documentazione Filament Blade Components](https://filamentphp.com/docs/3.x/support/blade-components/overview)
-- [README Notify](readme.md)
+- [README Notify](README.md)
 - [queueable-action.md](queueable-action.md)

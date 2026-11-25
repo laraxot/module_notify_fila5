@@ -1,4 +1,5 @@
----title: "phpstan fixes gennaio"
+---
+title: "phpstan fixes gennaio"
 type: note
 tags: [documentation]
 created: 2026-09-26

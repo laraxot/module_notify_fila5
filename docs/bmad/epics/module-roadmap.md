@@ -5,6 +5,7 @@ status: active
 module: Notify
 created: 2026-09-28
 updated: 2026-11-23
+updated: 2026-09-28
 qmd: "Notify epic roadmap qualità architettura test documentazione"
 ---
 # Notify — epic roadmap

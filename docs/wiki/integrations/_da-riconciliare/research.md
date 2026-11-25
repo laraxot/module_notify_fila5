@@ -43,4 +43,5 @@ status: draft
 
 ## 6. References
 - [strategy.md](../../../strategy.md)
+- [strategy.md](../../../strategy.md)
 - [prd.md](prd.md)

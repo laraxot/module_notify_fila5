@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
+updated: 2026-09-26
 qmd: "agnostic documentation rule"
 issues: []
 discussions: []
@@ -214,3 +215,18 @@ Access module routes at:
 
 Replace `[PROJECT_NAME]`, `[DOMAIN]`, and `[ModuleName]` with your actual project values.
 ```
+
+---
+
+title: "agnostic documentation rule"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "agnostic documentation rule"
+issues: []
+discussions: []
+**Version**: 1.0  
+**Effective Date**: 2026-03-30  
+**Applies To**: All Modules/*/docs/ and Themes/*/docs/ directories
+=======

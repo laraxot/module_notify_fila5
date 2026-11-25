@@ -15,7 +15,23 @@ discussions: []
 > **Status**: ⚠️ **REQUIRES MANUAL SETUP**  
 > **Priority**: HIGH
 
+---
+
+title: "GITHUB ACTION SETUP REQUIRED"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "GITHUB ACTION SETUP REQUIRED"
+issues: []
+discussions: []
 ## ❗ Action Status
+
+**Workflow**: 🔄 Sync Subtrees  
+**Status**: ⚠️ **FAILS** - Missing secret configuration  
+**Error**: "The ssh-private-key argument is empty"
+
+---
 
 ## 🔧 What You Need to Do (Manual Steps)
 

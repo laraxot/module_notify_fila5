@@ -7,6 +7,7 @@ updated: 2026-11-23
 status: review
 related:
   - ../../../../../docs/stories/rebase-pull-upstream-case-collisions-vs-module-repair.story.md
+qmd: "notification template exception catch contract test"
 ---
 
 # NotificationTemplateNotFoundException: il test del catch (Exception) diventa un test di comportamento

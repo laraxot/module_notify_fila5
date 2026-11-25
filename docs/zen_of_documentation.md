@@ -17,18 +17,120 @@ discussions: []
 
 Questo non significa non documentare. Significa documentare in modo **intelligente, sostenibile e automatico**.
 
+---
+
+title: "zen of documentation"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "zen of documentation"
+issues: []
+discussions: []
 ## 🎯 I Cinque Principi dello Zen
+
 ### 1. 📦 **Single Source of Truth (SSOT)**
+
+Ogni concetto viene documentato **UNA SOLA VOLTA** nel luogo più appropriato:
+
+```
+❌ SBAGLIATO:
+- Stesso concetto in 10 file diversi
+- Documentazione duplicata in moduli diversi
+- README multipli con contenuto sovrapposto
+
+✅ CORRETTO:
+- Concetto documentato UNA volta
+- Altri file linkano al concetto originale
+- Cross-reference invece di duplicazione
+```
+
+**Regola del "Dove"**:
+- **Architettura globale** → `docs/architecture/`
+- **Pattern di modulo** → `laravel/Modules/*/docs/architecture/`
+- **Configurazione specifica** → `laravel/Modules/*/docs/guides/`
+- **Riferimento API** → `laravel/Modules/*/docs/reference/`
+- **Temi** → `laravel/Themes/*/docs/`
+
 ### 2. 🔄 **Documentazione Viva (Living Docs)**
+
+La documentazione deve essere **automaticamente aggiornata**:
+
+```php
+/**
+ * Questa documentazione SI AGGIORNA DA SOLA
+ * 
+ * @see \Modules\Cms\Filament\Blocks\HeroBlock
+ * @see tests/Unit/Blocks/HeroBlockTest.php
+ */
+```
+
+**Strumenti**:
+- **PHPDoc** → Genera documentazione API automaticamente
+- **Test** → Documentano il comportamento esperado
+- **Type hints** → Documentano i contratti
+- **Git history** → Traccia cambiamenti temporali
+
 ### 3. 🗂️ **Indicizzazione Bidirezionale**
+
+Ogni documento deve essere:
+- **Trovabile** → Linkato da almeno un indice
+- **Collegato** → Linka ad almeno un altro documento
+- **Context-aware** → Sa dove si trova nella gerarchia
+
+```markdown
 # Hero Block
+
+**Posizione**: CMS → Blocks → Content Blocks
+**Genitore**: [Content Blocks System](../content-blocks-system.md)
+**Figli**: [Hero Block Test](../../tests/blocks/hero-block.md)
+**Correlati**: [BlockData Class](../../datas/BlockData.md)
+```
+
 ### 4. 🚫 **No Temporal Strings**
+
+**MAI** includere date nei nomi dei file o nel contenuto:
+
+```bash
 # ❌ CATTIVO
+phpstan-analysis-2026-03-02.md
+session-report-january.md
+achievement-2025-10-10.md
+
 # ✅ BUONO
+phpstan-analysis.md
+session-report.md
+achievement.md
+
 # Per la storia: usa git
+git log --follow docs/phpstan-analysis.md
+```
+
+**Perché**:
+- Le date scadono immediatamente
+- Git già traccia quando è stato modificato
+- Mantiene la documentazione "timeless"
+- Riduce il churn dei file
+
 ### 5. 🤖 **Multi-Agent Collaboration**
+
+La documentazione è progettata per **AI agents multipli**:
+
+```markdown
 ## 🤖 AI Agent Notes
+
+**Context**: Questo documento è stato creato per coordinare agenti AI multipli.
+**Last Agent**: gsd-codebase-mapper
+**Session**: 2026-03-30
+**Next Steps**: Vedi issue #123 su GitHub
+
 ### Agent Coordination
+- **OpenViking Context**: `openviking add-memory --title="Zen Doc"`
+- **BMAD Thread**: `_bmad/threads/zen-documentation.md`
+- **GSD Phase**: `.planning/phases/zen-docs/`
+```
+
+---
 
 ## 📐 Sistema di Indicizzazione Avanzato
 

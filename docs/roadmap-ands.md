@@ -15,8 +15,30 @@ discussions: []
 **Data Analisi**: 1 Ottobre 2025  
 **Status PHPStan**: ✅ 0 errori (Level 10)
 
+---
+
+title: "roadmap ands"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "roadmap ands"
+issues: []
+discussions: []
 ## 📊 STATO ATTUALE
+
 ### Completezza Funzionale: 70%
+
+| Area | Completezza | Note |
+|------|-------------|------|
+| Email Notifications | 95% | Completo |
+| Database Notifications | 95% | Completo |
+| SMS Notifications | 50% | Twilio parziale |
+| Push Notifications | 0% | Da implementare |
+| Real-Time Notifications | 0% | Da implementare |
+| Notification Preferences | 60% | User settings parziali |
+
+---
 
 ## 📬 CANALI SUPPORTATI
 
@@ -248,3 +270,4 @@ class TicketDigest extends Notification implements ShouldQueue
 **Status**: ✅ BUONO  
 **PHPStan**: ✅ 0 errori  
 **Focus**: Real-Time + Push + Preferences
+

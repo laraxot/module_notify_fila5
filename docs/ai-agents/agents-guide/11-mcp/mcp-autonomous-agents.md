@@ -3,7 +3,7 @@ title: "mcp autonomous agents"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "mcp autonomous agents"
 issues: []
 discussions: []
@@ -98,3 +98,14 @@ With MCP, AI agents can:
 - **Preserve context** across sessions using memory server
 - **Fetch external data** via HTTP requests
 - **Integrate with GitHub** for issue/PR management
+
+---
+
+title: "mcp autonomous agents"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "mcp autonomous agents"
+issues: []
+discussions: []

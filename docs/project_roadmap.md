@@ -15,8 +15,29 @@ discussions: []
 > **Versione**: 2.0.0
 > **Maintainer**: Development Team
 
+---
+
+title: "project roadmap"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "project roadmap"
+issues: []
+discussions: []
 ## 📊 EXECUTIVE SUMMARY
+
+**FixCity** è una piattaforma di civic engagement per la gestione delle segnalazioni urbane. Architettura **modular monolith** basata su Nwidart + Laraxot, con backend Filament 3.x e frontend Folio + Volt + Livewire 3.x.
+
 ### Stato Attuale
+- ✅ **Backend Admin**: Filament Resource completo per gestione ticket
+- ✅ **Frontend Citizen**: Pagine Folio per creazione e visualizzazione segnalazioni
+- ⚠️ **Geolocalizzazione**: Commentato (richiede `dotswan/filament-map-picker`)
+- ⚠️ **Upload Media**: Implementato ma necessita testing
+- 🚧 **Workflow**: Parzialmente implementato, manca automazione
+- 🚧 **Notifiche**: Struttura presente, implementazione incompleta
+
+---
 
 ## 🎯 BUSINESS LOGIC
 

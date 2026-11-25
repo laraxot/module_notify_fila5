@@ -5,6 +5,7 @@ status: active
 module: Notify
 created: 2026-11-18
 updated: 2026-11-23
+updated: 2026-11-18
 related:
   - ./email-setup.md
   - ./DELIVERABILITY-INDEX.md

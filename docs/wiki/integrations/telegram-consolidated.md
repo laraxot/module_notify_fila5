@@ -28,6 +28,7 @@ Consolidated from **13** individual files.
 - [https://dev.to/millykhamroev/laravel-package-to-integrate-telegram-bot-api-3l6e](#telegram)
 - [Implementazione Canale Telegram](#telegram_channel)
 - [telegram integration](#telegram_integration)
+- [Telegram Integration](#telegram_integration)
 - [Standard per Invio Messaggi Telegram nel Modulo Notify](#telegram_sending_standard)
 
 ---
@@ -35,6 +36,7 @@ Consolidated from **13** individual files.
 ## telegram-channel-1
 
 *Consolidated from: `telegram-channel.md`*
+
 
 ## 1. Struttura Base
 
@@ -472,6 +474,92 @@ class TelegramTest extends TestCase
 - [Laravel Queues](https://laravel.com/docs/queues)
 - [Laravel Testing](https://laravel.com/docs/testing)
 - [Laravel Logging](https://laravel.com/docs/logging)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
+- [Laravel Cache](https://laravel.com/docs/cache)
 - [Laravel Cache](https://laravel.com/docs/cache)
 
 ---
@@ -938,12 +1026,14 @@ class TelegramTest extends TestCase
 - [Laravel Testing](https://laravel.com/docs/testing)
 - [Laravel Logging](https://laravel.com/docs/logging)
 - [Laravel Cache](https://laravel.com/docs/cache) 
+- [Laravel Cache](https://laravel.com/docs/cache) 
 
 ---
 
 ## telegram-channel
 
 *Consolidated from: `telegram-channel.md`*
+
 
 ## 1. Struttura Base
 
@@ -1382,12 +1472,14 @@ class TelegramTest extends TestCase
 - [Laravel Testing](https://laravel.com/docs/testing)
 - [Laravel Logging](https://laravel.com/docs/logging)
 - [Laravel Cache](https://laravel.com/docs/cache) 
+- [Laravel Cache](https://laravel.com/docs/cache) 
 
 ---
 
 ## telegram-integration-1
 
 *Consolidated from: `telegram-integration.md`*
+
 
 Questo documento descrive l'architettura e l'implementazione dell'integrazione Telegram nel progetto <nome progetto>, seguendo gli stessi pattern di design utilizzati per SMS, Email e WhatsApp.
 
@@ -1772,6 +1864,7 @@ TELEGRAM_PARSE_MODE=HTML
 ## telegram-integration
 
 *Consolidated from: `telegram-integration.md`*
+
 
 Questo documento descrive l'architettura e l'implementazione dell'integrazione Telegram nel progetto , seguendo gli stessi pattern di design utilizzati per SMS, Email e WhatsApp.
 Questo documento descrive l'architettura e l'implementazione dell'integrazione Telegram nel progetto <nome progetto>, seguendo gli stessi pattern di design utilizzati per SMS, Email e WhatsApp.
@@ -2192,6 +2285,7 @@ $action->onQueue('telegram')->execute($data);
 
 *Consolidated from: `telegram-sending-standard.md`*
 
+
 ## Introduzione
 Questa guida definisce lo standard per l'invio di messaggi Telegram all'interno del modulo Notify, seguendo la stessa architettura modulare, configurazione e best practice già adottate per email, SMS e WhatsApp. L'obiettivo è garantire coerenza, riusabilità e facilità di manutenzione, indipendentemente dal provider utilizzato (Bot API ufficiale, pacchetti community, ecc.).
 
@@ -2407,6 +2501,7 @@ $action->onQueue('telegram')->execute($data);
 
 *Consolidated from: `telegram-whatsapp-provider-interface-compliance-fix.md`*
 
+
 ## Summary
 
 A codebase audit (ponytail-audit) found two related problems in the Telegram
@@ -2532,7 +2627,10 @@ Twilio test.
 
 *Consolidated from: `telegram.md`*
 
+
 https://medium.com/modulr/send-telegram-notifications-with-laravel-9-342cc87b406
+
+
 
 Add telegram service into config/service.php file.
 
@@ -2542,6 +2640,7 @@ Add telegram service into config/service.php file.
     'token' => env('TELEGRAM_BOT_TOKEN', 'YOUR BOT TOKEN HERE')
 ],
 
+
 --- TUTORIAL ---
 https://abstractentropy.com/laravel-notifications-telegram-bot/
 
@@ -2550,6 +2649,7 @@ https://abstractentropy.com/laravel-notifications-telegram-bot/
 ## telegram_channel
 
 *Consolidated from: `telegram_channel.md`*
+
 
 ## 1. Struttura Base
 
@@ -2988,6 +3088,7 @@ class TelegramTest extends TestCase
 - [Laravel Testing](https://laravel.com/docs/testing)
 - [Laravel Logging](https://laravel.com/docs/logging)
 - [Laravel Cache](https://laravel.com/docs/cache) 
+- [Laravel Cache](https://laravel.com/docs/cache) 
 
 ---
 
@@ -3176,6 +3277,7 @@ TELEGRAM_PARSE_MODE=HTML
 ## telegram_sending_standard
 
 *Consolidated from: `telegram_sending_standard.md`*
+
 
 ## Introduzione
 Questa guida definisce lo standard per l'invio di messaggi Telegram all'interno del modulo Notify, seguendo la stessa architettura modulare, configurazione e best practice già adottate per email, SMS e WhatsApp. L'obiettivo è garantire coerenza, riusabilità e facilità di manutenzione, indipendentemente dal provider utilizzato (Bot API ufficiale, pacchetti community, ecc.).

@@ -192,3 +192,17 @@ Una sola classe (`SpatieEmail`) per tutte le email stagionali, non una per ogni 
 - [ZEN_STRATEGY.md](./refactoring/ZEN_STRATEGY.md) - Filosofia Zen per sistema stagionale
 - [removal-getseasonalemaillayoutaction.md](./removal-getseasonalemaillayoutaction.md) - Rimozione GetSeasonalEmailLayoutAction
 - [seasonal-email-templates.md](./seasonal-email-templates.md) - Guida completa template stagionali
+
+---
+
+title: "removal christmasgreetingmailable"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "removal christmasgreetingmailable"
+issues: []
+discussions: []
+**Ultimo aggiornamento**: 19 Dicembre 2025  
+**Filosofia**: *"Genericity first, simplicity second, DRY always, KISS forever"*
+=======

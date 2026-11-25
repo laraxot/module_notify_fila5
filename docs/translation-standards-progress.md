@@ -3,7 +3,7 @@ title: "translation standards progress"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "translation standards progress"
 issues: []
 discussions: []
@@ -30,6 +30,11 @@ discussions: []
    - `Modules/Notify/lang/it/edit_mail_template.php`
    - `Modules/Notify/lang/it/send_netfun_sms.php`
    - `Modules/Notify/lang/it/notification_template.php`
+   - `Modules/Notify/lang/it/send_aws_email.php`
+   - `Modules/Notify/lang/it/setting.php`
+   - `Modules/Notify/lang/it/edit_mail_template.php`
+   - `Modules/Notify/lang/it/send_netfun_sms.php`
+   - `Modules/Notify/lang/it/notification_template.php`
    - E altri 15 file (elenco completo in appendice)
 
 ### Correzioni Implementate
@@ -41,11 +46,35 @@ discussions: []
 2. **File Corretti**
    - Creato `Modules/Notify/lang/it/send_whatsapp.php` con struttura corretta
    - Aggiornato `Modules/Notify/lang/it/send_netfun_sms.php` con struttura completa
+   - Creato `Modules/Notify/docs/TRANSLATION_FILE_NAMING_RULES.md`
+   - Creato `Modules/Notify/docs/TRANSLATION_FILE_STRUCTURE_GUIDE.md`
+
+2. **File Corretti**
+   - Creato `Modules/Notify/lang/it/send_whatsapp.php` con struttura corretta
+   - Aggiornato `Modules/Notify/lang/it/send_netfun_sms.php` con struttura completa
+   - Creato `Modules/Notify/docs/TRANSLATION_FILE_NAMING_RULES.md`
+   - Creato `Modules/Notify/docs/TRANSLATION_FILE_STRUCTURE_GUIDE.md`
+
+2. **File Corretti**
+   - Creato `Modules/Notify/lang/it/send_whatsapp.php` con struttura corretta
+   - Aggiornato `Modules/Notify/lang/it/send_netfun_sms.php` con struttura completa
    - Rimosso il file con naming errato `send_whats_app.php`
 
 ### Prossime Correzioni da Implementare
 
 1. **File da Correggere Prioritariamente**
+   - `Modules/Notify/lang/it/send_email.php`
+   - `Modules/Notify/lang/it/send_sms.php`
+   - `Modules/Notify/lang/it/send_telegram.php`
+
+2. **Verifiche da Eseguire**
+   - Analisi della cartella `Modules/Notify/lang/en/` per identificare problemi simili
+   - `Modules/Notify/lang/it/send_email.php`
+   - `Modules/Notify/lang/it/send_sms.php`
+   - `Modules/Notify/lang/it/send_telegram.php`
+
+2. **Verifiche da Eseguire**
+   - Analisi della cartella `Modules/Notify/lang/en/` per identificare problemi simili
    - `Modules/Notify/lang/it/send_email.php`
    - `Modules/Notify/lang/it/send_sms.php`
    - `Modules/Notify/lang/it/send_telegram.php`

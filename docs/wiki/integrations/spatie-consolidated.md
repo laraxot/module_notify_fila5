@@ -51,6 +51,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -302,6 +304,8 @@ Nonostante i potenziali svantaggi, i benefici superano i costi di implementazion
 - [Documentazione Spatie Mail Templates](https://github.com/spatie/laravel-database-mail-templates)
 - [Sistema di Template Email](./email-templates.md)
 - [Email per i Dottori](./doctor-emails.md)
+- [Sistema di Template Email](./email-templates.md)
+- [Email per i Dottori](./doctor-emails.md)
 - [Filament Resources](./filament-resources.md)
 - [Sistema di Template Email](../../email-templates.md)
 - [Email per i Dottori](../../doctor-emails.md)
@@ -346,6 +350,7 @@ $this->tableUpdate(
 ## spatie-email-slug-proposal
 
 *Consolidated from: `spatie-email-slug-proposal.md`*
+
 
 ## Introduzione
 
@@ -656,6 +661,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -938,6 +945,7 @@ L'utilizzo di `SpatieEmail` nel sistema permette di gestire in modo flessibile e
 
 *Consolidated from: `spatie-email-usage-guide.md`*
 
+
 ## Introduzione
 
 Questa guida illustra come utilizzare la classe `SpatieEmail` per inviare email personalizzate nel sistema, basandosi sul pacchetto `spatie/laravel-database-mail-templates`.
@@ -1215,6 +1223,7 @@ L'utilizzo di `SpatieEmail` nel sistema permette di gestire in modo flessibile e
 ## spatie-email-usage
 
 *Consolidated from: `spatie-email-usage.md`*
+
 
 ## Introduzione
 
@@ -1494,6 +1503,7 @@ L'utilizzo di `SpatieEmail` nel sistema permette di gestire in modo flessibile e
 
 *Consolidated from: `spatie-translatable-integration.md`*
 
+
 ## Overview
 
 Il modulo Notify usa il plugin **Lara Zeus Spatie Translatable** per supportare contenuti multilingua nelle risorse Filament.
@@ -1766,11 +1776,14 @@ Schema::table('mail_templates', function (Blueprint $table) {
 **Status**: ✅ PLUGIN REGISTRATO  
 **Compatibilità**: Filament 4.x
 
+
+
 ---
 
 ## spatie_email_slug_proposal
 
 *Consolidated from: `spatie_email_slug_proposal.md`*
+
 
 ## Introduzione
 
@@ -2061,6 +2074,7 @@ $this->tableUpdate(
 ## spatie_email_usage_guide
 
 *Consolidated from: `spatie_email_usage_guide.md`*
+
 
 ## Introduzione
 

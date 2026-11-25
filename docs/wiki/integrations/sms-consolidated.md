@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-11-23
+updated: 2026-08-24
 status: draft
 ---
 
@@ -66,7 +66,7 @@ Consolidated from **63** individual files.
 - [Azioni SMS](#sms_actions)
 - [Best Practices per l'Invio SMS](#sms_best_practices)
 - [Dove posizionare la logica di risoluzione dell'action SMS?](#sms_channel_action_resolution)
-- [sms config structure](#sms_config_structure)
+- [Sms Config Structure](#sms_config_structure)
 - [Traduzioni SmsDriverEnum - Modulo Notify](#sms_driver_enum_translations)
 - [Analisi: Spostamento Logica Selezione Driver in SmsData](#sms_driver_selection_analysis)
 - [Analisi Specifica: Validazione e Selezione Driver in SmsData](#sms_driver_selection_specific_analysis)
@@ -74,7 +74,7 @@ Consolidated from **63** individual files.
 - [Parametri a Livello di Root vs Specifici per Provider nella Configurazione SMS](#sms_global_vs_specific_params)
 - [Implementazione SMS in Laravel](#sms_implementation)
 - [Integrazione Netfun SMS Channel in Laravel](#sms_netfun_channel)
-- [sms provider configuration](#sms_provider_configuration)
+- [Sms Provider Configuration](#sms_provider_configuration)
 - [Best Practices per la Configurazione dei Provider SMS](#sms_provider_configuration_best_practices)
 - [Troubleshooting SMS](#sms_troubleshooting)
 - [Traduzioni SmsDriverEnum - Modulo Notify](#smsriver-enum-translations)
@@ -105,6 +105,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -225,6 +227,7 @@ Si consiglia di implementare la soluzione ibrida per ottenere i vantaggi di entr
 ## sms-action-factory-analysis
 
 *Consolidated from: `sms-action-factory-analysis.md`*
+
 
 ## Contesto Attuale
 ```php
@@ -360,6 +363,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -451,6 +456,7 @@ La risoluzione dinamica tramite formula è **più scalabile e manutenibile** ris
 
 *Consolidated from: `sms-action-factory-resolution.md`*
 
+
 ## Contesto
 
 Nel factory `SmsActionFactory`, invece di usare un `match` esplicito per risolvere la classe action in base al driver, si può calcolare dinamicamente il nome della classe action tramite una formula.
@@ -536,6 +542,7 @@ La risoluzione dinamica tramite formula è **più scalabile e manutenibile** ris
 ## sms-action-factory
 
 *Consolidated from: `sms-action-factory.md`*
+
 
 ## Contesto Attuale
 ```php
@@ -652,6 +659,7 @@ Si consiglia di implementare la soluzione ibrida per ottenere i vantaggi di entr
 
 *Consolidated from: `sms-actions.md`*
 
+
 ## Interfaccia
 
 Tutte le azioni di invio SMS devono implementare l'interfaccia `SmsActionInterface`:
@@ -749,6 +757,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -830,6 +840,7 @@ $result = $action->execute($smsData);
 ## sms-actions
 
 *Consolidated from: `sms-actions.md`*
+
 
 ## Interfaccia
 
@@ -928,6 +939,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -1188,6 +1201,7 @@ try {
 ## sms-best-practices
 
 *Consolidated from: `sms-best-practices.md`*
+
 
 ## 1. Gestione dei Template
 
@@ -1463,6 +1477,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -1555,6 +1571,7 @@ $action = match ($driver) {
 
 *Consolidated from: `sms-channel-action-resolution.md`*
 
+
 ## Contesto
 
 Attualmente la logica di risoluzione dell'action SMS in base al driver configurato è posizionata nel canale custom `SmsChannel`:
@@ -1642,6 +1659,7 @@ $action = match ($driver) {
 
 *Consolidated from: `sms-config-structure.md`*
 *Consolidated from: `sms-config-structure-struttura-configurazione.md`*
+
 
 ## Introduzione
 
@@ -1825,6 +1843,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -1982,12 +2002,21 @@ $retryDelay = $config['drivers'][$driver]['retry_delay'] ?? $config['retry']['de
 - [Configurazione Netfun](./netfun-config-requirements.md)
 - [Provider SMS Supportati](./notifications/sms-provider-configuration.md)
 
+---
+
+- [Configurazione Netfun](./netfun-config-requirements.md)
+- [Configurazione Netfun](../../netfun-config-requirements.md)
+- [Provider SMS Supportati](./notifications/SMS_PROVIDER_CONFIGURATION.md)
+
+---
+
 *Ultimo aggiornamento: 2025-05-12*
 ---
 
 ## sms-config-structure
 
 *Consolidated from: `sms-config-structure.md`*
+
 
 ## Introduzione
 
@@ -2154,6 +2183,7 @@ $retryDelay = $config['drivers'][$driver]['retry_delay'] ?? $config['retry']['de
 
 *Consolidated from: `sms-configuration-access.md`*
 
+
 ## Problema Identificato
 
 È stato identificato un errore comune nell'implementazione delle azioni SMS: l'utilizzo di `config('services.*.token')` invece di `config('sms.drivers.*.token')`.
@@ -2221,6 +2251,7 @@ Per ogni azione SMS, verificare che:
 ## sms-driver-enum-translations-1
 
 *Consolidated from: `sms-driver-enum-translations.md`*
+
 
 ## Panoramica
 
@@ -2411,7 +2442,25 @@ php -l laravel/Modules/Notify/lang/de/sms_driver_enum.php
 - [Documentazione Traduzioni](../../Lang/docs/)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../Lang/docs/)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
@@ -2425,31 +2474,688 @@ php -l laravel/Modules/Notify/lang/de/sms_driver_enum.php
 - [Documentazione Traduzioni](../../../../Lang/docs)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
 
 - [Documentazione Traduzioni](../../Lang/docs/)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
-
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../Lang/docs/)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
 
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../Lang/docs/)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
 
+---
+
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/docs/)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../../../Lang/docs)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
 
-- [Documentazione Traduzioni](../../../../Lang/docs)
-- [Documentazione Traduzioni](../../Lang/project_docs/)
-- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+---
 
 - [Documentazione Traduzioni](../../../../Lang/docs)
 - [Documentazione Traduzioni](../../Lang/project_docs/)
 - [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
+
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)
+- [Documentazione Traduzioni](../../Lang/project_docs/)
+- [Documentazione Traduzioni](../../../../Lang/docs)- [Documentazione Traduzioni](../../Lang/project_docs/)
+
+---
 
 ## sms-driver-enum-translations-2
 
@@ -2473,6 +3179,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -2676,6 +3384,7 @@ php -l laravel/Modules/Notify/lang/de/sms_driver_enum.php
 ## sms-driver-enum-translations
 
 *Consolidated from: `sms-driver-enum-translations.md`*
+
 
 ## Panoramica
 
@@ -2896,6 +3605,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -3028,6 +3739,7 @@ Questa soluzione:
 ## sms-driver-selection-analysis
 
 *Consolidated from: `sms-driver-selection-analysis.md`*
+
 
 ## Contesto Attuale
 Attualmente, la logica di selezione del driver SMS è implementata nel canale di notifica:
@@ -3176,6 +3888,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -3287,6 +4001,7 @@ Questa soluzione:
 ## sms-driver-selection-specific-analysis
 
 *Consolidated from: `sms-driver-selection-specific-analysis.md`*
+
 
 ## Contesto Specifico
 ```php
@@ -3413,6 +4128,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -3607,6 +4324,7 @@ The implementation of `SmsFactorData` and the refactoring of `SendSmsFactorSMSAc
 
 *Consolidated from: `sms-factor-data-implementation.md`*
 
+
 ## Overview
 
 This document summarizes the implementation of the `SmsFactorData` class and the refactoring of `SendSmsFactorSMSAction` to follow the same pattern as `AgiletelecomData`.
@@ -3797,6 +4515,7 @@ The implementation of `SmsFactorData` and the refactoring of `SendSmsFactorSMSAc
 ## sms-factorata-implementation
 
 *Consolidated from: `sms-factorata-implementation.md`*
+
 
 ## Overview
 
@@ -4008,6 +4727,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -4199,6 +4920,7 @@ Prima di modificare la configurazione SMS, verificare che:
 ## sms-global-vs-specific-params
 
 *Consolidated from: `sms-global-vs-specific-params.md`*
+
 
 ## Introduzione
 
@@ -4405,6 +5127,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -4786,6 +5510,7 @@ SMSFACTOR_SENDER=YourApp
 
 *Consolidated from: `sms-implementation.md`*
 
+
 ## Panoramica
 Questo documento descrive l'implementazione del sistema di invio SMS nel modulo Notify, utilizzando il pacchetto `gr8shivam/laravel-sms-api` come driver principale **e** il pacchetto [`spatie/laravel-queueable-action`](https://github.com/spatie/laravel-queueable-action) per la gestione delle azioni asincrone e sincrone.
 
@@ -5161,12 +5886,14 @@ SMSFACTOR_SENDER=YourApp
 
 *Consolidated from: `sms-integration.md`*
 
+
 ---
 
 ## sms-netfun-channel-1
 
 *Consolidated from: `sms-netfun-channel.md`*
 *Consolidated from: `sms-netfun-channel-integrazione-laravel.md`*
+
 
 ## Introduzione
 Questa guida spiega come integrare il provider Netfun come canale custom per l'invio di SMS in Laravel, seguendo le best practice del framework e sfruttando il pacchetto [`spatie/laravel-queueable-action`](https://github.com/spatie/laravel-queueable-action) per la gestione asincrona.
@@ -5723,6 +6450,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -6267,6 +6996,7 @@ class NetfunSMSTest extends TestCase
 
 *Consolidated from: `sms-netfun-channel.md`*
 
+
 ## Introduzione
 Questa guida spiega come integrare il provider Netfun come canale custom per l'invio di SMS in Laravel, seguendo le best practice del framework e sfruttando il pacchetto [`spatie/laravel-queueable-action`](https://github.com/spatie/laravel-queueable-action) per la gestione asincrona.
 
@@ -6806,6 +7536,7 @@ class NetfunSMSTest extends TestCase
 
 *Consolidated from: `sms-provider-configuration.md`*
 
+
 This file is deprecated.
 
 Use:
@@ -6836,6 +7567,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -6961,6 +7694,7 @@ TWILIO_AUTH_TOKEN=your_auth_token_here
 ## sms-provider-configuration-best-practices-1
 
 *Consolidated from: `sms-provider-configuration-best-practices.md`*
+
 
 ## Struttura Corretta della Configurazione
 
@@ -7107,6 +7841,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -7227,6 +7963,10 @@ $token = config('services.netfun.token');
 - [SMS Implementation](./sms-implementation.md)
 - [SMS Best Practices](./sms-best-practices.md)
 - [Netfun Authentication Methods](./netfun-authentication-methods.md)
+- [SMS Provider Architecture](./sms-provider-architecture.md)
+- [SMS Implementation](./sms-implementation.md)
+- [SMS Best Practices](./sms-best-practices.md)
+- [Netfun Authentication Methods](./netfun-authentication-methods.md)
 - [SMS Provider Architecture](../../sms-provider-architecture.md)
 - [SMS Implementation](../../sms-implementation.md)
 - [SMS Best Practices](../../sms-best-practices.md)
@@ -7236,6 +7976,7 @@ $token = config('services.netfun.token');
 ## sms-provider-configuration-best-practices
 
 *Consolidated from: `sms-provider-configuration-best-practices.md`*
+
 
 ## Struttura Corretta della Configurazione
 
@@ -7363,6 +8104,7 @@ $token = config('services.netfun.token');
 ## sms-provider-configuration
 
 *Consolidated from: `sms-provider-configuration.md`*
+
 
 ## Regola Fondamentale
 
@@ -7593,6 +8335,7 @@ TWILIO_AUTH_TOKEN=your_auth_token_here
 ## sms-troubleshooting-1
 
 *Consolidated from: `sms-troubleshooting.md`*
+
 
 ## Errori Comuni e Soluzioni
 
@@ -7832,6 +8575,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -8041,6 +8786,7 @@ Log::debug('SMS Debug', [
 
 *Consolidated from: `sms-troubleshooting.md`*
 
+
 ## Errori Comuni e Soluzioni
 
 ### 1. Errore di Autenticazione
@@ -8244,11 +8990,13 @@ Log::debug('SMS Debug', [
 
 *Consolidated from: `sms.md`*
 
+
 ---
 
 ## sms_action_factory_analysis
 
 *Consolidated from: `sms_action_factory_analysis.md`*
+
 
 ## Contesto Attuale
 ```php
@@ -8365,6 +9113,7 @@ Si consiglia di implementare la soluzione ibrida per ottenere i vantaggi di entr
 
 *Consolidated from: `sms_action_factory_resolution.md`*
 
+
 ## Contesto
 
 Nel factory `SmsActionFactory`, invece di usare un `match` esplicito per risolvere la classe action in base al driver, si può calcolare dinamicamente il nome della classe action tramite una formula.
@@ -8451,6 +9200,7 @@ La risoluzione dinamica tramite formula è **più scalabile e manutenibile** ris
 
 *Consolidated from: `sms_actions.md`*
 
+
 ## Interfaccia
 
 Tutte le azioni di invio SMS devono implementare l'interfaccia `SmsActionInterface`:
@@ -8529,6 +9279,7 @@ $result = $action->execute($smsData);
 ## sms_best_practices
 
 *Consolidated from: `sms_best_practices.md`*
+
 
 ## 1. Gestione dei Template
 
@@ -8785,6 +9536,7 @@ try {
 
 *Consolidated from: `sms_channel_action_resolution.md`*
 
+
 ## Contesto
 
 Attualmente la logica di risoluzione dell'action SMS in base al driver configurato è posizionata nel canale custom `SmsChannel`:
@@ -8886,10 +9638,12 @@ return [
     // Driver predefinito
     'default' => env('SMS_DRIVER', 'default_provider'),
 
+
     // Configurazione dei driver/provider
     'drivers' => [
         // Configurazioni specifiche per provider...
     ],
+
 
     // Configurazioni generiche per tutti i provider
     'queue' => env('SMS_QUEUE', 'default'),
@@ -8942,11 +9696,13 @@ Le configurazioni specifiche per provider sono definite all'interno della sezion
         ],
     ],
 
+
     'twilio' => [
         'account_sid' => env('TWILIO_ACCOUNT_SID'),
         'auth_token' => env('TWILIO_AUTH_TOKEN'),
         'from' => env('TWILIO_FROM'),
     ],
+
 
     // Altri provider...
 ],
@@ -9041,6 +9797,7 @@ $retryDelay = $config['drivers'][$driver]['retry_delay'] ?? $config['retry']['de
 ## sms_driver_enum_translations
 
 *Consolidated from: `sms_driver_enum_translations.md`*
+
 
 ## Panoramica
 
@@ -9240,6 +9997,7 @@ php -l laravel/Modules/Notify/lang/de/sms_driver_enum.php
 
 *Consolidated from: `sms_driver_selection_analysis.md`*
 
+
 ## Contesto Attuale
 Attualmente, la logica di selezione del driver SMS è implementata nel canale di notifica:
 
@@ -9368,6 +10126,7 @@ Questa soluzione:
 
 *Consolidated from: `sms_driver_selection_specific_analysis.md`*
 
+
 ## Contesto Specifico
 ```php
 if (! $smsData instanceof SmsData) {
@@ -9474,6 +10233,7 @@ Questa soluzione:
 ## sms_factor_data_implementation
 
 *Consolidated from: `sms_factor_data_implementation.md`*
+
 
 ## Overview
 
@@ -9663,6 +10423,7 @@ The implementation of `SmsFactorData` and the refactoring of `SendSmsFactorSMSAc
 
 *Consolidated from: `sms_global_vs_specific_params.md`*
 
+
 ## Introduzione
 
 Questo documento chiarisce la distinzione fondamentale tra parametri a livello di root e specifici per provider nella configurazione SMS del modulo Notify. Una corretta comprensione di questa distinzione è essenziale per evitare duplicazioni e inconsistenze nella configurazione.
@@ -9849,6 +10610,7 @@ Prima di modificare la configurazione SMS, verificare che:
 ## sms_implementation
 
 *Consolidated from: `sms_implementation.md`*
+
 
 ## Panoramica
 Questo documento descrive l'implementazione del sistema di invio SMS nel modulo Notify, utilizzando il pacchetto `gr8shivam/laravel-sms-api` come driver principale **e** il pacchetto [`spatie/laravel-queueable-action`](https://github.com/spatie/laravel-queueable-action) per la gestione delle azioni asincrone e sincrone.
@@ -10225,6 +10987,7 @@ SMSFACTOR_SENDER=YourApp
 
 *Consolidated from: `sms_netfun_channel.md`*
 
+
 ## Introduzione
 Questa guida spiega come integrare il provider Netfun come canale custom per l'invio di SMS in Laravel, seguendo le best practice del framework e sfruttando il pacchetto [`spatie/laravel-queueable-action`](https://github.com/spatie/laravel-queueable-action) per la gestione asincrona.
 
@@ -10590,6 +11353,7 @@ Notification::assertSentTo($user, OrderShipped::class);
 - [Netfun SMS API](https://www.netfunitalia.it/)
 - [spatie/laravel-queueable-action](https://github.com/spatie/laravel-queueable-action)
 - [Laravel Notifications](https://laravel.com/docs/notifications)
+- [Laravel Notifications](https://laravel.com/docs/notifications)
 
 ---
 
@@ -10789,6 +11553,7 @@ return [
         'decay_minutes' => env('SMS_RATE_LIMIT_DECAY_MINUTES', 1),
     ],
 
+
     // Configurazione specifiche dei provider
     'drivers' => [
         'netfun' => [
@@ -10824,6 +11589,7 @@ public function __construct()
     if (!is_string($this->token)) {
         throw new Exception('API Key Netfun non configurata in sms.php');
     }
+
 
     // Parametri generici a livello di root
     $this->defaultSender = config('sms.from');
@@ -10888,6 +11654,7 @@ TWILIO_AUTH_TOKEN=your_auth_token_here
 
 *Consolidated from: `sms_provider_configuration_best_practices.md`*
 
+
 ## Struttura Corretta della Configurazione
 
 , il file di configurazione SMS (`config/sms.php`) deve seguire una struttura precisa che separa chiaramente le configurazioni generiche dalle configurazioni specifiche dei provider.
@@ -10901,10 +11668,12 @@ return [
     // Driver predefinito
     'default' => env('SMS_DRIVER', 'netfun'),
 
+
     // Configurazioni generiche applicabili a tutti i driver
     'from' => env('SMS_FROM'),
     'timeout' => (int) env('SMS_TIMEOUT', 30),
     'debug' => (bool) env('SMS_DEBUG', false),
+
 
     // Configurazione per retry e circuit breaker
     'retry' => [
@@ -10912,12 +11681,14 @@ return [
         'delay' => (int) env('SMS_RETRY_DELAY', 60),
     ],
 
+
     // Configurazione per rate limiting
     'rate_limit' => [
         'enabled' => (bool) env('SMS_RATE_LIMIT_ENABLED', true),
         'max_attempts' => (int) env('SMS_RATE_LIMIT_MAX_ATTEMPTS', 60),
         'decay_minutes' => (int) env('SMS_RATE_LIMIT_DECAY_MINUTES', 1),
     ],
+
 
     // Configurazioni specifiche per driver
     'drivers' => [
@@ -10929,12 +11700,14 @@ return [
             'api_url' => env('NETFUN_API_URL', 'https://v2.smsviainternet.it/api/rest/v1/sms-batch.json'),
         ],
 
+
         'twilio' => [
             // Solo parametri specifici per Twilio
             'account_sid' => env('TWILIO_ACCOUNT_SID'),
             'auth_token' => env('TWILIO_AUTH_TOKEN'),
             'from' => env('TWILIO_FROM'),
         ],
+
 
         // Altri provider...
     ],
@@ -10950,6 +11723,7 @@ return [
   - MAI includere retry, rate limiting, circuit breaker, timeout, debug flags
 
 - **Configurazione Generica** (sezioni separate):
+  - Sezione `retry` per tentativi di ripetizione
   - Sezione `retry` per tentativi di ripetizione
   - Sezione `rate_limit` per limitazione delle richieste
   - Sezione `timeout` per timeout globale
@@ -11014,6 +11788,7 @@ $token = config('services.netfun.token');
 ## sms_troubleshooting
 
 *Consolidated from: `sms_troubleshooting.md`*
+
 
 ## Errori Comuni e Soluzioni
 
@@ -11219,6 +11994,7 @@ Log::debug('SMS Debug', [
 
 *Consolidated from: `smsriver-enum-translations.md`*
 
+
 ## Panoramica
 
 Il `SmsDriverEnum` utilizza il `TransTrait` per gestire automaticamente le traduzioni dei driver SMS supportati. Questo permette di avere etichette, colori, icone e descrizioni localizzate per ogni provider SMS.
@@ -11415,6 +12191,7 @@ php -l laravel/Modules/Notify/lang/de/sms_driver_enum.php
 
 *Consolidated from: `smsriver-selection-specific.md`*
 
+
 ## Contesto Specifico
 ```php
 if (! $smsData instanceof SmsData) {
@@ -11521,6 +12298,7 @@ Questa soluzione:
 ## smsriver-selection
 
 *Consolidated from: `smsriver-selection.md`*
+
 
 ## Contesto Attuale
 Attualmente, la logica di selezione del driver SMS è implementata nel canale di notifica:

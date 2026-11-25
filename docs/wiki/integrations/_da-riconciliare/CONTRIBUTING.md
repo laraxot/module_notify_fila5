@@ -359,6 +359,26 @@ By contributing, you agree that your contributions will be licensed under the sa
 
 <!-- Merged from CONTRIBUTING.md, which collided with this file on case-insensitive filesystems. -->
 
+---
+title: "Contributing to <nome progetto>"
+type: concept
+tags: [contributing]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "contributing contributing to <nome progetto>"
+issues: ["https://github.com/provtv/<nome repository>/issues/124"]
+discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
+related:
+  - "./00-index-1.md"
+  - "./00-index-2.md"
+  - "./00-index.md"
+  - "./absolute-completion-notify-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions.md"
+  - "./action-plan-immediate.md"
+---
+
 # Contributing to <nome progetto>
 
 First off, thank you for considering contributing to <nome progetto>! 🎉

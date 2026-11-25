@@ -384,4 +384,21 @@ Completare il progetto Notify in ogni aspetto seguendo le roadmap specifiche di 
 - **Job**: Job management
 - **AI**: Artificial intelligence
 
+---
+
+title: "roadmap master"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "roadmap master"
+issues: []
+discussions: []
+**🔄 Ultimo Aggiornamento**: Gennaio 2025  
+**📊 Progresso Globale**: 60% → 100% (Target Dicembre 2025)  
+**🎯 Prossimo Milestone**: Core Stable (Marzo 2025)  
+**📈 Confidence Level**: 95%
+
+---
+
 *Questa Master Roadmap consolida tutte le roadmap specifiche dei moduli e temi, garantendo coerenza architetturale e completamento del progetto in ogni aspetto.*

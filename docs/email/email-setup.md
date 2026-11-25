@@ -1,3 +1,8 @@
+---
+title: "Email Infrastructure Setup — FixCity / Laraxot"
+type: note
+qmd: "email setup infrastructure fixcity laraxot"
+---
 # Email Infrastructure Setup — FixCity / Laraxot
 
 **Data**: 2026-11-12  

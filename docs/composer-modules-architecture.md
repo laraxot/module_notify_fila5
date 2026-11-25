@@ -4,6 +4,7 @@ type: concept
 tags: [composer, modules, architecture]
 created: 2026-07-14
 updated: 2026-11-23
+updated: 2026-07-14
 qmd: "composer-modules-architecture composer & laravel-modules architecture"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -14,6 +15,12 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 

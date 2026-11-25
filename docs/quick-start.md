@@ -3,17 +3,23 @@ title: "🚀 FIXCITY - GUIDA RAPIDA SVILUPPATORI"
 type: concept
 tags: [quick, start]
 created: 2026-07-14
-updated: 2026-11-23
+updated: 2026-07-14
 qmd: "quick-start 🚀 ptv - guida rapida sviluppatori"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
+  - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
   - "./00-index-documentation.md"
+  - "./00-index-2.md"
+  - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 status: draft
 ---
@@ -548,6 +554,7 @@ php artisan optimize:clear
 
 ---
 
+
 ---
 
 *Per contribuire al progetto, leggi attentamente questa guida e le regole Laraxot. In caso di dubbi, consulta la
@@ -555,6 +562,14 @@ documentazione del modulo specifico o chiedi supporto al team.*
 ---
 
 <!-- Merged from quick-start.md, which collided with this file on case-insensitive filesystems. -->
+
+---
+title: "Notify Module Quick Start"
+type: guide
+tags: [notify, notifications]
+created: 2026-07-28
+updated: 2026-07-28
+---
 
 # Notify Module: Quick Start
 

@@ -41,7 +41,35 @@ discussions: []
 
 **Conformità Totale**: 67%
 
+---
+
+title: "sessione analisi homepage"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "sessione analisi homepage"
+issues: []
+discussions: []
 #### 2. Screenshot Analysis
+**File**: `docs/screenshots/homepage/screenshot_analysis.md`
+
+**Contenuto**:
+- Descrizione dettagliata layout Bootstrap Italia
+- Specifiche colori (#hex)
+- Dimensioni e spacing
+- Elementi chiave per sezione
+- Checklist testing
+
+**Screenshot Reference**:
+- header_bootstrap_italia.png
+- hero_bootstrap_italia.png
+- governance_bootstrap_italia.png
+- events_bootstrap_italia.png
+- topics_bootstrap_italia.png
+- footer_bootstrap_italia.png
+
+---
 
 #### 3. Fix Plan
 **File**: `docs/screenshots/homepage/fix_plan.md`

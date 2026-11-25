@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
+updated: 2026-09-26
 qmd: "agents error handling"
 issues: []
 discussions: []
@@ -93,5 +94,7 @@ try {
 - [Indice AGENTS](./agents-split-index.md)
 - [phpstan.md](../phpstan.md) - Analisi statica
 - [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](../agents.md)
 - [AGENTS.md originale](../agents.md)
 - [Index principale](./index.md)

@@ -8,13 +8,6 @@ qmd: "login-page-status 📊 status pagina login - verifica tecnica"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
-  - "./00-index.md"
-  - "./00-index-2.md"
-  - "./absolute-completion.md"
-  - "./acronym-naming-conventions.md"
-  - "./action-plan-immediate.md"
-  - "./00-index-documentation.md"
-  - "./absolute-completion-completamento-assoluto.md"
 status: draft
 ---
 
@@ -342,7 +335,6 @@ Password: password
 **Verificato da**: Super Mucca AI Team
 **Data**: 14 Ottobre 2025
 **Confidence**: 💯 MASSIMA
-
 
 
 

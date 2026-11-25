@@ -15,9 +15,42 @@ discussions: []
 **Durata**: ~15 minuti  
 **Status**: ✅ COMPLETATO CON SUCCESSO
 
+---
+
+title: "refactoring basemodel report"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "refactoring basemodel report"
+issues: []
+discussions: []
 ## 📊 RISULTATI
+
 ### Moduli Refactorati
+
+| Modulo | Prima | Dopo | Riduzione | Status |
+|--------|-------|------|-----------|--------|
+| **Tenant** | 77 linee | 48 linee | -38% | ✅ CRITICO RISOLTO |
+| **Fixcity** | 41 linee | 47 linee | +15%* | ✅ PULITO |
+| **Blog** | 46 linee | 46 linee | 0% | ✅ OTTIMIZZATO |
+| **Cms** | 38 linee | 38 linee | 0% | ✅ OTTIMIZZATO |
+| **User** | 38 linee | 35 linee | -8% | ✅ OTTIMIZZATO |
+| **Notify** | 44 linee | 42 linee | -5% | ✅ OTTIMIZZATO |
+
+*Fixcity: Aumento linee dovuto a documentazione migliorata, ma rimozione duplicazioni
+
 ### Metriche Globali
+
+| Metrica | Prima | Dopo | Miglioramento |
+|---------|-------|------|---------------|
+| **Moduli Conformi** | 16/18 (89%) | 18/18 (100%) | +11% |
+| **Duplicazioni Critiche** | 1 (Tenant) | 0 | -100% |
+| **Duplicazioni Medie** | 1 (Fixcity) | 0 | -100% |
+| **Duplicazioni Minori** | 6 (casts) | 0 | -100% |
+| **Conformità Pattern** | 89% | 100% | +11% |
+
+---
 
 ## 🔧 MODIFICHE IMPLEMENTATE
 

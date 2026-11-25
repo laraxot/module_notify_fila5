@@ -8,6 +8,7 @@ updated: 2026-11-23
 tags: [testing, architecture, laraxot, bounded-context, ddd, modules]
 related:
   - concepts/laraxot-architecture.md
+qmd: "test location rule"
 ---
 
 # Regola: I Test Appartengono al Modulo

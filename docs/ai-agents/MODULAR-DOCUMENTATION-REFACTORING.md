@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
+updated: 2026-11-23
 qmd: "MODULAR DOCUMENTATION REFACTORING"
 issues: []
 discussions: []
@@ -15,13 +16,30 @@ discussions: []
 **Stato**: ✅ COMPLETATO  
 **Principio**: "Boy Scout Rule - Lascia i file migliori di come li hai trovati"
 
+---
+
+title: "MODULAR DOCUMENTATION REFACTORING"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "MODULAR DOCUMENTATION REFACTORING"
+issues: []
+discussions: []
 ## 🎯 OBIETTIVO
+
+Organizzare la documentazione AI agents in file modulari più piccoli e gestibili, con collegamenti bidirezionali.
+
+---
 
 ## 📊 PRIMA vs DOPO
 
 ### Prima (File Grandi)
 ```
 AGENTS.md      - 104 righe  ❌ Troppo grande
+QWEN.md        - 890 righe  ❌ Enorme
+CLAUDE.md      - 592 righe  ❌ Difficile da navigare
+GEMINI.md      - 369 righe  ❌ Contenuti mischiati
 QWEN.md        - 890 righe  ❌ Enorme
 CLAUDE.md      - 592 righe  ❌ Difficile da navigare
 GEMINI.md      - 369 righe  ❌ Contenuti mischiati
@@ -116,6 +134,8 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 ## Riferimenti
 - [agents.md](../../agents.md) - File originale compatto
 - [QWEN.md](../../qwen.md) - Contesto Qwen Code
+- [agents.md](../../agents.md) - File originale compatto
+- [QWEN.md](../../qwen.md) - Contesto Qwen Code
 - [AGENTS.md](../../agents.md) - File originale compatto
 - [qwen.md](../../qwen.md) - Contesto Qwen Code
 ```
@@ -200,6 +220,9 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 
 ### File Originali (Compatti)
 - `AGENTS.md` - Link a tutti i moduli
+- `QWEN.md` - Contesto Qwen Code
+- `CLAUDE.md` - Claude-specific patterns
+- `GEMINI.md` - Gemini-specific patterns
 - `QWEN.md` - Contesto Qwen Code
 - `CLAUDE.md` - Claude-specific patterns
 - `GEMINI.md` - Gemini-specific patterns

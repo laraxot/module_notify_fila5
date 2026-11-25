@@ -83,6 +83,7 @@ dddx([
    // 'text' => $email->text(),
    'getHtmlLayout' => $email->getHtmlLayout(),
 
+
 ]);
 */
 ```
@@ -150,6 +151,7 @@ Verificare che:
 ## conflict-resolution-recordnotification
 
 *Consolidated from: `conflict-resolution-recordnotification.md`*
+
 
 ## Contesto del Conflitto
 **File**: `Modules/Notify/app/Notifications/RecordNotification.php`
@@ -421,6 +423,7 @@ Verificare che:
 
 *Consolidated from: `conflict-resolution-sendsmspage.md`*
 
+
 ## Contesto del Conflitto
 **File**: `Modules/Notify/app/Filament/Clusters/Test/Pages/SendSmsPage.php`
 **Linee**: 10-13, 20-23
@@ -652,6 +655,7 @@ return $action->execute($smsData);
 ## conflict-resolution-smschannel
 
 *Consolidated from: `conflict-resolution-smschannel.md`*
+
 
 ## Contesto del Conflitto
 **File**: `Modules/Notify/app/Channels/SmsChannel.php`
@@ -916,6 +920,7 @@ use Filament\Support\Contracts\HasColor;
 use Filament\Support\Contracts\HasLabel;
 use Modules\Xot\Filament\Traits\TransTrait;
 
+
 // DOPO (risolto)
 use Filament\Support\Contracts\HasIcon;
 use Filament\Support\Contracts\HasColor;
@@ -1031,6 +1036,7 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 ## conflict-resolution-smsdriverenum
 
 *Consolidated from: `conflict-resolution-smsdriverenum.md`*
+
 
 ## Problema Identificato
 
@@ -1154,6 +1160,7 @@ use Filament\Support\Contracts\HasIcon;
 use Filament\Support\Contracts\HasColor;
 use Filament\Support\Contracts\HasLabel;
 use Modules\Xot\Filament\Traits\TransTrait;
+
 
 // DOPO (risolto)
 use Filament\Support\Contracts\HasIcon;
@@ -1271,6 +1278,7 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 *Consolidated from: `conflict-resolution.md`*
 
+
 ## Summary
 - **Files resolved**: 44
 - **Strategy**: Keep HEAD/local (ours) side
@@ -1322,6 +1330,7 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 - docs/translation-cleanup-plan.md
 - docs/translation-standards.md
 - docs/whatsapp-integration.md
+
 ## Config Files
 - composer.json
 
@@ -1333,6 +1342,7 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 ## conflict_resolution_recordnotification
 
 *Consolidated from: `conflict_resolution_recordnotification.md`*
+
 
 ## Contesto del Conflitto
 **File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Notifications/RecordNotification.php`
@@ -1357,6 +1367,7 @@ dddx([
     'methods' => get_class_methods($email),
    // 'text' => $email->text(),
    'getHtmlLayout' => $email->getHtmlLayout(),
+
 
 ]);
 */
@@ -1420,6 +1431,7 @@ Verificare che:
 ## conflict_resolution_sendsmspage
 
 *Consolidated from: `conflict_resolution_sendsmspage.md`*
+
 
 ## Contesto del Conflitto
 **File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendSmsPage.php`
@@ -1496,6 +1508,7 @@ Verificare che:
 
 *Consolidated from: `conflict_resolution_smschannel.md`*
 
+
 ## Contesto del Conflitto
 **File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Channels/SmsChannel.php`
 **Linee**: 55-58
@@ -1557,6 +1570,7 @@ return $action->execute($smsData);
 ## conflict_resolution_smsdriverenum
 
 *Consolidated from: `conflict_resolution_smsdriverenum.md`*
+
 
 ## Problema Identificato
 
@@ -1681,6 +1695,7 @@ use Filament\Support\Contracts\HasColor;
 use Filament\Support\Contracts\HasLabel;
 use Modules\Xot\Filament\Traits\TransTrait;
 
+
 // DOPO (risolto)
 use Filament\Support\Contracts\HasIcon;
 use Filament\Support\Contracts\HasColor;
@@ -1797,11 +1812,14 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 *Consolidated from: `conflicts-analysis.md`*
 
+
+
 ## Obiettivi Funzionali
 
 ## Decisioni Architetturali
 
 ## Impatto
+
 
 ## Collegamenti correlati
 - [[conflicts_overview]]
@@ -1812,9 +1830,12 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 *Consolidated from: `conflicts.md`*
 
+
+
 ## File modificati
 
 ## Decisioni adottate
+
 
 ---
 

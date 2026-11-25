@@ -227,3 +227,18 @@ find tests/ -name "*Test*" | sort -f | uniq -i -d
 ✅ PHPStan pulito  
 ✅ Cross-platform sicuro  
 ✅ Convenzioni standard
+
+---
+
+title: "test naming pascalcase"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "test naming pascalcase"
+issues: []
+discussions: []
+**Regola Critica: Test File Naming**  
+**SEMPRE PascalCase - MAI minuscolo** 🎯
+
+=======

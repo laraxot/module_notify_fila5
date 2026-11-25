@@ -7,6 +7,7 @@ scope: documentation
 bmad_version: 1.0
 updated: 2026-11-23
 created: 2026-11-23
+qmd: "consolidation orphan story notify document"
 ---
 
 # BMAD Story: Consolidate Orphan .md Files in Notify Docs

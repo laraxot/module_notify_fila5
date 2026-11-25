@@ -101,13 +101,67 @@ NETFUN_API_URL=https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
 
 Per problemi di configurazione o domande sull'integrazione con Netfun, consultare la documentazione ufficiale di Netfun o contattare il team di supporto.
 
+---
+
+title: "netfun config requirements"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "netfun config requirements"
+issues: []
+discussions: []
+*Ultimo aggiornamento: [DATE]*
+
 ## 2. Esempio di .env
+
+```
+NETFUN_TOKEN=la_tua_api_key
+NETFUN_SENDER=MittenteSMS
+NETFUN_ENDPOINT=https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
+
 # NETFUN_CALLBACK_URL=https://tuodominio.it/sms/callback
+```
+
 ## 3. Descrizione Parametri
+- **token**: Token di autenticazione Netfun, obbligatoria per autenticazione.
+- **sender**: Nome mittente (max 11 caratteri alfanumerici o 15 numerici, secondo policy Netfun).
+- **endpoint**: URL endpoint batch Netfun (default consigliato).
+- **callback_url**: (Opzionale) URL per ricevere report di consegna (delivery report).
+- **options**: (Opzionale) Array per parametri avanzati (es. priorità, report, ecc).
+
 ## 4. Note Importanti
+- Verifica che la chiave API sia attiva e abbia i permessi per l'invio.
+- Il mittente deve essere registrato e approvato da Netfun.
+- L'endpoint batch supporta invio multiplo e singolo.
+- Per ricevere i report di consegna, configura il callback e assicurati che sia raggiungibile da Netfun.
+- Tutti i parametri sensibili devono essere gestiti tramite variabili d'ambiente.
+
 ## 5. Riferimenti
+- [Documentazione Netfun](https://www.netfunitalia.it/)
+- [API Reference Netfun](https://v2.smsviainternet.it/api/rest/v1/sms-batch.json)
+
 ## Errori Comuni
+
+1. **Mancata inclusione nel file di configurazione**: Se il provider Netfun non è incluso nella sezione 'drivers' del file `config/sms.php`, si verificheranno errori quando si tenta di utilizzare questo provider.
+
+2. **API Key non valida**: Verificare sempre che l'API Key sia corretta e attiva.
+
+3. **Endpoint errato**: L'endpoint corretto per l'invio di SMS batch è `https://v2.smsviainternet.it/api/rest/v1/sms-batch.json`.
+
 ## Checklist di Verifica
+
+- [ ] Configurazione 'netfun' presente nel file `config/sms.php`
+- [ ] Variabili d'ambiente configurate nel file `.env`
+- [ ] Netfun incluso nei driver supportati nel commento del file di configurazione
+- [ ] Endpoint corretto specificato nella configurazione
+
 ## Collegamenti
+
+- [Documentazione Completa Netfun Channel](./sms_netfun_channel.md)
+- [Esempi di Utilizzo Netfun](./netfun_examples.md)
+- [Risoluzione Conflitti Netfun](./netfunchannel_conflict_resolution.md)
+
+---
 
 *Ultimo aggiornamento: [DATE]*

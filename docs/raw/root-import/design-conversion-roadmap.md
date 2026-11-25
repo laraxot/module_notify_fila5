@@ -21,10 +21,40 @@ discussions: []
 **Last Updated**: 2026-04-03
 **Target**: Make all 54 test pages visually identical to Design Comuni reference using Tailwind CSS + Alpine.js
 
+---
+
+title: "design conversion roadmap"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "design conversion roadmap"
+issues: []
+discussions: []
 ## 📊 Executive Summary
+
 ### Current State
+- ✅ All 54 pages assessed using visual height comparison
+- ✅ 7 pages ready for immediate CSS fixes (95%+ parity)
+- ✅ 8 more pages nearly ready (85-95% parity)
+- ⏳ 38 pages need structural investigation (<80% parity)
+
 ### Key Metrics
+```
+🔴 100% Perfect:      1 page   (persona)
+🟠 95-99% Ready:      6 pages  
+⚠️  90-94% Good:       4 pages
+⚠️  85-89% Fair:       4 pages
+🔵 <85% TBD:         39 pages
+```
+
 ### Time Estimate
+- **Quick wins (7 pages)**: 2-3 days
+- **Medium work (8 pages)**: 3-5 days
+- **Structural fixes (39 pages)**: 2+ weeks
+- **Total**: 3-4 weeks (with parallel teams)
+
+---
 
 ## 🎯 Phase Breakdown
 
@@ -324,6 +354,8 @@ cat laravel/Themes/Sixteen/docs/visual-parity-data.json
 - **Design Comuni**: https://italia.github.io/design-comuni-pagine-statiche/
 - **Tailwind CSS**: https://tailwindcss.com/
 - **Alpine.js**: https://alpinejs.dev/
+- **Internal Docs**: `laravel/Themes/Sixteen/docs/index.md`
+- **Tools Guide**: `bashscripts/docs/index.md`
 - **Internal Docs**: `laravel/Themes/Sixteen/docs/index.md`
 - **Tools Guide**: `bashscripts/docs/index.md`
 

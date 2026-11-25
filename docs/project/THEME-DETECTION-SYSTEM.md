@@ -22,7 +22,21 @@ discussions: []
 **Status:** ✅ **Documented**
 **Priority:** 🔴 **Critical Architecture**
 
+---
+
+title: "THEME DETECTION SYSTEM"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "THEME DETECTION SYSTEM"
+issues: []
+discussions: []
 ## 🎯 Scopo
+
+Questo documento spiega il sistema di rilevamento del tema basato su `APP_URL` e il percorso di configurazione dinamico.
+
+---
 
 ## 📐 Theme Detection Flow
 

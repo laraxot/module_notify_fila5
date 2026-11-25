@@ -22,6 +22,7 @@ use function Safe\dns_get_record;
  * @phpstan-type DnsResult array{record: string, expected: string, found: string|null, ok: bool, hint: 'missing'|'missing-trailing-dot'|'wrong-target'|null}
  *
  * @see docs/contracts/check-mail-dns-action.md
+ *
  * @contract docs/contracts/check-mail-dns-action.md
  */
 class CheckMailDnsAction

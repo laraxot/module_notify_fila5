@@ -58,6 +58,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -219,7 +221,7 @@ The <nome progetto> platform has extensive documentation across modules and them
 
 3. **Update Governance**
    - Finalize documentation governance
-   - add to agents.md
+   - Add to AGENTS.md
    - Add to .windsurfrules
 
 ### Priority 3: Medium (Week 4)
@@ -457,7 +459,7 @@ echo "  snake_case: $(find laravel/Modules/*/docs/ -name '*_*.md' | wc -l)"
 ## 📚 Related Documents
 
 - [documentation-governance.md](documentation-governance.md) - Governance framework
-- [AGENTS.md](../../../agents.md) - Agent guidelines
+- [AGENTS.md](../../../AGENTS.md) - Agent guidelines
 - [AGENTS.md](../../agents.md) - Agent guidelines
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
 
@@ -494,6 +496,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -1105,6 +1109,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -1534,7 +1540,7 @@ jobs:
 
 ## 📚 Related Documents
 
-- [AGENTS.md](../../../agents.md) - Agent guidelines
+- [AGENTS.md](../../../AGENTS.md) - Agent guidelines
 - [AGENTS.md](../../agents.md) - Agent guidelines
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
 - [documentation-index.md](../../../docs/documentation-index.md) - Master index
@@ -1570,6 +1576,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -1691,7 +1699,8 @@ grep -r "Ultimo aggiornamento" docs/ --include="*.md"
 - [ ] `project_docs/roadmaps/roadmap-documentation.md` (this doc)
 
 **Archive** (move to `docs/archive/roadmaps/`):
-- [ ] `master-roadmap-historic.md`
+- [ ] `master-roadmap-2025.md`
+- [ ] `project-roadmap.md`
 - [ ] `project-roadmap.md`
 - [ ] `roadmap.md`
 - [ ] `roadmap-project.md`
@@ -2116,6 +2125,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -2145,6 +2156,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -2220,7 +2233,7 @@ Successfully implemented a comprehensive documentation governance framework and 
 
 ### Rules Updates
 
-5. **[AGENTS.md](agents.md)** - Updated
+5. **[AGENTS.md](AGENTS.md)** - Updated
    - Added documentation governance section
    - No temporal strings rule
    - File naming conventions
@@ -2452,6 +2465,18 @@ grep -r "Last Updated" laravel/Modules/*/docs/ --include="*.md" | wc -l
 
 ### Skills
 - [Documentation Management](laravel/.github/skills/documentation-management/skill.md)
+- [Master Index](docs/MASTER_documentation-index.md)
+- [Improvement Plan](docs/documentation-analysis-and-improvement-plan.md)
+- [Governance Framework](../../documentation-governance.md)
+- [Master Index](docs/MASTER_documentation-index.md)
+- [Improvement Plan](../../documentation-analysis-and-improvement-plan.md)
+
+### Rules
+- [AGENTS.md](AGENTS.md) - Full standards
+- [.windsurfrules](.windsurfrules) - IDE rules
+
+### Skills
+- [Documentation Management](laravel/.github/skills/documentation-management/SKILL.md)
 
 ### GitHub
 - Issue #6: Governance Framework
@@ -2540,6 +2565,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -2573,6 +2600,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -2598,7 +2627,7 @@ related:
 - [README Principale](./README.md) - Panoramica progetto completa
 - [Analisi Super Mucca](./super-mucca-docs-analysis.md) - Report qualità documentazione
 - [Architecture](./architecture-analysis.md) - Analisi architetturale
-- [Roadmap](./master-roadmap-historic.md) - Piano sviluppo 2025
+- [Roadmap](../../master-roadmap-2025.md) - Piano sviluppo 2025
 - [Roadmap](../../master-roadmap-2025.md) - Piano sviluppo 2025
 
 ### Guide Rapide
@@ -2612,6 +2641,7 @@ related:
 
 ### Documentazione Architetturale
 - [Design Patterns](./architecture.md) - Pattern architetturali
+- [Database Schema](../schema.md) - Schema database
 - [Database Schema](../schema.md) - Schema database
 - [API Documentation](./api/README.md) - Documentazione API
 - [Security](./security/README.md) - Sicurezza e conformità
@@ -2775,12 +2805,13 @@ related:
 
 ### Coding Guidelines
 - [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
-- [Laravel Best Practices](../../html2pdf/laravel.md) - Best practices Laravel
+- [Laravel Best Practices](./standards/laravel.md) - Best practices Laravel
 - [Filament Guidelines](./standards/filament.md) - Linee guida Filament
 - [Blade Components](./standards/blade.md) - Componenti Blade
 
 ### Quality Assurance
 - [PHPStan Configuration](./phpstan/README.md) - Analisi statica
+- [Testing Strategy](../../strategy.md) - Strategia testing
 - [Testing Strategy](../../strategy.md) - Strategia testing
 - [CI/CD Pipeline](./ci-cd/README.md) - Continuous integration
 
@@ -2823,6 +2854,7 @@ related:
 
 ### Analytics
 - [Usage Analytics](../../html2pdf/usage.md) - Analisi utilizzo
+- [Usage Analytics](../../html2pdf/usage.md) - Analisi utilizzo
 - [Business Metrics](./analytics/business.md) - Metriche business
 
 ---
@@ -2830,6 +2862,7 @@ related:
 ## 🔒 Security
 
 ### Security Documentation
+- [Security Guidelines](../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 - [Security Guidelines](../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 - [GDPR Compliance](./security/gdpr.md) - Conformità GDPR
 - [Authentication](./security/authentication.md) - Sistema autenticazione
@@ -2840,7 +2873,7 @@ related:
 ## 📝 Changelog & Versioning
 
 ### Version History
-- [Changelog](./changelog.md) - Storico modifiche
+- [Changelog](./CHANGELOG.md) - Storico modifiche
 - [Versioning Strategy](./versioning.md) - Strategia versioning
 - [Migration Guides](./migrations/README.md) - Guide migrazione
 
@@ -2849,8 +2882,8 @@ related:
 ## 🤝 Contributing
 
 ### Contribution Guidelines
-- [How to Contribute](./contributing.md) - Come contribuire
-- [Code of Conduct](./code_of_conduct.md) - Codice condotta
+- [How to Contribute](./CONTRIBUTING.md) - Come contribuire
+- [Code of Conduct](./CODE_OF_CONDUCT.md) - Codice condotta
 - [Pull Request Template](./.github/pull_request_template.md) - Template PR
 
 ---
@@ -2921,6 +2954,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -3139,12 +3174,14 @@ export default defineConfig({
 
 1. **Build Target:** `./public` (local theme public folder)
 2. niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+2. **Nessuna copia:** `public_html/themes/Sixteen` e' un symlink a `laravel/Themes/Sixteen/public`
 3. **Manifest Location:** Both locations have manifest.json after build
 4. **Laravel Vite:** Reads from `public_html/themes/Sixteen/manifest.json`
 
 **Build Flow:**
 ```
 niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+resources/ → Vite Build → public/ ← symlink ← public_html/themes/Sixteen
 ```
 
 ---

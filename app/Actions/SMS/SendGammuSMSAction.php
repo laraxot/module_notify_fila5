@@ -18,6 +18,7 @@ use function Safe\unlink;
 
 /**
  * @see docs/contracts/send-gammu-sms-action.md
+ *
  * @contract docs/contracts/send-gammu-sms-action.md
  */
 final class SendGammuSMSAction implements SmsActionContract

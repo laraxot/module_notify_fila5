@@ -3,7 +3,7 @@ title: "reusable components philosophy"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "reusable components philosophy"
 issues: []
 discussions: []
@@ -15,8 +15,43 @@ discussions: []
 **Date**: 2026-03-26  
 **Status**: ✅ PHILOSOPHY DEFINED
 
+---
+
+title: "reusable components philosophy"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "reusable components philosophy"
+issues: []
+discussions: []
 ## 🎯 The Zen of Reusable Components
+
+> "Un componente, infiniti usi. Scrivi una volta, usa ovunque."
+
 ### Perché Componenti Riutilizzabili?
+
+**1. DRY (Don't Repeat Yourself)**
+- ❌ **PRIMA**: 10 blade diversi per outcomes (F1, Politics, Crypto, Sports)
+- ✅ **ADESSO**: 1 componente `outcomes-grid` per TUTTI i mercati
+
+**2. KISS (Keep It Simple, Stupid)**
+- ❌ **PRIMA**: Logica complessa in ogni blade
+- ✅ **ADESSO**: Componente semplice, input espliciti
+
+**3. Scalabilità**
+- ❌ **PRIMA**: Refactoring per ogni nuovo tipo di mercato
+- ✅ **ADESSO**: 2 → 30+ outcomes senza modifiche
+
+**4. Manutenibilità**
+- ❌ **PRIMA**: Fix in 10 file diversi
+- ✅ **ADESSO**: Fix in 1 file, funziona ovunque
+
+**5. Consistenza**
+- ❌ **PRIMA**: UI diversa per ogni mercato
+- ✅ **ADESSO**: Stessa UX per tutti i mercati
+
+---
 
 ## 🏗️ Architecture Principles
 

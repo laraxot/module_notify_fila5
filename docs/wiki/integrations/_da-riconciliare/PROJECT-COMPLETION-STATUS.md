@@ -145,7 +145,7 @@ updated: 2026-11-23
 ### Week 2
 - [ ] Completare docs modulo Geo
 - [ ] Completare docs tema Sixteen
-- [ ] aggiornare tutti i readme.md
+- [ ] Aggiornare tutti i README.md
 - [ ] Creare API docs moduli mancanti
 
 ### Week 3

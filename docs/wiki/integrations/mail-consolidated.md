@@ -51,6 +51,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -116,6 +118,7 @@ class WelcomeMail extends TemplateMailable
 ## mail-layouts-guide-1
 
 *Consolidated from: `mail-layouts-guide.md`*
+
 
 ## Introduzione
 
@@ -257,7 +260,6 @@ I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templa
 - [HTML Email Compatibility Guide](../../mail-templates/html_email_compatibility.md)
 - [Spatie Email Documentation](../../spatie_email_usage_guide.md)
 - [Email Best Practices](./mail-templates/EMAIL_BEST_PRACTICES.md)
-- [HTML Email Compatibility Guide](../../mail-templates/html_email_compatibility.md)
 
 ---
 
@@ -283,6 +285,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -432,6 +436,7 @@ I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templa
 
 *Consolidated from: `mail-layouts-guide.md`*
 
+
 ## Introduzione
 
 Questo documento descrive i layout di email disponibili nella directory `resources/mail-layouts` del modulo Notify di . Questi layout sono progettati per essere compatibili con la maggior parte dei client email e forniscono una base solida per tutte le email transazionali dell'applicazione.
@@ -573,13 +578,13 @@ I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templa
 - [HTML Email Compatibility Guide](../../mail-templates/html_email_compatibility.md)
 - [Spatie Email Documentation](../../spatie_email_usage_guide.md)
 - [Email Best Practices](./mail-templates/EMAIL_BEST_PRACTICES.md)
-- [HTML Email Compatibility Guide](../../mail-templates/html_email_compatibility.md)
 
 ---
 
 ## mail-layouts-theme-integration
 
 *Consolidated from: `mail-layouts-theme-integration.md`*
+
 
 ## Overview
 
@@ -944,11 +949,13 @@ class EmailLayoutResource extends XotBaseResource
 **Pattern**: Layout per tema con fallback chain  
 **Status**: ✅ IMPLEMENTATO
 
+
 ---
 
 ## mail-layouts
 
 *Consolidated from: `mail-layouts.md`*
+
 
 ## Introduzione
 Il modulo Notify utilizza il pacchetto `spatie/laravel-database-mail-templates` per gestire i template delle email. I layout sono file HTML che forniscono una struttura comune per tutte le email inviate dall'applicazione.
@@ -1011,6 +1018,7 @@ class WelcomeMail extends TemplateMailable
 
 *Consolidated from: `mail_layouts.md`*
 
+
 ## Introduzione
 Il modulo Notify utilizza il pacchetto `spatie/laravel-database-mail-templates` per gestire i template delle email. I layout sono file HTML che forniscono una struttura comune per tutte le email inviate dall'applicazione.
 
@@ -1071,6 +1079,7 @@ class WelcomeMail extends TemplateMailable
 ## mail_layouts_guide
 
 *Consolidated from: `mail_layouts_guide.md`*
+
 
 ## Introduzione
 
@@ -1208,7 +1217,6 @@ I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templa
 - [HTML Email Compatibility Guide](../../mail-templates/html_email_compatibility.md)
 - [Spatie Email Documentation](../../spatie_email_usage_guide.md)
 - [Email Best Practices](./mail-templates/EMAIL_BEST_PRACTICES.md)
-- [HTML Email Compatibility Guide](../../mail-templates/html_email_compatibility.md)
 
 ---
 

@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
+updated: 2026-09-26
 qmd: "custom question types implementation"
 issues: []
 discussions: []
@@ -390,6 +391,14 @@ return AnswersChartData::from([
 ### Tests
 - `Modules/<nome progetto>/tests/Unit/Actions/QuestionChart/CustomQuestionTypesTest.php`
 
+### Fila5 Implementation
+- `Modules/<nome progetto>/app/Actions/QuestionChart/Custom/`
+- `Modules/<nome progetto>/app/Actions/QuestionChart/GetAnswersByQuestionChart.php`
+
+### Tests
+- `Modules/<nome progetto>/tests/Unit/Actions/QuestionChart/CustomQuestionTypesTest.php`
+
+=======
 ### GitHub
 - [Custom Chart Implementation Issue](.github/ISSUE_TEMPLATE/custom-chart-implementation.md)
 - [Progress Update](.github/ISSUE_TEMPLATE/custom-chart-progress-update.md)

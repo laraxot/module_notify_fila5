@@ -3,7 +3,7 @@ title: "00 index"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "00 index"
 issues: []
 discussions: []
@@ -16,9 +16,66 @@ discussions: []
 **Status**: ✅ ALWAYS ACTIVE  
 **Priority**: BLOCKER (violation = STOP immediately)
 
+---
+
+title: "00 index"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "00 index"
+issues: []
+discussions: []
 ## 🎯 Rule #1: Filament Tables for Lists
+
+> **MAI** creare blade personalizzati per liste di outcomes, predict, o dati tabellari.
+> **SEMPRE** usare Filament Table Widget che ha già:
+> - ✅ Search (debounce 400ms)
+> - ✅ Sorting (multi-column)
+> - ✅ Filters (status, category, date, hot)
+> - ✅ Pagination (12/24/48)
+> - ✅ CSS hooks (fi-ta-*)
+> - ✅ Livewire reactivity
+> - ✅ URL synchronization
+> - ✅ Export ready
+> - ✅ Accessibility built-in
+
 ### ✅ CORRECT - Filament Table Widget
+
+```php
+// ✅ CORRETTO - Filament Table Widget
+class PredictTableWidget extends TableWidget
+{
+    public function table(Table $table): Table
+    {
+        return $table
+            ->searchable()      // ← Automatic search
+            ->filters([...])    // ← Automatic filters
+            ->columns([         // ← Automatic sorting
+                TextColumn::make('title')->sortable(),
+                TextColumn::make('probability')->sortable(),
+            ]);
+    }
+}
+```
+
 ### ❌ WRONG - Custom Blade
+
+```blade
+{{-- ❌ SBAGLIATO - Custom blade con loop manuale --}}
+@foreach($outcomes as $outcome)
+    <div class="outcome-card">
+        {{ $outcome['title'] }}
+        {{ $outcome['probability'] }}%
+    </div>
+@endforeach
+
+{{-- ❌ Implementazione manuale di search, sorting, filters --}}
+<input type="text" wire:model.debounce.400ms="search" />
+{{-- MAI FARE QUESTO! Filament lo fa già --}}
+```
+
+---
 
 ## 🎯 Rule #2: Multi-Outcome Universal
 

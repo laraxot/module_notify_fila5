@@ -8,6 +8,7 @@ status: approved
 tags: [agents, confidence, verification]
 created: "2026-05-26"
 updated: 2026-11-23
+updated: "2026-05-26"
 related:
   - "../../../../docs/wiki/rules/agent-confidence-protocol.md"
 ---

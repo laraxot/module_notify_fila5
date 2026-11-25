@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
+updated: 2026-11-23
 qmd: "GEMINI"
 issues: []
 discussions: []
@@ -23,7 +24,45 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [Regole Filament](./.agents/docs/main-rules/gemini-filament.md)
 - [Folio & Volt](./.agents/docs/main-rules/gemini-folio-volt.md)
 
+---
+title: "GEMINI"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "GEMINI"
+issues: []
+discussions: []
+**See also:**
+- [CLAUDE.md](./claude.md)
+- [AGENTS.md](./agents.md)
+- [qwen.md](./qwen.md)
+
+*Ultimo aggiornamento: Aprile 2026*
+
+---
+
 <!-- Merged from gemini.md, which collided with this file on case-insensitive filesystems. -->
+
+---
+title: "Gemini Rules (Modular)"
+type: concept
+tags: [gemini]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "gemini gemini rules (modular)"
+issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
+discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
+related:
+  - "./00-index-1.md"
+  - "./00-index-2.md"
+  - "./00-index.md"
+  - "./absolute-completion-100.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions.md"
+  - "./action-plan-immediate.md"
+---
 
 # Gemini Rules (Modular)
 

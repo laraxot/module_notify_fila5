@@ -16,12 +16,51 @@ discussions: []
 **Status**: ✅ Active  
 **Owner**: Multi-Agent Team
 
+---
+
+title: "ZEN OF FIXCITY"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "ZEN OF FIXCITY"
+issues: []
+discussions: []
 ## 🎯 The Five Pillars
+
 ### 1. **Git Forward-Only** 🚀
+
+> **Non si torna mai indietro. Si studia il passato per migliorare.**
+
+**Principi**:
+- ✅ `git rebase` invece di `git reset`
+- ✅ `git revert` invece di `git checkout <old-commit>`
+- ✅ Studiare commit history per capire decisioni
+- ✅ Documentare lezioni apprese
+- ✅ Mai force-push su branch condivisi
+
+**Comandi**:
+```bash
 # ✅ CORRETTO: Rebase per pulire history
+git rebase -i HEAD~5
+
 # ✅ CORRETTO: Revert per annullare cambiamenti
+git revert <commit-hash>
+
 # ❌ SBAGLIATO: Reset che distrugge history
+git reset --hard HEAD~5
+
 # ❌ SBAGLIATO: Checkout di vecchi commit
+git checkout abc123
+```
+
+**Perché**:
+- La history è sacra
+- Ogni commit racconta una storia
+- Si può imparare dal passato
+- I team collaborano meglio
+
+---
 
 ### 2. **DRY + KISS** 📐
 

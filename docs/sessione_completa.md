@@ -155,3 +155,19 @@ GET /it/tests/amministrazione → tests.view (slug=amministrazione)
 - `docs/ALLINEAMENTO_BOOTSTRAP_ITALIA.md`
 - `docs/FIX_TESTS_HOMEPAGE.md`
 - `docs/VERIFICA_HOMEPAGE.md`
+
+---
+
+title: "sessione completa"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "sessione completa"
+issues: []
+discussions: []
+**Status**: ✅ COMPLETATO  
+**Data**: 2026-03-31  
+**URL Test**: http://fixcity.local/it/tests/homepage
+**URL Test**: http://ptv.local/it/tests/homepage
+=======

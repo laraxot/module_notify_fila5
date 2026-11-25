@@ -1,3 +1,8 @@
+---
+title: "Risoluzione Conflitti Git e Correzione Errori PHPStan - Modulo Notify"
+type: note
+qmd: "correzioni phpstan completate risoluzione conflitti git"
+---
 # Risoluzione Conflitti Git e Correzione Errori PHPStan - Modulo Notify
 
 ## Data
@@ -168,6 +173,7 @@ Durante la risoluzione:
 
 ## Collegamenti
 
+- [Git Conflicts Guide](../../Geo/docs_project/git-conflicts-resolution-guide.md)
 - [Git Conflicts Guide](../../Geo/docs_project/git-conflicts-resolution-guide.md)
 - [Notify Best Practices](best-practices.md)
 - [PHPStan Configuration](../../phpstan.neon)

@@ -11,6 +11,7 @@ use UnexpectedValueException;
 
 /**
  * @see docs/contracts/try-duocircle-mail-action.md
+ *
  * @contract docs/contracts/try-duocircle-mail-action.md
  */
 class TryDuocircleMailAction

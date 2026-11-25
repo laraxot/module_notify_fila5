@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
+updated: 2026-11-23
 qmd: "agents overview"
 issues: []
 discussions: []
@@ -36,8 +37,8 @@ Panoramica delle preferenze utente e del canone operativo del repository.
 
 ## Riferimenti
 
-- [Main docs index](./00-INDEX.md)
-- [Architecture index](./architecture/00-INDEX.md)
+- [Main docs index](./00-index.md)
+- [Architecture index](./architecture/00-index.md)
 - [Main docs index](./00-index.md)
 - [Architecture index](./architecture/00-index.md)
 - [Filament table vs blade component](./architecture/filament-table-vs-blade-component.md)

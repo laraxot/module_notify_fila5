@@ -1,9 +1,10 @@
 ---
 type: investigation
 title: "Investigation Email Deliverability"
-links: {github_issue: #XXX}
+links: {github_issue: "#XXX"}
 created: 2026-11-23
 updated: 2026-11-23
+qmd: "investigation email deliverability"
 ---
 # Investigation: Email Deliverability
 

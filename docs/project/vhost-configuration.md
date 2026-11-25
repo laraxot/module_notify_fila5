@@ -16,8 +16,30 @@ discussions: []
 > **Environment**: Local Development (WSL2)
 > **Server**: Apache 2.4.64 (Ubuntu)
 
+---
+
+title: "vhost configuration"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "vhost configuration"
+issues: []
+discussions: []
 ## 🎯 Overview
+
+This document describes the Apache VirtualHost configuration for local development of the Notify platform using the domain `laraxot.local`.
+
 ### Key Points
+
+- **Domain**: `laraxot.local`
+- **Document Root**: `/var/www/_bases/base_ptvx_fila5/public_html`
+- **Config sorgente**: `laravel/config/vhost/laraxot.local.conf`
+- **Config Apache**: `/etc/apache2/sites-available/laraxot.local.conf` ✅ abilitato
+- **Hosts (Windows)**: `172.27.106.41 laraxot.local` in `C:\Windows\System32\drivers\etc\hosts`
+- **Port**: 80 (HTTP)
+
+---
 
 ## 📁 File Locations
 

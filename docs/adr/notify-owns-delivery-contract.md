@@ -1,10 +1,12 @@
 ---
 title: "notify owns delivery contract"
 status: proposed
+type: decision
 date: 2026-11-23
 decision-makers: Notify module owner
 created: 2026-11-23
 updated: 2026-11-23
+qmd: "notify owns delivery contract"
 ---
 
 # Notify centralizza template e consegna delle notifiche
@@ -54,3 +56,15 @@ eventi inbound e callback dei provider.
 - Invio a destinatario: [`SendNotificationToRecipientAction`](../../app/Actions/SendNotificationToRecipientAction.php).
 - Confine HTTP: [`routes/web.php`](../../routes/web.php) e [`routes/api.php`](../../routes/api.php).
 - Riferimento: [`docs/architecture.md`](../architecture.md).
+=======
+
+## Verifica
+
+- `vendor/bin/pest Modules/Notify/tests/Unit/Actions/SendNotificationActionTest.php`, `SendNotificationToRecipientActionTest.php` e
+  `SendNotificationFlowTest.php` (`Modules/Notify/tests/Unit/Actions/SendNotificationActionTest.php`,
+  `Modules/Notify/tests/Unit/Actions/SendNotificationToRecipientActionTest.php`,
+  `Modules/Notify/tests/Unit/Actions/SendNotificationFlowTest.php`): falliscono se l'orchestrazione dei canali cambia.
+- Confine HTTP, revisione ripetibile: `rg -n '^Route::' laravel/Modules/Notify/routes/web.php` non deve trovare nulla; in
+  `Modules/Notify/routes/api.php` restano solo le due rotte tecniche dei fornitori (`/inbound/{provider}/{token}`,
+  `/notify/mailjet/events/{token}`).
+=======

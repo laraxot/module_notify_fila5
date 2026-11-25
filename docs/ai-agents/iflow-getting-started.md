@@ -3,7 +3,7 @@ title: "iflow getting started"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "iflow getting started"
 issues: []
 discussions: []
@@ -19,7 +19,21 @@ discussions: []
 
 Come iniziare a lavorare sul progetto.
 
+---
+
+title: "iflow getting started"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "iflow getting started"
+issues: []
+discussions: []
 ## 🚀 In 3 Passi
+
+> Non serve essere "guru": serve voglia di imparare e rispetto per le regole del progetto.
+
+---
 
 ### 1. Leggi le Regole Critiche
 
@@ -63,6 +77,7 @@ Confronta con `https://laravelpizza.com` e trova le differenze da colmare.
 ### Regole Fondamentali
 
 - **MAI** creare file .md in posizioni sbagliate
+- **MAI** usare maiuscole nei nomi .md (eccetto README.md e CHANGELOG.md)
 - **MAI** usare maiuscole nei nomi .md (eccetto README.md e CHANGELOG.md)
 - **SEMPRE** usare PHPStan Level 10 dopo aver modificato un file
 - **SEMPRE** eseguire PHPMD e PHPInsights

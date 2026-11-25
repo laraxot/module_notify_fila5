@@ -17,9 +17,35 @@ discussions: []
 
 **Solution**: Implement governance rules, rename files, and replace content with generic placeholders.
 
+---
+
+title: "migration plan"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "migration plan"
+issues: []
+discussions: []
 ## Impact Analysis
+
 ### Scope
+- **Modules**: 1,529 occurrences across 6,446 documentation files
+- **Themes**: 115 occurrences across 326 documentation files
+- **Total**: ~1,644 occurrences to fix
+
 ### Breakdown by Type
+
+| Pattern | Occurrences | Priority |
+|---------|-------------|----------|
+| `Fixcity` (in content) | 1,050 | 🔴 HIGH |
+| `FixCity` (in content) | 259 | 🔴 HIGH |
+| `ptv` (in content) | 220 | 🔴 HIGH |
+| `ptv-` (in filenames) | TBD | 🟡 MEDIUM |
+| `ptv.local` | 3 | 🟢 LOW |
+| `base_ptv_fila5` | 11 | 🟢 LOW |
+
+---
 
 ## Completed Work (Phase 1)
 

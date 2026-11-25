@@ -17,7 +17,30 @@ discussions: []
 **Category**: Architecture / Filament 5.x / Canonical Rule  
 **Audience**: All developers + AI agents
 
+---
+
+title: "schemas unified religion"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "schemas unified religion"
+issues: []
+discussions: []
 ## Tesi
+
+In Filament 5.x esiste **un solo sistema di schema**: `Filament\Schemas\Schema`.
+
+Dentro lo stesso schema convivono tre famiglie diverse:
+
+- `Filament\Forms\Components\*` per **input interattivo**
+- `Filament\Infolists\Components\*` per **dati read-only strutturati**
+- `Filament\Schemas\Components\*` per **layout e contenuto statico/arbitrario**
+
+La sostituzione di `Filament\Forms\Components\Placeholder` **non** segue la regola banale "sempre Infolists".  
+Segue invece la semantica del contenuto.
+
+---
 
 ## Regola Operativa
 

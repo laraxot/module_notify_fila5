@@ -359,10 +359,12 @@ cat .ralph/iteration-log.md
 ls -la _bmad/
 ls -la .planning/
 
+=======
 # Review agents.md
 cat agents.md
 # Review agents.md
 cat agents.md
+=======
 # Review AGENTS.md
 cat AGENTS.md
 ```

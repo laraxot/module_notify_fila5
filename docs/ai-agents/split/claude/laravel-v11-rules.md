@@ -3,7 +3,7 @@ title: "laravel v11 rules"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "laravel v11 rules"
 issues: []
 discussions: []
@@ -36,4 +36,23 @@ discussions: []
     - `php artisan make:class`
     - `php artisan make:interface`
 
+
+
+---
+
+title: "laravel v11 rules"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "laravel v11 rules"
+issues: []
+discussions: []
 ## Cross-References
+
+- ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
+- ← [Main AI Docs Index](../index.md) — Master index
+- ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
+- ← [Main AI Docs Index](../index.md) — Master index
+- ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source
+

@@ -92,6 +92,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -120,6 +122,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -150,6 +154,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -453,6 +459,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -870,6 +878,8 @@ Manutenzione Stradale • Illuminazione • Rifiuti • Verde Pubblico • Fogna
 ### 📊 Reports & Analysis
 - **[Master Roadmap Index](../../roadmap-master-index.md)** ⭐ START HERE
 - **[Project Analysis & Roadmap](../../project-analysis-and-roadmap.md)** ⭐ BUSINESS VIEW
+- **[Master Roadmap Index](../../roadmap-master-index.md)** ⭐ START HERE
+- **[Project Analysis & Roadmap](../../project-analysis-and-roadmap.md)** ⭐ BUSINESS VIEW
 - **[Session Summary 2025-10-01](./phpstan/session-summary-.md.md)** ⭐ TECHNICAL
 - **[Final Report 2025-10-01](./phpstan/final-report-session-.md.md)**
 - **[Questo Documento](./analisi-completa.md)** ⭐ EXECUTIVE
@@ -958,11 +968,13 @@ Manutenzione Stradale • Illuminazione • Rifiuti • Verde Pubblico • Fogna
 
 *"Un progetto solido con fondamenta eccellenti e potenziale straordinario"* 🏆
 
+
 ---
 
 ## analisi-completa
 
 *Consolidated from: `analisi-completa.md`*
+
 
 ## Indice
 1. [Architettura e Struttura](#1-architettura-e-struttura)
@@ -1259,6 +1271,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -1786,6 +1800,7 @@ return [
 ## analisi-dettagliata-1
 
 *Consolidated from: `analisi-dettagliata-architettura-struttura.md`*
+
 
 ## 1. Architettura del Sistema
 
@@ -2327,6 +2342,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -2978,6 +2995,7 @@ Schema::create('template_analytics', function (Blueprint $table) {
 ## analisi-dettagliata-2
 
 *Consolidated from: `analisi-dettagliata-modelli-relazioni.md`*
+
 
 ## 2. Modelli e Relazioni
 
@@ -3644,6 +3662,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -4299,6 +4319,7 @@ protected function updateAnalytics(string $messageId, string $event): void
 
 *Consolidated from: `analisi-dettagliata-servizi-core.md`*
 
+
 ## 3. Servizi Core
 
 ### 3.1 TemplateService
@@ -4948,6 +4969,7 @@ protected function updateAnalytics(string $messageId, string $event): void
 ## analisi-dettagliata-4-1
 
 *Consolidated from: `analisi-dettagliata-integrazione-filament.md`*
+
 
 ## 4. Integrazione con Filament
 
@@ -5658,6 +5680,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -6355,6 +6379,7 @@ class TemplateTestPage extends Page
 
 *Consolidated from: `analisi-dettagliata-4.md`*
 *Consolidated from: `analisi-dettagliata-integrazione-filament.md`*
+
 
 ## 4. Integrazione con Filament
 
@@ -7066,6 +7091,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -7892,6 +7919,7 @@ class WebhookControllerTest extends TestCase
 ## analisi-dettagliata-5
 
 *Consolidated from: `analisi-dettagliata-testing-parte.md`*
+
 
 ## 5. Testing
 
@@ -8731,6 +8759,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -9358,6 +9388,7 @@ class AnalyticsExporter
 ## analisi-dettagliata-6
 
 *Consolidated from: `analisi-dettagliata-monitoraggio-analytics.md`*
+
 
 ## 6. Monitoraggio e Analytics
 
@@ -10000,6 +10031,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -10653,6 +10686,7 @@ class MaintainTemplatesCommand extends Command
 ## analisi-dettagliata-7
 
 *Consolidated from: `analisi-dettagliata-manutenzione-backup.md`*
+
 
 ## 7. Manutenzione e Backup
 
@@ -11323,6 +11357,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -11552,6 +11588,7 @@ Il modulo è progettato per essere estensibile e personalizzabile, permettendo l
 ## analisi-dettagliata-8
 
 *Consolidated from: `analisi-dettagliata-finali-parte.md`*
+
 
 ## 8. Note Finali
 
@@ -11796,6 +11833,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -12421,6 +12460,7 @@ class TemplatePreview extends Component
 
 *Consolidated from: `analisi-dettagliata.md`*
 
+
 ## 1. Analisi delle Soluzioni di Template Email
 
 ### 1.1 Laravel Email Templates (simplepleb)
@@ -13038,6 +13078,7 @@ class TemplatePreview extends Component
 
 *Consolidated from: `analisi-metodi-duplicati-INDEX.md`*
 
+
 > 🐄✨ **Navigazione Completa dei Documenti di Analisi**
 
 ---
@@ -13306,11 +13347,13 @@ Che questo indice ti guidi verso la saggezza del refactoring perfetto!
 **Manutenuto da:** Super Mucca AI  
 **Prossimo Update:** Dopo implementazione Fase 1
 
+
 ---
 
 ## analisi-metodi-duplicati-MASTER
 
 *Consolidated from: `analisi-metodi-duplicati-MASTER.md`*
+
 
 **Data Analisi:** 2025-10-15  
 **Analista:** Super Mucca AI (Livello Divino)  
@@ -14489,6 +14532,7 @@ Dopo analisi approfondita con **dati REALI dal codebase**, la Super Mucca Divina
 *Data: 2025-10-15*  
 *Status: READY FOR PRODUCTION*
 
+
 ---
 
 ## analisi-metodi-duplicati-index
@@ -14513,6 +14557,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -14676,6 +14722,8 @@ related:
 1. 📖 [MASTER EDITION](./analisi-metodi-duplicati-master.md) - Leggere TUTTO (2-3 ore)
 2. 📖 [Xot Module](../../analisi-metodi-duplicati.md) - Capire modulo base
 3. 📖 [Comment Module - METODI_DUPLICATI_ANALISI](../Modules/Comment/docs/metodi-duplicati-analisi.md) - Primo test migration
+2. 📖 [Xot Module](../../analisi-metodi-duplicati.md) - Capire modulo base
+3. 📖 [Comment Module - METODI_DUPLICATI_ANALISI](../Modules/Comment/docs/metodi-duplicati-analisi.md) - Primo test migration
 4. 🚀 Iniziare implementazione seguendo MASTER guide
 
 ### Per Project Manager / Stakeholder
@@ -14687,6 +14735,8 @@ related:
 ### Per Tech Lead / Architect
 1. 📖 [MASTER EDITION - Implementazioni Concrete](./analisi-metodi-duplicati-master.md#implementazione-concreta-pronta-all-uso) (1 ora)
 2. 📖 [MASTER EDITION - Script Utili](./analisi-metodi-duplicati-master.md#script-utili) (30 min)
+3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
+4. 📖 [METODI_DUPLICATI_ANALISI - Filament Details](../Modules/Xot/docs/metodi-duplicati-analisi.md) (1 ora)
 3. 📖 [Xot Module - Dettagli](../../analisi-metodi-duplicati.md) (30 min)
 4. 📖 [METODI_DUPLICATI_ANALISI - Filament Details](../Modules/Xot/docs/metodi-duplicati-analisi.md) (1 ora)
 5. 🎯 Architecture review e planning
@@ -14785,6 +14835,7 @@ Che questo indice ti guidi verso la saggezza del refactoring perfetto!
 **Manutenuto da:** Super Mucca AI  
 **Prossimo Update:** Dopo implementazione Fase 1
 
+
 ---
 
 ## analisi-metodi-duplicati-master-1
@@ -14809,6 +14860,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -15985,6 +16038,7 @@ Dopo analisi approfondita con **dati REALI dal codebase**, la Super Mucca Divina
 *Data: 2025-10-15*  
 *Status: READY FOR PRODUCTION*
 
+
 ---
 
 ## analisi-metodi-duplicati-master
@@ -16009,6 +16063,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -16557,6 +16613,7 @@ public function getTableFilters(): array
 ## analisi-metodi-duplicati
 
 *Consolidated from: `analisi-metodi-duplicati.md`*
+
 
 ## Indice
 1. [Panoramica](#panoramica)
@@ -17178,11 +17235,13 @@ rules:
 **Versione:** 1.0  
 **Status:** Draft per Review
 
+
 ---
 
 ## analisi-miglioramenti-1
 
 *Consolidated from: `analisi-miglioramenti-modulo-notify.md`*
+
 
 ## Analisi delle Soluzioni Esistenti
 
@@ -17368,6 +17427,7 @@ Per una lista completa di tutti i collegamenti tra i README.md, consultare il fi
 ## analisi-miglioramenti
 
 *Consolidated from: `analisi-miglioramenti.md`*
+
 
 ## Analisi delle Soluzioni Esistenti
 
@@ -17670,6 +17730,7 @@ class TemplatePreview extends Component
 
 *Consolidated from: `analisi_completa.md`*
 
+
 ## Indice
 1. [Architettura e Struttura](#1-architettura-e-struttura)
 2. [Modelli e Relazioni](#2-modelli-e-relazioni)
@@ -17946,6 +18007,7 @@ class Template extends Model
 ## analisi_dettagliata
 
 *Consolidated from: `analisi_dettagliata.md`*
+
 
 ## 1. Analisi delle Soluzioni di Template Email
 
@@ -18564,6 +18626,7 @@ class TemplatePreview extends Component
 
 *Consolidated from: `analisi_dettagliata-architettura-struttura.md`*
 
+
 ## 1. Architettura del Sistema
 
 ### 1.1 Struttura del Modulo
@@ -19085,6 +19148,7 @@ return [
 ## analisi_dettagliata_2
 
 *Consolidated from: `analisi_dettagliata-modelli-relazioni.md`*
+
 
 ## 2. Modelli e Relazioni
 
@@ -19731,6 +19795,7 @@ Schema::create('template_analytics', function (Blueprint $table) {
 ## analisi_dettagliata_3
 
 *Consolidated from: `analisi_dettagliata-servizi-core.md`*
+
 
 ## 3. Servizi Core
 
@@ -20381,6 +20446,7 @@ protected function updateAnalytics(string $messageId, string $event): void
 ## analisi_dettagliata_4
 
 *Consolidated from: `analisi_dettagliata-integrazione-filament.md`*
+
 
 ## 4. Integrazione con Filament
 
@@ -21071,6 +21137,7 @@ class TemplateTestPage extends Page
 ## analisi_dettagliata_5
 
 *Consolidated from: `analisi_dettagliata-testing-parte.md`*
+
 
 ## 5. Testing
 
@@ -21893,6 +21960,7 @@ class WebhookControllerTest extends TestCase
 
 *Consolidated from: `analisi_dettagliata-monitoraggio-analytics.md`*
 
+
 ## 6. Monitoraggio e Analytics
 
 ### 6.1 Logging
@@ -22515,6 +22583,7 @@ class AnalyticsExporter
 ## analisi_dettagliata_7
 
 *Consolidated from: `analisi_dettagliata-manutenzione-backup.md`*
+
 
 ## 7. Manutenzione e Backup
 
@@ -23164,6 +23233,7 @@ class MaintainTemplatesCommand extends Command
 
 *Consolidated from: `analisi_dettagliata-finali-parte.md`*
 
+
 ## 8. Note Finali
 
 ### 8.1 Best Practices
@@ -23388,6 +23458,7 @@ Il modulo è progettato per essere estensibile e personalizzabile, permettendo l
 ## analisiettagliata-2
 
 *Consolidated from: `analisiettagliata-modelli-relazioni.md`*
+
 
 ## 2. Modelli e Relazioni
 
@@ -24036,6 +24107,7 @@ Schema::create('template_analytics', function (Blueprint $table) {
 ## analisiettagliata-3
 
 *Consolidated from: `analisiettagliata-servizi-core.md`*
+
 
 ## 3. Servizi Core
 
@@ -24686,6 +24758,7 @@ protected function updateAnalytics(string $messageId, string $event): void
 ## analisiettagliata-4
 
 *Consolidated from: `analisiettagliata-integrazione-filament.md`*
+
 
 ## 4. Integrazione con Filament
 
@@ -25376,6 +25449,7 @@ class TemplateTestPage extends Page
 ## analisiettagliata-5
 
 *Consolidated from: `analisiettagliata-testing-parte.md`*
+
 
 ## 5. Testing
 
@@ -26198,6 +26272,7 @@ class WebhookControllerTest extends TestCase
 
 *Consolidated from: `analisiettagliata-monitoraggio-analytics.md`*
 
+
 ## 6. Monitoraggio e Analytics
 
 ### 6.1 Logging
@@ -26820,6 +26895,7 @@ class AnalyticsExporter
 ## analisiettagliata-7
 
 *Consolidated from: `analisiettagliata-manutenzione-backup.md`*
+
 
 ## 7. Manutenzione e Backup
 
@@ -27469,6 +27545,7 @@ class MaintainTemplatesCommand extends Command
 
 *Consolidated from: `analisiettagliata-finali-parte.md`*
 
+
 ## 8. Note Finali
 
 ### 8.1 Best Practices
@@ -27693,6 +27770,7 @@ Il modulo è progettato per essere estensibile e personalizzabile, permettendo l
 ## analisiettagliata
 
 *Consolidated from: `analisiettagliata.md`*
+
 
 ## 1. Analisi delle Soluzioni di Template Email
 

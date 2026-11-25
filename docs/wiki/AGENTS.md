@@ -93,6 +93,22 @@ Themes/{Name}/docs/llm-wiki/
 **Required Schema**:
 
 ```yaml
+---
+qmd: "AGENTS"
+issues: []
+discussions: []
+title: "Descriptive Title"
+type: concept  # concept | entity | source | comparison | decision | troubleshooting
+sources: ["raw/articles/source-filename.md"]
+confidence: high  # high | medium | low
+created: 2026-04-15
+updated: 2026-04-15
+tags: [tag1, tag2]
+related:
+  - concepts/related-concept.md
+  - entities/some-entity.md
+---
+=======
 ```
 
 **Field Definitions**:
@@ -139,6 +155,126 @@ Themes/{Name}/docs/llm-wiki/
   - ✅ `docs: ingest karpathy-llm-wiki article`
   - ✅ `docs: lint wiki - resolve contradictions in prediction market concepts`
 ---
+---
+  - ✅ `docs: lint wiki - resolve contradictions in prediction market concepts`
+  - ✅ `docs: lint wiki - resolve contradictions in forecast market concepts`
+  - ✅ `docs: query synthesis - LLM wiki integration with Laraxot`
+  - ❌ `updated wiki`
+
+### Rule 7: DRY Knowledge
+
+- **NEVER** duplicate content across pages
+- Each concept gets EXACTLY ONE page
+- Link to concepts, don't re-explain them
+- Example: `concepts/lmsr-mechanics.md` is linked from 10 pages, not copy-pasted 10 times
+
+## Workflow: Ingest
+
+**Trigger**: User says `"ingest {path-to-raw-file}"` or `"ingest all in raw/articles"`
+
+### Steps:
+
+1. **Read Source**
+   ```
+   Read file from: docs/raw/{articles|papers|repos|data}/filename.md
+   ```
+
+2. **Extract Knowledge**
+   - Identify key concepts (create pages in `wiki/concepts/`)
+   - Identify entities (people, orgs, modules) (create pages in `wiki/entities/`)
+   - Identify data points, patterns, decisions
+
+3. **Create/Update Wiki Pages**
+   - For each concept: create or update `wiki/concepts/{concept-name}.md`
+   - For each entity: create or update `wiki/entities/{entity-name}.md`
+   - Create source summary: `wiki/sources/{source-filename}.md`
+   - **CRITICAL**: Check if concept page already exists → UPDATE it, don't duplicate
+
+4. **Update Index**
+   - Add new entries to `wiki/index.md` under appropriate categories
+   - Include one-line summary for each new page
+
+5. **Update Log**
+   ```markdown
+   ## [2026-04-15] ingest | {Source Title}
+   - Created: concepts/new-concept.md
+   - Updated: entities/existing-entity.md
+   - Created: sources/source-filename.md
+   - Updated: index.md, log.md
+   ```
+
+6. **Commit Changes**
+   ```bash
+   git add docs/wiki
+   git commit -m "docs: ingest {source-filename}"
+   git push
+   ```
+
+### Example:
+
+```
+User: "ingest docs/raw/articles/karpathy-llm-wiki.md"
+
+LLM Agent Actions:
+1. Read docs/raw/articles/karpathy-llm-wiki.md
+2. Extract concepts:
+   - LLM Wiki architecture (3-layer model)
+   - Ingest/Query/Lint workflows
+   - Tool chain (Obsidian, qmd, Marp)
+3. Create pages:
+   - wiki/concepts/llm-wiki-architecture.md
+   - wiki/concepts/ingest-query-lint-workflows.md
+   - wiki/entities/andrej-karpathy.md
+   - wiki/sources/karpathy-llm-wiki.md
+4. Update wiki/index.md with new entries
+5. Append to wiki/log.md
+6. Commit and push
+```
+
+## Workflow: Query
+
+**Trigger**: User asks a question that requires wiki synthesis
+
+### Steps:
+
+1. **Search Index**
+   ```
+   Read wiki/index.md to find relevant categories and pages
+   ```
+
+2. **Read Relevant Pages**
+   ```
+   Read all matching wiki/*.md files
+   Identify key takeaways, data points, contradictions
+   ```
+
+3. **Synthesize Answer**
+   - Compose answer using wiki content
+   - **ALWAYS cite specific pages**: "According to [page-name.md](path/to/page.md)..."
+   - Include multiple perspectives if pages disagree
+   - Never fabricate information not in wiki
+
+4. **File High-Value Insights**
+   - If query reveals new connections → create `wiki/comparisons/` page
+   - If query resolves ambiguity → create `wiki/decisions/` page
+   - If query solves problem → create `wiki/troubleshooting/` page
+
+5. **Update Cross-References**
+   - Add links between pages that should reference each other
+   - Update index.md if new pages were created
+
+6. **Commit Changes** (if any pages were created/updated)
+   ```bash
+   git add docs/wiki
+   git commit -m "docs: query synthesis - {query-topic}"
+   git push
+   ```
+
+### Example:
+
+```
+---
+=======
 ### Rule 7: DRY Knowledge
 ## Workflow: Ingest
 ### Steps:
@@ -412,6 +548,20 @@ git merge --no-ff wiki-experiments  # Preserve experiment history
 ### Example: Valid Wiki Page
 
 ```markdown
+---
+title: "LMSR Market Mechanics"
+type: concept
+sources: ["raw/articles/karpathy-llm-wiki.md", "raw/papers/lmsr-original.pdf"]
+confidence: high
+created: 2026-04-15
+updated: 2026-04-15
+tags: [forecast-market, lmsr, market-mechanics, algorithmic-trading]
+related:
+  - concepts/forecast-market-design.md
+  - entities/forecast-module.md
+  - sources/karpathy-llm-wiki.md
+---
+=======
 
 # LMSR Market Mechanics
 
@@ -443,6 +593,71 @@ Logarithmic Market Scoring Rule (LMSR) is the core pricing mechanism...
 - [[lmsr-mechanics]] - Logarithmic Market Scoring Rule pricing algorithm
 - [[prediction-market-design]] - Market clarity, resolution trust, calibration principles
 ---
+---
+- [[prediction-market-design]] - Market clarity, resolution trust, calibration principles
+- [[forecast-market-design]] - Market clarity, resolution trust, calibration principles
+
+## Entities
+
+- [[andrej-karpathy]] - Creator of LLM Wiki pattern
+- [[predict-module]] - Laraxot module for prediction markets
+---
+---
+- [[predict-module]] - Laraxot module for prediction markets
+- [[forecast-module]] - Laraxot module for forecast markets
+
+## Sources
+
+- [[karpathy-llm-wiki]] - Summary of Karpathy's LLM Wiki gist
+
+## Decisions
+
+- [[use-volt-over-livewire]] - Decision to use Volt for CMS pages
+
+## Troubleshooting
+
+- [[container-loop-corrupted-view-cache]] - Fix for corrupted Laravel view cache
+```
+
+### Example: Log.md Entry
+
+```markdown
+# Wiki Activity Log
+
+## [2026-04-15] ingest | Karpathy LLM Wiki Article
+- Created: concepts/llm-wiki-architecture.md
+- Created: entities/andrej-karpathy.md
+- Created: sources/karpathy-llm-wiki.md
+- Updated: index.md, log.md
+- Commit: docs: ingest karpathy-llm-wiki article
+
+## [2026-04-15] query | LMSR mechanics explanation
+- Read: concepts/lmsr-mechanics.md, entities/predict-module.md
+---
+---
+- Read: concepts/lmsr-mechanics.md, entities/predict-module.md
+- Read: concepts/lmsr-mechanics.md, entities/forecast-module.md
+- Created: comparisons/lmsr-vs-order-book-mechanics.md
+- Commit: docs: query synthesis - LMSR vs order book mechanics
+
+## [2026-04-15] lint | Weekly health check
+- Resolved: 1 contradiction in prediction market concepts
+---
+---
+- Resolved: 1 contradiction in prediction market concepts
+- Resolved: 1 contradiction in forecast market concepts
+- Added: 3 cross-references to orphan pages
+- Archived: 1 stale source (old-filament-guide.md)
+- Commit: docs: lint wiki - resolve contradictions and archive stale sources
+```
+
+## Related Documentation
+
+- [Token Efficiency Religion](../token-efficiency-religion.md)
+- [Documentation Standards](../rules/docs-standards.md)
+- [Multi-Agent Collaboration](../multi_agent_collaboration.md)
+- [Karpathy's Original Gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
+=======
 ## Entities
 ## Sources
 ## Decisions

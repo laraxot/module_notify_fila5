@@ -3,7 +3,7 @@ title: "path conventions"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "path conventions"
 issues: []
 discussions: []
@@ -30,12 +30,16 @@ discussions: []
    - `Modules/Notify/App/Datas/` (ERRATO)
    - `Modules/Notify/app/` (CORRETTO)
    - `Modules/Notify/App/` (ERRATO)
+   - `Modules/Notify/app/` (CORRETTO)
+   - `Modules/Notify/App/` (ERRATO)
 
 3. **Struttura Directory Actions**
    - `Modules/Notify/app/Actions/` (CORRETTO)
    - `Modules/Notify/App/Actions/` (ERRATO)
 
 4. **Struttura Directory Datas**
+   - `Modules/Notify/app/Datas/` (CORRETTO)
+   - `Modules/Notify/App/Datas/` (ERRATO)
    - `Modules/Notify/app/Datas/` (CORRETTO)
    - `Modules/Notify/App/Datas/` (ERRATO)
 
@@ -51,6 +55,10 @@ discussions: []
 ## Errori Comuni da Evitare
 
 1. **Mai utilizzare la "A" maiuscola nel percorso fisico della directory app**
+   - ✅ CORRETTO: `Modules/Notify/app/Actions/`
+   - ❌ ERRATO: `Modules/Notify/App/Actions/`
+   - ✅ CORRETTO: `Modules/Notify/app/Actions/`
+   - ❌ ERRATO: `Modules/Notify/App/Actions/`
    - ✅ CORRETTO: `Modules/Notify/app/Actions/`
    - ❌ ERRATO: `Modules/Notify/App/Actions/`
 

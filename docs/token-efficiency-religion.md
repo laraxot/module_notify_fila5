@@ -26,7 +26,24 @@ discussions: []
 **Category**: AI Efficiency / System / Religion  
 **Audience**: All AI agents + developers
 
+---
+
+title: "token efficiency religion"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "token efficiency religion"
+issues: []
+discussions: []
 ## LA REGOLA AUREA
+
+**Massimizzare risultato, minimizzare token.**  
+**Ogni token sprecato e un furto.**  
+**Sempre.**  
+**Senza eccezioni.**
+
+---
 
 ## Perche (Filosofia Profonda)
 

@@ -3,7 +3,7 @@ title: "database mail"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "database mail"
 issues: []
 discussions: []
@@ -22,8 +22,34 @@ Il file `routes/web.php` del modulo Notify **deve rimanere vuoto**.
 - [structure.md](structure.md#regola-sulle-rotte)
 - [grapesjs-filament.md](grapesjs-filament.md#regola-sulle-rotte)
 
+---
+
+title: "database mail"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "database mail"
+issues: []
+discussions: []
 ## Collegamenti correlati
+- [Regola sulle rotte vuote in structure.md](structure.md#regola-sulle-rotte)
+- [Regola sulle rotte vuote in grapesjs-filament.md](grapesjs-filament.md#regola-sulle-rotte)
+
 ## Panoramica
+
+Un sistema di gestione email basato su database che permette di:
+- Memorizzare i template delle email nel database
+- Gestire i template tramite interfaccia Filament
+- Associare i template a eventi Laravel
+- Supportare traduzioni multiple
+- Utilizzare un editor WYSIWYG per la creazione dei template
+- Gestire variabili dinamiche nei template
+- Tracciare lo stato di invio delle email
+- Personalizzare layout, branding e allegati
+- Gestire log invii, errori e retry
+
+---
 
 ## Analisi comparativa plugin & pacchetti
 

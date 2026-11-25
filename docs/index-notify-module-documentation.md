@@ -2,6 +2,7 @@
 title: "index notify module documentation"
 created: 2026-11-23
 updated: 2026-11-23
+qmd: "notify"
 ---
 
 # Notify Module Documentation

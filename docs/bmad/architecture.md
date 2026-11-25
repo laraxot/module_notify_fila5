@@ -4,6 +4,7 @@ type: architecture
 tags: [notify, architecture, module-boundary, models, resources, channels]
 created: 2026-09-28
 updated: 2026-11-23
+updated: 2026-11-23
 qmd: "Notify architettura componenti modelli risorse canali provider"
 related:
   - ./README.md
@@ -222,4 +223,5 @@ status: draft
 - [Epic channels](./epics/notification-channels.epic.md)
 - [Quick reference](./quick-reference.md)
 - [Setup guide](./setup-guide.md)
+- [BMAD method (Xot)](../wiki/bmad-method.md)
 - [BMAD method (Xot)](../wiki/bmad-method.md)

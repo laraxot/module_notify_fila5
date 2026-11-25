@@ -5,6 +5,7 @@ tags: [notify, docs, best-practices, translation, conventions, clarification]
 module: Notify
 created: 2026-07-20
 updated: 2026-11-23
+updated: 2026-07-20
 qmd: "notify documentazione best practices translation conventions clarification chiarimento sulle convenzioni di traduzione nel modulo notify frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"

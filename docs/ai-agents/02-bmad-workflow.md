@@ -14,7 +14,32 @@ discussions: []
 **Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
 **Related**: [01-GSD-WORKFLOW.md](01-gsd-workflow.md) — GSD Method
 
+---
+
+title: "02 bmad workflow"
+**Part of**: [00-index.md](00-index.md) — AI Agents Coordination  
+**Related**: [01-gsd-workflow.md](01-gsd-workflow.md) — GSD Method
+
+---
+
+title: "02 BMAD WORKFLOW"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "02 bmad workflow"
+issues: []
+discussions: []
 ## 📋 Overview
+
+BMAD is an AI-driven agile development framework with 12+ specialized agents.
+
+**Philosophy**:
+- AI agents as **expert collaborators**, not replacements
+- Structured process to bring out **your best thinking**
+- 100% free and open source
+
+---
 
 ## 🔧 Installation
 

@@ -14,7 +14,31 @@ discussions: []
 
 ## Data: {{ date('Y-m-d H:i:s') }}
 
+---
+
+title: "ANALISI COLORI HEADER FOOTER"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "ANALISI COLORI HEADER FOOTER"
+issues: []
+discussions: []
 ## 🎯 Problema Identificato
+
+**URL Reference**: https://italia.github.io/design-comuni-pagine-statiche/sito/homepage.html  
+**FixCity**: http://fixcity.local/it/tests/homepage
+**Notify**: http://laraxot.local/it/tests/homepage
+
+**Differenze Principali**:
+1. ❌ Header: Colori non corretti
+2. ❌ Footer: Struttura e colori errati
+3. ❌ Hero: Layout non allineato
+4. ❌ Governance: Card non conformi
+5. ❌ Events: Calendar non Bootstrap Italia
+6. ❌ Topics: Card non corrette
+
+---
 
 ## 1. HEADER - Bootstrap Italia Reference
 

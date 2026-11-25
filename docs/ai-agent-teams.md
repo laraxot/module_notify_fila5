@@ -4,6 +4,7 @@ type: concept
 tags: [agent, teams]
 created: 2026-07-14
 updated: 2026-11-23
+updated: 2026-07-14
 qmd: "ai-agent-teams ai agent teams - coordination hub"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -14,6 +15,7 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -83,6 +85,7 @@ Multiple AI agents (Qwen, Claude, Cursor, etc.) are working on the same FixCity 
 
 **Current Tasks**:
 - ✅ Update `bashscripts/docs/ai/` with sync rules
+- ✅ Update AGENTS.md with commit/push rules
 - ✅ Update AGENTS.md with commit/push rules
 - ✅ Update .windsurfrules
 - ⏳ Sync `.github/` with `bashscripts/ai/.github/`

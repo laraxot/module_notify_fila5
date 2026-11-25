@@ -497,6 +497,7 @@ pages/tests/amministrazione.blade.php # SBAGLIATO
 - [ ] `npm install` executed
 - [ ] `npm run build` executed
 - niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+- [ ] `public_html/themes/<Tema>` e' un symlink a `laravel/Themes/<Tema>/public` (`npm run copy` dismesso)
 - [ ] Manifest exists: `public_html/themes/{theme}/manifest.json`
 
 ### Blade Components

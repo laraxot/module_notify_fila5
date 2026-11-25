@@ -22,6 +22,7 @@ use Modules\Notify\Events\MailDeliveryEventReceived;
  * e poi sospende l'URL. 401 solo se il token non coincide con `notify.notify.mailjet_webhook_token`.
  *
  * @see docs/contracts/handle-mailjet-events-action.md
+ *
  * @contract docs/contracts/handle-mailjet-events-action.md
  */
 final class HandleMailjetEventsAction

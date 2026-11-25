@@ -17,7 +17,24 @@ discussions: []
 **Category**: Architecture / Religion / i18n  
 **Audience**: All developers + AI agents
 
+---
+
+title: "translation namespace religion"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "translation namespace religion"
+issues: []
+discussions: []
 ## LA REGOLA AUREA
+
+**Le traduzioni sono organizzate per DOMINIO, non per componente UI.**
+
+**DOMINIO** = `ticket`, `user`, `order` (cosa fa il business)  
+**NON COMPONENTE** = `create_ticket_wizard`, `edit_form`, `list_view` (come lo mostri)
+
+---
 
 ## Perche (Filosofia Profonda)
 

@@ -3,7 +3,7 @@ title: "missing features analysis"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "missing features analysis"
 issues: []
 discussions: []
@@ -244,3 +244,15 @@ Nessuna funzionalità critica mancante - il modulo Notify è ben implementato
 - [Modulo <nome progetto>](../<nome progetto>/docs/README.md)
 - [Modulo Limesurvey](../limesurvey/docs/README.md)
 - [Notify README](./README.md)
+
+---
+
+title: "missing features analysis"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "missing features analysis"
+issues: []
+discussions: []
+**Prossima Revisione**: [DATE]

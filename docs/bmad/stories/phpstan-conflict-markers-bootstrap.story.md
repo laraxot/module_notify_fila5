@@ -6,13 +6,14 @@ module: Notify
 epic: quality
 story_id: phpstan-conflict-markers-bootstrap
 created: 2026-11-16
-updated: 2026-11-16
+updated: 2026-11-24
 tags: [notify, phpstan, git-conflict, bootstrap]
-qmd: "notify conflict markers php MailTemplateVersion lang phpstan bootstrap"
+qmd: "notify conflict markers php MailTemplateVersion lang phpstan bootstrap parse-bad"
 related:
   - ./netfun-conflict-markers.story.md
   - ./git-status-fleet-merge-markers-notify.story.md
   - ../../../Xot/docs/bmad/stories/phpstan-conflict-markers-bootstrap.story.md
+  - ../../../Xot/docs/bmad/stories/phpstan-modules-zero-swarm.story.md
   - ../../../Job/docs/bmad/stories/phpstan-conflict-markers-bootstrap.story.md
 ---
 
@@ -64,3 +65,25 @@ Debito docs: ~53 `.md` con marker + duplicati UPPER/kebab (`ARCHITECTURE_ANALYSI
 
 - Comando: `php -d memory_limit=2G ./vendor/bin/phpstan analyse Modules/Notify`
 - Exit: **0** — errori: **0**
+
+## Diario 2026-11-24e (parse-bad bootstrap)
+
+**Perché.** Marker `<<<<<<<` nested HEAD/laraxot/dev nei PHP Notify facevano
+fallire il parser durante `discoverClusters` → bootstrap PHPStan FAIL
+(`unexpected token "<<"`). Lista operativa: `/tmp/ptvx-phpstan/parse-bad.txt`.
+
+**Scelta.** Source-first: preservare funzionalità runtime (docblock `@see`,
+trait usati, array lang espansi una chiave/riga). Per `lang/en/template.php`:
+mirror struttura `lang/it/template.php` + stringhe EN + campi modello
+`body_text`/`body_html`/`preview_data`. Activity tests già senza marker.
+
+**Gate**
+
+| Check | Esito |
+|-------|--------|
+| marker `<<<<<<<` in Notify/Activity `*.php` | 0 |
+| `token_get_all` / `php -l` su parse-bad | tutti OK |
+| bootstrap Kernel | **BOOT_OK** |
+| cold5 `/tmp/ptvx-phpstan/modules-cold5.json` | `errors=0`, `file_errors=9` (Tenant/User fuori scope; Notify assente) |
+
+Lock: `bashscripts/lock/lock.sh laravel/Modules/Notify` → unlock a chiusura.

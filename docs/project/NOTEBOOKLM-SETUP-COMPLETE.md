@@ -16,7 +16,30 @@ discussions: []
 **Status**: ✅ **INSTALLED & READY**  
 **Last Updated**: 2026-03-30
 
+---
+
+title: "NOTEBOOKLM SETUP COMPLETE"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "NOTEBOOKLM SETUP COMPLETE"
+issues: []
+discussions: []
 ## Cos'è NotebookLM
+
+**Google NotebookLM** è un AI research assistant che:
+
+- ✅ Fornisce risposte **source-grounded** (solo dai tuoi documenti)
+- ✅ Riduce drasticamente le allucinazioni
+- ✅ Supporta 50+ fonti per notebook (PDF, docs, website, GitHub, YouTube)
+- ✅ Genera risposte con citazioni
+- ✅ È gratuito (Google account richiesto)
+- ✅ Usa Gemini 2.5 come motore AI
+
+**Importante**: NotebookLM **NON ha API pubbliche** - questo skill usa browser automation.
+
+---
 
 ## Architettura
 
@@ -186,9 +209,9 @@ Result: Gemini connects info from multiple docs
 Sources:
   - agents.md
   - laravel/agents.md
-  - .planning/project.md
+  - .planning/PROJECT.md
   - .planning/config.json
-  - notify_improvement_plan.md
+  - NOTIFY_IMPROVEMENT_PLAN.md
 ```
 
 **Notebook 2: Module Documentation**
@@ -206,7 +229,7 @@ Sources:
 Sources:
   - laravel/Themes/docs/README.md
   - laravel/Themes/Sixteen/docs/
-  - .planning/theme_context.md
+  - .planning/THEME_CONTEXT.md
 ```
 
 **Notebook 4: Technical Guides**

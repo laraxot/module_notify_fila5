@@ -2,6 +2,7 @@
 title: "excellence year note snake"
 created: 2026-11-23
 updated: 2026-11-23
+qmd: "excellence year note snake"
 ---
 
 # 🏆 FIXCITY - ECCELLENZA 2025

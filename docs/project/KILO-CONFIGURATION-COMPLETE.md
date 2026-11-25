@@ -16,7 +16,33 @@ discussions: []
 **Config File**: `.kilo/kilo.jsonc` (symlink → `bashscripts/ai/.agents/kilo.jsonc`)  
 **Schema**: https://app.kilo.ai/config.json
 
+---
+
+title: "KILO CONFIGURATION COMPLETE"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "KILO CONFIGURATION COMPLETE"
+issues: []
+discussions: []
 ## Cos'è Kilo Code
+
+**Kilo Code** (ora **OpenCode**) è un AI coding assistant open source che:
+
+- ✅ Supporta 500+ modelli AI (Claude, GPT-4, Gemini, etc.)
+- ✅ Lavora con qualsiasi provider (OpenAI, Anthropic, Google)
+- ✅ È gratuito e open source
+- ✅ Supporta MCP (Model Context Protocol)
+- ✅ Ha interfaccia TUI (Terminal)
+- ✅ Supporta agenti e workflow personalizzati
+
+**Links**:
+- **Docs**: https://opencode.ai/docs
+- **GitHub**: https://github.com/anomalyco/opencode
+- **Schema**: https://app.kilo.ai/config.json
+
+---
 
 ## Configurazione Notify
 

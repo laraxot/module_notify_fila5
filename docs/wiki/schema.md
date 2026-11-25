@@ -16,13 +16,43 @@ Questo file è il "AGENTS.md" della wiki: istruzioni per l'LLM su come mantenere
 
 Questo file è il "AGENTS.md" della wiki: istruzioni per l'LLM su come mantenere la wiki.
 
+---
+
+title: "schema"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "schema"
+issues: []
+discussions: []
 ## Regole Fondamentali
+
 ### R1 — Raw è Immutabile
+I file in `docs/` (il "raw") **non vengono mai modificati** durante operazioni wiki.
+Si leggono, si sintetizzano, si linkano. Mai editare direttamente.
+
 ### R2 — Wiki è Proprietà dell'LLM
+I file in `docs/wiki/` vengono **creati e aggiornati** dall'LLM.
+L'umano li può leggere e correggere, ma la manutenzione è delegata all'LLM.
+
 ### R3 — Log è Append-Only
+`log.md` si aggiunge soltanto. Non si modificano voci precedenti.
+Formato entry: `## [YYYY-MM-DD] Operazione — Descrizione`
+
 ### R4 — Index è la Porta d'Ingresso
+`index.md` viene letto **per primo** in ogni sessione.
+Ogni nuova pagina wiki **deve essere registrata** in `index.md`.
+
 ### R5 — Wikilink per Cross-Reference
+Usare sintassi `[[PageName]]` o link markdown `[text](./path.md)`.
+Ogni pagina deve avere almeno un link in entrata (niente pagine orfane).
+
 ### R6 — Una Pagina per Entità
+No duplicati. Se esiste già una pagina per un concetto, aggiornarla.
+Prima di creare una nuova pagina, cercare in `index.md`.
+
+---
 
 ## Formato Pagina Wiki
 

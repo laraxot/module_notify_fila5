@@ -3,7 +3,7 @@ title: "iflow stack"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "iflow stack"
 issues: []
 discussions: []
@@ -13,7 +13,27 @@ discussions: []
 
 Stack tecnologico del progetto.
 
+---
+
+title: "iflow stack"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "iflow stack"
+issues: []
+discussions: []
 ## Backend
+
+| Tecnologia | Descrizione |
+|-----------|-------------|
+| PHP 8.2+ | Strict types obbligatorio |
+| Laravel 11+ | Con architettura modulare Laraxot |
+| Filament v4 | Per il backoffice |
+| PHPStan Level 10 | Per qualità codice |
+| Pest PHP | Per test unitari |
+
+---
 
 ## Frontend
 

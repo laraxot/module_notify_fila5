@@ -15,9 +15,33 @@ discussions: []
 **Durata**: ~35 minuti  
 **Status**: ✅ BUILDERS IMPLEMENTATI | ⚠️ PIVOT DA REFACTORARE
 
+---
+
+title: "implementazione builders report"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "implementazione builders report"
+issues: []
+discussions: []
 ## 📊 RISULTATI IMPLEMENTAZIONE
+
 ### ✅ Builders Creati (3 file)
+
+| Builder | File | Metodi | Status |
+|---------|------|--------|--------|
+| **ColumnBuilder** | `Xot/app/Filament/Builders/ColumnBuilder.php` | 25+ | ✅ COMPLETO |
+| **FilterBuilder** | `Xot/app/Filament/Builders/FilterBuilder.php` | 15+ | ✅ COMPLETO |
+| **ActionPresets** | `Xot/app/Filament/Presets/ActionPresets.php` | 10+ | ✅ COMPLETO |
+
 ### 📝 Esempi Refactorati
+
+| File | Prima | Dopo | Riduzione |
+|------|-------|------|-----------|
+| **ListContacts** | 51 linee | 50 linee | -2% (più leggibile) |
+
+---
 
 ## 🔧 COLUMN BUILDER - Metodi Implementati
 

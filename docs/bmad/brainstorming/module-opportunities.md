@@ -5,6 +5,7 @@ status: active
 module: Notify
 created: 2026-09-28
 updated: 2026-11-23
+updated: 2026-09-28
 qmd: "Notify brainstorming rischi opportunità domande aperte"
 ---
 # Notify — brainstorming

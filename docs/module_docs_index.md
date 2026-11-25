@@ -16,7 +16,26 @@ discussions: []
 **Status:** ✅ **Active**  
 **Total Docs:** 7,137+ markdown files  
 
+---
+
+title: "module docs index"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "module docs index"
+issues: []
+discussions: []
 ## 🎯 Purpose
+
+Questo documento crea un **sistema di indicizzazione centrale** con collegamenti bidirezionali tra:
+- ✅ Documentazione moduli (6,812 file)
+- ✅ Documentazione temi (325 file)
+- ✅ BMad documentation (9 file)
+- ✅ Project documentation (153 file)
+- ✅ Rules, memories, skills
+
+---
 
 ## 📚 Documentation Hierarchy
 

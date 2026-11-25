@@ -3,7 +3,7 @@ title: "cyclomatic complexity report"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "cyclomatic complexity report"
 issues: []
 discussions: []
@@ -14,7 +14,27 @@ discussions: []
 **Generated:** 2025-10-01 19:44:11  
 **Analyzer:** Super Mucca 🐮
 
+---
+
+title: "cyclomatic complexity report"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "cyclomatic complexity report"
+issues: []
+discussions: []
 ## 📊 Summary Statistics
+
+| Metric | Value |
+|--------|-------|
+| Total PHP Files | 476 |
+| Total Lines of Code | 38780 |
+| Total Classes/Traits/Interfaces | 270 |
+| Total Methods | 988 |
+| High Complexity Methods (>10) | 1 |
+
+---
 
 ## 🎯 Cyclomatic Complexity Overview
 
@@ -79,6 +99,7 @@ These methods should be considered for refactoring:
 6. **State Pattern**: For complex state-dependent behavior
 
 ### Priority:
+
 
 ---
 

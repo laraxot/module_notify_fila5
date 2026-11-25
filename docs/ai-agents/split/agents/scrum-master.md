@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
+updated: 2026-11-23
 qmd: "scrum master"
 issues: []
 discussions: []
@@ -71,4 +72,20 @@ dependencies:
     - story-tmpl.yaml
 ```
 
+
+---
+
+title: "scrum master"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "scrum master"
+issues: []
+discussions: []
 ## Cross-References
+
+- ← [Agents Index](index.md) — All 10 BMad agents
+- ← [Tasks Index](../../tasks/index.md) — 22 reusable tasks
+- ← [Main AI Docs Index](../index.md) — Master index
+- ← [../../../../agents.md](../../../../../../../../agents.md) — Original source

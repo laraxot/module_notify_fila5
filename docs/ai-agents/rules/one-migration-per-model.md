@@ -200,6 +200,8 @@ Tutto il resto è **RUMORE**.
 
 ### AI Agents Docs
 - **[Rules Index](00-index.md)** - All rules
+- **[Rules Index](00-index.md)** - All rules
+- **[DRY Principle](../../dry-kiss.md)** - DRY + KISS
 - **[DRY Principle](../../dry-kiss.md)** - DRY + KISS
 - **[Translation Structure](translation-structure-5-levels.md)** - 5 levels rule
 

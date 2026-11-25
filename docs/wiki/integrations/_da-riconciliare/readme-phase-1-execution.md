@@ -14,6 +14,7 @@ related:
   - "./absolute-completion-notify-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -279,6 +280,12 @@ Before starting your subtask:
 
 **Executor #2**:
 - [ ] read executor-2-subtasks-3-4.md
+- [ ] Read SUBTASK-2-ANALYSIS-WORKFLOW.md
+- [ ] Have template ready: PHASE-1-FINDINGS-TEMPLATE.md
+- [ ] Understand gap categorization (HIGH/MEDIUM/LOW)
+
+**Executor #2**:
+- [ ] Read EXECUTOR-2-SUBTASKS-3-4.md
 - [ ] Understand blade template structure
 - [ ] Know JSON requirements
 - [ ] Have translation keys checklist ready
@@ -294,6 +301,13 @@ Before starting your subtask:
 - **blade fixes**: executor-2-subtasks-3-4.md
 - **analysis**: subtask-2-analysis-workflow.md
 - **status**: phase-1-execution-status.md
+- **Strategy**: PHASE-1-STRATEGY.md
+- **Execution**: GSD-PHASE-1-EXECUTION.md
+- **Tools**: bashscripts/docs/html/index.md
+- **Blade fixes**: EXECUTOR-2-SUBTASKS-3-4.md
+- **Analysis**: SUBTASK-2-ANALYSIS-WORKFLOW.md
+- **Status**: PHASE-1-EXECUTION-STATUS.md
+
 **Common Questions**:
 - "Why this approach?" → PHASE-1-STRATEGY.md § Executive Summary
 - "What's my task?" → Your role guide above
@@ -655,6 +669,12 @@ Before starting your subtask:
 
 **Executor #2**:
 - [ ] read executor-2-subtasks-3-4.md
+- [ ] Read SUBTASK-2-ANALYSIS-WORKFLOW.md
+- [ ] Have template ready: PHASE-1-FINDINGS-TEMPLATE.md
+- [ ] Understand gap categorization (HIGH/MEDIUM/LOW)
+
+**Executor #2**:
+- [ ] Read EXECUTOR-2-SUBTASKS-3-4.md
 - [ ] Understand blade template structure
 - [ ] Know JSON requirements
 - [ ] Have translation keys checklist ready
@@ -670,6 +690,13 @@ Before starting your subtask:
 - **blade fixes**: executor-2-subtasks-3-4.md
 - **analysis**: subtask-2-analysis-workflow.md
 - **status**: phase-1-execution-status.md
+- **Strategy**: PHASE-1-STRATEGY.md
+- **Execution**: GSD-PHASE-1-EXECUTION.md
+- **Tools**: bashscripts/docs/html/index.md
+- **Blade fixes**: EXECUTOR-2-SUBTASKS-3-4.md
+- **Analysis**: SUBTASK-2-ANALYSIS-WORKFLOW.md
+- **Status**: PHASE-1-EXECUTION-STATUS.md
+
 **Common Questions**:
 - "Why this approach?" → PHASE-1-STRATEGY.md § Executive Summary
 - "What's my task?" → Your role guide above

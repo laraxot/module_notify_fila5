@@ -5,6 +5,7 @@ status: active
 module: Notify
 updated: 2026-11-23
 created: 2026-11-23
+qmd: "user manual manuale utente notify"
 ---
 
 # Manuale utente Notify

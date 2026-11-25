@@ -17,8 +17,49 @@ discussions: []
 **PHPStan**: ✅ level 10 (0 errori)
 **Filament**: ✅ 4.x Compatibile
 
+---
+
+title: "roadmap conflict"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "roadmap conflict"
+issues: []
+discussions: []
 ## 🎯 MODULE OVERVIEW
+
+Il modulo **Notify** gestisce tutto il sistema di notifiche della piattaforma FixCity, inclusa la gestione delle notifiche in-app, email, SMS, push notifications e l'integrazione con servizi di terze parti.
+
 ### 🏗️ Architettura Modulo
+```
+Notify Module
+├── 📧 Notification Channels (Core)
+│   ├── Email Notifications
+│   ├── In-App Notifications
+│   ├── SMS Notifications
+│   └── Push Notifications
+│
+├── 🎯 Notification Management
+│   ├── Notification Templates
+│   ├── Notification Scheduling
+│   ├── Notification Preferences
+│   └── Notification History
+│
+├── 🔧 Integration Services
+│   ├── Email Service Integration
+│   ├── SMS Service Integration
+│   ├── Push Service Integration
+│   └── Webhook Integration
+│
+└── 📊 Analytics & Reporting
+    ├── Delivery Analytics
+    ├── Engagement Metrics
+    ├── Performance Reports
+    └── A/B Testing
+```
+
+---
 
 ## ✅ COMPLETED FEATURES
 

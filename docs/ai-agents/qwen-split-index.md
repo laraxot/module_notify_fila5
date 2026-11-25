@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
+updated: 2026-11-23
 qmd: "qwen split index"
 issues: []
 discussions: []
@@ -25,6 +26,7 @@ discussions: []
 
 ## 🔗 Collegamento
 
+- [QWEN.md originale](../../qwen.md)
 - [QWEN.md originale](../../qwen.md)
 - [Index principale](./index.md)
 

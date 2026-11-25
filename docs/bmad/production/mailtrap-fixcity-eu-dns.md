@@ -4,6 +4,7 @@ type: bmad-production-runbook
 status: verified-dns-gap
 updated: 2026-11-23
 created: 2026-11-23
+qmd: "mailtrap fixcity eu dns production fixcityeu"
 ---
 
 # Stato verificato

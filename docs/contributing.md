@@ -3,7 +3,7 @@ title: "contributing"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "contributing"
 issues: []
 discussions: []
@@ -23,7 +23,21 @@ First off, thank you for considering contributing to FixCity! 🎉
 - [Commit Guidelines](#commit-guidelines)
 - [Pull Request Process](#pull-request-process)
 
+---
+
+title: "contributing"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "contributing"
+issues: []
+discussions: []
 ## 📜 Code of Conduct
+
+This project adheres to a Code of Conduct that all contributors are expected to follow. Please read [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) before contributing.
+
+---
 
 ## 🚀 Getting Started
 

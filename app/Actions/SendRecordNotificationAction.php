@@ -12,6 +12,7 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * @see docs/contracts/send-record-notification-action.md
+ *
  * @contract docs/contracts/send-record-notification-action.md
  */
 class SendRecordNotificationAction

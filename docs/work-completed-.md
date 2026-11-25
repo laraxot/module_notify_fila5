@@ -15,7 +15,22 @@ discussions: []
 **Tipo**: Aggiornamento Roadmap e Documentazione  
 **Status**: ✅ COMPLETATO  
 
+---
+
+title: "work completed 2025 10 01"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "work completed 2025 10 01"
+issues: []
+discussions: []
 ## 🎯 OBIETTIVO
+
+Aggiornare e sincronizzare tutte le roadmap e la documentazione dei moduli e temi del progetto FixCity,
+portandole allo stato attuale (Q4 2025) e allineandole con i progressi effettivi del progetto.
+
+---
 
 ## ✅ LAVORO SVOLTO
 

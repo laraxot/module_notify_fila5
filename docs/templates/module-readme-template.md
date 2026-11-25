@@ -10,7 +10,7 @@ title: [Module Name]
 module: [module-slug]
 status: production
 related:
-  - "./readme.md"
+  - "./README.md"
 ---
 
 # [Module Name] Module

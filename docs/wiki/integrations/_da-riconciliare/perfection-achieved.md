@@ -8,13 +8,6 @@ qmd: "perfection-achieved 🏆 laraxot - perfezione raggiunta"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
-  - "./00-index-1.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
-  - "./absolute-completion-notify-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions-2.md"
-  - "./action-plan-immediate.md"
 ---
 
 # 🏆 NOTIFY - PERFEZIONE RAGGIUNTA

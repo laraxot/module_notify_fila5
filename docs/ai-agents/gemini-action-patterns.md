@@ -13,10 +13,38 @@ discussions: []
 
 Action Execution Rules - Spatie Queueable Actions.
 
+---
+
+title: "gemini action patterns"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "gemini action patterns"
+issues: []
+discussions: []
 ## Regola 1: Il Metodo Pubblico è SEMPRE `execute()`
+
 ### ❌ SBAGLIATO
+
+```php
+app(CreateClientAction::class)->createPersonalAccessClient($data);
+```
+
 ### ✅ CORRETTO
+
+```php
+app(CreatePersonalAccessClientAction::class)->execute($data);
+```
+
 ### Perché?
+
+- Spatie Queueable Actions impone un unico entry point: `execute()`
+- Un'Action = Una Responsabilità = Un `execute()`
+- Se serve comportamento diverso, crea Action DIVERSA
+- API prevedibile e uniforme in tutto il codebase
+
+---
 
 ## Regola 2: Mai Dependency Injection Pesante
 

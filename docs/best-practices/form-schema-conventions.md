@@ -5,6 +5,7 @@ tags: [notify, docs, best-practices, form, schema, conventions]
 module: Notify
 created: 2026-07-20
 updated: 2026-11-23
+updated: 2026-07-20
 qmd: "notify documentazione best practices form schema conventions convenzioni per i form schema frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"

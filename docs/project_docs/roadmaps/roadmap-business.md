@@ -502,3 +502,26 @@ EBITDA: €0 (Break-even Q4 2025)
 - **Local Focus**: Conoscenza mercato italiano
 - **Public Sector**: Specializzazione PA
 - **Compliance**: GDPR e normative italiane
+
+---
+
+title: "roadmap business"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "roadmap business"
+issues: []
+discussions: []
+**📞 Contatti Business**
+- **CEO**: Business Development Team
+- **Email**: business@laraxot.com
+- **LinkedIn**: [FixCity Business](https://linkedin.com/company/fixcity)
+- **Website**: [www.fixcity.it](https://www.fixcity.it)
+- **LinkedIn**: [Notify Business](https://linkedin.com/company/laraxot)
+- **Website**: [www.laraxot.it](https://www.laraxot.it)
+
+**🔄 Ultimo Aggiornamento**: Gennaio 2025  
+**📊 Progresso**: 0% → 100% (Target Dicembre 2025)  
+**🎯 Prossimo Milestone**: Pilot Program (Marzo 2025)
+=======

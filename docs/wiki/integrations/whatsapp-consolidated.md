@@ -28,6 +28,7 @@ Consolidated from **12** individual files.
 - [https://levelup.gitconnected.com/how-to-send-whatsapp-messages-with-laravel-ed6426b4be96](#whatsapp)
 - [Implementazione Canale WhatsApp](#whatsapp_channel)
 - [whatsapp integration](#whatsapp_integration)
+- [Whatsapp Integration](#whatsapp_integration)
 - [Standard per Invio Messaggi WhatsApp nel Modulo Notify](#whatsapp_sending_standard)
 
 ---
@@ -35,6 +36,7 @@ Consolidated from **12** individual files.
 ## whatsapp-channel-1
 
 *Consolidated from: `whatsapp-channel-implementazione-canale.md`*
+
 
 ## 1. Struttura Base
 
@@ -143,6 +145,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -495,6 +499,7 @@ class WhatsAppTest extends TestCase
 
 *Consolidated from: `whatsapp-channel.md`*
 
+
 ## 1. Struttura Base
 
 ### 1.1 Data Transfer Objects
@@ -840,6 +845,7 @@ class WhatsAppTest extends TestCase
 ## whatsapp-integration-1
 
 *Consolidated from: `whatsapp-integration.md`*
+
 
 ## Panoramica
 
@@ -1404,6 +1410,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -1952,6 +1960,7 @@ Seguendo questa architettura, l'integrazione WhatsApp si inserisce perfettamente
 ## whatsapp-integration
 
 *Consolidated from: `whatsapp-integration.md`*
+
 
 ## Panoramica
 
@@ -2515,6 +2524,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -2746,6 +2757,7 @@ $action->onQueue('whatsapp')->execute($data);
 
 *Consolidated from: `whatsapp-sending-standard.md`*
 
+
 ## Introduzione
 Questa guida definisce lo standard per l'invio di messaggi WhatsApp all'interno del modulo Notify, seguendo la stessa architettura modulare, configurazione e best practice già adottate per email e SMS. L'obiettivo è garantire coerenza, riusabilità e facilità di manutenzione, indipendentemente dal provider utilizzato (Twilio, Vonage, WhatsApp Business API, ecc.).
 
@@ -2972,8 +2984,11 @@ $action->onQueue('whatsapp')->execute($data);
 
 *Consolidated from: `whatsapp.md`*
 
+
 tutorial
 https://medium.com/@snomanali1996/whatsapp-integration-with-laravel-using-twilio-api-9bd8ecd06dbf#id_token=eyJhbGciOiJSUzI1NiIsImtpZCI6ImEzYjc2MmY4NzFjZGIzYmFlMDA0NGM2NDk2MjJmYzEzOTZlZGEzZTMiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL2FjY291bnRzLmdvb2dsZS5jb20iLCJhenAiOiIyMTYyOTYwMzU4MzQtazFrNnFlMDYwczJ0cDJhMmphbTRsamRjbXMwMHN0dGcuYXBwcy5nb29nbGV1c2VyY29udGVudC5jb20iLCJhdWQiOiIyMTYyOTYwMzU4MzQtazFrNnFlMDYwczJ0cDJhMmphbTRsamRjbXMwMHN0dGcuYXBwcy5nb29nbGV1c2VyY29udGVudC5jb20iLCJzdWIiOiIxMTU5MDIwMjQzMjQ3MDkwMzIyMDkiLCJlbWFpbCI6Im1hcmNvLnNvdHRhbmFAZ21haWwuY29tIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsIm5iZiI6MTcxNTg0MzUyMSwibmFtZSI6Ik1hcmNvIFNvdHRhbmEiLCJwaWN0dXJlIjoiaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUYxbWNZSmp0S0lfazl5TUlfMFlTVlprMmxlWTdJMlBwV3ljNk1MR0I5N2h2MHA1dzI9czk2LWMiLCJnaXZlbl9uYW1lIjoiTWFyY28iLCJmYW1pbHlfbmFtZSI6IlNvdHRhbmEiLCJpYXQiOjE3MTU4NDM4MjEsImV4cCI6MTcxNTg0NzQyMSwianRpIjoiZjdiYjEwNDhhNTkwMWYzMWIwY2E4NDhmY2Q2Zjk1ZjhhY2FmZmUxMiJ9.KKOALFgLe1bPDydIwVMMKxm13eUptiYbadyytOc0bV2bdahDDsc-LUROZR3mIYvbheUcYChJNWkgK7ulHWnp4H36-FdNhKMrLuGIqU79jwEUwgJITYW9s7HJ6OxrTY5ieFJ3b8ituoAOHz8cSxmLOJt_XnnHpTSan_JUXe61In7nz72fX6dMBBv90KzNSZuTge2NqN3kply8qAFO7cDgxcMd11uy0-fVPBXNXIZGdj9wJhL2E0DOv9VjYcj1NHZov906NpyOB4c7siz0SaQHyD2IFUEi5Z5RGoEcsAqU7uhxylKv82rELgr7LHCSuuubtp-7a7eMMIfgJQDNrYoO9A
+
+
 
 twilio - vonage
 https://www.twilio.com/blog/create-laravel-php-notification-channel-whatsapp-twilio
@@ -2981,11 +2996,13 @@ https://www.twilio.com/blog/create-laravel-php-notification-channel-whatsapp-twi
 ufficial
 https://developers.facebook.com/docs/whatsapp/cloud-api/get-started
 
+
 ---
 
 ## whatsapp_channel
 
 *Consolidated from: `whatsapp_channel.md`*
+
 
 ## 1. Struttura Base
 
@@ -3443,11 +3460,13 @@ return [
             'from' => env('TWILIO_WHATSAPP_FROM'),
         ],
 
+
         'vonage' => [
             'api_key' => env('VONAGE_KEY'),
             'api_secret' => env('VONAGE_SECRET'),
             'from' => env('VONAGE_WHATSAPP_FROM'),
         ],
+
 
         'facebook' => [
             'app_id' => env('FACEBOOK_APP_ID'),
@@ -3455,6 +3474,7 @@ return [
             'access_token' => env('FACEBOOK_ACCESS_TOKEN'),
             'phone_number_id' => env('FACEBOOK_PHONE_NUMBER_ID'),
         ],
+
 
         '360dialog' => [
             'api_key' => env('360DIALOG_API_KEY'),
@@ -3569,12 +3589,14 @@ final class SendTwilioWhatsAppAction implements WhatsAppProviderActionInterface
         $from = 'whatsapp:' . ($whatsAppData->from ?? $this->defaultSender);
         $to = 'whatsapp:' . $whatsAppData->to;
 
+
         $client = new Client([
             'timeout' => $this->timeout,
             'auth' => [$this->accountSid, $this->authToken]
         ]);
 
         $endpoint = $this->baseUrl . '/Accounts/' . $this->accountSid . '/Messages.json';
+
 
         $endpoint = $this->baseUrl . '/Accounts/' . $this->accountSid . '/Messages.json';
 
@@ -3584,10 +3606,12 @@ final class SendTwilioWhatsAppAction implements WhatsAppProviderActionInterface
             'Body' => $whatsAppData->body,
         ];
 
+
         // Aggiungi media se presente
         if (!empty($whatsAppData->media)) {
             $payload['MediaUrl'] = $whatsAppData->media[0];
         }
+
 
         try {
             $response = $client->post($endpoint, [
@@ -3596,6 +3620,7 @@ final class SendTwilioWhatsAppAction implements WhatsAppProviderActionInterface
 
             $this->vars['status_code'] = $response->getStatusCode();
             $this->vars['status_txt'] = $response->getBody()->getContents();
+
 
             $this->vars['status_code'] = $response->getStatusCode();
             $this->vars['status_txt'] = $response->getBody()->getContents();
@@ -3675,6 +3700,7 @@ final class SendFacebookWhatsAppAction implements WhatsAppProviderActionInterfac
 
         $endpoint = $this->baseUrl . '/' . $this->phoneNumberId . '/messages';
 
+
         $endpoint = $this->baseUrl . '/' . $this->phoneNumberId . '/messages';
 
         $payload = [
@@ -3682,6 +3708,7 @@ final class SendFacebookWhatsAppAction implements WhatsAppProviderActionInterfac
             'recipient_type' => 'individual',
             'to' => $whatsAppData->to,
         ];
+
 
         // Gestione diversi tipi di messaggi
         if ($whatsAppData->type === 'text') {
@@ -3700,6 +3727,7 @@ final class SendFacebookWhatsAppAction implements WhatsAppProviderActionInterfac
             ];
         }
 
+
         try {
             $response = $client->post($endpoint, [
                 'json' => $payload
@@ -3709,6 +3737,7 @@ final class SendFacebookWhatsAppAction implements WhatsAppProviderActionInterfac
             $this->vars['status_txt'] = $response->getBody()->getContents();
 
             $responseData = json_decode($this->vars['status_txt'], true);
+
 
             $this->vars['status_code'] = $response->getStatusCode();
             $this->vars['status_txt'] = $response->getBody()->getContents();
@@ -3824,6 +3853,7 @@ class WhatsAppChannel
 
         $driver = Config::get('whatsapp.default', 'twilio');
 
+
         $driver = Config::get('whatsapp.default', 'twilio');
 
         $action = match ($driver) {
@@ -3833,6 +3863,7 @@ class WhatsAppChannel
             '360dialog' => app(Send360dialogWhatsAppAction::class),
             default => throw new \Exception("Unsupported WhatsApp driver: {$driver}"),
         };
+
 
         return $action->execute($whatsAppData);
     }
@@ -3870,6 +3901,7 @@ final class SendLogWhatsAppAction implements WhatsAppProviderActionInterface
             'type' => $whatsAppData->type,
         ]);
 
+
         return [
             'success' => true,
             'message_id' => 'log-' . uniqid(),
@@ -3900,6 +3932,7 @@ Seguendo questa architettura, l'integrazione WhatsApp si inserisce perfettamente
 ## whatsapp_sending_standard
 
 *Consolidated from: `whatsapp_sending_standard.md`*
+
 
 ## Introduzione
 Questa guida definisce lo standard per l'invio di messaggi WhatsApp all'interno del modulo Notify, seguendo la stessa architettura modulare, configurazione e best practice già adottate per email e SMS. L'obiettivo è garantire coerenza, riusabilità e facilità di manutenzione, indipendentemente dal provider utilizzato (Twilio, Vonage, WhatsApp Business API, ecc.).

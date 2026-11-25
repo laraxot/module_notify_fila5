@@ -143,6 +143,7 @@ All documents are cross-referenced:
 - Issue Template → Guide + Coordination Log
 - Discussion Template → Coordination Log
 - AGENTS.md → All docs
+- AGENTS.md → All docs
 
 ### External Links
 
@@ -194,6 +195,7 @@ All documents are cross-referenced:
 - Created GITHUB_WIKI_SYNC.md (wiki sync guide)
 - Created README.md (docs index)
 - Created GitHub Issue/Discussion templates
+- Updated AGENTS.md with coordination guidelines
 - Updated AGENTS.md with coordination guidelines
 
 **Testing**:

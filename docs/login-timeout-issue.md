@@ -8,13 +8,6 @@ qmd: "login-timeout-issue 🚨 problema timeout pagina login - diagnosi e soluzi
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
-  - "./00-index.md"
-  - "./00-index-2.md"
-  - "./absolute-completion.md"
-  - "./acronym-naming-conventions.md"
-  - "./action-plan-immediate.md"
-  - "./00-index-documentation.md"
-  - "./absolute-completion-completamento-assoluto.md"
 status: draft
 ---
 
@@ -352,7 +345,6 @@ Fammi sapere il messaggio esatto e posso dare una soluzione mirata.
 
 **Preparato da**: Super Mucca Debugging Team 🐄
 **Confidence**: 95% sulla diagnosi
-
 
 
 

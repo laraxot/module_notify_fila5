@@ -625,3 +625,26 @@ paths:
 - [ ] Analisi competitor
 - [ ] Planning innovazioni
 - [ ] Budget e risorse
+
+---
+
+title: "roadmap documentation"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "roadmap documentation"
+issues: []
+discussions: []
+**📞 Contatti Documentazione**
+- **Tech Writer**: Documentation Team
+- **Email**: docs@laraxot.com
+- **Slack**: #fixcity-docs
+- **GitHub**: [FixCity Docs](https://github.com/laraxot/fixcity-docs)
+- **Slack**: #laraxot-docs
+- **GitHub**: [Notify Docs](https://github.com/laraxot/laraxot-docs)
+
+**🔄 Ultimo Aggiornamento**: Gennaio 2025  
+**📊 Progresso**: 40% → 100% (Target Dicembre 2025)  
+**🎯 Prossimo Milestone**: Foundation Complete (Marzo 2025)
+=======

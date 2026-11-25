@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
+updated: 2026-11-23
 qmd: "fix colori header footer"
 issues: []
 discussions: []
@@ -14,9 +15,41 @@ discussions: []
 ## Data: 2026-03-31
 ## Status: ✅ Header e Footer Fixati
 
+---
+
+title: "fix colori header footer"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "fix colori header footer"
+issues: []
+discussions: []
 ## 📊 Colori Ufficiali Bootstrap Italia
+
 ### Header
+
+| Elemento | Colore #hex | Note |
+|----------|-------------|------|
+| **Barra Regione** | `#0066CC` | Primary Blue |
+| **Testo Regione** | `#FFFFFF` | White |
+| **Login Button BG** | `#FFFFFF` | White |
+| **Login Button Text** | `#0066CC` | Primary Blue |
+| **Login Hover BG** | `#F0F0F0` | Light Grey |
+| **Navbar BG** | `#FFFFFF` | White |
+| **Navbar Text** | `#1A1A1A` | Dark Grey |
+
 ### Footer
+
+| Sezione | BG #hex | Text #hex |
+|---------|---------|-----------|
+| **Feedback Module** | `#F5F6F7` | `#1A1A1A` |
+| **Quick Actions** | `#0066CC` | `#FFFFFF` |
+| **Main Footer** | `#003D73` | `#FFFFFF` |
+| **Bottom Bar** | `#000000` | `rgba(255,255,255,0.6)` |
+| **Links Hover** | - | `#FFFFFF` |
+
+---
 
 ## ✅ Fix Applicati
 

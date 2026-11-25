@@ -189,3 +189,16 @@ Lo script `bashscripts/create_svg_structure.sh` è stato utilizzato per creare a
 - [Componenti UI](./ui-components.md)
 - [Best Practices Filament](../filament/best-practices.md)
 - [Script di Automazione](../../bashscripts/create_svg_structure.sh)
+
+---
+
+title: "svg structure"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "svg structure"
+issues: []
+discussions: []
+*Struttura SVG creata: Agosto 2025*
+*Responsabile: DRY + KISS SVG Structure* 

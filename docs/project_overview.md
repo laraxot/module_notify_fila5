@@ -19,8 +19,28 @@ discussions: []
 
 > **Piattaforma di segnalazione civica per la gestione intelligente dei disservizi urbani**
 
+---
+
+title: "project overview"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "project overview"
+issues: []
+discussions: []
 ## 🎯 Project Purpose
+
+**FIXCITY** è una piattaforma web modulare costruita su Laravel che permette ai cittadini di segnalare problemi urbani (buche, illuminazione rotta, graffiti, rifiuti abbandonati, ecc.) e agli amministratori pubblici di gestirle efficacemente tramite workflow strutturati.
+
 ### Vision
+Trasformare il rapporto cittadino-amministrazione attraverso:
+- 📱 **Accessibilità**: Segnalazioni in 30 secondi da mobile/desktop
+- 🔄 **Trasparenza**: Tracking real-time dello stato delle segnalazioni
+- 📊 **Data-Driven**: Analytics per decisioni basate su dati reali
+- 🤝 **Partecipazione**: Coinvolgimento attivo della comunità
+
+---
 
 ## 🏗️ Architecture Overview
 

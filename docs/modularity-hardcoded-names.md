@@ -96,6 +96,7 @@ $notificationData = [
 ### Moduli Specifici del Progetto
 - ****: Solo per progetto
 - **<nome progetto>**: Solo per progetto <nome progetto>
+- **<nome progetto>**: Solo per progetto <nome progetto>
 - **Patient**: Solo per progetti sanitari specifici
 
 ## Checklist Pre-Commit
@@ -164,3 +165,16 @@ Ogni progetto può personalizzare i valori tramite variabili d'ambiente senza mo
 - [Testing Guidelines](testing-guidelines.md)
 - [ConfigHelper Documentation](config-helper.md)
 - [Configuration Guide](configuration-guide.md)
+
+---
+
+title: "modularity hardcoded names"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "modularity hardcoded names"
+issues: []
+discussions: []
+**Questa correzione è CRITICA per mantenere l'architettura modulare del sistema. Ogni violazione deve essere corretta immediatamente.**
+=======

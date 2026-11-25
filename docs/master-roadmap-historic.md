@@ -2,6 +2,7 @@
 title: "master roadmap historic"
 created: 2026-11-23
 updated: 2026-11-23
+qmd: "master roadmap historic"
 ---
 
 # 🗺️ FIXCITY PLATFORM - MASTER ROADMAP 2025

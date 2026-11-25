@@ -15,6 +15,7 @@ use Spatie\QueueableAction\QueueableAction;
  * non e' implementato, il log e' l'unico modo per vedere cosa sarebbe stato consegnato e a chi.
  *
  * @see docs/contracts/log-simulated-push-delivery-action.md
+ *
  * @contract docs/contracts/log-simulated-push-delivery-action.md
  */
 final class LogSimulatedPushDeliveryAction

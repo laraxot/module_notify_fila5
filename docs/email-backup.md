@@ -4,12 +4,13 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
+updated: 2026-09-26
 qmd: "email backup"
 issues: []
 discussions: []
 ---
 
-# Sistema Backup Email
+# Sistema Backup Email 
 
 ## Panoramica
 
@@ -56,7 +57,7 @@ class MailTemplateBackup
         }
 
         $data = json_decode(Storage::get($path), true);
-
+        
         return MailTemplate::updateOrCreate(
             ['id' => $data['id']],
             [
@@ -185,7 +186,7 @@ class MailNotificationBackup
         }
 
         $data = json_decode(Storage::get($path), true);
-
+        
         return MailNotification::updateOrCreate(
             ['id' => $data['id']],
             [
@@ -315,7 +316,7 @@ class MailQueueBackup
         }
 
         $data = json_decode(Storage::get($path), true);
-
+        
         return MailQueue::updateOrCreate(
             ['id' => $data['id']],
             [

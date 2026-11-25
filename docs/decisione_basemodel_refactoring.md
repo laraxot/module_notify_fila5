@@ -3,7 +3,7 @@ title: "decisione basemodel refactoring"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "decisione basemodel refactoring"
 issues: []
 discussions: []
@@ -15,8 +15,43 @@ discussions: []
 **Domanda**: Tutti i BaseModel devono estendere XotBaseModel e rimuovere metodi/parametri duplicati?  
 **Risposta**: **SÌ, MA CON ECCEZIONI DOCUMENTATE** ✅⚠️
 
+---
+
+title: "decisione basemodel refactoring"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "decisione basemodel refactoring"
+issues: []
+discussions: []
 ## 📊 Situazione Attuale (VERIFICATA)
+
 ### Stato dei 18 Moduli
+
+| Modulo | Estende XotBaseModel | Duplicazioni | Specifici | Stato |
+|--------|---------------------|--------------|-----------|-------|
+| **Activity** | ✅ Sì | ❌ No | casts() merge | ⭐⭐⭐⭐⭐ PERFETTO |
+| **Blog** | ✅ Sì | ❌ No | SoftDeletes, Media, casts() | ⭐⭐⭐⭐⭐ PERFETTO |
+| **Cms** | ✅ Sì | ❌ No | casts() merge | ⭐⭐⭐⭐⭐ PERFETTO |
+| **Comment** | ✅ Sì | ❌ No | Solo connection | ⭐⭐⭐⭐⭐ PERFETTO |
+| **Fixcity** | ✅ Sì | ⚠️ Parziali | SoftDeletes, $fillable, $dates | ⭐⭐⭐⭐ BUONO |
+| **Gdpr** | ✅ Sì | ❌ No | casts() merge | ⭐⭐⭐⭐⭐ PERFETTO |
+| **Geo** | ✅ Sì | ❌ No | Solo connection | ⭐⭐⭐⭐⭐ PERFETTO |
+| **Job** | ✅ Sì | ❌ No | Solo connection | ⭐⭐⭐⭐⭐ PERFETTO |
+| **Lang** | ✅ Sì | ❌ No | Solo connection | ⭐⭐⭐⭐⭐ PERFETTO |
+| **Media** | ✅ Sì | ❌ No | Solo connection | ⭐⭐⭐⭐⭐ PERFETTO |
+| **Notify** | ✅ Sì | ❌ No | Media, casts() merge | ⭐⭐⭐⭐⭐ PERFETTO |
+| **Rating** | ✅ Sì | ❌ No | casts() merge | ⭐⭐⭐⭐⭐ PERFETTO |
+| **Seo** | ✅ Sì | ❌ No | Solo connection | ⭐⭐⭐⭐⭐ PERFETTO |
+| **Tenant** | ❌ **NO** | ✅ **TUTTE** | Duplica tutto XotBaseModel | ⭐ CRITICO |
+| **UI** | ✅ Sì | ❌ No | Solo connection | ⭐⭐⭐⭐⭐ PERFETTO |
+| **User** | ✅ Sì | ❌ No | RelationX, casts() merge | ⭐⭐⭐⭐⭐ PERFETTO |
+| **Xot** | ✅ Sì (stesso) | ❌ No | È il BaseModel del modulo | ⭐⭐⭐⭐⭐ PERFETTO |
+
+**Risultato**: 16/17 moduli (94%) GIÀ CONFORMI ✅
+
+---
 
 ## 🔍 Analisi Dettagliata XotBaseModel
 

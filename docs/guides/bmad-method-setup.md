@@ -16,9 +16,43 @@ discussions: []
 **Progetto:** FixCity Fila5 (Laraxot)
 **Progetto:** Notify Fila5 (Laraxot)
 
+---
+
+title: "bmad method setup"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "bmad method setup"
+issues: []
+discussions: []
 ## documentazione canonica (naming stabile)
+
+- [setup e configurazione](../bmad/setup-guide.md)
+- [quick reference](../bmad/quick-reference.md)
+
 ## Cos'è il BMAD Method
+
+**BMAD** = **B**reakthrough **M**ethod for **A**gile **A**i **D**riven Development
+
+Un framework open-source (MIT) per lo sviluppo software guidato da AI che fornisce:
+
+- **12+ agenti specializzati** (PM, Architect, Developer, UX, QA, Scrum Master, etc.)
+- **Workflow strutturati** basati su best practice agili
+- **Scale-Domain-Adaptive** — si adatta alla complessità del progetto
+- **Party Mode** — collaborazione multi-agente in una sessione
+- **Lifecycle completo** — dal brainstorming al deployment
+
 ### Sito e Risorse
+
+| Risorsa | URL |
+|---------|-----|
+| Docs ufficiali | https://docs.bmad-method.org |
+| Repository | https://github.com/bmad-code-org/BMAD-METHOD |
+| Discord | https://discord.gg/gk8jAdXWmj |
+| YouTube | https://youtube.com/@BMadCode |
+
+---
 
 ## Prerequisiti
 

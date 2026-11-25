@@ -1829,6 +1829,7 @@ Monitoring:
 Frontend:
 [ ] Theme built (npm run build)
 niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+[ ] Asset buildati (`npm run build`) e serviti via symlink in `public_html/themes` (`npm run copy` obsoleto)
 [ ] Dark mode tested
 [ ] Responsive design tested
 [ ] Accessibility tested

@@ -3,7 +3,7 @@ title: "claude overview"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "claude overview"
 issues: []
 discussions: []
@@ -24,7 +24,31 @@ Panoramica del progetto LaravelPizza/Base Forecast Fila5.
 
 **NON** è un progetto e-commerce pizza - è una piattaforma per Laravel developer meetups e tech communities.
 
+---
+
+title: "claude overview"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "claude overview"
+issues: []
+discussions: []
 ## Stack Tecnologico
+
+| Tecnologia | Descrizione |
+|-----------|-------------|
+| PHP 8.3+ | Strict typing |
+| Laravel 12 | Latest |
+| Filament v3/v4 | Admin/backend |
+| Nwidart Modules | Modular architecture |
+| Folio + Volt | Front-office |
+| Livewire v3 | → v4 per Filament 5 |
+| Pest PHP | Testing |
+| PHPStan Level 10 | Static analysis |
+| Tailwind CSS v3 | → v4 per Filament 5 |
+
+---
 
 ## Architettura
 

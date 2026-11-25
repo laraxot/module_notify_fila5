@@ -14,11 +14,68 @@ discussions: []
 ## Session: 2026-03-31
 ## Goal: Allineare homepage FixCity a Bootstrap Italia reference
 
+---
+
+title: "ralph loop execution"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "ralph loop execution"
+issues: []
+discussions: []
 ## Iteration 1: Header Slim Component
+
 ### Task
+Creare componente `header-slim.blade.php` conforme a Bootstrap Italia
+
 ### Execution
+**File**: `Themes/Sixteen/resources/views/components/layout/header-slim.blade.php`
+
+```blade
+{{-- Header Slim - Bootstrap Italia Style --}}
+{{-- Reference: https://italia.github.io/design-comuni-pagine-statiche/sito/homepage.html --}}
+
+<div class="header-slim bg-primary text-white py-2">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+            {{-- Left: Region Name --}}
+            <span class="header-slim-region small fw-semibold">
+                Nome della Regione
+            </span>
+            
+            {{-- Right: Language + Login --}}
+            <div class="d-flex align-items-center gap-3">
+                {{-- Language Switcher --}}
+                <div class="header-slim-language">
+                    <span class="small me-2">Lingua attiva:</span>
+                    <a href="#" class="text-white fw-bold text-decoration-none">ITA</a>
+                    <span class="mx-1">/</span>
+                    <a href="#" class="text-white-50 text-decoration-none">ENG</a>
+                </div>
+                
+                {{-- Login Button --}}
+                <a href="{{ route('login') }}" class="btn btn-sm btn-light text-primary">
+                    <svg class="icon icon-xs me-1" aria-hidden="true">
+                        <use href="/themes/sixteen/bootstrap-italia/dist/svg/sprites.svg#it-user"></use>
+                    </svg>
+                    Accedi all'area personale
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+```
+
 ### Verification
+- [x] File creato
+- [x] Classi Bootstrap Italia usate
+- [x] Icone SVG sprites
+- [x] Responsive ready
+
 ### Status: ✅ COMPLETED
+
+---
 
 ## Iteration 2: Update Header Component
 

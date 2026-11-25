@@ -1,3 +1,8 @@
+---
+title: "Implementazione Tailwind CSS nel Modulo Notify"
+type: note
+qmd: "tailwind implementation implementazione css notify"
+---
 # Implementazione Tailwind CSS nel Modulo Notify
 
 ## 1. Configurazione Base

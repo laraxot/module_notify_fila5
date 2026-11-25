@@ -17,6 +17,11 @@ discussions: []
 1. **Errore di Case nelle Directory**
    - ❌ ERRATO: `Modules/Notify/App/Actions/`
    - ✅ CORRETTO: `Modules/Notify/app/Actions/`
+   - ❌ ERRATO: `Modules/Notify/App/Actions/`
+   - ✅ CORRETTO: `Modules/Notify/app/Actions/`
+   - ❌ ERRATO: `Modules/Notify/App/Actions/`
+   - ✅ CORRETTO: `Modules/Notify/app/Actions/`
+=======
 
    > Le directory standard di Laravel sono sempre in lowercase (`app`, `config`, `resources`, ecc.)
 

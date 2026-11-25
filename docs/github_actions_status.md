@@ -15,7 +15,22 @@ discussions: []
 **Status**: In Progress  
 **Author**: AI Agent
 
+---
+
+title: "github actions status"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "github actions status"
+issues: []
+discussions: []
 ## Summary
+
+Analisi e fix delle GitHub Actions del repository base_fixcity_fila5.
+Analisi e fix delle GitHub Actions del repository base_ptv_fila5.
+
+---
 
 ## Current Status (2026-03-13 11:00)
 

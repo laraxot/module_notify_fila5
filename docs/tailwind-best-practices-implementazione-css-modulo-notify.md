@@ -1,3 +1,8 @@
+---
+title: "Best Practices Implementazione Tailwind CSS nel Modulo Notify"
+type: note
+qmd: "tailwind best practices implementazione css notify"
+---
 # Best Practices Implementazione Tailwind CSS nel Modulo Notify
 
 ## 1. Organizzazione del Codice

@@ -5,6 +5,7 @@ status: completed
 module: Notify
 updated: 2026-11-23
 created: 2026-11-23
+qmd: "before after report notify organization beforeafter"
 ---
 
 # Before/After Report — Notify Module Docs

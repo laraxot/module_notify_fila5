@@ -457,6 +457,7 @@ Il refactoring di `BaseUser` per rimuovere i metodi duplicati è:
 
 **Procedere con implementazione!** 🚀
 
+
 ---
 
 ## baseuser-dry-violation
@@ -918,6 +919,7 @@ Il refactoring di `BaseUser.php` rappresenta un **caso di studio perfetto** di c
 
 *"Prima lo fai funzionare, poi lo fai giusto, poi lo fai veloce."*  
 *Oggi abbiamo fatto tutti e tre!* ✨
+
 
 ---
 

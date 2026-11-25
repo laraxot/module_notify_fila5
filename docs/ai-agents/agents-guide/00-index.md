@@ -3,7 +3,7 @@ title: "00 index"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "00 index"
 issues: []
 discussions: []
@@ -15,7 +15,25 @@ discussions: []
 **Last Updated**: 2026-03-26
 **Status**: ✅ Auto-generated
 
+---
+
+title: "00 index"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "00 index"
+issues: []
+discussions: []
 ## 📊 Statistics
+
+| Metric | Count |
+|--------|-------|
+| **Markdown Files** | 1 |
+| **Subdirectories** | 15 |
+| **Total Size** | 196K |
+
+---
 
 ## 📁 Files in This Directory
 

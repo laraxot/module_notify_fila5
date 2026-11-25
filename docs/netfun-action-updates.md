@@ -327,3 +327,16 @@ Questi miglioramenti garantiscono:
 3. Supporto per diversi tipi di DTO
 4. Normalizzazione corretta dei numeri di telefono
 5. Configurazione standardizzata e coerente
+
+---
+
+title: "netfun action updates"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "netfun action updates"
+issues: []
+discussions: []
+*Ultimo aggiornamento: [DATE]*
+=======

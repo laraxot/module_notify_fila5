@@ -10,6 +10,7 @@ module: Notify
 topic: METODI_DUPLICATI_ANALISI
 tags: [metodi-duplicati, refactoring]
 canonical: ../../../Themes/One/docs/shared-components/METODI_DUPLICATI_ANALISI.md
+canonical: ../../../Themes/One/docs/shared-components/METODI_DUPLICATI_ANALISI.md
 ---
 
 # Metodi Duplicati — Analisi Notify

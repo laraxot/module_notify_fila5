@@ -15,7 +15,20 @@ discussions: []
 
 [← Torna all'indice PHPStan](../phpstan.md)
 
+---
+
+title: "activity"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "activity"
+issues: []
+discussions: []
 ## Descrizione modulo
+Modulo dedicato al tracciamento e gestione delle attività utente, log, auditing e monitoraggio eventi.
+
+---
 
 ## Altri collegamenti
 - [Documentazione generale Activity](../../Modules/Activity/docs/README.md)

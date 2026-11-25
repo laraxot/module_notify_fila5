@@ -14,7 +14,41 @@ discussions: []
 ## Introduzione
 Questa guida definisce lo standard per l'invio di messaggi WhatsApp all'interno del modulo Notify, seguendo la stessa architettura modulare, configurazione e best practice già adottate per email e SMS. L'obiettivo è garantire coerenza, riusabilità e facilità di manutenzione, indipendentemente dal provider utilizzato (Twilio, Vonage, WhatsApp Business API, ecc.).
 
+---
+
+title: "whatsapp sending standard"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "whatsapp sending standard"
+issues: []
+discussions: []
 ## 1. Struttura delle Azioni WhatsApp
+
+- Ogni provider WhatsApp deve avere una propria action in `app/Actions/WhatsApp`.
+- Tutte le azioni devono implementare una interfaccia comune, ad esempio `WhatsAppActionInterface` (da posizionare in `app/Contracts`).
+- Le azioni devono accettare un DTO standardizzato (es. `WhatsAppMessageData` in `app/Datas`).
+- La naming convention è: `Send<Provider>WhatsAppAction.php` (es. `SendTwilioWhatsAppAction.php`).
+
+**Esempio di interfaccia:**
+```php
+namespace Modules\Notify\Contracts;
+
+use Modules\Notify\Datas\WhatsAppMessageData;
+
+interface WhatsAppActionInterface
+{
+    /**
+     * Invia un messaggio WhatsApp tramite provider specifico.
+     * @param WhatsAppMessageData $data
+     * @return array
+     */
+    public function execute(WhatsAppMessageData $data): array;
+}
+```
+
+---
 
 ## 2. Configurazione
 
@@ -203,4 +237,4 @@ $action->onQueue('whatsapp')->execute($data);
 
 ---
 
-**Seguendo questo standard, l'invio di messaggi WhatsApp sarà sempre coerente, sicuro, testabile e facilmente estendibile.**
+**Seguendo questo standard, l'invio di messaggi WhatsApp sarà sempre coerente, sicuro, testabile e facilmente estendibile.** 

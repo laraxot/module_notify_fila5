@@ -5,6 +5,7 @@ tags: [notify, docs, best-practices, path, conventions]
 module: Notify
 created: 2026-07-20
 updated: 2026-11-23
+updated: 2026-07-20
 qmd: "notify documentazione best practices path conventions convenzioni sui percorsi frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -38,12 +39,16 @@ related:
    - `Modules/Notify/App/Datas/` (ERRATO)
    - `Modules/Notify/app/` (CORRETTO)
    - `Modules/Notify/App/` (ERRATO)
+   - `Modules/Notify/app/` (CORRETTO)
+   - `Modules/Notify/App/` (ERRATO)
 
 3. **Struttura Directory Actions**
    - `Modules/Notify/app/Actions/` (CORRETTO)
    - `Modules/Notify/App/Actions/` (ERRATO)
 
 4. **Struttura Directory Datas**
+   - `Modules/Notify/app/Datas/` (CORRETTO)
+   - `Modules/Notify/App/Datas/` (ERRATO)
    - `Modules/Notify/app/Datas/` (CORRETTO)
    - `Modules/Notify/App/Datas/` (ERRATO)
 
@@ -61,6 +66,11 @@ related:
 1. **Mai utilizzare la "A" maiuscola nel percorso fisico della directory app**
    - ✅ CORRETTO: `Modules/Notify/app/Actions/`
    - ❌ ERRATO: `Modules/Notify/App/Actions/`
+   - ✅ CORRETTO: `Modules/Notify/app/Actions/`
+   - ❌ ERRATO: `Modules/Notify/App/Actions/`
+   - ✅ CORRETTO: `Modules/Notify/app/Actions/`
+   - ❌ ERRATO: `Modules/Notify/App/Actions/`
+=======
 
 2. **Mai aggiungere "App" nel namespace se non definito nel composer.json del modulo**
    - ✅ CORRETTO: `namespace Modules\Notify\Actions;`

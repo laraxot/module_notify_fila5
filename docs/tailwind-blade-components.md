@@ -13,7 +13,43 @@ discussions: []
 
 Questa guida mostra come creare Blade component riutilizzabili, accessibili e responsive usando pattern Tailwind CSS, secondo le best practice Webcrunch e le regole <nome progetto>.
 
+---
+
+title: "tailwind blade components"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "tailwind blade components"
+issues: []
+discussions: []
 ## 1. Button Component
+
+**resources/views/components/button.blade.php**
+```blade
+@props([
+    'type' => 'button',
+    'color' => 'primary',
+    'size' => 'md',
+])
+<button
+    type="{{ $type }}"
+    {{ $attributes->merge([
+        'class' => "inline-flex items-center justify-center font-medium rounded transition focus:outline-none focus:ring-2 focus:ring-offset-2
+            " . ($color === 'primary' ? 'bg-blue-600 text-white hover:bg-blue-700' : 'bg-gray-200 text-gray-900 hover:bg-gray-300') .
+            " " . ($size === 'sm' ? 'px-3 py-1.5 text-sm' : ($size === 'lg' ? 'px-6 py-3 text-lg' : 'px-4 py-2 text-base'))
+    ]) }}
+>
+    {{ $slot }}
+</button>
+```
+
+**Esempio di utilizzo:**
+```blade
+<x-button color="primary" size="lg">Azione</x-button>
+```
+
+---
 
 ## 2. Card Component
 

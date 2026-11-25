@@ -15,6 +15,7 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * @see docs/contracts/send-nexmo-sms-action.md
+ *
  * @contract docs/contracts/send-nexmo-sms-action.md
  */
 final class SendNexmoSMSAction implements SmsActionContract

@@ -7,6 +7,9 @@ updated: 2026-11-23
 tags: [docs, notify]
 qmd: "decision log   notify notify"
 created: 2026-11-23
+updated: 2026-10-08
+tags: [docs, notify]
+qmd: "decision log   notify notify"
 ---
 # Decision Log: Notify
 

@@ -3,7 +3,7 @@ title: "semantic html css"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "semantic html css"
 issues: []
 discussions: []
@@ -16,7 +16,27 @@ discussions: []
 **Status**: ✅ PRODUCTION READY  
 **Priority**: HIGH
 
+---
+
+title: "semantic html css"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "semantic html css"
+issues: []
+discussions: []
 ## 🎯 Philosophy
+
+> "Use elements for their **SEMANTIC MEANING**, not their default styling."
+
+**Principles**:
+- ✅ **Content-first**: Describe WHAT it is, not HOW it looks
+- ✅ **Accessibility**: Semantic HTML = Better a11y
+- ✅ **Maintainability**: Clear structure, easy to update
+- ✅ **SEO**: Search engines understand semantic structure
+
+---
 
 ## 📚 What are Semantic Elements?
 

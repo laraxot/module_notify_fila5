@@ -18,6 +18,7 @@ use function Safe\mb_convert_encoding;
 
 /**
  * @see docs/contracts/send-netfun-sms-action.md
+ *
  * @contract docs/contracts/send-netfun-sms-action.md
  */
 final class SendNetfunSMSAction implements SmsActionContract

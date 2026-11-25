@@ -3,7 +3,7 @@ title: "agents filament widgets"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "agents filament widgets"
 issues: []
 discussions: []
@@ -15,7 +15,22 @@ discussions: []
 **Ultimo Aggiornamento**: 2026-03-20  
 **Stato**: ✅ CRITICAL RULE
 
+---
+
+title: "agents filament widgets"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "agents filament widgets"
+issues: []
+discussions: []
 ## 🔴 REGOLA FONDAMENTALE
+
+> **SEMPRE usare Filament Table Widgets per le liste**  
+> **MAI usare `foreach` in blade per le liste**
+
+---
 
 ## ❌ SBAGLIATO (VIETATO!)
 

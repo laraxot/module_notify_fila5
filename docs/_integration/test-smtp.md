@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
+updated: 2026-09-26
 qmd: "test smtp"
 issues: []
 discussions: []
@@ -56,4 +57,5 @@ Mail::raw('Test SMTP', function($m){ $m->to('tuo@email.com')->subject('Test SMTP
 ## Approfondimenti
 - [TestSmtpPage vs SendEmail: differenze architetturali](./test_smtp.md)
 - [Best practice per la configurazione SMTP](./EMAIL_BEST_PRACTICES.md)
+- [Documentazione Laravel Mail](https://laravel.com/project_docs/mail)
 - [Documentazione Laravel Mail](https://laravel.com/project_docs/mail)

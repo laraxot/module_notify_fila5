@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
+updated: 2026-11-23
 qmd: "agents overview"
 issues: []
 discussions: []
@@ -234,8 +235,10 @@ vendor/bin/pest --coverage
 ## 📖 Quick Links
 
 ### Getting Started
-- [Coding Standards](../agents-coding-standards.md)
-- [Module Architecture](../agents-module-architecture.md)
+- [Coding Standards](../standards/agents-coding-standards.md)
+- [Module Architecture](../architecture/agents-module-architecture.md)
+- [Coding Standards](../standards/agents-coding-standards.md)
+- [Module Architecture](../architecture/agents-module-architecture.md)
 - [Quality Gate](../workflow/agents-quality-gate.md)
 
 ### Critical Rules

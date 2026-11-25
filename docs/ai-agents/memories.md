@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
+updated: 2026-11-23
 qmd: "memories"
 issues: []
 discussions: []
@@ -65,6 +66,8 @@ Vedi [index](index.md) per navigazione completa.
 
 ### <nome progetto> question-chart pipeline: prima lint, poi app boot
 ### App question-chart pipeline: prima lint, poi app boot
+### <nome progetto> question-chart pipeline: prima lint, poi app boot
+### App question-chart pipeline: prima lint, poi app boot
 - Nei flussi `ViewQuestionChart` il primo blocker puo` essere sintattico e non applicativo.
 - Prima di inseguire Livewire/Filament o query runtime, lintare l'intera catena caricata subito:
   - `QuestionChartChartData`
@@ -73,6 +76,8 @@ Vedi [index](index.md) per navigazione completa.
   - blade custom della pagina
 - Se lo stack trace dell'utente punta a una riga che sul disco non corrisponde piu`, trattarlo come possibile errore stale e verificare il file attuale con `php -l` + `nl -ba`.
 
+### QuestionChart root ancestor: distinguere metodo assente da runtime stale
+- `QuestionChart::getRootQuestionAncestorId()` e` parte del contratto del modulo <nome progetto>.
 ### QuestionChart root ancestor: distinguere metodo assente da runtime stale
 - `QuestionChart::getRootQuestionAncestorId()` e` parte del contratto del modulo <nome progetto>.
 - `QuestionChart::getRootQuestionAncestorId()` e` parte del contratto del modulo App.

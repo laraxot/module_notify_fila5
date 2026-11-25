@@ -19,6 +19,7 @@ use Webmozart\Assert\Assert;
  * questa action con `Spatie\QueueableAction\ActionJob::dispatch($action, [$jobId])->delay(...)`.
  *
  * @see docs/contracts/send-scheduled-push-notification-action.md
+ *
  * @contract docs/contracts/send-scheduled-push-notification-action.md
  */
 class SendScheduledPushNotificationAction

@@ -15,7 +15,7 @@ related:
   - ../../../../docs/wiki/concepts/ai-harness-module-discipline.md
   - ../../../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md
   - ../../../../../../bashscripts/tools/prompts/llm-wiki.txt
-  - "https://github.com/laraxot/base_fixcity_fila5/discussions/273"
+status: draft
 ---
 
 # Contratto wiki locale — stub Notify

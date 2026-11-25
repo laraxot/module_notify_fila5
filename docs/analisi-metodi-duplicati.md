@@ -3,7 +3,7 @@ title: "analisi metodi duplicati"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "analisi metodi duplicati"
 issues: []
 discussions: []
@@ -21,7 +21,25 @@ discussions: []
 7. [Svantaggi e Rischi dell'Unificazione](#svantaggi-e-rischi-dellunificazione)
 8. [Raccomandazioni](#raccomandazioni)
 
+---
+
+title: "analisi metodi duplicati"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "analisi metodi duplicati"
+issues: []
+discussions: []
 ## Panoramica
+
+Questo documento analizza i metodi duplicati trovati all'interno dei moduli Laraxot e dei temi, con l'obiettivo di identificare opportunità di refactoring per migliorare la manutenibilità e ridurre la duplicazione del codice.
+
+**Data Analisi:** 2025-10-15  
+**Moduli Analizzati:** 18 moduli  
+**Temi Analizzati:** 2 temi (Sixteen, TwentyOne)
+
+---
 
 ## Metodi Duplicati nei BaseModel
 
@@ -619,3 +637,4 @@ rules:
 **Data:** 2025-10-15  
 **Versione:** 1.0  
 **Status:** Draft per Review
+

@@ -32,6 +32,7 @@ Consolidated from **8** individual files.
 
 *Consolidated from: `class-inheritance-best-practices.md`*
 
+
 Questo documento definisce le best practices per l'ereditarietà delle classi nel sistema <nome progetto>, con particolare attenzione alle classi che estendono `XotBasePage`.
 
 ## Analisi dell'Ereditarietà di XotBasePage
@@ -136,6 +137,8 @@ related:
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
   - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -224,6 +227,7 @@ Seguire queste best practices garantisce un codice più pulito, manutenibile e m
 ## class-inheritance-best-practices
 
 *Consolidated from: `class-inheritance-best-practices.md`*
+
 
 Questo documento definisce le best practices per l'ereditarietà delle classi nel sistema , con particolare attenzione alle classi che estendono `XotBasePage`.
 Questo documento definisce le best practices per l'ereditarietà delle classi nel sistema <nome progetto>, con particolare attenzione alle classi che estendono `XotBasePage`.
@@ -421,6 +425,8 @@ related:
   - "./00-index-2.md"
   - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
@@ -687,6 +693,7 @@ grep -r --include="*.php" "extends XotBasePage implements HasForms" Modules/
 ## class_inheritance_best_practices
 
 *Consolidated from: `class_inheritance_best_practices.md`*
+
 
 Questo documento definisce le best practices per l'ereditarietà delle classi nel sistema <nome progetto>, con particolare attenzione alle classi che estendono `XotBasePage`.
 

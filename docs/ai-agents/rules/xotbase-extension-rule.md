@@ -3,7 +3,7 @@ title: "xotbase extension rule"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-09-26
 qmd: "xotbase extension rule"
 issues: []
 discussions: []
@@ -16,7 +16,31 @@ discussions: []
 **Status**: ✅ PHILOSOPHY DEFINED  
 **Priority**: BLOCKER
 
+---
+
+title: "xotbase extension rule"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "xotbase extension rule"
+issues: []
+discussions: []
 ## 🎯 The Rule
+
+> **TUTTI** i widget FILAMENT devono estendere `XotBaseWidget`
+> **TUTTI** i table widget devono estendere `XotBaseTableWidget`
+
+**Example**:
+```php
+// ✅ CORRETTO
+class OutcomesTableWidget extends XotBaseTableWidget
+
+// ❌ SBAGLIATO
+class OutcomesTableWidget extends FilamentTableWidget
+```
+
+---
 
 ## 🧠 The WHY (5 Levels of Understanding)
 

@@ -1,6 +1,7 @@
 ---
 tags: [documentation]
 updated: 2026-11-23
+updated: 2026-09-26
 qmd: "PHPSTAN L10"
 issues: []
 discussions: []

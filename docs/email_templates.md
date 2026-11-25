@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
+updated: 2026-11-23
 qmd: "email templates"
 issues: []
 discussions: []
@@ -323,6 +324,7 @@ php artisan tinker
 ### **Documentazione Tecnica**
 - [Documentazione Spatie Mail Templates](https://github.com/spatie/laravel-database-mail-templates)
 - [Gestione Traduzioni](../Lang/docs/translation_keys_best_practices.md)
+- [Gestione Traduzioni](../Lang/docs/translation_keys_best_practices.md)
 - [Configurazione Email](../../../docs/email-configuration.md)
 - [SaluteOra: Missing Mail Template Error](../../SaluteOra/project_docs/errori/missing-mail-template-spatiemail.md) - **URGENT**
 - [Configurazione Email](../../../docs/email-configuration.md)- [SaluteOra: Missing Mail Template Error](../../SaluteOra/project_docs/errori/missing-mail-template-spatiemail.md) - **URGENT**
@@ -332,6 +334,7 @@ php artisan tinker
 ### **Documentazione Tecnica**
 - [Documentazione Spatie Mail Templates](https://github.com/spatie/laravel-database-mail-templates)
 - [Gestione Traduzioni](../Lang/project_docs/translation_keys_best_practices.md)
+- [Gestione Traduzioni](../Lang/project_docs/translation_keys_best_practices.md)
 - [Configurazione Email](../../../project_docs/email-configuration.md)
 - [Documentazione Traduzioni](./translations.md)
 - [Proposta Slug Template](./email_template_slug_proposal.md)
@@ -340,3 +343,18 @@ php artisan tinker
 - [Notification Channels Implementation](./notification_channels_implementation.md)
 - [SMS Implementation](./sms_implementation.md)
 - [Troubleshooting](./troubleshooting.md)
+
+---
+
+title: "email templates"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "email templates"
+issues: []
+discussions: []
+**Ultimo aggiornamento**: 26 Giugno 2025  
+**Status**: Aggiornato per errore critico MissingMailTemplate  
+**Priorità**: URGENT - Fix sistema registrazione
+=======

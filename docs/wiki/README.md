@@ -1,5 +1,6 @@
 ---
 title: "FixCity LLM Wiki"
+title: "FixCity LLM Wiki"
 type: index
 tags: [notify, docs, wiki]
 module: Notify

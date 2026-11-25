@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
+updated: 2026-09-26
 qmd: "reusable components and indexes"
 issues: []
 discussions: []
@@ -24,6 +25,7 @@ Ogni fix o nuova feature deve preferire componenti riusabili, documentazione can
 - prima estrarre il pattern riusabile, poi applicarlo alla pagina specifica
 - ogni cartella documentale significativa deve avere `00-index.md`
 - ogni documento deve linkare il proprio `00-index.md` con percorso relativo
+- modulo e tema aggiornano i rispettivi `docs/00-index.md` quando si tocca il loro perimetro
 - modulo e tema aggiornano i rispettivi `docs/00-index.md` quando si tocca il loro perimetro
 - `AGENTS.md`, `CLAUDE.md`, `qwen.md` devono puntare a documenti canonici, non duplicarne il contenuto
 

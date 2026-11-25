@@ -13,6 +13,7 @@ use Spatie\QueueableAction\QueueableAction;
  * Invia una notifica push ai token che soddisfano criteri di targeting.
  *
  * @see docs/contracts/send-push-with-targeting-action.md
+ *
  * @contract docs/contracts/send-push-with-targeting-action.md
  */
 class SendPushWithTargetingAction

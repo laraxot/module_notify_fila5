@@ -20,6 +20,7 @@ use function Safe\preg_replace_callback;
  * Stesso approccio di `HasBlocks::compile` (DCP-181): un costrutto in piu' si aggiunge a `PLACEHOLDER` con un test.
  *
  * @see docs/contracts/render-notification-template-string-action.md
+ *
  * @contract docs/contracts/render-notification-template-string-action.md
  */
 final class RenderNotificationTemplateStringAction

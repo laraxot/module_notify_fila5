@@ -7,6 +7,7 @@ discussions: []
 title: architecture rules — puntatore
 type: reference
 updated: 2026-11-23
+updated: 2026-05-21
 ---
 
 # Architecture rules (puntatore)

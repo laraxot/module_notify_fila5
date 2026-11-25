@@ -69,6 +69,24 @@ Here's a complete example of a properly formatted schema:
 * [schema_conventions.md](docs/schema_conventions.md)
 * [schema_conventions.md](../../../Notify/docs/schema_conventions.md)
 
+
+### Versione Incoming
+
+```
+
+---
+
+
+title: "schema conventions"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "schema conventions"
+issues: []
+discussions: []
+```
+=======
 ### Versione Incoming
 
 ```

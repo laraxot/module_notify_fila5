@@ -2,6 +2,7 @@
 title: "excellence year note"
 created: 2026-11-23
 updated: 2026-11-23
+qmd: "excellence year note"
 ---
 
 # 🏆 FIXCITY - ECCELLENZA 2025

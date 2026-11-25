@@ -97,3 +97,4 @@ created: 2026-11-23
 ## Dependency Intelligence
 
 - [Dependency intelligence](../dependency-intelligence.md)
+- [Dependency intelligence](../dependency-intelligence.md)
