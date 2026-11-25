@@ -271,3 +271,7 @@ git push origin dev
 **Created**: 2026-03-13  
 **By**: Multi-Agent AI Team  
 **Purpose**: Enable seamless collaboration
+
+## Contenuto fuso da `multi-agent-coordination-rules.md`
+
+- [Multi-Agent Guide](docs/MULTI_AGENT_COLLABORATION_GUIDE.md)

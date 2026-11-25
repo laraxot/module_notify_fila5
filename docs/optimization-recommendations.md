@@ -467,3 +467,14 @@ php artisan notify:benchmark
 - [Script Controllo](../../../bashscripts/check_module_reusability.sh)
 
 *Ultimo aggiornamento: gennaio 2025*
+
+## Contenuto fuso da `optimization-recommendations.md`
+
+- **336+ occorrenze hardcoded** di "saluteora" in test e documentazione
+- Riferimenti diretti a modelli SaluteOra
+1. **NotificationManagementBusinessLogicTest.php**: Rimosso hardcoding "SaluteOra"
+'database' => 'saluteora_test'
+│   ├── filament-integration.md
+- **Filament**: 12+ file → `integration/filament-integration.md`
+- [Linee Guida Riusabilità](reusability-guidelines.md)
+- [Piano Implementazione](../../../docs/module_reusability_implementation_plan.md)

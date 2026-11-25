@@ -446,3 +446,8 @@ jobs:
 **Owner**: @architecture-team  
 **Review Cycle**: Quarterly  
 **Next Review**: 2026-Q2
+
+## Contenuto fuso da `documentation-governance.md`
+
+- `best-practices.md` (descriptive, lowercase)
+- [Session Management](session-management.md)

@@ -20,3 +20,8 @@ Questo file veniva da `docs/wiki/integrations/modules/notify/FIX_TESTS_HOMEPAGE.
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+## Contenuto fuso da `fix-tests-homepage.divergenza.md`
+
+- versione del modulo: `laravel/Modules/Notify/docs/FIX_TESTS_HOMEPAGE.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/FIX_TESTS_HOMEPAGE.md`

@@ -230,14 +230,14 @@ portandole allo stato attuale (Q4 2025) e allineandole con i progressi effettivi
 ## 🔗 DOCUMENTI PRINCIPALI
 
 ### Roadmap
-- **[ROADMAP_STATUS_SUMMARY.md](./roadmap_status_summary.md)** - Status generale
+- **[ROADMAP_STATUS_SUMMARY.md](./roadmap-status-summary.md)** - Status generale
 - **[MASTER_ROADMAP.md](./laravel/master_roadmap.md)** - Roadmap strategica 18 mesi
 - **[roadmap-master.md](./project_docs/roadmaps/roadmap-master.md)** - Consolidamento moduli
 
 ### Documentazione
-- **[DOCUMENTATION_INDEX.md](./documentation_index.md)** - Indice completo
-- **[DOCUMENTATION_STATUS.md](./project_docs/documentation_status.md)** - Stato documentazione
-- **[QUICK_START.md](./quick_start.md)** - Guida rapida sviluppatori
+- **[DOCUMENTATION_INDEX.md](./documentation-index.md)** - Indice completo
+- **[DOCUMENTATION_STATUS.md](./project_docs/documentation-status.md)** - Stato documentazione
+- **[QUICK_START.md](./quick-start.md)** - Guida rapida sviluppatori
 
 ### Moduli Principali
 - **[Fixcity ROADMAP_2025.md](./laravel/Modules/Fixcity/docs/roadmap_2025.md)**

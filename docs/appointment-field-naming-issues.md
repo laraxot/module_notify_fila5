@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "appointment field naming issues"
 issues: []
 discussions: []
@@ -82,3 +81,10 @@ The Appointment model currently exposes both field naming conventions:
 2. Canonical fields: `starts_at`, `ends_at`
 
 While both are present in the $fillable array, the canonical fields (`starts_at`, `ends_at`) should be preferred for all new code and when refactoring existing code.
+
+## Contenuto fuso da `appointment-field-naming-issues.md`
+
+The Appointment model in SaluteOra module defines both legacy field names (`start_time`, `end_time`) and canonical field names (`starts_at`, `ends_at`). The canonical field names `starts_at` and `ends_at` should be used consistently throughout the codebase.
+**File Path**: `/var/www/html/_bases/base_<nome progetto>/laravel/Modules/Notify/app/Actions/SendAppointmentNotificationAction.php.old`
+**File Path**: `/var/www/html/_bases/base_saluteora/laravel/Modules/Notify/app/Actions/SendAppointmentNotificationAction.php.old`
+**File Path**: `/var/www/html/_bases/base_techplanner_fila5/laravel/Modules/Notify/app/Actions/SendAppointmentNotificationAction.php.old`

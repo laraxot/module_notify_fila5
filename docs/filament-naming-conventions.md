@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "filament naming conventions"
 issues: []
 discussions: []
@@ -157,3 +156,7 @@ Prima di ogni commit, verificare che:
 2. Tutte le classi nella cartella `app/Filament/Resources` terminino con "Resource"
 3. Tutte le classi nella cartella `app/Filament/Widgets` terminino con "Widget"
 4. Tutte le viste Blade seguano la convenzione di naming
+
+## Contenuto fuso da `filament-naming-conventions.md`
+
+Questo documento definisce le convenzioni di naming standardizzate per i componenti Filament nel sistema SaluteOra, con particolare attenzione alle pagine e alle risorse.

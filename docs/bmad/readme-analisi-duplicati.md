@@ -4,7 +4,6 @@ type: concept
 tags: [readme, analisi, duplicati]
 created: 2026-07-14
 updated: 2026-11-23
-updated: 2026-07-14
 qmd: "readme-analisi-duplicati 🐄 analisi metodi duplicati - guida rapida"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -251,3 +250,24 @@ A: 5 settimane totali, ma benefici visibili già dopo Fase 1.
 **🐄 Super Mucca Approved**: Documento basato su analisi REALE del codice con confidenza 99.9%.
 
 **Ultima Revisione**: 15 Ottobre 2025
+
+## Contenuto fuso da `readme-analisi-duplicati.md`
+
+Ogni modulo ha una copia in `Modules/{ModuleName}/docs/METODI_DUPLICATI_ANALISI.md`:
+- `Modules/AI/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Activity/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Blog/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Cms/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Comment/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Fixcity/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Gdpr/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Geo/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Job/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Lang/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Media/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Notify/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Rating/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Seo/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Tenant/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/UI/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Xot/docs/METODI_DUPLICATI_ANALISI.md`

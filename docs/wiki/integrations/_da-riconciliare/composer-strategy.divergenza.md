@@ -20,3 +20,8 @@ Questo file veniva da `docs/wiki/integrations/modules/notify/COMPOSER_STRATEGY.m
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+## Contenuto fuso da `composer-strategy.divergenza.md`
+
+- versione del modulo: `laravel/Modules/Notify/docs/COMPOSER_STRATEGY.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/COMPOSER_STRATEGY.md`

@@ -9,7 +9,7 @@ updated: 2026-11-23
 qmd: "notify-conflict-check-2026-04-21 deprecated"
 status: deprecated
 related:
-  - "./AGENTS.md"
+  - "./agents.md"
   - "./bmad-method.md"
   - "./index.md"
   - "./log.md"

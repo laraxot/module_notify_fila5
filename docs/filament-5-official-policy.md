@@ -4,7 +4,6 @@ type: concept
 tags: [filament, official, policy]
 created: 2026-07-14
 updated: 2026-11-23
-updated: 2026-07-14
 qmd: "filament-5-official-policy 🚨 filament 5 - official policy"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]

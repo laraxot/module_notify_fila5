@@ -632,3 +632,7 @@ title: [DECISION NEEDED] Approach for X
 **Status**: ✅ ACTIVE  
 **Next Review**: As needed  
 **Maintained by**: All AI Agents
+
+## Contenuto fuso da `multi-agent-collaboration-guide.md`
+
+- **Master Index**: `docs/MASTER_DOCUMENTATION_INDEX.md`

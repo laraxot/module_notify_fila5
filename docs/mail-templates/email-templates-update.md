@@ -96,5 +96,5 @@ I modelli base si trovano in:
 
 - [Email Templates Structure](./email_templates_structure.md)
 - [Responsive Email Design](./responsive_email_templates.md)
-- [Email HTML Best Practices](../email_html_best_practices.md)
-- [Email Templates Implementation](../email_templates.md)
+- [Email HTML Best Practices](../email-html-best-practices.md)
+- [Email Templates Implementation](../email-templates.md)

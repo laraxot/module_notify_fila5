@@ -234,3 +234,25 @@ supermemory init --api-key YOUR_KEY --container-tag ptv --scope project
 ---
 
 *This document follows DRY+KISS principles. For general MCP server info, see the master doc.*
+
+## Contenuto fuso da `supermemory-quickstart.md`
+
+**Master MCP Docs**: [Project MCP Servers](../../../../docs/MCP_SERVERS.md)
+| `add` | Ingest content and extract memories | `supermemory add --tag ptv --file docs/MCP_SERVERS.md` |
+| `search` | Search memories semantically | `supermemory search "ticket workflow" --tag ptv` |
+| `remember` | Store a specific memory | `supermemory remember "All models extend XotBaseModel" --tag ptv` |
+| `profile` | Get user/project profile | `supermemory profile --tag ptv --query "preferences"` |
+supermemory add --tag ptv --content "Sixteen theme: Bootstrap Italia classes replicated with Tailwind @apply. Vite outDir: './public', served via symlink public_html/themes/Sixteen (no copy)."
+supermemory profile --tag ptv --query "FixCity project architecture and conventions"
+supermemory search "Filament widget patterns" --tag ptv
+supermemory remember "Added file upload component to CreateTicketWizardWidget using wire:change" --tag ptv
+supermemory search "file upload Livewire" --tag ptv
+Located in `~/.supermemory/projects/-var-www-_bases-base_ptv_fila5/config.json`:
+  "containerTag": "ptv"
+- **Master MCP Docs**: [Project MCP Servers](../../../../docs/MCP_SERVERS.md)
+- **Theme MCP**: [Sixteen Theme MCP](../../../Themes/Sixteen/docs/mcp-servers.md)
+
+## Contenuto fuso da `supermemory-quickstart.md`
+
+supermemory add --tag fixcity --content "Sixteen theme: Bootstrap Italia classes replicated with Tailwind @apply. Vite outDir: './public', served via symlink public_html/themes/Sixteen (no copy)."
+=======

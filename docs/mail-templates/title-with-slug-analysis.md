@@ -213,3 +213,7 @@ TitleWithSlugInput::make()
 - Versioning
 - Testing
 - Documentazione 
+
+## Contenuto fuso da `title-with-slug-analysis.md`
+
+public static function form(\Filament\Schemas\Schema $form): \Filament\Schemas\Schema

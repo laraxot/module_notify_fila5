@@ -163,3 +163,10 @@ GET /it/tests/amministrazione → tests.view (slug=amministrazione)
 **Data**: 2026-03-31  
 **URL Test**: http://laraxot.local/it/tests/homepage
 **URL Test**: http://<nome progetto>.local/it/tests/homepage
+
+## Contenuto fuso da `sessione-completa.md`
+
+- `docs/INSTALLAZIONE_STRUMENTI.md`
+- `docs/ALLINEAMENTO_BOOTSTRAP_ITALIA.md`
+- `docs/FIX_TESTS_HOMEPAGE.md`
+- `docs/VERIFICA_HOMEPAGE.md`

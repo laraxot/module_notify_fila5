@@ -325,3 +325,14 @@ Separate git repository with shell scripts and utilities:
 | [module-test-location-rule](./concepts/module-test-location-rule.md) | Concept | - | 2026-04-21 |
 | [phpstan-central-config-rule](../../../../../bashscripts/ai/wiki/concepts/quality-testing-verification.md#phpstan-central-config-rule) | Concept | - | 2026-04-21 |
 | [xotbase-table-columns-enforcement](./concepts/xotbase-table-columns-enforcement.md) | Concept | 5 Table files populated — XotBaseResourceTable enforcement | 2026-05-07 |
+
+## Contenuto fuso da `index.md`
+
+# Da popolare con thread reali di git@github.com:laraxot/module_notify_fila5.git
+# (repo owner del modulo, vedi `git remote -v`). Le due voci precedenti puntavano
+# a `laraxot/platform` (repo inesistente) e a `laraxot/base_fixcity_fila5`
+# (progetto diverso): entrambe vietate dalla regola wiki-markdown-frontmatter-mandatory.
+| `mod-quaeris` | `Modules/Quaeris/docs/` | 83 | Survey, questionari, report |
+qmd search "wizard questionario" -c mod-quaeris -n 5
+qmd vsearch "come creare un questionario" -c mod-quaeris
+| Quaeris, Geo, User, Media, Tenant, Activity, Notify, Job, Gdpr, Chart, CloudStorage, DbForge, Limesurvey | wiki/ presenti | pending |

@@ -7,6 +7,7 @@ scope: documentation
 bmad_version: 1.0
 updated: 2026-11-23
 created: 2026-11-23
+qmd: "notify document build completo comandi eseguiti output file modificati documentazione creata prossimi passi wiki theme sixteen"
 ---
 
 # Homepage CSS/JS Fix - Status

@@ -285,3 +285,7 @@ composer update "filament/*" -W
 **Versione Attuale**: **Filament 5.x**  
 **Prossimo Aggiornamento**: **Quando esce Filament 6**  
 **Regola**: **MAI versioni vecchie, SEMPRE ultima stabile**
+
+## Contenuto fuso da `filament-version-policy.md`
+
+=======

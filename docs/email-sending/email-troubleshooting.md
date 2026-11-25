@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "email troubleshooting"
 issues: []
 discussions: []
@@ -218,7 +217,14 @@ public function test_can_send_email_with_attachments()
 
 ## Collegamenti alla Documentazione Correlata
 
-- [ATTACHMENTS_USAGE.md](./attachments_usage.md)
-- [EMAIL_LAYOUTS_BEST_PRACTICES.md](../mail-templates/email_layouts_best_practices.md)
-- [SPATIE_MAIL_TEMPLATES_STRUCTURE.md](../mail-templates/spatie_mail_templates_structure.md)
+- [ATTACHMENTS_USAGE.md](./attachments-usage.md)
+- [EMAIL_LAYOUTS_BEST_PRACTICES.md](../mail-templates/email-layouts-best-practices.md)
 - [SPATIE_MAIL_TEMPLATES_STRUCTURE.md](../mail-templates/spatie-mail-templates-structure.md)
+- [SPATIE_MAIL_TEMPLATES_STRUCTURE.md](../mail-templates/spatie-mail-templates-structure.md)
+
+## Contenuto fuso da `email-troubleshooting.md`
+
+        'path' => '[project-root]/public_html/images/avatars/default.svg',
+Per maggiori dettagli, consultare [ATTACHMENTS_USAGE.md](attachments-usage.md).
+Per maggiori dettagli, consultare [ATTACHMENTS_USAGE.md](./attachments-usage.md).
+- [ATTACHMENTS_USAGE.md](attachments-usage.md)

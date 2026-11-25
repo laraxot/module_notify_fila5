@@ -100,7 +100,11 @@ discussions: []
 
 ## Collegamenti Correlati
 
-- [Regole Migrazioni](./migration_rules.md)
-- [Documentazione Template](./email_templates.md)
+- [Regole Migrazioni](./migration-rules.md)
+- [Documentazione Template](./email-templates.md)
 - [Best Practices Database](../../../../docs/best-practices/database.md)
-- [Proposta Slug Template](./email_template_slug_proposal.md) 
+- [Proposta Slug Template](./email-template-slug-proposal.md) 
+
+## Contenuto fuso da `migration-changes.md`
+
+- [Best Practices Database](../../../docs/best-practices/database.md)

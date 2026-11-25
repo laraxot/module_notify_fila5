@@ -7,12 +7,6 @@ updated: 2026-11-23
 qmd: "transaction removal fix 2025 10"
 issues: []
 discussions: []
-title: "transaction-removal-fix-2025-10-15"
-type: concept
-tags: [deprecated]
-created: 2026-07-14
-updated: 2026-11-23
-qmd: "transaction-removal-fix-2025-10-15 deprecated"
 status: deprecated
 related:
   - "./00-index-1.md"

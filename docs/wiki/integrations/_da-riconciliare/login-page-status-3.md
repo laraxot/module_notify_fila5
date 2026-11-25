@@ -298,17 +298,17 @@ Password: password
 
 ## 📚 Documentazione Correlata
 
-1. **[Widget Rendering Analysis](../laravel/Modules/User/docs/widget_rendering_analysis.md)**
+1. **[Widget Rendering Analysis](../laravel/Modules/User/docs/widget-rendering-analysis.md)**
    - Analisi completa architettura LoginWidget
    - Diagrammi flusso
    - Best practices
 
-2. **[Super Mucca Final Summary](./super_mucca_final_summary.md)**
+2. **[Super Mucca Final Summary](./super-mucca-final-summary.md)**
    - Report completo missione
    - Tutti i file modificati
    - Problemi risolti
 
-3. **[Documentation Index](./documentation_index.md)**
+3. **[Documentation Index](./documentation-index.md)**
    - Indice generale documentazione
    - Collegamenti a tutti i moduli
 

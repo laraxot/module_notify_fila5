@@ -393,3 +393,12 @@ python scripts/run.py ask_question.py \
 **Ultima Revisione**: 2026-03-30
 **Prossima Revisione**: Dopo Fase 1 completion
 **Owner**: Multi-Agent Team (BMAD + GSD + Ralph)
+
+## Contenuto fuso da `zen-of-documentation.md`
+
+**Genitore**: [Content Blocks System](../content-blocks-system.md)
+phpstan-analysis-2026-03-02.md
+└── docs/MASTER_DOCUMENTATION_INDEX.md
+└── Modules/Cms/docs/blocks/00-index.md
+1. **Ogni livello ha UN indice** → `00-index.md`
+- [Multi-Agent Collaboration](../../docs/MULTI_AGENT_COLLABORATION.md)

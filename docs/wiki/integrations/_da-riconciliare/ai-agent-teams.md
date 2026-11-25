@@ -256,3 +256,7 @@ git push origin dev
 **Last Updated**: 2026-03-13  
 **Next Review**: 2026-03-14  
 **Maintained By**: All AI Agents
+
+## Contenuto fuso da `ai-agent-teams.md`
+
+- Rules → `AGENTS.md`, `.windsurfrules`

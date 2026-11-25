@@ -6,6 +6,7 @@ created: 2026-11-23
 updated: 2026-11-23
 issues: []
 module: Notify
+qmd: "notify adr configurazione centralizzata contesto driver decisione alternative scartate conseguenze conferma"
 ---
 
 # ADR — Configurazione Notify centralizzata

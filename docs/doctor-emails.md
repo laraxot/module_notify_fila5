@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "doctor emails"
 issues: []
 discussions: []
@@ -182,6 +181,6 @@ try {
 
 - [Documentazione Root](../../../../docs/README.md)
 - [Documentazione Modulo Notify](./README.md)
-- [Documentazione Template Email](./email_templates.md)
-- [Guida all'utilizzo di SpatieEmail](./spatie_email_usage_guide.md)
+- [Documentazione Template Email](./email-templates.md)
+- [Guida all'utilizzo di SpatieEmail](./spatie-email-usage-guide.md)
 - [Documentazione Filament Resources](./filament-resources.md)

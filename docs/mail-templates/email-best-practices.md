@@ -129,8 +129,14 @@ $mailTemplate->send($user->email, [
 
 ## Riferimenti
 
-- [Guida Layout Email](../mail_layouts_guide.md)
-- [Integrazione MailPace](./mailpace_templates_integration.md)
-- [HTML Email Compatibility](./html_email_compatibility.md)
-- [Spatie Email Usage Guide](../spatie_email_usage_guide.md)
+- [Guida Layout Email](../mail-layouts-guide.md)
+- [Integrazione MailPace](./mailpace-templates-integration.md)
+- [HTML Email Compatibility](./html-email-compatibility.md)
 - [Spatie Email Usage Guide](../spatie-email-usage-guide.md)
+- [Spatie Email Usage Guide](../spatie-email-usage-guide.md)
+
+## Contenuto fuso da `email-best-practices.md`
+
+La directory `[project-root]/laravel/Modules/Notify/resources/mail-layouts/` contiene:
+- [Integrazione MailPace](mailpace-templates-integration.md)
+- [HTML Email Compatibility](html-email-compatibility.md)

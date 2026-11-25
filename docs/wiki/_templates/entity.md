@@ -6,7 +6,7 @@ title: "Entity Name"
 type: entity
 sources: ["raw/articles/source-filename.md"]
 confidence: high
-created: {{date}}
+created: "{{date}}"
 updated: 2026-11-23
 tags: [person, organization, module]
 related: []

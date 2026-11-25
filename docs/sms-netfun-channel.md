@@ -551,3 +551,8 @@ class NetfunSMSTest extends TestCase
 }
 ```
 
+## Contenuto fuso da `sms-netfun-channel.md`
+
+> **IMPORTANTE**: Prima di procedere, assicurati che la [configurazione richiesta per Netfun](./netfun-config-requirements.md) sia stata completata correttamente nel file `config/sms.php` del modulo Notify.
+**IMPORTANTE**: Il modulo Notify attualmente utilizza l'autenticazione username/password per Netfun, non l'autenticazione API key descritta qui. Per dettagli sui metodi di autenticazione supportati, consultare la [documentazione sui metodi di autenticazione Netfun](./netfun-authentication-methods.md).
+    'sender' => env('NETFUN_SENDER', 'SaluteOra'),

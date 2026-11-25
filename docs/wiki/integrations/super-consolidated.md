@@ -464,7 +464,6 @@ Questa è la **terza implementazione** della giornata:
 ## Collegamenti Documentazione
 
 ### Modulo User
-- [Setup Super Admin - Guida Dettagliata](../Modules/User/docs/setup-super-admin.md)
 - [Roles & Permissions](../../../../User/docs/roles-permissions-2.md)
 - [User Module README](../Modules/User/docs/README.md)
 

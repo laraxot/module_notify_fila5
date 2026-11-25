@@ -442,7 +442,7 @@ Modules/ModuleName/
 
 ## See Also
 
-- [→ Module Documentation Index](module_docs_index.md)
+- [→ Module Documentation Index](module-docs-index.md)
 - [→ Theme Documentation Index](themes_documentation_index.md)
 - [→ Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
 - [→ Filament Integration Guide](../../../../../Lang/docs/filament-integration-3.md)

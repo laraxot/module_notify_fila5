@@ -170,7 +170,7 @@ discussions: []
    - Testing strategy
    - Rollback plan
 
-5. **[User Module Guide](../Modules/User/docs/models/xotbasepivot-migration.md)** (2.500+ parole)
+5. **User Module Guide** (2.500+ parole)
    - 7 Pivot concreti
    - Permission system
    - Teams & Devices

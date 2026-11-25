@@ -1,3 +1,10 @@
+---
+title: "Indice task - Modulo Notify"
+type: note
+module: Notify
+qmd: "notify indice task fase qualità pulizia riorganizzazione test collegamenti tasks"
+---
+
 # Indice task - Modulo Notify
 
 Lista dei task del modulo con link ai file .md separati. Ogni task è un file nella cartella `tasks/`. Dettagli dalla [roadmap](../roadmap.md).

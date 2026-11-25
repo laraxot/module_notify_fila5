@@ -4,7 +4,6 @@ type: concept
 tags: [css, architecture]
 created: 2026-07-14
 updated: 2026-11-23
-updated: 2026-07-14
 qmd: "css-architecture 📚 documentazione finale - sixteen theme css architecture"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -200,3 +199,7 @@ class="btn btn-outline-primary btn-sm"
 **Ultimo Aggiornamento**: 2026-03-31  
 **Tema**: Sixteen v1.0  
 **Framework**: Bootstrap Italia 2.8.8 + Tailwind CSS 4.x + Filament 5.x
+
+## Contenuto fuso da `css-architecture.md`
+
+=======

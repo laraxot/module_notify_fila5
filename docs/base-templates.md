@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "base templates"
 issues: []
 discussions: []
@@ -252,8 +251,8 @@ Ogni template accetta le seguenti variabili comuni:
 ## Collegamenti Correlati
 
 - [Documentazione MailPace](https://github.com/mailpace/templates)
-- [Struttura Template](./mail_templates_structure.md)
-- [Best Practices](./email_html_best_practices.md)
+- [Struttura Template](./mail-templates-structure.md)
+- [Best Practices](./email-html-best-practices.md)
 
 ## Supporto
 

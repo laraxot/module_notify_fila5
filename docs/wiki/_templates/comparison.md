@@ -6,7 +6,7 @@ title: "Comparison Title"
 type: comparison
 sources: ["raw/articles/source-1.md", "raw/articles/source-2.md"]
 confidence: medium
-created: {{date}}
+created: "{{date}}"
 updated: 2026-11-23
 tags: [comparison, analysis]
 related: []

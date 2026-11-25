@@ -40,6 +40,10 @@ discussions: []
 - Mantenuta compatibilità con codice esistente
 
 ### Collegamenti Correlati
-- [Proposta Slug](./spatie_email_slug_proposal.md)
-- [Sistema Template Email](./email_templates.md)
-- [Email Dottori](./doctor_emails.md) 
+- [Proposta Slug](./spatie-email-slug-proposal.md)
+- [Sistema Template Email](./email-templates.md)
+- [Email Dottori](./doctor-emails.md) 
+
+## Contenuto fuso da `migrations-changelog.md`
+
+## 2024-03-20: Aggiunta Campo Slug a Mail Templates

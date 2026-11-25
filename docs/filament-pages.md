@@ -102,3 +102,8 @@ class EditNotificationTemplate extends XotBaseEditRecord
 3. Si mantiene la coerenza con il resto del sistema
 4. La documentazione va mantenuta aggiornata
 5. I namespace seguono le convenzioni standard 
+
+## Contenuto fuso da `filament-pages.md`
+
+- [Architettura Filament](../../../../project_docs/architecture/filament.md)
+- [Gestione Pagine](../../../../project_docs/architecture/pages.md)

@@ -182,8 +182,8 @@ Prima di modificare la configurazione SMS, verificare che:
 
 ## Riferimenti
 
-- [Struttura Standardizzata della Configurazione SMS](./standardized_sms_config_structure.md)
-- [Configurazione Netfun](./netfun_config_requirements.md)
+- [Struttura Standardizzata della Configurazione SMS](./standardized-sms-config-structure.md)
+- [Configurazione Netfun](./netfun-config-requirements.md)
 - [Laravel Configuration Best Practices](https://laravel.com/docs/configuration)
 
 ---
@@ -197,3 +197,8 @@ qmd: "sms global vs specific params"
 issues: []
 discussions: []
 *Ultimo aggiornamento: [DATE]*
+
+## Contenuto fuso da `sms-global-vs-specific-params.md`
+
+*Ultimo aggiornamento: 2025-05-12*
+=======

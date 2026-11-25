@@ -816,3 +816,12 @@ TELEGRAM_BOT_TOKEN=12345:ABC...
 - [notifications-implementation-guide-2.md](./notifications-implementation-guide-2.md)
 - [sms-provider-configuration-2.md](./sms-provider-configuration-2.md)
 - [telegram-notifications-guide-2.md](./telegram-notifications-guide-2.md)
+
+## Contenuto fuso da `multi-channel-notifications.md`
+
+- [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](notifications-implementation-guide.md)
+- [SMS_PROVIDER_CONFIGURATION.md](./sms-provider-configuration.md)
+- [TELEGRAM_NOTIFICATIONS_GUIDE.md](telegram-notifications-guide.md)
+- [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](./notifications-implementation-guide.md)
+- [SMS_PROVIDER_CONFIGURATION.md](./sms-provider-configuration.md)
+- [TELEGRAM_NOTIFICATIONS_GUIDE.md](./telegram-notifications-guide.md)

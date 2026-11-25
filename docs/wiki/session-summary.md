@@ -8,14 +8,14 @@ qmd: "session-summary llm wiki integration - session summary"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
-  - "./AGENTS.md"
+  - "./agents.md"
   - "./bmad-method.md"
   - "./index.md"
   - "./log.md"
   - "./notify-conflict-check-2.md"
   - "./notify-conflict-check-1.md"
   - "./notify-conflict-check.md"
-  - "./notify-restore-.md"
+  - "./notify-restore.md"
 ---
 
 # LLM Wiki Integration - Session Summary
@@ -41,7 +41,7 @@ Created complete wiki structure in `./docs/wiki/`:
 ```
 docs/wiki/
 ├── README.md                 # Complete integration guide
-├── AGENTS.md                 # Schema file for LLM agents (16KB)
+├── agents.md                 # Schema file for LLM agents (16KB)
 ├── quick-reference.md        # Quick daily reference
 ├── overview.md               # High-level synthesis
 ├── index.md                  # Content catalog
@@ -69,7 +69,7 @@ docs/wiki/
     └── _archive/
 ```
 
-### 3. ✅ Agent Instructions (AGENTS.md)
+### 3. ✅ Agent Instructions (agents.md)
 
 Created comprehensive 16KB schema file with:
 
@@ -127,7 +127,7 @@ Created `bashscripts/ai/init-llm-wiki.sh`:
 - Usage: `bashscripts/ai/init-llm-wiki.sh {module|theme} {Name}`
 - Example: `bashscripts/ai/init-llm-wiki.sh module App`
 - Creates complete directory structure with templates
-- Generates module-specific AGENTS.md
+- Generates module-specific agents.md
 
 ### 8. ✅ Documentation Updates
 
@@ -346,7 +346,7 @@ Created complete wiki structure in `./docs/wiki/`:
 ```
 docs/wiki/
 ├── README.md                 # Complete integration guide
-├── AGENTS.md                 # Schema file for LLM agents (16KB)
+├── agents.md                 # Schema file for LLM agents (16KB)
 ├── quick-reference.md        # Quick daily reference
 ├── overview.md               # High-level synthesis
 ├── index.md                  # Content catalog
@@ -622,3 +622,9 @@ commit a21032a60: docs: integrate Karpathy LLM Wiki pattern
 ---
 
 **Session Complete** - Ready for first ingestion! 🚀
+
+## Contenuto fuso da `session-summary.md`
+
+- **qmd**: Installed globally (`npm install -g qmd`)
+- ✅ `qwen.md` - Updated with LLM Wiki rules
+=======

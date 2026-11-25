@@ -31,12 +31,12 @@ status: draft
 
 ### Documentazione Principale
 - [README Principale](./README.md) - Panoramica progetto completa
-- [Analisi Super Mucca](./super_mucca_docs_analysis.md) - Report qualità documentazione
+- [Analisi Super Mucca](./super-mucca-docs-analysis.md) - Report qualità documentazione
 - [Architecture](./architecture_analysis.md) - Analisi architetturale
 - [Roadmap](./MASTER_ROADMAP_2025.md) - Piano sviluppo 2025
 
 ### Guide Rapide
-- [Quick Start](./quick_start.md) - Guida avvio rapido
+- [Quick Start](./quick-start.md) - Guida avvio rapido
 - [Contributing](./CONTRIBUTING.md) - Come contribuire
 - [Troubleshooting](./troubleshooting/README.md) - Risoluzione problemi
 
@@ -213,7 +213,7 @@ status: draft
 
 ### Coding Guidelines
 - [Filament Guidelines](./standards/filament.md) - Linee guida Filament
-- [Filament Guidelines](../../../../../Activity/docs/filament-3.md) - Linee guida Filament
+- [Filament Guidelines](../../../../../Activity/docs/filament.md) - Linee guida Filament
 - [Blade Components](./standards/blade.md) - Componenti Blade
 
 ### Quality Assurance
@@ -333,3 +333,8 @@ status: draft
 ---
 
 *"La documentazione è il fondamento di ogni grande progetto"* - Team Laraxot
+
+## Contenuto fuso da `documentation-index.md`
+
+- [Coding Standards](./standards/coding-standards.md) - Standard codifica
+- [How to Contribute](./CONTRIBUTING.md) - Come contribuire

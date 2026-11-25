@@ -809,3 +809,14 @@ class ConsentLog extends Model
 - [sms-provider-configuration-2.md](./sms-provider-configuration-2.md)
 - [notifications-implementation-guide-2.md](./notifications-implementation-guide-2.md)
 - [telegram-notifications-guide-2.md](./telegram-notifications-guide-2.md)
+
+## Contenuto fuso da `sms-implementation-details.md`
+
+- [MULTI_CHANNEL_NOTIFICATIONS.md](multi-channel-notifications.md)
+- [SMS_PROVIDER_CONFIGURATION.md](./sms-provider-configuration.md)
+- [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](notifications-implementation-guide.md)
+- [TELEGRAM_NOTIFICATIONS_GUIDE.md](telegram-notifications-guide.md)
+- [MULTI_CHANNEL_NOTIFICATIONS.md](./multi-channel-notifications.md)
+- [SMS_PROVIDER_CONFIGURATION.md](./sms-provider-configuration.md)
+- [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](./notifications-implementation-guide.md)
+- [TELEGRAM_NOTIFICATIONS_GUIDE.md](./telegram-notifications-guide.md)

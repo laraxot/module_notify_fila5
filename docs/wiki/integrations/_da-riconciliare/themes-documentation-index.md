@@ -473,3 +473,9 @@ public_html/assets/
 **Version:** Theme Documentation v2  
 **Total Docs:** 200+ connected files  
 **Central Hub:** Connects all theme documentation with bidirectional links
+
+## Contenuto fuso da `themes-documentation-index.md`
+
+- [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md) - Start here
+| `guides/getting-started.md` | Theme setup | [View](../laravel/Themes/Sixteen/docs/guides/getting-started.md) |
+- **Master Index:** [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md)

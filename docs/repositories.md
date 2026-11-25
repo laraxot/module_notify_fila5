@@ -24,7 +24,6 @@ https://www.mailcoach.app/resources/blog/using-the-mailcoach-markdown-editor-in-
 * [repositories.md](repositories.md)
 * [repositories.md](../../../notify/docs/repositories.md)
 * [repositories.md](../../../user/docs/repositories.md)
-* [repositories.md](../../User/docs/repositories.md)
 
 
 ### Versione Incoming

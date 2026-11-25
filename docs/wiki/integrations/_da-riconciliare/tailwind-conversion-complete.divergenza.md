@@ -20,3 +20,8 @@ Questo file veniva da `docs/wiki/integrations/modules/notify/TAILWIND_CONVERSION
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+## Contenuto fuso da `tailwind-conversion-complete.divergenza.md`
+
+- versione del modulo: `laravel/Modules/Notify/docs/TAILWIND_CONVERSION_COMPLETE.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/TAILWIND_CONVERSION_COMPLETE.md`

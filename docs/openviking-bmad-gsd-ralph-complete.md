@@ -428,3 +428,7 @@ This integration provides:
 **Created**: 2026-03-30  
 **Status**: ✅ Infrastructure Complete, ⚠️ Server Setup Required  
 **Next Action**: Start OpenViking server and run initialization
+
+## Contenuto fuso da `openviking-bmad-gsd-ralph-complete.md`
+
+=======

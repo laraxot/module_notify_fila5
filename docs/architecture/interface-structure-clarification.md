@@ -5,7 +5,6 @@ tags: [notify, docs, architecture, interface, structure, clarification]
 module: Notify
 created: 2026-07-20
 updated: 2026-11-23
-updated: 2026-07-20
 qmd: "notify documentazione architecture interface structure clarification chiarimento sulla struttura delle interfacce frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"

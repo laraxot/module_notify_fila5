@@ -66,8 +66,8 @@ updated: 2026-11-23
 | Blog | 28 | 171872.2% | 633 | 49h | [📄 Vedi](Modules/Blog/docs/metodi-duplicati-analisi-2.md) |
 | User | 54 | 166896.5% | 1173 | 69h | [📄 Vedi](Modules/User/docs/metodi-duplicati-analisi-2.md) |
 | Xot | 28 | 143763.5% | 899 | 33h | [📄 Vedi](Modules/Xot/docs/metodi-duplicati-analisi-2.md) |
-| Activity | 10 | 142835.9% | 261 | 9h | [📄 Vedi](Modules/Activity/docs/metodi-duplicati-analisi-2.md) |
-| Media | 11 | 121938.0% | 278 | 20h | [📄 Vedi](Modules/Media/docs/metodi-duplicati-analisi-2.md) |
+| Activity | 10 | 142835.9% | 261 | 9h | [📄 Vedi](Modules/Activity/docs/metodi-duplicati-analisi.md) |
+| Media | 11 | 121938.0% | 278 | 20h | [📄 Vedi](Modules/Media/docs/metodi-duplicati-analisi.md) |
 | Geo | 38 | 95132.2% | 873 | 55h | [📄 Vedi](Modules/Geo/docs/metodi-duplicati-analisi-3.md) |
 | UI | 2 | 75641.9% | 31 | 4h | [📄 Vedi](Modules/UI/docs/metodi-duplicati-analisi-2.md) |
 | AI | 4 | 75640.0% | 62 | 4h | [📄 Vedi](Modules/AI/docs/metodi-duplicati-analisi-3.md) |
@@ -85,8 +85,8 @@ updated: 2026-11-23
 | Blog | 28 | 171872.2% | 633 | 49h | [📄 Vedi](Modules/Blog/docs/metodi-duplicati-analisi-2.md) |
 | User | 54 | 166896.5% | 1173 | 69h | [📄 Vedi](Modules/User/docs/metodi-duplicati-analisi-2.md) |
 | Xot | 28 | 143763.5% | 899 | 33h | [📄 Vedi](Modules/Xot/docs/metodi-duplicati-analisi-2.md) |
-| Activity | 10 | 142835.9% | 261 | 9h | [📄 Vedi](Modules/Activity/docs/metodi-duplicati-analisi-2.md) |
-| Media | 11 | 121938.0% | 278 | 20h | [📄 Vedi](Modules/Media/docs/metodi-duplicati-analisi-2.md) |
+| Activity | 10 | 142835.9% | 261 | 9h | [📄 Vedi](Modules/Activity/docs/metodi-duplicati-analisi.md) |
+| Media | 11 | 121938.0% | 278 | 20h | [📄 Vedi](Modules/Media/docs/metodi-duplicati-analisi.md) |
 | Geo | 38 | 95132.2% | 873 | 55h | [📄 Vedi](Modules/Geo/docs/metodi-duplicati-analisi-3.md) |
 | UI | 2 | 75641.9% | 31 | 4h | [📄 Vedi](Modules/UI/docs/metodi-duplicati-analisi-2.md) |
 | AI | 4 | 75640.0% | 62 | 4h | [📄 Vedi](Modules/AI/docs/metodi-duplicati-analisi-3.md) |

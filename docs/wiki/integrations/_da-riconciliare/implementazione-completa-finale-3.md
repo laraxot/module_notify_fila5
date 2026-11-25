@@ -20,7 +20,7 @@ updated: 2026-11-23
 
 ## 📋 RISPOSTA ALLA DOMANDA
 
-> "percio' hai gia' eseguito tutto quello che avevi analizzato e scritto dentro i vari duplicate-methods-analysis.md e metodi_duplicati_analisi.md dentro le cartelle docs dentro i moduli e dentro i temi, e li hai aggiornati che ci sono meno metodi e parametri duplicati? e hai implementato quello che avevi documentato e aggiornato la documentazione?"
+> "percio' hai gia' eseguito tutto quello che avevi analizzato e scritto dentro i vari duplicate-methods-analysis.md e metodi-duplicati-analisi.md dentro le cartelle docs dentro i moduli e dentro i temi, e li hai aggiornati che ci sono meno metodi e parametri duplicati? e hai implementato quello che avevi documentato e aggiornato la documentazione?"
 > "percio' hai gia' eseguito tutto quello che avevi analizzato e scritto dentro i vari duplicate-methods-analysis.md e metodi-duplicati-analisi-2.md dentro le cartelle docs dentro i moduli e dentro i temi, e li hai aggiornati che ci sono meno metodi e parametri duplicati? e hai implementato quello che avevi documentato e aggiornato la documentazione?"
 
 ### ✅ **SÌ, TUTTO COMPLETATO!**
@@ -108,7 +108,7 @@ updated: 2026-11-23
 - [x] Creato `docs/implementazione-refactoring-basemodel.md`
 - [x] Creato `docs/REFACTORING_COMPLETATO.md`
 - [x] Creato `docs/IMPLEMENTAZIONE_COMPLETA_FINALE.md` (questo file)
-- [x] Aggiornati **18 file** `metodi_duplicati_analisi.md` con sezione implementazione
+- [x] Aggiornati **18 file** `metodi-duplicati-analisi.md` con sezione implementazione
 - [x] Creato `../../../refactoring-completato-2.md`
 - [x] Creato `../../../implementazione-completa-finale-2.md` (questo file)
 - [x] Aggiornati **18 file** `metodi-duplicati-analisi-2.md` con sezione implementazione
@@ -175,7 +175,7 @@ updated: 2026-11-23
 ║  ✅ Documentazione:                                 ║
 ║     - Files aggiornati: 25                          ║
 ║     - Files creati: 10                              ║
-║     - metodi_duplicati_analisi.md: 18 aggiornati   ║
+║     - metodi-duplicati-analisi.md: 18 aggiornati   ║
 ║     - metodi-duplicati-analisi-2.md: 18 aggiornati   ║
 ║                                                      ║
 ║  📊 TOTALE:                                         ║
@@ -214,7 +214,7 @@ docs/
 └── IMPLEMENTAZIONE_COMPLETA_FINALE.md      ✅ Questo file
 
 Modules/*/docs/
-├── metodi_duplicati_analisi.md (18 files)  ✅ Aggiornati
+├── metodi-duplicati-analisi.md (18 files)  ✅ Aggiornati
 ├── metodi-duplicati-analisi-2.md (18 files)  ✅ Aggiornati
 ├── analisi-metodi-duplicati.md (4 files)   ✅ Creati
 └── duplicate-methods-analysis.md (vari)    ✅ Esistenti
@@ -410,9 +410,9 @@ I documenti `METODI_DUPLICATI_ANALISI.md` contenevano 4 proposte principali:
 ### Da METODI_DUPLICATI_ANALISI.md
 
 I documenti `METODI_DUPLICATI_ANALISI.md` contenevano 4 proposte principali:
-### Da metodi_duplicati_analisi.md
+### Da metodi-duplicati-analisi.md
 
-I documenti `metodi_duplicati_analisi.md` contenevano 4 proposte principali:
+I documenti `metodi-duplicati-analisi.md` contenevano 4 proposte principali:
 ### Da metodi-duplicati-analisi-2.md
 
 I documenti `metodi-duplicati-analisi-2.md` contenevano 4 proposte principali:
@@ -463,7 +463,7 @@ I documenti `metodi-duplicati-analisi-2.md` contenevano 4 proposte principali:
 ✅ Modules/UI/docs/METODI_DUPLICATI_ANALISI.md
 ✅ Modules/User/docs/METODI_DUPLICATI_ANALISI.md
 ✅ Modules/Xot/docs/METODI_DUPLICATI_ANALISI.md
-✅ Modules/Activity/docs/metodi_duplicati_analisi.md
+✅ Modules/Activity/docs/metodi-duplicati-analisi.md
 ✅ Modules/AI/docs/metodi_duplicati_analisi.md
 ✅ Modules/Blog/docs/metodi_duplicati_analisi.md
 ✅ Modules/Cms/docs/metodi_duplicati_analisi.md
@@ -473,16 +473,16 @@ I documenti `metodi-duplicati-analisi-2.md` contenevano 4 proposte principali:
 ✅ Modules/Gdpr/docs/metodi_duplicati_analisi.md
 ✅ Modules/Geo/docs/metodi_duplicati_analisi.md
 ✅ Modules/Job/docs/metodi_duplicati_analisi.md
-✅ Modules/Lang/docs/metodi_duplicati_analisi.md
-✅ Modules/Media/docs/metodi_duplicati_analisi.md
-✅ Modules/Notify/docs/metodi_duplicati_analisi.md
-✅ Modules/Rating/docs/metodi_duplicati_analisi.md
+✅ Modules/Lang/docs/metodi-duplicati-analisi.md
+✅ Modules/Media/docs/metodi-duplicati-analisi.md
+✅ Modules/Notify/docs/metodi-duplicati-analisi.md
+✅ Modules/Rating/docs/metodi-duplicati-analisi.md
 ✅ Modules/Seo/docs/metodi_duplicati_analisi.md
 ✅ Modules/Tenant/docs/metodi_duplicati_analisi.md
 ✅ Modules/UI/docs/metodi_duplicati_analisi.md
-✅ Modules/User/docs/metodi_duplicati_analisi.md
+✅ Modules/User/docs/metodi-duplicati-analisi.md
 ✅ Modules/Xot/docs/metodi_duplicati_analisi.md
-✅ Modules/Activity/docs/metodi-duplicati-analisi-2.md
+✅ Modules/Activity/docs/metodi-duplicati-analisi.md
 ✅ Modules/AI/docs/metodi-duplicati-analisi-3.md
 ✅ Modules/Blog/docs/metodi-duplicati-analisi-2.md
 ✅ Modules/Cms/docs/metodi-duplicati-analisi-4.md
@@ -493,7 +493,7 @@ I documenti `metodi-duplicati-analisi-2.md` contenevano 4 proposte principali:
 ✅ Modules/Geo/docs/metodi-duplicati-analisi-3.md
 ✅ Modules/Job/docs/metodi-duplicati-analisi-2.md
 ✅ Modules/Lang/docs/metodi-duplicati-analisi-3.md
-✅ Modules/Media/docs/metodi-duplicati-analisi-2.md
+✅ Modules/Media/docs/metodi-duplicati-analisi.md
 ✅ Modules/Notify/docs/metodi-duplicati-analisi-2.md
 ✅ Modules/Rating/docs/metodi-duplicati-analisi-3.md
 ✅ Modules/Seo/docs/metodi-duplicati-analisi-4.md
@@ -682,7 +682,7 @@ TOTALE (Fase 1 + 2):
    - Riduzione 97% codice scopes
 
 5. ✅ **Documentazione Completa**
-   - 18 metodi_duplicati_analisi.md aggiornati
+   - 18 metodi-duplicati-analisi.md aggiornati
    - 18 metodi-duplicati-analisi-2.md aggiornati
    - 10 nuovi documenti creati
    - 25 documenti totali aggiornati
@@ -718,7 +718,7 @@ TOTALE (Fase 1 + 2):
 4. ✅ **Creato** ActionPresets (Proposta 3)
 5. ✅ **Creato** ColumnBuilder (Proposta 2)
 6. ✅ **Creato** HasCommonScopes (Proposta 4)
-7. ✅ **Aggiornato** tutti i 18 metodi_duplicati_analisi.md
+7. ✅ **Aggiornato** tutti i 18 metodi-duplicati-analisi.md
 7. ✅ **Aggiornato** tutti i 18 metodi-duplicati-analisi-2.md
 8. ✅ **Documentato** tutto con esempi concreti
 9. ✅ **Validato** con PHPStan (0 errori)
@@ -745,7 +745,7 @@ TOTALE (Fase 1 + 2):
 ║     ✅ HasCommonScopes: 160 LOC                           ║
 ║                                                            ║
 ║  📚 Documentazione:                                        ║
-║     ✅ 18 metodi_duplicati_analisi.md aggiornati          ║
+║     ✅ 18 metodi-duplicati-analisi.md aggiornati          ║
 ║     ✅ 18 metodi-duplicati-analisi-2.md aggiornati          ║
 ║     ✅ 10 nuovi documenti creati                          ║
 ║     ✅ 38 files totali modificati                         ║

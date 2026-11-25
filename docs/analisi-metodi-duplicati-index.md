@@ -56,7 +56,7 @@ status: draft
 📄 **File:** [../Modules/Xot/docs/analisi-metodi-duplicati.md](analisi-metodi-duplicati.md)  
 📊 **Dati:** 9 proprietà duplicate, 80 LOC, 87% riduzione possibile  
 🎯 **Priorità:** ALTA - Implementare XotBaseModel qui  
-📝 **Alternative:** [metodi_duplicati_analisi.md](../Modules/Xot/docs/metodi_duplicati_analisi.md) (dettagli Filament methods)
+📝 **Alternative:** [metodi-duplicati-analisi.md](../Modules/Xot/docs/metodi_duplicati_analisi.md) (dettagli Filament methods)
 
 ---
 
@@ -74,17 +74,17 @@ status: draft
 📊 **Dati:** 9 proprietà duplicate, 72 LOC, 79% riduzione  
 🎯 **Priorità:** ALTA - Business core  
 ⚠️ **Note:** Usa SoftDeletes (trait specifico da mantenere)  
-📝 **Alternative:** [metodi_duplicati_analisi.md](../Modules/Fixcity/docs/metodi_duplicati_analisi.md)
+📝 **Alternative:** [metodi-duplicati-analisi.md](../Modules/Fixcity/docs/metodi_duplicati_analisi.md)
 
 #### Cms (Content Management)
 📄 **File:** [../Modules/Cms/docs/analisi-metodi-duplicati.md](analisi-metodi-duplicati.md)  
 📊 **Dati:** 8 proprietà duplicate, 70 LOC, 86% riduzione  
 🎯 **Priorità:** MEDIA - Gestisce temi  
-📝 **Alternative:** [metodi_duplicati_analisi.md](../Modules/Cms/docs/metodi_duplicati_analisi.md)
+📝 **Alternative:** [metodi-duplicati-analisi.md](../Modules/Cms/docs/metodi_duplicati_analisi.md)
 📄 **File:** [../Modules/Cms/docs/analisi-metodi-duplicati.md](../../Cms/docs/analisi-metodi-duplicati.md)  
 📊 **Dati:** 8 proprietà duplicate, 70 LOC, 86% riduzione  
 🎯 **Priorità:** MEDIA - Gestisce temi  
-📝 **Alternative:** [metodi_duplicati_analisi.md](../../Cms/docs/metodi-duplicati-analisi.md)
+📝 **Alternative:** [metodi-duplicati-analisi.md](../../Cms/docs/metodi-duplicati-analisi.md)
 
 ---
 
@@ -95,30 +95,30 @@ status: draft
 📊 **Dati:** 8 proprietà duplicate, 70 LOC, 85% riduzione  
 🎯 **Priorità:** BASSA - Semplice  
 ✅ **Candidato:** Primo per migration test  
-📝 **Alternative:** [metodi_duplicati_analisi.md](../Modules/Activity/docs/metodi_duplicati_analisi.md)
-📝 **Alternative:** [metodi_duplicati_analisi.md](../../Activity/docs/metodi_duplicati_analisi.md)
+📝 **Alternative:** [metodi-duplicati-analisi.md](../Modules/Activity/docs/metodi-duplicati-analisi.md)
+📝 **Alternative:** [metodi-duplicati-analisi.md](../../Activity/docs/metodi-duplicati-analisi.md)
 
 #### Comment (Commenti)
 📄 **File:** (da creare)  
 📊 **Dati:** 7 proprietà duplicate, 65 LOC, 80% riduzione  
 🎯 **Priorità:** BASSA - Più semplice  
 ✅ **Candidato:** PRIMO per migration (meno rischi)  
-📝 **Alternative:** [metodi_duplicati_analisi.md](../Modules/Comment/docs/metodi_duplicati_analisi.md)
-📝 **Alternative:** [metodi_duplicati_analisi.md](../../Comment/docs/metodi_duplicati_analisi.md)
+📝 **Alternative:** [metodi-duplicati-analisi.md](../Modules/Comment/docs/metodi_duplicati_analisi.md)
+📝 **Alternative:** [metodi-duplicati-analisi.md](../../Comment/docs/metodi_duplicati_analisi.md)
 
 #### Blog (Blog Engine)
 📄 **File:** (da creare)  
 📊 **Dati:** 8 proprietà duplicate, 76 LOC, 85% riduzione  
 🎯 **Priorità:** MEDIA  
 ⚠️ **Note:** Usa InteractsWithMedia trait  
-📝 **Alternative:** [metodi_duplicati_analisi.md](../Modules/Blog/docs/metodi_duplicati_analisi.md)
+📝 **Alternative:** [metodi-duplicati-analisi.md](../Modules/Blog/docs/metodi_duplicati_analisi.md)
 
 #### AI (Artificial Intelligence)
 📄 **File:** (da creare)  
 📊 **Dati:** TBD  
 🎯 **Priorità:** BASSA  
-📝 **Alternative:** [metodi_duplicati_analisi.md](../Modules/AI/docs/metodi_duplicati_analisi.md)
-📝 **Alternative:** [metodi_duplicati_analisi.md](../../AI/docs/metodi_duplicati_analisi.md)
+📝 **Alternative:** [metodi-duplicati-analisi.md](../Modules/AI/docs/metodi_duplicati_analisi.md)
+📝 **Alternative:** [metodi-duplicati-analisi.md](../../AI/docs/metodi_duplicati_analisi.md)
 
 ---
 
@@ -223,7 +223,7 @@ status: draft
 **Target:** Tutti (START HERE!)  
 **Dettaglio:** 📊📊📊📊📊 Altissimo
 
-### 3. `metodi_duplicati_analisi.md`
+### 3. `metodi-duplicati-analisi.md`
 **Scopo:** Focus su Filament methods (getTableColumns, getTableActions, ecc.)  
 **Target:** Filament developers  
 **Dettaglio:** 📊📊📊📊 Alto (specifico Filament)

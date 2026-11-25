@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "conflict resolution recordnotification"
 issues: []
 discussions: []
@@ -88,7 +87,7 @@ Verificare che:
 ## Collegamenti
 - [Notify Module Documentation](README.md)
 - [RecordNotification Implementation](notifications/record_notification.md)
-- [SpatieEmail Integration](spatie_email_usage_guide.md)
+- [SpatieEmail Integration](spatie-email-usage-guide.md)
 - [SpatieEmail Integration](spatie-email-usage-guide.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/conflict-resolution-guidelines.md)
 
@@ -171,8 +170,13 @@ Verificare che:
 ## Collegamenti
 - [Notify Module Documentation](README.md)
 - [RecordNotification Implementation](notifications/record_notification.md)
-- [SpatieEmail Integration](spatie_email_usage_guide.md)
+- [SpatieEmail Integration](spatie-email-usage-guide.md)
 - [SpatieEmail Integration](spatie-email-usage-guide.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
+
+## Contenuto fuso da `conflict-resolution-recordnotification.md`
+
+**File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Notifications/RecordNotification.php`
+- [Root Conflict Resolution Guidelines](../../../project_docs/conflict-resolution-guidelines.md)

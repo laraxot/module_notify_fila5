@@ -4,7 +4,6 @@ type: concept
 tags: [documentation, improvement, plan, multi]
 created: 2026-07-14
 updated: 2026-11-23
-updated: 2026-07-14
 qmd: "documentation-improvement-plan-multi-agent documentation improvement plan - multi-agent edition"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -241,7 +240,7 @@ grep -r "Ultimo aggiornamento" docs/ --include="*.md"
 - [ ] `analisi-metodi-duplicati-master.md` → `analisi-metodi-duplicati-master.md`
 - [ ] `documentation-improvement-summary-4.md` → `documentation-improvement-summary.md`
 - [ ] `PHPSTAN-GLOBAL-SUMMARY-.md.md` → `phpstan-global-summary.md`
-- [ ] `github-issues-recommendations-4.md` → `github-issues-recommendations.md`
+- [ ] `github-issues-recommendations.md` → `github-issues-recommendations.md`
 - [ ] `system-admin-summary-4.md` → `system-admin-summary.md`
 - [ ] `logging-optimization-summary-4.md` → `logging-optimization-summary.md`
 
@@ -536,3 +535,15 @@ rm docs/DOCUMENTATION_IMPROVEMENT_PLAN.md.lock
 **Priority**: CRITICAL  
 **Multi-Agent**: YES - Coordinate with other agents  
 **Next Action**: Phase 1 - Quick Wins (Remove temporal strings, consolidate duplicates)
+
+## Contenuto fuso da `documentation-improvement-plan-multi-agent.md`
+
+- [ ] `MASTER_ROADMAP_2025.md`
+- [ ] `DOCUMENTATION_IMPROVEMENT_SUMMARY_2026-03-13.md` → `documentation-improvement-summary.md`
+- [ ] `PHPSTAN_GLOBAL_SUMMARY_2026-03-02.md` → `phpstan-global-summary.md`
+- [ ] `GITHUB_ISSUES_RECOMMENDATIONS_2026-03-02.md` → `github-issues-recommendations.md`
+- [ ] `SYSTEM_ADMIN_SUMMARY_2026-03-13.md` → `system-admin-summary.md`
+- [ ] `LOGGING_OPTIMIZATION_SUMMARY_2026-03-02.md` → `logging-optimization-summary.md`
+- [ ] `MASTER_DOCUMENTATION_INDEX.md` - Add new sections, remove broken links
+- [ ] All refactoring reports → single `refactoring/summary.md`
+- **Master Index**: `MASTER_DOCUMENTATION_INDEX.md`

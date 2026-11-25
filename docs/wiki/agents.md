@@ -602,5 +602,24 @@ Logarithmic Market Scoring Rule (LMSR) is the core pricing mechanism...
 
 - [Token Efficiency Religion](../token-efficiency-religion.md)
 - [Documentation Standards](../rules/docs-standards.md)
-- [Multi-Agent Collaboration](../multi_agent_collaboration.md)
+- [Multi-Agent Collaboration](../multi-agent-collaboration.md)
 - [Karpathy's Original Gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
+
+## Contenuto fuso da `agents.md`
+
+=======
+=======
+User: "How does LMSR work with forecast markets?"
+1. Search wiki/index.md for "LMSR", "forecast markets"
+   - wiki/concepts/forecast-market-design.md
+   - wiki/entities/forecast-module.md
+User: "ingest docs/raw/articles/laraxot-ticket-patterns.md into App wiki"
+2. Create/update pages in Modules/App/docs/llm-wiki/
+3. Update Modules/App/docs/llm-wiki/index.md
+4. Update Modules/App/docs/llm-wiki/log.md
+npm install -g qmd
+- [ ] Index.md is updated (if new page)
+- [ ] Index.md updated
+=======
+### Example: Index.md Entry
+=======

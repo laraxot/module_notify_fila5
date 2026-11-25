@@ -124,3 +124,11 @@ Tutte le azioni devono gestire correttamente gli errori:
 1. Log appropriati degli errori
 2. Lancio di eccezioni in caso di errori critici
 3. Restituzione di un array con `'success' => false` in caso di errori non critici
+
+## Contenuto fuso da `provider-actions-architecture.md`
+
+Tutte le azioni di invio SMS devono implementare `SmsProviderActionInterface` per garantire un'interfaccia unificata:
+interface SmsProviderActionInterface
+Questo assicura che qualsiasi client possa utilizzare qualsiasi provider senza modificare il codice di utilizzo.
+- `/var/www/html/saluteora/laravel/Modules/Notify/app/Actions/SMS/`
+       scheduledDate: null

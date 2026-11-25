@@ -271,3 +271,8 @@ qmd: "sms actions pattern"
 issues: []
 discussions: []
 *Ultimo aggiornamento: [DATE]*
+
+## Contenuto fuso da `sms-actions-pattern.md`
+
+*Ultimo aggiornamento: 2023-05-12*
+=======

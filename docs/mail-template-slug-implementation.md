@@ -14,8 +14,8 @@ discussions: []
 ## Collegamenti correlati
 
 - [README del modulo Notify](./README.md)
-- [Guida all'utilizzo di SpatieEmail](./spatie_email_usage_guide.md)
-- [Documentazione Template Email](./email_templates.md)
+- [Guida all'utilizzo di SpatieEmail](./spatie-email-usage-guide.md)
+- [Documentazione Template Email](./email-templates.md)
 - [Documentazione Root](../../../../../docs/collegamenti-documentazione.md)
 
 ## Approccio Corretto per l'Implementazione
@@ -237,3 +237,7 @@ class SpatieEmail extends TemplateMailable
 ## Conclusione
 
 L'implementazione del campo `slug` nel sistema di templating delle email offrirà maggiore flessibilità e manutenibilità, mantenendo al contempo la coerenza con l'architettura del progetto. Seguendo l'approccio di `XotBaseMigration`, tutte le modifiche allo schema devono essere applicate modificando il file di migrazione esistente piuttosto che creando nuovi file di migrazione separati.
+
+## Contenuto fuso da `mail-template-slug-implementation.md`
+
+- [Documentazione Root](../../../../docs/collegamenti-documentazione.md)

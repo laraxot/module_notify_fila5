@@ -30,11 +30,11 @@ updated: 2026-11-23
 
 ### Documentazione Principale
 - [README Principale](./README.md) - Panoramica progetto completa
-- [Analisi Super Mucca](./super_mucca_docs_analysis.md) - Report qualità documentazione
+- [Analisi Super Mucca](./super-mucca-docs-analysis.md) - Report qualità documentazione
 - [Roadmap](./master_roadmap_2025.md) - Piano sviluppo 2025
 
 ### Guide Rapide
-- [Quick Start](./quick_start.md) - Guida avvio rapido
+- [Quick Start](./quick-start.md) - Guida avvio rapido
 - [Contributing](./contributing.md) - Come contribuire
 - [Architecture](./architecture-analysis-4.md) - Analisi architetturale
 
@@ -213,7 +213,7 @@ updated: 2026-11-23
 ### Coding Guidelines
 - [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
 - [Laravel Best Practices](./standards/laravel.md) - Best practices Laravel
-- [Filament Guidelines](../../../../../Activity/docs/filament-3.md) - Linee guida Filament
+- [Filament Guidelines](../../../../../Activity/docs/filament.md) - Linee guida Filament
 - [Blade Components](./standards/blade.md) - Componenti Blade
 
 ### Quality Assurance

@@ -230,3 +230,8 @@ Themes/Sixteen/resources/views/
 **Data**: 2026-03-31  
 **Status**: ✅ Documentazione Completata  
 **Prossimo Step**: 🚀 Inizio Fix Fase 1
+
+## Contenuto fuso da `sessione-analisi-homepage.md`
+
+- [Analisi Visiva](docs/screenshots/homepage/analisi_visiva.md)
+- [Fix Plan](docs/screenshots/homepage/fix_plan.md)

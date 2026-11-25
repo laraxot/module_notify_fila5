@@ -240,3 +240,12 @@ L'implementazione dovrebbe seguire le convenzioni del progetto, con particolare 
 - [Implementazione Modello con Slug](./model-slug-implementation-2.md)
 - [Implementazione Risorsa con Slug](./resource-slug-implementation-2.md)
 - [Miglioramenti UI/UX](./ui-ux-enhancements-2.md)
+
+## Contenuto fuso da `title-with-slug-component.md`
+
+- [Implementazione Modello con Slug](model-slug-implementation.md)
+- [Implementazione Risorsa con Slug](resource-slug-implementation.md)
+- [Miglioramenti UI/UX](ui-ux-enhancements.md)
+- [Implementazione Modello con Slug](./model-slug-implementation.md)
+- [Implementazione Risorsa con Slug](./resource-slug-implementation.md)
+- [Miglioramenti UI/UX](./ui-ux-enhancements.md)

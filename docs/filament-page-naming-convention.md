@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "filament page naming convention"
 issues: []
 discussions: []
@@ -136,3 +135,7 @@ find Modules -path "*/Filament/*/Pages/*.php" | grep -v "Page.php$"
 
 - [Filament Documentation](https://filamentphp.com/docs/3.x/panels/pages/getting-started)
 - [PSR-4 Autoloading Standard](https://www.php-fig.org/psr/psr-4/)
+
+## Contenuto fuso da `filament-page-naming-convention.md`
+
+find /var/www/html/saluteora/laravel/Modules -path "*/Filament/*/Pages/*.php" | grep -v "Page.php$"

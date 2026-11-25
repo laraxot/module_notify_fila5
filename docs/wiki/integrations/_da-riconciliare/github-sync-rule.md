@@ -180,3 +180,7 @@ ls -la bashscripts/ai/.github/workflows/
 **Rule Created**: 2026-03-13  
 **Reason**: bashscripts/ is in .gitignore  
 **Applies To**: All AI agents working on .github
+
+## Contenuto fuso da `github-sync-rule.md`
+
+| `.github/CONTRIBUTING.md` | `bashscripts/ai/.github/` | Contribution guide |

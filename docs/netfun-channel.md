@@ -696,3 +696,7 @@ Log::info('SMS inviato', [
 - [Laravel Logging](https://laravel.com/docs/logging)
 - [Laravel Cache](https://laravel.com/docs/cache) 
 - [Laravel Cache](https://laravel.com/docs/cache) 
+
+## Contenuto fuso da `netfun-channel.md`
+
+SMS_FROM_NAME=SaluteOra

@@ -543,3 +543,23 @@ reason: Consolidated into master guide
 ---
 
 *This audit follows the ZEN_OF_DOCUMENTATION principles: DRY, KISS, and forward-only evolution.*
+
+## Contenuto fuso da `documentation-audit.md`
+
+KEEP: /var/www/_bases/base_ptv_fila5/laravel/Modules/User/docs/volt-errors.md
+DELETE: /var/www/_bases/base_ptv_fila5/laravel/Modules/User/docs/volt-errors.md
+DELETE: /var/www/_bases/base_ptv_fila5/laravel/Modules/User/docs/archive/historical/volt-errors.md
+DELETE: /var/www/_bases/base_ptv_fila5/laravel/Modules/User/docs/archive/volt_errors.md
+DELETE: /var/www/_bases/base_ptv_fila5/laravel/Modules/Cms/docs/migrations/02-theme-content-to-page-component.md
+DELETE: /var/www/_bases/base_ptv_fila5/laravel/Modules/Cms/docs/migrations/02_theme_content_to_page_component.md
+| `User/docs/coverage-full.md` | 11,055 | Split by test category |
+| `Activity/docs/coverage-full.md` | 2,930 | Split by component |
+| `Geo/docs/coverage-full.md` | 2,048 | Split by entity |
+- `naming-conventions.md` / `naming-conventions.md` / `naming-rules.md`
+├── filament-best-practices.md (SSOT for Filament)
+- `snake_case.md` (e.g., `phpstan_fixes.md`)
+- `phpstan-analysis-2026-03-02.md`
+- `documentation-improvement-summary-2026-03-13.md`
+DELETE: Duplicate naming variants (volt_errors.md → volt-errors.md)
+| `00a518f226eb2ad83aeb1528ac1202db` | 5 | `volt-errors.md` (variants) |
+| `00730f253d3c86417e551745a1b50ad0` | 3 | `general-rules.md` (variants) |

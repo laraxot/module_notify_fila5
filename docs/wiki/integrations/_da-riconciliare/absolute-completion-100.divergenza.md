@@ -20,3 +20,8 @@ Questo file veniva da `absolute-completion-100.md`, cancellato dal working tree 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+## Contenuto fuso da `absolute-completion-100.divergenza.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/ABSOLUTE_COMPLETION_100.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+- versione del modulo: `laravel/Modules/Notify/docs/ABSOLUTE_COMPLETION_100.md`

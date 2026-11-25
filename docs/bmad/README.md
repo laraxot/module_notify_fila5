@@ -137,7 +137,7 @@ Supporta template dinamici, allegati binari, multi-canale e integrazione complet
 ### Guide Complete
 
 #### Email System
-- **[Email Attachments Usage](../email-sending/attachments_usage.md)** ⭐  
+- **[Email Attachments Usage](../email-sending/attachments-usage.md)** ⭐  
   Guida completa agli allegati email (path e binary data)
 
 - **[Spatie Mail Templates Deep Dive](../spatie-database-mail-templates-deep-dive.md)**  
@@ -154,7 +154,7 @@ Supporta template dinamici, allegati binari, multi-canale e integrazione complet
   Notifiche basate su record Eloquent
 
 #### SMS & WhatsApp
-- **[WhatsApp Provider Architecture](../whatsapp_provider_architecture.md)**  
+- **[WhatsApp Provider Architecture](../whatsapp-provider-architecture-2.md)**  
   Architettura provider WhatsApp
 
 ---
@@ -334,7 +334,7 @@ Notification::route('mail', 'to@example.com')->notify($notify);
 **Versione**: 1.1  
 **Stato**: PSR-4 compliant, test business logic completati (95% copertura)  
 **Prossimi passi**: Completamento test modelli base  
-**Changelog**: [changelog.md](./CHANGELOG.MD)
+**Changelog**: [changelog.md](../CHANGELOG.md)
 
 ## 🔗 Collegamenti
 
@@ -357,12 +357,12 @@ Notification::route('mail', 'to@example.com')->notify($notify);
 ### Documentazione Interna
 
 #### Email System
-- [Email Layouts Best Practices](../mail-templates/email_layouts_best_practices.md)
-- [Spatie Mail Templates Structure](../mail-templates/spatie_mail_templates_structure.md)
-- [Email Troubleshooting](../email-sending/email_troubleshooting.md)
+- [Email Layouts Best Practices](../mail-templates/email-layouts-best-practices.md)
+- [Spatie Mail Templates Structure](../mail-templates/spatie-mail-templates-structure.md)
+- [Email Troubleshooting](../email-sending/email-troubleshooting.md)
 
 #### Notifications
-- [Notifications Implementation Guide](../notifications/notifications_implementation_guide.md)
+- [Notifications Implementation Guide](../notifications/notifications-implementation-guide.md)
 - [Notification Management Business Logic](./notifications/notification-management-business-logic.md)
 
 ---

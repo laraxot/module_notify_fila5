@@ -379,3 +379,8 @@ L'implementazione corretta dimostra che:
 Input: "name, email, company, date"
 Output: [name] [email] [company] [date] (come badge blu)
 ```
+
+## Contenuto fuso da `implementation-notes.md`
+
+           'path' => '[project-root]/public_html/images/avatars/default-3.svg',
+           'path' => '[project-root]/public_html/images/avatars/default-3.svg',

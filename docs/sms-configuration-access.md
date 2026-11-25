@@ -65,7 +65,7 @@ Per ogni azione SMS, verificare che:
 
 ## Collegamenti
 
-- [Struttura della Configurazione SMS](./sms_config_structure.md)
-- [Requisiti di Configurazione Netfun](./netfun_config_requirements.md)
-- [Pattern Factory per SMS](./sms_action_factory_analysis.md)
+- [Struttura della Configurazione SMS](./sms-config-structure.md)
+- [Requisiti di Configurazione Netfun](./netfun-config-requirements.md)
+- [Pattern Factory per SMS](./sms-action-factory-analysis.md)
 - [Pattern Factory per SMS](./sms-action-factory-analysis.md)

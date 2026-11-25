@@ -1,3 +1,10 @@
+---
+title: "Task: Rafforzamento Test Suite Notify (Pest)"
+type: note
+module: Notify
+qmd: "notify task rafforzamento test suite pest obiettivo sottotask dipendenze collegamenti tasks"
+---
+
 # Task: Rafforzamento Test Suite Notify (Pest)
 
 **Modulo**: Notify  

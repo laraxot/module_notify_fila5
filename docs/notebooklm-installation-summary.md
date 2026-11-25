@@ -380,3 +380,7 @@ DEFAULT_NOTEBOOK_ID=ptv-project-docs
 **Status**: ✅ Ready for authentication and notebook creation  
 **Last Updated**: 2026-03-30  
 **Integrated By**: AI Agent (BMAD + GSD + Ralph Workflow)
+
+## Contenuto fuso da `notebooklm-installation-summary.md`
+
+=======

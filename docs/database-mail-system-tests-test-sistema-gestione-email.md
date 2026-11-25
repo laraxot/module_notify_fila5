@@ -1,3 +1,10 @@
+---
+title: "Test del Sistema di Gestione Email - il progetto"
+type: note
+module: Notify
+qmd: "notify test sistema gestione email progetto panoramica unitari mailtemplatetest mailtemplatemanagertest feature mailtemplateresourcetest"
+---
+
 # Test del Sistema di Gestione Email - il progetto
 
 ## Panoramica

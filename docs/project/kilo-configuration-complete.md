@@ -10,7 +10,7 @@ discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./2-1-1-plan.md"
   - "./2-1-context.md"
-  - "./AGENTS.md"
+  - "./agents.md"
   - "./ai-agent-lessons-learned.md"
   - "./ai-skills-and-plugins-complete.md"
   - "./commit-message.md"
@@ -70,7 +70,7 @@ related:
   
   // Documentazione per contesto AI
   "instructions": [
-    "AGENTS.md",
+    "agents.md",
     "laravel/AGENTS.md"
   ],
   
@@ -113,7 +113,7 @@ related:
 | `autoupdate` | boolean | Auto-update | `true` |
 | `snapshot` | boolean | Snapshot | `true` |
 | `mcp` | object | MCP servers | `{}` |
-| `instructions` | array | Docs contesto | `["AGENTS.md", ...]` |
+| `instructions` | array | Docs contesto | `["agents.md", ...]` |
 | `tools` | object | Tool abilitati | `{write, edit, bash...}` |
 | `permission` | object | Permessi | `{bash: "ask", ...}` |
 | `experimental` | object | Feature sperimentali | `{}` |
@@ -206,7 +206,7 @@ Modifica `.kilo/kilo.jsonc`:
 ```jsonc
 {
   "instructions": [
-    "AGENTS.md",
+    "agents.md",
     "laravel/AGENTS.md",
     "docs/**/*.md",                    // Tutta la docs
     "laravel/Modules/docs/README.md",  // Index moduli

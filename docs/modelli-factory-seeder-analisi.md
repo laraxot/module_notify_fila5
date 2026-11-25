@@ -272,7 +272,7 @@ Tutti i file factory devono essere validati con PHPStan livello 9:
 ### Moduli Collegati
 - [ Module](../../<nome modulo>/docs/modelli-factory-seeder-analisi-2.md) - Notifiche mediche
 - [User Module](../../User/docs/modelli-factory-seeder-analisi-3.md) - Notifiche utente
-- [Media Module](../../Media/docs/modelli-factory-seeder-analisi-2.md) - Allegati notifiche
+- [Media Module](../../Media/docs/modelli-factory-seeder-analisi.md) - Allegati notifiche
 - [Lang Module](../../Lang/docs/modelli-factory-seeder-analisi-2.md) - Localizzazione
 
 ### Servizi Esterni
@@ -548,7 +548,7 @@ Tutti i file factory devono essere validati con PHPStan livello 9:
 ### Moduli Collegati
 - [<nome progetto> Module](../../<nome progetto>/docs/modelli-factory-seeder-analisi-2.md) - Notifiche mediche
 - [User Module](../../User/docs/modelli-factory-seeder-analisi-3.md) - Notifiche utente
-- [Media Module](../../Media/docs/modelli-factory-seeder-analisi-2.md) - Allegati notifiche
+- [Media Module](../../Media/docs/modelli-factory-seeder-analisi.md) - Allegati notifiche
 - [Lang Module](../../Lang/docs/modelli-factory-seeder-analisi-2.md) - Localizzazione
 
 ### Servizi Esterni
@@ -560,3 +560,13 @@ Tutti i file factory devono essere validati con PHPStan livello 9:
 *Ultimo aggiornamento: Gennaio 2025*
 *Analisi completa di 10 modelli attivi, 4 file backup da rimuovere*
 *Sistema notifiche multi-canale completo*
+
+## Contenuto fuso da `modelli-factory-seeder-analisi.md`
+
+#### SaluteOra Integration
+- [Email Templates](./email-templates.md)
+- [<nome progetto> Module](../../<nome progetto>/docs/modelli_factory_seeder_analisi.md) - Notifiche mediche
+- [SaluteOra Module](../../SaluteOra/docs/modelli_factory_seeder_analisi.md) - Notifiche mediche
+- [User Module](../../User/docs/modelli-factory-seeder-analisi.md) - Notifiche utente
+- [Media Module](../../Media/docs/modelli-factory-seeder-analisi.md) - Allegati notifiche
+- [Lang Module](../../Lang/docs/modelli-factory-seeder-analisi.md) - Localizzazione

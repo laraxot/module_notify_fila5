@@ -404,7 +404,7 @@ echo "  snake_case: $(find laravel/Modules/*/docs/ -name '*_*.md' | wc -l)"
 
 ## 📚 Related Documents
 
-- [DOCUMENTATION_GOVERNANCE.md](documentation_governance.md) - Governance framework
+- [DOCUMENTATION_GOVERNANCE.md](documentation-governance.md) - Governance framework
 - [AGENTS.md](../../../agents.md) - Agent guidelines
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
 
@@ -414,3 +414,9 @@ echo "  snake_case: $(find laravel/Modules/*/docs/ -name '*_*.md' | wc -l)"
 **Owner**: @architecture-team  
 **Review Cycle**: Weekly during implementation  
 **Next Review**: 2026-03-20
+
+## Contenuto fuso da `documentation-analysis-and-improvement-plan.md`
+
+- Duplicate files: `CODE_QUALITY_ANALYSIS.md` + `code_quality_analysis.md`
+- Keep: `CODE_QUALITY_ANALYSIS.md`
+- Remove: `code_quality_analysis.md`

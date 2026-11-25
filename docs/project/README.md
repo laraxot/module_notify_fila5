@@ -44,7 +44,7 @@ This directory contains project-wide configuration and setup documentation for t
 
 | File | Description | Category |
 |------|-------------|----------|
-| [`AGENTS.md`](agents.md) | AI agents configuration | AI |
+| [`agents.md`](agents.md) | AI agents configuration | AI |
 | [`AI_AGENT_LESSONS_LEARNED.md`](ai_agent_lessons_learned.md) | AI agent learnings | AI |
 | [`AI_SKILLS_AND_PLUGINS_COMPLETE.md`](ai_skills_and_plugins_complete.md) | AI skills setup | AI |
 | [`COMMIT_MESSAGE.md`](commit_message.md) | Commit message guidelines | Git |
@@ -60,12 +60,12 @@ This directory contains project-wide configuration and setup documentation for t
 
 | File | Description | Category |
 |------|-------------|----------|
-| [`2-1-1-PLAN.md`](2-1-1-plan.md) | Sprint planning | Planning |
-| [`2-1-CONTEXT.md`](2-1-context.md) | Project context | Planning |
-| [`PROJECT.md`](project.md) | Project overview | Planning |
-| [`REQUIREMENTS.md`](requirements.md) | Requirements | Planning |
+| [`2-1-1-plan.md`](2-1-1-plan.md) | Sprint planning | Planning |
+| [`2-1-context.md`](2-1-context.md) | Project context | Planning |
+| [`project-2.md`](project.md) | Project overview | Planning |
+| [`requirements-2.md`](requirements.md) | Requirements | Planning |
 | [`roadmap.md`](roadmap.md) | Project roadmap | Planning |
-| [`STATE.md`](state.md) | Current state | Planning |
+| [`state-2.md`](state.md) | Current state | Planning |
 
 ### Philosophy
 
@@ -140,7 +140,7 @@ echo "127.0.0.1 laraxot.local" | sudo tee -a /etc/hosts
 - [`vhost-configuration.md`](vhost-configuration.md) - Apache vhost setup
 
 **AI & Agents:**
-- [`AGENTS.md`](agents.md)
+- [`agents.md`](agents.md)
 - [`AI_AGENT_LESSONS_LEARNED.md`](ai_agent_lessons_learned.md)
 - [`AI_SKILLS_AND_PLUGINS_COMPLETE.md`](ai_skills_and_plugins_complete.md)
 - [`NOTEBOOKLM_SETUP_COMPLETE.md`](notebooklm_setup_complete.md)
@@ -151,12 +151,12 @@ echo "127.0.0.1 laraxot.local" | sudo tee -a /etc/hosts
 - [`kilo-configuration.md`](kilo-configuration.md)
 
 **Planning:**
-- [`PROJECT.md`](project.md)
-- [`REQUIREMENTS.md`](requirements.md)
+- [`project-2.md`](project.md)
+- [`requirements-2.md`](requirements.md)
 - [`roadmap.md`](roadmap.md)
-- [`STATE.md`](state.md)
-- [`2-1-1-PLAN.md`](2-1-1-plan.md)
-- [`2-1-CONTEXT.md`](2-1-context.md)
+- [`state-2.md`](state.md)
+- [`2-1-1-plan.md`](2-1-1-plan.md)
+- [`2-1-context.md`](2-1-context.md)
 
 **Development:**
 - [`COMMIT_MESSAGE.md`](commit_message.md)

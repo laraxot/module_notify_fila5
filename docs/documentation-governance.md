@@ -4,7 +4,6 @@ type: concept
 tags: [documentation, governance]
 created: 2026-07-14
 updated: 2026-11-23
-updated: 2026-07-14
 qmd: "documentation-governance documentation governance framework"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -461,3 +460,7 @@ jobs:
 **Owner**: @architecture-team  
 **Review Cycle**: Quarterly  
 **Next Review**: 2026-Q2
+
+## Contenuto fuso da `documentation-governance.md`
+
+- [Session Management](session-management.md)

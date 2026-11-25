@@ -7,6 +7,7 @@ scope: documentation
 bmad_version: 1.0
 updated: 2026-11-23
 created: 2026-11-23
+qmd: "notify document comparison screenshots desktop viewport 800px width status completed match what was fixed files modified"
 ---
 
 # Homepage Visual Comparison - RESULTS

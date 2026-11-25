@@ -1,3 +1,10 @@
+---
+title: "Task: Notify Filament v5 Alignment (Clusters)"
+type: note
+module: Notify
+qmd: "notify task filament alignment clusters obiettivo struttura cluster proposta checklist riferimenti tasks"
+---
+
 # Task: Notify Filament v5 Alignment (Clusters)
 
 ## 📋 Obiettivo

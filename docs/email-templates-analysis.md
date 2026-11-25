@@ -143,3 +143,8 @@ qmd: "email templates analysis"
 issues: []
 discussions: []
 _Analisi aggiornata al [DATE]. Per dettagli e approfondimenti, consultare i README specifici delle soluzioni nella cartella email-templates._
+
+## Contenuto fuso da `email-templates-analysis.md`
+
+_Analisi aggiornata al 2025-05-05. Per dettagli e approfondimenti, consultare i README specifici delle soluzioni nella cartella email-templates._
+=======

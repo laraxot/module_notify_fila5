@@ -305,3 +305,10 @@ public static function getTableActions(): array
 
 ---
 
+## Contenuto fuso da `filament-resources.md`
+
+=======
+- [Architettura Filament](../../../../project_docs/architecture/filament.md)
+- [Gestione Notifiche](../../../../project_docs/architecture/notifications.md)
+* [filament-resources.md](../../../../project_docs/tecnico/filament/filament-resources.md)
+* [filament-resources.md](../../../../project_docs/regole/filament-resources.md)

@@ -289,3 +289,7 @@ uses(Tests\TestCase::class)->in('Unit');
 **Target**: 100% EXCELLENCE  
 
 *"Ogni linea di codice sarà perfetta. Ogni test passerà. Ogni validazione sarà verde. La perfezione non è un'opzione - è l'obiettivo!"*
+
+## Contenuto fuso da `perfection-plan.md`
+
+- [ ] API.md se ha API

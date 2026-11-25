@@ -66,9 +66,9 @@ This document serves as the central index for the Notify module, providing guida
 
 ## Links to Related Documentation
 - [Architecture Overview](./architecture.md)
-- [Notification Channels Implementation](./notification_channels_implementation.md)
-- [Email Templates](./email_templates.md)
-- [SMS Implementation](./sms_implementation.md)
+- [Notification Channels Implementation](./notification-channels-implementation.md)
+- [Email Templates](./email-templates.md)
+- [SMS Implementation](./sms-implementation-2.md)
 - [Troubleshooting](./troubleshooting.md)
 # Indice della Documentazione - Modulo Notify
 
@@ -107,36 +107,36 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 
 ### Sistema Email
 - [Sistema Email Database](./database-mail-system.md) - Sistema di gestione delle email basato su database
-- [Code Email](./database_mail_queue.md) - Sistema di code per l'invio di email
-- [Template Email](./email_templates.md) - Struttura e utilizzo dei template email
-- [Best Practices Email](./email_best_practices.md) - Linee guida per le email
-- [Template Responsivi](./responsive_email_templates.md) - Implementazione di template email responsivi
+- [Code Email](./database-mail-queue.md) - Sistema di code per l'invio di email
+- [Template Email](./email-templates.md) - Struttura e utilizzo dei template email
+- [Best Practices Email](./email-best-practices.md) - Linee guida per le email
+- [Template Responsivi](./responsive-email-templates.md) - Implementazione di template email responsivi
 
 ### Canali di Notifica
-- [Implementazione Canali](./notification_channels_implementation.md) - Implementazione dei canali di notifica
-- [SMS](./sms_implementation.md) - Implementazione del canale SMS
-- [WhatsApp](./whatsapp_channel.md) - Implementazione del canale WhatsApp
-- [Telegram](./telegram_channel.md) - Implementazione del canale Telegram
+- [Implementazione Canali](./notification-channels-implementation.md) - Implementazione dei canali di notifica
+- [SMS](./sms-implementation-2.md) - Implementazione del canale SMS
+- [WhatsApp](./whatsapp-channel.md) - Implementazione del canale WhatsApp
+- [Telegram](./telegram-channel.md) - Implementazione del canale Telegram
 
 ### Filament UI
 - [Risorse Filament](./filament-resources.md) - Componenti Filament Resources
 - [Pagine Filament](./filament-pages.md) - Componenti Filament Pages
-- [Convenzioni Filament](./filament_extension_pattern.md) - Pattern di estensione per Filament
+- [Convenzioni Filament](./filament-extension-pattern.md) - Pattern di estensione per Filament
 
 ### Configurazione
-- [Struttura Config](./config_structure.md) - Struttura dei file di configurazione
-- [Configurazione SMS](./sms_config_structure.md) - Struttura della configurazione SMS
-- [Principi di Configurazione](./configurations_usage_principles.md) - Principi per l'utilizzo delle configurazioni
+- [Struttura Config](./config-structure.md) - Struttura dei file di configurazione
+- [Configurazione SMS](./sms-config-structure.md) - Struttura della configurazione SMS
+- [Principi di Configurazione](./configurations-usage-principles.md) - Principi per l'utilizzo delle configurazioni
 
 ### Pattern e Architettura
-- [Pattern Factory](./factory_pattern_analysis.md) - Analisi del pattern Factory
-- [Risoluzione Dinamica delle Classi](./dynamic_class_resolution.md) - Pattern di risoluzione dinamica delle classi
+- [Pattern Factory](./factory-pattern-analysis.md) - Analisi del pattern Factory
+- [Risoluzione Dinamica delle Classi](./dynamic-class-resolution.md) - Pattern di risoluzione dinamica delle classi
 - [Queueable Actions](./queueable-action.md) - Utilizzo di Spatie Queueable Actions
 
 ### Standard e Traduzioni
-- [Convenzioni di Naming](./naming_conventions.md) - Standard per i nomi di file e classi
+- [Convenzioni di Naming](./naming-conventions.md) - Standard per i nomi di file e classi
 - [Traduzioni](./translations.md) - Sistema di traduzioni
-- [Standard Traduzioni](./translation_standards.md) - Standard per le chiavi di traduzione
+- [Standard Traduzioni](./translation-standards-2.md) - Standard per le chiavi di traduzione
 
 ### Testing e Qualità
 - [PHPStan Level 10](./phpstan_level10_fixes.md) - Correzioni per PHPStan Level 10
@@ -205,9 +205,9 @@ Implementare una gestione robusta degli errori per gestire i fallimenti nella co
 
 ## Collegamenti alla Documentazione Correlata
 - [Panoramica Architettura](./architecture.md)
-- [Implementazione Canali Notifica](./notification_channels_implementation.md)
-- [Template Email](./email_templates.md)
-- [Implementazione SMS](./sms_implementation.md)
+- [Implementazione Canali Notifica](./notification-channels-implementation.md)
+- [Template Email](./email-templates.md)
+- [Implementazione SMS](./sms-implementation-2.md)
 - [Troubleshooting](./troubleshooting.md)
 
 ## Note sulla Manutenzione
@@ -262,3 +262,10 @@ Ultimo aggiornamento: 14 Maggio 2025
 *Ultimo aggiornamento: Gennaio 2025*
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
+
+## Contenuto fuso da `index.md`
+
+  - `database-mail-queue.md` - Rimossi marcatori conflitto, aggiornati path di sistema
+  - `database-mail-system.md` - Puliti conflitti nelle sezioni bash e riferimenti
+  - `database-mail.md` - Risolti conflitti nei template e riferimenti esterni
+- Il file `NOTIFICATION_CHANNELS_IMPLEMENTATION.md` è stato risolto manualmente mantenendo la versione più aggiornata e coerente con le best practice architetturali del modulo Notify

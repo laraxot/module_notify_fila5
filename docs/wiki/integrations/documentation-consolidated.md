@@ -1840,7 +1840,7 @@ grep -r "Ultimo aggiornamento" docs/ --include="*.md"
 - [ ] `phpstan/README.md`
 - [ ] `phpstan/livello-10.md`
 - [ ] `phpstan/error-patterns.md`
-- [ ] `../../../../Activity/docs/best-practices-3.md`
+- [ ] `../../../../Activity/docs/best-practices.md`
 
 **Archive** (session reports):
 - [ ] Move all session reports to `archive/phpstan/sessions/`

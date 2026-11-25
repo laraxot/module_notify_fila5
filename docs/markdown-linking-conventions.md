@@ -35,16 +35,16 @@ updated: 2026-11-23
 ### ✅ CORRETTO: Percorsi Relativi
 
 ```markdown
-[Convenzioni di Naming per le Interfacce](./interface_naming_convention.md)
-[Chiarimento sulla Struttura delle Interfacce](./interface_structure_clarification.md)
-[Architettura dei Contratti](./contracts_architecture.md)
+[Convenzioni di Naming per le Interfacce](./interface-naming-convention.md)
+[Chiarimento sulla Struttura delle Interfacce](./interface-structure-clarification.md)
+[Architettura dei Contratti](./contracts-architecture.md)
 ```
 
 Per collegamenti a documenti in altre directory:
 
 ```markdown
-[Regole Generali per le Chiavi di Traduzione](../../Lang/docs/translation_keys_rules.md)
-[Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation_keys_best_practices.md)
+[Regole Generali per le Chiavi di Traduzione](../../Lang/docs/translation-keys-rules.md)
+[Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation-keys-best-practices.md)
 ```
 
 ## Motivazione
@@ -93,16 +93,16 @@ grep -r "\[.*\](/var" --include="*.md" /percorso/al/progetto
 ### ✅ CORRETTO: Percorsi Relativi
 
 ```markdown
-[Convenzioni di Naming per le Interfacce](./interface_naming_convention.md)
-[Chiarimento sulla Struttura delle Interfacce](./interface_structure_clarification.md)
-[Architettura dei Contratti](./contracts_architecture.md)
+[Convenzioni di Naming per le Interfacce](./interface-naming-convention.md)
+[Chiarimento sulla Struttura delle Interfacce](./interface-structure-clarification.md)
+[Architettura dei Contratti](./contracts-architecture.md)
 ```
 
 Per collegamenti a documenti in altre directory:
 
 ```markdown
-[Regole Generali per le Chiavi di Traduzione](../../Lang/docs/translation_keys_rules.md)
-[Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation_keys_best_practices.md)
+[Regole Generali per le Chiavi di Traduzione](../../Lang/docs/translation-keys-rules.md)
+[Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation-keys-best-practices.md)
 ```
 
 ## Motivazione
@@ -131,3 +131,12 @@ grep -r "\[.*\](/var" --include="*.md" /percorso/al/progetto
 
 - [Convenzioni di Documentazione](../../../../docs/documentation-conventions.md)
 - [Markdown Best Practices](../../../../docs/markdown-best-practices.md)
+
+## Contenuto fuso da `markdown-linking-conventions.md`
+
+[Convenzioni di Naming per le Interfacce](/var/www/html/saluteora/laravel/Modules/Notify/docs/INTERFACE_NAMING_CONVENTION.md)
+[Chiarimento sulla Struttura delle Interfacce](/var/www/html/saluteora/laravel/Modules/Notify/docs/INTERFACE_STRUCTURE_CLARIFICATION.md)
+[Architettura dei Contratti](/var/www/html/saluteora/laravel/Modules/Notify/docs/CONTRACTS_ARCHITECTURE.md)
+4. **Standard del progetto**: SaluteOra segue lo standard di utilizzare percorsi relativi in tutti i documenti Markdown
+- [Convenzioni di Documentazione](../../../docs/documentation-conventions.md)
+- [Markdown Best Practices](../../../docs/markdown-best-practices.md)

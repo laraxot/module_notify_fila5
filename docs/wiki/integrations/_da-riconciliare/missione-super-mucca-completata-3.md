@@ -200,7 +200,7 @@ Durante l'analisi ho anche **IMPLEMENTATO** tutto quello che era stato documenta
 - Elimina ~200 LOC future
 
 ✅ **Documentazione Aggiornata:**
-- 18 metodi_duplicati_analisi.md aggiornati
+- 18 metodi-duplicati-analisi.md aggiornati
 - 18 metodi-duplicati-analisi-2.md aggiornati
 - 10+ documenti master creati
 - 35+ files totali
@@ -248,7 +248,7 @@ Durante l'analisi ho anche **IMPLEMENTATO** tutto quello che era stato documenta
 1. docs/analisi-metodi-duplicati.md
 2. ../../../analisi-metodi-duplicati-master-2.md (100+ pagine)
 3. docs/analisi-metodi-duplicati-INDEX.md
-4. 18× metodi_duplicati_analisi.md aggiornati
+4. 18× metodi-duplicati-analisi.md aggiornati
 4. 18× metodi-duplicati-analisi-2.md aggiornati
 5. 4× analisi-metodi-duplicati.md per moduli chiave
 6. 2× analisi-metodi-duplicati.md per temi

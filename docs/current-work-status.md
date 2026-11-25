@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "current work status"
 issues: []
 discussions: []
@@ -144,3 +143,15 @@ Durante il lavoro di oggi sono state identificate due problematiche principali n
 - È importante rispettare le convenzioni specifiche del modulo Notify, anche se differiscono dalle convenzioni generali di <main module>
 - La documentazione è stata aggiornata per riflettere queste eccezioni e prevenire confusioni future
 - Le soluzioni implementate mantengono la compatibilità con il codice esistente, garantendo al contempo chiarezza per gli sviluppatori futuri
+
+## Contenuto fuso da `current-work-status.md`
+
+- **Errore**: File di traduzione come `send_whats_app.php` utilizzano convenzioni che differiscono dalle convenzioni generali di SaluteOra
+- Creato il documento `INTERFACES_IMPLEMENTATION_GUIDE.md` che fornisce una guida completa all'implementazione delle interfacce nel modulo Notify
+- Creato il documento `TRANSLATION_CONVENTIONS_CLARIFICATION.md` che spiega la discrepanza tra le convenzioni generali e quelle specifiche del modulo Notify
+- Creato il documento `TRANSLATIONS_IMPLEMENTATION_STATUS.md` che fornisce una panoramica completa dello stato attuale dell'implementazione delle traduzioni
+- `./INTERFACES_IMPLEMENTATION_GUIDE.md`
+- `./INTERFACE_STRUCTURE_CLARIFICATION.md`
+- `./TRANSLATION_CONVENTIONS_CLARIFICATION.md`
+- `./TRANSLATIONS_IMPLEMENTATION_STATUS.md`
+- È importante rispettare le convenzioni specifiche del modulo Notify, anche se differiscono dalle convenzioni generali di SaluteOra

@@ -6,7 +6,7 @@ title: "Untitled Concept"
 type: concept
 sources: ["raw/articles/source-filename.md"]
 confidence: medium
-created: {{date}}
+created: "{{date}}"
 updated: 2026-11-23
 tags: [tag1, tag2]
 related: []

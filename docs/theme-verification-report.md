@@ -168,3 +168,7 @@ Il tema Sixteen è:
 **Tema**: **Sixteen (auto-registrato)**  
 **Architettura**: **Configurabile (NON hardcoded)**  
 **Documentazione**: **Completata**
+
+## Contenuto fuso da `theme-verification-report.md`
+
+=======

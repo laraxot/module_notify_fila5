@@ -421,3 +421,7 @@ trans('<nome progetto>::segnalazione.heading.title.label')
 **Last Updated**: 2026-04-08  
 **Maintained By**: AI Agents (coordinated)  
 **Review Frequency**: After each HTML parity phase
+
+## Contenuto fuso da `html-parity-rules.md`
+
+- [Multi-Agent Coordination](./MULTI_AGENT_COORDINATION_RULES.md)

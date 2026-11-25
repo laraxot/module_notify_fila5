@@ -1,3 +1,10 @@
+---
+title: "Files Created in Session 007"
+type: note
+module: Notify
+qmd: "notify files created session 007 file inventory scripts executable documentation theme level bash page analysis detailed"
+---
+
 # Files Created in Session 007
 
 **Session**: 007 - Complete Visual Parity Assessment & Roadmap

@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "class inheritance best practices"
 issues: []
 discussions: []
@@ -91,3 +90,7 @@ Per le classi esistenti, rimuovere le interfacce e i traits ridondanti:
 ## Conclusione
 
 Seguire queste best practices garantisce un codice più pulito, manutenibile e meno soggetto a errori. La comprensione dell'ereditarietà delle classi è fondamentale per lo sviluppo di un sistema robusto e scalabile.
+
+## Contenuto fuso da `class-inheritance-best-practices.md`
+
+Questo documento definisce le best practices per l'ereditarietà delle classi nel sistema SaluteOra, con particolare attenzione alle classi che estendono `XotBasePage`.

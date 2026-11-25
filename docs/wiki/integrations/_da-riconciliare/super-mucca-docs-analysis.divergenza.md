@@ -20,3 +20,8 @@ Questo file veniva da `docs/wiki/integrations/modules/notify/SUPER_MUCCA_DOCS_AN
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+## Contenuto fuso da `super-mucca-docs-analysis.divergenza.md`
+
+- versione del modulo: `laravel/Modules/Notify/docs/SUPER_MUCCA_DOCS_ANALYSIS.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/SUPER_MUCCA_DOCS_ANALYSIS.md`

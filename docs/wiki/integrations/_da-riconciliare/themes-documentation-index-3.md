@@ -460,7 +460,7 @@ public_html/assets/
 ## See Also
 
 - **Architecture Diagrams:** [architecture-diagrams.md](architecture-diagrams.md)
-- **Module Docs Index:** [MODULE_DOCS_INDEX.md](module_docs_index.md)
+- **Module Docs Index:** [MODULE_DOCS_INDEX.md](module-docs-index.md)
 - **Master Index:** [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md)
 - **Code Quality:** [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
 - **Framework Rules:** [../laravel/CLAUDE.md](../laravel/claude.md)

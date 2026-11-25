@@ -98,9 +98,9 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 
 ## Riferimenti
 
-- [Convenzioni Generali di Traduzione](../../Lang/docs/translation_keys_rules.md)
-- [Convenzioni Specifiche del Modulo Notify](./translation_conventions.md)
-- [Regole per le Chiavi di Traduzione](../../Lang/docs/translation_keys_best_practices.md)
+- [Convenzioni Generali di Traduzione](../../Lang/docs/translation-keys-rules.md)
+- [Convenzioni Specifiche del Modulo Notify](./translation-conventions.md)
+- [Regole per le Chiavi di Traduzione](../../Lang/docs/translation-keys-best-practices.md)
 # Chiarimento sulle Convenzioni di Traduzione nel Modulo Notify
 
 ## Identificazione di Convenzioni Contrastanti
@@ -188,6 +188,13 @@ Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono corre
 
 ## Riferimenti
 
-- [Convenzioni Generali di Traduzione](../../Lang/docs/translation_keys_rules.md)
-- [Convenzioni Specifiche del Modulo Notify](./translation_conventions.md)
-- [Regole per le Chiavi di Traduzione](../../Lang/docs/translation_keys_best_practices.md)
+- [Convenzioni Generali di Traduzione](../../Lang/docs/translation-keys-rules.md)
+- [Convenzioni Specifiche del Modulo Notify](./translation-conventions.md)
+- [Regole per le Chiavi di Traduzione](../../Lang/docs/translation-keys-best-practices.md)
+
+## Contenuto fuso da `translation-conventions-clarification.md`
+
+### Convenzioni Generali (Modules/Lang/docs/TRANSLATION_KEYS_RULES.md)
+### Convenzioni Specifiche del Modulo Notify (Modules/Notify/docs/TRANSLATION_CONVENTIONS.md)
+   - Il modulo Notify rappresenta un'eccezione alle convenzioni generali di SaluteOra
+Il file `send_whats_app.php` e altri file simili nel modulo Notify seguono correttamente le convenzioni specifiche del modulo. Non è necessario modificare questi file per conformarsi alle convenzioni generali di SaluteOra, poiché rappresentano un'eccezione documentata.

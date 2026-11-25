@@ -215,3 +215,8 @@ Feel free to ask questions, report issues, or suggest improvements related to:
 **Created By**: @marco76tv (AI Agent)  
 **Date**: 2026-03-13  
 **Last Updated**: 2026-03-13
+
+## Contenuto fuso da `discussion-ai-work-summary.md`
+
+| **AI_AGENT_LESSONS_LEARNED.md** | Honest report about testing failures | Root |
+- [AI Lessons Learned](ai_agent_lessons_learned.md)

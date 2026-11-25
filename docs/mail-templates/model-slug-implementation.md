@@ -188,3 +188,13 @@ echo $uniqueSlug;
 - [Implementazione Campo Slug nella Migrazione](./slug-field-implementation-2.md)
 - [Guida alla Migrazione MailTemplate](../mail-template-migration-guide-2.md)
 - [Documentazione Spatie Sluggable](https://github.com/spatie/laravel-sluggable)
+
+## Contenuto fuso da `model-slug-implementation.md`
+
+Il modello `MailTemplate` (`[project-root]/laravel/Modules/Notify/app/Models/MailTemplate.php`) è stato aggiornato per supportare l'identificazione dei template tramite slug. Questa implementazione segue le migliori pratiche di Laravel e migliora l'usabilità del sistema di template email.
+- [Struttura della Migrazione](migration-structure.md)
+- [Implementazione Campo Slug nella Migrazione](slug-field-implementation.md)
+- [Guida alla Migrazione MailTemplate](../mail-template-migration-guide.md)
+- [Struttura della Migrazione](./migration-structure.md)
+- [Implementazione Campo Slug nella Migrazione](./slug-field-implementation.md)
+- [Guida alla Migrazione MailTemplate](../mail-template-migration-guide.md)

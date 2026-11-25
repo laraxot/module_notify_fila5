@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-11-23
 qmd: "email template slug proposal"
 issues: []
 discussions: []
@@ -247,7 +246,7 @@ MailTemplate::all()->each(function ($template) {
 
 ## Collegamenti Correlati
 
-- [Documentazione Email Template](./email_templates.md)
+- [Documentazione Email Template](./email-templates.md)
 - [Gestione Traduzioni](../Lang/docs/translation_keys_best_practices.md)
 - [Gestione Traduzioni](../Lang/docs/translation_keys_best_practices.md)
 - [Configurazione Email](../../../docs/email-configuration.md) 

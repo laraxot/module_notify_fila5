@@ -33,3 +33,8 @@ Provide a centralized area for citizens to manage their reports (tickets), see s
 - [ ] Is there already a `Ticket` model in the `App` module?
 - [ ] What are the ticket statuses available?
 - [ ] How is the relation between User and Ticket defined?
+
+## Contenuto fuso da `2-1-context.md`
+
+- **Model**: `Modules\Fixcity\Models\Ticket` (need to verify this).
+- [ ] Is there already a `Ticket` model in the `Fixcity` module?

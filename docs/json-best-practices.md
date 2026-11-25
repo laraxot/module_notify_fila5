@@ -218,7 +218,7 @@ protected function rollback(): void
 
 ## Collegamenti Correlati
 
-- [Documentazione Migrazioni](./migration_rules.md)
+- [Documentazione Migrazioni](./migration-rules.md)
 - [Documentazione Migrazioni](./migration-rules.md)
 - [Gestione Errori](../../User/docs/error-handling-2.md)
 - [Best Practices Database](./database_best_practices.md)
@@ -236,3 +236,7 @@ Per supporto tecnico:
 - Email: support@example.com
 - Documentazione: https://docs.example.com
 - Repository: https://github.com/organization/notify 
+
+## Contenuto fuso da `json-best-practices.md`
+
+- [Gestione Errori](./error_handling.md)

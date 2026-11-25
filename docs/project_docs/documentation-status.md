@@ -438,3 +438,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 ---
 
 *Questo documento viene aggiornato quindicinalmente per riflettere i progressi della documentazione.*
+
+## Contenuto fuso da `documentation-status.md`
+
+- [Master Roadmap](../laravel/master_roadmap.md)

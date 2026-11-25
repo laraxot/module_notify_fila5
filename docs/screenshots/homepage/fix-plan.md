@@ -185,3 +185,9 @@ Settimana 4: Testing & QA       [░░░░░░░░░░] 0%
 **Start Date**: 2026-03-31  
 **Estimated Completion**: 2026-04-21  
 **Status**: 🟡 In Progress
+
+## Contenuto fuso da `fix-plan.md`
+
+- [Analisi Visiva](docs/screenshots/homepage/analisi_visiva.md)
+- [Analisi Visiva](docs/screenshots/homepage/analisi_visiva.md)
+- [Analisi Visiva](docs/screenshots/homepage/analisi_visiva.md)

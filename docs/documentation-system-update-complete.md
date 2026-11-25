@@ -439,3 +439,12 @@ Start at theme index:
 **Bidirectional Links:** 500+  
 
 🐮 **Documentation System Updated Successfully!**
+
+## Contenuto fuso da `documentation-system-update-complete.md`
+
+2. **Nessuna copia:** `public_html/themes/Sixteen` e' un symlink a `laravel/Themes/Sixteen/public` (`npm run copy` obsoleto)
+resources/ → Vite Build → public/ ← symlink ← public_html/themes/Sixteen
+
+## Contenuto fuso da `documentation-system-update-complete.md`
+
+- → [Master Index](module-docs-index.md) - All docs

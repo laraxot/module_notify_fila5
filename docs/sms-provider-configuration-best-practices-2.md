@@ -122,7 +122,7 @@ $token = config('services.netfun.token');
 
 ## Documentazione Correlata
 
-- [SMS Provider Architecture](./sms-provider-architecture-2.md)
+- [SMS Provider Architecture](./sms-provider-architecture.md)
 - [SMS Implementation](./sms-implementation-2.md)
 - [SMS Best Practices](./sms-best-practices-2.md)
 - [Netfun Authentication Methods](./netfun-authentication-methods-2.md)

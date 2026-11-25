@@ -43,8 +43,8 @@ updated: 2026-11-23
 Per collegamenti a documenti in altre directory:
 
 ```markdown
-[Regole Generali per le Chiavi di Traduzione](../../Lang/docs/translation_keys_rules.md)
-[Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation_keys_best_practices.md)
+[Regole Generali per le Chiavi di Traduzione](../../Lang/docs/translation-keys-rules.md)
+[Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation-keys-best-practices.md)
 [Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation-keys-best-practices.md)
 ```
 
@@ -102,8 +102,8 @@ grep -r "\[.*\](/var" --include="*.md" /percorso/al/progetto
 Per collegamenti a documenti in altre directory:
 
 ```markdown
-[Regole Generali per le Chiavi di Traduzione](../../Lang/docs/translation_keys_rules.md)
-[Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation_keys_best_practices.md)
+[Regole Generali per le Chiavi di Traduzione](../../Lang/docs/translation-keys-rules.md)
+[Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation-keys-best-practices.md)
 [Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation-keys-best-practices.md)
 ```
 

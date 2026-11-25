@@ -1,3 +1,10 @@
+---
+title: "Analisi Modelli, Factory e Seeder - Modulo Notify"
+type: note
+module: Notify
+qmd: "notify analisi modelli factory seeder panoramica attivi business logic core notification utilizzati email system contact management"
+---
+
 # Analisi Modelli, Factory e Seeder - Modulo Notify
 
 ## Panoramica
@@ -282,9 +289,9 @@ Tutti i file factory devono essere validati con PHPStan livello 9:
 - [<nome progetto> Module](../../<nome progetto>/docs/modelli_factory_seeder_analisi.md) - Notifiche mediche
 - [<nome progetto> Module](../../<nome progetto>/docs/modelli_factory_seeder_analisi.md) - Notifiche mediche
 - [<nome progetto> Module](../../<nome progetto>/docs/modelli_factory_seeder_analisi.md) - Notifiche mediche
-- [User Module](../../User/docs/modelli_factory_seeder_analisi.md) - Notifiche utente
-- [Media Module](../../Media/docs/modelli_factory_seeder_analisi.md) - Allegati notifiche
-- [Lang Module](../../Lang/docs/modelli_factory_seeder_analisi.md) - Localizzazione
+- [User Module](../../User/docs/modelli-factory-seeder-analisi.md) - Notifiche utente
+- [Media Module](../../Media/docs/modelli-factory-seeder-analisi.md) - Allegati notifiche
+- [Lang Module](../../Lang/docs/modelli-factory-seeder-analisi.md) - Localizzazione
 
 ### Servizi Esterni
 - [Mailgun](https://www.mailgun.com/) - Email delivery service

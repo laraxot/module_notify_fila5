@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-11-23
 qmd: "form schema conventions"
 issues: []
 discussions: []
@@ -220,3 +219,7 @@ find Modules -type f -name "*.php" -exec grep -l "get.*FormSchema" {} \; | xargs
 
 - [Filament Form Schemas](https://filamentphp.com/docs/forms/defining-a-form)
 - [PHP Array Types](https://www.php.net/manual/en/language.types.array.php)
+
+## Contenuto fuso da `form-schema-conventions.md`
+
+find /var/www/html/saluteora/laravel/Modules -type f -name "*.php" -exec grep -l "get.*FormSchema" {} \; | xargs grep -l "return \["

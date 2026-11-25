@@ -4,7 +4,6 @@ type: rule
 tags: [agnostic, documentation, rule]
 created: 2026-07-14
 updated: 2026-11-23
-updated: 2026-07-14
 qmd: "agnostic-documentation-rule agnostic documentation rule"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -235,3 +234,9 @@ Replace `[PROJECT_NAME]`, `[DOMAIN]`, and `[ModuleName]` with your actual projec
 **Version**: 1.0  
 **Effective Date**: 2026-03-30  
 **Applies To**: All Modules/*/docs/ and Themes/*/docs/ directories
+
+## Contenuto fuso da `agnostic-documentation-rule.md`
+
+- [Documentation Standards](../../../docs/documentation_standards.md)
+│       └── content-management.md  # Project-agnostic
+=======

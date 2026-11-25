@@ -5,7 +5,6 @@ tags: [notify, docs, ai-agents, split, claude]
 module: Notify
 created: 2026-07-20
 updated: 2026-11-23
-updated: 2026-11-23
 qmd: "notify documentazione ai agents split claude index laravel boost guidelines (../../../../docs/CLAUDE.md) index index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -115,3 +114,7 @@ These guidelines are automatically loaded by Claude/Laravel Boost MCP. For manua
 
 **Maintained By**: AI Agents + Development Team  
 **Last Sync**: 2026-04-11
+
+## Contenuto fuso da `index.md`
+
+# Laravel Boost Guidelines (../../../../docs/CLAUDE.md) Index

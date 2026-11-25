@@ -5,7 +5,6 @@ tags: [perfection, plan]
 created: 2026-07-14
 updated: 2026-07-14
 qmd: "perfection-plan 🎯 fixcity - perfection plan"
-qmd: "perfection-plan 🎯 ptv - perfection plan"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
@@ -294,3 +293,7 @@ uses(Tests\TestCase::class)->in('Unit');
 **Target**: 100% EXCELLENCE  
 
 *"Ogni linea di codice sarà perfetta. Ogni test passerà. Ogni validazione sarà verde. La perfezione non è un'opzione - è l'obiettivo!"*
+
+## Contenuto fuso da `perfection-plan.md`
+
+- [ ] API.md se ha API

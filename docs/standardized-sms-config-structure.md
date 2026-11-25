@@ -174,3 +174,10 @@ $debug = $config['drivers'][$driver]['debug'] ?? $config['debug'];
 ---
 
 *Ultimo aggiornamento: [DATE]*
+
+## Contenuto fuso da `standardized-sms-config-structure.md`
+
+- [Configurazione Netfun](./netfun-config-requirements.md)
+- [Provider SMS Supportati](./notifications/sms-provider-configuration.md)
+*Ultimo aggiornamento: 2025-05-12*
+=======

@@ -18,8 +18,8 @@ Questa guida illustra come utilizzare la classe `SpatieEmail` per inviare email 
 ## Collegamenti correlati
 
 - [README del modulo Notify](./README.md)
-- [Documentazione Email Templates](./email_templates.md)
-- [Email Specifiche per Dottori](./doctor_emails.md)
+- [Documentazione Email Templates](./email-templates.md)
+- [Email Specifiche per Dottori](./doctor-emails.md)
 - [Implementazione Database Mail](./database-mail.md)
 - [Documentazione Centrale](../../../../docs/collegamenti-documentazione.md)
 - [Modulo Xot](../../../Xot/docs/README.md)
@@ -277,3 +277,7 @@ class DoctorRegistrationEmail extends SpatieEmail
 ## Conclusione
 
 L'utilizzo di `SpatieEmail` nel sistema permette di gestire in modo flessibile e centralizzato i template delle email, con supporto multilingua e personalizzazione avanzata. Seguendo le best practices e utilizzando le Queueable Actions, è possibile implementare un sistema di notifiche email robusto e manutenibile.
+
+## Contenuto fuso da `spatie-email-usage-guide.md`
+
+use Modules\Xot\Contracts\UserContract;

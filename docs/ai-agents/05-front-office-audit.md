@@ -116,3 +116,10 @@ discussions: []
 **Last Updated**: 2026-03-20  
 **Status**: ✅ Mandatory  
 **Enforcement**: Code Review + Pre-commit Hook
+
+## Contenuto fuso da `05-front-office-audit.md`
+
+**Related**: [architecture-rules.md#03-architecture-zen](architecture-rules.md#03-architecture-zen) — Architecture
+- **Architecture**: [architecture-rules.md#03-architecture-zen](architecture-rules.md#03-architecture-zen)
+- **Filament**: [filament-charts.md#04-filament-philosophy](filament-charts.md#04-filament-philosophy)
+- **Cinematic**: [workflow-methods.md#06-cinematic-effects](workflow-methods.md#06-cinematic-effects)

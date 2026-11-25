@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "email templates engagement"
 issues: []
 discussions: []
@@ -233,9 +232,9 @@ Questo documento definisce le best practices per la creazione di template email 
 
 ## Collegamenti Correlati
 
-- [Struttura Template](./mail_templates_structure.md)
-- [Best Practices HTML](./email_html_best_practices.md)
-- [Template Base](./base_templates.md)
+- [Struttura Template](./mail-templates-structure.md)
+- [Best Practices HTML](./email-html-best-practices.md)
+- [Template Base](./base-templates.md)
 
 ## Supporto
 

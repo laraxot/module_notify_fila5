@@ -314,3 +314,20 @@ systemctl is-active apache2 ollama
 **Administrator**: AI Assistant
 
 *This summary is maintained in git. For latest status, check repository.*
+
+## Contenuto fuso da `system-admin-summary.md`
+
+**Problem**: Backup copy files scattered in the project
+**Solution**:
+- Updated `.gitignore` (root) to ignore all copy files
+- Updated `laravel/Modules/Xot/.gitignore` to ignore copy files
+- Deleted existing copy files:
+  - `laravel/Modules/Xot/.gitattributes copy` ✅
+  - `laravel/Modules/UI/resources/svg/bottlecap copy.svg` ✅
+**Patterns Added**:
+```gitignore
+* copy*
+*copy
+*.copy
+* copy.*
+copy_*

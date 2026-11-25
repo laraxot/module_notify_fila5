@@ -7,7 +7,6 @@ title: "Cosa migliorare: modulo Notify"
 type: report
 module: Notify
 updated: 2026-11-23
-updated: 2026-09-01
 qmd: "cosa migliorare notify phpstan phpmd phpinsights coverage debito priorita"
 ---
 

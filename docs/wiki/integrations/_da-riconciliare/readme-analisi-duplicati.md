@@ -248,3 +248,25 @@ A: 5 settimane totali, ma benefici visibili già dopo Fase 1.
 **🐄 Super Mucca Approved**: Documento basato su analisi REALE del codice con confidenza 99.9%.
 
 **Ultima Revisione**: 15 Ottobre 2025
+
+## Contenuto fuso da `readme-analisi-duplicati.md`
+
+Ogni modulo ha una copia in `Modules/{ModuleName}/docs/metodi_duplicati_analisi.md`:
+- `Modules/AI/docs/metodi_duplicati_analisi.md`
+- `Modules/Activity/docs/metodi-duplicati-analisi.md`
+- `Modules/Blog/docs/metodi_duplicati_analisi.md`
+- `Modules/Cms/docs/metodi_duplicati_analisi.md`
+- `Modules/Comment/docs/metodi_duplicati_analisi.md`
+- `Modules/App/docs/metodi_duplicati_analisi.md`
+- `Modules/<nome progetto>/docs/metodi_duplicati_analisi.md`
+- `Modules/Gdpr/docs/metodi_duplicati_analisi.md`
+- `Modules/Geo/docs/metodi_duplicati_analisi.md`
+- `Modules/Job/docs/metodi_duplicati_analisi.md`
+- `Modules/Lang/docs/metodi-duplicati-analisi.md`
+- `Modules/Media/docs/metodi-duplicati-analisi.md`
+- `Modules/Notify/docs/metodi-duplicati-analisi.md`
+- `Modules/Rating/docs/metodi-duplicati-analisi.md`
+- `Modules/Seo/docs/metodi_duplicati_analisi.md`
+- `Modules/Tenant/docs/metodi_duplicati_analisi.md`
+- `Modules/UI/docs/metodi_duplicati_analisi.md`
+- `Modules/Xot/docs/metodi_duplicati_analisi.md`

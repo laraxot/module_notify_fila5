@@ -22,3 +22,7 @@ related:
 ---
 
 Redundancy analysis available: bugs/summary-2.md
+
+## Contenuto fuso da `redundancy-analysis.md`
+
+Redundancy analysis available: docs/analysis/redundancies/summary.md

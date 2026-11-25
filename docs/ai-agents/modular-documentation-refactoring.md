@@ -4,7 +4,6 @@ type: concept
 tags: [modular, documentation, refactoring]
 created: 2026-07-14
 updated: 2026-11-23
-updated: 2026-07-14
 qmd: "modular-documentation-refactoring 📚 modular documentation refactoring report"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -236,3 +235,8 @@ TOTALE: ~2,500 righe  ✅ Organizzate, navigabili, mantenibili
 **Report Completato**: 2026-03-20  
 **Stato**: ✅ MODULARE E ORGANIZZATO  
 **Prossima Review**: 2026-03-27
+
+## Contenuto fuso da `modular-documentation-refactoring.md`
+
+| Architecture | [.agents/docs/architecture/agents-module-architecture.md](./.agents/docs/architecture/agents-module-architecture.md) |
+- [Coding Standards](../standards/agents-coding-standards.md)

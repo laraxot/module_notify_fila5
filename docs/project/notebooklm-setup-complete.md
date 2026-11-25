@@ -10,7 +10,7 @@ discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./2-1-1-plan.md"
   - "./2-1-context.md"
-  - "./AGENTS.md"
+  - "./agents.md"
   - "./ai-agent-lessons-learned.md"
   - "./ai-skills-and-plugins-complete.md"
   - "./commit-message.md"
@@ -131,7 +131,7 @@ notebooklm/
 ```
 Notebook Name: "Notify Documentation"
 Sources:
-  - AGENTS.md
+  - agents.md
   - laravel/AGENTS.md
   - docs/**/*.md
   - .planning/**/*.md
@@ -208,7 +208,7 @@ Result: Gemini connects info from multiple docs
 **Notebook 1: Notify Core**
 ```
 Sources:
-  - AGENTS.md
+  - agents.md
   - laravel/AGENTS.md
   - .planning/project.md
   - .planning/config.json
@@ -426,7 +426,7 @@ claude
 "Set up NotebookLM authentication"
 
 # 4. Crea notebook su notebooklm.google.com
-#    - Upload AGENTS.md, docs/**/*.md
+#    - Upload agents.md, docs/**/*.md
 #    - Share → Copy link
 
 # 5. Aggiungi a library
@@ -464,7 +464,7 @@ claude
 - [x] Skill installato (`~/.claude/skills/notebooklm/`)
 - [ ] Autenticazione completata
 - [ ] Notebook creato su notebooklm.google.com
-- [ ] Documenti uploadati (AGENTS.md, docs/, etc.)
+- [ ] Documenti uploadati (agents.md, docs/, etc.)
 - [ ] Notebook condiviso pubblicamente
 - [ ] Link aggiunto a Claude library
 - [ ] Prima query testata
@@ -514,3 +514,7 @@ Claude: Your Notify Documentation lists 18 active modules:
 **Status**: ✅ **INSTALLED & READY**  
 **Next Step**: Complete authentication and create first notebook  
 **Documentation**: This file + `~/.claude/skills/notebooklm/README.md`
+
+## Contenuto fuso da `notebooklm-setup-complete.md`
+
+  - NOTIFY_IMPROVEMENT_PLAN.md

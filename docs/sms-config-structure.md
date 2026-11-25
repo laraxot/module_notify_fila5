@@ -176,3 +176,12 @@ qmd: "sms config structure"
 issues: []
 discussions: []
 *Ultimo aggiornamento: [DATE]*
+
+## Contenuto fuso da `sms-config-structure.md`
+
+        'sender' => env('NETFUN_SENDER', 'SaluteOra'),
+        'sender' => env('NETFUN_SENDER', 'SaluteOra'),
+- [Configurazione Netfun](./netfun-config-requirements.md)
+- [Provider SMS Supportati](./notifications/sms-provider-configuration.md)
+*Ultimo aggiornamento: 2025-05-12*
+=======

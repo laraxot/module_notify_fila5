@@ -201,3 +201,7 @@ public static function table(Table $table): Table
 - [Documentazione Filament Forms](https://filamentphp.com/docs/3.x/forms/installation)
 - [Componenti Blade Filament](https://filamentphp.com/docs/3.x/support/blade-components)
 - [Best Practices UI/UX](https://filamentphp.com/docs/3.x/panels/resources/getting-started) 
+
+## Contenuto fuso da `filament-ui-enhancements.md`
+
+public static function form(\Filament\Schemas\Schema $form): \Filament\Schemas\Schema

@@ -211,3 +211,8 @@ qmd: "netfun action errors"
 issues: []
 discussions: []
 *Ultimo aggiornamento: [DATE]*
+
+## Contenuto fuso da `netfun-action-errors.md`
+
+*Ultimo aggiornamento: 2025-05-12*
+=======

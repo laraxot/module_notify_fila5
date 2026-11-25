@@ -86,3 +86,7 @@ qmd: "schema conventions"
 issues: []
 discussions: []
 ```
+
+## Contenuto fuso da `schema-conventions.md`
+
+=======

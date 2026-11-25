@@ -58,8 +58,8 @@ Supporta template dinamici, allegati binari, multi-canale e integrazione complet
 - **[Spatie Mail Templates Deep Dive](./spatie-database-mail-templates-deep-dive.md)**  
   Sistema template email database
 
-- **[Email Layouts Best Practices](mail-templates/email_layouts_best_practices.md)**  
-- **[Email Layouts Best Practices](./mail-templates/email_layouts_best_practices.md)**  
+- **[Email Layouts Best Practices](mail-templates/email-layouts-best-practices.md)**  
+- **[Email Layouts Best Practices](./mail-templates/email-layouts-best-practices.md)**  
   Best practices layout email
 
 #### Notifications
@@ -250,8 +250,8 @@ Notification::route('mail', 'to@example.com')->notify($notify);
 **Versione**: 1.1  
 **Stato**: PSR-4 compliant, test business logic completati (95% copertura)  
 **Prossimi passi**: Completamento test modelli base  
-**Changelog**: [CHANGELOG.md](./CHANGELOG.MD)
-**Changelog**: [CHANGELOG.md](./CHANGELOG.MD)
+**Changelog**: [CHANGELOG.md](./CHANGELOG.md)
+**Changelog**: [CHANGELOG.md](./CHANGELOG.md)
 
 ## 🔗 Collegamenti
 
@@ -274,12 +274,12 @@ Notification::route('mail', 'to@example.com')->notify($notify);
 ### Documentazione Interna
 
 #### Email System
-- [Email Layouts Best Practices](mail-templates/email_layouts_best_practices.md)
-- [Spatie Mail Templates Structure](mail-templates/spatie_mail_templates_structure.md)
-- [Email Troubleshooting](email-sending/email_troubleshooting.md)
-- [Email Layouts Best Practices](./mail-templates/email_layouts_best_practices.md)
-- [Spatie Mail Templates Structure](./mail-templates/spatie_mail_templates_structure.md)
-- [Email Troubleshooting](./email-sending/email_troubleshooting.md)
+- [Email Layouts Best Practices](mail-templates/email-layouts-best-practices.md)
+- [Spatie Mail Templates Structure](mail-templates/spatie-mail-templates-structure.md)
+- [Email Troubleshooting](email-sending/email-troubleshooting.md)
+- [Email Layouts Best Practices](./mail-templates/email-layouts-best-practices.md)
+- [Spatie Mail Templates Structure](./mail-templates/spatie-mail-templates-structure.md)
+- [Email Troubleshooting](./email-sending/email-troubleshooting.md)
 
 #### Notifications
 - [Notifications Implementation Guide](./notifications/notifications-implementation-guide-2.md)

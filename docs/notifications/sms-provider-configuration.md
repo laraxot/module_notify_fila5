@@ -484,3 +484,12 @@ Log::info('SMS sent', [
 - [multi-channel-notifications-2.md](./multi-channel-notifications-2.md)
 - [notifications-implementation-guide-2.md](./notifications-implementation-guide-2.md)
 - [telegram-notifications-guide-2.md](./telegram-notifications-guide-2.md)
+
+## Contenuto fuso da `sms-provider-configuration.md`
+
+- [MULTI_CHANNEL_NOTIFICATIONS.md](multi-channel-notifications.md)
+- [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](notifications-implementation-guide.md)
+- [TELEGRAM_NOTIFICATIONS_GUIDE.md](telegram-notifications-guide.md)
+- [MULTI_CHANNEL_NOTIFICATIONS.md](./multi-channel-notifications.md)
+- [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](./notifications-implementation-guide.md)
+- [TELEGRAM_NOTIFICATIONS_GUIDE.md](./telegram-notifications-guide.md)

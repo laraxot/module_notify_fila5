@@ -145,3 +145,10 @@ I template nella directory `mail-layouts` seguono queste linee guida di compatib
 - [Integrazione MailPace](./mailpace-templates-integration-2.md)
 - [Campaign Monitor Guide](https://www.campaignmonitor.com/css/)
 - [Email Client Market Share](https://emailclientmarketshare.com/)
+
+## Contenuto fuso da `html-email-compatibility.md`
+
+- [Guida ai Layout Email](../mail-layouts-guide.md)
+- [Integrazione MailPace](mailpace-templates-integration.md)
+- [Guida ai Layout Email](../mail-layouts-guide.md)
+- [Integrazione MailPace](./mailpace-templates-integration.md)

@@ -8,7 +8,6 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 updated: 2026-11-23
-updated: 2026-08-24
 ---
 
 # BaseModel del Modulo Notify
@@ -94,3 +93,8 @@ class NotificationTemplate extends BaseModel
 3. Il namespace non include il segmento `app`
 4. Le funzionalità comuni vanno implementate qui
 5. La documentazione va mantenuta aggiornata 
+
+## Contenuto fuso da `base-model.md`
+
+- [Architettura dei Modelli](../../../../project_docs/architecture/models.md)
+- [Gestione Notifiche](../../../../project_docs/architecture/notifications.md)

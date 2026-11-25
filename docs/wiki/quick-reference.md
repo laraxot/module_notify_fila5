@@ -185,3 +185,8 @@ Templates available:
 - [Wiki Overview](wiki/overview.md)
 - [Obsidian Setup](.obsidian/readme.md)
 - [Module Wiki Guide](Modules/Xot/docs/llm-wiki-integration.md)
+
+## Contenuto fuso da `quick-reference.md`
+
+=======
+npm install -g qmd

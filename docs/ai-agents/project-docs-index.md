@@ -449,7 +449,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Activity/docs/00-index-1.md` — Documentation Index
 - `laravel/Modules/Activity/docs/00-index.md` — 📚 **Indice Documentazione Modulo Activity**
 - `laravel/Modules/UI/docs/changelog.md` — Changelog
-- `laravel/Modules/Activity/docs/changelog.md` — Changelog
+- `laravel/Modules/Activity/docs/CHANGELOG.md` — Changelog
 - `laravel/Modules/Activity/docs/README.md` — Activity Module - Spatie Laravel Activity Log Integration
 - `laravel/Modules/Activity/docs/_integration/filament.md` — filament
 - `laravel/Modules/Activity/docs/actions/list-log-activities-action.md` — ListLogActivitiesAction - Documentazione Completa
@@ -467,11 +467,11 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Activity/docs/basemodel-connection-why-activity-not-null.md` — BaseModel Activity: Perché $connection = 'activity' e NON null
 - `laravel/Modules/Activity/docs/bottlenecks.md` — Colli di Bottiglia e Soluzioni - Modulo Activity
 - `laravel/Modules/Activity/docs/bugfix-filament-facade-namespace.md` — Bugfix: Filament Facade Namespace Error
-- `laravel/Modules/Activity/docs/business-logic-analysis-1.md` — Activity Module - Business Logic Analysis
+- `laravel/Modules/Activity/docs/business-logic-analysis.md` — Activity Module - Business Logic Analysis
 - `laravel/Modules/Activity/docs/business-logic-analysis.md` — Activity Module - Business Logic Analysis
 - `laravel/Modules/Activity/docs/business-logic-overview.md` — Activity Module - Business Logic Overview
 - `laravel/Modules/Activity/docs/business-logic.md` — Activity Module - Business Logic Analysis
-- `laravel/Modules/Activity/docs/changelog.md` — Changelog
+- `laravel/Modules/Activity/docs/CHANGELOG.md` — Changelog
 - `laravel/Modules/Activity/docs/charts/README.md` — 📊 Activity Charts - Filament Widget Integration
 - `laravel/Modules/Activity/docs/code-quality-analysis.md` — Code Quality Analysis - Activity Module
 - `laravel/Modules/Activity/docs/code-quality.md` — Code Quality Analysis - Activity Module
@@ -487,8 +487,8 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Activity/docs/database-connections.md` — Regola: Connessioni Database - Modulo Activity
 - `laravel/Modules/Activity/docs/development/roadmap.md` — Roadmap Modulo Activity
 - `laravel/Modules/Activity/docs/domain-logic.md` — Domain Logic
-- `laravel/Modules/Activity/docs/dry-kiss-analysis-.md` — DRY & KISS Analysis - Modulo Activity
-- `laravel/Modules/Activity/docs/dry-kiss-analysis-1.md` — DRY & KISS Analysis - Modulo Activity
+- `laravel/Modules/Activity/docs/dry-kiss-analysis.md` — DRY & KISS Analysis - Modulo Activity
+- `laravel/Modules/Activity/docs/dry-kiss-analysis.md` — DRY & KISS Analysis - Modulo Activity
 - `laravel/Modules/Activity/docs/dry-kiss-analysis-latest.md` — DRY & KISS Analysis - Modulo Activity
 - `laravel/Modules/Activity/docs/dry-kiss-analysis.md` — DRY & KISS Analysis - Modulo Activity
 - `laravel/Modules/Activity/docs/dry-kiss.md` — DRY & KISS Analysis - Modulo Activity
@@ -500,7 +500,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Activity/docs/errori/modulo-disabilitato.md` — Errore: Modulo Activity Disabilitato
 - `laravel/Modules/Activity/docs/errori/no-hint-path-defined.md` — Errore: No hint path defined for [activity]
 - `laravel/Modules/Activity/docs/errori/route-method-does-not-exist.md` — Errore: Method ::route does not exist
-- `laravel/Modules/Activity/docs/errori-migrazione-activity-table-lezioni-1.md` — Lezioni Apprese: Errori Migrazione Activity Table
+- `laravel/Modules/Activity/docs/errori-migrazione-activity-table-lezioni.md` — Lezioni Apprese: Errori Migrazione Activity Table
 - `laravel/Modules/Activity/docs/errori-migrazione-activity-table-lezioni.md` — Lezioni Apprese: Errori Migrazione Activity Table
 - `laravel/Modules/Activity/docs/errors-and-fixes.md` — Activity Module - Errori Rilevati e Soluzioni
 - `laravel/Modules/Activity/docs/event-sourcing-duplicate.md` — Event Sourcing in Laravel
@@ -512,19 +512,19 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Activity/docs/factory-coverage-report.md` — Factory Coverage Report - Activity Module
 - `laravel/Modules/Activity/docs/filament/errors/label-usage-error.md` — Non utilizzare `->label()` nei componenti Filament
 - `laravel/Modules/Activity/docs/filament/errors/static-instance-method-incompatibility.md` — Incompatibilità tra metodi statici e di istanza in Filament
-- `laravel/Modules/Activity/docs/filament/filament-v4-icon-size-fix-2.md` — Filament v4 Icon Size Attribute Fix
 - `laravel/Modules/Activity/docs/filament/filament-v4-icon-size-fix.md` — Filament v4 Icon Size Attribute Fix
-- `laravel/Modules/Activity/docs/filament/filament-v4-upgrade-2.md` — Filament v4 Upgrade Documentation
+- `laravel/Modules/Activity/docs/filament/filament-v4-icon-size-fix.md` — Filament v4 Icon Size Attribute Fix
 - `laravel/Modules/Activity/docs/filament/filament-v4-upgrade.md` — Filament v4 Upgrade Documentation
-- `laravel/Modules/Activity/docs/filament/filament-v4-icon-size-fix-2.md` — Filament v4 Icon Size Attribute Fix
-- `laravel/Modules/Activity/docs/filament/filament-v4-upgrade-2.md` — Filament v4 Upgrade Documentation
+- `laravel/Modules/Activity/docs/filament/filament-v4-upgrade.md` — Filament v4 Upgrade Documentation
+- `laravel/Modules/Activity/docs/filament/filament-v4-icon-size-fix.md` — Filament v4 Icon Size Attribute Fix
+- `laravel/Modules/Activity/docs/filament/filament-v4-upgrade.md` — Filament v4 Upgrade Documentation
 - `laravel/Modules/Activity/docs/filament/filament-v4-upgrade.md` — Filament v4 Upgrade Documentation
 - `laravel/Modules/Activity/docs/filament-5-nested-resources-complete-guide.md` — 🎯 Filament 5.x Nested Resources - Guida Completa 2024
 - `laravel/Modules/Activity/docs/filament-5-nested-resources.md` — Filament 5.x Nested Resources Guide
 - `laravel/Modules/Activity/docs/filament-actions-usage.md` — Filament Actions nel Modulo Activity
 - `laravel/Modules/Activity/docs/filament-errors-duplicate.md` — Errori Comuni Filament nel Modulo Activity
 - `laravel/Modules/Activity/docs/filament-errors.md` — Errori Comuni Filament nel Modulo Activity
-- `laravel/Modules/Activity/docs/filament-resource-guidelines-1.md` — Activity Module Filament Resource Guidelines
+- `laravel/Modules/Activity/docs/filament-resource-guidelines.md` — Activity Module Filament Resource Guidelines
 - `laravel/Modules/Activity/docs/filament-resource-guidelines.md` — Activity Module Filament Resource Guidelines
 - `laravel/Modules/Activity/docs/filament-resources.md` — Filament Resources nel Modulo Activity
 - `laravel/Modules/Activity/docs/filament.md` — filament
@@ -546,12 +546,12 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Activity/docs/integration.md` — Integration
 - `laravel/Modules/Activity/docs/jpgraph-class-reference-comprehensive-analysis.md` — 📚 JpGraph Class Reference - Analisi Completta 2024
 - `laravel/Modules/Activity/docs/jpgraph.md` — JpGraph 4.4.2 Guide
-- `laravel/Modules/Activity/docs/lang-link-1.md` — Collegamento alle Traduzioni del Modulo Activity
+- `laravel/Modules/Activity/docs/lang-link.md` — Collegamento alle Traduzioni del Modulo Activity
 - `laravel/Modules/Activity/docs/lang-link-duplicate.md` — Collegamento alle Traduzioni del Modulo Activity
 - `laravel/Modules/Activity/docs/lang-link.md` — Collegamento alle Traduzioni del Modulo Activity
 - `laravel/Modules/Activity/docs/lang-link.md` — lang_link
 - `laravel/Modules/Activity/docs/list-log-activities-improvements.md` — ListLogActivities UI/UX Improvements - [DATE]
-- `laravel/Modules/Activity/docs/login-test-implementation-summary-1.md` — Login Test Implementation Summary - <nome progetto> Project
+- `laravel/Modules/Activity/docs/login-test-implementation-summary.md` — Login Test Implementation Summary - <nome progetto> Project
 - `laravel/Modules/Activity/docs/login-test-implementation-summary.md` — Login Test Implementation Summary - <main module> Project
 - `laravel/Modules/Activity/docs/login-test-implementation-sumy.md` — Login Test Implementation Summary - <main module> Project
 - `laravel/Modules/Activity/docs/login-test-implementation.md` — Login Test Implementation Summary - <main module> Project
@@ -564,7 +564,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Activity/docs/migrazione-filament-4.md` — Activity Module - Migrazione a Filament 5
 - `laravel/Modules/Activity/docs/model-classification.md` — Activity Module - Model Classification
 - `laravel/Modules/Activity/docs/model-factory-seeder-audit.md` — Model/Factory/Seeder Audit
-- `laravel/Modules/Activity/docs/modelli-factory-seeder-analisi-1.md` — Analisi Modelli, Factory e Seeder - Moduli Activity, Gdpr, Tenant, UI, <nome progetto>, Xot
+- `laravel/Modules/Activity/docs/modelli-factory-seeder-analisi.md` — Analisi Modelli, Factory e Seeder - Moduli Activity, Gdpr, Tenant, UI, <nome progetto>, Xot
 - `laravel/Modules/Activity/docs/modelli-factory-seeder-analisi.md` — Analisi Modelli, Factory e Seeder - Moduli Activity, Gdpr, Tenant, UI, <nome progetto>, Xot
 - `laravel/Modules/Activity/docs/models-analysis.md` — Models Analysis - Activity Module
 - `laravel/Modules/Activity/docs/models-factory-seeder-analysis.md` — Analisi Modelli, Factory e Seeder - Modulo Activity
@@ -577,9 +577,9 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Activity/docs/optimization-analysis.md` — Analisi di Ottimizzazione - Modulo Activity
 - `laravel/Modules/Activity/docs/ottimizzazioni-correzioni.md` — Activity Module - Ottimizzazioni e Correzioni
 - `laravel/Modules/Activity/docs/ottimizzazioni-dry-kiss.md` — Ottimizzazioni DRY + KISS - Modulo Activity
-- `laravel/Modules/Activity/docs/performance/activity-log-optimization-2.md` — Activity Log Optimization - Activity Module
 - `laravel/Modules/Activity/docs/performance/activity-log-optimization.md` — Activity Log Optimization - Activity Module
-- `laravel/Modules/Activity/docs/performance/activity-log-optimization-2.md` — Activity Log Optimization - Activity Module
+- `laravel/Modules/Activity/docs/performance/activity-log-optimization.md` — Activity Log Optimization - Activity Module
+- `laravel/Modules/Activity/docs/performance/activity-log-optimization.md` — Activity Log Optimization - Activity Module
 - `laravel/Modules/Activity/docs/philosophy-complete.md` — Activity - Filosofia Completa: Logica, Religione, Politica, Zen
 - `laravel/Modules/Activity/docs/philosophy.md` — Activity Module: Philosophy, Purpose, and Design Principles
 - `laravel/Modules/Activity/docs/phpinsights-errors.md` — phpinsights-errors
@@ -600,8 +600,8 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Activity/docs/phpstan-errors-activitylogger-reasoning.md` — PHPStan Errors - ActivityLogger.php - Critical Reasoning ("Litigare con te stesso")
 - `laravel/Modules/Activity/docs/phpstan-errors-activitylogger.md` — PHPStan Errori ActivityLogger - Analisi e Correzione
 - `laravel/Modules/Activity/docs/phpstan-findings.md` — PHPStan Findings - Activity Module
-- `laravel/Modules/Activity/docs/phpstan-fixes-1.md` — Correzioni PHPStan per il Modulo Activity
-- `laravel/Modules/Activity/docs/phpstan-fixes-activity-1.md` — Correzioni PHPStan - Modulo Activity
+- `laravel/Modules/Activity/docs/phpstan-fixes.md` — Correzioni PHPStan per il Modulo Activity
+- `laravel/Modules/Activity/docs/phpstan-fixes-activity.md` — Correzioni PHPStan - Modulo Activity
 - `laravel/Modules/Activity/docs/phpstan-fixes-activity.md` — Correzioni PHPStan - Modulo Activity
 - `laravel/Modules/Activity/docs/phpstan-fixes.md` — PHPStan Fixes - Activity Module
 - `laravel/Modules/Activity/docs/phpstan-override-fix-roadmap.md` — PHPStan Error Resolution Roadmap - Activity Module
@@ -624,7 +624,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Activity/docs/notify-module-roadmap.md` — 🎯 ACTIVITY MODULE - ROADMAP 2025
 - `laravel/Modules/Activity/docs/roadmap-and-issues.md` — Activity Module - Roadmap & Optimization
 - `laravel/Modules/Activity/docs/roadmap-vision.md` — Activity Module - Complete Roadmap 2026
-- `laravel/Modules/Activity/docs/roadmap.md` — Roadmap Modulo Activity - Audit Trail & Intelligence
+- `laravel/Modules/Activity/docs/development/roadmap.md` — Roadmap Modulo Activity - Audit Trail & Intelligence
 - `laravel/Modules/Activity/docs/rules-index.md` — Rules Index
 - `laravel/Modules/Activity/docs/simplechartwidget-problems-analysis.md` — SimpleChartWidget - Analisi Problemi e Miglioramenti UI/UX
 - `laravel/Modules/Activity/docs/simplechartwidget-quality-analysis.md` — SimpleChartWidget - Analisi Qualità del Codice e Best Practices
@@ -766,7 +766,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Activity/docs/use_cases/shop/10-glossario.md` — Glossario Shop Event Sourced
 - `laravel/Modules/Activity/docs/use_cases/shop/11-console-commands.md` — Console Commands per Shop Event Sourced
 - `laravel/Modules/Activity/docs/use_cases/shop/README.md` — Use Case Shop – Event Sourcing e Console Commands
-- `laravel/Modules/Activity/docs/use_cases/shop/best-practice.md` — best-practice
+- `laravel/Modules/Activity/docs/use_cases/bank/best-practice.md` — best-practice
 - `laravel/Modules/Activity/docs/use_cases/shop/build-from-scratch.md` — Creazione di un Carrello della Spesa da Zero con Event Sourcing
 - `laravel/Modules/Activity/docs/use_cases/shop/comparison.md` — Confronto tra Implementazioni del Carrello della Spesa
 - `laravel/Modules/Activity/docs/use_cases/shop/console-commands.md` — Guida Completa ai Console Commands per il Modulo Shop
@@ -3197,7 +3197,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Media/docs/case-sensitivity-rules.md` — Case Sensitivity Rules - Media Module
 - `laravel/Modules/UI/docs/changelog.md` — Changelog
 - `laravel/Modules/Media/docs/competitors-1.md` — competitors-1
-- `laravel/Modules/Media/docs/competitors.md` — competitors
+- `laravel/Modules/Media/docs/_integration/competitors.md` — competitors
 - `laravel/Modules/Media/docs/configuration.md` — Configuration
 - `laravel/Modules/Media/docs/conflict-resolution-convertvideobymediaconvertaction-1.md` — Risoluzione Conflitti ConvertVideoByMediaConvertAction.php
 - `laravel/Modules/Media/docs/conflict-resolution-convertvideobymediaconvertaction.md` — Risoluzione Conflitti ConvertVideoByMediaConvertAction.php
@@ -3208,7 +3208,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Media/docs/conflict-resolution-video-entry.md` — Risoluzione Conflitto in VideoEntry
 - `laravel/Modules/Media/docs/conflict-resolution-convertvideobymediaconvertaction.md` — Risoluzione Conflitti ConvertVideoByMediaConvertAction.php
 - `laravel/Modules/Media/docs/conflict-resolution-iconmediacolumn.md` — Risoluzione Conflitto IconMediaColumn.php
-- `laravel/Modules/Media/docs/conflicts-analysis-1.md` — Analisi Conflitti - README.md
+- `laravel/Modules/Media/docs/conflicts-analysis.md` — Analisi Conflitti - README.md
 - `laravel/Modules/Media/docs/conflicts-analysis.md` — Analisi Conflitti - README.md
 - `laravel/Modules/Media/docs/conflicts.md` — Risoluzione Conflitti - Media
 - `laravel/Modules/Media/docs/conflitti-merge-risolti-1.md` — Risoluzione dei Conflitti Git nel Modulo Media
@@ -3328,12 +3328,12 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Media/docs/risoluzione-conflitti-video-entry.md` — Risoluzione Conflitto in VideoEntry
 - `laravel/Modules/Media/docs/roadmap-root-symlink-1.md` — roadmap-root-symlink-1
 - `laravel/Modules/Media/docs/roadmap-root-symlink.md` — roadmap-root-symlink
-- `laravel/Modules/Media/docs/roadmap.md` — Media Module - Complete Roadmap
+- `laravel/Modules/Media/docs/development/roadmap.md` — Media Module - Complete Roadmap
 - `laravel/Modules/Media/docs/rules-index.md` — Rules Index
 - `laravel/Modules/Media/docs/s3test-corrections-1.md` — Correzioni S3Test.php - Modulo Media
 - `laravel/Modules/Media/docs/s3test-corrections-conflict.md` — Correzioni S3Test.php - Modulo Media
 - `laravel/Modules/Media/docs/s3test-corrections.md` — Correzioni S3Test.php - Modulo Media
-- `laravel/Modules/Media/docs/stream-1.md` — stream-1
+- `laravel/Modules/Media/docs/stream.md` — stream-1
 - `laravel/Modules/Media/docs/stream.md` — stream
 - `laravel/Modules/Media/docs/structure.md` — Modulo Media
 - `laravel/Modules/Media/docs/support/temporary-upload-path-generator-1.md` — TemporaryUploadPathGenerator
@@ -3371,18 +3371,18 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Meetup/docs/tasks/meetup-filament-v5.md` — Task: Meetup Filament v5 Alignment (Clusters)
 - `laravel/Modules/Meetup/docs/testing.md` — Testing Documentation
 - `laravel/Modules/Notify/README.md` — Notify Module
-- `laravel/Modules/Notify/docs/-integration/firebase.md` — firebase
-- `laravel/Modules/Notify/docs/-integration/links.md` — links
-- `laravel/Modules/Notify/docs/-integration/login.md` — login
-- `laravel/Modules/Notify/docs/-integration/notifications.md` — notifications
-- `laravel/Modules/Notify/docs/-integration/repos.md` — _repos
-- `laravel/Modules/Notify/docs/-integration/telegram.md` — telegram
-- `laravel/Modules/Notify/docs/-integration/test-smtp.md` — test_smtp
-- `laravel/Modules/Notify/docs/-integration/todo.md` — _todo
-- `laravel/Modules/Notify/docs/-integration/whatsapp.md` — whatsapp
+- `laravel/Modules/Notify/docs/_integration/firebase.md` — firebase
+- `laravel/Modules/Notify/docs/_integration/links.md` — links
+- `laravel/Modules/Notify/docs/_integration/login.md` — login
+- `laravel/Modules/Notify/docs/_integration/notifications.md` — notifications
+- `laravel/Modules/Notify/docs/_integration/repos.md` — _repos
+- `laravel/Modules/Notify/docs/_integration/telegram.md` — telegram
+- `laravel/Modules/Notify/docs/_integration/test-smtp.md` — test_smtp
+- `laravel/Modules/Notify/docs/_integration/todo.md` — _todo
+- `laravel/Modules/Notify/docs/_integration/whatsapp.md` — whatsapp
 - `laravel/Modules/Notify/docs/00-index-1.md` — Documentation Index
 - `laravel/Modules/Notify/docs/00-index.md` — 📚 **Indice Documentazione Modulo Notify**
-- `laravel/Modules/Notify/docs/CHANGELOG.MD` — Changelog - Modulo Notify
+- `laravel/Modules/Notify/docs/CHANGELOG.md` — Changelog - Modulo Notify
 - `laravel/Modules/Notify/docs/README.md` — 🔔 **Notify Module** - Sistema Avanzato di Comunicazione
 - `laravel/Modules/Notify/docs/_integration/firebase.md` — firebase
 - `laravel/Modules/Notify/docs/_integration/links.md` — links
@@ -4006,7 +4006,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/reusability-guidelines.md` — Linee Guida per la Riusabilità del Modulo Notify
 - `laravel/Modules/Notify/docs/reusabilitylines.md` — Linee Guida per la Riusabilità del Modulo Notify
 - `laravel/Modules/Notify/docs/reusable-form-components.md` — Reusable Form Components
-- `laravel/Modules/Notify/docs/roadmap-.md` — Notify Module Roadmap 2026
+- `laravel/Modules/Notify/docs/roadmap.md` — Notify Module Roadmap 2026
 - `laravel/Modules/Notify/docs/roadmap-1.md` — 🔔 NOTIFY MODULE - ROADMAP 2025
 - `laravel/Modules/Notify/docs/notify-module-roadmap.md` — 🔔 NOTIFY MODULE - ROADMAP 2025
 - `laravel/Modules/Notify/docs/roadmap-and-issues.md` — Notify Module - Roadmap, Issues & Optimization
@@ -4943,7 +4943,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/UI/docs/form-components.md` — Componenti Form
 - `laravel/Modules/UI/docs/form-filament-widgets.md` — Utilizzo dei Widget Filament per i Form in il progetto
 - `laravel/Modules/UI/docs/frontend.md` — Frontend e Sistema di Componenti
-- `laravel/Modules/UI/docs/getting-started-1.md` — Getting Started {#getting-started}
+- `laravel/Modules/UI/docs/getting-started.md` — Getting Started {#getting-started}
 - `laravel/Modules/UI/docs/getting-started.md` — Getting Started {#getting-started}
 - `laravel/Modules/UI/docs/git-conflicts-inventory.md` — Inventario Conflitti Git - UI Module
 - `laravel/Modules/UI/docs/git-conflicts-resolution-summary.md` — Risoluzione Conflitti Git - Modulo UI
@@ -5151,24 +5151,24 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/UI/docs/widget-optimization.md` — Ottimizzazioni Widget - Modulo UI
 - `laravel/Modules/UI/docs/widgets.md` — widgets
 - `laravel/Modules/User/README.md` — User Module
-- `laravel/Modules/User/docs/-integration/eav.md` — eav
-- `laravel/Modules/User/docs/-integration/filament.md` — filament
-- `laravel/Modules/User/docs/-integration/gdpr.md` — gdpr
-- `laravel/Modules/User/docs/-integration/json.md` — json
-- `laravel/Modules/User/docs/-integration/links.md` — links
-- `laravel/Modules/User/docs/-integration/passport.md` — passport
-- `laravel/Modules/User/docs/-integration/payment.md` — payment
-- `laravel/Modules/User/docs/-integration/phpstan.md` — phpstan
-- `laravel/Modules/User/docs/-integration/profile.md` — profile
-- `laravel/Modules/User/docs/-integration/repos.md` — repos
-- `laravel/Modules/User/docs/-integration/socialite.md` — socialite
-- `laravel/Modules/User/docs/-integration/spatie-permissions.md` — spatie_permissions
-- `laravel/Modules/User/docs/-integration/sso.md` — sso
-- `laravel/Modules/User/docs/-integration/stats.md` — stats
-- `laravel/Modules/User/docs/-integration/tailwind.md` — tailwind
-- `laravel/Modules/User/docs/-integration/terms-and-conditions.md` — terms_and_conditions
-- `laravel/Modules/User/docs/-integration/tips.md` — tips
-- `laravel/Modules/User/docs/-integration/two-factor.md` — two_factor
+- `laravel/Modules/User/docs/_integration/eav.md` — eav
+- `laravel/Modules/User/docs/_integration/filament.md` — filament
+- `laravel/Modules/User/docs/_integration/gdpr.md` — gdpr
+- `laravel/Modules/User/docs/_integration/json.md` — json
+- `laravel/Modules/User/docs/_integration/links.md` — links
+- `laravel/Modules/User/docs/_integration/passport.md` — passport
+- `laravel/Modules/User/docs/_integration/payment.md` — payment
+- `laravel/Modules/User/docs/_integration/phpstan.md` — phpstan
+- `laravel/Modules/User/docs/_integration/profile.md` — profile
+- `laravel/Modules/User/docs/_integration/repos.md` — repos
+- `laravel/Modules/User/docs/_integration/socialite.md` — socialite
+- `laravel/Modules/User/docs/_integration/spatie-permissions.md` — spatie_permissions
+- `laravel/Modules/User/docs/_integration/sso.md` — sso
+- `laravel/Modules/User/docs/_integration/stats.md` — stats
+- `laravel/Modules/User/docs/_integration/tailwind.md` — tailwind
+- `laravel/Modules/User/docs/_integration/terms-and-conditions.md` — terms_and_conditions
+- `laravel/Modules/User/docs/_integration/tips.md` — tips
+- `laravel/Modules/User/docs/_integration/two-factor.md` — two_factor
 - `laravel/Modules/User/docs/00-index.md` — 📚 **Indice Documentazione Modulo User**
 - `laravel/Modules/User/docs/2fa-guide.md` — 🔐 TWO-FACTOR AUTHENTICATION (2FA) - GUIDA IMPLEMENTAZIONE
 - `laravel/Modules/User/docs/2fa.md` — 🔐 TWO-FACTOR AUTHENTICATION (2FA) - GUIDA IMPLEMENTAZIONE
@@ -5237,7 +5237,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/avatar-implementation.md` — Implementazione degli Avatar
 - `laravel/Modules/User/docs/baseuser-conflicts.md` — Risoluzione Conflitti in BaseUser.php
 - `laravel/Modules/User/docs/baseuser-dry-violation-analysis.md` — BaseUser - Analisi Violazione Principio DRY
-- `laravel/Modules/User/docs/baseuser-refactoring-completed-.md` — BaseUser Refactoring - Completato
+- `laravel/Modules/User/docs/baseuser-refactoring-completed.md` — BaseUser Refactoring - Completato
 - `laravel/Modules/User/docs/baseuser-refactoring-completed-2025-10-15.md` — BaseUser Refactoring - Completato
 - `laravel/Modules/User/docs/baseuser-refactoring-completed.md` — BaseUser Refactoring - Completato
 - `laravel/Modules/User/docs/baseuser-refactoringd.md` — BaseUser Refactoring - Completato
@@ -5366,13 +5366,13 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/dependency.md` — dependency-rules
 - `laravel/Modules/User/docs/development/roadmap/2fa.md` — Two-Factor Authentication - 70% Completato
 - `laravel/Modules/User/docs/development/roadmap/bottlenecks.md` — Colli di Bottiglia - Modulo User
-- `laravel/Modules/User/docs/development/roadmap/features/audit-logging.md` — Audit Logging
+- `laravel/Modules/User/docs/roadmap/features/audit-logging.md` — Audit Logging
 - `laravel/Modules/User/docs/development/roadmap/features/autenticazione.md` — Autenticazione
-- `laravel/Modules/User/docs/development/roadmap/features/autorizzazione.md` — Autorizzazione
-- `laravel/Modules/User/docs/development/roadmap/features/gestione-teams.md` — Gestione Teams
-- `laravel/Modules/User/docs/development/roadmap/features/gestione-utenti.md` — Gestione Utenti
+- `laravel/Modules/User/docs/roadmap/features/autorizzazione.md` — Autorizzazione
+- `laravel/Modules/User/docs/roadmap/features/gestione-teams.md` — Gestione Teams
+- `laravel/Modules/User/docs/roadmap/features/gestione-utenti.md` — Gestione Utenti
 - `laravel/Modules/User/docs/development/roadmap/features/legacy-code-cleanup.md` — Legacy Code Cleanup
-- `laravel/Modules/User/docs/development/roadmap/features/user-analytics.md` — User Analytics
+- `laravel/Modules/User/docs/roadmap/features/user-analytics.md` — User Analytics
 - `laravel/Modules/User/docs/development/roadmap/features/user-traits.md` — User Traits Implementation
 - `laravel/Modules/User/docs/development/roadmap.md` — Roadmap Modulo User
 - `laravel/Modules/User/docs/directory-structure-checklist.md` — Checklist per la Struttura delle Directory nei Moduli Windsurf/Xot
@@ -5383,7 +5383,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/dor-registration-widget.md` — Widget di Registrazione del Dottore
 - `laravel/Modules/User/docs/dor-registration.md` — Registrazione Odontoiatra (Doctor)
 - `laravel/Modules/User/docs/dry-kiss-018b09.md` — DRY & KISS Analysis - Modulo User
-- `laravel/Modules/User/docs/dry-kiss-analysis-.md` — DRY & KISS Analysis - Modulo User
+- `laravel/Modules/User/docs/dry-kiss-analysis.md` — DRY & KISS Analysis - Modulo User
 - `laravel/Modules/User/docs/dry-kiss-analysis-1.md` — 🐄✨ DRY & KISS Analysis - Modulo User
 - `laravel/Modules/User/docs/dry-kiss-analysis-2025-10-15.md` — DRY & KISS Analysis - Modulo User
 - `laravel/Modules/User/docs/dry-kiss-analysis-conflict-018b09.md` — DRY & KISS Analysis - Modulo User
@@ -5412,7 +5412,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/filament/errors/static-instance-method-incompatibility.md` — Incompatibilità tra metodi statici e di istanza in Filament
 - `laravel/Modules/User/docs/filament/filament-table-columns-1.md` — Convenzione Metodo getTableColumns per Filament Table
 - `laravel/Modules/User/docs/filament/filament-table-columns.md` — Convenzione Metodo getTableColumns per Filament Table
-- `laravel/Modules/User/docs/filament/filament_table_columns.md` — Convenzione Metodo getTableColumns per Filament Table
+- `laravel/Modules/User/docs/filament/filament-table-columns.md` — Convenzione Metodo getTableColumns per Filament Table
 - `laravel/Modules/User/docs/filament/teams-relation-manager-1.md` — TeamsRelationManager in User Module
 - `laravel/Modules/User/docs/filament/teams-relation-manager.md` — TeamsRelationManager in User Module
 - `laravel/Modules/User/docs/filament/widgets/dashboard-filters-integration.md` — Dashboard Filters Integration per Widget Filament
@@ -5455,11 +5455,11 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/final-summary.md` — Final Summary - User Module Passport Integration & Architecture Refactoring
 - `laravel/Modules/User/docs/final.md` — Final Summary - User Module Passport Integration & Architecture Refactoring
 - `laravel/Modules/User/docs/fix-profile-id-uuid.md` — Profile: id autoincrement + colonna uuid
-- `laravel/Modules/User/docs/fixes/base-classes-corrections-.md` — Correzione Estensioni Classi Base - Modulo User
+- `laravel/Modules/User/docs/fixes/base-classes-corrections.md` — Correzione Estensioni Classi Base - Modulo User
 - `laravel/Modules/User/docs/fixes/base-classes-corrections-2025-10-15.md` — Correzione Estensioni Classi Base - Modulo User
 - `laravel/Modules/User/docs/fixes/base-classes-corrections.md` — Correzione Estensioni Classi Base - Modulo User
 - `laravel/Modules/User/docs/fixes/phpstan-fixes-1.md` — Correzioni PHPStan nel Modulo User
-- `laravel/Modules/User/docs/fixes/phpstan-fixes.md` — Correzioni PHPStan nel Modulo User
+- `laravel/Modules/User/docs/bug-tracking/phpstan-fixes.md` — Correzioni PHPStan nel Modulo User
 - `laravel/Modules/User/docs/fixes/phpstanes.md` — Correzioni PHPStan nel Modulo User
 - `laravel/Modules/User/docs/fixes-user-module-phpstan.md` — Correzioni PHPStan per il Modulo User
 - `laravel/Modules/User/docs/folio-volt-best-practices.md` — Laravel Folio + Volt - Best Practices and Patterns Analysis
@@ -5481,15 +5481,15 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/generic-user-moderation-strategy.md` — Generic User Moderation Strategy in User Module
 - `laravel/Modules/User/docs/get-new-password-action-business-logic.md` — GetNewPasswordAction - Business Logic Analysis
 - `laravel/Modules/User/docs/git-conflict-resolution.md` — Gestione Avanzata dei Conflitti Git
-- `laravel/Modules/User/docs/git-conflicts-resolution-.md` — Risoluzione Conflitti Git - Modulo User (2025-01-27)
-- `laravel/Modules/User/docs/git-conflicts-resolution-2025-01-27.md` — Risoluzione Conflitti Git - Modulo User (2025-01-27)
+- `laravel/Modules/User/docs/git-conflicts-resolution.md` — Risoluzione Conflitti Git - Modulo User (2025-01-27)
+- `laravel/Modules/User/docs/git-conflicts-resolution.md` — Risoluzione Conflitti Git - Modulo User (2025-01-27)
 - `laravel/Modules/User/docs/git-conflicts-resolution-conflict-06cb77.md` — Risoluzione Conflitti Git - Modulo User (2025-01-27)
 - `laravel/Modules/User/docs/git-conflicts-resolution-conflict.md` — Risoluzione Conflitti Git - Modulo User (2025-01-27)
 - `laravel/Modules/User/docs/git-conflicts-resolution-summary.md` — Risoluzione Conflitti Git - Modulo User
 - `laravel/Modules/User/docs/git-conflicts-resolution.md` — Risoluzione Conflitti Git - Modulo User (2025-01-27)
 - `laravel/Modules/User/docs/git-resolution.md` — Gestione Avanzata dei Conflitti Git
-- `laravel/Modules/User/docs/git_conflict_resolution.md` — git_conflict_resolution
-- `laravel/Modules/User/docs/git_conflicts_resolution.md` — Risoluzione Conflitti Git - Modulo User (2025-01-27)
+- `laravel/Modules/User/docs/git-conflict-resolution.md` — git_conflict_resolution
+- `laravel/Modules/User/docs/git-conflicts-resolution.md` — Risoluzione Conflitti Git - Modulo User (2025-01-27)
 - `laravel/Modules/User/docs/git_conflicts_resolution_2025_01_27.md` — Risoluzione Conflitti Git - Modulo User (2025-01-27)
 - `laravel/Modules/User/docs/gits-resolution-06cb77.md` — Risoluzione Conflitti Git - Modulo User ([DATE])
 - `laravel/Modules/User/docs/gits-resolution.md` — Risoluzione Conflitti Git - Modulo User ([DATE])
@@ -5661,15 +5661,15 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/models/README.md` — User Module - Model Documentation
 - `laravel/Modules/User/docs/models/base-classes-hierarchy.md` — Gerarchia delle Classi Base - Modulo User
 - `laravel/Modules/User/docs/models/baseuser.md` — BaseUser
-- `laravel/Modules/User/docs/models/models/models/models/models/team.md` — Team
-- `laravel/Modules/User/docs/models/models/models/models/team.md` — Team
-- `laravel/Modules/User/docs/models/models/models/team.md` — Team
-- `laravel/Modules/User/docs/models/models/team.md` — Team
-- `laravel/Modules/User/docs/models/models-backup/team.md` — Team
-- `laravel/Modules/User/docs/models/models-uppercase/team.md` — Team
-- `laravel/Modules/User/docs/models/models.tmp-rename/team.md` — Team
-- `laravel/Modules/User/docs/models/models.tmp_rename/team.md` — Team
-- `laravel/Modules/User/docs/models/models_backup/team.md` — Team
+- `laravel/Modules/User/docs/models/team.md` — Team
+- `laravel/Modules/User/docs/models/team.md` — Team
+- `laravel/Modules/User/docs/models/team.md` — Team
+- `laravel/Modules/User/docs/models/team.md` — Team
+- `laravel/Modules/User/docs/models/team.md` — Team
+- `laravel/Modules/User/docs/models/team.md` — Team
+- `laravel/Modules/User/docs/models/team.md` — Team
+- `laravel/Modules/User/docs/models/team.md` — Team
+- `laravel/Modules/User/docs/models/team.md` — Team
 - `laravel/Modules/User/docs/models/readme.md` — User Module - Model Documentation
 - `laravel/Modules/User/docs/models/team.md` — Team
 - `laravel/Modules/User/docs/models/teampermission.md` — TeamPermission
@@ -5788,7 +5788,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/phpstan-corrections-oauth-resources.md` — PHPStan Corrections - OAuth Resources
 - `laravel/Modules/User/docs/phpstan-corrections-summary.md` — Riepilogo Correzioni PHPStan - Modulo User
 - `laravel/Modules/User/docs/phpstan-corrections.md` — Correzioni PHPStan - Modulo User
-- `laravel/Modules/User/docs/phpstan-dry-kiss-improvements-.md` — PHPStan Level 10 + DRY/KISS Improvements - User Module
+- `laravel/Modules/User/docs/phpstan-dry-kiss-improvements.md` — PHPStan Level 10 + DRY/KISS Improvements - User Module
 - `laravel/Modules/User/docs/phpstan-dry-kiss-improvements-2025-10-17.md` — PHPStan Level 10 + DRY/KISS Improvements - User Module
 - `laravel/Modules/User/docs/phpstan-dry-kiss-improvements.md` — PHPStan Level 10 + DRY/KISS Improvements - User Module
 - `laravel/Modules/User/docs/phpstan-error-roadmap.md` — PHPStan Error Analysis and Resolution Roadmap - User Module
@@ -5796,17 +5796,17 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/phpstan-errors-resolution-roadmap.md` — PHPStan Level 10 Errors Resolution Roadmap - User Module
 - `laravel/Modules/User/docs/phpstan-errors-roadmap.md` — PHPStan Level Max Errors Roadmap - User Module
 - `laravel/Modules/User/docs/phpstan-final-progress.md` — PHPStan Level 10 - Progresso Finale
-- `laravel/Modules/User/docs/phpstan-fixes-1.md` — Correzioni PHPStan Livello 7 - Modulo User
-- `laravel/Modules/User/docs/phpstan-fixes-2.md` — Correzioni PHPStan - Modulo User
+- `laravel/Modules/User/docs/phpstan-fixes.md` — Correzioni PHPStan Livello 7 - Modulo User
+- `laravel/Modules/User/docs/phpstan-fixes.md` — Correzioni PHPStan - Modulo User
 - `laravel/Modules/User/docs/phpstan-fixes-2025-10-01.md` — User Module - PHPStan Fixes Session 2025-10-01
-- `laravel/Modules/User/docs/phpstan-fixes-2025.md` — Correzioni PHPStan - Modulo User
+- `laravel/Modules/User/docs/phpstan-fixes.md` — Correzioni PHPStan - Modulo User
 - `laravel/Modules/User/docs/phpstan-fixes-3.md` — Correzioni PHPStan - Modulo User
 - `laravel/Modules/User/docs/phpstan-fixes-conflict-276dc0.md` — User Module - PHPStan Fixes Session 2025-10-01
 - `laravel/Modules/User/docs/phpstan-fixes-conflict-2e.md` — Correzioni PHPStan - Modulo User
 - `laravel/Modules/User/docs/phpstan-fixes-conflict.md` — Correzioni PHPStan - Modulo User
-- `laravel/Modules/User/docs/phpstan-fixes-gennaio-.md` — 🔧 PHPStan Fixes - Modulo User - Gennaio 2025
+- `laravel/Modules/User/docs/phpstan-fixes.md` — 🔧 PHPStan Fixes - Modulo User - Gennaio 2025
 - `laravel/Modules/User/docs/phpstan-fixes-gennaio-1.md` — 🔧 PHPStan Fixes - Modulo User - Gennaio 2025
-- `laravel/Modules/User/docs/phpstan-fixes-gennaio-2025-complete.md` — PHPStan Fixes Complete - Gennaio 2025
+- `laravel/Modules/User/docs/phpstan-fixes-complete.md` — PHPStan Fixes Complete - Gennaio 2025
 - `laravel/Modules/User/docs/phpstan-fixes-gennaio-complete.md` — PHPStan Fixes Complete - Gennaio 2025
 - `laravel/Modules/User/docs/phpstan-fixes-early-cycle.md` — 🔧 PHPStan Fixes - Modulo User - Gennaio 2025
 - `laravel/Modules/User/docs/phpstan-fixes-gennaiocomplete.md` — PHPStan Fixes Complete - Gennaio 2025
@@ -5911,7 +5911,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/roadmap/features/user-traits.md` — User Traits Implementation
 - `laravel/Modules/User/docs/roadmap/q4-roadmap.md` — User Module Roadmap (2025 Q4)
 - `laravel/Modules/User/docs/roadmap/roadmap.md` — User Module Roadmap (2025 Q4)
-- `laravel/Modules/User/docs/roadmap-.md` — User Module - Complete Roadmap 2026
+- `laravel/Modules/User/docs/roadmap.md` — User Module - Complete Roadmap 2026
 - `laravel/Modules/User/docs/roadmap-1.md` — 👥 USER MODULE - ROADMAP 2025
 - `laravel/Modules/User/docs/notify-module-roadmap.md` — 👥 USER MODULE - ROADMAP 2025
 - `laravel/Modules/User/docs/roadmap-and-issues.md` — User Module - Roadmap, Issues & Optimization
@@ -6021,7 +6021,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/traits.md` — Guida Completa ai Trait del Modulo User - AGGIORNATO POST-IMPLEMENTAZIONE
 - `laravel/Modules/User/docs/translation-architecture.md` — Translation Architecture - Filament Navigation Best Practices
 - `laravel/Modules/User/docs/translation-best-practices.md` — Best Practices per le Traduzioni
-- `laravel/Modules/User/docs/translation-city-field-refactor-.md` — Refactor Completo Campi "Città" - Modulo User
+- `laravel/Modules/User/docs/translation-city-field-refactor-completo-campi-citta-modulo.md` — Refactor Completo Campi "Città" - Modulo User
 - `laravel/Modules/User/docs/translation-city-field-refactor-2025-08-08.md` — Refactor Completo Campi "Città" - Modulo User
 - `laravel/Modules/User/docs/translation-city-field-refactor-conflict.md` — Refactor Completo Campi "Città" - Modulo User
 - `laravel/Modules/User/docs/translation-city-field-refactor.md` — Refactor Completo Campi "Città" - Modulo User

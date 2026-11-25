@@ -14,8 +14,8 @@ discussions: []
 ## Collegamenti correlati
 
 - [README del modulo Notify](./README.md)
-- [Guida all'utilizzo di SpatieEmail](./spatie_email_usage_guide.md)
-- [Documentazione Template Email](./email_templates.md)
+- [Guida all'utilizzo di SpatieEmail](./spatie-email-usage-guide.md)
+- [Documentazione Template Email](./email-templates.md)
 - [Documentazione Root](../../../../../docs/collegamenti-documentazione.md)
 
 ## Panoramica
@@ -218,3 +218,7 @@ Si raccomanda un approccio graduale:
 ## Conclusione
 
 L'implementazione del campo `slug` nei template email rappresenta un miglioramento significativo in termini di flessibilità e manutenibilità. Nonostante l'aumento di complessità, i vantaggi in termini di resilienza ai cambiamenti e usabilità giustificano ampiamente questa evoluzione.
+
+## Contenuto fuso da `mail-template-slug-proposal.md`
+
+- [Documentazione Root](../../../../docs/collegamenti-documentazione.md)

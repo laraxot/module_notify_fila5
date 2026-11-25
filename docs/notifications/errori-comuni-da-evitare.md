@@ -178,3 +178,8 @@ discussions: []
    - Non duplicare configurazioni generiche
    - Riutilizzare componenti e logiche esistenti
    - Centralizzare comportamenti comuni
+
+## Contenuto fuso da `errori-comuni-da-evitare.md`
+
+   - ❌ ERRATO: `[project-root]/laravel/Modules/Notify/App/Actions/`
+   - ✅ CORRETTO: `[project-root]/laravel/Modules/Notify/app/Actions/`

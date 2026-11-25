@@ -174,3 +174,7 @@ GET /it/tests/amministrazione → tests.view (slug=amministrazione)
 **Data**: 2026-03-31  
 **URL Test**: http://fixcity.local/it/tests/homepage
 **URL Test**: http://ptv.local/it/tests/homepage
+
+## Contenuto fuso da `sessione-completa.md`
+
+=======

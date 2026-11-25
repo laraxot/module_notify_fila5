@@ -199,7 +199,7 @@ openviking get-context --query="documentation"
 ### BMAD Threads
 - **Thread Principale**: `_bmad/threads/zen-documentation.md`
 - **PRD**: `_bmad/prd/documentation-system.md`
-- **Architecture**: `../../Activity/docs/documentation-2.md`
+- **Architecture**: `../../Activity/docs/documentation.md`
 
 ### GSD Phases
 - **Phase 1**: `.planning/phases/01-doc-audit/`
@@ -226,3 +226,8 @@ openviking get-context --query="documentation"
 ---
 
 **Nota**: Questo indice è vivo. Aggiornalo quando aggiungi/rimuovi documentazione.
+
+## Contenuto fuso da `master-documentation-index.md`
+
+- [Getting Started](./GETTING_STARTED.md)
+- **Architecture**: `_bmad/architecture/documentation.md`

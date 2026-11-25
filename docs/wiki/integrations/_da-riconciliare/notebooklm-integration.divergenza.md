@@ -20,3 +20,8 @@ Questo file veniva da `docs/wiki/integrations/modules/notify/NOTEBOOKLM_INTEGRAT
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+## Contenuto fuso da `notebooklm-integration.divergenza.md`
+
+- versione del modulo: `laravel/Modules/Notify/docs/NOTEBOOKLM_INTEGRATION.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/NOTEBOOKLM_INTEGRATION.md`

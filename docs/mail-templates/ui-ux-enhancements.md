@@ -251,3 +251,10 @@ L'implementazione di questi miglioramenti rispetta le convenzioni del progetto A
 - [Documentazione Filament Forms](https://filamentphp.com/docs/forms/fields/text-input)
 - [Implementazione Modello con Slug](./model-slug-implementation-2.md)
 - [Implementazione Risorsa con Slug](./resource-slug-implementation-2.md)
+
+## Contenuto fuso da `ui-ux-enhancements.md`
+
+- [Implementazione Modello con Slug](model-slug-implementation.md)
+- [Implementazione Risorsa con Slug](resource-slug-implementation.md)
+- [Implementazione Modello con Slug](./model-slug-implementation.md)
+- [Implementazione Risorsa con Slug](./resource-slug-implementation.md)

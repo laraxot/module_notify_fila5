@@ -169,3 +169,12 @@ Ogni campo ora ha la struttura espansa completa:
 ```
 
 *Ultimo aggiornamento: [DATE]* 
+
+## Contenuto fuso da `send-email-translation-fix.md`
+
+- [Documentazione Root](../docs/translation_standards_links.md)
+- [Regole Helper Text](../docs/translation-helper-text-standards.md)
+- [Best Practices Filament](../docs/filament_translation_best_practices.md)
+- [Documentazione Root](../project_docs/translation_standards_links.md)
+- [Best Practices Filament](../docs/filament_translation_best_practices.md)- [Documentazione Root](../project_docs/translation_standards_links.md)
+*Ultimo aggiornamento: 2025-01-06* 

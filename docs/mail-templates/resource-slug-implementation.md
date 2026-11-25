@@ -182,3 +182,14 @@ return [
 - [Guida alla Migrazione](../mail-template-migration-guide-2.md)
 - [Convenzioni Filament](../../../../../docs/filament_conventions.md)
 - [Regole per Filament](../../../../../docs/filament_rules.md)
+
+## Contenuto fuso da `resource-slug-implementation.md`
+
+- [Implementazione del Modello](model-slug-implementation.md)
+- [Struttura della Migrazione](migration-structure.md)
+- [Guida alla Migrazione](../mail-template-migration-guide.md)
+- [Implementazione del Modello](./model-slug-implementation.md)
+- [Struttura della Migrazione](./migration-structure.md)
+- [Guida alla Migrazione](../mail-template-migration-guide.md)
+- [Convenzioni Filament](../../../../docs/filament_conventions.md)
+- [Regole per Filament](../../../../docs/filament_rules.md)

@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "baseuser dry violation 2025 10 15"
 issues: []
 discussions: []
@@ -337,7 +336,7 @@ test('hasRole con pipe syntax', function () {
 
 ### Root Progetto
 - [DRY Violations Analysis](./dry-violations-analysis.md)
-- [Code Quality](../../Activity/docs/code-quality-analysis-3.md)
+- [Code Quality](../../Activity/docs/code-quality-analysis.md)
 - [Super Admin Setup](./super-admin-setup-fix-2025-10-15.md)
 
 ### Spatie Documentation

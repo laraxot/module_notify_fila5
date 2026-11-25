@@ -1962,8 +1962,8 @@ L'implementazione dei canali di notifica  segue un'architettura coerente e ben s
 - [Panoramica dell'Architettura](./architecture.md)
 - [Modelli di Email](./EMAIL_TEMPLATES.md)
 - [Implementazione SMS](./SMS_IMPLEMENTATION.md)
-- [Modelli di Email](../../email_templates.md)
-- [Implementazione SMS](../../sms_implementation.md)
+- [Modelli di Email](../../email-templates.md)
+- [Implementazione SMS](../../sms-implementation-2.md)
 - [Risoluzione dei Problemi](./TROUBLESHOOTING.md)
 
 ---
@@ -2314,8 +2314,8 @@ L'implementazione dei canali di notifica  segue un'architettura coerente e ben s
 - [Panoramica dell'Architettura](./architecture.md)
 - [Modelli di Email](./email_templates.md)
 - [Implementazione SMS](./sms_implementation.md)
-- [Modelli di Email](../../email_templates.md)
-- [Implementazione SMS](../../sms_implementation.md)
+- [Modelli di Email](../../email-templates.md)
+- [Implementazione SMS](../../sms-implementation-2.md)
 - [Risoluzione dei Problemi](./troubleshooting.md)
 
 ---
@@ -2885,9 +2885,9 @@ Per implementazioni specifiche, vedere i documenti:
 - [PROVIDER_ACTIONS_ARCHITECTURE.md](./PROVIDER_ACTIONS_ARCHITECTURE.md)
 - [SMS_ACTIONS_PATTERN.md](./SMS_ACTIONS_PATTERN.md)
 - [WHATSAPP_PROVIDER_ARCHITECTURE.md](./WHATSAPP_PROVIDER_ARCHITECTURE.md)
-- [PROVIDER_ACTIONS_ARCHITECTURE.md](../../provider_actions_architecture.md)
-- [SMS_ACTIONS_PATTERN.md](../../sms_actions_pattern.md)
-- [WHATSAPP_PROVIDER_ARCHITECTURE.md](../../whatsapp_provider_architecture.md)
+- [PROVIDER_ACTIONS_ARCHITECTURE.md](../../provider-actions-architecture.md)
+- [SMS_ACTIONS_PATTERN.md](../../sms-actions-pattern.md)
+- [WHATSAPP_PROVIDER_ARCHITECTURE.md](../../whatsapp-provider-architecture-2.md)
 
 ---
 
@@ -3198,9 +3198,9 @@ Per implementazioni specifiche, vedere i documenti:
 - [PROVIDER_ACTIONS_ARCHITECTURE.md](./PROVIDER_ACTIONS_ARCHITECTURE.md)
 - [SMS_ACTIONS_PATTERN.md](./SMS_ACTIONS_PATTERN.md)
 - [WHATSAPP_PROVIDER_ARCHITECTURE.md](./WHATSAPP_PROVIDER_ARCHITECTURE.md)
-- [PROVIDER_ACTIONS_ARCHITECTURE.md](../../provider_actions_architecture.md)
-- [SMS_ACTIONS_PATTERN.md](../../sms_actions_pattern.md)
-- [WHATSAPP_PROVIDER_ARCHITECTURE.md](../../whatsapp_provider_architecture.md)
+- [PROVIDER_ACTIONS_ARCHITECTURE.md](../../provider-actions-architecture.md)
+- [SMS_ACTIONS_PATTERN.md](../../sms-actions-pattern.md)
+- [WHATSAPP_PROVIDER_ARCHITECTURE.md](../../whatsapp-provider-architecture-2.md)
 
 ---
 
@@ -3343,9 +3343,9 @@ Per implementazioni specifiche, vedere i documenti:
 - [PROVIDER_ACTIONS_ARCHITECTURE.md](./provider_actions_architecture.md)
 - [SMS_ACTIONS_PATTERN.md](./sms_actions_pattern.md)
 - [WHATSAPP_PROVIDER_ARCHITECTURE.md](./whatsapp_provider_architecture.md)
-- [PROVIDER_ACTIONS_ARCHITECTURE.md](../../provider_actions_architecture.md)
-- [SMS_ACTIONS_PATTERN.md](../../sms_actions_pattern.md)
-- [WHATSAPP_PROVIDER_ARCHITECTURE.md](../../whatsapp_provider_architecture.md)
+- [PROVIDER_ACTIONS_ARCHITECTURE.md](../../provider-actions-architecture.md)
+- [SMS_ACTIONS_PATTERN.md](../../sms-actions-pattern.md)
+- [WHATSAPP_PROVIDER_ARCHITECTURE.md](../../whatsapp-provider-architecture-2.md)
 
 ---
 
@@ -3603,8 +3603,8 @@ L'implementazione dei canali di notifica  segue un'architettura coerente e ben s
 - [Panoramica dell'Architettura](./architecture.md)
 - [Modelli di Email](./EMAIL_TEMPLATES.md)
 - [Implementazione SMS](./SMS_IMPLEMENTATION.md)
-- [Modelli di Email](../../email_templates.md)
-- [Implementazione SMS](../../sms_implementation.md)
+- [Modelli di Email](../../email-templates.md)
+- [Implementazione SMS](../../sms-implementation-2.md)
 - [Risoluzione dei Problemi](./TROUBLESHOOTING.md)
 
 ---
@@ -3922,9 +3922,9 @@ Per implementazioni specifiche, vedere i documenti:
 - [PROVIDER_ACTIONS_ARCHITECTURE.md](./PROVIDER_ACTIONS_ARCHITECTURE.md)
 - [SMS_ACTIONS_PATTERN.md](./SMS_ACTIONS_PATTERN.md)
 - [WHATSAPP_PROVIDER_ARCHITECTURE.md](./WHATSAPP_PROVIDER_ARCHITECTURE.md)
-- [PROVIDER_ACTIONS_ARCHITECTURE.md](../../provider_actions_architecture.md)
-- [SMS_ACTIONS_PATTERN.md](../../sms_actions_pattern.md)
-- [WHATSAPP_PROVIDER_ARCHITECTURE.md](../../whatsapp_provider_architecture.md)
+- [PROVIDER_ACTIONS_ARCHITECTURE.md](../../provider-actions-architecture.md)
+- [SMS_ACTIONS_PATTERN.md](../../sms-actions-pattern.md)
+- [WHATSAPP_PROVIDER_ARCHITECTURE.md](../../whatsapp-provider-architecture-2.md)
 
 ---
 
@@ -4521,11 +4521,11 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 - [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Best Practices per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [Standard per le Traduzioni ](./TRANSLATION_STANDARDS.md)
-- [Convenzioni di Traduzione nel Modulo Notify](../../translation_conventions.md)
-- [Chiarimento sulle Convenzioni di Traduzione](../../translation_conventions_clarification.md)
-- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_rules.md)
-- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_best_practices.md)
-- [Standard per le Traduzioni ](../../translation_standards.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions.md)
+- [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules.md)
+- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices.md)
+- [Standard per le Traduzioni ](../../translation-standards-2.md)
 
 ---
 
@@ -4736,8 +4736,8 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 - [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Best Practices per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [Standard per le Traduzioni ](./translation-standards.md)
-- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_rules.md)
-- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_best_practices.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules.md)
+- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices.md)
 - [Standard per le Traduzioni ](../../translation-standards.md)
 ---
 
@@ -4921,11 +4921,11 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 - [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Best Practices per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [Standard per le Traduzioni ](./TRANSLATION_STANDARDS.md)
-- [Convenzioni di Traduzione nel Modulo Notify](../../translation_conventions.md)
-- [Chiarimento sulle Convenzioni di Traduzione](../../translation_conventions_clarification.md)
-- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_rules.md)
-- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_best_practices.md)
-- [Standard per le Traduzioni ](../../translation_standards.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions.md)
+- [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules.md)
+- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices.md)
+- [Standard per le Traduzioni ](../../translation-standards-2.md)
 
 ---
 
@@ -5109,11 +5109,11 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 - [Regole Generali per le Chiavi di Traduzione](../../lang/docs/translation_keys_rules.md)
 - [Best Practices per le Chiavi di Traduzione](../../lang/docs/translation-keys-best-practices.md)
 - [Standard per le Traduzioni ](./translation_standards.md)
-- [Convenzioni di Traduzione nel Modulo Notify](../../translation_conventions.md)
-- [Chiarimento sulle Convenzioni di Traduzione](../../translation_conventions_clarification.md)
-- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_rules.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions.md)
+- [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules.md)
 - [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices.md)
-- [Standard per le Traduzioni ](../../translation_standards.md)
+- [Standard per le Traduzioni ](../../translation-standards-2.md)
 
 ---
 
@@ -5297,11 +5297,11 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 - [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Best Practices per le Chiavi di Traduzione](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [Standard per le Traduzioni ](./TRANSLATION_STANDARDS.md)
-- [Convenzioni di Traduzione nel Modulo Notify](../../translation_conventions.md)
-- [Chiarimento sulle Convenzioni di Traduzione](../../translation_conventions_clarification.md)
-- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_rules.md)
-- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation_keys_best_practices.md)
-- [Standard per le Traduzioni ](../../translation_standards.md)
+- [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions.md)
+- [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification.md)
+- [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules.md)
+- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices.md)
+- [Standard per le Traduzioni ](../../translation-standards-2.md)
 
 ---
 

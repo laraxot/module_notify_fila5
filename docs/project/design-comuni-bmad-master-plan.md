@@ -10,7 +10,7 @@ discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
   - "./2-1-1-plan.md"
   - "./2-1-context.md"
-  - "./AGENTS.md"
+  - "./agents.md"
   - "./ai-agent-lessons-learned.md"
   - "./ai-skills-and-plugins-complete.md"
   - "./commit-message.md"
@@ -618,3 +618,9 @@ pages/tests/argomenti.blade.php     # NO
 **🎯 Status:** 🔄 **In Progress**
 
 🐮 **BMad Master Plan Created!**
+
+## Contenuto fuso da `design-comuni-bmad-master-plan.md`
+
+└── DESIGN_COMUNI_BMAD_MASTER_PLAN.md ← This file
+  - [Theme Detection](docs/project/theme_detection_system.md)
+- [Theme Detection](docs/project/theme_detection_system.md)

@@ -4,7 +4,6 @@ type: concept
 tags: [composer, strategy]
 created: 2026-07-14
 updated: 2026-11-23
-updated: 2026-07-14
 qmd: "composer-strategy 🎯 laravel-modules composer strategy"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -297,3 +296,7 @@ Composer vede:
 **Stato**: ✅ **CONFIGURATO - Composer minimale con merge-plugin**  
 **Principio**: **Root minimale, moduli specifici**  
 **Merge Plugin**: **wikimedia/composer-merge-plugin**
+
+## Contenuto fuso da `composer-strategy.md`
+
+=======

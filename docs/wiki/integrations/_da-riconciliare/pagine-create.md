@@ -229,3 +229,7 @@ La homepage ora segue il design ufficiale:
 - ✅ Footer completo a 4 colonne
 
 Riferimento: https://italia.github.io/design-comuni-pagine-statiche/sito/homepage.html
+
+## Contenuto fuso da `pagine-create.md`
+
+- [Documentazione Icone UI](Modules/UI/docs/BRANDS_ICONS.md)

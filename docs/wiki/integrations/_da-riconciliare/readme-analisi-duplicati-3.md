@@ -28,7 +28,7 @@ Questo è il documento PRINCIPALE con:
 Ogni modulo ha una copia in `Modules/{ModuleName}/docs/metodi-duplicati-analisi-2.md`:
 
 - `Modules/AI/docs/metodi-duplicati-analisi-3.md`
-- `Modules/Activity/docs/metodi-duplicati-analisi-2.md`
+- `Modules/Activity/docs/metodi-duplicati-analisi.md`
 - `Modules/Blog/docs/metodi-duplicati-analisi-2.md`
 - `Modules/Cms/docs/metodi-duplicati-analisi-4.md`
 - `Modules/Comment/docs/metodi-duplicati-analisi-2.md`
@@ -38,7 +38,7 @@ Ogni modulo ha una copia in `Modules/{ModuleName}/docs/metodi-duplicati-analisi-
 - `Modules/Geo/docs/metodi-duplicati-analisi-3.md`
 - `Modules/Job/docs/metodi-duplicati-analisi-2.md`
 - `Modules/Lang/docs/metodi-duplicati-analisi-3.md`
-- `Modules/Media/docs/metodi-duplicati-analisi-2.md`
+- `Modules/Media/docs/metodi-duplicati-analisi.md`
 - `Modules/Notify/docs/metodi-duplicati-analisi-2.md`
 - `Modules/Rating/docs/metodi-duplicati-analisi-3.md`
 - `Modules/Seo/docs/metodi-duplicati-analisi-4.md`

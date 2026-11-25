@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "conflict resolution smsdriverenum"
 issues: []
 discussions: []
@@ -249,3 +248,8 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 - **File**: `app/Enums/SmsDriverEnum.php`
 - **Tipo Conflitto**: Implementazione interfacce e trait
 - **Scelta**: Versione HEAD (interfacce Filament + TransTrait) 
+
+## Contenuto fuso da `conflict-resolution-smsdriverenum.md`
+
+- [Translation Standards](../../Lang/project_docs/translation-standards.md)
+- [Filament Integration](../../Xot/project_docs/filament-translations.md)

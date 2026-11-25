@@ -4,7 +4,6 @@ type: concept
 tags: [composer, update, report]
 created: 2026-07-14
 updated: 2026-11-23
-updated: 2026-07-14
 qmd: "composer-update-report ✅ composer update - completato"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -188,3 +187,7 @@ composer update -W
 **Filament Version**: **5.x**  
 **Strategia**: **Root minimale, moduli specifici**  
 **Merge Plugin**: **Configurato e funzionante**
+
+## Contenuto fuso da `composer-update-report.md`
+
+=======

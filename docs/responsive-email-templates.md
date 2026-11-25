@@ -197,14 +197,14 @@ I template nella directory `mail-layouts` supportano variabili Blade:
 
 ## Riferimenti e Approfondimenti
 
-- [Guida ai Layout Email](./mail_layouts_guide.md)
-- [Email Best Practices](./mail-templates/email_best_practices.md)
-- [HTML Email Compatibility](mail-templates/html_email_compatibility.md)
-- [MailPace Integration](mail-templates/mailpace_templates_integration.md)
-- [Guida ai Layout Email](./mail_layouts_guide.md)
-- [Email Best Practices](./mail-templates/email_best_practices.md)
-- [HTML Email Compatibility](./mail-templates/html_email_compatibility.md)
-- [MailPace Integration](./mail-templates/mailpace_templates_integration.md)
+- [Guida ai Layout Email](./mail-layouts-guide.md)
+- [Email Best Practices](./mail-templates/email-best-practices.md)
+- [HTML Email Compatibility](mail-templates/html-email-compatibility.md)
+- [MailPace Integration](mail-templates/mailpace-templates-integration.md)
+- [Guida ai Layout Email](./mail-layouts-guide.md)
+- [Email Best Practices](./mail-templates/email-best-practices.md)
+- [HTML Email Compatibility](./mail-templates/html-email-compatibility.md)
+- [MailPace Integration](./mail-templates/mailpace-templates-integration.md)
 # Responsive Email Templates - Guida Completa
 
 ## Introduzione
@@ -390,11 +390,16 @@ I template nella directory `mail-layouts` supportano variabili Blade:
 
 ## Riferimenti e Approfondimenti
 
-- [Guida ai Layout Email](./mail_layouts_guide.md)
-- [Email Best Practices](./mail-templates/email_best_practices.md)
-- [HTML Email Compatibility](mail-templates/html_email_compatibility.md)
-- [MailPace Integration](mail-templates/mailpace_templates_integration.md)
-- [Guida ai Layout Email](./mail_layouts_guide.md)
-- [Email Best Practices](./mail-templates/email_best_practices.md)
-- [HTML Email Compatibility](./mail-templates/html_email_compatibility.md)
-- [MailPace Integration](./mail-templates/mailpace_templates_integration.md)
+- [Guida ai Layout Email](./mail-layouts-guide.md)
+- [Email Best Practices](./mail-templates/email-best-practices.md)
+- [HTML Email Compatibility](mail-templates/html-email-compatibility.md)
+- [MailPace Integration](mail-templates/mailpace-templates-integration.md)
+- [Guida ai Layout Email](./mail-layouts-guide.md)
+- [Email Best Practices](./mail-templates/email-best-practices.md)
+- [HTML Email Compatibility](./mail-templates/html-email-compatibility.md)
+- [MailPace Integration](./mail-templates/mailpace-templates-integration.md)
+
+## Contenuto fuso da `responsive-email-templates.md`
+
+Questa guida fornisce una panoramica completa sulla creazione e l'utilizzo di template email HTML responsive nel contesto di SaluteOra, con focus su compatibilità, engagement e best practices di settore. 
+Per SaluteOra, si raccomanda un **approccio ibrido**:

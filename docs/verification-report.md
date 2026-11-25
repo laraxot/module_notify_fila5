@@ -58,3 +58,8 @@ qmd: "verification report"
 issues: []
 discussions: []
 **Verified by**: iFlow CLI
+
+## Contenuto fuso da `verification-report.md`
+
+-   **Documentation**: Created `FILAMENT_EXTENSION_RULES.md` in `Modules/Geo/docs` and `Modules/Notify/docs`.
+=======

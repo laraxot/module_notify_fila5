@@ -75,3 +75,9 @@ For full agent definitions, see the original [`../../../../agents.md`](../../../
 
 **Maintained By**: AI Agents + Development Team  
 **Last Sync**: 2026-04-11
+
+## Contenuto fuso da `index.md`
+
+  - ../../../notifications/README.md
+  - ../../../integrations/README.md
+  - ../../../templates/README.md

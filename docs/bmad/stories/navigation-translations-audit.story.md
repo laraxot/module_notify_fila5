@@ -9,7 +9,6 @@ track: quality/i18n
 priority: P2
 created: 2026-09-29
 updated: 2026-11-23
-updated: 2026-09-29
 related:
   - ../../../../../docs/wiki/i18n/navigation-translations-audit.md
   - ../../../../../docs/wiki/i18n/navigation-translations-inventory-2026-09-29.md

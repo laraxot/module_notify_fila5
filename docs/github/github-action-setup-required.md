@@ -160,3 +160,8 @@ If you have questions about the setup:
 **Created By**: AI Agent  
 **Date**: 2026-03-13  
 **Next Step**: Configure SSH key and test workflow
+
+## Contenuto fuso da `github-action-setup-required.md`
+
+gh run list --repo laraxot/base_ptvx_fila5
+Or visit: **https://github.com/laraxot/platform/actions**

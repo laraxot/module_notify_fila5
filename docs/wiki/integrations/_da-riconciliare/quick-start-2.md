@@ -507,7 +507,7 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 ## 🔗 LINK UTILI
 
 ### Documentazione
-- **[Indice Documentazione](./documentation_index.md)**
+- **[Indice Documentazione](./documentation-index.md)**
 - **[Documentation Status](./project_docs/documentation_status.md)**
 - **[Roadmap Status](../../../roadmap-status-summary-2.md)**
 

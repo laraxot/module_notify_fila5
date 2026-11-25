@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "email tests"
 issues: []
 discussions: []
@@ -440,3 +439,7 @@ class TestData
 - [Laravel Testing](https://laravel.com/docs/testing)
 - [PHPUnit](https://phpunit.de/)
 - [Laravel Dusk](https://laravel.com/docs/dusk) 
+
+## Contenuto fuso da `email-tests.md`
+
+                'date' => '2024-03-20',

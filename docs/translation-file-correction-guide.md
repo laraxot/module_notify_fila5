@@ -170,9 +170,9 @@ return [
 
 ## Riferimenti
 
-- [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
-- [Guida alla Struttura dei File di Traduzione](./translation_file_structure_guide.md)
-- [Progresso della Standardizzazione](./translation_standards_progress.md)
+- [Regole di Naming per i File di Traduzione](./translation-file-naming-rules.md)
+- [Guida alla Struttura dei File di Traduzione](./translation-file-structure-guide.md)
+- [Progresso della Standardizzazione](./translation-standards-progress.md)
 # Guida alla Correzione dei File di Traduzione
 
 ## Procedura Sistematica per la Standardizzazione
@@ -322,6 +322,22 @@ declare(strict_types=1);
 
 ## Riferimenti
 
-- [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
-- [Guida alla Struttura dei File di Traduzione](./translation_file_structure_guide.md)
-- [Progresso della Standardizzazione](./translation_standards_progress.md)
+- [Regole di Naming per i File di Traduzione](./translation-file-naming-rules.md)
+- [Guida alla Struttura dei File di Traduzione](./translation-file-structure-guide.md)
+- [Progresso della Standardizzazione](./translation-standards-progress.md)
+
+## Contenuto fuso da `translation-file-correction-guide.md`
+
+Questo documento fornisce una procedura dettagliata per correggere sistematicamente i file di traduzione nel modulo Notify che non rispettano gli standard di SaluteOra.
+touch /var/www/html/<nome progetto>/laravel/Modules/Notify/lang/it/nome_corretto.php
+touch /var/www/html/saluteora/laravel/Modules/Notify/lang/it/nome_corretto.php
+touch /var/www/html/_bases/base_techplanner_fila5/laravel/Modules/Notify/lang/it/nome_corretto.php
+grep -r "nome_errato" /var/www/html/<nome progetto>/laravel/Modules/Notify
+rm /var/www/html/<nome progetto>/laravel/Modules/Notify/lang/it/nome_errato.php
+grep -r "nome_errato" /var/www/html/saluteora/laravel/Modules/Notify
+rm /var/www/html/saluteora/laravel/Modules/Notify/lang/it/nome_errato.php
+grep -r "nome_errato" /var/www/html/_bases/base_techplanner_fila5/laravel/Modules/Notify
+rm /var/www/html/_bases/base_techplanner_fila5/laravel/Modules/Notify/lang/it/nome_errato.php
+ls /var/www/html/<nome progetto>/laravel/Modules/Notify/lang/en/nome_file.php
+ls /var/www/html/saluteora/laravel/Modules/Notify/lang/en/nome_file.php
+ls /var/www/html/_bases/base_techplanner_fila5/laravel/Modules/Notify/lang/en/nome_file.php

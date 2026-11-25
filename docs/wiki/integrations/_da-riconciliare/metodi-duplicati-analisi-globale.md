@@ -122,3 +122,24 @@ Questa analisi è stata generata utilizzando algoritmi avanzati che includono:
 **Per dettagli specifici, consultare i report individuali per modulo.**
 
 _Powered by Super Cow 🐮⚡ - Il tuo assistente divino per il refactoring_
+
+## Contenuto fuso da `metodi-duplicati-analisi-globale.md`
+
+| Comment | 3 | 517275.0% | 126 | 0h | [📄 Vedi](Modules/Comment/docs/metodi_duplicati_analisi.md) |
+| Gdpr | 3 | 517275.0% | 126 | 0h | [📄 Vedi](Modules/Gdpr/docs/metodi_duplicati_analisi.md) |
+| Job | 30 | 244452.3% | 708 | 31h | [📄 Vedi](Modules/Job/docs/metodi_duplicati_analisi.md) |
+| Notify | 32 | 206375.1% | 914 | 38h | [📄 Vedi](Modules/Notify/docs/metodi-duplicati-analisi.md) |
+| Cms | 27 | 200851.8% | 914 | 25h | [📄 Vedi](Modules/Cms/docs/metodi_duplicati_analisi.md) |
+| Rating | 8 | 194434.5% | 151 | 12h | [📄 Vedi](Modules/Rating/docs/metodi-duplicati-analisi.md) |
+| Lang | 20 | 180360.0% | 636 | 16h | [📄 Vedi](Modules/Lang/docs/metodi-duplicati-analisi.md) |
+| Tenant | 10 | 175068.1% | 299 | 14h | [📄 Vedi](Modules/Tenant/docs/metodi_duplicati_analisi.md) |
+| Blog | 28 | 171872.2% | 633 | 49h | [📄 Vedi](Modules/Blog/docs/metodi_duplicati_analisi.md) |
+| Xot | 28 | 143763.5% | 899 | 33h | [📄 Vedi](Modules/Xot/docs/metodi_duplicati_analisi.md) |
+| Activity | 10 | 142835.9% | 261 | 9h | [📄 Vedi](Modules/Activity/docs/metodi-duplicati-analisi.md) |
+| Media | 11 | 121938.0% | 278 | 20h | [📄 Vedi](Modules/Media/docs/metodi-duplicati-analisi.md) |
+| Geo | 38 | 95132.2% | 873 | 55h | [📄 Vedi](Modules/Geo/docs/metodi_duplicati_analisi.md) |
+| UI | 2 | 75641.9% | 31 | 4h | [📄 Vedi](Modules/UI/docs/metodi_duplicati_analisi.md) |
+| AI | 4 | 75640.0% | 62 | 4h | [📄 Vedi](Modules/AI/docs/metodi_duplicati_analisi.md) |
+| App | 72 | 69279.0% | 773 | 148h | [📄 Vedi](Modules/App/docs/metodi_duplicati_analisi.md) |
+| <nome progetto> | 72 | 69279.0% | 773 | 148h | [📄 Vedi](Modules/<nome progetto>/docs/metodi_duplicati_analisi.md) |
+| Seo | 1 | 55.0% | 3 | 3h | [📄 Vedi](Modules/Seo/docs/metodi_duplicati_analisi.md) |

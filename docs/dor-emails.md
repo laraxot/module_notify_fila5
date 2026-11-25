@@ -8,7 +8,6 @@ type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
 updated: 2026-11-23
-updated: 2026-08-24
 ---
 
 # Email per i Dottori
@@ -183,6 +182,6 @@ try {
 
 - [Documentazione Root](../../../../../docs/README.md)
 - [Documentazione Modulo Notify](./README.md)
-- [Documentazione Template Email](./email_templates.md)
-- [Guida all'utilizzo di SpatieEmail](./spatie_email_usage_guide.md)
+- [Documentazione Template Email](./email-templates.md)
+- [Guida all'utilizzo di SpatieEmail](./spatie-email-usage-guide.md)
 - [Documentazione Filament Resources](./filament-resources.md)

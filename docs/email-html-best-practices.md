@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "email html best practices"
 issues: []
 discussions: []
@@ -229,8 +228,8 @@ Questo documento definisce le best practices per la creazione di template HTML p
 ## Collegamenti Correlati
 
 - [Documentazione MailPace](https://github.com/mailpace/templates)
-- [Struttura Template](./mail_templates_structure.md)
-- [Template Base](./base_templates.md)
+- [Struttura Template](./mail-templates-structure.md)
+- [Template Base](./base-templates.md)
 
 ## Supporto
 

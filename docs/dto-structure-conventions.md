@@ -180,3 +180,8 @@ qmd: "dto structure conventions"
 issues: []
 discussions: []
 *Ultimo aggiornamento: [DATE]*
+
+## Contenuto fuso da `dto-structure-conventions.md`
+
+*Ultimo aggiornamento: 2025-05-12*
+=======

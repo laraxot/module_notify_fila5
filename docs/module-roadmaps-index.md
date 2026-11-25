@@ -302,3 +302,7 @@ For questions about module roadmaps:
 ---
 
 **Maintainer**: Laraxot Team
+
+## Contenuto fuso da `module-roadmaps-index.md`
+
+- [Project Roadmap](./project-roadmap.md)

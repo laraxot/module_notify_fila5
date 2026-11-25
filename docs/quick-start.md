@@ -585,3 +585,8 @@ class CustomNotification extends Notification {
     public function toMail() { return (new Mailable())->view(...); }
 }
 ```
+
+## Contenuto fuso da `quick-start.md`
+
+- **technical.md**: Dettagli tecnici
+- **[Code Quality](./ai-agents/code-quality.md)**

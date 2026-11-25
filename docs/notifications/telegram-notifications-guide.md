@@ -318,3 +318,12 @@ class TelegramNotificationTest extends TestCase
 - [multi-channel-notifications-2.md](./multi-channel-notifications-2.md)
 - [notifications-implementation-guide-2.md](./notifications-implementation-guide-2.md)
 - [sms-provider-configuration-2.md](./sms-provider-configuration-2.md)
+
+## Contenuto fuso da `telegram-notifications-guide.md`
+
+- [MULTI_CHANNEL_NOTIFICATIONS.md](multi-channel-notifications.md)
+- [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](notifications-implementation-guide.md)
+- [SMS_PROVIDER_CONFIGURATION.md](./sms-provider-configuration.md)
+- [MULTI_CHANNEL_NOTIFICATIONS.md](./multi-channel-notifications.md)
+- [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](./notifications-implementation-guide.md)
+- [SMS_PROVIDER_CONFIGURATION.md](./sms-provider-configuration.md)

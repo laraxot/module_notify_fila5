@@ -7,6 +7,7 @@ scope: documentation
 bmad_version: 1.0
 updated: 2026-11-23
 created: 2026-11-23
+qmd: "notify document overview reference structure bootstrap italia sections identified html local blade json content blocks tests"
 ---
 
 # Homepage Comparison Analysis

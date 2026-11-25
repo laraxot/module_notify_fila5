@@ -1844,3 +1844,14 @@ Due to `.gitignore` containing `bashscripts/`, the GitHub Actions need to re-clo
 **PHPStan Level**: 10 (Maximum)  
 **Test Coverage**: 90%+ Target  
 **Logging Performance**: CRITICAL - NEVER use Log::info() for routine operations
+
+## Contenuto fuso da `agents.md`
+
+# Notify Platform - agents.md
+This file contains comprehensive guidelines and commands for AI agents working on the Notify Laravel application.
+cd /var/www/_bases/base_ptvx_fila5
+- I trait devono essere **self-contained** secondo base_app pattern
+    "name": "laraxot/module-name",
+4. **Update AGENTS.md**: Add new patterns and best practices
+- **Rules**: `agents.md`, `.windsurfrules`
+- **[Issue #12](https://github.com/laraxot/platform/issues/12)** - AI Agent Collaboration

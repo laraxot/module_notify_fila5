@@ -13128,7 +13128,7 @@ class TemplatePreview extends Component
 📊 **Dati:** 8 proprietà duplicate, 70 LOC, 85% riduzione  
 🎯 **Priorità:** BASSA - Semplice  
 ✅ **Candidato:** Primo per migration test  
-📝 **Alternative:** [metodi_duplicati_analisi.md](../Modules/Activity/docs/metodi_duplicati_analisi.md)
+📝 **Alternative:** [metodi_duplicati_analisi.md](../Modules/Activity/docs/metodi-duplicati-analisi.md)
 
 #### Comment (Commenti)
 📄 **File:** (da creare)  

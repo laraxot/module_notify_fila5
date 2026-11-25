@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "config structure"
 issues: []
 discussions: []
@@ -170,3 +169,7 @@ discussions: []
 4. **Centralizza Logiche Comuni**
    - Rate limit, retry e circuit breaking dovrebbero essere configurati una volta sola
    - L'implementazione dovrebbe utilizzare queste configurazioni generiche
+
+## Contenuto fuso da `config-structure.md`
+
+# Struttura di Configurazione nei Moduli SaluteOra

@@ -1,3 +1,10 @@
+---
+title: "HasNotificationRateLimiting contract"
+type: note
+module: Notify
+qmd: "notify hasnotificationratelimiting contract consumer contracts"
+---
+
 # HasNotificationRateLimiting contract
 
 Caps notification sends via Laravel `RateLimiter` using

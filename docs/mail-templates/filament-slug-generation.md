@@ -248,3 +248,7 @@ TextInput::make('name')
 - [Laravel News Article](https://laravel-news.com/generating-slugs-from-a-title-in-filament)
 - [Filament Documentation](https://filamentphp.com/docs)
 - [Laravel Str Helper](https://laravel.com/docs/helpers#method-str-slug) 
+
+## Contenuto fuso da `filament-slug-generation.md`
+
+public static function form(\Filament\Schemas\Schema $form): \Filament\Schemas\Schema

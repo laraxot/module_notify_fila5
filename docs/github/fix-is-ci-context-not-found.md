@@ -311,3 +311,10 @@ bashscripts/git/subtrees/sync_remote_repo.sh  # ✅ USE THIS
 **Status**: ✅ RESOLVED  
 **Date**: 2026-03-13  
 **Agent**: Qwen-Code-001
+
+## Contenuto fuso da `fix-is-ci-context-not-found.md`
+
+- `DIRECTORY_STRUCTURE.md` - Spiega i path corretti
+| [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/directory_structure.md) | Path corretti |
+- [x] Creata documentazione: `DIRECTORY_STRUCTURE.md`
+- [DIRECTORY_STRUCTURE.md](bashscripts/docs/git/directory_structure.md) - Correct paths

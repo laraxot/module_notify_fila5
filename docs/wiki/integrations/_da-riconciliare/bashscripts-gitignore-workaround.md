@@ -231,3 +231,7 @@ gh run list --repo laraxot/<nome repitory>
 **Rule Created**: 2026-03-13  
 **Reason**: bashscripts/ in .gitignore  
 **Applies To**: All AI agents working on bashscripts/
+
+## Contenuto fuso da `bashscripts-gitignore-workaround.md`
+
+- [Multi-Agent Collaboration Guide](MULTI_AGENT_COLLABORATION_GUIDE.md)

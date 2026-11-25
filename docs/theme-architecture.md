@@ -328,3 +328,7 @@ Tema configurabile
 **Concetto**: **"Il Tema è un Vestito"**  
 **Registrazione**: **Automatica (NON hardcoded)**  
 **Configurazione**: **Tramite composer.json**
+
+## Contenuto fuso da `theme-architecture.md`
+
+=======

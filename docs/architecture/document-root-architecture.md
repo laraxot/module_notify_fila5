@@ -4,7 +4,6 @@ type: concept
 tags: [document, root, architecture]
 created: 2026-07-14
 updated: 2026-11-23
-updated: 2026-07-14
 qmd: "document-root-architecture document root architecture"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -197,3 +196,11 @@ However, instead of moving, the project now uses the **custom Application class*
 - Laravel Documentation: [Directory Structure](https://laravel.com/docs/structure)
 - Laraxot Installation: `laravel/Modules/Xot/docs/install/install-from-zero.md`
 - UI Module: `laravel/Modules/UI/docs/archive/public-resources-management-2.md`
+
+## Contenuto fuso da `document-root-architecture.md`
+
+**Active VHost**: `/etc/apache2/sites-enabled/laraxot.local.conf`
+DocumentRoot /var/www/_bases/base_ptvx_fila5/public_html
+cd /var/www/_bases/base_ptvx_fila5/laravel
+**Expected output**: `/var/www/_bases/base_ptvx_fila5/public_html`
+- UI Module: `laravel/Modules/UI/docs/public-resources-management.md`

@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-11-23
 qmd: "conflict resolution smschannel"
 issues: []
 discussions: []
@@ -63,7 +62,7 @@ return $action->execute($smsData);
 
 ## Collegamenti
 - [Notify Module Documentation](README.md)
-- [SMS Channel Architecture](sms_channel_action_resolution.md)
+- [SMS Channel Architecture](sms-channel-action-resolution.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
@@ -120,8 +119,13 @@ return $action->execute($smsData);
 
 ## Collegamenti
 - [Notify Module Documentation](README.md)
-- [SMS Channel Architecture](sms_channel_action_resolution.md)
+- [SMS Channel Architecture](sms-channel-action-resolution.md)
 - [SMS Channel Architecture](sms-channel-action-resolution.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
+
+## Contenuto fuso da `conflict-resolution-smschannel.md`
+
+**File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Channels/SmsChannel.php`
+- [Root Conflict Resolution Guidelines](../../../project_docs/conflict-resolution-guidelines.md)

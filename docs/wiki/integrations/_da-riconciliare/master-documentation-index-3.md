@@ -22,8 +22,8 @@ status: draft
 ## 🎯 Quick Navigation
 
 ### Per Nuovi Arrivati
-1. [Zen of Documentation](./zen_of_documentation.md) - Filosofia e principi
-2. [Documentation Governance](./documentation_governance.md) - Regole e standard
+1. [Zen of Documentation](./zen-of-documentation.md) - Filosofia e principi
+2. [Documentation Governance](./documentation-governance.md) - Regole e standard
 3. [Multi-Agent Collaboration](./MULTI_AGENT_COLLABORATION.md) - Come lavorare con AI agents
 
 ### Per Sviluppatori
@@ -56,7 +56,7 @@ status: draft
 
 ### 📋 Standards
 - [Coding Conventions](./conventions/README.md)
-- [Documentation Standards](./documentation_governance.md)
+- [Documentation Standards](./documentation-governance.md)
 - [Git Workflow](./conventions/git-workflow.md)
 - [Naming Conventions](./conventions/naming.md)
 
@@ -143,7 +143,7 @@ find docs -name "*.md" | xargs grep -l "keyword"
 ### 1. Zen of Documentation
 - **Goal**: Ridurre duplicazione e migliorare qualità
 - **Status**: 🟡 In Progress
-- **Docs**: [ZEN_OF_DOCUMENTATION.md](./zen_of_documentation.md)
+- **Docs**: [ZEN_OF_DOCUMENTATION.md](./zen-of-documentation.md)
 - **Owner**: Multi-Agent Team
 
 ### 2. Multi-Block JSON Conversion
@@ -176,7 +176,7 @@ openviking get-context --query="documentation"
 ### BMAD Threads
 - **Thread Principale**: `_bmad/threads/zen-documentation.md`
 - **PRD**: `_bmad/prd/documentation-system.md`
-- **Architecture**: `../../../../../Activity/docs/documentation-2.md`
+- **Architecture**: `../../../../../Activity/docs/documentation.md`
 
 ### GSD Phases
 - **Phase 1**: `.planning/phases/01-doc-audit/`
@@ -195,8 +195,8 @@ openviking get-context --query="documentation"
 4. Coordina tramite BMAD threads
 
 ### Per Contribuire
-1. Leggi [Documentation Governance](./documentation_governance.md)
-2. Segui [Zen of Documentation](./zen_of_documentation.md)
+1. Leggi [Documentation Governance](./documentation-governance.md)
+2. Segui [Zen of Documentation](./zen-of-documentation.md)
 3. Aggiorna questo indice
 4. Esegui quality checks
 

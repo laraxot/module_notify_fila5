@@ -1,3 +1,10 @@
+---
+title: "Glossario di dominio Notify"
+type: note
+module: Notify
+qmd: "notify glossario dominio"
+---
+
 # Glossario di dominio Notify
 
 <!-- Le parole del dominio e dove stanno nel codice. Topology di AGENTS.md punta qui.

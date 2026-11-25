@@ -33,15 +33,15 @@ related:
 2. [**CONTRIBUTING.md**](../contributing.md) - How to contribute
 3. [**architecture.md**](./architecture.md) - System architecture
 3. [**architecture.md**](./architecture.md) - System architecture
-4. [**QUALITY_DASHBOARD.md**](./quality_dashboard.md) - Real-time metrics
+4. [**QUALITY_DASHBOARD.md**](./quality-dashboard.md) - Real-time metrics
 
 ### 📊 Reports & Analysis
 
-5. [**MISSION_ACCOMPLISHED.md**](./mission_accomplished.md) - ⭐ Mission completion
-6. [**PROJECT_COMPLETION_CERTIFICATE.md**](./project_completion_certificate.md) - Official certificate
+5. [**MISSION_ACCOMPLISHED.md**](./mission-accomplished.md) - ⭐ Mission completion
+6. [**PROJECT_COMPLETION_CERTIFICATE.md**](./project-completion-certificate.md) - Official certificate
 7. [**excellence-achievement-caps.md**](./excellence-achievement-caps.md) - Achievement report
-8. [**FINAL_REFACTORING_REPORT.md**](./final_refactoring_report.md) - Refactoring summary
-9. [**COMPLETE_REFACTORING_ANALYSIS.md**](./complete_refactoring_analysis.md) - Detailed analysis
+8. [**FINAL_REFACTORING_REPORT.md**](./final-refactoring-report.md) - Refactoring summary
+9. [**COMPLETE_REFACTORING_ANALYSIS.md**](./complete-refactoring-analysis.md) - Detailed analysis
 
 ---
 
@@ -234,15 +234,15 @@ Each module has a `docs/` directory containing:
 - Refactoring reports
 
 ### For Management
-- mission_accomplished.md
-- project_completion_certificate.md
+- mission-accomplished.md
+- project-completion-certificate.md
 - excellence-achievement-caps.md
-- quality_dashboard.md
+- quality-dashboard.md
 ### For Quality Team
-- quality_dashboard.md
+- quality-dashboard.md
 - Cyclomatic Complexity Reports
-- final_refactoring_report.md
-- complete_refactoring_analysis.md
+- final-refactoring-report.md
+- complete-refactoring-analysis.md
 ### For New Contributors
 - README.md
 - contributing.md
@@ -280,13 +280,13 @@ Each module has a `docs/` directory containing:
 - Module structure
 
 **Quality & Metrics:**
-- quality_dashboard.md
+- quality-dashboard.md
 - Cyclomatic complexity reports
 - Test coverage reports
 
 **Refactoring:**
-- final_refactoring_report.md
-- complete_refactoring_analysis.md
+- final-refactoring-report.md
+- complete-refactoring-analysis.md
 - Module-specific refactoring docs
 
 **Getting Started:**
@@ -409,13 +409,13 @@ All documents include:
 
 ### 2025-10-01
 - ✅ created index.md
-- ✅ completed mission_accomplished.md
-- ✅ finalized project_completion_certificate.md
+- ✅ completed mission-accomplished.md
+- ✅ finalized project-completion-certificate.md
 - ✅ Updated all module reports
 - ✅ enhanced readme.md
 ### 2025-09-30
 - ✅ created architecture.md
-- ✅ created quality_dashboard.md
+- ✅ created quality-dashboard.md
 - ✅ created excellence-achievement-caps.md
 ---
 

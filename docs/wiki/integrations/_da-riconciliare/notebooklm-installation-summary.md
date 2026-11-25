@@ -373,3 +373,8 @@ DEFAULT_NOTEBOOK_ID=<nome progetto>-project-docs
 **Status**: ✅ Ready for authentication and notebook creation  
 **Last Updated**: 2026-03-30  
 **Integrated By**: AI Agent (BMAD + GSD + Ralph Workflow)
+
+## Contenuto fuso da `notebooklm-installation-summary.md`
+
+  --question "What are Laravel 12 best practices for service architecture?"
+2. ✅ `docs/NOTEBOOKLM_INSTALLATION_SUMMARY.md` - This summary

@@ -374,7 +374,7 @@ cat AGENTS.md
 - [AGENTS.md](../AGENTS.md)
 - [Unified Workflow](../../../unified-ai-workflow.md)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
-- [AGENTS.md](../../AGENTS.md)
+- [AGENTS.md](../../agents.md)
 
 ### Scripts
 - OpenViking Init: `bashscripts/ai/openviking-init.sh`

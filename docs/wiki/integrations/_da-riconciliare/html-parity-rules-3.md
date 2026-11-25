@@ -397,7 +397,7 @@ trans('<nome progetto>::segnalazione.heading.title.label')
 ## 🔗 Related Documentation
 
 - [Translation Conventions](./translation-conventions.md)
-- [Agnostic Scripts](./agnostic_documentation_rule.md)
+- [Agnostic Scripts](./agnostic-documentation-rule.md)
 - [Multi-Agent Coordination](./multi_agent_coordination_rules.md)
 - [Blade Architecture](../../../../../Geo/docs/root-md-files/claude.md#blade-components)
 

@@ -5,7 +5,6 @@ tags: [notify, docs, conventions]
 module: Notify
 created: 2026-07-20
 updated: 2026-11-23
-updated: 2026-07-20
 qmd: "notify documentazione conventions readme 📏 coding conventions index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"

@@ -155,7 +155,7 @@ if ($validRecords !== $totalRecords) {
 
 ## Collegamenti Correlati
 
-- [Documentazione Migrazioni](./migration_rules.md)
+- [Documentazione Migrazioni](./migration-rules.md)
 - [Documentazione Migrazioni](./migration-rules.md)
 - [Best Practices JSON](./json-best-practices-2.md)
 - [Gestione Errori](../../User/docs/error-handling-2.md)

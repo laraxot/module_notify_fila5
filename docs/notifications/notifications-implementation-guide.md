@@ -174,3 +174,12 @@ public function toMail(object $notifiable): \Illuminate\Mail\Mailable
 - [attachments-usage-2.md](../email-sending/attachments-usage-2.md)
 - [email-layouts-best-practices-2.md](../mail-templates/email-layouts-best-practices-2.md)
 - [email-troubleshooting-2.md](../email-sending/email-troubleshooting-2.md)
+
+## Contenuto fuso da `notifications-implementation-guide.md`
+
+- [ATTACHMENTS_USAGE.md](../email-sending/attachments-usage.md)
+- [EMAIL_LAYOUTS_BEST_PRACTICES.md](../mail-templates/email-layouts-best-practices.md)
+- [EMAIL_TROUBLESHOOTING.md](../email-sending/email-troubleshooting.md)
+- [ATTACHMENTS_USAGE.md](../email-sending/attachments-usage.md)
+- [EMAIL_LAYOUTS_BEST_PRACTICES.md](../mail-templates/email-layouts-best-practices.md)
+- [EMAIL_TROUBLESHOOTING.md](../email-sending/email-troubleshooting.md)

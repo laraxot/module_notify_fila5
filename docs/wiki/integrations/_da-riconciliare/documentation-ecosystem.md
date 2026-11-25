@@ -260,7 +260,7 @@ Xot (Core) ◄──────────────────────
 | I Need... | Start Here | Then Go To | Then Go To |
 |-----------|-----------|-----------|-----------|
 | Quick start | [Copilot Inst.](../../.github/copilot-instructions.md) | [Architecture](architecture-diagrams.md) | Your task |
-| Module overview | [Module Index](module_docs_index.md) | `Modules/{Name}/docs/00-index.md` | Details |
+| Module overview | [Module Index](module-docs-index.md) | `Modules/{Name}/docs/00-index.md` | Details |
 | Theme overview | [Theme Index](themes_documentation_index.md) | `Themes/{Name}/docs/00-index.md` | Details |
 | Quick start | [Copilot Inst.](../../.github/copilot-instructions.md) | [Architecture](architecture-diagrams.md) | Your task |
 | Create content | [Cms Docs](../laravel/Modules/Cms/docs/) | [Block Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md) | Examples |
@@ -427,7 +427,7 @@ laravel/Themes/
 **I want to learn about:**
 
 - **System Architecture** → [architecture-diagrams.md](architecture-diagrams.md)
-- **Module Development** → [MODULE_DOCS_INDEX.md](module_docs_index.md)
+- **Module Development** → [MODULE_DOCS_INDEX.md](module-docs-index.md)
 - **Theme Development** → [THEMES_DOCUMENTATION_INDEX.md](themes_documentation_index.md)
 - **Code Quality** → [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
 - **Framework Rules** → [laravel/CLAUDE.md](../laravel/claude.md)
@@ -533,7 +533,7 @@ Connected Via:
 
 1. Start: [Copilot Instructions](../../.github/copilot-instructions.md)
 2. Understand: [Architecture Diagrams](architecture-diagrams.md)
-3. Explore: [Module Index](module_docs_index.md) or [Theme Index](themes_documentation_index.md)
+3. Explore: [Module Index](module-docs-index.md) or [Theme Index](themes_documentation_index.md)
 4. Deep Dive: Relevant module/theme 00-index.md
 5. Implement: Using guides and examples
 6. Validate: Against CLAUDE.md standards
@@ -541,7 +541,7 @@ Connected Via:
 ### For Architects
 
 1. Start: [Architecture Diagrams](architecture-diagrams.md)
-2. Understand: [Module Relationships](module_docs_index.md#cross-module-communication)
+2. Understand: [Module Relationships](module-docs-index.md#cross-module-communication)
 3. Design: Using module/theme structure
 4. Review: [Code Quality Standards](code_quality_standards.md)
 5. Validate: Against framework rules in CLAUDE.md
@@ -582,3 +582,11 @@ Connected Via:
 **Last Updated:** See git history  
 **Version:** Documentation Ecosystem v2  
 **Maintained By:** Development team
+
+## Contenuto fuso da `documentation-ecosystem.md`
+
+│    docs/MODULE_DOCS_INDEX.md                    │
+│    docs/THEMES_DOCUMENTATION_INDEX.md           │
+│    docs/MODULE_DOCS_INDEX.md                    │
+├── CONTRIBUTING.md
+    ├── 00-index.md

@@ -1,3 +1,10 @@
+---
+title: "HasTenantNotifications contract"
+type: note
+module: Notify
+qmd: "notify hastenantnotifications contract generics consumers contracts"
+---
+
 # HasTenantNotifications contract
 
 `HasTenantNotifications` adds tenant-aware notification-log relationships and

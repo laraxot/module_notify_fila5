@@ -435,3 +435,8 @@ Overall Security Score: 92/100
 **Last Security Audit**: 2025-10-01  
 **Next Scheduled Audit**: 2025-11-01  
 **Audit Status**: ✅ PASS
+
+## Contenuto fuso da `security-checklist.md`
+
+**Security Team Lead**: security@laraxot.it  
+**Incident Reporting**: incidents@laraxot.it

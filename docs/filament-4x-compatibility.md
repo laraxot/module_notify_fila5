@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "filament 4x compatibility"
 issues: []
 discussions: []
@@ -96,3 +95,7 @@ UPDATE templates SET counter = ? WHERE id = ?
 - [Documentazione Eloquent](https://laravel.com/docs/eloquent)
 
 *Ultimo aggiornamento: 2025-01-27*
+
+## Contenuto fuso da `filament-4x-compatibility.md`
+
+- [Rapporto Aggiornamento Filament 4.x](../../docs/filament_4x_upgrade_report.md)

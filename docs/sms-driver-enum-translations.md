@@ -208,3 +208,7 @@ updated: 2026-09-26
 qmd: "sms driver enum translations"
 issues: []
 discussions: []
+
+## Contenuto fuso da `sms-driver-enum-translations.md`
+
+=======

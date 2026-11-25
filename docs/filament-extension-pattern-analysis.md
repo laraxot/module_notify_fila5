@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "filament extension pattern analysis"
 issues: []
 discussions: []
@@ -203,3 +202,9 @@ L'adozione coerente del pattern di estensione XotBase offre vantaggi significati
 ## Conclusione
 
 Il pattern di estensione XotBase è un aspetto fondamentale dell'architettura di <main module>. Seguire questo pattern garantisce coerenza, manutenibilità e estensibilità del codice. È essenziale comprendere non solo come implementare questo pattern, ma anche perché è importante per il successo a lungo termine del progetto.
+
+## Contenuto fuso da `filament-extension-pattern-analysis.md`
+
+Il progetto SaluteOra utilizza un'architettura a strati per i componenti Filament:
+Le classi XotBase contengono personalizzazioni specifiche per il progetto SaluteOra:
+Il pattern di estensione XotBase è un aspetto fondamentale dell'architettura di SaluteOra. Seguire questo pattern garantisce coerenza, manutenibilità e estensibilità del codice. È essenziale comprendere non solo come implementare questo pattern, ma anche perché è importante per il successo a lungo termine del progetto.

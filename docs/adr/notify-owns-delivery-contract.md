@@ -6,6 +6,7 @@ date: 2026-11-23
 decision-makers: Notify module owner
 created: 2026-11-23
 updated: 2026-11-23
+qmd: "notify owns delivery contract contesto driver decisione alternative scartate conseguenze conferma adr"
 ---
 
 # Notify centralizza template e consegna delle notifiche

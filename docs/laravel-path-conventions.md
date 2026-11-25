@@ -156,3 +156,11 @@ Per verificare che tutti i path siano corretti:
 - [Struttura delle Cartelle in Laravel](https://laravel.com/docs/structure)
 - [Laravel Blade Templates](https://laravel.com/docs/blade)
 - [Laravel Modules](https://docs.laravelmodules.com/)
+
+## Contenuto fuso da `laravel-path-conventions.md`
+
+# Convenzioni dei Path in Laravel e SaluteOra
+In Laravel e SaluteOra, i nomi delle cartelle principali (come definite nella struttura standard di Laravel) **DEVONO** rispettare il caso specifico definito dalle convenzioni di Laravel.
+/var/www/html/saluteora/laravel/Modules/Notify/resources/views/
+/var/www/html/saluteora/laravel/Modules/Notify/Resources/views/
+// /var/www/html/saluteora/laravel/Modules/Notify/resources/views/filament/pages/send-sms.blade.php

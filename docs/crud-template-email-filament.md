@@ -150,3 +150,7 @@ function resolveEmailTemplate(string $mailableClass, string $locale, ?string $th
 - [email-templates-spatie.md](email-templates-spatie.md)
 - [email-templates-laravel-mailables-notifications.md](email-templates-laravel-mailables-notifications.md)
 - [email-templates-editor-visuali.md](email-templates-editor-visuali.md)
+
+## Contenuto fuso da `crud-template-email-filament.md`
+
+    public function getFormSchema(): array

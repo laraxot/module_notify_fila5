@@ -547,3 +547,11 @@ L'integrazione WhatsApp  segue gli stessi pattern e standard utilizzati per l'in
 Seguendo questa architettura, l'integrazione WhatsApp si inserisce perfettamente nell'ecosistema di notifiche di <nome progetto>, mantenendo la coerenza con le altre modalità di comunicazione.
 
 ---
+
+## Contenuto fuso da `whatsapp-integration.md`
+
+Questo documento descrive l'architettura e l'implementazione dell'integrazione WhatsApp nel modulo Notify di SaluteOra, seguendo gli stessi standard e pattern utilizzati per l'invio di email e SMS.
+    body: 'Questo è un messaggio di test da SaluteOra',
+Seguendo questa architettura, l'integrazione WhatsApp si inserisce perfettamente nell'ecosistema di notifiche di SaluteOra, mantenendo la coerenza con le altre modalità di comunicazione.
+*Ultimo aggiornamento: 2023-05-12*
+=======

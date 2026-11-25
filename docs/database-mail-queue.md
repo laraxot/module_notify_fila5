@@ -783,3 +783,8 @@ php artisan queue:restart
 - [Laravel Queues](https://laravel.com/project_docs/queues)
 - [Horizon Documentation](https://laravel.com/project_docs/horizon)
 - [Redis Documentation](https://redis.io/documentation)
+
+## Contenuto fuso da `database-mail-queue.md`
+
+command=php /var/www/html/_bases/base_<nome progetto>/laravel/artisan queue:work redis --queue=emails
+- [Queue Configuration](../../../docs/queue-configuration.md)

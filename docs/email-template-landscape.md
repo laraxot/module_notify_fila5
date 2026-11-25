@@ -131,3 +131,7 @@ Link: https://filamentphp.com/plugins/visual-builder-email-templates
 
 ---
 *Documento generato il [DATE]T21:41:18+02:00*
+
+## Contenuto fuso da `email-template-landscape.md`
+
+*Documento generato il 2025-05-05T21:41:18+02:00*

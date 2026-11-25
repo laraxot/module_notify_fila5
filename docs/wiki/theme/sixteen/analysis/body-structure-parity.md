@@ -7,6 +7,7 @@ scope: documentation
 bmad_version: 1.0
 updated: 2026-11-23
 created: 2026-11-23
+qmd: "notify document agnostic tools theme outputs rule wiki sixteen analysis"
 ---
 
 # Body Structure Parity Bridge

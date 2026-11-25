@@ -5,7 +5,6 @@ tags: [project, completion, report]
 created: 2026-07-14
 updated: 2026-07-14
 qmd: "project-completion-report report di completamento progetto fixcity"
-qmd: "project-completion-report report di completamento progetto ptv"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
@@ -309,9 +308,6 @@ MIT License - Vedi file LICENSE per dettagli.
 **Versione**: 1.0.0  
 **Status**: ✅ COMPLETATO
 
+## Contenuto fuso da `project-completion-report.md`
 
-
-
-
-
-
+=======

@@ -129,3 +129,8 @@ Quando si utilizza `Schema::hasColumn()` direttamente, si bypassa tutta questa l
 - [JSON Migration Best Practices](/var/www/html/<nome progetto>/laravel/modules/notify/docs/mail-templates/json_migration_fixes.md)
 - [Xot Module Documentation](/var/www/_bases/base_ptvx_fila5/laravel/modules/xot/docs/migrations.md)
 - [JSON Migration Best Practices](/var/www/_bases/base_ptvx_fila5/laravel/modules/notify/docs/mail-templates/json_migration_fixes.md)
+
+## Contenuto fuso da `xotbasemigration-best-practices.md`
+
+- [Xot Module Documentation]([project-root]/laravel/Modules/Xot/docs/MIGRATIONS.md)
+- [JSON Migration Best Practices](json-migration-fixes.md)

@@ -129,9 +129,9 @@ public static function generateUniqueSlug(string $subject): string
 - Facile utilizzo
 
 ## Collegamenti Correlati
-- [Proposta Slug](./spatie_email_slug_proposal.md)
-- [Changelog Migrazioni](./migrations_changelog.md)
-- [Best Practices Email](./email_best_practices.md)
+- [Proposta Slug](./spatie-email-slug-proposal.md)
+- [Changelog Migrazioni](./migrations-changelog.md)
+- [Best Practices Email](./email-best-practices.md)
 
 ## Note di Implementazione
 
@@ -159,3 +159,7 @@ $slug = MailTemplate::generateUniqueSlug('Welcome to our platform');
 - Monitorare la lunghezza degli slug
 - Verificare la gestione dei duplicati
 - Controllare le performance delle query 
+
+## Contenuto fuso da `model-changes.md`
+
+## Modifiche Implementate (2024-03-20)

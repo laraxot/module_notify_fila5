@@ -217,7 +217,7 @@ superseded_by: documentation-index.md
 
 ### Coding Guidelines
 - [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
-- [Filament Guidelines](../../../../../Activity/docs/filament-3.md) - Linee guida Filament
+- [Filament Guidelines](../../../../../Activity/docs/filament.md) - Linee guida Filament
 - [Blade Components](./standards/blade.md) - Componenti Blade
 
 ### Quality Assurance

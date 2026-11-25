@@ -4,7 +4,6 @@ type: concept
 tags: [docs, monitoring, system]
 created: 2026-07-14
 updated: 2026-11-23
-updated: 2026-07-14
 qmd: "docs-monitoring-system 📚 docs monitoring system - sistema di monitoraggio documentazione"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -286,10 +285,6 @@ find . -name "*.md" -exec sed -i 's/Laravel 11/Laravel 12/g' {} \;
 
 *Questo sistema di monitoraggio garantisce che tutta la documentazione rimanga sempre aggiornata e coerente con lo stato attuale del progetto.*
 
+## Contenuto fuso da `docs-monitoring-system.md`
 
-
-
-
-
-
-
+5. **filament_4x_upgrade_report.md** (tutti i moduli)

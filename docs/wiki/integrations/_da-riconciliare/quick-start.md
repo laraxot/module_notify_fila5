@@ -583,3 +583,24 @@ class CustomNotification extends Notification {
     public function toMail() { return (new Mailable())->view(...); }
 }
 ```
+
+## Contenuto fuso da `quick-start.md`
+
+# 🚀 NOTIFY - GUIDA RAPIDA SVILUPPATORI
+**Target**: Sviluppatori che iniziano a lavorare su Notify  
+git clone https://github.com/laraxot/laraxot.git
+cd laraxot/laravel
+DB_DATABASE=laraxot
+<nome repository>/
+│   │   ├── App/          # Core business logic
+php artisan make:filament-resource TicketResource --module=App
+php artisan make:filament-page Dashboard --module=App
+php artisan make:filament-widget StatsWidget --module=App
+- **technical.md**: Dettagli tecnici
+**Esempio**: [App Module Docs](./laravel/Modules/App/docs/)
+- **[Roadmap Status](./ROADMAP_STATUS_SUMMARY.md)**
+- **[Documentation Status](./project_docs/DOCUMENTATION_STATUS.md)**
+- **Slack**: #laraxot-dev
+- **Email**: dev@laraxot.it
+- **Issues**: [GitHub Issues](https://github.com/laraxot/laraxot/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/laraxot/laraxot/discussions)

@@ -315,3 +315,11 @@ docs/design-comuni/master-index.md
 **Data**: 2026-04-03  
 **Responsabile**: AI Agent Team  
 **Prossimo Step**: Implementazione Alpine.js e aggiornamento docs
+
+## Contenuto fuso da `documentazione-report-finale.md`
+
+1. **Iniziare**: [Master Index](../MASTER_INDEX.md)
+1. **Mappare**: [Cms Index](../laravel/Modules/Cms/docs/00-index.md)
+2. **Blocchi**: [Cms Content Blocks](../laravel/Modules/Cms/docs/content-blocks-system.md)
+1. **Stato**: [Master Index](../MASTER_INDEX.md) (sezione Stato Globale)
+- **Master Index**: [docs/design-comuni/MASTER_INDEX.md](../MASTER_INDEX.md)

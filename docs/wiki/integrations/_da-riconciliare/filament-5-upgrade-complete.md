@@ -220,3 +220,8 @@ Review Filament 5 upgrade guide:
 > *"Root composer.json minimale. Dipendenze nei moduli."*
 
 > *"Filament 5 + Livewire 4 = Futuro."*
+
+## Contenuto fuso da `filament-5-upgrade-complete.md`
+
+- [x] COMPOSER_UPDATE_REPORT.md
+- [x] COMPOSER_MODULES_ARCHITECTURE.md

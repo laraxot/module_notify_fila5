@@ -5,7 +5,6 @@ tags: [notify, docs, conventions, database, naming]
 module: Notify
 created: 2026-07-20
 updated: 2026-11-23
-updated: 2026-11-23
 qmd: "notify documentazione conventions database naming database directory naming convention frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"

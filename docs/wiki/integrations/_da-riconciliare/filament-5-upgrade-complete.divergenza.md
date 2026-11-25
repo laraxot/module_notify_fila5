@@ -20,3 +20,8 @@ Questo file veniva da `docs/wiki/integrations/modules/notify/FILAMENT_5_UPGRADE_
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+## Contenuto fuso da `filament-5-upgrade-complete.divergenza.md`
+
+- versione del modulo: `laravel/Modules/Notify/docs/FILAMENT_5_UPGRADE_COMPLETE.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/FILAMENT_5_UPGRADE_COMPLETE.md`

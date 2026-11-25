@@ -228,3 +228,9 @@ public function tableUpdate(\Closure $next, ?string $table = null): void
 - [Documentazione XotBaseMigration](../xot/docs/xotbasemigration.md)
 - [Best Practices Migrazioni](../../../Lang/docs/migration-best-practices-3.md)
 - [Gestione Errori](../../../User/docs/error-handling-2.md)
+
+## Contenuto fuso da `migration-structure.md`
+
+- **File**: `[project-root]/laravel/Modules/Notify/database/migrations/2018_10_10_000002_create_mail_templates_table.php`
+- [Best Practices Migrazioni](./MIGRATION_BEST_PRACTICES.md)
+- [Gestione Errori](./ERROR_HANDLING.md)

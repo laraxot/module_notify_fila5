@@ -280,3 +280,12 @@ Master Index (questo file - docs/design-comuni/master-index.md)
 **Versione**: 1.0  
 **Stato**: ✅ Documentazione FAQ Completa  
 **Manutenitore**: AI Agent Team
+
+## Contenuto fuso da `master-index.md`
+
+| **Progress Report** | [PROGRESS_REPORT.md](../laravel/Themes/Sixteen/docs/design-comuni/PROGRESS_REPORT.md) | Report progresso aggiornato |
+| **Cms Design Comuni Index** | [DESIGN_COMUNI_INDEX.md](../laravel/Modules/Cms/docs/DESIGN_COMUNI_INDEX.md) | **INDEX COMPLETO** modulo Cms |
+| **Index Modulo** | [00-index.md](../laravel/Modules/Cms/docs/00-index.md) | Indice completo modulo Cms |
+2. **Capire blocchi**: [Content Blocks System](../laravel/Modules/Cms/docs/content-blocks-system.md)
+│  ├─ 00-index.md (indice modulo)
+│  ├─ 00-index.md (indice modulo)

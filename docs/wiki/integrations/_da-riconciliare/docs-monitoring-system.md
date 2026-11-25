@@ -288,10 +288,7 @@ find . -name "*.md" -exec sed -i 's/Laravel 11/Laravel 12/g' {} \;
 
 *Questo sistema di monitoraggio garantisce che tutta la documentazione rimanga sempre aggiornata e coerente con lo stato attuale del progetto.*
 
+## Contenuto fuso da `docs-monitoring-system.md`
 
-
-
-
-
-
-
+5. **filament_4x_upgrade_report.md** (tutti i moduli)
+5. **filament_4x_upgrade_report.md** (tutti i moduli)

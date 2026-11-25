@@ -51,7 +51,7 @@ Documentazione completa dell'analisi e correzione di tutti gli errori PHPStan ne
 ### 4. Modulo User
 - **File modificati**: 3
 - **Errori risolti**: 8
-- **Documentazione**: [User PHPStan Fixes](../laravel/Modules/User/docs/phpstan-fixes-gennaio-2025.md)
+- **Documentazione**: [User PHPStan Fixes](../laravel/Modules/User/docs/phpstan-fixes.md)
 
 **Principali correzioni**:
 - Controlli `property_exists()` e `method_exists()`

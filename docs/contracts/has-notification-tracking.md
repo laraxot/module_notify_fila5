@@ -1,3 +1,10 @@
+---
+title: "HasNotificationTracking contract"
+type: note
+module: Notify
+qmd: "notify hasnotificationtracking contract consumer contracts"
+---
+
 # HasNotificationTracking contract
 
 Adds open-pixel and outbound-link rewrite to HTML bodies when

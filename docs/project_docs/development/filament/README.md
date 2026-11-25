@@ -116,7 +116,7 @@ Widget personalizzati in Filament.
 - [Actions](./actions.md)
 - [Widgets](./widgets.md)
 - [PHPStan](../phpstan/)
-- [Troubleshooting Filament](../../../../../Activity/docs/filament-errors-3.md)
+- [Troubleshooting Filament](../../../../../Activity/docs/filament-errors.md)
 
 ---
 

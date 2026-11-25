@@ -195,3 +195,8 @@ $this->assertEquals('Bearer test_token', $headers['Authorization']);
 ## Conclusion
 
 The implementation of `SmsFactorData` and the refactoring of `SendSmsFactorSMSAction` successfully follows the established pattern and provides a more maintainable, type-safe, and consistent approach to SMS provider configuration management. This change aligns with the project's architecture principles and makes the codebase more robust and easier to extend.
+
+## Contenuto fuso da `sms-factor-data-implementation.md`
+
+- `/Modules/Notify/project_docs/sms_implementation.md`: Updated to include data class information
+- `/Modules/Notify/project_docs/sms_implementation.md`: General SMS implementation documentation

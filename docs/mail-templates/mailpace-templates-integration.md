@@ -110,6 +110,12 @@ $mailTemplate->send($user->email, [
 
 - [Documentazione Maizzle](https://maizzle.com/docs/)
 - [Repository MailPace Templates](https://github.com/mailpace/templates)
-- [Guida Spatie Email](../spatie_email_usage_guide.md)
+- [Guida Spatie Email](../spatie-email-usage-guide.md)
 - [Guida Spatie Email](../spatie-email-usage-guide.md)
 - [Implementazione Slug Field](./slug-field-implementation-2.md)
+
+## Contenuto fuso da `mailpace-templates-integration.md`
+
+[project-root]/laravel/Modules/Notify/resources/mail-layouts/
+- [Implementazione Slug Field](slug-field-implementation.md)
+- [Implementazione Slug Field](./slug-field-implementation.md)

@@ -72,3 +72,7 @@ docs/
 - [Project Module Discipline](../../../docs/rules/module-root-configuration-discipline.md)
 - `laravel/rector.php` — Global refactoring rules
 - `laravel/phpstan.neon` — Global type-checking configuration
+
+## Contenuto fuso da `module-structure.md`
+
+├── MODULE_STRUCTURE.md      # This file

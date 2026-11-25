@@ -13,7 +13,7 @@ qmd: "Notify adr architecture decision records madr formato"
 
 Il **perche'** delle scelte di Notify: una decisione per file, con le alternative scartate. Il nome del file e' l'argomento in
 kebab-case, senza date ne' numeri (la data sta nella frontmatter). Formato e regole: `Modules/Xot/docs/rules/action-behavioral-contract.md`
-e [ADR di Xot](../../../Xot/docs/adr/README.md). Elenco con stato: [INDEX.md](INDEX.md).
+e [ADR di Xot](../../../Xot/docs/adr/README.md). Elenco con stato: [index.md](index.md).
 
 Quando leggerli: prima di aggiungere un webhook o un fornitore (email, SMS), di far scrivere al modulo dati che appartengono al
 progetto, di leggere configurazione con `env()` o di far inviare notifiche fuori dalle Action di consegna.
@@ -74,4 +74,4 @@ Un ADR "sostanziale" aggiunge `## Driver della decisione` e `## Conferma` (come 
 
 - [Consolidamento migrazioni notification_logs](../wiki/decisions/notification-logs-migration-consolidation.md) — lo schema del modello `NotificationLog` vince sulle due migrazioni duplicate
 - [Consolidamento delle Action SMS](../wiki/decisions/sms-actions-consolidation.md) — nota deprecata.
-- [Consolidamento delle Action SMS (copia con trattino finale)](../wiki/decisions/sms-actions-consolidation-.md) — nota deprecata.
+- [Consolidamento delle Action SMS (copia con trattino finale)](../wiki/decisions/sms-actions-consolidation.md) — nota deprecata.

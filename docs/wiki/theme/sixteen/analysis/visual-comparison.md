@@ -7,6 +7,7 @@ scope: documentation
 bmad_version: 1.0
 updated: 2026-11-23
 created: 2026-11-23
+qmd: "notify document screenshots analysis reference bootstrap italia local tailwind alpine required css fixes header blue background"
 ---
 
 # Homepage Visual Comparison - CSS Fixes Required

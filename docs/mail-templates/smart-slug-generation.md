@@ -203,3 +203,14 @@ Per il modulo Notify di <nome progetto>, questa soluzione rappresenta un equilib
 - [Implementazione Modello con Slug](./model-slug-implementation-2.md)
 - [Componente TitleWithSlug](./title-with-slug-component-2.md)
 - [Miglioramenti UI/UX per Slug](./ui-ux-enhancements-2.md)
+
+## Contenuto fuso da `smart-slug-generation.md`
+
+Come documentato in [TITLE_WITH_SLUG_COMPONENT.md](title-with-slug-component.md), il pacchetto `filament-title-with-slug` offre funzionalità simili con un'interfaccia più ricca. Tuttavia, l'approccio presentato qui può essere implementato senza dipendenze aggiuntive.
+Come documentato in [TITLE_WITH_SLUG_COMPONENT.md](./title-with-slug-component.md), il pacchetto `filament-title-with-slug` offre funzionalità simili con un'interfaccia più ricca. Tuttavia, l'approccio presentato qui può essere implementato senza dipendenze aggiuntive.
+- [Implementazione Modello con Slug](model-slug-implementation.md)
+- [Componente TitleWithSlug](title-with-slug-component.md)
+- [Miglioramenti UI/UX per Slug](ui-ux-enhancements.md)
+- [Implementazione Modello con Slug](./model-slug-implementation.md)
+- [Componente TitleWithSlug](./title-with-slug-component.md)
+- [Miglioramenti UI/UX per Slug](./ui-ux-enhancements.md)

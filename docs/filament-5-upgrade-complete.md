@@ -4,7 +4,6 @@ type: concept
 tags: [filament, upgrade, complete]
 created: 2026-07-14
 updated: 2026-11-23
-updated: 2026-07-14
 qmd: "filament-5-upgrade-complete filament 5 upgrade - completo ✅"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]

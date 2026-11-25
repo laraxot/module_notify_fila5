@@ -212,3 +212,7 @@ class AppointmentReminder extends Notification
 - [Documentazione Netfun API](https://www.netfun.it/docs/api)
 - [Spatie Laravel Data](https://github.com/spatie/laravel-data)
 - [Spatie Queueable Actions](https://github.com/spatie/laravel-queueable-action)
+
+## Contenuto fuso da `netfun-sms-implementation.md`
+
+            sender: 'SaluteOra',

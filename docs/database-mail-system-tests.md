@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "database mail system tests"
 issues: []
 discussions: []
@@ -394,3 +393,8 @@ php artisan test --coverage --filter=MailTemplate
 - [Laravel Testing](https://laravel.com/docs/testing)
 - [PHPUnit Documentation](https://phpunit.de/documentation.html)
 - [Pest PHP](https://pestphp.com/docs) 
+
+## Contenuto fuso da `database-mail-system-tests.md`
+
+- [Testing Guide](../../../docs/testing-guide.md)
+- [CI/CD Pipeline](../../../docs/ci-cd.md)

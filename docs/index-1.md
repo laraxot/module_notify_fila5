@@ -117,7 +117,7 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 - [Principi di Configurazione](configurations-usage-principles-2.md) - Principi per l'utilizzo delle configurazioni
 
 ### Pattern e Architettura
-- [Pattern Factory](factory-pattern-analysis-2.md) - Analisi del pattern Factory
+- [Pattern Factory](factory-pattern-analysis.md) - Analisi del pattern Factory
 - [Risoluzione Dinamica delle Classi](dynamic-class-resolution-2.md) - Pattern di risoluzione dinamica delle classi
 - [Queueable Actions](./queueable-action.md) - Utilizzo di Spatie Queueable Actions
 

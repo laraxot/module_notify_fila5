@@ -20,3 +20,10 @@ Questo file veniva da `../../../structure-standards-2.md`, cancellato dal workin
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+## Contenuto fuso da `structure-standards.divergenza.md`
+
+# Divergenza: `structure_standards.md`
+Questo file veniva da `docs/wiki/integrations/modules/notify/structure_standards.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+- versione del modulo: `laravel/Modules/Notify/docs/structure-standards.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/structure_standards.md`

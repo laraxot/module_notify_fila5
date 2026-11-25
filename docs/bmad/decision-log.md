@@ -11,12 +11,6 @@ qmd: "Notify decision log ADR NotificationLog policy webhook canali"
 related:
   - ./filament-blueprint.md
 created: 2026-11-23
-updated: 2026-11-23
-tags: [docs, notify, bmad]
-qmd: "Notify decision log ADR NotificationLog policy webhook canali"
-related:
-  - ./filament-blueprint.md
-created: 2026-11-23
 ---
 
 # Decision Log - Modulo Notify

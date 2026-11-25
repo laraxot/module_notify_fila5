@@ -4,7 +4,6 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
-updated: 2026-09-26
 qmd: "conflict resolution mailtemplate"
 issues: []
 discussions: []
@@ -158,3 +157,11 @@ Verificare che:
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
+
+## Contenuto fuso da `conflict-resolution-mailtemplate.md`
+
+**File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Models/MailTemplate.php`
+- [SMS Implementation Guide](sms-implementation-2.md)
+- [Mail Templates Structure](mail-templates-structure.md)
+- [Translation Standards](translation-standards-2.md)
+- [Root Conflict Resolution Guidelines](../../../project_docs/conflict-resolution-guidelines.md)

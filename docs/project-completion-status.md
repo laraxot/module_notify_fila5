@@ -335,3 +335,16 @@ Prima di considerare un modulo "completo":
 ---
 
 *Questo documento viene aggiornato settimanalmente per tracciare il progresso del completamento del progetto.*
+
+## Contenuto fuso da `project-completion-status.md`
+
+- ✅ **WORK_COMPLETED_2025-10-01.md** - Riepilogo aggiornamenti
+- ✅ **API.md** - Documentazione API completa (NEW)
+- [ ] **API.md** - Documentazione API authentication
+- [ ] **API.md** - Documentazione API geolocalizzazione
+- [ ] Creare API.md per moduli mancanti
+4. **WORK_COMPLETED_2025-10-01.md** - Riepilogo aggiornamenti
+1. **API.md** - Documentazione API RESTful completa
+    │   │   ├── API.md              # ✅ NEW
+    │   │   └── API.md              # 📋 TODO
+- ✅ API.md se ha API

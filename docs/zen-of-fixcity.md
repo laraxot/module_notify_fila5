@@ -377,3 +377,7 @@ _bmad/threads/zen-documentation.md
 **Last Updated**: 2026-03-30  
 **Next Review**: After Phase 2 completion  
 **Owner**: Multi-Agent Team
+
+## Contenuto fuso da `zen-of-fixcity.md`
+
+├── MASTER_DOCUMENTATION_INDEX.md

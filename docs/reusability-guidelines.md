@@ -335,3 +335,22 @@ grep -r "database.*<nome progetto>\|app.*<nome progetto>" Modules/Notify/
 - [testing_best_practices.md](testing_best_practices.md)
 
 *Ultimo aggiornamento: gennaio 2025*
+
+## Contenuto fuso da `reusability-guidelines.md`
+
+$user = \Modules\SaluteOra\Models\User::factory()->create();
+'database' => 'saluteora_test',
+$this->app['config']->set('database.connections.saluteora_test', [
+// Invece di: \Modules\SaluteOra\Models\User::class
+// Invece di: 'saluteora_test'
+use Modules\SaluteOra\Models\User;
+use Modules\SaluteOra\Models\Patient;
+'database' => 'saluteora_test'
+$this->artisan('migrate', ['--database' => 'saluteora_test']);
+'app_name' => 'SaluteOra',
+'tenant_model' => \Modules\SaluteOra\Models\Studio::class,
+- [ ] Nessun riferimento hardcoded a "saluteora" o altri nomi di progetti
+grep -r -i "<nome progetto>\|salutemo\|dentalpro" Modules/Notify/ --exclude-dir=vendor
+grep -r -i "saluteora\|salutemo\|dentalpro" Modules/Notify/ --exclude-dir=vendor
+grep -r "database.*saluteora\|app.*saluteora" Modules/Notify/
+- [../../../docs/module_reusability_guidelines.md](../../../docs/module_reusability_guidelines.md)

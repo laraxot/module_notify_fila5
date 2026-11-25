@@ -317,3 +317,7 @@ find Modules -path "*/Filament/*/*.php" -type f -exec grep -l "extends.*Filament
 ```
 
 Le pagine che violano questa regola devono essere immediatamente corrette per mantenere l'integrità dell'architettura.
+
+## Contenuto fuso da `filament-extension-rules.md`
+
+find /var/www/html/saluteora/laravel/Modules -path "*/Filament/*/*.php" -type f -exec grep -l "extends.*Filament" {} \;

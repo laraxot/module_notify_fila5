@@ -261,3 +261,13 @@ class MyPage extends \Filament\Pages\Page {}
 // ✅ CORRETTO
 class MyPage extends Modules\Xot\Filament\Pages\XotBasePage {}
 ```
+
+## Contenuto fuso da `structure-standards.md`
+
+/var/www/html/saluteora/laravel/Modules/Notify/app/Datas/NetfunSmsData.php
+/var/www/html/saluteora/laravel/Modules/Notify/app/Datas/NetfunSmsRequestData.php
+/var/www/html/saluteora/laravel/Modules/Notify/app/Datas/NetfunSmsResponseData.php
+/var/www/html/saluteora/laravel/Modules/Notify/app/Datas/SmsData.php
+find /var/www/html/saluteora/laravel/Modules/Notify/app -type d -name "Data*"
+/var/www/html/saluteora/laravel/Modules/Notify/app/Datas
+/var/www/html/saluteora/laravel/Modules/Notify/app/Datas/SMS

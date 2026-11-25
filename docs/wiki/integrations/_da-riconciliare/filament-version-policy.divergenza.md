@@ -20,3 +20,8 @@ Questo file veniva da `docs/wiki/integrations/modules/notify/FILAMENT_VERSION_PO
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+## Contenuto fuso da `filament-version-policy.divergenza.md`
+
+- versione del modulo: `laravel/Modules/Notify/docs/FILAMENT_VERSION_POLICY.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/FILAMENT_VERSION_POLICY.md`

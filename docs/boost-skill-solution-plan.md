@@ -4,7 +4,6 @@ type: concept
 tags: [boost, skill, solution, plan]
 created: 2026-07-14
 updated: 2026-11-23
-updated: 2026-07-14
 qmd: "boost-skill-solution-plan boost skill installation - solution plan"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
@@ -216,3 +215,7 @@ This solution requires:
 5. ⏳ Install dependencies
 6. ⏳ Execute boost command
 7. ⏳ Verify and validate
+
+## Contenuto fuso da `boost-skill-solution-plan.md`
+
+1. `boost_skill_fix_summary.md` - Summary of the fix

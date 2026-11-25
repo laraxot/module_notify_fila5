@@ -50,7 +50,7 @@ discussions: []
    - ✅ Rollback plan
    - ✅ Success metrics e KPI
 
-3. **[User Module Migration](../Modules/User/docs/models/xotbasepivot-migration.md)** (2.500+ parole)
+3. **User Module Migration** (2.500+ parole)
    - ✅ 7 Pivot concreti da aggiornare
    - ✅ Permission system, Teams, Devices
    - ✅ Testing specifico per User module

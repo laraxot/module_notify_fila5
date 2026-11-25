@@ -382,3 +382,7 @@ Che il tuo codice sia:
 
 **Nota:** Tenant module richiede attenzione speciale (non estende XotBaseModel)
 
+## Contenuto fuso da `refactoring-completato.md`
+
+docs/analisi-metodi-duplicati-MASTER.md
+   - `docs/analisi-metodi-duplicati-MASTER.md`

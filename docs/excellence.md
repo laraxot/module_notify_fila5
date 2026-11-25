@@ -5,9 +5,6 @@ tags: [excellence, 2025]
 created: 2026-07-14
 updated: 2026-11-23
 qmd: "excellence-2025 🏆 fixcity - eccellenza 2025"
-updated: 2026-07-14
-qmd: "excellence-2025 🏆 fixcity - eccellenza 2025"
-qmd: "excellence-2025 🏆 ptv - eccellenza 2025"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
