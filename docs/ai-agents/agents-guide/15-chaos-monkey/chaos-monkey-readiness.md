@@ -30,7 +30,7 @@ This document provides comprehensive readiness information for handling chaos mo
 - Multi-layer namespace registration (pub_theme, cms, module-specific)
 - Folio routes WITHOUT locale middleware (prevents serialization)
 - Block-based content system with JSON storage
-- Dynamic query resolution via `ResolveBlockQueryAction`
+- Dynamic query resolution via `GetBlockQueryAction`
 - Livewire/Volt auto-detection in blocks
 
 **Key Patterns:**

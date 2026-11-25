@@ -169,7 +169,7 @@ laravel/
    ↓
 2. Folio Route → [container0]/index.blade.php
    ↓
-3. CMS Action → ResolvePageAction
+3. CMS Action → GetPageAction
    ↓
 4. JSON Config → forecasts.index.json
    ↓

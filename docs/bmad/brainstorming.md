@@ -109,7 +109,7 @@ Percorsi relativi a `laravel/Modules/Notify/app`.
 - Il canale `mail` ha due percorsi: `NotificationResource` via `GenericNotification` e `RecordNotification` via `SpatieEmail` (TemplateMailable). Sono paralleli per scelta o da unificare?
 - `NotificationTemplate` (Blade) e `MailTemplate` (Spatie DB) coesistono: doppio motore voluto o uno e' legacy? Stessa domanda per `NotifyTheme` con `##var##`.
 - APNs e WebPush simulati sono accettabili per un MVP o sono un gap da colmare?
-- `MergesNotifyConfigFromEnv` e `ResolveTenantConfigValueAction` suggeriscono multi-tenant: il fallback `Mail::alwaysTo()` di `NotifyServiceProvider::boot()` (riga 37) vale per tutti i tenant?
+- `MergesNotifyConfigFromEnv` e `GetTenantConfigValueAction` suggeriscono multi-tenant: il fallback `Mail::alwaysTo()` di `NotifyServiceProvider::boot()` (riga 37) vale per tutti i tenant?
 
 ## Vedi anche
 
