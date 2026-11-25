@@ -73,5 +73,5 @@ Un ADR "sostanziale" aggiunge `## Driver della decisione` e `## Conferma` (come 
 ## Decisioni precedenti (formato libero, non ancora ADR)
 
 - [Consolidamento migrazioni notification_logs](../wiki/decisions/notification-logs-migration-consolidation.md) — lo schema del modello `NotificationLog` vince sulle due migrazioni duplicate
-- [Consolidamento delle Action SMS](../wiki/decisions/sms-actions-consolidation.md) — nota deprecata.
-- [Consolidamento delle Action SMS (copia con trattino finale)](../wiki/decisions/sms-actions-consolidation.md) — nota deprecata.
+- [Consolidamento delle Action SMS](../wiki/index.md) — nota deprecata.
+- [Consolidamento delle Action SMS (copia con trattino finale)](../wiki/index.md) — nota deprecata.

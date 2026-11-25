@@ -243,7 +243,7 @@ public function toMail(object $notifiable): MailMessage
 
 ### **Documentazione Correlata**
 - [README.md Modulo Notify](./README.md)
-- [Template Management](./template-management.md)
+- [Template Management](index.md)
 - [Best Practices](./best-practices.md)
 
 ### **Risorse Esterne**

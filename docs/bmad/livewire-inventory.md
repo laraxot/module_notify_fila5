@@ -105,14 +105,14 @@ Rischio residuo documentato: il flag `disable_database_notifications` è `true` 
 ## Riferimenti correlati (non SSoT, coerenti col verdetto)
 
 - [livewire-widget-architecture.md](./livewire-widget-architecture.md)
-- [livewire-widget-brainstorming.md](./livewire-widget-brainstorming.md)
+- [livewire-widget-brainstorming.md](#)
 - [livewire-widget-decision-log.md](./livewire-widget-decision-log.md)
 - [livewire-widget-epics.md](./livewire-widget-epics.md)
 - [livewire-widget-prd.md](./livewire-widget-prd.md)
-- [livewire-widget-product-brief.md](./livewire-widget-product-brief.md)
+- [livewire-widget-product-brief.md](#)
 - [livewire-widget-project-context.md](./livewire-widget-project-context.md)
 - [livewire-widget-tech-spec.md](./livewire-widget-tech-spec.md)
-- [livewire-widget-ux.md](./livewire-widget-ux.md)
+- [livewire-widget-ux.md](#)
 
 ## Successo
 

@@ -155,7 +155,7 @@ Before committing documentation changes, verify:
 
 - [Documentation Standards](../../../docs/documentation-standards-2.md)
 - [Module Development Guidelines](./module-development.md)
-- [Naming Conventions](./naming-conventions.md)
+- [Naming Conventions](../../../naming-conventions-1.md)
 
 ## Examples
 

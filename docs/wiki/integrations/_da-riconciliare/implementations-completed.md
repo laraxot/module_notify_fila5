@@ -442,7 +442,7 @@ Modules/<nome progetto>/
 ## 📞 SUPPORT & RESOURCES
 
 ### Documentation
-- **[GAP_ANALYSIS_IMPLEMENTATION.md](./gap-analysis-implementation-3.md)** - Piano completo
+- **[GAP_ANALYSIS_IMPLEMENTATION.md](gap-analysis-implementation.md)** - Piano completo
 - **[DOCUMENTATION_INDEX.md](./documentation-index.md)** - Indice generale
 - **[QUICK_START.md](./quick-start.md)** - Guida sviluppatori
 

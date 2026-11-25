@@ -337,7 +337,7 @@ ps aux | grep ollama
 ### Documentation
 - [Main Index](../../index.md)
 - [Conventions](../../conventions/README.md)
-- [Ollama Guide](../../ollama/optimization.md)
+- [Ollama Guide](../../index.md)
 - [Git Cleanup](../../gitattributes-cleanup.md)
 
 ### Tools

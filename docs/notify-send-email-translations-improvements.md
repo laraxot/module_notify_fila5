@@ -20,7 +20,7 @@ Documento che descrive la sistemazione completa dei file di traduzione per la fu
 - [Best Practices Traduzioni](/docs/translation-system-rules.md)
 - [Convenzioni PHP](/docs/php-best-practices.md)
 - [Regole Qualità Codice](/docs/code-quality-rules.md)
-- [Documentazione Sistema Notifiche](/laravel/Modules/Notify/docs/notification-system.md)
+- [Documentazione Sistema Notifiche](/laravel/Modules/Notify/docs/index.md)
 
 ## Problemi Identificati e Risolti
 

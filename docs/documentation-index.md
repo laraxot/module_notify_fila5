@@ -220,7 +220,7 @@ status: draft
 
 ### Quality Assurance
 - [PHPStan Configuration](./phpstan/README.md) - Analisi statica
-- [Testing Strategy](strategy.md) - Strategia testing
+- [Testing Strategy](index.md) - Strategia testing
 - [CI/CD Pipeline](./ci-cd/README.md) - Continuous integration
 
 ---
@@ -561,8 +561,8 @@ status: draft
 
 ### Quality Assurance
 - [PHPStan Configuration](./phpstan/README.md) - Analisi statica
-- [Testing Strategy](strategy.md) - Strategia testing
-- [Testing Strategy](./strategy.md) - Strategia testing
+- [Testing Strategy](index.md) - Strategia testing
+- [Testing Strategy](index.md) - Strategia testing
 - [CI/CD Pipeline](./ci-cd/README.md) - Continuous integration
 
 

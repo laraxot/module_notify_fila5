@@ -168,7 +168,7 @@ Creare una piattaforma digitale che connetta cittadini, amministrazioni pubblich
 - [API Documentation](./api-docs.md)
 - [Database Schema](./database-schema.md)
 - [Deployment Guide](./deployment.md)
-- [Security Guidelines](./security.md)
+- [Security Guidelines](security-analysis.md)
 
 ### Documentazione Business
 - [Business Requirements](./business-requirements.md)

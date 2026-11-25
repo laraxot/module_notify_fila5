@@ -308,7 +308,7 @@ Password: password
    - Tutti i file modificati
    - Problemi risolti
 
-3. **[Documentation Index](./documentation-index-3.md)**
+3. **[Documentation Index](documentation-index.md)**
    - Indice generale documentazione
    - Collegamenti a tutti i moduli
 

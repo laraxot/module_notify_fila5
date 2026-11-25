@@ -1,29 +1,14 @@
 ---
-title: "cleanup notify 2026 09 22.story"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-11-23
-qmd: "cleanup notify 2026 09 22.story"
-issues: []
-discussions: []
+title: "cleanup-notify-22.story.md (alias)"
+status: superseded
+superseded_by: "./cleanup-notify.story.md"
+type: alias
+updated: 2026-11-25
+qmd: "cleanup-notify-22.story.md alias superseded consolidate"
 ---
 
-# Story: Cleanup Notify Module
+# Alias (superseded)
 
-## BMAD Method Applied
-- **Scale**: Feature/module (Notify)
-- **Impact**: Notification system, Notify agents, Notification delivery
-- **Quality Gates**: PHPStan, Pint, Notification delivery logic
+Canonico: [`./cleanup-notify.story.md`](./cleanup-notify.story.md).
 
-## Tasks
-1. **Understand** — Review Notify module structure, Notify agents, notification delivery
-2. **Plan** — Identify notification delivery issues, optimize notification flow
-3. **Implement** — Fix notification delivery, remove duplicate notification agents
-4. **Verify** — Run `phpstan analyse Modules/Notify`, `pint`, `phpmd`
-5. **Document** — Update sprint-status.yaml, add to docs/bmad-stories
-
-## References
-- Notify/docs/architecture.md
-- Notify/docs/index-2.md
-- Notify/notification agents
+Questo path resta solo per link storici; non aggiungere contenuto qui.

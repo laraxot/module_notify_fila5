@@ -23,7 +23,7 @@ qmd: "deliverability email complete knowledge"
 | **Module Owner** | `Modules/Notify/docs/email/email-infrastructure-audit-and-runbook.md` | Audit & runbook | ✅ DONE |
 | **Module Owner** | `Modules/Notify/docs/stories/mail-server-send-receive.story.md` | Mail server story | ✅ DONE |
 | **Module Owner** | `Modules/Notify/docs/email/smtp-testing.md` | SMTP testing | ✅ DONE |
-| **Module Owner** | `Modules/Notify/docs/email/notifications.md` | Notifications | ✅ DONE |
+| **Module Owner** | `Modules/Notify/docs/index.md` | Notifications | ✅ DONE |
 | **Module Owner** | `Modules/Notify/docs/email/firebase.md` | Firebase | ✅ DONE |
 | **Module Owner** | `Modules/Notify/docs/bmad/stories/email-deliverability-setup.story.md` | BMAD story | ✅ DONE |
 

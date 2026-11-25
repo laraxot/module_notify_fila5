@@ -46,7 +46,7 @@ status: draft
 
 ## 🪮 **Ponytail audit**
 - 📋 **[Over-engineering audit](./ponytail-audit-over-engineering.md)** - SMS multi-driver, policy stub, remediation `.bak`.
-- 🧾 **[SMS Actions consolidation decision](./wiki/decisions/sms-actions-consolidation.md)** - Cosa è stato consolidato in `.bak`, cosa resta attivo (netfun/smsfactor raggiungibili da Filament `SendSmsPage`) e perché.
+- 🧾 **[SMS Actions consolidation decision](wiki/index.md)** - Cosa è stato consolidato in `.bak`, cosa resta attivo (netfun/smsfactor raggiungibili da Filament `SendSmsPage`) e perché.
 
 ## 🧹 **Manutenzione**
 - 🔄 **[Services → Actions debt](./wiki/concepts/notify-services-support-to-actions.md)** · [services.md](./services.md) · [merge bootstrap story](./stories/phpstan-merge-bootstrap.story.md)

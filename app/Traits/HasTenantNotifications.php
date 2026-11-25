@@ -9,12 +9,13 @@ use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\MorphMany;
 use Modules\Notify\Models\NotificationLog;
+use Modules\Notify\Models\TenantNotifiable;
 use Webmozart\Assert\Assert;
 
 /**
  * Notifiche tenant-aware: morph verso NotificationLog, scope `forTenant`, boot tenant_id.
  *
- * Consumer di dominio: {@see \Modules\Notify\Models\TenantNotifiable}.
+ * Consumer di dominio: {@see TenantNotifiable}.
  * Log multi-tenant (NotificationLog), non le database notifications Laravel.
  * Evitare di combinarlo con Illuminate\Notifications\Notifiable sullo stesso modello
  * (collisioni su notifications() / unreadNotifications()).

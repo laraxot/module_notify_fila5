@@ -37,7 +37,7 @@ discussions: []
 
 ## 📁 Files in This Directory
 
-- [svg-icons](svg-icons.md)
+- [svg-icons](#)
 
 ## 📂 Subdirectories
 

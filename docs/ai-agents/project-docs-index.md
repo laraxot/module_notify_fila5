@@ -3410,7 +3410,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/analisi-dettagliata-7.md` — Analisi Dettagliata del Modulo Notify - Parte 7: Manutenzione e Backup
 - `laravel/Modules/Notify/docs/analisi-dettagliata-8.md` — Analisi Dettagliata del Modulo Notify - Parte 8: Note Finali
 - `laravel/Modules/Notify/docs/analisi-dettagliata.md` — Analisi Dettagliata del Modulo Notify
-- `laravel/Modules/Notify/docs/analisi-miglioramenti-1.md` — Analisi e Miglioramenti Modulo Notify
+- `laravel/Modules/Notify/docs/analisi-miglioramenti-modulo-notify.md` — Analisi e Miglioramenti Modulo Notify
 - `laravel/Modules/Notify/docs/analisi-miglioramenti.md` — Analisi e Miglioramenti del Modulo Notify
 - `laravel/Modules/Notify/docs/analisi-completa.md` — Analisi Completa del Modulo Notify
 - `laravel/Modules/Notify/docs/analisi-dettagliata.md` — Analisi Dettagliata del Modulo Notify
@@ -3422,14 +3422,14 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/analisi-dettagliata-6.md` — Analisi Dettagliata del Modulo Notify - Parte 6: Monitoraggio e Analytics
 - `laravel/Modules/Notify/docs/analisi-dettagliata-7.md` — Analisi Dettagliata del Modulo Notify - Parte 7: Manutenzione e Backup
 - `laravel/Modules/Notify/docs/analisi-dettagliata-8.md` — Analisi Dettagliata del Modulo Notify - Parte 8: Note Finali
-- `laravel/Modules/Notify/docs/analisiettagliata-2.md` — Analisi Dettagliata del Modulo Notify - Parte 2: Modelli e Relazioni
-- `laravel/Modules/Notify/docs/analisiettagliata-3.md` — Analisi Dettagliata del Modulo Notify - Parte 3: Servizi Core
-- `laravel/Modules/Notify/docs/analisiettagliata-4.md` — Analisi Dettagliata del Modulo Notify - Parte 4: Integrazione con Filament
-- `laravel/Modules/Notify/docs/analisiettagliata-5.md` — Analisi Dettagliata del Modulo Notify - Parte 5: Testing
-- `laravel/Modules/Notify/docs/analisiettagliata-6.md` — Analisi Dettagliata del Modulo Notify - Parte 6: Monitoraggio e Analytics
-- `laravel/Modules/Notify/docs/analisiettagliata-7.md` — Analisi Dettagliata del Modulo Notify - Parte 7: Manutenzione e Backup
-- `laravel/Modules/Notify/docs/analisiettagliata-8.md` — Analisi Dettagliata del Modulo Notify - Parte 8: Note Finali
-- `laravel/Modules/Notify/docs/analisiettagliata.md` — Analisi Dettagliata del Modulo Notify
+- `laravel/Modules/Notify/docs/analisi-dettagliata-2.md` — Analisi Dettagliata del Modulo Notify - Parte 2: Modelli e Relazioni
+- `laravel/Modules/Notify/docs/analisi-dettagliata-3.md` — Analisi Dettagliata del Modulo Notify - Parte 3: Servizi Core
+- `laravel/Modules/Notify/docs/analisi-dettagliata-4.md` — Analisi Dettagliata del Modulo Notify - Parte 4: Integrazione con Filament
+- `laravel/Modules/Notify/docs/analisi-dettagliata-5.md` — Analisi Dettagliata del Modulo Notify - Parte 5: Testing
+- `laravel/Modules/Notify/docs/analisi-dettagliata-6.md` — Analisi Dettagliata del Modulo Notify - Parte 6: Monitoraggio e Analytics
+- `laravel/Modules/Notify/docs/analisi-dettagliata-7.md` — Analisi Dettagliata del Modulo Notify - Parte 7: Manutenzione e Backup
+- `laravel/Modules/Notify/docs/analisi-dettagliata-8.md` — Analisi Dettagliata del Modulo Notify - Parte 8: Note Finali
+- `laravel/Modules/Notify/docs/analisi-dettagliata.md` — Analisi Dettagliata del Modulo Notify
 - `laravel/Modules/Notify/docs/analysis-completa.md` — Analisi Completa del Modulo Notify
 - `laravel/Modules/Notify/docs/analysis-complete.md` — analysis-complete
 - `laravel/Modules/Notify/docs/analysis-detailed-1.md` — analysis-detailed-1
@@ -3440,29 +3440,29 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/analysis-detailed-6.md` — analysis-detailed-6
 - `laravel/Modules/Notify/docs/analysis-detailed-7.md` — analysis-detailed-7
 - `laravel/Modules/Notify/docs/analysis-detailed-8.md` — analysis-detailed-8
-- `laravel/Modules/Notify/docs/analysis-dettagliata-1.md` — Analisi Dettagliata del Modulo Notify - Parte 1: Architettura e Struttura
-- `laravel/Modules/Notify/docs/analysis-dettagliata-2.md` — Analisi Dettagliata del Modulo Notify - Parte 2: Modelli e Relazioni
-- `laravel/Modules/Notify/docs/analysis-dettagliata-3.md` — Analisi Dettagliata del Modulo Notify - Parte 3: Servizi Core
-- `laravel/Modules/Notify/docs/analysis-dettagliata-4.md` — Analisi Dettagliata del Modulo Notify - Parte 4: Integrazione con Filament
-- `laravel/Modules/Notify/docs/analysis-dettagliata-5.md` — Analisi Dettagliata del Modulo Notify - Parte 5: Testing
-- `laravel/Modules/Notify/docs/analysis-dettagliata-6.md` — Analisi Dettagliata del Modulo Notify - Parte 6: Monitoraggio e Analytics
-- `laravel/Modules/Notify/docs/analysis-dettagliata-7.md` — Analisi Dettagliata del Modulo Notify - Parte 7: Manutenzione e Backup
-- `laravel/Modules/Notify/docs/analysis-dettagliata-8.md` — Analisi Dettagliata del Modulo Notify - Parte 8: Note Finali
-- `laravel/Modules/Notify/docs/analysis-dettagliata.md` — Analisi Dettagliata del Modulo Notify
+- `laravel/Modules/Notify/docs/analisi-dettagliata-1.md` — Analisi Dettagliata del Modulo Notify - Parte 1: Architettura e Struttura
+- `laravel/Modules/Notify/docs/analisi-dettagliata-2.md` — Analisi Dettagliata del Modulo Notify - Parte 2: Modelli e Relazioni
+- `laravel/Modules/Notify/docs/analisi-dettagliata-3.md` — Analisi Dettagliata del Modulo Notify - Parte 3: Servizi Core
+- `laravel/Modules/Notify/docs/analisi-dettagliata-4.md` — Analisi Dettagliata del Modulo Notify - Parte 4: Integrazione con Filament
+- `laravel/Modules/Notify/docs/analisi-dettagliata-5.md` — Analisi Dettagliata del Modulo Notify - Parte 5: Testing
+- `laravel/Modules/Notify/docs/analisi-dettagliata-6.md` — Analisi Dettagliata del Modulo Notify - Parte 6: Monitoraggio e Analytics
+- `laravel/Modules/Notify/docs/analisi-dettagliata-7.md` — Analisi Dettagliata del Modulo Notify - Parte 7: Manutenzione e Backup
+- `laravel/Modules/Notify/docs/analysisettagliata-8.md` — Analisi Dettagliata del Modulo Notify - Parte 8: Note Finali
+- `laravel/Modules/Notify/docs/analysisettagliata.md` — Analisi Dettagliata del Modulo Notify
 - `laravel/Modules/Notify/docs/analysis-improvements.md` — Analisi e Miglioramenti del Modulo Notify
 - `laravel/Modules/Notify/docs/analysis.md` — Notify Module Analysis
-- `laravel/Modules/Notify/docs/analysisettagliata-2.md` — Analisi Dettagliata del Modulo Notify - Parte 2: Modelli e Relazioni
-- `laravel/Modules/Notify/docs/analysisettagliata-3.md` — Analisi Dettagliata del Modulo Notify - Parte 3: Servizi Core
-- `laravel/Modules/Notify/docs/analysisettagliata-4.md` — Analisi Dettagliata del Modulo Notify - Parte 4: Integrazione con Filament
-- `laravel/Modules/Notify/docs/analysisettagliata-5.md` — Analisi Dettagliata del Modulo Notify - Parte 5: Testing
-- `laravel/Modules/Notify/docs/analysisettagliata-6.md` — Analisi Dettagliata del Modulo Notify - Parte 6: Monitoraggio e Analytics
-- `laravel/Modules/Notify/docs/analysisettagliata-7.md` — Analisi Dettagliata del Modulo Notify - Parte 7: Manutenzione e Backup
+- `laravel/Modules/Notify/docs/analisi-dettagliata-2.md` — Analisi Dettagliata del Modulo Notify - Parte 2: Modelli e Relazioni
+- `laravel/Modules/Notify/docs/analisi-dettagliata-3.md` — Analisi Dettagliata del Modulo Notify - Parte 3: Servizi Core
+- `laravel/Modules/Notify/docs/analisi-dettagliata-4.md` — Analisi Dettagliata del Modulo Notify - Parte 4: Integrazione con Filament
+- `laravel/Modules/Notify/docs/analisi-dettagliata-5.md` — Analisi Dettagliata del Modulo Notify - Parte 5: Testing
+- `laravel/Modules/Notify/docs/analisi-dettagliata-6.md` — Analisi Dettagliata del Modulo Notify - Parte 6: Monitoraggio e Analytics
+- `laravel/Modules/Notify/docs/analisi-dettagliata-7.md` — Analisi Dettagliata del Modulo Notify - Parte 7: Manutenzione e Backup
 - `laravel/Modules/Notify/docs/analysisettagliata-8.md` — Analisi Dettagliata del Modulo Notify - Parte 8: Note Finali
 - `laravel/Modules/Notify/docs/analysisettagliata.md` — Analisi Dettagliata del Modulo Notify
 - `laravel/Modules/Notify/docs/appointment-field-naming-issues-1.md` — Appointment Field Naming Issues
 - `laravel/Modules/Notify/docs/appointment-field-naming-issues.md` — Appointment Field Naming Issues
 - `laravel/Modules/Notify/docs/appointment-field-namings.md` — Appointment Field Naming Issues
-- `laravel/Modules/Notify/docs/appointment-notifications-1.md` — Sistema di Notifica Appuntamenti - il progetto
+- `laravel/Modules/Notify/docs/appointment-notifications.md` — Sistema di Notifica Appuntamenti - il progetto
 - `laravel/Modules/Notify/docs/appointment-notifications.md` — Sistema di Notifica Appuntamenti - il progetto
 - `laravel/Modules/Notify/docs/approfondimento-completo-tailwind.md` — approfondimento-completo-tailwind
 - `laravel/Modules/Notify/docs/approfondimento-completo.md` — Approfondimento Completo Modulo Notify
@@ -3472,7 +3472,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/architecturals.md` — Pattern Architetturali per le Notifiche
 - `laravel/Modules/Notify/docs/architecture/config-structure.md` — Struttura di Configurazione nei Moduli
 - `laravel/Modules/Notify/docs/architecture/dto-structure-conventions.md` — Convenzioni per la Struttura dei DTO nel Modulo Notify
-- `laravel/Modules/Notify/docs/architecture/dto-structure-rules.md` — Regole per la Struttura dei DTO
+- `laravel/Modules/Notify/docs/dto-structure-rules.md` — Regole per la Struttura dei DTO
 - `laravel/Modules/Notify/docs/architecture/interface-structure-clarification.md` — Chiarimento sulla Struttura delle Interfacce
 - `laravel/Modules/Notify/docs/architecture/mail-templates-structure.md` — Struttura Template Email
 - `laravel/Modules/Notify/docs/architecture/sms-config-structure.md` — Struttura della Configurazione SMS
@@ -3480,7 +3480,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/architecture/structure-standards.md` — Standard di Struttura nel Modulo Notify
 - `laravel/Modules/Notify/docs/architecture/structure.md` — Modulo Notify
 - `laravel/Modules/Notify/docs/architecture/translation-file-structure-guide.md` — Guida alla Struttura dei File di Traduzione
-- `laravel/Modules/Notify/docs/architecture/translations-structure-template.md` — Template di Struttura per le Traduzioni
+- `laravel/Modules/Notify/docs/translations-structure-template.md` — Template di Struttura per le Traduzioni
 - `laravel/Modules/Notify/docs/architecture-rules.md` — Architectural Rules & Guidelines
 - `laravel/Modules/Notify/docs/architecture.md` — Notify Module Architecture
 - `laravel/Modules/Notify/docs/base-model.md` — BaseModel del Modulo Notify
@@ -3491,7 +3491,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/best-practices/filament-naming-conventions.md` — Convenzioni di Naming per Filament
 - `laravel/Modules/Notify/docs/best-practices/filament-template-conventions.md` — Convenzioni per Template Blade di Filament
 - `laravel/Modules/Notify/docs/best-practices/form-schema-conventions.md` — Convenzioni per i Form Schema
-- `laravel/Modules/Notify/docs/best-practices/inheritance-conventions.md` — Convenzioni di Ereditarietà
+- `laravel/Modules/Notify/docs/inheritance-conventions.md` — Convenzioni di Ereditarietà
 - `laravel/Modules/Notify/docs/best-practices/kdown-linking-conventions.md` — Convenzioni per i Collegamenti nei File Markdown
 - `laravel/Modules/Notify/docs/best-practices/laravel-path-conventions.md` — Convenzioni dei Path in Laravel e
 - `laravel/Modules/Notify/docs/best-practices/markdown-linking-conventions.md` — Convenzioni per i Collegamenti nei File Markdown
@@ -3500,16 +3500,16 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/best-practices/schema-conventions.md` — Schema Conventions in Notify Module
 - `laravel/Modules/Notify/docs/best-practices/translation-conventions-clarification.md` — Chiarimento sulle Convenzioni di Traduzione nel Modulo Notify
 - `laravel/Modules/Notify/docs/best-practices/translation-conventions.md` — Convenzioni per le Traduzioni del Modulo Notify
-- `laravel/Modules/Notify/docs/best-practices-1.md` — Best Practices Implementazione
+- `laravel/Modules/Notify/docs/best-practices-implementazione.md` — Best Practices Implementazione
 - `laravel/Modules/Notify/docs/best-practices.md` — Best Practices e Raccomandazioni
 - `laravel/Modules/Notify/docs/bulk-notification-action.md` — Bulk Notification Action
 - `laravel/Modules/Notify/docs/business-logic-overview.md` — Notify Module - Business Logic Overview
-- `laravel/Modules/Notify/docs/case-conflicts.md` — Case-Insensitive File Conflicts
+- `laravel/Modules/Notify/docs/cases.md` — Case-Insensitive File Conflicts
 - `laravel/Modules/Notify/docs/case-sensitivity-rules.md` — Case Sensitivity Rules - Notify Module
 - `laravel/Modules/Notify/docs/case-sensitivity.md` — Case Sensitivity Rules - Notify Module
 - `laravel/Modules/Notify/docs/cases.md` — Case-Insensitive File Conflicts
 - `laravel/Modules/Notify/docs/channel-vs-dto-provider-selection.md` — Analisi Architetturale: Selezione Provider nei Canali vs Data Transfer Objects
-- `laravel/Modules/Notify/docs/channel-vsto-provider-selection.md` — Analisi Architetturale: Selezione Provider nei Canali vs Data Transfer Objects
+- `laravel/Modules/Notify/docs/channel-vs-dto-provider-selection.md` — Analisi Architetturale: Selezione Provider nei Canali vs Data Transfer Objects
 - `laravel/Modules/Notify/docs/channel-vs-dto-provider-selection.md` — Analisi Architetturale: Selezione Provider nei Canali vs Data Transfer Objects
 - `laravel/Modules/Notify/docs/christmas-email-templates-v4-implementation.md` — Christmas Email Templates v4.0 - Implementation Report
 - `laravel/Modules/Notify/docs/class-inheritance-best-practices-1.md` — Best Practices per l'Ereditarietà delle Classi
@@ -3554,7 +3554,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/contacttypeenum-migration-best-practices.md` — ContactTypeEnum Migration Best Practices
 - `laravel/Modules/Notify/docs/contracts-architecture-1.md` — Architettura delle Interfacce (Contracts) in Notify
 - `laravel/Modules/Notify/docs/contracts-architecture.md` — Architettura delle Interfacce (Contracts) in Notify
-- `laravel/Modules/Notify/docs/correzioni-phpstan-completate-1.md` — Correzioni PHPStan Completate - Modulo Notify
+- `laravel/Modules/Notify/docs/correzioni-phpstan-completate-modulo-notify.md` — Correzioni PHPStan Completate - Modulo Notify
 - `laravel/Modules/Notify/docs/correzioni-phpstan-completate-2.md` — Risoluzione Conflitti Git e Correzione Errori PHPStan - Modulo Notify
 - `laravel/Modules/Notify/docs/correzioni-phpstan-completate-3.md` — correzioni-phpstan-completate-3
 - `laravel/Modules/Notify/docs/correzioni-phpstan-completate.md` — ✅ CORREZIONI PHPSTAN COMPLETATE - Modulo Notify
@@ -3570,7 +3570,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/database-mail-queue-1.md` — Deprecated
 - `laravel/Modules/Notify/docs/database-mail-queue.md` — Sistema di Code per Email - il progetto
 - `laravel/Modules/Notify/docs/database-mail-system-1.md` — Sistema di Gestione Email Basato su Database - il progetto
-- `laravel/Modules/Notify/docs/database-mail-system-tests-1.md` — Test del Sistema di Gestione Email - il progetto
+- `laravel/Modules/Notify/docs/database-mail-system-tests-test-sistema-gestione-email.md` — Test del Sistema di Gestione Email - il progetto
 - `laravel/Modules/Notify/docs/database-mail-system-tests.md` — Test del Sistema di Gestione Email - il progetto
 - `laravel/Modules/Notify/docs/database-mail-system.md` — Sistema di Gestione Email Basato su Database - il progetto
 - `laravel/Modules/Notify/docs/database-mail-templates-improvements.md` — Database Mail Templates Integration Ideas
@@ -3594,9 +3594,9 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/dry-violation.md` — ✅ DRY Violation Analysis - Risoluzione delle Cagatas Seasonal
 - `laravel/Modules/Notify/docs/dto-structure-conventions.md` — Convenzioni per la Struttura dei DTO nel Modulo Notify
 - `laravel/Modules/Notify/docs/dto-structure-rules.md` — Regole per la Struttura dei DTO
-- `laravel/Modules/Notify/docs/dto-structure.md` — Regole per la Struttura dei DTO
+- `laravel/Modules/Notify/docs/dto-structure-rules.md` — Regole per la Struttura dei DTO
 - `laravel/Modules/Notify/docs/dto-vs-factory-analysis.md` — Analisi: Logica di Selezione del Driver nel DTO vs Factory vs Canale
-- `laravel/Modules/Notify/docs/dto-vs-factory.md` — Analisi: Logica di Selezione del Driver nel DTO vs Factory vs Canale
+- `laravel/Modules/Notify/docs/dto-vs-factory-analysis.md` — Analisi: Logica di Selezione del Driver nel DTO vs Factory vs Canale
 - `laravel/Modules/Notify/docs/dto-structure-rules.md` — Regole per la Struttura dei DTO
 - `laravel/Modules/Notify/docs/dto-vs-factory-analysis.md` — Analisi: Logica di Selezione del Driver nel DTO vs Factory vs Canale
 - `laravel/Modules/Notify/docs/duplicate-files-to-remove.md` — File Duplicati da Eliminare - Modulo Notify
@@ -3623,7 +3623,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/email-monitoring.md` — Sistema Monitoraggio Email
 - `laravel/Modules/Notify/docs/email-notifications.md` — Sistema Notifiche Email - il progetto
 - `laravel/Modules/Notify/docs/email-plugins-analysis.md` — Analisi Plugin Email per Filament - il progetto
-- `laravel/Modules/Notify/docs/email-plugins.md` — Analisi Plugin Email per Filament - il progetto
+- `laravel/Modules/Notify/docs/email-plugins-analysis.md` — Analisi Plugin Email per Filament - il progetto
 - `laravel/Modules/Notify/docs/email-queue.md` — Sistema Code Email - il progetto
 - `laravel/Modules/Notify/docs/email-sending/attachments-usage-1.md` — Utilizzo Corretto degli Allegati nelle Email Spatie
 - `laravel/Modules/Notify/docs/email-sending/attachments-usage.md` — Utilizzo Corretto degli Allegati nelle Email Spatie
@@ -3663,10 +3663,10 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/errori-azione-netfun.md` — Analisi degli Errori in SendNetfunSMSAction
 - `laravel/Modules/Notify/docs/events.md` — Email Events
 - `laravel/Modules/Notify/docs/factory-advantages.md` — Analisi del Pattern Factory per la Selezione dei Provider SMS
-- `laravel/Modules/Notify/docs/factory-pattern-advantages-1.md` — Analisi del Pattern Factory per la Selezione dei Provider SMS
+- `laravel/Modules/Notify/docs/factory-advantages.md` — Analisi del Pattern Factory per la Selezione dei Provider SMS
 - `laravel/Modules/Notify/docs/factory-pattern-advantages.md` — Analisi del Pattern Factory per la Selezione dei Provider SMS
 - `laravel/Modules/Notify/docs/factory-pattern-analysis.md` — Analisi del Pattern Factory per le Notifiche
-- `laravel/Modules/Notify/docs/factory.md` — Analisi del Pattern Factory per le Notifiche
+- `laravel/Modules/Notify/docs/factory-pattern-analysis.md` — Analisi del Pattern Factory per le Notifiche
 - `laravel/Modules/Notify/docs/factory-pattern-analysis.md` — Analisi del Pattern Factory per le Notifiche
 - `laravel/Modules/Notify/docs/filament-4-migration-fixes.md` — Filament 3 to 4 Migration - Component Fixes
 - `laravel/Modules/Notify/docs/filament-4-migrationes.md` — Filament 3 to 4 Migration - Component Fixes
@@ -3705,7 +3705,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/filament4-migration.md` — Filament v4 Migration Complete - Notify Module
 - `laravel/Modules/Notify/docs/file-naming-rules.md` — Regole di Naming per File
 - `laravel/Modules/Notify/docs/file-naming.md` — Regole di Naming per File
-- `laravel/Modules/Notify/docs/firebase.md` — firebase
+- `laravel/Modules/Notify/docs/raw/root-import/firebase-1.md` — firebase
 - `laravel/Modules/Notify/docs/folio-volt-best-practices.md` — Laravel Folio + Volt - Best Practices and Patterns Analysis
 - `laravel/Modules/Notify/docs/form-schema-conventions-1.md` — Convenzioni per i Form Schema
 - `laravel/Modules/Notify/docs/form-schema-conventions.md` — Convenzioni per i Form Schema
@@ -3726,7 +3726,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/html2pdf/usage.md` — Utilizzo Base e Layout
 - `laravel/Modules/Notify/docs/implementation-guide.md` — Guida all'Implementazione dei Template Email
 - `laravel/Modules/Notify/docs/implementation-pratica.md` — Implementazione Pratica del Modulo Notify
-- `laravel/Modules/Notify/docs/implementation.md` — Guida all'Implementazione dei Template Email
+- `laravel/Modules/Notify/docs/implementation-guide.md` — Guida all'Implementazione dei Template Email
 - `laravel/Modules/Notify/docs/implementazione-pratica.md` — Implementazione Pratica del Modulo Notify
 - `laravel/Modules/Notify/docs/improved-email-templates.md` — Versione Migliorata: Filament Email Templates In-House
 - `laravel/Modules/Notify/docs/improvements-roadmap.md` — Notify Module - Improvements Roadmap
@@ -3756,10 +3756,10 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/lang-link.md` — Collegamento alle Traduzioni del Modulo Notify
 - `laravel/Modules/Notify/docs/laravel-path-conventions-1.md` — Convenzioni dei Path in Laravel e <nome progetto>
 - `laravel/Modules/Notify/docs/laravel-path-conventions.md` — Convenzioni dei Path in Laravel e
-- `laravel/Modules/Notify/docs/links.md` — links
+- `laravel/Modules/Notify/docs/raw/root-import/links-1.md` — links
 - `laravel/Modules/Notify/docs/locations-standards-1.md` — Standard di Posizionamento dei File in Notify
 - `laravel/Modules/Notify/docs/locations-standards.md` — Standard di Posizionamento dei File in Notify
-- `laravel/Modules/Notify/docs/login.md` — login
+- `laravel/Modules/Notify/docs/raw/root-import/login-1.md` — login
 - `laravel/Modules/Notify/docs/mail-layouts-guide-1.md` — Guida ai Layout Email nel Modulo Notify
 - `laravel/Modules/Notify/docs/mail-layouts-guide.md` — Guida ai Layout Email nel Modulo Notify
 - `laravel/Modules/Notify/docs/mail-layouts-theme-integration.md` — Mail Layouts - Integrazione con Sistema Temi
@@ -3830,7 +3830,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/migration-rules.md` — Regole per le Migrazioni nel Modulo Notify
 - `laravel/Modules/Notify/docs/migrations-changelog.md` — Changelog Migrazioni Notify Module
 - `laravel/Modules/Notify/docs/migrations.md` — Database Migrations
-- `laravel/Modules/Notify/docs/migrazione-filament-4.md` — Notify Module - Migrazione a Filament 5
+- `laravel/Modules/Notify/docs/migrazione-filament.md` — Notify Module - Migrazione a Filament 5
 - `laravel/Modules/Notify/docs/missing-features-analysis.md` — Analisi Funzionalità Mancanti - Modulo Notify
 - `laravel/Modules/Notify/docs/missing-features.md` — Analisi Funzionalità Mancanti - Modulo Notify
 - `laravel/Modules/Notify/docs/model-changes.md` — Modifiche al Modello MailTemplate
@@ -3899,7 +3899,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/notifications/sms-provider-configuration.md` — Configurazione Provider SMS per le Notifiche
 - `laravel/Modules/Notify/docs/notifications/telegram-notifications-guide.md` — Notifiche Telegram
 - `laravel/Modules/Notify/docs/notifications-system.md` — Sistema di Notifiche
-- `laravel/Modules/Notify/docs/notifications.md` — Errori Comuni nelle Notifiche
+- `laravel/Modules/Notify/docs/raw/root-import/notifications-1.md` — Errori Comuni nelle Notifiche
 - `laravel/Modules/Notify/docs/notify-send-email-translations-improvements.md` — Sistemazione e Miglioramenti File Traduzione send_email.php - Modulo Notify
 - `laravel/Modules/Notify/docs/notify-translation-guide-1.md` — Guida alle Traduzioni nel Modulo Notify
 - `laravel/Modules/Notify/docs/notify-translation-guide.md` — Guida alle Traduzioni nel Modulo Notify
@@ -3912,7 +3912,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/packages.md` — Pacchetti del Modulo Notify
 - `laravel/Modules/Notify/docs/path-and-interface-rules-1.md` — Regole di Percorso e Interfacce nel Modulo Notify
 - `laravel/Modules/Notify/docs/path-and-interface-rules.md` — Regole di Percorso e Interfacce nel Modulo Notify
-- `laravel/Modules/Notify/docs/path-and-interface.md` — Regole di Percorso e Interfacce nel Modulo Notify
+- `laravel/Modules/Notify/docs/path-and-interface-rules.md` — Regole di Percorso e Interfacce nel Modulo Notify
 - `laravel/Modules/Notify/docs/path-and-namespace-rules-1.md` — Regole per Path e Namespace nel Modulo Notify
 - `laravel/Modules/Notify/docs/path-and-namespace-rules.md` — Regole per Path e Namespace nel Modulo Notify
 - `laravel/Modules/Notify/docs/path-and-namespace.md` — Regole per Path e Namespace nel Modulo Notify
@@ -3965,7 +3965,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/provider-contracts-naming-1.md` — Convenzioni di Naming per i Contracts
 - `laravel/Modules/Notify/docs/provider-contracts-naming.md` — Convenzioni di Naming per i Contracts
 - `laravel/Modules/Notify/docs/providers/xotbaseserviceprovider.md` — XotBaseServiceProvider
-- `laravel/Modules/Notify/docs/psr4-namespace-fix.md` — Fix Namespace PSR-4 - Modulo Notify
+- `laravel/Modules/Notify/docs/psr4-namespace.md` — Fix Namespace PSR-4 - Modulo Notify
 - `laravel/Modules/Notify/docs/psr4-namespace-warnings.md` — PSR-4 Namespace Warnings - Modulo Notify
 - `laravel/Modules/Notify/docs/psr4-namespace.md` — Fix Namespace PSR-4 - Modulo Notify
 - `laravel/Modules/Notify/docs/push-notifications.md` — Push Notifications
@@ -4025,14 +4025,14 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/seasonal-email-templates.md` — Seasonal Email Templates - Guida Completa
 - `laravel/Modules/Notify/docs/seasonal-email-zen.md` — The Zen of Seasonal Emails
 - `laravel/Modules/Notify/docs/security-analysis.md` — Analisi della Sicurezza
-- `laravel/Modules/Notify/docs/security.md` — Analisi della Sicurezza
+- `laravel/Modules/Notify/docs/security-analysis.md` — Analisi della Sicurezza
 - `laravel/Modules/Notify/docs/send-email-fix.md` — Guida alla Correzione di SendEmail.php
 - `laravel/Modules/Notify/docs/send-email-translation-fix-1.md` — Fix Traduzioni File send_email.php - Modulo Notify
 - `laravel/Modules/Notify/docs/send-email-translation-fix.md` — Fix Traduzioni File send_email.php - Modulo Notify
 - `laravel/Modules/Notify/docs/send-email-translation-improvement-1.md` — Miglioramento File Traduzione send_email.php
 - `laravel/Modules/Notify/docs/send-email-translation-improvement.md` — Miglioramento File Traduzione send_email.php
 - `laravel/Modules/Notify/docs/send-email-translation.md` — Fix Traduzioni File send_email.php - Modulo Notify
-- `laravel/Modules/Notify/docs/send-email.md` — Guida alla Correzione di SendEmail.php
+- `laravel/Modules/Notify/docs/send-email-fix.md` — Guida alla Correzione di SendEmail.php
 - `laravel/Modules/Notify/docs/send-notification-bulk-action.md` — SendNotificationBulkAction - Implementazione Completa
 - `laravel/Modules/Notify/docs/send-push-notification-conflict-resolution.md` — Risoluzione conflitto git su SendPushNotification.php
 - `laravel/Modules/Notify/docs/send-push-notification-resolution.md` — Risoluzione conflitto git su SendPushNotification.php
@@ -4044,12 +4044,12 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/services.md` — Queueable Actions del Modulo Notify
 - `laravel/Modules/Notify/docs/sistema-notifiche.md` — Sistema Notifiche
 - `laravel/Modules/Notify/docs/slug-solutions-analysis.md` — Analisi Soluzioni per Slug in Filament
-- `laravel/Modules/Notify/docs/slug-solutions.md` — Analisi Soluzioni per Slug in Filament
+- `laravel/Modules/Notify/docs/slug-solutions-analysis.md` — Analisi Soluzioni per Slug in Filament
 - `laravel/Modules/Notify/docs/slug-solutions-analysis.md` — Analisi Soluzioni per Slug in Filament
 - `laravel/Modules/Notify/docs/sms/drivers/smsfactor/data-class.md` — SmsFactorData Class Documentation
 - `laravel/Modules/Notify/docs/sms-action-factory-analysis.md` — Analisi: Sostituzione Match con Formula nel SmsActionFactory
 - `laravel/Modules/Notify/docs/sms-action-factory-resolution.md` — Risoluzione dinamica vs match esplicito in SmsActionFactory
-- `laravel/Modules/Notify/docs/sms-action-factory.md` — Analisi: Sostituzione Match con Formula nel SmsActionFactory
+- `laravel/Modules/Notify/docs/sms-action-factory-analysis.md` — Analisi: Sostituzione Match con Formula nel SmsActionFactory
 - `laravel/Modules/Notify/docs/sms-actions-1.md` — Azioni SMS
 - `laravel/Modules/Notify/docs/sms-actions-pattern.md` — Pattern per le Azioni SMS
 - `laravel/Modules/Notify/docs/sms-actions.md` — Azioni SMS
@@ -4081,10 +4081,10 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/sms.md` — sms
 - `laravel/Modules/Notify/docs/sms-provider-architecture.md` — Architettura dei Provider SMS
 - `laravel/Modules/Notify/docs/smsriver-enum-translations.md` — Traduzioni SmsDriverEnum - Modulo Notify
-- `laravel/Modules/Notify/docs/smsriver-selection-specific.md` — Analisi Specifica: Validazione e Selezione Driver in SmsData
-- `laravel/Modules/Notify/docs/smsriver-selection.md` — Analisi: Spostamento Logica Selezione Driver in SmsData
+- `laravel/Modules/Notify/docs/sms-driver-selection-specific-analysis.md` — Analisi Specifica: Validazione e Selezione Driver in SmsData
+- `laravel/Modules/Notify/docs/sms-driver-selection-analysis.md` — Analisi: Spostamento Logica Selezione Driver in SmsData
 - `laravel/Modules/Notify/docs/smtp-testing-analysis.md` — Analisi del Sistema di Test SMTP
-- `laravel/Modules/Notify/docs/smtp-testing.md` — Analisi del Sistema di Test SMTP
+- `laravel/Modules/Notify/docs/smtp-testing-analysis.md` — Analisi del Sistema di Test SMTP
 - `laravel/Modules/Notify/docs/smtp-testing-analysis.md` — Analisi del Sistema di Test SMTP
 - `laravel/Modules/Notify/docs/spatie-database-mail-templates-deep-dive.md` — Spatie Laravel Database Mail Templates - Analisi Approfondita
 - `laravel/Modules/Notify/docs/spatie-database-mail-templates.md` — Integrazione con Spatie Laravel Database Mail Templates
@@ -4097,13 +4097,13 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/spatie-database-mail-templates.md` — Integrazione con Spatie Laravel Database Mail Templates
 - `laravel/Modules/Notify/docs/spatie-email-slug-proposal.md` — Proposta: Aggiunta Slug a SpatieEmail e MailTemplate
 - `laravel/Modules/Notify/docs/spatie-email-usage-guide.md` — Guida all'utilizzo di SpatieEmail
-- `laravel/Modules/Notify/docs/spatieatabase-mail-templates.md` — Integrazione con Spatie Laravel Database Mail Templates
+- `laravel/Modules/Notify/docs/spatie-database-mail-templates.md` — Integrazione con Spatie Laravel Database Mail Templates
 - `laravel/Modules/Notify/docs/spatieatabase-mail-templateseepive.md` — Spatie Laravel Database Mail Templates - Analisi Approfondita
 - `laravel/Modules/Notify/docs/standardized-sms-config-structure.md` — Struttura Standardizzata della Configurazione SMS
 - `laravel/Modules/Notify/docs/structure-standards-1.md` — Standard di Struttura nel Modulo Notify
 - `laravel/Modules/Notify/docs/structure-standards.md` — Standard di Struttura nel Modulo Notify
 - `laravel/Modules/Notify/docs/structure.md` — Modulo Notify
-- `laravel/Modules/Notify/docs/tailwind-best-practices-1.md` — Best Practices Implementazione Tailwind CSS nel Modulo Notify
+- `laravel/Modules/Notify/docs/tailwind-best-practices-implementazione-css-modulo-notify.md` — Best Practices Implementazione Tailwind CSS nel Modulo Notify
 - `laravel/Modules/Notify/docs/tailwind-best-practices.md` — Best Practices Implementazione Tailwind CSS nel Modulo Notify
 - `laravel/Modules/Notify/docs/tailwind-blade-components.md` — Esempi Pratici: Blade Components Tailwind per <nome progetto>
 - `laravel/Modules/Notify/docs/tailwind-components.md` — Componenti UI con Filament
@@ -4111,7 +4111,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/tailwind-css-webcrunch.md` — Tailwind CSS: Approfondimento Collezione Webcrunch
 - `laravel/Modules/Notify/docs/tailwind-email-system.md` — Sistema Email con Tailwind CSS nel Modulo Notify
 - `laravel/Modules/Notify/docs/tailwind-forms.md` — Form con Filament Components
-- `laravel/Modules/Notify/docs/tailwind-implementation-1.md` — Implementazione Tailwind CSS nel Modulo Notify
+- `laravel/Modules/Notify/docs/tailwind-implementation-implementazione-css-modulo-notify.md` — Implementazione Tailwind CSS nel Modulo Notify
 - `laravel/Modules/Notify/docs/tailwind-implementation.md` — Implementazione Tailwind CSS nel Modulo Notify
 - `laravel/Modules/Notify/docs/tailwind-layouts.md` — Layout con Filament Components
 - `laravel/Modules/Notify/docs/tailwind-notifications.md` — Sistema di Notifiche con Filament Components
@@ -4136,10 +4136,10 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/telegram-provider-architecture-1.md` — Architettura Telegram Provider per <nome progetto>
 - `laravel/Modules/Notify/docs/telegram-provider-architecture.md` — Architettura Telegram Provider per
 - `laravel/Modules/Notify/docs/telegram-sending-standard.md` — Standard per Invio Messaggi Telegram nel Modulo Notify
-- `laravel/Modules/Notify/docs/telegram.md` — telegram
+- `laravel/Modules/Notify/docs/raw/root-import/telegram-1.md` — telegram
 - `laravel/Modules/Notify/docs/telegram-channel.md` — Implementazione Canale Telegram
 - `laravel/Modules/Notify/docs/telegram-sending-standard.md` — Standard per Invio Messaggi Telegram nel Modulo Notify
-- `laravel/Modules/Notify/docs/template-improvement-roadmap.md` — Roadmap Implementazione Sistema Avanzato di Template Email
+- `laravel/Modules/Notify/docs/template-improvement.md` — Roadmap Implementazione Sistema Avanzato di Template Email
 - `laravel/Modules/Notify/docs/template-improvement.md` — Roadmap Implementazione Sistema Avanzato di Template Email
 - `laravel/Modules/Notify/docs/template-management-system-architecture.md` — Notification Template Management System
 - `laravel/Modules/Notify/docs/template-management.md` — Template Management
@@ -4174,7 +4174,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/translation-keys-best-practices.md` — Best Practices per le Chiavi di Traduzione
 - `laravel/Modules/Notify/docs/translation-keys-rules.md` — translation-keys-rules
 - `laravel/Modules/Notify/docs/translation-keys.md` — translation-keys
-- `laravel/Modules/Notify/docs/translation-standards-1.md` — Standard per le Traduzioni
+- `laravel/Modules/Notify/docs/translation-standards.md` — Standard per le Traduzioni
 - `laravel/Modules/Notify/docs/translation-standards-progress-1.md` — Progresso Standardizzazione Traduzioni
 - `laravel/Modules/Notify/docs/translation-standards-progress.md` — Progresso Standardizzazione Traduzioni
 - `laravel/Modules/Notify/docs/translation-standards.md` — Standard per le Traduzioni
@@ -4200,11 +4200,11 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/whatsapp-provider-architecture-1.md` — Architettura WhatsApp Provider per <nome progetto>
 - `laravel/Modules/Notify/docs/whatsapp-provider-architecture.md` — Architettura WhatsApp Provider per
 - `laravel/Modules/Notify/docs/whatsapp-sending-standard.md` — Standard per Invio Messaggi WhatsApp nel Modulo Notify
-- `laravel/Modules/Notify/docs/whatsapp.md` — whatsapp
+- `laravel/Modules/Notify/docs/raw/root-import/whatsapp-1.md` — whatsapp
 - `laravel/Modules/Notify/docs/xot-base-classes-analysis.md` — Analisi: Utilizzo delle Classi Base Xot
 - `laravel/Modules/Notify/docs/xot-base-classes-checklist.md` — Checklist: Verifica Classi Base Xot
 - `laravel/Modules/Notify/docs/xot-base-classes-convention.md` — Convenzioni per le Classi Base Xot
-- `laravel/Modules/Notify/docs/xot-base-classes.md` — Analisi: Utilizzo delle Classi Base Xot
+- `laravel/Modules/Notify/docs/xot-base-classes-analysis.md` — Analisi: Utilizzo delle Classi Base Xot
 - `laravel/Modules/Notify/docs/xot-base-classes-analysis.md` — Analisi: Utilizzo delle Classi Base Xot
 - `laravel/Modules/Notify/docs/xot-base-classes-checklist.md` — Checklist: Verifica Classi Base Xot
 - `laravel/Modules/Notify/docs/xot-base-classes-convention.md` — Convenzioni per le Classi Base Xot

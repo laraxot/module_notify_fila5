@@ -131,7 +131,7 @@ public function boot(): void
 ## Collegamenti
 - [Service Provider](../service-provider.md)
 - [Module Structure](../module-structure.md)
-- [Configuration](../configuration.md)
+- [Configuration](../index.md)
 
 ## Vedi Anche
 - [Laravel Service Providers](https://laravel.com/docs/providers)

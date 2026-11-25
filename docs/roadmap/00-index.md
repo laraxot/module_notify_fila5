@@ -15,9 +15,9 @@ discussions: []
 
 ## Indice
 
-- [Visione](vision.md)
+- [Visione](README.md)
 - [Fasi di sviluppo](phases.md)
-- [Checklist qualità](quality.md)
+- [Checklist qualità](README.md)
 - [Current State](01-current-state.md)
 - [Goals](02-goals.md)
 - [Workstreams](03-workstreams.md)

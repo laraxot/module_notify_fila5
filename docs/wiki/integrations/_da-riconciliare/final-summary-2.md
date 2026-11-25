@@ -306,7 +306,7 @@ di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
 
 ### Per API Developers
 - **API Documentation**: [API.md](./laravel/Modules/App/docs/api.md)
-- **Documentation Index**: [documentation-index.md](./documentation-index-3.md)
+- **Documentation Index**: [documentation-index.md](documentation-index.md)
 - **Slack**: #laraxot-dev
 
 ### Per Utenti

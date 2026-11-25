@@ -69,7 +69,7 @@ status: draft
 
 ### 📊 Reports
 - [Status Reports](./reports/README.md)
-- [Quality Reports](../../../roadmap/quality.md)
+- [Quality Reports](../../../roadmap/README.md)
 - [Performance Reports](./reports/performance.md)
 
 ---
