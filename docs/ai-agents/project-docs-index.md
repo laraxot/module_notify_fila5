@@ -2650,12 +2650,12 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Job/docs/troubleshooting.md` — troubleshooting
 - `laravel/Modules/Job/docs/user-interface.md` — user-interface
 - `laravel/Modules/Lang/README.md` — Lang Module
-- `laravel/Modules/Lang/docs/.github/links.md` — links
+- `laravel/Modules/Lang/docs/github/links.md` — links
 - `laravel/Modules/Lang/docs/00-index.md` — 📚 **Indice Documentazione Modulo Lang**
 - `laravel/Modules/Lang/docs/CHANGELOG.md` — Changelog
-- `laravel/Modules/Lang/docs/changelog.md` — Changelog
+- `laravel/Modules/Lang/docs/CHANGELOG.md` — Changelog
 - `laravel/Modules/Lang/docs/README.md` — Module Documentation
-- `laravel/Modules/Lang/docs/_integration/README.md` — readme
+- `laravel/Modules/Lang/docs/integration/README.md` — readme
 - `laravel/Modules/Lang/docs/_integration/filament.md` — filament
 - `laravel/Modules/Lang/docs/_integration/google-translate.md` — google_translate
 - `laravel/Modules/Lang/docs/_integration/links.md` — links
@@ -2682,8 +2682,8 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Lang/docs/case-conflicts.md` — Case-Insensitive File Conflicts
 - `laravel/Modules/Lang/docs/case-sensitivity-rules.md` — Case Sensitivity Rules - Lang Module
 - `laravel/Modules/Lang/docs/case-sensitivity.md` — Case Sensitivity Rules - Lang Module
-- `laravel/Modules/Lang/docs/cases.md` — Case-Insensitive File Conflicts
-- `laravel/Modules/Lang/docs/changelog.md` — Changelog
+- `laravel/Modules/Lang/docs/case-conflicts.md` — Case-Insensitive File Conflicts
+- `laravel/Modules/Lang/docs/CHANGELOG.md` — Changelog
 - `laravel/Modules/Lang/docs/cms-link.md` — Collegamento al Modulo Cms
 - `laravel/Modules/Lang/docs/common-translation-errors.md` — Errori comuni nei file di traduzione
 - `laravel/Modules/Lang/docs/common-translations.md` — Errori comuni nei file di traduzione
@@ -2957,8 +2957,8 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Lang/docs/traduzioni.md` — Traduzioni nel Progetto
 - `laravel/Modules/Lang/docs/translatable/best-practices.md` — Best Practices per Laravel Translatable
 - `laravel/Modules/Lang/docs/translatable/gestione-traduzioni-mancanti.md` — Gestione delle Traduzioni Mancanti con Spatie Laravel Translatable
-- `laravel/Modules/Lang/docs/translatable/gestione-translations-mancanti.md` — Gestione delle Traduzioni Mancanti con Spatie Laravel Translatable
-- `laravel/Modules/Lang/docs/translatable/implementation-nel-progetto.md` — Implementazione di Spatie Laravel Translatable nel Progetto
+- `laravel/Modules/Lang/docs/translatable/gestione-traduzioni-mancanti.md` — Gestione delle Traduzioni Mancanti con Spatie Laravel Translatable
+- `laravel/Modules/Lang/docs/translatable/implementazione-nel-progetto.md` — Implementazione di Spatie Laravel Translatable nel Progetto
 - `laravel/Modules/Lang/docs/translatable/implementazione-nel-progetto.md` — Implementazione di Spatie Laravel Translatable nel Progetto
 - `laravel/Modules/Lang/docs/translatable/index.md` — Spatie Laravel Translatable
 - `laravel/Modules/Lang/docs/translatable/json-content-translation.md` — Gestione Traduzioni Contenuti JSON
