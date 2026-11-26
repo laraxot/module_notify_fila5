@@ -314,3 +314,6 @@ docs/backups/
 docs/**/backups/
 .docs-archive/
 >>>>>>> .merge_file_8lqfg9
+
+# Indice vettoriale locale (non versionare)
+ruvector.db
