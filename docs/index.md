@@ -5,203 +5,59 @@ tags: [notify, docs]
 module: Notify
 created: 2026-07-20
 updated: 2026-11-23
-qmd: "notify documentazione index notify module documentation index readme frontmatter qmd search"
+qmd: "notify documentazione index notify module documentation"
 issues:
-  - "https://github.com/laraxot/module_notify_fila5/issues/56"
-discussions:
-  - "https://github.com/laraxot/module_notify_fila5/discussions/57"
+  - "https://github.com/laraxot/module_notify_fila5/issues/81"
 related:
   - ../README.md
-  - wiki/index.md
   - notifications/README.md
-  - integrations/README.md
-  - templates/README.md
+  - contracts/index.md
+  - adr/index.md
 ---
 # Notify Module Documentation
 
 ## Overview
-This document serves as the central index for the Notify module, providing guidance on managing notifications within a Laravel application. The Notify module handles various notification channels like email, SMS, and push notifications in a modular and reusable way.
+Indice centrale della documentazione del modulo Notify: notifiche
+multi-canale (email, SMS, WhatsApp, Telegram, push) in modo modulare
+e riusabile.
 
-## Key Principles
-1. **Modularity**: The Notify module is designed to be reusable across different projects, maintaining generic functionality.
-2. **Extensibility**: Allows for customization and addition of new notification channels without altering core code.
-3. **Reliability**: Ensures notifications are delivered through robust error handling and logging.
+## Principi chiave
+1. **Modularita'**: modulo riusabile tra progetti, funzionalita' generica.
+2. **Estendibilita'**: nuovi canali senza toccare il core.
+3. **Affidabilita'**: error handling e logging robusti.
 
-## Core Features
-- **Multi-Channel Notifications**: Supports email, SMS, WhatsApp, Telegram, and more.
-- **Template Management**: Provides a system for creating and managing notification templates.
-- **Configuration**: Offers flexible configuration options for different notification providers.
+## Indice
 
-## Implementation Guidelines
+- [Scopo](./scopo.md)
+- [Architettura](./architecture.md) · [struttura progetto](./project-structure.md)
+- [Sistema email database](./database-mail-system.md)
+- [Layout email](./mail-layouts-guide.md) · [migrazione template](./mail-template-migration-guide.md)
+- [Design email moderne](./modern-email-design-patterns.md)
+- [Provider di notifica](./notification-providers-guide.md)
+- [Configurazione SMS](./sms_config_structure.md)
+- [Spatie Email](./spatie-email-usage-guide.md)
+- [Traduzioni](./notify-translation-guide.md)
+- [Funzionalita' mancanti](./missing-features.md)
+- [Roadmap miglioramenti](./roadmap-miglioramenti.md)
+- [Changelog](./CHANGELOG.md)
 
-### 1. Module Structure
-- The Notify module follows a standard structure with directories for models, services, providers, and templates to ensure clarity and maintainability.
+## Canali di notifica
 
-### 2. Notification Channels
-- Implement various channels for sending notifications, ensuring each channel is configurable and extensible.
-  ```php
-  // Example Channel Configuration
-  return [
-      'sms' => [
-          'driver' => 'netfun',
-          'api_key' => env('SMS_API_KEY'),
-      ],
-  ];
-  ```
+- [Panoramica](./notifications/README.md) · [multi-canale](./notifications/multi_channel_notifications.md)
+- [SMS](./notifications/sms_implementation_details.md) · [Telegram](./notifications/telegram_notifications_guide.md)
 
-### 3. Templates
-- Use templates for consistent notification formatting across different channels.
+## Contratti e decisioni
 
-### 4. Error Handling
-- Implement robust error handling to manage failures in notification delivery.
+- [Contratti delle Action](./contracts/index.md) · [indice contratti](./contracts/INDEX.md)
+- [ADR](./adr/index.md)
 
-## Common Issues and Fixes
-- **Delivery Failures**: Ensure correct configuration of API keys and endpoints for each notification channel.
-- **Template Errors**: Verify template syntax and placeholders to avoid rendering issues.
-- **Performance Bottlenecks**: Use queueing for notification sending to prevent delays in user experience.
+## Story attive
 
-## Documentation and Updates
-- Document any custom implementations or new notification channels in the relevant documentation folder.
-- Update this index if new features or significant changes are introduced to the Notify module.
+- [Story attive](./stories/) — solo story in corso; le story chiuse sono in
+  `archive/docs-legacy/stories/`
 
-## Links to Related Documentation
-- [Architecture Overview](./architecture.md)
-- [Notification Channels Implementation](./notification-channels-implementation.md)
-- [Email Templates](./email-templates.md)
-- [SMS Implementation](./sms-implementation-2.md)
-- [Troubleshooting](./troubleshooting.md)
+## Archivio
 
-# Indice della Documentazione - Modulo Notify
-
-## Panoramica
-Questo documento serve come indice centrale per il modulo Notify, fornendo una guida per la gestione delle notifiche all'interno di un'applicazione Laravel. Il modulo Notify gestisce vari canali di notifica come email, SMS e push notifications in modo modulare e riutilizzabile.
-
-## Principi Chiave
-1. **Modularità**: Il modulo Notify è progettato per essere riutilizzabile in diversi progetti, mantenendo funzionalità generiche
-2. **Estensibilità**: Consente personalizzazione e aggiunta di nuovi canali di notifica senza alterare il codice principale
-3. **Affidabilità**: Garantisce la consegna delle notifiche attraverso gestione robusta degli errori e logging
-
-## Funzionalità Principali
-- **Notifiche Multi-Canale**: Supporta email, SMS, WhatsApp, Telegram e altro
-- **Gestione Template**: Fornisce un sistema per creare e gestire template di notifica
-- **Configurazione**: Offre opzioni di configurazione flessibili per diversi provider di notifica
-
-## Collegamenti Correlati
-- [Documentazione Generale <nome progetto>](../../../../docs/README.md)
-- [Collegamenti Documentazione](../../../../docs/collegamenti-documentazione.md)
-- [Standard di Documentazione](../../../../docs/documentation_standards.md)
-- [Modulo Xot](../../Xot/docs/README.md)
-- [Modulo Lang](../../Lang/docs/README.md)
-- [Modulo UI](../../UI/docs/README.md)
-
-## Categorie Principali
-
-### Architettura e Struttura
-- [README](../README.md) - Panoramica generale del modulo
-- [Architettura](./architecture.md) - Architettura generale del modulo
-- [Struttura](./structure.md) - Struttura delle directory e dei componenti
-- [Modelli](./models.md) - Documentazione dei modelli Eloquent
-- [Eventi](./events.md) - Eventi e listeners
-
-### Sistema Email
-- [Sistema Email Database](./database-mail-system.md) - Sistema di gestione delle email basato su database
-- [Code Email](./database-mail-queue.md) - Sistema di code per l'invio di email
-- [Template Email](./email-templates.md) - Struttura e utilizzo dei template email
-- [Best Practices Email](./email-best-practices.md) - Linee guida per le email
-- [Template Responsivi](./responsive-email-templates.md) - Implementazione di template email responsivi
-
-### Canali di Notifica
-- [Implementazione Canali](./notification-channels-implementation.md) - Implementazione dei canali di notifica
-- [SMS](./sms-implementation-2.md) - Implementazione del canale SMS
-- [WhatsApp](./whatsapp-channel.md) - Implementazione del canale WhatsApp
-- [Telegram](./telegram-channel.md) - Implementazione del canale Telegram
-
-### Filament UI
-- [Risorse Filament](./filament-resources.md) - Componenti Filament Resources
-- [Pagine Filament](./filament-pages.md) - Componenti Filament Pages
-- [Convenzioni Filament](./filament-extension-pattern.md) - Pattern di estensione per Filament
-
-### Configurazione
-- [Struttura Config](./config-structure.md) - Struttura dei file di configurazione
-- [Configurazione SMS](./sms-config-structure.md) - Struttura della configurazione SMS
-- [Principi di Configurazione](./configurations-usage-principles.md) - Principi per l'utilizzo delle configurazioni
-
-### Pattern e Architettura
-- [Pattern Factory](./factory-pattern-analysis.md) - Analisi del pattern Factory
-- [Risoluzione Dinamica delle Classi](./dynamic-class-resolution.md) - Pattern di risoluzione dinamica delle classi
-- [Queueable Actions](./queueable-action.md) - Utilizzo di Spatie Queueable Actions
-
-### Standard e Traduzioni
-- [Convenzioni di Naming](./naming-conventions.md) - Standard per i nomi di file e classi
-- [Traduzioni](./translations.md) - Sistema di traduzioni
-- [Standard Traduzioni](./translation-standards-2.md) - Standard per le chiavi di traduzione
-
-### Testing e Qualità
-- [PHPStan Level 10](./phpstan_level10_fixes.md) - Correzioni per PHPStan Level 10
-- [Testing](./testing.md) - Strategie e approcci per il testing
-
-## Linee Guida per l'Implementazione
-
-### 1. Struttura del Modulo
-Il modulo Notify segue una struttura standard con directory per modelli, servizi, provider e template per garantire chiarezza e manutenibilità.
-
-### 2. Canali di Notifica
-Implementare vari canali per l'invio di notifiche, assicurandosi che ogni canale sia configurabile ed estensibile.
-```php
-// Esempio Configurazione Canale
-return [
-    'sms' => [
-        'driver' => 'netfun',
-        'api_key' => env('SMS_API_KEY'),
-    ],
-];
-```
-
-### 3. Template
-Utilizzare template per una formattazione coerente delle notifiche attraverso diversi canali.
-
-### 4. Gestione Errori
-Implementare una gestione robusta degli errori per gestire i fallimenti nella consegna delle notifiche.
-
-## Problemi Comuni e Soluzioni
-- **Fallimenti di Consegna**: Assicurarsi della corretta configurazione di chiavi API e endpoint per ogni canale di notifica
-- **Errori Template**: Verificare sintassi template e placeholder per evitare problemi di rendering
-- **Colli di Bottiglia Performance**: Utilizzare il queueing per l'invio di notifiche per prevenire ritardi nell'esperienza utente
-
-## Documentazione e Aggiornamenti
-- Documentare qualsiasi implementazione personalizzata o nuovi canali di notifica nella cartella di documentazione pertinente
-- Aggiornare questo indice se vengono introdotte nuove funzionalità o modifiche significative al modulo Notify
-
-## Sottocartelle
-
-### Mail Templates
-- [Index](./mail-templates/index.md) - Indice della documentazione sui template email
-- [Implementazione Slug](./mail-templates/mail-template-slug-implementation-2.md) - Implementazione del campo slug
-
-### Notifications
-- [Index](./notifications/index.md) - Indice della documentazione sulle notifiche
-
-## Collegamenti alla Documentazione Correlata
-- [Panoramica Architettura](./architecture.md)
-- [Implementazione Canali Notifica](./notification-channels-implementation.md)
-- [Template Email](./email-templates.md)
-- [Implementazione SMS](./sms-implementation-2.md)
-- [Troubleshooting](./troubleshooting.md)
-
-## Note sulla Manutenzione
-Questa documentazione viene aggiornata regolarmente. Prima di apportare modifiche al codice, consultare la documentazione pertinente e aggiornare i documenti correlati.
-
-Ultimo aggiornamento: 14 Maggio 2025
-
-## Risoluzione Conflitti e Standard
-- **Gennaio 2025**: Risoluzione sistematica di tutti i conflitti Git nei file di documentazione:
-  - `index.md` - Unificato contenuto italiano e inglese mantenendo struttura completa
-  - `database-mail-queue.md` - Rimossi marcatori conflitto, aggiornati path di sistema
-  - `database-mail-system.md` - Puliti conflitti nelle sezioni bash e riferimenti
-  - `database-mail.md` - Risolti conflitti nei template e riferimenti esterni
-- Il file `lang/it/notify_theme.php` è stato risolto manualmente mantenendo PSR-12, strict_types, array short syntax e solo chiavi effettive, come richiesto dagli standard PHPStan livello 10.
-- Il file `NOTIFICATION_CHANNELS_IMPLEMENTATION.md` è stato risolto manualmente mantenendo la versione più aggiornata e coerente con le best practice architetturali del modulo Notify.
-- **Filosofia di risoluzione**: Approccio olistico con analisi manuale approfondita, mantenimento integrità architetturale, documentazione bidirezionale aggiornata
-- Vedi anche: [../../../../docs/README.md](../../../../docs/README.md)
-- Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
+Documentazione storica, generata e di sessione archiviata fuori da `docs/`:
+`archive/docs-legacy/` (ai-agents, wiki, project_docs, phpstan, mail-templates,
+project, github, report e appunti). Vedi `archive/docs-legacy/README.md`.
