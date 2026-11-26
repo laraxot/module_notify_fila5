@@ -60,4 +60,4 @@ contratto nello stesso commit.
 ## Indice e template
 
 - [INDEX](index.md) — tabella operativa operazione, contratto, classe, invarianti; copertura e backlog.
-- [Template di contratto](template.md) — scheletro con le sei sezioni e la tabella degli invarianti, da copiare per una nuova Action.
+- [Template di contratto](../../../Xot/docs/contracts/behavioral-contract-template.md) — scheletro con le sei sezioni e la tabella degli invarianti, da copiare per una nuova Action.

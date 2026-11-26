@@ -13,15 +13,9 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_iuSNv1
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
->>>>>>> .merge_file_d99wOe
 ---
 # Notify Module Wiki Index
 

@@ -13,15 +13,9 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_JwYzlz
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
->>>>>>> .merge_file_PbETzE
 ---
 # Indice Documentazione Template Email
 
@@ -29,13 +23,7 @@ related:
 - [Indice Documentazione Notify](../index.md)
 - [README Modulo Notify](../README.md)
 - [Sistema Email](../database-mail-system.md)
-<<<<<<< .merge_file_JwYzlz
 - [Template Email](../email_templates.md)
-- [Documentazione Generale ](../../../../../../docs/readme.md)
-- [Documentazione Generale <nome progetto>](../../../../../../docs/readme.md)
-=======
-- [Template Email](../email-templates.md)
->>>>>>> .merge_file_PbETzE
 - [Documentazione Generale ](../../../../../../docs/README.md)
 - [Documentazione Generale <nome progetto>](../../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../../docs/collegamenti-documentazione.md)

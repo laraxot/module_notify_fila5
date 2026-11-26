@@ -4,13 +4,8 @@ type: index
 tags: [notify, docs, ai-agents, split, claude]
 module: Notify
 created: 2026-07-20
-<<<<<<< .merge_file_bz9lNY
-updated: 2026-07-20
-qmd: "notify documentazione ai agents split claude index laravel boost guidelines (../../../../docs/claude.md) index index readme frontmatter qmd search"
-=======
 updated: 2026-11-23
 qmd: "notify documentazione ai agents split claude index laravel boost guidelines claude.md index index readme frontmatter qmd search"
->>>>>>> .merge_file_VEtD7G
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
 discussions:
@@ -18,15 +13,9 @@ discussions:
 related:
   - ../../../README.md
   - ../../../wiki/index.md
-<<<<<<< .merge_file_bz9lNY
-  - ../../../notifications/readme.md
-  - ../../../integrations/readme.md
-  - ../../../templates/readme.md
-=======
   - ../../../notifications/README.md
   - ../../../integrations/README.md
   - ../../../templates/README.md
->>>>>>> .merge_file_VEtD7G
 ---
 # Laravel Boost Guidelines (CLAUDE.md) Index
 

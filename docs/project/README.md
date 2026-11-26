@@ -13,15 +13,9 @@ discussions:
 related:
   - ../index.md
   - ../wiki/index.md
-<<<<<<< .merge_file_TGLQ6f
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
->>>>>>> .merge_file_LQbT9Q
 ---
 # 📁 Project Documentation Index
 

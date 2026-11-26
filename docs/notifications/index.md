@@ -22,14 +22,7 @@ status: draft
 
 ## Collegamenti Correlati
 - [Indice Documentazione Notify](../index.md)
-<<<<<<< .merge_file_zglGXj
-- [README Modulo Notify](../readme.md)
-- [Documentazione Generale <nome progetto>](../../../../../../docs/readme.md)
-- [README Modulo Notify](../README.md)
-- [Documentazione Generale <nome progetto>](../../../../../../docs/README.md)
-=======
 - [README Modulo Notify](../../README.md)
->>>>>>> .merge_file_vhpmE2
 - [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../../docs/collegamenti-documentazione.md)
 

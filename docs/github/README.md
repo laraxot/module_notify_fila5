@@ -77,10 +77,6 @@ Alcuni file di documentazione facevano riferimento a directory del database con 
 
 #### References
 - [Database Naming Convention](../conventions/database-naming.md)
-<<<<<<< .merge_file_XX4RSw
-- [AGENTS.md](../../AGENTS.md)
-=======
->>>>>>> .merge_file_UU7KXC
 - [AGENTS.md](../agents.md)
 
 ---

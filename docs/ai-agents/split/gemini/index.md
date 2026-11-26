@@ -1,9 +1,5 @@
 ---
-<<<<<<< .merge_file_Vu0uSm
-title: "Gemini AI Guidelines (../../../../laravel/GEMINI.md) Index"
-=======
 title: "Gemini AI Guidelines (gemini.md) Index"
->>>>>>> .merge_file_ByRgeq
 type: index
 tags: [notify, docs, ai-agents, split, gemini]
 module: Notify
@@ -17,29 +13,13 @@ discussions:
 related:
   - ../../../README.md
   - ../../../wiki/index.md
-<<<<<<< .merge_file_Vu0uSm
-  - ../../../notifications/readme.md
-  - ../../../integrations/readme.md
-  - ../../../templates/readme.md
----
-# Gemini AI Guidelines (../../../../laravel/gemini.md) Index
-
-**Source**: [`laravel/../../../../laravel/GEMINI.md`](../../../../../../laravel/../../../../laravel/GEMINI.md) (581 lines)  
-**Source**: [`laravel/../../../../laravel/gemini.md`](../../../../../../laravel/../../../../laravel/gemini.md) (581 lines)  
----
-# Gemini AI Guidelines (../../../../laravel/gemini.md) Index
-
-**Source**: [`laravel/../../../../laravel/GEMINI.md`](../../../../../../laravel/../../../../laravel/GEMINI.md) (581 lines)  
-**Source**: [`laravel/../../../../laravel/gemini.md`](../../../../../../laravel/../../../../laravel/gemini.md) (581 lines)  
-=======
   - ../../../notifications/README.md
   - ../../../integrations/README.md
   - ../../../templates/README.md
 ---
 # Gemini AI Guidelines (gemini.md) Index
 
-**Source**: [`laravel/GEMINI.md`](../../../../../../gemini.md) (581 lines)  
->>>>>>> .merge_file_ByRgeq
+**Source**: [`laravel/GEMINI.md`](../../../../../../GEMINI.md) (581 lines)  
 **Split Into**: 13 focused files  
 **Last Updated**: 2026-04-11  
 
@@ -100,21 +80,14 @@ related:
 
 ### Bidirectional Links
 - ← Back to [Main AI Docs Index](../index.md)
-- ← Back to [laravel/gemini.md](../../../../../../gemini.md) (original source)
+- ← Back to [laravel/GEMINI.md](../../../../../../GEMINI.md) (original source)
 - ← Back to [Project Docs](../../../index.md)
 
 ---
 
 ## Usage
 
-<<<<<<< .merge_file_Vu0uSm
-These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/../../../../laravel/GEMINI.md`](../../../../../../laravel/../../../../laravel/GEMINI.md).
-These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/../../../../laravel/gemini.md`](../../../../../../laravel/../../../../laravel/gemini.md).
-These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/../../../../laravel/GEMINI.md`](../../../../../../laravel/../../../../laravel/GEMINI.md).
-These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/../../../../laravel/gemini.md`](../../../../../../laravel/../../../../laravel/gemini.md).
-=======
-These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/GEMINI.md`](../../../../../../gemini.md).
->>>>>>> .merge_file_ByRgeq
+These guidelines are loaded by Gemini AI for Laravel development context. For manual reference, see the original [`laravel/GEMINI.md`](../../../../../../GEMINI.md).
 
 ---
 

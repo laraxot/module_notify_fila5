@@ -13,15 +13,9 @@ discussions:
 related:
   - ../README.md
   - wiki/index.md
-<<<<<<< .merge_file_hoqBuW
-  - notifications/readme.md
-  - integrations/readme.md
-  - templates/readme.md
-=======
   - notifications/README.md
   - integrations/README.md
   - templates/README.md
->>>>>>> .merge_file_RZxPK4
 ---
 # Notify Module Documentation
 
@@ -71,21 +65,12 @@ This document serves as the central index for the Notify module, providing guida
 - Update this index if new features or significant changes are introduced to the Notify module.
 
 ## Links to Related Documentation
-<<<<<<< .merge_file_hoqBuW
-- [Architecture Overview](./ARCHITECTURE.md)
-- [Notification Channels Implementation](./NOTIFICATION_CHANNELS_IMPLEMENTATION.md)
-- [Email Templates](./EMAIL_TEMPLATES.md)
-- [SMS Implementation](./SMS_IMPLEMENTATION.md)
-- [Troubleshooting](./TROUBLESHOOTING.md)
-- [Architecture Overview](./architecture.md)
-=======
 - [Architecture Overview](./architecture.md)
 - [Notification Channels Implementation](./notification-channels-implementation.md)
 - [Email Templates](./email-templates.md)
 - [SMS Implementation](./sms-implementation-2.md)
 - [Troubleshooting](./troubleshooting.md)
 
->>>>>>> .merge_file_RZxPK4
 # Indice della Documentazione - Modulo Notify
 
 ## Panoramica
@@ -102,12 +87,7 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 - **Configurazione**: Offre opzioni di configurazione flessibili per diversi provider di notifica
 
 ## Collegamenti Correlati
-<<<<<<< .merge_file_hoqBuW
-- [Documentazione Generale SaluteOra](../../../../docs/README.md)
-- [Documentazione Generale PTV](../../../../docs/README.md)
-=======
 - [Documentazione Generale <nome progetto>](../../../../docs/README.md)
->>>>>>> .merge_file_RZxPK4
 - [Collegamenti Documentazione](../../../../docs/collegamenti-documentazione.md)
 - [Standard di Documentazione](../../../../docs/documentation_standards.md)
 - [Modulo Xot](../../Xot/docs/README.md)
@@ -131,17 +111,10 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 - [Template Responsivi](./responsive-email-templates.md) - Implementazione di template email responsivi
 
 ### Canali di Notifica
-<<<<<<< .merge_file_hoqBuW
-- [Implementazione Canali](./NOTIFICATION_CHANNELS_IMPLEMENTATION.md) - Implementazione dei canali di notifica
-- [SMS](./SMS_IMPLEMENTATION.md) - Implementazione del canale SMS
-- [WhatsApp](./WHATSAPP_CHANNEL.md) - Implementazione del canale WhatsApp
-- [Telegram](./TELEGRAM_CHANNEL.md) - Implementazione del canale Telegram
-=======
 - [Implementazione Canali](./notification-channels-implementation.md) - Implementazione dei canali di notifica
 - [SMS](./sms-implementation-2.md) - Implementazione del canale SMS
 - [WhatsApp](./whatsapp-channel.md) - Implementazione del canale WhatsApp
 - [Telegram](./telegram-channel.md) - Implementazione del canale Telegram
->>>>>>> .merge_file_RZxPK4
 
 ### Filament UI
 - [Risorse Filament](./filament-resources.md) - Componenti Filament Resources
@@ -164,12 +137,7 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 - [Standard Traduzioni](./translation-standards-2.md) - Standard per le chiavi di traduzione
 
 ### Testing e Qualità
-<<<<<<< .merge_file_hoqBuW
-- [PHPStan Level 10](./PHPSTAN_LEVEL10_FIXES.md) - Correzioni per PHPStan Level 10
-- [Testing](./TESTING.md) - Strategie e approcci per il testing
-=======
 - [PHPStan Level 10](./phpstan_level10_fixes.md) - Correzioni per PHPStan Level 10
->>>>>>> .merge_file_RZxPK4
 - [Testing](./testing.md) - Strategie e approcci per il testing
 
 ## Linee Guida per l'Implementazione
@@ -203,13 +171,6 @@ Implementare una gestione robusta degli errori per gestire i fallimenti nella co
 ## Documentazione e Aggiornamenti
 - Documentare qualsiasi implementazione personalizzata o nuovi canali di notifica nella cartella di documentazione pertinente
 - Aggiornare questo indice se vengono introdotte nuove funzionalità o modifiche significative al modulo Notify
-<<<<<<< .merge_file_hoqBuW
-## Documentazione e Aggiornamenti
-## Documentazione e Aggiornamenti
-## Documentazione e Aggiornamenti
-## Documentazione e Aggiornamenti
-=======
->>>>>>> .merge_file_RZxPK4
 
 ## Sottocartelle
 
@@ -218,19 +179,6 @@ Implementare una gestione robusta degli errori per gestire i fallimenti nella co
 - [Implementazione Slug](./mail-templates/mail-template-slug-implementation-2.md) - Implementazione del campo slug
 
 ### Notifications
-<<<<<<< .merge_file_hoqBuW
-- [Index](./notifications/INDEX.md) - Indice della documentazione sulle notifiche
-
-## Collegamenti alla Documentazione Correlata
-- [Panoramica Architettura](./ARCHITECTURE.md)
-- [Implementazione Canali Notifica](./NOTIFICATION_CHANNELS_IMPLEMENTATION.md)
-- [Template Email](./EMAIL_TEMPLATES.md)
-- [Implementazione SMS](./SMS_IMPLEMENTATION.md)
-- [Troubleshooting](./TROUBLESHOOTING.md)
-
-## Collegamenti alla Documentazione Correlata
-- [Panoramica Architettura](./architecture.md)
-=======
 - [Index](./notifications/index.md) - Indice della documentazione sulle notifiche
 
 ## Collegamenti alla Documentazione Correlata
@@ -239,24 +187,12 @@ Implementare una gestione robusta degli errori per gestire i fallimenti nella co
 - [Template Email](./email-templates.md)
 - [Implementazione SMS](./sms-implementation-2.md)
 - [Troubleshooting](./troubleshooting.md)
->>>>>>> .merge_file_RZxPK4
 
 ## Note sulla Manutenzione
 Questa documentazione viene aggiornata regolarmente. Prima di apportare modifiche al codice, consultare la documentazione pertinente e aggiornare i documenti correlati.
 
 Ultimo aggiornamento: 14 Maggio 2025
 
-<<<<<<< .merge_file_hoqBuW
-## Risoluzione conflitti e standard
-- Il file `lang/it/notify_theme.php` è stato risolto manualmente mantenendo PSR-12, strict_types, array short syntax e solo chiavi effettive, come richiesto dagli standard PHPStan livello 10.
-- Il file `NOTIFICATION_CHANNELS_IMPLEMENTATION.md` è stato risolto manualmente mantenendo la versione più aggiornata e coerente con le best practice architetturali del modulo Notify.
-- Vedi anche: [../../../../docs/README.md](../../../../docs/README.md)
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-## Note sulla Manutenzione
-Questa documentazione viene aggiornata regolarmente. Prima di apportare modifiche al codice, consultare la documentazione pertinente e aggiornare i documenti correlati.
-
-=======
->>>>>>> .merge_file_RZxPK4
 ## Risoluzione Conflitti e Standard
 - **Gennaio 2025**: Risoluzione sistematica di tutti i conflitti Git nei file di documentazione:
   - `index.md` - Unificato contenuto italiano e inglese mantenendo struttura completa
@@ -267,22 +203,5 @@ Questa documentazione viene aggiornata regolarmente. Prima di apportare modifich
 - Il file `NOTIFICATION_CHANNELS_IMPLEMENTATION.md` è stato risolto manualmente mantenendo la versione più aggiornata e coerente con le best practice architetturali del modulo Notify.
 - **Filosofia di risoluzione**: Approccio olistico con analisi manuale approfondita, mantenimento integrità architetturale, documentazione bidirezionale aggiornata
 - Vedi anche: [../../../../docs/README.md](../../../../docs/README.md)
-<<<<<<< .merge_file_hoqBuW
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-*Ultimo aggiornamento: Gennaio 2025*
-*Ultimo aggiornamento: Gennaio 2025*
-*Ultimo aggiornamento: Gennaio 2025*
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni"
-
-*Ultimo aggiornamento: Gennaio 2025*
 - Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
-*Ultimo aggiornamento: Gennaio 2025*
-- Vedi anche: [../../../../docs/README.md](../../../../docs/README.md)
-*Ultimo aggiornamento: Gennaio 2025*
-*Ultimo aggiornamento: Gennaio 2025*
-*Ultimo aggiornamento: Gennaio 2025*
-=======
-- Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
->>>>>>> .merge_file_RZxPK4

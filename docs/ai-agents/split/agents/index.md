@@ -13,19 +13,6 @@ discussions:
 related:
   - ../../../README.md
   - ../../../wiki/index.md
-<<<<<<< .merge_file_Gk0gQk
-  - ../../../notifications/readme.md
-  - ../../../integrations/readme.md
-  - ../../../templates/readme.md
----
-# BMad Agents Index
-
-**Source**: [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md) (lines 40-904)  
-**Source**: [`../../../../agents.md`](../../../../../../../../../../agents.md) (lines 40-904)  
-**Source**: [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md) (lines 40-904)  
-**Source**: [`../../../../agents.md`](../../../../../../../../../../agents.md) (lines 40-904)  
-**Source**: [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md) (lines 40-904)  
-=======
   - ../../../notifications/README.md
   - ../../../integrations/README.md
   - ../../../templates/README.md
@@ -33,7 +20,6 @@ related:
 # BMad Agents Index
 
 **Source**: [`AGENTS.md`](../../../agents.md) (lines 40-904)  
->>>>>>> .merge_file_4qmdGh
 **Total Agents**: 10  
 **Last Updated**: 2026-04-11  
 
@@ -80,15 +66,7 @@ To activate an agent, mention their ID or name in your request:
 - "Use Product Manager to create a PRD..."
 - "As dev, implement the story..."
 
-<<<<<<< .merge_file_Gk0gQk
-For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md).
-For full agent definitions, see the original [`../../../../agents.md`](../../../../../../../../../../agents.md).
-For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md).
-For full agent definitions, see the original [`../../../../agents.md`](../../../../../../../../../../agents.md).
-For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md).
-=======
 For full agent definitions, see the original [`AGENTS.md`](../../../agents.md).
->>>>>>> .merge_file_4qmdGh
 
 ---
 

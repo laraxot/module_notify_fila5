@@ -13,15 +13,9 @@ discussions:
 related:
   - ../index.md
   - ../wiki/index.md
-<<<<<<< .merge_file_3TPaDM
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - README.md
->>>>>>> .merge_file_5Mfc5P
 ---
 # Template Email
 
