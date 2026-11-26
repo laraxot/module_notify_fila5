@@ -1,8 +1,8 @@
 ---
-qmd: "Sessione Analisi Homepage"
+qmd: "sessione analisi homepage"
 issues: []
 discussions: []
-title: "Sessione Analisi Homepage"
+title: "Sessione Completata - Homepage Analysis & Documentation"
 module: notify
 type: integration
 tags: [integrations, modules, notify]
@@ -192,23 +192,12 @@ Themes/Sixteen/resources/views/
 ## 📚 Risorse
 
 ### Documentazione
-<<<<<<< .merge_file_ZfSrZk
-<<<<<<< .merge_file_vF0OtC
-=======
-<<<<<<< .merge_file_SPHihJ
->>>>>>> .merge_file_dun512
 - [Analisi Visiva](docs/screenshots/homepage/ANALISI_VISIVA.md)
 - [Screenshot Analysis](docs/screenshots/homepage/SCREENSHOT_ANALYSIS.md)
 - [Fix Plan](docs/screenshots/homepage/FIX_PLAN.md)
-=======
 - [Analisi Visiva](docs/screenshots/homepage/analisi_visiva.md)
 - [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
 - [Fix Plan](docs/screenshots/homepage/fix_plan.md)
-<<<<<<< .merge_file_ZfSrZk
->>>>>>> .merge_file_rduWfo
-=======
->>>>>>> .merge_file_ZDMEG1
->>>>>>> .merge_file_dun512
 - [OpenViking Context](.openvikings/homepage_alignment_context.md)
 
 ### Link Esterni

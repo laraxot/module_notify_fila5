@@ -13,23 +13,9 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_YOqF0y
-<<<<<<< .merge_file_R9b3tA
-=======
-<<<<<<< .merge_file_VmtpXZ
->>>>>>> .merge_file_F0HAph
   - ../notifications/readme.md
   - ../integrations/readme.md
   - ../templates/readme.md
-=======
-  - ../notifications/README.md
-  - ../integrations/README.md
-  - ../templates/README.md
-<<<<<<< .merge_file_YOqF0y
->>>>>>> .merge_file_5a1o6V
-=======
->>>>>>> .merge_file_5qthxY
->>>>>>> .merge_file_F0HAph
 ---
 # 📦 Moduli del Sistema
 

@@ -116,7 +116,6 @@ dependencies:
     - greenfield-ui.yaml
 ```
 
-
 ---
 
 title: "bmad master"
@@ -132,17 +131,6 @@ discussions: []
 - ← [Agents Index](index.md) — All 10 BMad agents
 - ← [Tasks Index](../../tasks/index.md) — 22 reusable tasks
 - ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_k6c1x8
-<<<<<<< .merge_file_E4bTCZ
 - ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
-=======
 - ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
->>>>>>> .merge_file_ugx0q7
-=======
-<<<<<<< .merge_file_jZjGq6
-- ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
-=======
-- ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
->>>>>>> .merge_file_XKapf6
->>>>>>> .merge_file_QUs7aZ
 

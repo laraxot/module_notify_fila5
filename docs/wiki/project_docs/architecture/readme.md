@@ -13,23 +13,9 @@ discussions:
 related:
   - ../../README.md
   - ../../wiki/index.md
-<<<<<<< .merge_file_LXFDAt
-<<<<<<< .merge_file_GSqWqs
-=======
-<<<<<<< .merge_file_EtEGM9
->>>>>>> .merge_file_ju3oHu
   - ../../notifications/readme.md
   - ../../integrations/readme.md
   - ../../templates/readme.md
-=======
-  - ../../notifications/README.md
-  - ../../integrations/README.md
-  - ../../templates/README.md
-<<<<<<< .merge_file_LXFDAt
->>>>>>> .merge_file_uQCrgp
-=======
->>>>>>> .merge_file_S1fm9S
->>>>>>> .merge_file_ju3oHu
 ---
 # Architettura del Sistema
 

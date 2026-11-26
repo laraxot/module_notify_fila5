@@ -9,19 +9,7 @@ discussions: []
 module: Notify
 topic: METODI_DUPLICATI_ANALISI
 tags: [metodi-duplicati, refactoring]
-<<<<<<< .merge_file_RDFHlo
-<<<<<<< .merge_file_PO9Wsq
 canonical: ../../../Themes/One/docs/shared-components/METODI_DUPLICATI_ANALISI.md
-=======
-canonical: ../../../Themes/One/docs/shared-components/metodi_duplicati_analisi.md
->>>>>>> .merge_file_SkX0wx
-=======
-<<<<<<< .merge_file_5UEsvm
-canonical: ../../../Themes/One/docs/shared-components/METODI_DUPLICATI_ANALISI.md
-=======
-canonical: ../../../Themes/One/docs/shared-components/metodi_duplicati_analisi.md
->>>>>>> .merge_file_oW5TMW
->>>>>>> .merge_file_Vdz2EC
 ---
 
 # Metodi Duplicati — Analisi Notify
@@ -53,8 +41,6 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** Notify, User, Xot
 
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendAwsEmailPage.php`
 - `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendEmail.php`
 - `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendEmailPage.php`
@@ -76,11 +62,7 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** IndennitaResponsabilita, Media, Notify, Ptv, User, Xot
 
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Contracts/CanThemeNotificationContract.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
@@ -88,11 +70,7 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** Job, Media, Notify, Ptv, UI, User, Xot
 
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Filament/Pages/SettingPage.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
@@ -100,11 +78,7 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** MobilitaVolontaria, Notify, Pdnd, Seo, UI, Xot
 
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Enums/SmsDriverEnum.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
@@ -112,19 +86,11 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** Lang, Media, Notify, Seo, Xot
 
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Helpers/ConfigHelper.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
 ## Metodo: `toMail` (10 occorrenze)
-
-**Moduli coinvolti:** Job, Notify, Progressioni, Ptv, User
-
-**File in Notify:**
 
 - `./laravel/Modules/Notify/app/Notifications/EmailDataNotification.php`
 - `./laravel/Modules/Notify/app/Notifications/GenericNotification.php`
@@ -133,15 +99,11 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 - `./laravel/Modules/Notify/app/Notifications/TicketAssignedNotification.php`
 - `./laravel/Modules/Notify/app/Notifications/TicketStatusChangedNotification.php`
 
-[Riflessione: Presente in 5 moduli diversi — forte candidato per refactoring in trait/modulo Xot o helper condiviso]
-
 ---
 
 ## Metodo: `failed` (8 occorrenze)
 
 **Moduli coinvolti:** DbForge, Job, Notify, Xot
-
-**File in Notify:**
 
 - `./laravel/Modules/Notify/app/Jobs/SendNotificationJob.php`
 - `./laravel/Modules/Notify/app/Jobs/SendScheduledPushNotification.php`
@@ -154,37 +116,20 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** IndennitaResponsabilita, Notify, Performance, Progressioni, Ptv
 
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Emails/EmailDataEmail.php`
 - `./laravel/Modules/Notify/app/Emails/SpatieEmail.php`
 - `./laravel/Modules/Notify/app/Mail/AppointmentNotificationMail.php`
 - `./laravel/Modules/Notify/app/Mail/ChristmasGreetingMailable.php`
-
-[Riflessione: Presente in 5 moduli diversi — forte candidato per refactoring in trait/modulo Xot o helper condiviso]
 
 ---
 
 ## Metodo: `attachments` (8 occorrenze)
-
-**Moduli coinvolti:** IndennitaResponsabilita, Notify, Performance, Progressioni, Ptv
-
-**File in Notify:**
-
-- `./laravel/Modules/Notify/app/Emails/EmailDataEmail.php`
-- `./laravel/Modules/Notify/app/Emails/SpatieEmail.php`
-- `./laravel/Modules/Notify/app/Mail/AppointmentNotificationMail.php`
-- `./laravel/Modules/Notify/app/Mail/ChristmasGreetingMailable.php`
-
-[Riflessione: Presente in 5 moduli diversi — forte candidato per refactoring in trait/modulo Xot o helper condiviso]
 
 ---
 
 ## Metodo: `sendEmail` (7 occorrenze)
 
 **Moduli coinvolti:** Media, Notify
-
-**File in Notify:**
 
 - `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendAwsEmailPage.php`
 - `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendEmail.php`
@@ -201,27 +146,17 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** Notify, Performance, UI, Xot
 
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Enums/MediaTypeEnum.php`
 - `./laravel/Modules/Notify/app/Enums/TelegramDriverEnum.php`
 - `./laravel/Modules/Notify/app/Enums/WhatsAppDriverEnum.php`
-
-[Riflessione: Presente in 4 moduli diversi — forte candidato per refactoring in trait/modulo Xot o helper condiviso]
 
 ---
 
 ## Metodo: `content` (7 occorrenze)
 
-**Moduli coinvolti:** IndennitaResponsabilita, Notify, Performance, Progressioni, Ptv
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Emails/EmailDataEmail.php`
 - `./laravel/Modules/Notify/app/Mail/AppointmentNotificationMail.php`
 - `./laravel/Modules/Notify/app/Mail/ChristmasGreetingMailable.php`
-
-[Riflessione: Presente in 5 moduli diversi — forte candidato per refactoring in trait/modulo Xot o helper condiviso]
 
 ---
 
@@ -229,15 +164,11 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** Notify, Xot
 
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Emails/SpatieEmail.php`
 - `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendAwsEmailPage.php`
 - `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendNetfunSmsPage.php`
 - `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendSmsPage.php`
 - `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendWhatsAppPage.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
@@ -245,12 +176,8 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** Media, Notify, Xot
 
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Services/MailEngines/MailtrapEngine.php`
 - `./laravel/Modules/Notify/app/Services/SmsService.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
@@ -258,31 +185,9 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** Notify
 
-**File in Notify:**
-
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendAwsEmailPage.php`
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendEmail.php`
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendEmailPage.php`
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendSpatieEmailPage.php`
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendTelegram.php`
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/TestSmtpPage.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
-
 ---
 
 ## Metodo: `emailForm` (6 occorrenze)
-
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendAwsEmailPage.php`
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendEmail.php`
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendEmailPage.php`
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendSpatieEmailPage.php`
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendTelegram.php`
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/TestSmtpPage.php`
 
 [Riflessione: Duplicato interno al modulo Notify — valutare estrazione in trait di modulo o classe base]
 
@@ -290,25 +195,15 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 ## Metodo: `getTimeout` (5 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Datas/SMS/GammuData.php`
 - `./laravel/Modules/Notify/app/Datas/SMS/NexmoData.php`
 - `./laravel/Modules/Notify/app/Datas/SMS/PlivoData.php`
 - `./laravel/Modules/Notify/app/Datas/SMS/SmsFactorData.php`
 - `./laravel/Modules/Notify/app/Datas/SMS/TwilioData.php`
 
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
-
 ---
 
 ## Metodo: `getAuthHeaders` (5 occorrenze)
-
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
 
 - `./laravel/Modules/Notify/app/Datas/SMS/AgiletelecomData.php`
 - `./laravel/Modules/Notify/app/Datas/SMS/NexmoData.php`
@@ -316,42 +211,28 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 - `./laravel/Modules/Notify/app/Datas/SMS/SmsFactorData.php`
 - `./laravel/Modules/Notify/app/Datas/SMS/TwilioData.php`
 
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
-
 ---
 
 ## Metodo: `forUser` (5 occorrenze)
 
 **Moduli coinvolti:** Notify, User
 
-**File in Notify:**
-
 - `./laravel/Modules/Notify/database/factories/NotifyThemeableFactory.php`
-
-[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
 
 ---
 
 ## Metodo: `template` (4 occorrenze)
-
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
 
 - `./laravel/Modules/Notify/app/Models/MailTemplateLog.php`
 - `./laravel/Modules/Notify/app/Models/MailTemplateVersion.php`
 - `./laravel/Modules/Notify/app/Models/NotificationLog.php`
 - `./laravel/Modules/Notify/app/Models/NotificationTemplateVersion.php`
 
-[Riflessione: Duplicato interno al modulo Notify — valutare estrazione in trait di modulo o classe base]
-
 ---
 
 ## Metodo: `sendMail` (4 occorrenze)
 
 **Moduli coinvolti:** IndennitaResponsabilita, Notify, Progressioni
-
-**File in Notify:**
 
 - `./laravel/Modules/Notify/app/Actions/SendNotificationAction.php`
 
@@ -363,37 +244,18 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** Job, Notify, Sigma, Xot
 
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Models/NotificationTemplate.php`
-
-[Riflessione: Presente in 4 moduli diversi — forte candidato per refactoring in trait/modulo Xot o helper condiviso]
 
 ---
 
 ## Metodo: `label` (4 occorrenze)
 
-**Moduli coinvolti:** Notify, Xot
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Enums/NotificationLogStatusEnum.php`
 - `./laravel/Modules/Notify/app/Enums/NotificationTypeEnum.php`
-
-[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
 
 ---
 
 ## Metodo: `icon` (4 occorrenze)
-
-**Moduli coinvolti:** Notify, Xot
-
-**File in Notify:**
-
-- `./laravel/Modules/Notify/app/Enums/NotificationLogStatusEnum.php`
-- `./laravel/Modules/Notify/app/Enums/NotificationTypeEnum.php`
-
-[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
 
 ---
 
@@ -401,11 +263,7 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** Notify, Ptv, Sigma, User
 
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Filament/Resources/NotificationTemplateResource/Pages/PreviewNotificationTemplate.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
@@ -413,38 +271,22 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** Lang, Notify, Rating, User
 
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Models/MailTemplate.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
 ## Metodo: `getPath` (4 occorrenze)
 
-**Moduli coinvolti:** Media, Notify, Xot
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Datas/SMS/GammuData.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
 ## Metodo: `getDefault` (4 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Enums/MediaTypeEnum.php`
 - `./laravel/Modules/Notify/app/Enums/SmsDriverEnum.php`
 - `./laravel/Modules/Notify/app/Enums/TelegramDriverEnum.php`
 - `./laravel/Modules/Notify/app/Enums/WhatsAppDriverEnum.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
@@ -452,68 +294,37 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** Notify, Tenant
 
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Datas/SMS/GammuData.php`
 - `./laravel/Modules/Notify/app/Notifications/SmsNotification.php`
 - `./laravel/Modules/Notify/app/Notifications/WhatsAppNotification.php`
 
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
-
 ---
 
 ## Metodo: `getBaseUrl` (4 occorrenze)
-
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
 
 - `./laravel/Modules/Notify/app/Datas/SMS/NexmoData.php`
 - `./laravel/Modules/Notify/app/Datas/SMS/PlivoData.php`
 - `./laravel/Modules/Notify/app/Datas/SMS/SmsFactorData.php`
 - `./laravel/Modules/Notify/app/Datas/SMS/TwilioData.php`
 
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
-
 ---
 
 ## Metodo: `color` (4 occorrenze)
-
-**Moduli coinvolti:** Notify, Xot
-
-**File in Notify:**
-
-- `./laravel/Modules/Notify/app/Enums/NotificationLogStatusEnum.php`
-- `./laravel/Modules/Notify/app/Enums/NotificationTypeEnum.php`
-
-[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
 
 ---
 
 ## Metodo: `toSms` (3 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Notifications/RecordNotification.php`
 - `./laravel/Modules/Notify/app/Notifications/SmsNotification.php`
 - `./laravel/Modules/Notify/app/Notifications/ThemeNotification.php`
-
-[Riflessione: Duplicato interno al modulo Notify — valutare estrazione in trait di modulo o classe base]
 
 ---
 
 ## Metodo: `sendNotification` (3 occorrenze)
 
-**Moduli coinvolti:** Notify, Xot
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendPushNotification.php`
 - `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendPushNotificationPage.php`
-
-[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
 
 ---
 
@@ -521,11 +332,7 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** Activity, Notify, User
 
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Actions/EsendexSendAction.php`
-
-[Riflessione: Presente in 3 moduli diversi — forte candidato per refactoring in trait/modulo Xot o helper condiviso]
 
 ---
 
@@ -533,77 +340,35 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** Incentivi, Lang, Notify
 
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Models/NotifyTheme.php`
-
-[Riflessione: Presente in 3 moduli diversi — forte candidato per refactoring in trait/modulo Xot o helper condiviso]
 
 ---
 
 ## Metodo: `labels` (3 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
-- `./laravel/Modules/Notify/app/Enums/MediaTypeEnum.php`
-- `./laravel/Modules/Notify/app/Enums/TelegramDriverEnum.php`
-- `./laravel/Modules/Notify/app/Enums/WhatsAppDriverEnum.php`
-
-[Riflessione: Duplicato interno al modulo Notify — valutare estrazione in trait di modulo o classe base]
-
 ---
 
 ## Metodo: `isSupported` (3 occorrenze)
-
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
-- `./laravel/Modules/Notify/app/Enums/MediaTypeEnum.php`
-- `./laravel/Modules/Notify/app/Enums/TelegramDriverEnum.php`
-- `./laravel/Modules/Notify/app/Enums/WhatsAppDriverEnum.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
 ## Metodo: `getEmailFormSchema` (3 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendAwsEmailPage.php`
 - `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendEmailPage.php`
 - `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendSpatieEmailPage.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
 ## Metodo: `getContent` (3 occorrenze)
 
-**Moduli coinvolti:** Media, Notify, Xot
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Datas/EmailAttachmentData.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
 ## Metodo: `email` (3 occorrenze)
 
-**Moduli coinvolti:** Notify, Xot
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/database/factories/NotificationChannelFactory.php`
-
-[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
 
 ---
 
@@ -611,288 +376,129 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** Job, Notify
 
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Services/MailEngines/MailtrapEngine.php`
-
-[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
 
 ---
 
 ## Metodo: `toCloudMessage` (2 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Contracts/MobilePushNotification.php`
 - `./laravel/Modules/Notify/app/Notifications/FirebaseAndroidNotification.php`
-
-[Riflessione: Duplicato interno al modulo Notify — valutare estrazione in trait di modulo o classe base]
 
 ---
 
 ## Metodo: `smsForm` (2 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendNetfunSmsPage.php`
 - `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendSmsPage.php`
-
-[Riflessione: Duplicato interno al modulo Notify — valutare estrazione in trait di modulo o classe base]
 
 ---
 
 ## Metodo: `setLocalVars` (2 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
-- `./laravel/Modules/Notify/app/Services/MailEngines/MailtrapEngine.php`
-- `./laravel/Modules/Notify/app/Services/SmsService.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
-
 ---
 
 ## Metodo: `sendSms` (2 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Actions/SendNotificationAction.php`
 - `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendNetfunSmsPage.php`
-
-[Riflessione: Duplicato interno al modulo Notify — valutare estrazione in trait di modulo o classe base]
 
 ---
 
 ## Metodo: `sendEmailCallback` (2 occorrenze)
 
-**Moduli coinvolti:** Notify, Xot
-
-**File in Notify:**
-
-- `./laravel/Modules/Notify/app/Contracts/CanThemeNotificationContract.php`
-
-[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
-
 ---
 
 ## Metodo: `scopeForChannel` (2 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Models/NotificationLog.php`
 - `./laravel/Modules/Notify/app/Models/NotificationTemplate.php`
-
-[Riflessione: Duplicato interno al modulo Notify — valutare estrazione in trait di modulo o classe base]
 
 ---
 
 ## Metodo: `notifications` (2 occorrenze)
 
-**Moduli coinvolti:** Notify, User
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Traits/HasTenantNotifications.php`
-
-[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
 
 ---
 
 ## Metodo: `notificationForm` (2 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendPushNotification.php`
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendPushNotificationPage.php`
-
-[Riflessione: Duplicato interno al modulo Notify — valutare estrazione in trait di modulo o classe base]
-
 ---
 
 ## Metodo: `mergeData` (2 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Emails/SpatieEmail.php`
 - `./laravel/Modules/Notify/app/Notifications/RecordNotification.php`
-
-[Riflessione: Duplicato interno al modulo Notify — valutare estrazione in trait di modulo o classe base]
 
 ---
 
 ## Metodo: `increase` (2 occorrenze)
 
-**Moduli coinvolti:** Notify, Xot
-
-**File in Notify:**
-
-- `./laravel/Modules/Notify/app/Contracts/CanThemeNotificationContract.php`
-
-[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
-
 ---
 
 ## Metodo: `getTemplate` (2 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Services/NotificationManager.php`
 - `./laravel/Modules/Notify/app/Services/PushNotificationService.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
 ## Metodo: `getSmsFormSchema` (2 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendNetfunSmsPage.php`
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendSmsPage.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
-
 ---
 
 ## Metodo: `getSmsFormActions` (2 occorrenze)
-
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendNetfunSmsPage.php`
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendSmsPage.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
 ## Metodo: `getProvider` (2 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Notifications/SmsNotification.php`
 - `./laravel/Modules/Notify/app/Notifications/WhatsAppNotification.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
 ## Metodo: `getNotificationFormActions` (2 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendPushNotification.php`
-- `./laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendPushNotificationPage.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
-
 ---
 
 ## Metodo: `getNotificationData` (2 occorrenze)
-
-**Moduli coinvolti:** Notify, Xot
-
-**File in Notify:**
-
-- `./laravel/Modules/Notify/app/Contracts/CanThemeNotificationContract.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
 ## Metodo: `getMobileDeviceTokens` (2 occorrenze)
 
-**Moduli coinvolti:** Notify, User
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Contracts/CanReceivePushNotifications.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
 ## Metodo: `getKey` (2 occorrenze)
 
-**Moduli coinvolti:** Notify, User
-
-**File in Notify:**
-
-- `./laravel/Modules/Notify/app/Contracts/CanReceivePushNotifications.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
-
 ---
 
 ## Metodo: `getEasterDate` (2 occorrenze)
 
-**Moduli coinvolti:** Notify, Xot
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Actions/DetermineSeasonalContentViewPathAction.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
 ## Metodo: `getColumnDefinitions` (2 occorrenze)
 
-**Moduli coinvolti:** Notify, Xot
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Enums/ContactTypeEnum.php`
-
-[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
 
 ---
 
 ## Metodo: `from` (2 occorrenze)
 
-**Moduli coinvolti:** Media, Notify
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Datas/SmsData.php`
-
-[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
 
 ---
 
 ## Metodo: `fieldOptions` (2 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Filament/Resources/NotifyThemeResource.php`
 - `./laravel/Modules/Notify/app/Filament/Resources/NotifyThemeResource/Schemas/NotifyThemeForm.php`
-
-[Riflessione: Duplicato interno al modulo Notify — valutare estrazione in trait di modulo o classe base]
 
 ---
 
@@ -900,37 +506,16 @@ Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modul
 
 **Moduli coinvolti:** Notify, Ptv
 
-**File in Notify:**
-
-- `./laravel/Modules/Notify/database/factories/NotificationChannelFactory.php`
-
-[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
-
 ---
 
 ## Metodo: `determineMediaType` (2 occorrenze)
 
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
 - `./laravel/Modules/Notify/app/Actions/WhatsApp/Send360dialogWhatsAppAction.php`
 - `./laravel/Modules/Notify/app/Actions/WhatsApp/SendVonageWhatsAppAction.php`
-
-[Riflessione: Duplicato interno al modulo Notify — valutare estrazione in trait di modulo o classe base]
 
 ---
 
 ## Metodo: `addAttachments` (2 occorrenze)
-
-**Moduli coinvolti:** Notify
-
-**File in Notify:**
-
-- `./laravel/Modules/Notify/app/Emails/SpatieEmail.php`
-- `./laravel/Modules/Notify/app/Notifications/RecordNotification.php`
-
-[Riflessione: Duplicato interno al modulo Notify — valutare estrazione in trait di modulo o classe base]
 
 ---
 

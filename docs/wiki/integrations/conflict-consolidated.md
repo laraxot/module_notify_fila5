@@ -53,7 +53,6 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -82,7 +81,6 @@ dddx([
     'methods' => get_class_methods($email),
    // 'text' => $email->text(),
    'getHtmlLayout' => $email->getHtmlLayout(),
-
 
 ]);
 */
@@ -152,21 +150,10 @@ Verificare che:
 
 *Consolidated from: `conflict-resolution-recordnotification.md`*
 
-
 ## Contesto del Conflitto
 **File**: `Modules/Notify/app/Notifications/RecordNotification.php`
 **Linee**: 77-91
 **Tipo**: Conflitto tra codice pulito e codice di debug
-
-## Descrizione del Conflitto
-Il conflitto riguarda la logica nel metodo `toSms()` della classe RecordNotification:
-
-### Versione HEAD
-```php
-$email = new SpatieEmail($this->record, $this->slug);
-
-$email=$email->mergeData($this->data);
-```
 
 ### Versione Branch
 ```php
@@ -180,51 +167,6 @@ dddx([
 ]);
 */
 ```
-
-## Analisi delle Differenze
-- **HEAD**: Codice pulito che chiama `mergeData()` per unire i dati aggiuntivi
-- **Branch**: Codice di debug commentato con `dddx()` per ispezionare l'oggetto email
-
-## Strategia di Risoluzione: Mantenere Versione HEAD
-
-### Motivazione
-1. **Codice di produzione**: La versione HEAD contiene codice funzionale, non di debug
-2. **Funzionalità completa**: `mergeData()` è necessario per unire i dati della notificazione
-3. **Pulizia del codice**: Evitare codice di debug commentato nel codice di produzione
-4. **Best practice**: Il codice di debug deve essere rimosso prima del commit
-5. **Manutenibilità**: Codice pulito è più facile da mantenere e comprendere
-
-### Vantaggi della Versione HEAD
-- Funzionalità completa con merge dei dati
-- Codice pulito senza debug residuo
-- Migliore performance (no codice commentato)
-- Coerenza con le best practice di sviluppo
-
-### Implementazione
-Rimuovere i marker di conflitto mantenendo la versione HEAD con la chiamata a `mergeData()`.
-
-## Codice Finale
-```php
-$email = new SpatieEmail($this->record, $this->slug);
-
-$email=$email->mergeData($this->data);
-```
-
-## Note Tecniche
-- Il metodo `mergeData()` è essenziale per unire i dati aggiuntivi della notificazione
-- Il codice di debug `dddx()` era probabilmente utilizzato per ispezionare l'oggetto email durante lo sviluppo
-- Rimuovere il codice di debug migliora le performance e la leggibilità
-
-## Pattern Identificato
-**Pattern**: Mantenere sempre codice funzionale pulito invece di codice di debug commentato
-
-**Anti-pattern**: Lasciare codice di debug commentato nel codice di produzione
-
-## Impatto su Altri File
-Verificare che:
-- Il metodo `mergeData()` sia implementato correttamente nella classe SpatieEmail
-- Non ci siano altre istanze di codice di debug `dddx()` nel modulo
-- Le notificazioni SMS funzionino correttamente con i dati uniti
 
 ## Collegamenti
 - [Notify Module Documentation](README.md)
@@ -234,79 +176,6 @@ Verificare che:
 
 *Ultimo aggiornamento: giugno 2025*
 # Risoluzione Conflitti RecordNotification.php
-
-## Contesto del Conflitto
-**File**: `Modules/Notify/app/Notifications/RecordNotification.php`
-**Linee**: 77-91
-**Tipo**: Conflitto tra codice pulito e codice di debug
-
-## Descrizione del Conflitto
-Il conflitto riguarda la logica nel metodo `toSms()` della classe RecordNotification:
-
-### Versione HEAD
-```php
-$email = new SpatieEmail($this->record, $this->slug);
-
-$email=$email->mergeData($this->data);
-```
-
-### Versione Branch
-```php
-$email = new SpatieEmail($this->record, $this->slug);
-/*
-dddx([
-    'methods' => get_class_methods($email),
-   // 'text' => $email->text(),
-   'getHtmlLayout' => $email->getHtmlLayout(),
-
-]);
-*/
-```
-
-## Analisi delle Differenze
-- **HEAD**: Codice pulito che chiama `mergeData()` per unire i dati aggiuntivi
-- **Branch**: Codice di debug commentato con `dddx()` per ispezionare l'oggetto email
-
-## Strategia di Risoluzione: Mantenere Versione HEAD
-
-### Motivazione
-1. **Codice di produzione**: La versione HEAD contiene codice funzionale, non di debug
-2. **Funzionalità completa**: `mergeData()` è necessario per unire i dati della notificazione
-3. **Pulizia del codice**: Evitare codice di debug commentato nel codice di produzione
-4. **Best practice**: Il codice di debug deve essere rimosso prima del commit
-5. **Manutenibilità**: Codice pulito è più facile da mantenere e comprendere
-
-### Vantaggi della Versione HEAD
-- Funzionalità completa con merge dei dati
-- Codice pulito senza debug residuo
-- Migliore performance (no codice commentato)
-- Coerenza con le best practice di sviluppo
-
-### Implementazione
-Rimuovere i marker di conflitto mantenendo la versione HEAD con la chiamata a `mergeData()`.
-
-## Codice Finale
-```php
-$email = new SpatieEmail($this->record, $this->slug);
-
-$email=$email->mergeData($this->data);
-```
-
-## Note Tecniche
-- Il metodo `mergeData()` è essenziale per unire i dati aggiuntivi della notificazione
-- Il codice di debug `dddx()` era probabilmente utilizzato per ispezionare l'oggetto email durante lo sviluppo
-- Rimuovere il codice di debug migliora le performance e la leggibilità
-
-## Pattern Identificato
-**Pattern**: Mantenere sempre codice funzionale pulito invece di codice di debug commentato
-
-**Anti-pattern**: Lasciare codice di debug commentato nel codice di produzione
-
-## Impatto su Altri File
-Verificare che:
-- Il metodo `mergeData()` sia implementato correttamente nella classe SpatieEmail
-- Non ci siano altre istanze di codice di debug `dddx()` nel modulo
-- Le notificazioni SMS funzionino correttamente con i dati uniti
 
 ## Collegamenti
 - [Notify Module Documentation](README.md)
@@ -337,7 +206,6 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -362,8 +230,6 @@ Il conflitto riguarda gli import di due classi nel file SendSmsPage.php:
 ## Analisi delle Differenze
 - **HEAD**: Include import per `Webmozart\Assert\Assert` e `MailTemplate`
 - **Branch**: Non include questi import
-
-## Strategia di Risoluzione: Mantenere Versione HEAD
 
 ### Motivazione
 1. **Funzionalità completa**: Gli import sono necessari per il corretto funzionamento della pagina
@@ -416,74 +282,14 @@ Verificare che:
 - [MailTemplate Integration](mail-templates-structure-1.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
 
-*Ultimo aggiornamento: giugno 2025*
----
-
 ## conflict-resolution-sendsmspage
 
 *Consolidated from: `conflict-resolution-sendsmspage.md`*
-
 
 ## Contesto del Conflitto
 **File**: `Modules/Notify/app/Filament/Clusters/Test/Pages/SendSmsPage.php`
 **Linee**: 10-13, 20-23
 **Tipo**: Conflitto di import delle classi
-
-## Descrizione del Conflitto
-Il conflitto riguarda gli import di due classi nel file SendSmsPage.php:
-
-### Conflitto 1 - Import Webmozart\Assert\Assert
-**Versione HEAD**: Include `use Webmozart\Assert\Assert;`
-**Versione Branch**: Non include l'import
-
-### Conflitto 2 - Import MailTemplate
-**Versione HEAD**: Include `use Modules\Notify\Models\MailTemplate;`
-**Versione Branch**: Non include l'import
-
-## Analisi delle Differenze
-- **HEAD**: Include import per `Webmozart\Assert\Assert` e `MailTemplate`
-- **Branch**: Non include questi import
-
-## Strategia di Risoluzione: Mantenere Versione HEAD
-
-### Motivazione
-1. **Funzionalità completa**: Gli import sono necessari per il corretto funzionamento della pagina
-2. **Validazione robusta**: `Webmozart\Assert\Assert` fornisce validazione runtime robusta
-3. **Integrazione MailTemplate**: L'import di `MailTemplate` è necessario per l'integrazione con i template email
-4. **Best practice**: Mantenere tutti gli import necessari per evitare errori runtime
-5. **Coerenza architetturale**: Gli import riflettono le dipendenze effettive del codice
-
-### Vantaggi della Versione HEAD
-- Validazione runtime con Webmozart Assert
-- Accesso completo ai modelli MailTemplate
-- Prevenzione di errori "Class not found"
-- Codice più robusto e sicuro
-
-### Implementazione
-Rimuovere i marker di conflitto mantenendo entrambi gli import della versione HEAD.
-
-## Codice Finale
-```php
-use Webmozart\Assert\Assert;
-// Altri import...
-use Modules\Notify\Models\MailTemplate;
-```
-
-## Note Tecniche
-- `Webmozart\Assert\Assert` è utilizzato per validazione runtime dei parametri
-- `MailTemplate` è necessario per l'integrazione con i template di notifica
-- Entrambi gli import sono essenziali per il corretto funzionamento della pagina di test SMS
-
-## Pattern Identificato
-**Pattern**: Mantenere sempre tutti gli import necessari per le dipendenze effettive del codice
-
-**Anti-pattern**: Rimuovere import che potrebbero essere utilizzati nel codice, causando errori runtime
-
-## Impatto su Altri File
-Verificare che:
-- Le classi importate siano effettivamente utilizzate nel codice
-- Non ci siano import duplicati o conflittuali
-- Altri file di test SMS abbiano import simili per coerenza
 
 ## Collegamenti
 - [Notify Module Documentation](README.md)
@@ -494,74 +300,11 @@ Verificare che:
 *Ultimo aggiornamento: giugno 2025*
 # Risoluzione Conflitti SendSmsPage.php
 
-## Contesto del Conflitto
-**File**: `Modules/Notify/app/Filament/Clusters/Test/Pages/SendSmsPage.php`
-**Linee**: 10-13, 20-23
-**Tipo**: Conflitto di import delle classi
-
-## Descrizione del Conflitto
-Il conflitto riguarda gli import di due classi nel file SendSmsPage.php:
-
-### Conflitto 1 - Import Webmozart\Assert\Assert
-**Versione HEAD**: Include `use Webmozart\Assert\Assert;`
-**Versione Branch**: Non include l'import
-
-### Conflitto 2 - Import MailTemplate
-**Versione HEAD**: Include `use Modules\Notify\Models\MailTemplate;`
-**Versione Branch**: Non include l'import
-
-## Analisi delle Differenze
-- **HEAD**: Include import per `Webmozart\Assert\Assert` e `MailTemplate`
-- **Branch**: Non include questi import
-
-## Strategia di Risoluzione: Mantenere Versione HEAD
-
-### Motivazione
-1. **Funzionalità completa**: Gli import sono necessari per il corretto funzionamento della pagina
-2. **Validazione robusta**: `Webmozart\Assert\Assert` fornisce validazione runtime robusta
-3. **Integrazione MailTemplate**: L'import di `MailTemplate` è necessario per l'integrazione con i template email
-4. **Best practice**: Mantenere tutti gli import necessari per evitare errori runtime
-5. **Coerenza architetturale**: Gli import riflettono le dipendenze effettive del codice
-
-### Vantaggi della Versione HEAD
-- Validazione runtime con Webmozart Assert
-- Accesso completo ai modelli MailTemplate
-- Prevenzione di errori "Class not found"
-- Codice più robusto e sicuro
-
-### Implementazione
-Rimuovere i marker di conflitto mantenendo entrambi gli import della versione HEAD.
-
-## Codice Finale
-```php
-use Webmozart\Assert\Assert;
-// Altri import...
-use Modules\Notify\Models\MailTemplate;
-```
-
-## Note Tecniche
-- `Webmozart\Assert\Assert` è utilizzato per validazione runtime dei parametri
-- `MailTemplate` è necessario per l'integrazione con i template di notifica
-- Entrambi gli import sono essenziali per il corretto funzionamento della pagina di test SMS
-
-## Pattern Identificato
-**Pattern**: Mantenere sempre tutti gli import necessari per le dipendenze effettive del codice
-
-**Anti-pattern**: Rimuovere import che potrebbero essere utilizzati nel codice, causando errori runtime
-
-## Impatto su Altri File
-Verificare che:
-- Le classi importate siano effettivamente utilizzate nel codice
-- Non ci siano import duplicati o conflittuali
-- Altri file di test SMS abbiano import simili per coerenza
-
 ## Collegamenti
 - [Notify Module Documentation](README.md)
 - [SMS Testing Guide](sms/testing.md)
 - [MailTemplate Integration](mail_templates_structure.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
-
-*Ultimo aggiornamento: giugno 2025*
 
 ---
 
@@ -584,7 +327,6 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -616,8 +358,6 @@ return $action->execute($smsData);
 - **HEAD**: Mantiene una riga vuota aggiuntiva dopo `$this->factory->create()`
 - **Branch**: Ha solo una riga vuota standard
 
-## Strategia di Risoluzione: Mantenere Versione HEAD
-
 ### Motivazione
 1. **Coerenza con stile esistente**: La versione HEAD mantiene uno stile di spaziatura più consistente
 2. **Leggibilità**: La riga vuota aggiuntiva migliora la separazione visiva tra creazione e esecuzione
@@ -645,78 +385,19 @@ return $action->execute($smsData);
 - [Root Conflict Resolution Guidelines](../../../project_docs/conflict-resolution-guidelines.md)
 
 *Ultimo aggiornamento: giugno 2025*
-<<<<<<< .merge_file_R3ztmy
-<<<<<<< .merge_file_VaG8qC
 - [Notify Module Documentation](readme.md)
-=======
 - [Notify Module Documentation](README.md)
->>>>>>> .merge_file_p9W2wm
-=======
-<<<<<<< .merge_file_KLxulr
-- [Notify Module Documentation](readme.md)
-=======
-- [Notify Module Documentation](README.md)
->>>>>>> .merge_file_jEDTVu
->>>>>>> .merge_file_ZwloNC
 - [SMS Channel Architecture](sms-channel-action-resolution-1.md)
 - [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
-
-*Ultimo aggiornamento: giugno 2025*
----
 
 ## conflict-resolution-smschannel
 
 *Consolidated from: `conflict-resolution-smschannel.md`*
 
-
 ## Contesto del Conflitto
 **File**: `Modules/Notify/app/Channels/SmsChannel.php`
 **Linee**: 55-58
 **Tipo**: Conflitto di formattazione (riga vuota aggiuntiva)
-
-## Descrizione del Conflitto
-Il conflitto è molto semplice e riguarda solo la presenza di una riga vuota aggiuntiva:
-
-### Versione HEAD
-```php
-$action = $this->factory->create();
-
-return $action->execute($smsData);
-```
-
-### Versione Branch
-```php
-$action = $this->factory->create();
-
-return $action->execute($smsData);
-```
-
-## Analisi delle Differenze
-- **HEAD**: Mantiene una riga vuota aggiuntiva dopo `$this->factory->create()`
-- **Branch**: Ha solo una riga vuota standard
-
-## Strategia di Risoluzione: Mantenere Versione HEAD
-
-### Motivazione
-1. **Coerenza con stile esistente**: La versione HEAD mantiene uno stile di spaziatura più consistente
-2. **Leggibilità**: La riga vuota aggiuntiva migliora la separazione visiva tra creazione e esecuzione
-3. **Minimo impatto**: È solo una questione di formattazione, non di logica
-4. **Principio conservativo**: In caso di dubbio su formattazione, mantenere la versione HEAD
-
-### Implementazione
-Rimuovere i marker di conflitto mantenendo la versione HEAD con la riga vuota aggiuntiva.
-
-## Codice Finale
-```php
-$action = $this->factory->create();
-
-return $action->execute($smsData);
-```
-
-## Note Tecniche
-- Nessun impatto sulla funzionalità
-- Nessun impatto su PHPStan o analisi statica
-- Solo miglioramento della leggibilità del codice
 
 ## Collegamenti
 - [Notify Module Documentation](README.md)
@@ -725,62 +406,6 @@ return $action->execute($smsData);
 
 *Ultimo aggiornamento: giugno 2025*
 # Risoluzione Conflitti SmsChannel.php
-
-## Contesto del Conflitto
-**File**: `Modules/Notify/app/Channels/SmsChannel.php`
-**Linee**: 55-58
-**Tipo**: Conflitto di formattazione (riga vuota aggiuntiva)
-
-## Descrizione del Conflitto
-Il conflitto è molto semplice e riguarda solo la presenza di una riga vuota aggiuntiva:
-
-### Versione HEAD
-```php
-$action = $this->factory->create();
-
-return $action->execute($smsData);
-```
-
-### Versione Branch
-```php
-$action = $this->factory->create();
-
-return $action->execute($smsData);
-```
-
-## Analisi delle Differenze
-- **HEAD**: Mantiene una riga vuota aggiuntiva dopo `$this->factory->create()`
-- **Branch**: Ha solo una riga vuota standard
-
-## Strategia di Risoluzione: Mantenere Versione HEAD
-
-### Motivazione
-1. **Coerenza con stile esistente**: La versione HEAD mantiene uno stile di spaziatura più consistente
-2. **Leggibilità**: La riga vuota aggiuntiva migliora la separazione visiva tra creazione e esecuzione
-3. **Minimo impatto**: È solo una questione di formattazione, non di logica
-4. **Principio conservativo**: In caso di dubbio su formattazione, mantenere la versione HEAD
-
-### Implementazione
-Rimuovere i marker di conflitto mantenendo la versione HEAD con la riga vuota aggiuntiva.
-
-## Codice Finale
-```php
-$action = $this->factory->create();
-
-return $action->execute($smsData);
-```
-
-## Note Tecniche
-- Nessun impatto sulla funzionalità
-- Nessun impatto su PHPStan o analisi statica
-- Solo miglioramento della leggibilità del codice
-
-## Collegamenti
-- [Notify Module Documentation](README.md)
-- [SMS Channel Architecture](sms-channel-action-resolution.md)
-- [Root Conflict Resolution Guidelines](../../../../docs/project/conflict-resolution-guidelines.md)
-
-*Ultimo aggiornamento: giugno 2025*
 
 ---
 
@@ -803,7 +428,6 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -879,8 +503,6 @@ enum SmsDriverEnum: string
     
     /**
      * Restituisce le etichette localizzate per il componente Select di Filament
-     * 
-     * @return array<string, string>
      */
     public static function labels(): array
     {
@@ -896,7 +518,6 @@ enum SmsDriverEnum: string
     
     /**
      * Verifica se un driver è supportato
-     * 
      * @param string $driver
      * @return bool
      */
@@ -931,7 +552,6 @@ use Filament\Support\Contracts\HasIcon;
 use Filament\Support\Contracts\HasColor;
 use Filament\Support\Contracts\HasLabel;
 use Modules\Xot\Filament\Traits\TransTrait;
-
 
 // DOPO (risolto)
 use Filament\Support\Contracts\HasIcon;
@@ -1049,247 +669,14 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 *Consolidated from: `conflict-resolution-smsdriverenum.md`*
 
-
-## Problema Identificato
-
-Il file `Modules/Notify/app/Enums/SmsDriverEnum.php` presenta conflitti Git complessi relativi a:
-
-1. **Linea 6**: Import di interfacce Filament vs nessun import
-2. **Linea 20**: Implementazione di interfacce vs implementazione base
-3. **Linea 30**: Metodi di interfaccia vs metodi statici
-4. **Linea 34**: Trait TransTrait vs implementazione manuale
-
-## Analisi del Conflitto
-
-### Conflitto 1 (Linea 6) - Import Interfacce
-```php
-use Filament\Support\Contracts\HasIcon;
-use Filament\Support\Contracts\HasColor;
-use Filament\Support\Contracts\HasLabel;
-use Modules\Xot\Filament\Traits\TransTrait;
-
-```
-
-### Conflitto 2 (Linea 20) - Implementazione Interfacce
-```php
-enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
-{
-    use TransTrait;
-enum SmsDriverEnum: string
-{
-```
-
-### Conflitto 3 (Linea 30) - Metodi vs Metodi Statici
-```php
-    public function getLabel(): string
-    {
-        return $this->transClass(self::class,$this->value.'.label');
-    }
-
-    public function getColor(): string
-    {
-        return $this->transClass(self::class,$this->value.'.color');
-
-    }
-
-    public function getIcon(): string
-    {
-        return $this->transClass(self::class,$this->value.'.icon');
-    }
-
-    public function getDescription(): string
-    {
-        return $this->transClass(self::class,$this->value.'.description');
-    
-    /**
-     * Restituisce le opzioni per il componente Select di Filament
-     * 
-     * @return array<string, string>
-     */
-    public static function options(): array
-    {
-        return [
-            self::SMSFACTOR->value => 'SMSFactor',
-            self::TWILIO->value => 'Twilio',
-            self::NEXMO->value => 'Nexmo',
-            self::PLIVO->value => 'Plivo',
-            self::GAMMU->value => 'Gammu',
-            self::NETFUN->value => 'Netfun',
-        ];
-    }
-    
-    /**
-     * Restituisce le etichette localizzate per il componente Select di Filament
-     * 
-     * @return array<string, string>
-     */
-    public static function labels(): array
-    {
-        return [
-            self::SMSFACTOR->value => __('notify::sms.drivers.smsfactor'),
-            self::TWILIO->value => __('notify::sms.drivers.twilio'),
-            self::NEXMO->value => __('notify::sms.drivers.nexmo'),
-            self::PLIVO->value => __('notify::sms.drivers.plivo'),
-            self::GAMMU->value => __('notify::sms.drivers.gammu'),
-            self::NETFUN->value => __('notify::sms.drivers.netfun'),
-        ];
-    }
-    
-    /**
-     * Verifica se un driver è supportato
-     * 
-     * @param string $driver
-     * @return bool
-     */
-    public static function isSupported(string $driver): bool
-    {
-```
-
-## Soluzione Implementata
-
-### Criteri di Risoluzione
-
-1. **Funzionalità Filament**: Mantenere l'implementazione delle interfacce Filament
-2. **Trait TransTrait**: Utilizzare il trait per la gestione delle traduzioni
-3. **Metodi di Istanza**: Preferire metodi di istanza per coerenza con Filament
-4. **Manutenibilità**: Mantenere la struttura esistente del progetto
-
-### Risoluzione Applicata
-
-#### Scelta: Versione HEAD (Interfacce Filament + TransTrait)
-
-**Motivazione**:
-- Le interfacce Filament sono necessarie per l'integrazione con Filament
-- Il trait TransTrait fornisce funzionalità di traduzione centralizzate
-- I metodi di istanza sono coerenti con il pattern Filament
-- Mantiene la struttura esistente del progetto
-
-#### Risoluzione Dettagliata
-
-```php
-// PRIMA (conflitto 1)
-use Filament\Support\Contracts\HasIcon;
-use Filament\Support\Contracts\HasColor;
-use Filament\Support\Contracts\HasLabel;
-use Modules\Xot\Filament\Traits\TransTrait;
-
-
-// DOPO (risolto)
-use Filament\Support\Contracts\HasIcon;
-use Filament\Support\Contracts\HasColor;
-use Filament\Support\Contracts\HasLabel;
-use Modules\Xot\Filament\Traits\TransTrait;
-```
-
-```php
-// PRIMA (conflitto 2)
-enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
-{
-    use TransTrait;
-enum SmsDriverEnum: string
-{
-
-// DOPO (risolto)
-enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
-{
-    use TransTrait;
-```
-
-```php
-// PRIMA (conflitto 3)
-    public function getLabel(): string
-    {
-        return $this->transClass(self::class,$this->value.'.label');
-    }
-
-    public function getColor(): string
-    {
-        return $this->transClass(self::class,$this->value.'.color');
-
-    }
-
-    public function getIcon(): string
-    {
-        return $this->transClass(self::class,$this->value.'.icon');
-    }
-
-    public function getDescription(): string
-    {
-        return $this->transClass(self::class,$this->value.'.description');
-    // Metodi statici...
-
-// DOPO (risolto)
-    public function getLabel(): string
-    {
-        return $this->transClass(self::class,$this->value.'.label');
-    }
-
-    public function getColor(): string
-    {
-        return $this->transClass(self::class,$this->value.'.color');
-
-    }
-
-    public function getIcon(): string
-    {
-        return $this->transClass(self::class,$this->value.'.icon');
-    }
-
-    public function getDescription(): string
-    {
-        return $this->transClass(self::class,$this->value.'.description');
-```
-
-## Giustificazione Tecnica
-
-### Perché le interfacce Filament?
-
-1. **Integrazione Filament**: Necessarie per il funzionamento con Filament
-2. **Coerenza**: Mantiene la coerenza con altri enum del progetto
-3. **Funzionalità**: Fornisce metodi standardizzati per label, color e icon
-4. **Estensibilità**: Permette estensioni future
-
-### Perché il trait TransTrait?
-
-1. **Centralizzazione**: Gestisce le traduzioni in modo centralizzato
-2. **Riutilizzabilità**: Evita duplicazione di codice
-3. **Consistenza**: Mantiene coerenza con altri componenti
-4. **Manutenibilità**: Facilita la manutenzione delle traduzioni
-
-### Impatto
-
-- ✅ Mantenimento dell'integrazione Filament
-- ✅ Utilizzo del sistema di traduzioni centralizzato
-- ✅ Coerenza con la struttura del progetto
-- ✅ Preservazione della funzionalità esistente
-
-## Collegamenti Correlati
-
 - [Notify Module](../README.md)
 - [SMS Configuration](../sms-configuration.md)
 - [Translation Standards](../../lang/docs/translation-standards.md)
 - [Filament Integration](../../xot/docs/filament-translations.md)
 
-## Note per Sviluppatori Futuri
-
-1. **Interfacce Filament**: Mantenere sempre le interfacce per enum Filament
-2. **TransTrait**: Utilizzare il trait per la gestione delle traduzioni
-3. **Metodi di Istanza**: Preferire metodi di istanza per enum Filament
-4. **Consistenza**: Seguire sempre la struttura esistente del progetto
-
-## Data Risoluzione
-
-- **Data**: Gennaio 2025
-- **Modulo**: Notify
-- **File**: `app/Enums/SmsDriverEnum.php`
-- **Tipo Conflitto**: Implementazione interfacce e trait
-- **Scelta**: Versione HEAD (interfacce Filament + TransTrait) 
----
-
 ## conflict-resolution
 
 *Consolidated from: `conflict-resolution.md`*
-
 
 ## Summary
 - **Files resolved**: 44
@@ -1355,88 +742,11 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 *Consolidated from: `conflict_resolution_recordnotification.md`*
 
-
-## Contesto del Conflitto
-**File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Notifications/RecordNotification.php`
-**Linee**: 77-91
-**Tipo**: Conflitto tra codice pulito e codice di debug
-
-## Descrizione del Conflitto
-Il conflitto riguarda la logica nel metodo `toSms()` della classe RecordNotification:
-
-### Versione HEAD
-```php
-$email = new SpatieEmail($this->record, $this->slug);
-
-$email=$email->mergeData($this->data);
-```
-
-### Versione Branch
-```php
-$email = new SpatieEmail($this->record, $this->slug);
-/*
-dddx([
-    'methods' => get_class_methods($email),
-   // 'text' => $email->text(),
-   'getHtmlLayout' => $email->getHtmlLayout(),
-
-
-]);
-*/
-```
-
-## Analisi delle Differenze
-- **HEAD**: Codice pulito che chiama `mergeData()` per unire i dati aggiuntivi
-- **Branch**: Codice di debug commentato con `dddx()` per ispezionare l'oggetto email
-
-## Strategia di Risoluzione: Mantenere Versione HEAD
-
-### Motivazione
-1. **Codice di produzione**: La versione HEAD contiene codice funzionale, non di debug
-2. **Funzionalità completa**: `mergeData()` è necessario per unire i dati della notificazione
-3. **Pulizia del codice**: Evitare codice di debug commentato nel codice di produzione
-4. **Best practice**: Il codice di debug deve essere rimosso prima del commit
-5. **Manutenibilità**: Codice pulito è più facile da mantenere e comprendere
-
-### Vantaggi della Versione HEAD
-- Funzionalità completa con merge dei dati
-- Codice pulito senza debug residuo
-- Migliore performance (no codice commentato)
-- Coerenza con le best practice di sviluppo
-
-### Implementazione
-Rimuovere i marker di conflitto mantenendo la versione HEAD con la chiamata a `mergeData()`.
-
-## Codice Finale
-```php
-$email = new SpatieEmail($this->record, $this->slug);
-
-$email=$email->mergeData($this->data);
-```
-
-## Note Tecniche
-- Il metodo `mergeData()` è essenziale per unire i dati aggiuntivi della notificazione
-- Il codice di debug `dddx()` era probabilmente utilizzato per ispezionare l'oggetto email durante lo sviluppo
-- Rimuovere il codice di debug migliora le performance e la leggibilità
-
-## Pattern Identificato
-**Pattern**: Mantenere sempre codice funzionale pulito invece di codice di debug commentato
-
-**Anti-pattern**: Lasciare codice di debug commentato nel codice di produzione
-
-## Impatto su Altri File
-Verificare che:
-- Il metodo `mergeData()` sia implementato correttamente nella classe SpatieEmail
-- Non ci siano altre istanze di codice di debug `dddx()` nel modulo
-- Le notificazioni SMS funzionino correttamente con i dati uniti
-
 ## Collegamenti
 - [Notify Module Documentation](README.md)
 - [RecordNotification Implementation](notifications/record_notification.md)
 - [SpatieEmail Integration](spatie-email-usage-guide.md)
 - [Root Conflict Resolution Guidelines](../../../project_docs/conflict-resolution-guidelines.md)
-
-*Ultimo aggiornamento: giugno 2025*
 
 ---
 
@@ -1444,75 +754,11 @@ Verificare che:
 
 *Consolidated from: `conflict_resolution_sendsmspage.md`*
 
-
-## Contesto del Conflitto
-**File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendSmsPage.php`
-**Linee**: 10-13, 20-23
-**Tipo**: Conflitto di import delle classi
-
-## Descrizione del Conflitto
-Il conflitto riguarda gli import di due classi nel file SendSmsPage.php:
-
-### Conflitto 1 - Import Webmozart\Assert\Assert
-**Versione HEAD**: Include `use Webmozart\Assert\Assert;`
-**Versione Branch**: Non include l'import
-
-### Conflitto 2 - Import MailTemplate
-**Versione HEAD**: Include `use Modules\Notify\Models\MailTemplate;`
-**Versione Branch**: Non include l'import
-
-## Analisi delle Differenze
-- **HEAD**: Include import per `Webmozart\Assert\Assert` e `MailTemplate`
-- **Branch**: Non include questi import
-
-## Strategia di Risoluzione: Mantenere Versione HEAD
-
-### Motivazione
-1. **Funzionalità completa**: Gli import sono necessari per il corretto funzionamento della pagina
-2. **Validazione robusta**: `Webmozart\Assert\Assert` fornisce validazione runtime robusta
-3. **Integrazione MailTemplate**: L'import di `MailTemplate` è necessario per l'integrazione con i template email
-4. **Best practice**: Mantenere tutti gli import necessari per evitare errori runtime
-5. **Coerenza architetturale**: Gli import riflettono le dipendenze effettive del codice
-
-### Vantaggi della Versione HEAD
-- Validazione runtime con Webmozart Assert
-- Accesso completo ai modelli MailTemplate
-- Prevenzione di errori "Class not found"
-- Codice più robusto e sicuro
-
-### Implementazione
-Rimuovere i marker di conflitto mantenendo entrambi gli import della versione HEAD.
-
-## Codice Finale
-```php
-use Webmozart\Assert\Assert;
-// Altri import...
-use Modules\Notify\Models\MailTemplate;
-```
-
-## Note Tecniche
-- `Webmozart\Assert\Assert` è utilizzato per validazione runtime dei parametri
-- `MailTemplate` è necessario per l'integrazione con i template di notifica
-- Entrambi gli import sono essenziali per il corretto funzionamento della pagina di test SMS
-
-## Pattern Identificato
-**Pattern**: Mantenere sempre tutti gli import necessari per le dipendenze effettive del codice
-
-**Anti-pattern**: Rimuovere import che potrebbero essere utilizzati nel codice, causando errori runtime
-
-## Impatto su Altri File
-Verificare che:
-- Le classi importate siano effettivamente utilizzate nel codice
-- Non ci siano import duplicati o conflittuali
-- Altri file di test SMS abbiano import simili per coerenza
-
 ## Collegamenti
 - [Notify Module Documentation](README.md)
 - [SMS Testing Guide](sms/testing.md)
 - [MailTemplate Integration](mail_templates_structure.md)
 - [Root Conflict Resolution Guidelines](../../../project_docs/conflict-resolution-guidelines.md)
-
-*Ultimo aggiornamento: giugno 2025*
 
 ---
 
@@ -1520,62 +766,10 @@ Verificare che:
 
 *Consolidated from: `conflict_resolution_smschannel.md`*
 
-
-## Contesto del Conflitto
-**File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Channels/SmsChannel.php`
-**Linee**: 55-58
-**Tipo**: Conflitto di formattazione (riga vuota aggiuntiva)
-
-## Descrizione del Conflitto
-Il conflitto è molto semplice e riguarda solo la presenza di una riga vuota aggiuntiva:
-
-### Versione HEAD
-```php
-$action = $this->factory->create();
-        
-return $action->execute($smsData);
-```
-
-### Versione Branch
-```php
-$action = $this->factory->create();
-
-return $action->execute($smsData);
-```
-
-## Analisi delle Differenze
-- **HEAD**: Mantiene una riga vuota aggiuntiva dopo `$this->factory->create()`
-- **Branch**: Ha solo una riga vuota standard
-
-## Strategia di Risoluzione: Mantenere Versione HEAD
-
-### Motivazione
-1. **Coerenza con stile esistente**: La versione HEAD mantiene uno stile di spaziatura più consistente
-2. **Leggibilità**: La riga vuota aggiuntiva migliora la separazione visiva tra creazione e esecuzione
-3. **Minimo impatto**: È solo una questione di formattazione, non di logica
-4. **Principio conservativo**: In caso di dubbio su formattazione, mantenere la versione HEAD
-
-### Implementazione
-Rimuovere i marker di conflitto mantenendo la versione HEAD con la riga vuota aggiuntiva.
-
-## Codice Finale
-```php
-$action = $this->factory->create();
-        
-return $action->execute($smsData);
-```
-
-## Note Tecniche
-- Nessun impatto sulla funzionalità
-- Nessun impatto su PHPStan o analisi statica
-- Solo miglioramento della leggibilità del codice
-
 ## Collegamenti
 - [Notify Module Documentation](README.md)
 - [SMS Channel Architecture](sms-channel-action-resolution.md)
 - [Root Conflict Resolution Guidelines](../../../project_docs/conflict-resolution-guidelines.md)
-
-*Ultimo aggiornamento: giugno 2025*
 
 ---
 
@@ -1583,255 +777,15 @@ return $action->execute($smsData);
 
 *Consolidated from: `conflict_resolution_smsdriverenum.md`*
 
-
-## Problema Identificato
-
-Il file `Modules/Notify/app/Enums/SmsDriverEnum.php` presenta conflitti Git complessi relativi a:
-
-1. **Linea 6**: Import di interfacce Filament vs nessun import
-2. **Linea 20**: Implementazione di interfacce vs implementazione base
-3. **Linea 30**: Metodi di interfaccia vs metodi statici
-4. **Linea 34**: Trait TransTrait vs implementazione manuale
-
-## Analisi del Conflitto
-
-### Conflitto 1 (Linea 6) - Import Interfacce
-```php
-use Filament\Support\Contracts\HasIcon;
-use Filament\Support\Contracts\HasColor;
-use Filament\Support\Contracts\HasLabel;
-use Modules\Xot\Filament\Traits\TransTrait;
-
-```
-
-### Conflitto 2 (Linea 20) - Implementazione Interfacce
-```php
-enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
-{
-    use TransTrait;
-enum SmsDriverEnum: string
-{
-```
-
-### Conflitto 3 (Linea 30) - Metodi vs Metodi Statici
-```php
-    public function getLabel(): string
-    {
-        return $this->transClass(self::class,$this->value.'.label');
-    }
-
-    public function getColor(): string
-    {
-        return $this->transClass(self::class,$this->value.'.color');
-
-    }
-
-    public function getIcon(): string
-    {
-        return $this->transClass(self::class,$this->value.'.icon');
-    }
-
-    public function getDescription(): string
-    {
-        return $this->transClass(self::class,$this->value.'.description');
-    
-    /**
-     * Restituisce le opzioni per il componente Select di Filament
-     * 
-     * @return array<string, string>
-     */
-    public static function options(): array
-    {
-        return [
-            self::SMSFACTOR->value => 'SMSFactor',
-            self::TWILIO->value => 'Twilio',
-            self::NEXMO->value => 'Nexmo',
-            self::PLIVO->value => 'Plivo',
-            self::GAMMU->value => 'Gammu',
-            self::NETFUN->value => 'Netfun',
-        ];
-    }
-    
-    /**
-     * Restituisce le etichette localizzate per il componente Select di Filament
-     * 
-     * @return array<string, string>
-     */
-    public static function labels(): array
-    {
-        return [
-            self::SMSFACTOR->value => __('notify::sms.drivers.smsfactor'),
-            self::TWILIO->value => __('notify::sms.drivers.twilio'),
-            self::NEXMO->value => __('notify::sms.drivers.nexmo'),
-            self::PLIVO->value => __('notify::sms.drivers.plivo'),
-            self::GAMMU->value => __('notify::sms.drivers.gammu'),
-            self::NETFUN->value => __('notify::sms.drivers.netfun'),
-        ];
-    }
-    
-    /**
-     * Verifica se un driver è supportato
-     * 
-     * @param string $driver
-     * @return bool
-     */
-    public static function isSupported(string $driver): bool
-    {
-```
-
-## Soluzione Implementata
-
-### Criteri di Risoluzione
-
-1. **Funzionalità Filament**: Mantenere l'implementazione delle interfacce Filament
-2. **Trait TransTrait**: Utilizzare il trait per la gestione delle traduzioni
-3. **Metodi di Istanza**: Preferire metodi di istanza per coerenza con Filament
-4. **Manutenibilità**: Mantenere la struttura esistente del progetto
-
-### Risoluzione Applicata
-
-#### Scelta: Versione HEAD (Interfacce Filament + TransTrait)
-
-**Motivazione**:
-- Le interfacce Filament sono necessarie per l'integrazione con Filament
-- Il trait TransTrait fornisce funzionalità di traduzione centralizzate
-- I metodi di istanza sono coerenti con il pattern Filament
-- Mantiene la struttura esistente del progetto
-
-#### Risoluzione Dettagliata
-
-```php
-// PRIMA (conflitto 1)
-use Filament\Support\Contracts\HasIcon;
-use Filament\Support\Contracts\HasColor;
-use Filament\Support\Contracts\HasLabel;
-use Modules\Xot\Filament\Traits\TransTrait;
-
-
-// DOPO (risolto)
-use Filament\Support\Contracts\HasIcon;
-use Filament\Support\Contracts\HasColor;
-use Filament\Support\Contracts\HasLabel;
-use Modules\Xot\Filament\Traits\TransTrait;
-```
-
-```php
-// PRIMA (conflitto 2)
-enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
-{
-    use TransTrait;
-enum SmsDriverEnum: string
-{
-
-// DOPO (risolto)
-enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
-{
-    use TransTrait;
-```
-
-```php
-// PRIMA (conflitto 3)
-    public function getLabel(): string
-    {
-        return $this->transClass(self::class,$this->value.'.label');
-    }
-
-    public function getColor(): string
-    {
-        return $this->transClass(self::class,$this->value.'.color');
-
-    }
-
-    public function getIcon(): string
-    {
-        return $this->transClass(self::class,$this->value.'.icon');
-    }
-
-    public function getDescription(): string
-    {
-        return $this->transClass(self::class,$this->value.'.description');
-    // Metodi statici...
-
-// DOPO (risolto)
-    public function getLabel(): string
-    {
-        return $this->transClass(self::class,$this->value.'.label');
-    }
-
-    public function getColor(): string
-    {
-        return $this->transClass(self::class,$this->value.'.color');
-
-    }
-
-    public function getIcon(): string
-    {
-        return $this->transClass(self::class,$this->value.'.icon');
-    }
-
-    public function getDescription(): string
-    {
-        return $this->transClass(self::class,$this->value.'.description');
-```
-
-## Giustificazione Tecnica
-
-### Perché le interfacce Filament?
-
-1. **Integrazione Filament**: Necessarie per il funzionamento con Filament
-2. **Coerenza**: Mantiene la coerenza con altri enum del progetto
-3. **Funzionalità**: Fornisce metodi standardizzati per label, color e icon
-4. **Estensibilità**: Permette estensioni future
-
-### Perché il trait TransTrait?
-
-1. **Centralizzazione**: Gestisce le traduzioni in modo centralizzato
-2. **Riutilizzabilità**: Evita duplicazione di codice
-3. **Consistenza**: Mantiene coerenza con altri componenti
-4. **Manutenibilità**: Facilita la manutenzione delle traduzioni
-
-### Impatto
-
-- ✅ Mantenimento dell'integrazione Filament
-- ✅ Utilizzo del sistema di traduzioni centralizzato
-- ✅ Coerenza con la struttura del progetto
-- ✅ Preservazione della funzionalità esistente
-
-## Collegamenti Correlati
-
-- [Notify Module](../README.md)
-- [SMS Configuration](../sms-configuration.md)
-- [Translation Standards](../../Lang/project_docs/translation-standards.md)
-- [Filament Integration](../../Xot/project_docs/filament-translations.md)
-
-## Note per Sviluppatori Futuri
-
-1. **Interfacce Filament**: Mantenere sempre le interfacce per enum Filament
-2. **TransTrait**: Utilizzare il trait per la gestione delle traduzioni
-3. **Metodi di Istanza**: Preferire metodi di istanza per enum Filament
-4. **Consistenza**: Seguire sempre la struttura esistente del progetto
-
-## Data Risoluzione
-
-- **Data**: Gennaio 2025
-- **Modulo**: Notify
-- **File**: `app/Enums/SmsDriverEnum.php`
-- **Tipo Conflitto**: Implementazione interfacce e trait
-- **Scelta**: Versione HEAD (interfacce Filament + TransTrait) 
----
-
 ## conflicts-analysis
 
 *Consolidated from: `conflicts-analysis.md`*
-
-
 
 ## Obiettivi Funzionali
 
 ## Decisioni Architetturali
 
 ## Impatto
-
 
 ## Collegamenti correlati
 - [[conflicts_overview]]
@@ -1842,12 +796,9 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 
 *Consolidated from: `conflicts.md`*
 
-
-
 ## File modificati
 
 ## Decisioni adottate
-
 
 ---
 

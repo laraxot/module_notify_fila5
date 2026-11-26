@@ -122,17 +122,6 @@ Prima di toccare **qualsiasi** codice, devi comprendere:
 
 - [Indice GEMINI](./gemini-split-index.md)
 - [memories.md](./memories.md)
-<<<<<<< .merge_file_JdivVk
-<<<<<<< .merge_file_JVC3cA
 - [GEMINI.md originale](../../GEMINI.md)
-=======
 - [gemini.md originale](../../gemini.md)
->>>>>>> .merge_file_FzCTUe
-=======
-<<<<<<< .merge_file_kOBGuz
-- [GEMINI.md originale](../../GEMINI.md)
-=======
-- [gemini.md originale](../../gemini.md)
->>>>>>> .merge_file_ZnUy57
->>>>>>> .merge_file_FaCmMj
 - [Index principale](./index.md)

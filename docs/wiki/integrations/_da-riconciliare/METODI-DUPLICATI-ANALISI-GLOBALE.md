@@ -55,14 +55,6 @@ updated: 2026-08-24
 
 | Modulo | Opportunità | ROI Medio | Linee | Effort | Report |
 |--------|-------------|-----------|-------|--------|--------|
-<<<<<<< .merge_file_LI7u0c
-<<<<<<< .merge_file_ShBcY3
-=======
-<<<<<<< .merge_file_QwtuJp
-=======
-<<<<<<< .merge_file_6r2Uoa
->>>>>>> .merge_file_qyt5ua
->>>>>>> .merge_file_7t4tVB
 | Comment | 3 | 517275.0% | 126 | 0h | [📄 Vedi](Modules/Comment/docs/METODI_DUPLICATI_ANALISI.md) |
 | Gdpr | 3 | 517275.0% | 126 | 0h | [📄 Vedi](Modules/Gdpr/docs/METODI_DUPLICATI_ANALISI.md) |
 | Job | 30 | 244452.3% | 708 | 31h | [📄 Vedi](Modules/Job/docs/METODI_DUPLICATI_ANALISI.md) |
@@ -82,12 +74,6 @@ updated: 2026-08-24
 | App | 72 | 69279.0% | 773 | 148h | [📄 Vedi](Modules/App/docs/METODI_DUPLICATI_ANALISI.md) |
 | <nome progetto> | 72 | 69279.0% | 773 | 148h | [📄 Vedi](Modules/<nome progetto>/docs/METODI_DUPLICATI_ANALISI.md) |
 | Seo | 1 | 55.0% | 3 | 3h | [📄 Vedi](Modules/Seo/docs/METODI_DUPLICATI_ANALISI.md) |
-<<<<<<< .merge_file_LI7u0c
-=======
-<<<<<<< .merge_file_QwtuJp
-=======
->>>>>>> .merge_file_7t4tVB
-=======
 | Comment | 3 | 517275.0% | 126 | 0h | [📄 Vedi](Modules/Comment/docs/metodi_duplicati_analisi.md) |
 | Gdpr | 3 | 517275.0% | 126 | 0h | [📄 Vedi](Modules/Gdpr/docs/metodi_duplicati_analisi.md) |
 | Job | 30 | 244452.3% | 708 | 31h | [📄 Vedi](Modules/Job/docs/metodi_duplicati_analisi.md) |
@@ -107,12 +93,6 @@ updated: 2026-08-24
 | App | 72 | 69279.0% | 773 | 148h | [📄 Vedi](Modules/App/docs/metodi_duplicati_analisi.md) |
 | <nome progetto> | 72 | 69279.0% | 773 | 148h | [📄 Vedi](Modules/<nome progetto>/docs/metodi_duplicati_analisi.md) |
 | Seo | 1 | 55.0% | 3 | 3h | [📄 Vedi](Modules/Seo/docs/metodi_duplicati_analisi.md) |
-<<<<<<< .merge_file_LI7u0c
->>>>>>> .merge_file_8bcgDk
-=======
->>>>>>> .merge_file_rYNnDL
->>>>>>> .merge_file_qyt5ua
->>>>>>> .merge_file_7t4tVB
 
 ## 🎨 Distribuzione Strategie
 
@@ -130,7 +110,6 @@ updated: 2026-08-24
 - Nessuna opportunità critica identificata
 
 ### Sprint 2-3 (Priorità Alta)
-
 
 ### Backlog (Valutazione)
 

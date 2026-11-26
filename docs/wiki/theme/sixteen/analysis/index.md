@@ -13,23 +13,9 @@ discussions:
 related:
   - ../../../README.md
   - ../../../wiki/index.md
-<<<<<<< .merge_file_k43CFm
-<<<<<<< .merge_file_OpnP0V
-=======
-<<<<<<< .merge_file_f36uY4
->>>>>>> .merge_file_T7MkuM
   - ../../../notifications/readme.md
   - ../../../integrations/readme.md
   - ../../../templates/readme.md
-=======
-  - ../../../notifications/README.md
-  - ../../../integrations/README.md
-  - ../../../templates/README.md
-<<<<<<< .merge_file_k43CFm
->>>>>>> .merge_file_RLrfqJ
-=======
->>>>>>> .merge_file_7DsHFD
->>>>>>> .merge_file_T7MkuM
 ---
 # Theme Sixteen Analysis Index
 

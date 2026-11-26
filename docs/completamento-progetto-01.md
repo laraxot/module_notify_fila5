@@ -277,23 +277,8 @@ public function execute(string $prompt, int $cacheDurationMinutes = 60): string
 ## 📚 DOCUMENTAZIONE CREATA (20 documenti!)
 
 ### Root Docs
-<<<<<<< .merge_file_9Wn6ei
-<<<<<<< .merge_file_MggLNJ
 1. ✅ [LEGGI-QUI-DOMANI.md](./LEGGI-QUI-DOMANI.md) - Piano giornaliero
-=======
 1. ✅ [LEGGI-QUI-DOMANI.md](./leggi-qui-domani.md) - Piano giornaliero
->>>>>>> .merge_file_8poJ3u
-=======
-<<<<<<< .merge_file_hpdRcE
-1. ✅ [LEGGI-QUI-DOMANI.md](./LEGGI-QUI-DOMANI.md) - Piano giornaliero
-=======
-<<<<<<< .merge_file_n5PCF8
-1. ✅ [LEGGI-QUI-DOMANI.md](./LEGGI-QUI-DOMANI.md) - Piano giornaliero
-=======
-1. ✅ [LEGGI-QUI-DOMANI.md](./leggi-qui-domani.md) - Piano giornaliero
->>>>>>> .merge_file_ZYfthg
->>>>>>> .merge_file_VwkvKW
->>>>>>> .merge_file_a5eRvk
 2. ✅ [ANALISI-COMPLETA-2025-10-01.md](./ANALISI-COMPLETA-2025-10-01.md) - Executive summary
 3. ✅ [roadmap-master-index.md](./roadmap-master-index.md) - Master index
 4. ✅ [project-analysis-and-roadmap.md](./project-analysis-and-roadmap.md) - Business view
@@ -593,23 +578,8 @@ public function execute(string $prompt, int $cacheDurationMinutes = 60): string
 ## 🔗 LINK UTILI
 
 ### Start Here
-<<<<<<< .merge_file_9Wn6ei
-<<<<<<< .merge_file_MggLNJ
 - [🌅 Piano Domani](./LEGGI-QUI-DOMANI.md) - Anche se già completato!
-=======
 - [🌅 Piano Domani](./leggi-qui-domani.md) - Anche se già completato!
->>>>>>> .merge_file_8poJ3u
-=======
-<<<<<<< .merge_file_hpdRcE
-- [🌅 Piano Domani](./LEGGI-QUI-DOMANI.md) - Anche se già completato!
-=======
-<<<<<<< .merge_file_n5PCF8
-- [🌅 Piano Domani](./LEGGI-QUI-DOMANI.md) - Anche se già completato!
-=======
-- [🌅 Piano Domani](./leggi-qui-domani.md) - Anche se già completato!
->>>>>>> .merge_file_ZYfthg
->>>>>>> .merge_file_VwkvKW
->>>>>>> .merge_file_a5eRvk
 - [📊 Analisi Completa](./ANALISI-COMPLETA-2025-10-01.md) - Executive view
 - [🗺️ Master Roadmap](./roadmap-master-index.md) - Future planning
 
@@ -630,6 +600,4 @@ public function execute(string $prompt, int $cacheDurationMinutes = 60): string
 *"Qualità del codice = Qualità del servizio ai cittadini"* 🏙️
 
 **FixCity è ora pronto per cambiare le città italiane!** 🇮🇹🚀
-
-
 

@@ -28,14 +28,11 @@ Connects all theme docs with bidirectional links and visual architecture.
 
 **Core Documentation:**
 - [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md) - Start here
-- [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md) - Start here
 - [Design Comuni Integration](../laravel/Themes/Sixteen/docs/design-comuni-integration.md)
 - [Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
 - [Layout Architecture](../laravel/Themes/Sixteen/docs/layout-hierarchy.md)
 - [00-index.md](../../../Themes/Sixteen/docs/00-index.md) - Start here
-- [00-index.md](../../../Themes/Sixteen/docs/00-index.md) - Start here
 - [Design Comuni Integration](../../../Themes/Sixteen/docs/design-comuni-integration.md)
-- [Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
 - [Layout Architecture](../../../Themes/Sixteen/docs/layout-hierarchy.md)
 
 **Directory Structure:**
@@ -353,19 +350,8 @@ Typography:
 
 | File | Purpose | View |
 |------|---------|------|
-<<<<<<< .merge_file_NuE2bC
-<<<<<<< .merge_file_rz2zTH
 | `guides/getting-started.md` | Theme setup | [View](getting-started.md) |
-=======
 | `guides/getting-started.md` | Theme setup | [View](GETTING-STARTED.md) |
->>>>>>> .merge_file_bIKjVr
-=======
-<<<<<<< .merge_file_XPvnev
-| `guides/getting-started.md` | Theme setup | [View](getting-started.md) |
-=======
-| `guides/getting-started.md` | Theme setup | [View](GETTING-STARTED.md) |
->>>>>>> .merge_file_rGzhSd
->>>>>>> .merge_file_HSFn3E
 | `guides/adding-components.md` | Create new component | [View](../laravel/Themes/Sixteen/docs/guides/adding-components.md) |
 | `guides/styling-guide.md` | Styling best practices | [View](../laravel/Themes/Sixteen/docs/guides/styling-guide.md) |
 | `guides/responsive-design.md` | Mobile-first approach | [View](../laravel/Themes/Sixteen/docs/guides/responsive-design.md) |
@@ -482,7 +468,6 @@ public_html/assets/
 - **Code Quality:** [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
 - **Framework Rules:** [../laravel/CLAUDE.md](../laravel/CLAUDE.md)
 - **Master Index:** [00-index.md](../../../Themes/Sixteen/docs/00-index.md)
-- **Code Quality:** [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
 - **Framework Rules:** [../laravel/CLAUDE.md](../../../claude.md)
 
 ---

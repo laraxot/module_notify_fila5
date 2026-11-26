@@ -37,7 +37,6 @@ discussions: []
     public function updatedSearch() { $this->resetPage(); }
 </code-snippet>
 
-
 ## Testing Livewire
 
 <code-snippet name="Example Livewire component test" lang="php">
@@ -49,15 +48,12 @@ discussions: []
         ->assertStatus(200);
 </code-snippet>
 
-
     <code-snippet name="Testing a Livewire component exists within a page" lang="php">
         $this->get('/posts/create')
         ->assertSeeLivewire(CreatePost::class);
     </code-snippet>
 
-
 === livewire/v3 rules ===
-
 
 ---
 
@@ -71,21 +67,8 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_CDwOJA
-<<<<<<< .merge_file_kpWwv3
-=======
-<<<<<<< .merge_file_irzTpa
->>>>>>> .merge_file_sfetmJ
 - ← [CLAUDE Index](INDEX.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../INDEX.md) — Master index
-=======
-- ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_CDwOJA
->>>>>>> .merge_file_Cl0nPa
-=======
->>>>>>> .merge_file_pSnMi6
->>>>>>> .merge_file_sfetmJ
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source

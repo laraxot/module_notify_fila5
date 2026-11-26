@@ -13,23 +13,9 @@ discussions:
 related:
   - ../../README.md
   - ../../wiki/index.md
-<<<<<<< .merge_file_BdZeY7
-<<<<<<< .merge_file_hdn2xb
-=======
-<<<<<<< .merge_file_BQpGNq
->>>>>>> .merge_file_RLv2UF
   - ../../notifications/readme.md
   - ../../integrations/readme.md
   - ../../templates/readme.md
-=======
-  - ../../notifications/README.md
-  - ../../integrations/README.md
-  - ../../templates/README.md
-<<<<<<< .merge_file_BdZeY7
->>>>>>> .merge_file_4hlSGo
-=======
->>>>>>> .merge_file_OjKCvb
->>>>>>> .merge_file_RLv2UF
 ---
 # Risoluzione Problemi
 

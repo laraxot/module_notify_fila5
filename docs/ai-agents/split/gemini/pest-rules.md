@@ -19,7 +19,6 @@ discussions: []
 - CRITICAL: ALWAYS use `search-docs` tool for version-specific Pest documentation and updated code examples.
 - IMPORTANT: Activate `pest-testing` every time you're working with a Pest or testing-related task.
 
-
 ---
 
 title: "pest rules"
@@ -32,25 +31,10 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_PqCUpc
-<<<<<<< .merge_file_P8wYum
-=======
-<<<<<<< .merge_file_RDJ6uA
->>>>>>> .merge_file_yIc8FL
 - ← [GEMINI Index](INDEX.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../INDEX.md) — Master index
 - ← [GEMINI Index](index.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/GEMINI.md](../../../../laravel/../../../../laravel/GEMINI.md) — Original source
-=======
-- ← [GEMINI Index](index.md) — All Gemini guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
-- ← [GEMINI Index](index.md) — All Gemini guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/gemini.md](../../../../laravel/../../../../laravel/gemini.md) — Original source
-<<<<<<< .merge_file_PqCUpc
->>>>>>> .merge_file_MdJB6j
-=======
->>>>>>> .merge_file_Alatdr
->>>>>>> .merge_file_yIc8FL
 

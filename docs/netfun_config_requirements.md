@@ -94,21 +94,8 @@ NETFUN_API_URL=https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
 
 ## Documentazione Correlata
 
-<<<<<<< .merge_file_4WZ6MA
-<<<<<<< .merge_file_I60waR
-=======
-<<<<<<< .merge_file_kyXci0
->>>>>>> .merge_file_63mHRG
 - [Struttura Standardizzata della Configurazione SMS](./STANDARDIZED_SMS_CONFIG_STRUCTURE.md)
 - [Canale SMS Netfun](./SMS_NETFUN_CHANNEL.md)
-=======
-- [Struttura Standardizzata della Configurazione SMS](./standardized_sms_config_structure.md)
-- [Canale SMS Netfun](./sms_netfun_channel.md)
-<<<<<<< .merge_file_4WZ6MA
->>>>>>> .merge_file_Bm5nN6
-=======
->>>>>>> .merge_file_ZEqahe
->>>>>>> .merge_file_63mHRG
 
 ## Supporto
 
@@ -171,21 +158,8 @@ NETFUN_ENDPOINT=https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
 
 ## Collegamenti
 
-<<<<<<< .merge_file_4WZ6MA
-<<<<<<< .merge_file_I60waR
-=======
-<<<<<<< .merge_file_kyXci0
->>>>>>> .merge_file_63mHRG
 - [Documentazione Completa Netfun Channel](./SMS_NETFUN_CHANNEL.md)
 - [Esempi di Utilizzo Netfun](./NETFUN_EXAMPLES.md)
-=======
-- [Documentazione Completa Netfun Channel](./sms_netfun_channel.md)
-- [Esempi di Utilizzo Netfun](./netfun_examples.md)
-<<<<<<< .merge_file_4WZ6MA
->>>>>>> .merge_file_Bm5nN6
-=======
->>>>>>> .merge_file_ZEqahe
->>>>>>> .merge_file_63mHRG
 - [Risoluzione Conflitti Netfun](./netfunchannel_conflict_resolution.md)
 
 ---

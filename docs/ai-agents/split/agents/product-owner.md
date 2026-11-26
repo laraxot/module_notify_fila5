@@ -85,7 +85,6 @@ dependencies:
     - story-tmpl.yaml
 ```
 
-
 ---
 
 title: "product owner"
@@ -101,17 +100,6 @@ discussions: []
 - ← [Agents Index](index.md) — All 10 BMad agents
 - ← [Tasks Index](../../tasks/index.md) — 22 reusable tasks
 - ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_bOLYdY
-<<<<<<< .merge_file_ztLY3G
 - ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
-=======
 - ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
->>>>>>> .merge_file_KSM7Co
-=======
-<<<<<<< .merge_file_60g4Xq
-- ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
-=======
-- ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
->>>>>>> .merge_file_WoXeKF
->>>>>>> .merge_file_JZjD6c
 

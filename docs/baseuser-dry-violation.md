@@ -1,14 +1,6 @@
 ---
-title: "baseuser dry violation 2025 10"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "baseuser dry violation 2025 10"
 issues: []
 discussions: []
-<<<<<<< .merge_file_HDcI5M
-=======
 title: "baseuser-dry-violation-2025-10-15"
 type: concept
 tags: [deprecated]
@@ -25,7 +17,6 @@ related:
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
->>>>>>> .merge_file_Tytr1W
 ---
 
 # BaseUser DRY Violation - Analisi e Refactoring

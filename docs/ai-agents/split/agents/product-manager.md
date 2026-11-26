@@ -90,7 +90,6 @@ dependencies:
     - prd-tmpl.yaml
 ```
 
-
 ---
 
 title: "product manager"
@@ -106,17 +105,6 @@ discussions: []
 - ← [Agents Index](index.md) — All 10 BMad agents
 - ← [Tasks Index](../../tasks/index.md) — 22 reusable tasks
 - ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_icIL80
-<<<<<<< .merge_file_iHRiRH
 - ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
-=======
 - ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
->>>>>>> .merge_file_zZQVqo
-=======
-<<<<<<< .merge_file_WyAMqj
-- ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
-=======
-- ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
->>>>>>> .merge_file_42nM0r
->>>>>>> .merge_file_bKaRxy
 

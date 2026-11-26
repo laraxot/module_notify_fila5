@@ -230,18 +230,6 @@ Dal reference, dopo il rating c'è spesso una sezione `id="rating-feedback"`. Co
 
 - [ ] **Step 4.1: Ri-esegui lo script**
 
-```bash
-cd /var/www/_bases/base_fixcity_fila5
-cd /var/www/_bases/base_ptvx_fila5
-
-bash bashscripts/html/html-structure-compare.sh \
-  "https://italia.github.io/design-comuni-pagine-statiche/sito/segnalazioni-elenco.html" \
-  "http://127.0.0.1:8000/it/tests/segnalazioni-elenco" \
-  "segnalazioni-elenco" \
-  --output-dir "laravel/Themes/Sixteen/docs/body-structure-comparison/segnalazioni-elenco" \
-  --threshold 90
-```
-
 - [ ] **Step 4.2: Controlla parity_score**
 
 ```bash
@@ -258,11 +246,7 @@ Rileggi il nuovo `report.md`, identifica ulteriori diff, correggi, ri-esegui.
 
 **Files:**
 - Modify: `laravel/Themes/Sixteen/docs/body-structure-comparison/segnalazioni-elenco/FASE1-FINAL-REPORT.md`
-<<<<<<< .merge_file_n4FIo0
 - Modify: `laravel/Themes/Sixteen/docs/body-structure-comparison/INDEX.md`
-=======
-- Modify: `laravel/Themes/Sixteen/docs/body-structure-comparison/index.md`
->>>>>>> .merge_file_pmyEpW
 - Modify: `laravel/Themes/Sixteen/docs/body-structure-comparison/index.md`
 - Read: `laravel/Themes/Sixteen/docs/body-structure-comparison/segnalazioni-elenco/summary.json`
 
@@ -274,15 +258,12 @@ Apri `FASE1-FINAL-REPORT.md` e aggiorna:
 - Le correzioni applicate in questa sessione
 - Checklist completamento
 
-<<<<<<< .merge_file_n4FIo0
 - [ ] **Step 5.2: Aggiorna INDEX.md**
 
 In `laravel/Themes/Sixteen/docs/body-structure-comparison/INDEX.md`, aggiorna la riga di `segnalazioni-elenco` con il parity score reale e la data odierna.
-=======
 - [ ] **Step 5.2: Aggiorna index.md**
 
 In `laravel/Themes/Sixteen/docs/body-structure-comparison/index.md`, aggiorna la riga di `segnalazioni-elenco` con il parity score reale e la data odierna.
->>>>>>> .merge_file_pmyEpW
 - [ ] **Step 5.2: Aggiorna index.md**
 
 In `laravel/Themes/Sixteen/docs/body-structure-comparison/index.md`, aggiorna la riga di `segnalazioni-elenco` con il parity score reale e la data odierna.

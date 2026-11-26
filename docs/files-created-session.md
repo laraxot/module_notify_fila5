@@ -63,17 +63,8 @@ bashscripts/
 ```
 laravel/Themes/Sixteen/docs/
 ├── index.md                                     ✨ NEW (theme index)
-<<<<<<< .merge_file_rP2ieM
-<<<<<<< .merge_file_SZZ37D
-=======
 ├── index.md                                     ✨ NEW (theme index)
->>>>>>> .merge_file_FhvtHj
-=======
-<<<<<<< .merge_file_bLod1j
-=======
 ├── index.md                                     ✨ NEW (theme index)
->>>>>>> .merge_file_Uk5ufI
->>>>>>> .merge_file_isLi7M
 ├── COMPLETE-VISUAL-PARITY-REPORT.md            ✨ NEW (54-page ranking)
 ├── PRIORITY-MATRIX.json                        ✨ NEW (work planning)
 ├── CONTAINER-WIDTH-RESOLUTION.md               ✅ EXISTING (from prior sessions)
@@ -188,7 +179,6 @@ Project Root/
    - Start here if new to the project
 
 2. **laravel/Themes/Sixteen/docs/index.md**
-2. **laravel/Themes/Sixteen/docs/index.md**
    - Theme documentation hub
    - Cross-linked to all other docs
    - Quick reference for developers
@@ -214,8 +204,6 @@ Project Root/
 - Reference: PRIORITY-MATRIX.json (for timeline/effort)
 
 **For Developers**:
-- Read: laravel/Themes/Sixteen/docs/index.md
-- Reference: bashscripts/docs/index.md (for tools)
 - Read: laravel/Themes/Sixteen/docs/index.md
 - Reference: bashscripts/docs/index.md (for tools)
 - Analyze: pages/<page-name>/DETAILED-analysis.md (per page)

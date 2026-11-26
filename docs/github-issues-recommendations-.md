@@ -346,23 +346,7 @@ While PHPStan Level 10 is achieved, there may be legacy code patterns that don't
 - [ ] Prioritize by impact and effort
 - [ ] Track refactoring progress
 - [ ] Update AGENTS.md with new patterns
-<<<<<<< .merge_file_jMGktk
-<<<<<<< .merge_file_EWB3xE
 - [ ] Update agents.md with new patterns
-=======
-- [ ] Update AGENTS.md with new patterns
->>>>>>> .merge_file_JQN7jM
-=======
-<<<<<<< .merge_file_BSt06O
-- [ ] Update agents.md with new patterns
-=======
-<<<<<<< .merge_file_IMfSV2
-- [ ] Update agents.md with new patterns
-=======
-- [ ] Update AGENTS.md with new patterns
->>>>>>> .merge_file_D1OXUM
->>>>>>> .merge_file_nyTd74
->>>>>>> .merge_file_naX3Di
 
 **Expected Outcome**: Clean codebase following all Laraxot architectural rules.
 
@@ -375,10 +359,6 @@ While PHPStan Level 10 is achieved, there may be legacy code patterns that don't
 
 **Description**:
 PHPStan tests configuration shows 13,982 errors in tests (from reference project pattern). Need systematic test improvement plan.
-
-**Related Modules**: All modules
-**Reference**: `/var/www/_bases/base_fixcity_fila5/PHPSTAN_FINAL_REPORT.md`
-**Reference**: `/var/www/_bases/base_ptv_fila5/PHPSTAN_FINAL_REPORT.md`
 
 **Test Areas to Improve**:
 - Test type safety
@@ -726,23 +706,8 @@ Discuss CI/CD pipeline improvements. Topics include:
 - `/var/www/_bases/base_fixcity_fila5/AGENTS.md` - Current architectural rules
 - `/var/www/_bases/base_fixcity_fila5/PHPSTAN_FINAL_REPORT.md` - PHPStan achievement
 - `/var/www/_bases/base_fixcity_fila5/laravel/Modules/Xot/docs/LOGGING_BEST_PRACTICES_2026-03-02.md` - Logging patterns
-<<<<<<< .merge_file_jMGktk
-<<<<<<< .merge_file_EWB3xE
 - `/var/www/_bases/base_ptv_fila5/agents.md` - Current architectural rules
-=======
 - `/var/www/_bases/base_ptv_fila5/AGENTS.md` - Current architectural rules
->>>>>>> .merge_file_JQN7jM
-=======
-<<<<<<< .merge_file_BSt06O
-- `/var/www/_bases/base_ptv_fila5/agents.md` - Current architectural rules
-=======
-<<<<<<< .merge_file_IMfSV2
-- `/var/www/_bases/base_ptv_fila5/agents.md` - Current architectural rules
-=======
-- `/var/www/_bases/base_ptv_fila5/AGENTS.md` - Current architectural rules
->>>>>>> .merge_file_D1OXUM
->>>>>>> .merge_file_nyTd74
->>>>>>> .merge_file_naX3Di
 - `/var/www/_bases/base_ptv_fila5/PHPSTAN_FINAL_REPORT.md` - PHPStan achievement
 - `/var/www/_bases/base_ptv_fila5/laravel/Modules/Xot/docs/LOGGING_BEST_PRACTICES_2026-03-02.md` - Logging patterns
 

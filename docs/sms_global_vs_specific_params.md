@@ -182,21 +182,8 @@ Prima di modificare la configurazione SMS, verificare che:
 
 ## Riferimenti
 
-<<<<<<< .merge_file_zjxfd1
-<<<<<<< .merge_file_IVP72b
-=======
-<<<<<<< .merge_file_JjI5Pa
->>>>>>> .merge_file_meooiv
 - [Struttura Standardizzata della Configurazione SMS](./STANDARDIZED_SMS_CONFIG_STRUCTURE.md)
 - [Configurazione Netfun](./NETFUN_CONFIG_REQUIREMENTS.md)
-=======
-- [Struttura Standardizzata della Configurazione SMS](./standardized_sms_config_structure.md)
-- [Configurazione Netfun](./netfun_config_requirements.md)
-<<<<<<< .merge_file_zjxfd1
->>>>>>> .merge_file_0tIQxQ
-=======
->>>>>>> .merge_file_tjAkTi
->>>>>>> .merge_file_meooiv
 - [Laravel Configuration Best Practices](https://laravel.com/docs/configuration)
 
 ---

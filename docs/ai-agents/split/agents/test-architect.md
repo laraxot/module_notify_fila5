@@ -93,7 +93,6 @@ dependencies:
     - story-tmpl.yaml
 ```
 
-
 ---
 
 title: "test architect"
@@ -109,17 +108,6 @@ discussions: []
 - ← [Agents Index](index.md) — All 10 BMad agents
 - ← [Tasks Index](../../tasks/index.md) — 22 reusable tasks
 - ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_lsrtsn
-<<<<<<< .merge_file_9qRHTn
 - ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
-=======
 - ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
->>>>>>> .merge_file_AuxJXd
-=======
-<<<<<<< .merge_file_s1cYar
-- ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
-=======
-- ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
->>>>>>> .merge_file_jc9diM
->>>>>>> .merge_file_zVUlPD
 

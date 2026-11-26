@@ -173,7 +173,6 @@ composer test -- Modules/[ModuleName]
 
 ### Within Module
 - [architecture.md](./architecture.md) - Design details
-- [architecture.md](./architecture.md) - Design details
 - [Guides](./guides/) - How-to guides
 
 ### Related Modules
@@ -181,18 +180,5 @@ composer test -- Modules/[ModuleName]
 
 ---
 
-<<<<<<< .merge_file_OXDdKn
-<<<<<<< .merge_file_8rrEkA
 Navigation: [Project Home](../../docs/INDEX.md) | [Modules](../../docs/modules/README.md)
-=======
-Navigation: [Project Home](../../docs/index.md) | [Modules](../../docs/modules/README.md)
->>>>>>> .merge_file_MvyrZT
-=======
-<<<<<<< .merge_file_F2gCiM
-Navigation: [Project Home](../../docs/INDEX.md) | [Modules](../../docs/modules/README.md)
-=======
-Navigation: [Project Home](../../docs/index.md) | [Modules](../../docs/modules/README.md)
->>>>>>> .merge_file_1yju6o
->>>>>>> .merge_file_Ao8kOQ
-Navigation: [Project Home](../../docs/index.md) | [Modules](../../docs/modules/README.md)
 

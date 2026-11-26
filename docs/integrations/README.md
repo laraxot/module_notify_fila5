@@ -13,23 +13,9 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_dbYBo0
-<<<<<<< .merge_file_zuTYQI
-=======
-<<<<<<< .merge_file_axTulj
->>>>>>> .merge_file_SFe32P
   - ../notifications/readme.md
   - readme.md
   - ../templates/readme.md
-=======
-  - ../notifications/README.md
-  - README.md
-  - ../templates/README.md
-<<<<<<< .merge_file_dbYBo0
->>>>>>> .merge_file_KddAkK
-=======
->>>>>>> .merge_file_LoqWvo
->>>>>>> .merge_file_SFe32P
 ---
 # Integrazioni
 

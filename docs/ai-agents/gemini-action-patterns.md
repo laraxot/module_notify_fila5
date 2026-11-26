@@ -48,8 +48,6 @@ app(CreatePersonalAccessClientAction::class)->execute($data);
 
 ## Regola 2: Mai Dependency Injection Pesante
 
-### ❌ SBAGLIATO
-
 ```php
 public function __construct(
     private readonly DatabaseManager $dbManager,
@@ -58,8 +56,6 @@ public function __construct(
     private readonly SafeStringCastAction $safeStringCastAction,
 ) {}
 ```
-
-### ✅ CORRETTO
 
 ```php
 class CreatePersonalAccessClientAction
@@ -76,8 +72,6 @@ class CreatePersonalAccessClientAction
 // Invocazione:
 app(CreatePersonalAccessClientAction::class)->execute($data);
 ```
-
-### Perché?
 
 - **KISS**: Il container di Laravel risolve automaticamente
 - **DRY**: Non duplicare le dipendenze
@@ -143,17 +137,6 @@ Alcune eccezioni sono pragmaticamente accettabili:
 
 - [Indice GEMINI](./gemini-split-index.md)
 - [queueable-actions.md](./queueable-actions.md)
-<<<<<<< .merge_file_nA8odM
-<<<<<<< .merge_file_zDvkKX
 - [GEMINI.md originale](../../GEMINI.md)
-=======
 - [gemini.md originale](../../gemini.md)
->>>>>>> .merge_file_z7hKWG
-=======
-<<<<<<< .merge_file_0HjqK5
-- [GEMINI.md originale](../../GEMINI.md)
-=======
-- [gemini.md originale](../../gemini.md)
->>>>>>> .merge_file_1LtKiu
->>>>>>> .merge_file_V4B986
 - [Index principale](./index.md)

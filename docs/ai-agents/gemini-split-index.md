@@ -25,17 +25,6 @@ discussions: []
 
 ## 🔗 Collegamento
 
-<<<<<<< .merge_file_SBugxt
-<<<<<<< .merge_file_OKflEq
 - [GEMINI.md originale](../../GEMINI.md)
-=======
 - [gemini.md originale](../../gemini.md)
->>>>>>> .merge_file_X9EDuC
-=======
-<<<<<<< .merge_file_JEYEjN
-- [GEMINI.md originale](../../GEMINI.md)
-=======
-- [gemini.md originale](../../gemini.md)
->>>>>>> .merge_file_ds2dl7
->>>>>>> .merge_file_7RqNuw
 - [Index principale](./index.md)

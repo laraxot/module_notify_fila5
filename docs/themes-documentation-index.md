@@ -47,7 +47,6 @@ Connects all theme docs with bidirectional links and visual architecture.
 - [Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
 - [Layout Architecture](../laravel/Themes/Sixteen/docs/layout-hierarchy.md)
 - [Design Comuni Integration](../../../Themes/Sixteen/docs/design-comuni-integration.md)
-- [Component Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md)
 - [Layout Architecture](../../../Themes/Sixteen/docs/layout-hierarchy.md)
 
 **Directory Structure:**
@@ -365,19 +364,8 @@ Typography:
 
 | File | Purpose | View |
 |------|---------|------|
-<<<<<<< .merge_file_rxnHQN
-<<<<<<< .merge_file_n6Enpk
 | `guides/getting-started.md` | Theme setup | [View](getting-started.md) |
-=======
 | `guides/getting-started.md` | Theme setup | [View](GETTING-STARTED.md) |
->>>>>>> .merge_file_hhyzXp
-=======
-<<<<<<< .merge_file_vHphve
-| `guides/getting-started.md` | Theme setup | [View](getting-started.md) |
-=======
-| `guides/getting-started.md` | Theme setup | [View](GETTING-STARTED.md) |
->>>>>>> .merge_file_vSDsAZ
->>>>>>> .merge_file_cApsvR
 | `guides/adding-components.md` | Create new component | [View](../laravel/Themes/Sixteen/docs/guides/adding-components.md) |
 | `guides/styling-guide.md` | Styling best practices | [View](../laravel/Themes/Sixteen/docs/guides/styling-guide.md) |
 | `guides/responsive-design.md` | Mobile-first approach | [View](../laravel/Themes/Sixteen/docs/guides/responsive-design.md) |

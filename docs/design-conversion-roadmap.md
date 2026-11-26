@@ -150,19 +150,10 @@ laravel/Themes/Sixteen/docs/pages/<page-name>/
 ### Theme-Level
 ```
 laravel/Themes/Sixteen/docs/
-<<<<<<< .merge_file_t3Gm5Z
-<<<<<<< .merge_file_PJCFmY
 ├── INDEX.md                                    # Main index
-=======
 ├── index.md                                    # Main index
->>>>>>> .merge_file_cyZtm9
-=======
-<<<<<<< .merge_file_fjdtEQ
 ├── INDEX.md                                    # Main index
-=======
 ├── index.md                                    # Main index
->>>>>>> .merge_file_6n6ONu
->>>>>>> .merge_file_b3bFO9
 ├── COMPLETE-VISUAL-PARITY-REPORT.md          # All 54 pages
 ├── PRIORITY-MATRIX.json                       # Workload planning
 ├── visual-parity-data.json                    # Machine-readable data

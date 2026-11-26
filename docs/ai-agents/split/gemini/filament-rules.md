@@ -52,8 +52,6 @@ use Filament\Tables\Columns\TextColumn;
 TextColumn::make('full_name')
     ->state(fn (User $record): string => "{$record->first_name} {$record->last_name}"),
 
-</code-snippet>
-
 Actions encapsulate a button with an optional modal form and logic:
 
 <code-snippet name="Action with modal form" lang="php">
@@ -68,8 +66,6 @@ Action::make('updateEmail')
     ])
     ->action(fn (array $data, User $record) => $record->update($data))
 
-</code-snippet>
-
 ### Testing
 
 Always authenticate before testing panel functionality. Filament uses Livewire, so use `Livewire::test()` or `livewire()` (available when `pestphp/pest-plugin-livewire` is in `composer.json`):
@@ -82,8 +78,6 @@ livewire(ListUsers::class)
     ->searchTable($users->first()->name)
     ->assertCanSeeTableRecords($users->take(1))
     ->assertCanNotSeeTableRecords($users->skip(1));
-
-</code-snippet>
 
 <code-snippet name="Create resource test" lang="php">
 use function Pest\Laravel\assertDatabaseHas;
@@ -103,8 +97,6 @@ assertDatabaseHas(User::class, [
     'email' => 'test@example.com',
 ]);
 
-</code-snippet>
-
 <code-snippet name="Testing validation" lang="php">
 use function Pest\Livewire\livewire;
 
@@ -120,8 +112,6 @@ livewire(CreateUser::class)
     ])
     ->assertNotNotified();
 
-</code-snippet>
-
 <code-snippet name="Calling actions in pages" lang="php">
 use Filament\Actions\DeleteAction;
 use function Pest\Livewire\livewire;
@@ -130,8 +120,6 @@ livewire(EditUser::class, ['record' => $user->id])
     ->callAction(DeleteAction::class)
     ->assertNotified()
     ->assertRedirect();
-
-</code-snippet>
 
 <code-snippet name="Calling actions in tables" lang="php">
 use Filament\Actions\Testing\TestAction;
@@ -142,8 +130,6 @@ livewire(ListUsers::class)
         'role' => 'admin',
     ])
     ->assertNotified();
-
-</code-snippet>
 
 ### Correct Namespaces
 
@@ -173,25 +159,10 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_xE169H
-<<<<<<< .merge_file_FXp58o
-=======
-<<<<<<< .merge_file_sKIcVO
->>>>>>> .merge_file_lO8WJg
 - ← [GEMINI Index](INDEX.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../INDEX.md) — Master index
 - ← [GEMINI Index](index.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/GEMINI.md](../../../../laravel/../../../../laravel/GEMINI.md) — Original source
-=======
-- ← [GEMINI Index](index.md) — All Gemini guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
-- ← [GEMINI Index](index.md) — All Gemini guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/gemini.md](../../../../laravel/../../../../laravel/gemini.md) — Original source
-<<<<<<< .merge_file_xE169H
->>>>>>> .merge_file_uwHHae
-=======
->>>>>>> .merge_file_VImAbE
->>>>>>> .merge_file_lO8WJg
 

@@ -14,21 +14,8 @@ discussions: []
 ## Collegamenti correlati
 
 - [README del modulo Notify](./README.md)
-<<<<<<< .merge_file_inxZ4D
-<<<<<<< .merge_file_yd014c
-=======
-<<<<<<< .merge_file_CvEeME
->>>>>>> .merge_file_Ots6B8
 - [Guida all'utilizzo di SpatieEmail](./SPATIE_EMAIL_USAGE_GUIDE.md)
 - [Documentazione Template Email](./EMAIL_TEMPLATES.md)
-=======
-- [Guida all'utilizzo di SpatieEmail](./spatie_email_usage_guide.md)
-- [Documentazione Template Email](./email_templates.md)
-<<<<<<< .merge_file_inxZ4D
->>>>>>> .merge_file_I0T6We
-=======
->>>>>>> .merge_file_k4ufTT
->>>>>>> .merge_file_Ots6B8
 - [Documentazione Root](../../../../docs/collegamenti-documentazione.md)
 
 ## Panoramica

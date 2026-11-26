@@ -104,20 +104,6 @@ Se si verifica l'errore `Interface "Modules\Notify\Contracts\SMS\SmsActionContra
 
 ## Collegamenti Correlati
 
-<<<<<<< .merge_file_z3CPVB
-<<<<<<< .merge_file_hs1gRb
-=======
-<<<<<<< .merge_file_l1GKJW
->>>>>>> .merge_file_u3baPY
 - [Convenzioni di Naming per le Interfacce](./INTERFACE_NAMING_CONVENTION.md)
 - [Chiarimento sulla Struttura delle Interfacce](./INTERFACE_STRUCTURE_CLARIFICATION.md)
 - [Architettura dei Contratti](./CONTRACTS_ARCHITECTURE.md)
-=======
-- [Convenzioni di Naming per le Interfacce](./interface_naming_convention.md)
-- [Chiarimento sulla Struttura delle Interfacce](./interface_structure_clarification.md)
-- [Architettura dei Contratti](./contracts_architecture.md)
-<<<<<<< .merge_file_z3CPVB
->>>>>>> .merge_file_h1yPBb
-=======
->>>>>>> .merge_file_Jkyu4O
->>>>>>> .merge_file_u3baPY

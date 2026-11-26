@@ -61,23 +61,11 @@ ls -la ~/.claude/skills/notebooklm/
 "Set up NotebookLM authentication"
 
 # 2. Crea notebook su notebooklm.google.com
-<<<<<<< .merge_file_0fysXw
-<<<<<<< .merge_file_ntUZrf
 #    - Upload: agents.md, docs/**/*.md, .planning/**/*.md
-=======
 #    - Upload: AGENTS.md, docs/**/*.md, .planning/**/*.md
->>>>>>> .merge_file_DWqq3k
-=======
-<<<<<<< .merge_file_KxHHRo
 #    - Upload: agents.md, docs/**/*.md, .planning/**/*.md
-=======
-<<<<<<< .merge_file_4zFpmQ
 #    - Upload: agents.md, docs/**/*.md, .planning/**/*.md
-=======
 #    - Upload: AGENTS.md, docs/**/*.md, .planning/**/*.md
->>>>>>> .merge_file_78N5Vo
->>>>>>> .merge_file_bXo13F
->>>>>>> .merge_file_A5tTyc
 #    - Share → Copy link
 
 # 3. Aggiungi a library
@@ -96,8 +84,6 @@ ls -la ~/.claude/skills/notebooklm/
 ---
 
 ## 2. **Kilo (OpenCode)** ✅
-
-### Cos'è
 
 **Kilo Code** (ora OpenCode) è un AI coding assistant open source che supporta 500+ modelli.
 
@@ -129,8 +115,6 @@ ls -la ~/.claude/skills/notebooklm/
 - `autoApprove`, `features`, `integrations`, `project`
 - `quality`, `security`, `performance`, `logging`
 
-### Documentazione
-
 - **Guide**: `KILO_CONFIGURATION_COMPLETE.md`
 - **Plugins**: `.kilo/PLUGINS_AND_SKILLS.md`
 - **Schema**: https://app.kilo.ai/config.json
@@ -138,8 +122,6 @@ ls -la ~/.claude/skills/notebooklm/
 ---
 
 ## 3. **OpenViking** ✅
-
-### Cos'è
 
 **OpenViking** è un context management system per AI agents.
 
@@ -176,8 +158,6 @@ Usato da tutti gli AI agent per:
 
 ## 4. **BMAD** ✅
 
-### Cos'è
-
 **BMAD** (Business Model Architecture Design) è un framework per requirements e architecture.
 
 ### Location
@@ -193,8 +173,6 @@ Usato da tutti gli AI agent per:
 /bmad-check-implementation-readiness  # Verify readiness
 ```
 
-### Integration
-
 - **NotebookLM**: Query BMAD patterns
 - **GSD**: PRD → Phase planning
 - **Ralph**: Execute stories
@@ -203,11 +181,7 @@ Usato da tutti gli AI agent per:
 
 ## 5. **GSD (Get Shit Done)** ✅
 
-### Cos'è
-
 **GSD** è un workflow spec-driven per esecuzione di task.
-
-### Commands
 
 ```bash
 /gsd-discuss-phase 1     # Discuss phase
@@ -217,8 +191,6 @@ Usato da tutti gli AI agent per:
 /gsd-autonomous          # Run all phases autonomously
 ```
 
-### Integration
-
 - **BMAD**: PRD → GSD phases
 - **Ralph**: GSD plan → Ralph execution
 - **OpenViking**: Context for each phase
@@ -227,15 +199,9 @@ Usato da tutti gli AI agent per:
 
 ## 6. **Ralph Loop** ✅
 
-### Cos'è
-
 **Ralph Loop** è un sistema di implementazione autonoma iterativa.
 
-### Location
-
 `.ralph/` ✅
-
-### Usage
 
 ```bash
 # Setup PRD
@@ -251,8 +217,6 @@ cp .planning/config.json .ralph/prd.json
 - ✅ Checkpoint management
 - ✅ Quality gates
 - ✅ Auto-correction
-
-### Integration
 
 - **GSD**: Executes GSD plans
 - **BMAD**: Implements BMAD stories
@@ -373,23 +337,11 @@ claude
 
 # 3. Create notebook
 #    - Go to notebooklm.google.com
-<<<<<<< .merge_file_0fysXw
-<<<<<<< .merge_file_ntUZrf
 #    - Upload: agents.md, docs/, .planning/
-=======
 #    - Upload: AGENTS.md, docs/, .planning/
->>>>>>> .merge_file_DWqq3k
-=======
-<<<<<<< .merge_file_KxHHRo
 #    - Upload: agents.md, docs/, .planning/
-=======
-<<<<<<< .merge_file_4zFpmQ
 #    - Upload: agents.md, docs/, .planning/
-=======
 #    - Upload: AGENTS.md, docs/, .planning/
->>>>>>> .merge_file_78N5Vo
->>>>>>> .merge_file_bXo13F
->>>>>>> .merge_file_A5tTyc
 #    - Share → Copy link
 
 # 4. Add to library

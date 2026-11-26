@@ -1,13 +1,22 @@
 ---
-title: "github issues recommendations 2026 03"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "github issues recommendations 2026 03"
 issues: []
 discussions: []
-<<<<<<< .merge_file_VhfdMw
+title: "GITHUB_ISSUES_RECOMMENDATIONS_2026-03-02"
+type: concept
+tags: [deprecated]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "github_issues_recommendations_2026-03-02 deprecated"
+status: deprecated
+related:
+  - "./00-index-1.md"
+  - "./00-index-2.md"
+  - "./00-index.md"
+  - "./absolute-completion-100.md"
+  - "./acronym-naming-conventions.md"
+  - "./acronym-naming-conventions-2.md"
+  - "./acronym-naming-conventions.md"
+  - "./action-plan-immediate.md"
 ---
 
 # GitHub Issues and Discussions Recommendations
@@ -347,7 +356,6 @@ While PHPStan Level 10 is achieved, there may be legacy code patterns that don't
 - [ ] Prioritize by impact and effort
 - [ ] Track refactoring progress
 - [ ] Update AGENTS.md with new patterns
-- [ ] Update AGENTS.md with new patterns
 
 **Expected Outcome**: Clean codebase following all Laraxot architectural rules.
 
@@ -360,10 +368,6 @@ While PHPStan Level 10 is achieved, there may be legacy code patterns that don't
 
 **Description**:
 PHPStan tests configuration shows 13,982 errors in tests (from reference project pattern). Need systematic test improvement plan.
-
-**Related Modules**: All modules
-**Reference**: `/var/www/_bases/base_fixcity_fila5/PHPSTAN_FINAL_REPORT.md`
-**Reference**: `/var/www/_bases/base_ptv_fila5/PHPSTAN_FINAL_REPORT.md`
 
 **Test Areas to Improve**:
 - Test type safety
@@ -720,7 +724,6 @@ Discuss CI/CD pipeline improvements. Topics include:
 **Document Version**: 1.0
 **Last Updated**: 2026-03-02
 **Status**: Ready for Implementation
-=======
 title: "GITHUB_ISSUES_RECOMMENDATIONS_2026-03-02"
 type: concept
 tags: [deprecated]
@@ -735,9 +738,7 @@ related:
   - "./absolute-completion-100.md"
   - "./acronym-naming-conventions.md"
   - "./acronym-naming-conventions-2.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
 > Questo file è stato rinominato in [github-issues-recommendations.md](github-issues-recommendations.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
->>>>>>> .merge_file_zYErFx

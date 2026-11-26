@@ -1,14 +1,6 @@
 ---
-title: "transaction removal fix 2025 10"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "transaction removal fix 2025 10"
 issues: []
 discussions: []
-<<<<<<< .merge_file_Zw6N61
-=======
 title: "transaction-removal-fix-2025-10-15"
 type: concept
 tags: [deprecated]
@@ -25,7 +17,6 @@ related:
   - "./acronym-naming-conventions-2.md"
   - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
->>>>>>> .merge_file_UDC0sI
 ---
 
 # Fix Transaction Model - Migrate Fresh Error

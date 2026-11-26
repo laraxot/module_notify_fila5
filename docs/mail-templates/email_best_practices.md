@@ -126,26 +126,11 @@ $mailTemplate->send($user->email, [
 
 ## Riferimenti
 
-<<<<<<< .merge_file_ve4XnQ
-<<<<<<< .merge_file_4NxnN5
-=======
-<<<<<<< .merge_file_oAQenP
->>>>>>> .merge_file_UANxoA
 - [Guida Layout Email](../MAIL_LAYOUTS_GUIDE.md)
 - [Integrazione MailPace](mailpace_templates_integration.md)
 - [HTML Email Compatibility](html_email_compatibility.md)
 - [Spatie Email Usage Guide](../SPATIE_EMAIL_USAGE_GUIDE.md)
-=======
 - [Guida Layout Email](../mail_layouts_guide.md)
-- [Integrazione MailPace](mailpace_templates_integration.md)
-- [HTML Email Compatibility](html_email_compatibility.md)
 - [Spatie Email Usage Guide](../spatie_email_usage_guide.md)
-<<<<<<< .merge_file_ve4XnQ
->>>>>>> .merge_file_rhguWT
-=======
->>>>>>> .merge_file_snJ1OG
->>>>>>> .merge_file_UANxoA
-- [Guida Layout Email](../mail_layouts_guide.md)
 - [Integrazione MailPace](./mailpace_templates_integration.md)
 - [HTML Email Compatibility](./html_email_compatibility.md)
-- [Spatie Email Usage Guide](../spatie_email_usage_guide.md)

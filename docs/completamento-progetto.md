@@ -277,19 +277,8 @@ public function execute(string $prompt, int $cacheDurationMinutes = 60): string
 ## 📚 DOCUMENTAZIONE CREATA (20 documenti!)
 
 ### Root Docs
-<<<<<<< .merge_file_AwJYCw
-<<<<<<< .merge_file_eEqTAi
 1. ✅ [LEGGI-QUI-DOMANI.md](./LEGGI-QUI-DOMANI.md) - Piano giornaliero
-=======
 1. ✅ [LEGGI-QUI-DOMANI.md](./leggi-qui-domani.md) - Piano giornaliero
->>>>>>> .merge_file_paZsrq
-=======
-<<<<<<< .merge_file_OCdZmm
-1. ✅ [LEGGI-QUI-DOMANI.md](./LEGGI-QUI-DOMANI.md) - Piano giornaliero
-=======
-1. ✅ [LEGGI-QUI-DOMANI.md](./leggi-qui-domani.md) - Piano giornaliero
->>>>>>> .merge_file_pA9gro
->>>>>>> .merge_file_2sdaR3
 2. ✅ [ANALISI-COMPLETA-2025-10-01.md](./ANALISI-COMPLETA-2025-10-01.md) - Executive summary
 3. ✅ [roadmap-master-index.md](./roadmap-master-index.md) - Master index
 4. ✅ [project-analysis-and-roadmap.md](./project-analysis-and-roadmap.md) - Business view
@@ -589,19 +578,8 @@ public function execute(string $prompt, int $cacheDurationMinutes = 60): string
 ## 🔗 LINK UTILI
 
 ### Start Here
-<<<<<<< .merge_file_AwJYCw
-<<<<<<< .merge_file_eEqTAi
 - [🌅 Piano Domani](./LEGGI-QUI-DOMANI.md) - Anche se già completato!
-=======
 - [🌅 Piano Domani](./leggi-qui-domani.md) - Anche se già completato!
->>>>>>> .merge_file_paZsrq
-=======
-<<<<<<< .merge_file_OCdZmm
-- [🌅 Piano Domani](./LEGGI-QUI-DOMANI.md) - Anche se già completato!
-=======
-- [🌅 Piano Domani](./leggi-qui-domani.md) - Anche se già completato!
->>>>>>> .merge_file_pA9gro
->>>>>>> .merge_file_2sdaR3
 - [📊 Analisi Completa](./ANALISI-COMPLETA-2025-10-01.md) - Executive view
 - [🗺️ Master Roadmap](./roadmap-master-index.md) - Future planning
 
@@ -622,6 +600,4 @@ public function execute(string $prompt, int $cacheDurationMinutes = 60): string
 *"Qualità del codice = Qualità del servizio ai cittadini"* 🏙️
 
 **FixCity è ora pronto per cambiare le città italiane!** 🇮🇹🚀
-
-
 

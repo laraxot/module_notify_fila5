@@ -170,40 +170,13 @@ return [
 
 ## Riferimenti
 
-<<<<<<< .merge_file_kfDDLw
-<<<<<<< .merge_file_rCRG1Q
-=======
-<<<<<<< .merge_file_3U24YR
->>>>>>> .merge_file_lqe53h
 - [Regole di Naming per i File di Traduzione](./TRANSLATION_FILE_NAMING_RULES.md)
 - [Guida alla Struttura dei File di Traduzione](./TRANSLATION_FILE_STRUCTURE_GUIDE.md)
 - [Progresso della Standardizzazione](./TRANSLATION_STANDARDS_PROGRESS.md)
-=======
-- [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
-- [Guida alla Struttura dei File di Traduzione](./translation_file_structure_guide.md)
-- [Progresso della Standardizzazione](./translation_standards_progress.md)
-<<<<<<< .merge_file_kfDDLw
->>>>>>> .merge_file_rF9Jhn
-=======
->>>>>>> .merge_file_5qO7YL
->>>>>>> .merge_file_lqe53h
 # Guida alla Correzione dei File di Traduzione
 
-## Procedura Sistematica per la Standardizzazione
-
 Questo documento fornisce una procedura dettagliata per correggere sistematicamente i file di traduzione nel modulo Notify che non rispettano gli standard di <nome progetto>.
 Questo documento fornisce una procedura dettagliata per correggere sistematicamente i file di traduzione nel modulo Notify che non rispettano gli standard di <nome progetto>.
-
-## Passo 1: Analisi del File Esistente
-
-Prima di apportare modifiche, analizzare il file esistente per:
-1. Verificare il nome del file (rispetta le convenzioni snake_case?)
-2. Identificare la struttura attuale (quali sezioni sono presenti?)
-3. Identificare i contenuti da preservare (etichette, messaggi, ecc.)
-
-## Passo 2: Correzione di File con Naming Errato
-
-Se il file ha un nome non conforme:
 
 ```bash
 
@@ -230,10 +203,6 @@ grep -r "nome_errato" Modules/Notify
 
 rm Modules/Notify/lang/it/nome_errato.php
 ```
-
-## Passo 3: Correzione della Struttura del File
-
-Ogni file deve seguire questa struttura completa:
 
 ```php
 <?php
@@ -263,10 +232,6 @@ return [
         // Messaggi specifici del file
 ];
 ```
-
-## Passo 4: Verifica della Coerenza tra Lingue
-
-Dopo aver corretto un file in italiano, verificare e aggiornare la versione inglese:
 
 ```bash
 
@@ -327,29 +292,6 @@ declare(strict_types=1);
 ];
 ```
 
-## Lista di Priorità per le Correzioni
-
-1. File con naming errato (urgente)
-2. File con struttura completamente mancante (alta priorità)
-3. File con struttura parziale (media priorità)
-4. Allineamento dei file in inglese (dopo la correzione italiana)
-
-## Riferimenti
-
-<<<<<<< .merge_file_kfDDLw
-<<<<<<< .merge_file_rCRG1Q
-=======
-<<<<<<< .merge_file_3U24YR
->>>>>>> .merge_file_lqe53h
 - [Regole di Naming per i File di Traduzione](./TRANSLATION_FILE_NAMING_RULES.md)
 - [Guida alla Struttura dei File di Traduzione](./TRANSLATION_FILE_STRUCTURE_GUIDE.md)
 - [Progresso della Standardizzazione](./TRANSLATION_STANDARDS_PROGRESS.md)
-=======
-- [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
-- [Guida alla Struttura dei File di Traduzione](./translation_file_structure_guide.md)
-- [Progresso della Standardizzazione](./translation_standards_progress.md)
-<<<<<<< .merge_file_kfDDLw
->>>>>>> .merge_file_rF9Jhn
-=======
->>>>>>> .merge_file_5qO7YL
->>>>>>> .merge_file_lqe53h

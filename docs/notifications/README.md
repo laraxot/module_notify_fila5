@@ -13,23 +13,9 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_w7wedq
-<<<<<<< .merge_file_dMFoef
-=======
-<<<<<<< .merge_file_S593AH
->>>>>>> .merge_file_vPa5F0
   - readme.md
   - ../integrations/readme.md
   - ../templates/readme.md
-=======
-  - README.md
-  - ../integrations/README.md
-  - ../templates/README.md
-<<<<<<< .merge_file_w7wedq
->>>>>>> .merge_file_gTkY8B
-=======
->>>>>>> .merge_file_x89pnG
->>>>>>> .merge_file_vPa5F0
 ---
 # Notifiche
 
@@ -216,7 +202,6 @@ related:
   - "./index.md"
   - "./multi-channel-notifications.md"
   - "./multi-channel-notifications-2.md"
-  - "./multi-channel-notifications.md"
   - "./netfun-sms-implementation-1.md"
   - "./netfun-sms-implementation.md"
 ---

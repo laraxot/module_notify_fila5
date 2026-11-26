@@ -25,19 +25,8 @@ discussions: []
 
 ## 🔗 Collegamento
 
-<<<<<<< .merge_file_hIKj9l
-<<<<<<< .merge_file_iiERtf
 - [QWEN.md originale](../../QWEN.md)
-=======
 - [qwen.md originale](../../qwen.md)
->>>>>>> .merge_file_ho8GE6
-=======
-<<<<<<< .merge_file_pxMxU5
-- [QWEN.md originale](../../QWEN.md)
-=======
-- [qwen.md originale](../../qwen.md)
->>>>>>> .merge_file_aqQHMV
->>>>>>> .merge_file_HdJt9d
 - [Index principale](./index.md)
 
 ## Note

@@ -133,8 +133,6 @@ ForecastController@index  ← FORBIDDEN!
 
 **File**: `Themes/TwentyOne/resources/views/pages/[container0]/[slug0]/index.blade.php`
 
-### ❌ MAI Fare
-
 ```php
 // In generic container blade
 public function getMarketData(): array { ... }
@@ -175,17 +173,6 @@ namespace::context.collection.element.type
 
 - [Indice QWEN](./qwen-split-index.md)
 - [critical-rules.md](./critical-rules.md)
-<<<<<<< .merge_file_LhzQiU
-<<<<<<< .merge_file_MslmoS
 - [QWEN.md originale](../../QWEN.md)
-=======
 - [qwen.md originale](../../qwen.md)
->>>>>>> .merge_file_Ehq1sv
-=======
-<<<<<<< .merge_file_bCFzHQ
-- [QWEN.md originale](../../QWEN.md)
-=======
-- [qwen.md originale](../../qwen.md)
->>>>>>> .merge_file_YuS4dH
->>>>>>> .merge_file_YfXsfz
 - [Index principale](./index.md)

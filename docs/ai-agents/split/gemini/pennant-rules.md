@@ -17,7 +17,6 @@ discussions: []
 - IMPORTANT: Always use `search-docs` tool for version-specific Pennant documentation and updated code examples.
 - IMPORTANT: Activate `pennant-development` every time you're working with a Pennant or feature-flag-related task.
 
-
 ---
 
 title: "pennant rules"
@@ -30,25 +29,10 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_OgsKn9
-<<<<<<< .merge_file_ndwBEX
-=======
-<<<<<<< .merge_file_anqKEt
->>>>>>> .merge_file_xGBYhm
 - ← [GEMINI Index](INDEX.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../INDEX.md) — Master index
 - ← [GEMINI Index](index.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/GEMINI.md](../../../../laravel/../../../../laravel/GEMINI.md) — Original source
-=======
-- ← [GEMINI Index](index.md) — All Gemini guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
-- ← [GEMINI Index](index.md) — All Gemini guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/gemini.md](../../../../laravel/../../../../laravel/gemini.md) — Original source
-<<<<<<< .merge_file_OgsKn9
->>>>>>> .merge_file_8CbLEn
-=======
->>>>>>> .merge_file_Ozn4qj
->>>>>>> .merge_file_xGBYhm
 

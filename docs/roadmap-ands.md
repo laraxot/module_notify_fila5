@@ -260,19 +260,7 @@ class TicketDigest extends Notification implements ShouldQueue
 
 ## 🔗 Collegamenti
 
-<<<<<<< .merge_file_wIUsC5
-<<<<<<< .merge_file_64MsRq
 - [← Notify Module README](../readme.md)
-=======
-- [← Notify Module README](../README.md)
->>>>>>> .merge_file_ishfg7
-=======
-<<<<<<< .merge_file_cd5kRx
-- [← Notify Module README](../readme.md)
-=======
-- [← Notify Module README](../README.md)
->>>>>>> .merge_file_JJqPnd
->>>>>>> .merge_file_EQfK1o
 - [← Fixcity Integration](../../fixcity/docs/roadmap-and-issues.md)
 - [← Fixcity Integration](../../ptv/docs/roadmap-and-issues.md)
 - [← Root Documentation](../../../../docs/index.md)

@@ -13,23 +13,9 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_SQ9ME1
-<<<<<<< .merge_file_qZnjVp
-=======
-<<<<<<< .merge_file_c1oypO
->>>>>>> .merge_file_ULo8SJ
   - ../notifications/readme.md
   - ../integrations/readme.md
   - ../templates/readme.md
-=======
-  - ../notifications/README.md
-  - ../integrations/README.md
-  - ../templates/README.md
-<<<<<<< .merge_file_SQ9ME1
->>>>>>> .merge_file_YvQBdP
-=======
->>>>>>> .merge_file_5HM0XM
->>>>>>> .merge_file_ULo8SJ
 ---
 # 📁 Project Documentation Index
 

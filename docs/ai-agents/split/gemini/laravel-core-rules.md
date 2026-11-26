@@ -64,7 +64,6 @@ discussions: []
 
 - If you receive an "Illuminate\Foundation\ViteException: Unable to locate file in Vite manifest" error, you can run `npm run build` or ask the user to run `npm run dev` or `composer run dev`.
 
-
 ---
 
 title: "laravel core rules"
@@ -77,25 +76,10 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_dZhvfi
-<<<<<<< .merge_file_ptrAcX
-=======
-<<<<<<< .merge_file_qYse6j
->>>>>>> .merge_file_cOkNeb
 - ← [GEMINI Index](INDEX.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../INDEX.md) — Master index
 - ← [GEMINI Index](index.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/GEMINI.md](../../../../laravel/../../../../laravel/GEMINI.md) — Original source
-=======
-- ← [GEMINI Index](index.md) — All Gemini guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
-- ← [GEMINI Index](index.md) — All Gemini guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/gemini.md](../../../../laravel/../../../../laravel/gemini.md) — Original source
-<<<<<<< .merge_file_dZhvfi
->>>>>>> .merge_file_g8cCAG
-=======
->>>>>>> .merge_file_OsozGT
->>>>>>> .merge_file_cOkNeb
 

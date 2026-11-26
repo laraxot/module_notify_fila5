@@ -91,7 +91,6 @@ dependencies:
     - fullstack-architecture-tmpl.yaml
 ```
 
-
 ---
 
 title: "architect"
@@ -107,17 +106,6 @@ discussions: []
 - ← [Agents Index](index.md) — All 10 BMad agents
 - ← [Tasks Index](../../tasks/index.md) — 22 reusable tasks
 - ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_vQOcQ5
-<<<<<<< .merge_file_eHLBb1
 - ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
-=======
 - ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
->>>>>>> .merge_file_UkilbC
-=======
-<<<<<<< .merge_file_FxCoC3
-- ← [../../../../agents.md](../../../../../../../../agents.md) — Original source
-=======
-- ← [../../../../AGENTS.md](../../../../../../../../AGENTS.md) — Original source
->>>>>>> .merge_file_7tq8gJ
->>>>>>> .merge_file_LyBNge
 

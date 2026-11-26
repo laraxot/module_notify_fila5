@@ -18,21 +18,8 @@ Questa guida illustra come utilizzare la classe `SpatieEmail` per inviare email 
 ## Collegamenti correlati
 
 - [README del modulo Notify](./README.md)
-<<<<<<< .merge_file_sR7o1Z
-<<<<<<< .merge_file_IH4Kh8
-=======
-<<<<<<< .merge_file_RM6O7j
->>>>>>> .merge_file_zaK7p2
 - [Documentazione Email Templates](./EMAIL_TEMPLATES.md)
 - [Email Specifiche per Dottori](./DOCTOR_EMAILS.md)
-=======
-- [Documentazione Email Templates](./email_templates.md)
-- [Email Specifiche per Dottori](./doctor_emails.md)
-<<<<<<< .merge_file_sR7o1Z
->>>>>>> .merge_file_1do9ee
-=======
->>>>>>> .merge_file_0uiEqj
->>>>>>> .merge_file_zaK7p2
 - [Implementazione Database Mail](./database-mail.md)
 - [Documentazione Centrale](../../../../docs/collegamenti-documentazione.md)
 - [Modulo Xot](../../../Xot/docs/README.md)

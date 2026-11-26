@@ -107,19 +107,7 @@ $mailTemplate->send($user->email, [
 
 - [Documentazione Maizzle](https://maizzle.com/docs/)
 - [Repository MailPace Templates](https://github.com/mailpace/templates)
-<<<<<<< .merge_file_NvbzTt
-<<<<<<< .merge_file_tQp3HI
 - [Guida Spatie Email](../SPATIE_EMAIL_USAGE_GUIDE.md)
-=======
 - [Guida Spatie Email](../spatie_email_usage_guide.md)
->>>>>>> .merge_file_PK835W
-=======
-<<<<<<< .merge_file_II8YXZ
-- [Guida Spatie Email](../SPATIE_EMAIL_USAGE_GUIDE.md)
-=======
-- [Guida Spatie Email](../spatie_email_usage_guide.md)
->>>>>>> .merge_file_9jXQDe
->>>>>>> .merge_file_1V975o
 - [Implementazione Slug Field](slug_field_implementation.md)
-- [Guida Spatie Email](../spatie_email_usage_guide.md)
 - [Implementazione Slug Field](./slug_field_implementation.md)

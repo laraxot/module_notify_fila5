@@ -50,16 +50,10 @@ discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
   - "./00-index-documentation.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -130,8 +124,6 @@ The <nome progetto> platform has extensive documentation across modules and them
 **Structure**: Extensive (1,679 directories, 3,256 files)  
 **Quality**: Comprehensive but overwhelming
 
-#### Issues Found
-
 ✅ **Good**:
 - Very comprehensive coverage
 - Good categorization (architecture/, best-practices/, etc.)
@@ -143,8 +135,6 @@ The <nome progetto> platform has extensive documentation across modules and them
 - Inconsistent naming: `00-index-v2.md` vs `00-index.md`
 - Likely massive duplication of content
 - Overwhelming for new developers
-
-#### Recommended Actions
 
 1. **URGENT**: Content audit and consolidation
 2. Merge duplicate directories
@@ -477,28 +467,20 @@ echo "  snake_case: $(find laravel/Modules/*/docs/ -name '*_*.md' | wc -l)"
 *Consolidated from: `documentation-ecosystem.md`*
 
 title: "Notify Documentation Ecosystem - Visual Map"
-title: "<nome progetto> Documentation Ecosystem - Visual Map"
 type: concept
 tags: [documentation, ecosystem]
 created: 2026-07-14
 updated: 2026-07-14
 qmd: "documentation-ecosystem laraxot documentation ecosystem - visual map"
-qmd: "documentation-ecosystem <nome progetto> documentation ecosystem - visual map"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
   - "./00-index-documentation.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -1101,16 +1083,10 @@ discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
   - "./00-index-documentation.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -1538,8 +1514,6 @@ jobs:
 
 ---
 
-## 📚 Related Documents
-
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
 - [AGENTS.md](../../agents.md) - Agent guidelines
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
@@ -1569,16 +1543,10 @@ discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
   - "./00-index-documentation.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -1650,8 +1618,6 @@ Transform documentation from **chaotic but comprehensive** to **organized, gover
 
 ---
 
-## 📋 Implementation Plan
-
 ### Phase 1: Quick Wins (Week 1) - PRIORITY 1
 
 **Goal**: Immediate visible improvement
@@ -1699,8 +1665,6 @@ grep -r "Ultimo aggiornamento" docs/ --include="*.md"
 - [ ] `project_docs/roadmaps/roadmap-documentation.md` (this doc)
 
 **Archive** (move to `docs/archive/roadmaps/`):
-- [ ] `master-roadmap-historic.md`
-- [ ] `project-roadmap.md`
 - [ ] `project-roadmap.md`
 - [ ] `roadmap.md`
 - [ ] `roadmap-project.md`
@@ -1794,10 +1758,6 @@ grep -r "Ultimo aggiornamento" docs/ --include="*.md"
 - [ ] (other orphaned temporary files)
 
 #### Task 2.2: Standardize Naming
-
-**Files**: 20+ files  
-**Effort**: 2 hours  
-**Agent**: TBD
 
 **Rename to kebab-case**:
 - [ ] `drytraitmethods.md` → `dry-trait-methods.md`
@@ -1935,9 +1895,6 @@ grep -r "Ultimo aggiornamento" docs/ --include="*.md"
 - [ ] Auto-create issues for broken links
 
 #### Task 4.3: Documentation Templates
-
-**Effort**: 3 hours  
-**Agent**: TBD
 
 **Create templates**:
 - [ ] `.github/ISSUE_TEMPLATE/doc-improvement.md`
@@ -2077,10 +2034,8 @@ rm docs/DOCUMENTATION_IMPROVEMENT_PLAN.md.lock
 - [List files]
 
 **Files Created**:
-- [List files]
 
 **Files Archived**:
-- [List files]
 
 **Testing**:
 - [ ] All links verified
@@ -2117,16 +2072,10 @@ status: deprecated
 related:
   - "./00-index.md"
   - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
   - "./00-index-documentation.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -2149,16 +2098,10 @@ discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
   - "./00-index-documentation.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -2456,7 +2399,6 @@ grep -r "Last Updated" laravel/Modules/*/docs/ --include="*.md" | wc -l
 - [Master Index](docs/MASTER_documentation-index.md)
 - [Improvement Plan](docs/documentation-analysis-and-improvement-plan.md)
 - [Governance Framework](../../documentation-governance.md)
-- [Master Index](docs/MASTER_documentation-index.md)
 - [Improvement Plan](../../documentation-analysis-and-improvement-plan.md)
 
 ### Rules
@@ -2533,8 +2475,6 @@ ls laravel/.github/skills/documentation-management/SKILL.md
 
 ## documentation-improvement-summary
 
-*Consolidated from: `documentation-improvement-summary.md`*
-
 title: "DOCUMENTATION_IMPROVEMENT_SUMMARY_2026-03-13"
 type: concept
 tags: [deprecated]
@@ -2545,16 +2485,10 @@ status: deprecated
 related:
   - "./00-index.md"
   - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
   - "./00-index-documentation.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -2568,28 +2502,20 @@ related:
 *Consolidated from: `documentation-index.md`*
 
 title: "📚 Indice Generale Documentazione - App"
-title: "📚 Indice Generale Documentazione - <nome progetto>"
 type: concept
 tags: [documentation, index]
 created: 2026-07-14
 updated: 2026-07-14
 qmd: "documentation-index 📚 indice generale documentazione - laraxot"
-qmd: "documentation-index 📚 indice generale documentazione - <nome progetto>"
 issues: ["https://github.com/provtv/<nome repository>/issues/124"]
 discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
   - "./00-index-documentation.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -2615,15 +2541,7 @@ related:
 - [README Principale](./README.md) - Panoramica progetto completa
 - [Analisi Super Mucca](./super-mucca-docs-analysis.md) - Report qualità documentazione
 - [Architecture](./architecture-analysis.md) - Analisi architetturale
-<<<<<<< .merge_file_NAq9Nw
-=======
-<<<<<<< .merge_file_2bFLZP
-- [Roadmap](./master-roadmap-historic.md) - Piano sviluppo 2025
-=======
->>>>>>> .merge_file_dlh1H4
 - [Roadmap](../../master-roadmap-2025.md) - Piano sviluppo 2025
-- [Roadmap](../../master-roadmap-2025.md) - Piano sviluppo 2025
->>>>>>> .merge_file_jMVz5D
 
 ### Guide Rapide
 - [Quick Start](./quick-start.md) - Guida avvio rapido
@@ -2636,7 +2554,6 @@ related:
 
 ### Documentazione Architetturale
 - [Design Patterns](./architecture.md) - Pattern architetturali
-- [Database Schema](../schema.md) - Schema database
 - [Database Schema](../schema.md) - Schema database
 - [API Documentation](./api/README.md) - Documentazione API
 - [Security](./security/README.md) - Sicurezza e conformità
@@ -2814,7 +2731,6 @@ related:
 ### Quality Assurance
 - [PHPStan Configuration](./phpstan/README.md) - Analisi statica
 - [Testing Strategy](../../strategy.md) - Strategia testing
-- [Testing Strategy](../../strategy.md) - Strategia testing
 - [CI/CD Pipeline](./ci-cd/README.md) - Continuous integration
 
 ---
@@ -2856,7 +2772,6 @@ related:
 
 ### Analytics
 - [Usage Analytics](../../html2pdf/usage.md) - Analisi utilizzo
-- [Usage Analytics](../../html2pdf/usage.md) - Analisi utilizzo
 - [Business Metrics](./analytics/business.md) - Metriche business
 
 ---
@@ -2864,7 +2779,6 @@ related:
 ## 🔒 Security
 
 ### Security Documentation
-- [Security Guidelines](../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 - [Security Guidelines](../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 - [GDPR Compliance](./security/gdpr.md) - Conformità GDPR
 - [Authentication](./security/authentication.md) - Sistema autenticazione
@@ -2949,16 +2863,10 @@ discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
 related:
   - "./00-index.md"
   - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion.md"
   - "./acronym-naming-conventions.md"
   - "./00-index-documentation.md"
-  - "./00-index-2.md"
-  - "./00-index.md"
   - "./absolute-completion-completamento-assoluto.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
-  - "./acronym-naming-conventions.md"
   - "./action-plan-immediate.md"
 ---
 
@@ -3221,8 +3129,6 @@ Every documentation file should have:
 
 ## 🔍 Search & Navigation
 
-### By Topic
-
 | Topic | Files | Location |
 |-------|-------|----------|
 | **Architecture** | 50+ | `Modules/Xot/docs/architecture/`, `_bmad-output/architecture.md` |
@@ -3344,8 +3250,6 @@ Start at theme index:
 ---
 
 ## 📞 Support
-
-### Finding Documentation
 
 1. **Start Here:** [docs/module-docs-index.md](docs/module-docs-index.md)
 1. **Start Here:** [docs/module-docs-index.md](../../module-docs-index.md)

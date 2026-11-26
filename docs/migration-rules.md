@@ -192,19 +192,7 @@ return new class () extends XotBaseMigration {
 
 ## Collegamenti Correlati
 
-<<<<<<< .merge_file_TVWvgn
-<<<<<<< .merge_file_Q0rshI
 - [Documentazione XotBaseMigration](../../Xot/docs/rules/LARAXOT-RULES.md)
-=======
-- [Documentazione XotBaseMigration](../../Xot/docs/rules/laraxot-rules.md)
->>>>>>> .merge_file_m5hB3v
-=======
-<<<<<<< .merge_file_fesImT
-- [Documentazione XotBaseMigration](../../Xot/docs/rules/LARAXOT-RULES.md)
-=======
-- [Documentazione XotBaseMigration](../../Xot/docs/rules/laraxot-rules.md)
->>>>>>> .merge_file_H9Q9zA
->>>>>>> .merge_file_P5t81V
 - [Standard Migrazioni](../../../docs/regole/standard_migrazioni.md)
 - [Best Practices Database](../../../docs/best-practices/database.md)
 - [Gestione Errori](./ERROR_HANDLING.md)

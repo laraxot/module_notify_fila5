@@ -334,29 +334,12 @@ php artisan tinker
 - [Gestione Traduzioni](../Lang/project_docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [Configurazione Email](../../../project_docs/email-configuration.md)
 - [Documentazione Traduzioni](./translations.md)
-<<<<<<< .merge_file_cEc8wA
-<<<<<<< .merge_file_q3xfJL
-=======
-<<<<<<< .merge_file_6fcYy0
->>>>>>> .merge_file_cPTtHZ
 - [Proposta Slug Template](./EMAIL_TEMPLATE_SLUG_PROPOSAL.md)
 - [Notify Module Index](./index.md)
 - [Architecture Overview](./architecture.md)
 - [Notification Channels Implementation](./NOTIFICATION_CHANNELS_IMPLEMENTATION.md)
 - [SMS Implementation](./SMS_IMPLEMENTATION.md)
 - [Troubleshooting](./TROUBLESHOOTING.md)
-=======
-- [Proposta Slug Template](./email_template_slug_proposal.md)
-- [Notify Module Index](./index.md)
-- [Architecture Overview](./architecture.md)
-- [Notification Channels Implementation](./notification_channels_implementation.md)
-- [SMS Implementation](./sms_implementation.md)
-- [Troubleshooting](./troubleshooting.md)
-<<<<<<< .merge_file_cEc8wA
->>>>>>> .merge_file_9mcBPL
-=======
->>>>>>> .merge_file_w3a7hN
->>>>>>> .merge_file_cPTtHZ
 
 ---
 

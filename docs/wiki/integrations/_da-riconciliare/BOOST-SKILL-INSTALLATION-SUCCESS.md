@@ -62,8 +62,6 @@ The `boost:add-skill jeffallan/claude-skills --skill laravel-specialist` command
 ### 3. Method Conflict (CRITICAL)
 **Problem**: `Modules\<nome progetto>\Models\User` used `InteractsWithComments` trait which conflicted with `BaseUser::notifications()` method.
 
-**Error**: `Declaration of Spatie\Comments\Models\Concerns\InteractsWithComments::notifications() must be compatible with Modules\User\Models\BaseUser::notifications()`
-
 **Solution**: Temporarily disabled `InteractsWithComments` trait and `CanComment` interface in `Modules\<nome progetto>\Models\User`.
 
 **Files Modified**:
@@ -130,23 +128,11 @@ php artisan list | grep boost
 - `/docs/BOOST_SKILL_SOLUTION_PLAN.md` - Solution plan
 
 ### Module Documentation
-<<<<<<< .merge_file_SijmTj
-<<<<<<< .merge_file_aEMCw2
 Created BOOST_SKILL_FIX_SUMMARY.md in:
-=======
 Created boost_skill_fix_summary.md in:
->>>>>>> .merge_file_Hlm3Ty
-=======
-<<<<<<< .merge_file_ijIDTE
 Created BOOST_SKILL_FIX_SUMMARY.md in:
-=======
-<<<<<<< .merge_file_CieYJ5
 Created BOOST_SKILL_FIX_SUMMARY.md in:
-=======
 Created boost_skill_fix_summary.md in:
->>>>>>> .merge_file_bDbHpp
->>>>>>> .merge_file_KLbgT6
->>>>>>> .merge_file_2bI0sS
 - `Modules/Xot/docs/`
 - `Modules/User/docs/`
 - `Modules/AI/docs/`

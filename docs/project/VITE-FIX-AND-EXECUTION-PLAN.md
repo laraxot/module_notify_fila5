@@ -224,23 +224,11 @@ EOF
 # 2. Create notebook
 # Go to notebooklm.google.com
 # Create: "Notify Documentation"
-<<<<<<< .merge_file_EbQLdi
-<<<<<<< .merge_file_gBRQNm
 # Upload: agents.md, docs/**/*.md, .planning/**/*.md
-=======
 # Upload: AGENTS.md, docs/**/*.md, .planning/**/*.md
->>>>>>> .merge_file_6LwkNc
-=======
-<<<<<<< .merge_file_eYZIBn
 # Upload: agents.md, docs/**/*.md, .planning/**/*.md
-=======
-<<<<<<< .merge_file_TxFiVu
 # Upload: agents.md, docs/**/*.md, .planning/**/*.md
-=======
 # Upload: AGENTS.md, docs/**/*.md, .planning/**/*.md
->>>>>>> .merge_file_sekSUj
->>>>>>> .merge_file_yld0Rb
->>>>>>> .merge_file_mc8AEs
 # Share → Copy link
 
 # 3. Add to library

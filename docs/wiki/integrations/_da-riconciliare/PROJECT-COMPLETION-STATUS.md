@@ -36,23 +36,8 @@ updated: 2026-08-24
 - ✅ **ADMIN_GUIDE.md** - Guida amministratori completa (NEW)
 
 ### 👥 Modulo User (90% → 92%)
-<<<<<<< .merge_file_8NKmBN
-<<<<<<< .merge_file_DUxTs0
 - ✅ **ROADMAP.md** - Aggiornato Q4 2025-Q1 2026
-=======
 - ✅ **roadmap.md** - Aggiornato Q4 2025-Q1 2026
->>>>>>> .merge_file_rbj7ps
-=======
-<<<<<<< .merge_file_GFSpL0
-- ✅ **ROADMAP.md** - Aggiornato Q4 2025-Q1 2026
-=======
-<<<<<<< .merge_file_JSaQbQ
-- ✅ **ROADMAP.md** - Aggiornato Q4 2025-Q1 2026
-=======
-- ✅ **roadmap.md** - Aggiornato Q4 2025-Q1 2026
->>>>>>> .merge_file_DBdXlC
->>>>>>> .merge_file_54NKUE
->>>>>>> .merge_file_Y4BmFh
 
 ### 🎨 Tema Sixteen (75% → 78%)
 - ✅ **ROADMAP_2025.md** - Aggiornato Q4 2025-Q2 2026
@@ -198,23 +183,8 @@ updated: 2026-08-24
 1. **ROADMAP_STATUS_SUMMARY.md** - Master roadmap
 2. **App/ROADMAP_2025.md** - Roadmap modulo
 2. **<nome progetto>/ROADMAP_2025.md** - Roadmap modulo
-<<<<<<< .merge_file_8NKmBN
-<<<<<<< .merge_file_DUxTs0
 3. **User/ROADMAP.md** - Roadmap modulo
-=======
 3. **User/roadmap.md** - Roadmap modulo
->>>>>>> .merge_file_rbj7ps
-=======
-<<<<<<< .merge_file_GFSpL0
-3. **User/ROADMAP.md** - Roadmap modulo
-=======
-<<<<<<< .merge_file_JSaQbQ
-3. **User/ROADMAP.md** - Roadmap modulo
-=======
-3. **User/roadmap.md** - Roadmap modulo
->>>>>>> .merge_file_DBdXlC
->>>>>>> .merge_file_54NKUE
->>>>>>> .merge_file_Y4BmFh
 4. **Sixteen/ROADMAP_2025.md** - Roadmap tema
 
 **Totale**: 11 documenti creati/aggiornati
@@ -247,23 +217,11 @@ updated: 2026-08-24
     │   │
     │   ├── User/docs/
     │   │   ├── README.md           # ✅ Completo
-<<<<<<< .merge_file_8NKmBN
-<<<<<<< .merge_file_DUxTs0
     │   │   ├── ROADMAP.md          # ✅ Aggiornato
-=======
     │   │   ├── roadmap.md          # ✅ Aggiornato
->>>>>>> .merge_file_rbj7ps
-=======
-<<<<<<< .merge_file_GFSpL0
     │   │   ├── ROADMAP.md          # ✅ Aggiornato
-=======
-<<<<<<< .merge_file_JSaQbQ
     │   │   ├── ROADMAP.md          # ✅ Aggiornato
-=======
     │   │   ├── roadmap.md          # ✅ Aggiornato
->>>>>>> .merge_file_DBdXlC
->>>>>>> .merge_file_54NKUE
->>>>>>> .merge_file_Y4BmFh
     │   │   ├── 2FA_GUIDE.md        # 📋 TODO
     │   │   ├── SSO_GUIDE.md        # 📋 TODO
     │   │   └── API.md              # 📋 TODO

@@ -47,27 +47,15 @@ discussions: []
 
 - [📋 Parent Directory](bashscripts/ai/.agents/docs/agents-guide/00-index.md)
 - [📋 Master Index](bashscripts/ai/.agents/00-MASTER-INDEX.md)
-<<<<<<< .merge_file_eyEhVq
-<<<<<<< .merge_file_otz3fT
-=======
-<<<<<<< .merge_file_jUl1zc
->>>>>>> .merge_file_39qzNI
 - [📋 Rules Index](../rules/00-INDEX.md)
 - [📋 Skills Index](../skills/00-MASTER-INDEX.md)
 - [📋 Workflows Index](../workflows/00-INDEX.md)
 - [📋 Guidelines Index](../guidelines/00-INDEX.md)
 - [📋 Memories Index](../memories/00-INDEX.md)
-=======
 - [📋 Rules Index](../rules/00-index.md)
-- [📋 Skills Index](../skills/00-MASTER-INDEX.md)
 - [📋 Workflows Index](../workflows/00-index.md)
 - [📋 Guidelines Index](../guidelines/00-index.md)
 - [📋 Memories Index](../memories/00-index.md)
-<<<<<<< .merge_file_eyEhVq
->>>>>>> .merge_file_QFVEvw
-=======
->>>>>>> .merge_file_YMLUpB
->>>>>>> .merge_file_39qzNI
 
 ---
 

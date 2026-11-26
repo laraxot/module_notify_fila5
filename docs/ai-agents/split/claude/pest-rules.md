@@ -62,8 +62,6 @@ it('has emails', function (string $email) {
 ]);
 </code-snippet>
 
-
-
 ---
 
 title: "pest rules"
@@ -76,21 +74,8 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_MlBv8a
-<<<<<<< .merge_file_PLUGR9
-=======
-<<<<<<< .merge_file_gXI7rH
->>>>>>> .merge_file_AI7vjf
 - ← [CLAUDE Index](INDEX.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../INDEX.md) — Master index
-=======
-- ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_MlBv8a
->>>>>>> .merge_file_pxwLfm
-=======
->>>>>>> .merge_file_nGgzFl
->>>>>>> .merge_file_AI7vjf
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source

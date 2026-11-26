@@ -217,19 +217,7 @@ protected function rollback(): void
 
 ## Collegamenti Correlati
 
-<<<<<<< .merge_file_ewO2tL
-<<<<<<< .merge_file_iPvcJS
 - [Documentazione Migrazioni](./MIGRATION_RULES.md)
-=======
-- [Documentazione Migrazioni](./migration_rules.md)
->>>>>>> .merge_file_UjCpBY
-=======
-<<<<<<< .merge_file_Zg1b3u
-- [Documentazione Migrazioni](./MIGRATION_RULES.md)
-=======
-- [Documentazione Migrazioni](./migration_rules.md)
->>>>>>> .merge_file_7FhQwG
->>>>>>> .merge_file_wRBAcs
 - [Gestione Errori](./ERROR_HANDLING.md)
 - [Best Practices Database](./DATABASE_BEST_PRACTICES.md)
 

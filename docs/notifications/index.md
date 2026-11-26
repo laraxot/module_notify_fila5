@@ -13,30 +13,19 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-  - README.md
-  - ../integrations/README.md
-  - ../templates/README.md
+  - readme.md
+  - ../integrations/readme.md
+  - ../templates/readme.md
 status: draft
 ---
 # Indice Documentazione Notifiche
 
 ## Collegamenti Correlati
 - [Indice Documentazione Notify](../index.md)
-<<<<<<< .merge_file_fLV2VV
-<<<<<<< .merge_file_WneFDe
-=======
-<<<<<<< .merge_file_UWhsJs
->>>>>>> .merge_file_ASvYm4
 - [README Modulo Notify](../readme.md)
 - [Documentazione Generale <nome progetto>](../../../../../../docs/readme.md)
-=======
 - [README Modulo Notify](../README.md)
 - [Documentazione Generale <nome progetto>](../../../../../../docs/README.md)
-<<<<<<< .merge_file_fLV2VV
->>>>>>> .merge_file_pIoklq
-=======
->>>>>>> .merge_file_r6RN7Z
->>>>>>> .merge_file_ASvYm4
 - [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../../docs/collegamenti-documentazione.md)
 

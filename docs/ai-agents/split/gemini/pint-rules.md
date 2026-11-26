@@ -16,7 +16,6 @@ discussions: []
 - If you have modified any PHP files, you must run `vendor/bin/pint --dirty --format agent` before finalizing changes to ensure your code matches the project's expected style.
 - Do not run `vendor/bin/pint --test --format agent`, simply run `vendor/bin/pint --format agent` to fix any formatting issues.
 
-
 ---
 
 title: "pint rules"
@@ -29,25 +28,10 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_93MmOX
-<<<<<<< .merge_file_6iAP1I
-=======
-<<<<<<< .merge_file_okrSW2
->>>>>>> .merge_file_7YNCN9
 - ← [GEMINI Index](INDEX.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../INDEX.md) — Master index
 - ← [GEMINI Index](index.md) — All Gemini guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/GEMINI.md](../../../../laravel/../../../../laravel/GEMINI.md) — Original source
-=======
-- ← [GEMINI Index](index.md) — All Gemini guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
-- ← [GEMINI Index](index.md) — All Gemini guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../laravel/gemini.md](../../../../laravel/../../../../laravel/gemini.md) — Original source
-<<<<<<< .merge_file_93MmOX
->>>>>>> .merge_file_9BmXW2
-=======
->>>>>>> .merge_file_OUdVTL
->>>>>>> .merge_file_7YNCN9
 

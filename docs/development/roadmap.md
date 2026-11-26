@@ -89,15 +89,9 @@ Overall Module Completion: 60%
 
 ### Versione HEAD
 
-
 ## Collegamenti tra versioni di roadmap.md
 * [roadmap.md](bashscripts/docs/roadmap.md)
 * [roadmap.md](docs/roadmap.md)
-<<<<<<< .merge_file_dhDoPn
-<<<<<<< .merge_file_A9YMbt
-=======
-<<<<<<< .merge_file_Uk4NHo
->>>>>>> .merge_file_C1HTVF
 * [roadmap.md](../../../gdpr/docs/roadmap.md)
 * [roadmap.md](../../../notify/docs/roadmap.md)
 * [roadmap.md](../../../xot/docs/roadmap.md)
@@ -111,11 +105,7 @@ Overall Module Completion: 60%
 * [roadmap.md](../../../activity/docs/roadmap.md)
 * [roadmap.md](../../../patient/docs/roadmap.md)
 * [roadmap.md](../../../cms/docs/roadmap.md)
-=======
 * [roadmap.md](../../../Gdpr/docs/roadmap.md)
-* [roadmap.md](../roadmap.md)
-* [roadmap.md](../../../xot/docs/roadmap.md)
-* [roadmap.md](../../../dental/docs/roadmap.md)
 * [roadmap.md](../../../User/docs/roadmap.md)
 * [roadmap.md](../../../UI/docs/roadmap.md)
 * [roadmap.md](../../../Lang/docs/roadmap.md)
@@ -123,27 +113,12 @@ Overall Module Completion: 60%
 * [roadmap.md](../../../Media/docs/roadmap.md)
 * [roadmap.md](../../../Tenant/docs/roadmap.md)
 * [roadmap.md](../../../Activity/docs/roadmap.md)
-* [roadmap.md](../../../patient/docs/roadmap.md)
 * [roadmap.md](../../../Cms/docs/roadmap.md)
-<<<<<<< .merge_file_dhDoPn
->>>>>>> .merge_file_59m3ks
-=======
->>>>>>> .merge_file_0M5CbI
->>>>>>> .merge_file_C1HTVF
 * [roadmap.md](../../../../themes/one/docs/roadmap.md)
-* [roadmap.md](../../../Gdpr/docs/roadmap.md)
 * [roadmap.md](../../../Notify/docs/roadmap.md)
 * [roadmap.md](../../../Xot/docs/roadmap.md)
 * [roadmap.md](../../../Dental/docs/roadmap.md)
-* [roadmap.md](../../../User/docs/roadmap.md)
-* [roadmap.md](../../../UI/docs/roadmap.md)
-* [roadmap.md](../../../Lang/docs/roadmap.md)
-* [roadmap.md](../../../Job/docs/roadmap.md)
-* [roadmap.md](../../../Media/docs/roadmap.md)
-* [roadmap.md](../../../Tenant/docs/roadmap.md)
-* [roadmap.md](../../../Activity/docs/roadmap.md)
 * [roadmap.md](../../../Patient/docs/roadmap.md)
-* [roadmap.md](../../../Cms/docs/roadmap.md)
 * [roadmap.md](../../../../Themes/One/docs/roadmap.md)
 
 # Roadmap Implementazione
@@ -299,8 +274,6 @@ Per contribuire alla documentazione, seguire le [Linee Guida](../../../../docs/l
 ## Collegamenti Completi
 Per una lista completa di tutti i collegamenti tra i README.md, consultare il file [README_links.md](../../../../docs/readme_links.md).
 
-
 ### Versione Incoming
-
 
 ---

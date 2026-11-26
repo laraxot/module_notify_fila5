@@ -373,19 +373,7 @@ Prima di usare `LangBase*`:
 - [Spatie Laravel Translatable](https://spatie.be/docs/laravel-translatable/v6/introduction)
 
 ### Documentazione Interna
-<<<<<<< .merge_file_DxySJH
-<<<<<<< .merge_file_Xi2gHn
 - [Lang Module README](../../../lang/docs/readme.md)
-=======
-- [Lang Module README](../../../Lang/docs/readme.md)
->>>>>>> .merge_file_yzofvZ
-=======
-<<<<<<< .merge_file_RAxj3O
-- [Lang Module README](../../../lang/docs/readme.md)
-=======
-- [Lang Module README](../../../Lang/docs/readme.md)
->>>>>>> .merge_file_L1sbpu
->>>>>>> .merge_file_rmFY4x
 - [Filament Panel Configuration](../../../xot/docs/filament/panel-configuration.md)
 
 ---
@@ -401,5 +389,4 @@ discussions: []
 **Status**: ⏳ ATTENDE DECISIONE  
 **Priority**: P1 (blocca funzionalità)  
 **Next Step**: Decidere se MailTemplate deve essere traducibile
-
 

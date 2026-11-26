@@ -13,23 +13,9 @@ discussions:
 related:
   - ../../README.md
   - ../../wiki/index.md
-<<<<<<< .merge_file_oXYSUG
-<<<<<<< .merge_file_QHEBG1
-=======
-<<<<<<< .merge_file_5yrgXp
->>>>>>> .merge_file_fbMdca
   - ../../notifications/readme.md
   - ../../integrations/readme.md
   - ../../templates/readme.md
-=======
-  - ../../notifications/README.md
-  - ../../integrations/README.md
-  - ../../templates/README.md
-<<<<<<< .merge_file_oXYSUG
->>>>>>> .merge_file_qh5CHY
-=======
->>>>>>> .merge_file_SII7j8
->>>>>>> .merge_file_fbMdca
 ---
 # Documentazione Moduli
 

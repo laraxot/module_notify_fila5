@@ -13,40 +13,17 @@ discussions:
 related:
   - ../../../README.md
   - ../../../wiki/index.md
-<<<<<<< .merge_file_ZSZa7Y
-<<<<<<< .merge_file_hEf6sx
-=======
-<<<<<<< .merge_file_b2tBYj
->>>>>>> .merge_file_9M6cUN
   - ../../../notifications/readme.md
   - ../../../integrations/readme.md
   - ../../../templates/readme.md
-=======
-  - ../../../notifications/README.md
-  - ../../../integrations/README.md
-  - ../../../templates/README.md
-<<<<<<< .merge_file_ZSZa7Y
->>>>>>> .merge_file_8X3f3u
-=======
->>>>>>> .merge_file_8e01Wd
->>>>>>> .merge_file_9M6cUN
 ---
 # BMad Agents Index
 
 **Source**: [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md) (lines 40-904)  
-<<<<<<< .merge_file_ZSZa7Y
-<<<<<<< .merge_file_hEf6sx
 **Source**: [`../../../../agents.md`](../../../../../../../../../../agents.md) (lines 40-904)  
-=======
 **Source**: [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md) (lines 40-904)  
->>>>>>> .merge_file_8X3f3u
-=======
-<<<<<<< .merge_file_b2tBYj
 **Source**: [`../../../../agents.md`](../../../../../../../../../../agents.md) (lines 40-904)  
-=======
 **Source**: [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md) (lines 40-904)  
->>>>>>> .merge_file_8e01Wd
->>>>>>> .merge_file_9M6cUN
 **Total Agents**: 10  
 **Last Updated**: 2026-04-11  
 
@@ -95,19 +72,10 @@ To activate an agent, mention their ID or name in your request:
 - "As dev, implement the story..."
 
 For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md).
-<<<<<<< .merge_file_ZSZa7Y
-<<<<<<< .merge_file_hEf6sx
 For full agent definitions, see the original [`../../../../agents.md`](../../../../../../../../../../agents.md).
-=======
 For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md).
->>>>>>> .merge_file_8X3f3u
-=======
-<<<<<<< .merge_file_b2tBYj
 For full agent definitions, see the original [`../../../../agents.md`](../../../../../../../../../../agents.md).
-=======
 For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md).
->>>>>>> .merge_file_8e01Wd
->>>>>>> .merge_file_9M6cUN
 
 ---
 

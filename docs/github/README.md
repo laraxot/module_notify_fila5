@@ -13,9 +13,9 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-  - ../notifications/README.md
-  - ../integrations/README.md
-  - ../templates/README.md
+  - ../notifications/readme.md
+  - ../integrations/readme.md
+  - ../templates/readme.md
 status: draft
 ---
 # GitHub Issues & Discussions - FixCity Platform
@@ -77,20 +77,7 @@ Alcuni file di documentazione facevano riferimento a directory del database con 
 
 #### References
 - [Database Naming Convention](../conventions/database-naming.md)
-<<<<<<< .merge_file_92glO3
-<<<<<<< .merge_file_zA2B0F
-=======
 - [AGENTS.md](../../AGENTS.md)
->>>>>>> .merge_file_oGel8r
-=======
-<<<<<<< .merge_file_WvnLZg
-=======
-- [AGENTS.md](../../AGENTS.md)
->>>>>>> .merge_file_YiMeRC
->>>>>>> .merge_file_xBQzWB
-- [AGENTS.md](../../AGENTS.md)
-- [Database Naming Convention](../conventions/database-naming.md)
-- [AGENTS.md](../agents.md)
 - [AGENTS.md](../agents.md)
 
 ---

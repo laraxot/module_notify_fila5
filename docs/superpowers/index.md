@@ -13,23 +13,9 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_FzniMT
-<<<<<<< .merge_file_q7QfZ4
-=======
-<<<<<<< .merge_file_QKY53N
->>>>>>> .merge_file_Jhyj7l
   - ../notifications/readme.md
   - ../integrations/readme.md
   - ../templates/readme.md
-=======
-  - ../notifications/README.md
-  - ../integrations/README.md
-  - ../templates/README.md
-<<<<<<< .merge_file_FzniMT
->>>>>>> .merge_file_QaNbLa
-=======
->>>>>>> .merge_file_ttPdHc
->>>>>>> .merge_file_Jhyj7l
 ---
 # 🦸 Superpowers Framework Index
 
@@ -251,21 +237,15 @@ Agent: [Brainstorming skill]
   - Storage duration?
   - Real-time analytics?
   ↓
-Agent: [Design document]
   ↓
-User: "Looks good"
   ↓
-Agent: [Writing plans skill]
   - Task 1: Migration
   - Task 2: Model
   - Task 3: Actions
   - Task 4: Tests
   ↓
-Agent: [TDD for each task]
   ↓
-Agent: [Code review]
   ↓
-Agent: [Finish branch]
 ```
 
 ### Example 2: Bug Fix

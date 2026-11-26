@@ -155,21 +155,8 @@ if ($validRecords !== $totalRecords) {
 
 ## Collegamenti Correlati
 
-<<<<<<< .merge_file_tyBGyD
-<<<<<<< .merge_file_OgGClJ
-=======
-<<<<<<< .merge_file_ON187U
->>>>>>> .merge_file_8ShaFX
 - [Documentazione Migrazioni](./MIGRATION_RULES.md)
 - [Best Practices JSON](./JSON_BEST_PRACTICES.md)
-=======
-- [Documentazione Migrazioni](./migration_rules.md)
-- [Best Practices JSON](./json_best_practices.md)
-<<<<<<< .merge_file_tyBGyD
->>>>>>> .merge_file_fy7kpc
-=======
->>>>>>> .merge_file_dsgTFi
->>>>>>> .merge_file_8ShaFX
 - [Gestione Errori](./ERROR_HANDLING.md)
 
 ## Note Importanti

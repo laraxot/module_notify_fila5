@@ -13,23 +13,9 @@ discussions:
 related:
   - ../../../README.md
   - ../../../wiki/index.md
-<<<<<<< .merge_file_LAEN6H
-<<<<<<< .merge_file_ZG6BGi
-=======
-<<<<<<< .merge_file_WexDhL
->>>>>>> .merge_file_YxzHhc
   - ../../../notifications/readme.md
   - ../../../integrations/readme.md
   - ../../../templates/readme.md
-=======
-  - ../../../notifications/README.md
-  - ../../../integrations/README.md
-  - ../../../templates/README.md
-<<<<<<< .merge_file_LAEN6H
->>>>>>> .merge_file_SJACRB
-=======
->>>>>>> .merge_file_fXZV5j
->>>>>>> .merge_file_YxzHhc
 ---
 # Filament Development Guide
 

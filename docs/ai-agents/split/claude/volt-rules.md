@@ -20,10 +20,8 @@ discussions: []
 )]))
 </code-snippet>
 
-
 ### Volt Class Based Component Example
 To get started, define an anonymous class that extends Livewire\Volt\Component. Within the class, you may utilize all of the features of Livewire using traditional Livewire syntax:
-
 
 <code-snippet name="Volt Class-based Volt Component Example" lang="php">
 use Livewire\Volt\Component;
@@ -43,7 +41,6 @@ new class extends Component {
 </div>
 </code-snippet>
 
-
 ### Testing Volt & Volt Components
 - Use the existing directory for tests if it already exists. Otherwise, fallback to `tests/Feature/Volt`.
 
@@ -57,7 +54,6 @@ test('counter increments', function () {
         ->assertSee('Count: 1');
 });
 </code-snippet>
-
 
 <code-snippet name="Volt Component Test Using Pest" lang="php">
 declare(strict_types=1);
@@ -80,9 +76,7 @@ test('product form creates product', function () {
 });
 </code-snippet>
 
-
 ### Common Patterns
-
 
 <code-snippet name="CRUD With Volt" lang="php">
 <?php
@@ -104,8 +98,6 @@ $delete = fn(Product $product) => $product->delete();
 <!-- HTML / UI Here -->
 </code-snippet>
 
-
-
 <code-snippet name="Real-Time Search With Volt" lang="php">
     <flux:input
         wire:model.live.debounce.300ms="search"
@@ -113,16 +105,12 @@ $delete = fn(Product $product) => $product->delete();
     />
 </code-snippet>
 
-
-
 <code-snippet name="Loading States With Volt" lang="php">
     <flux:button wire:click="save" wire:loading.attr="disabled">
         <span wire:loading.remove>Save</span>
         <span wire:loading>Saving...</span>
     </flux:button>
 </code-snippet>
-
-
 
 ---
 
@@ -136,21 +124,8 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_W8vpS4
-<<<<<<< .merge_file_RfgRdv
-=======
-<<<<<<< .merge_file_jSjzpk
->>>>>>> .merge_file_D99MsQ
 - ← [CLAUDE Index](INDEX.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../INDEX.md) — Master index
-=======
-- ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
-- ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_W8vpS4
->>>>>>> .merge_file_ADAnUW
-=======
->>>>>>> .merge_file_o2aHp7
->>>>>>> .merge_file_D99MsQ
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source

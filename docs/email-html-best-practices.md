@@ -228,21 +228,8 @@ Questo documento definisce le best practices per la creazione di template HTML p
 ## Collegamenti Correlati
 
 - [Documentazione MailPace](https://github.com/mailpace/templates)
-<<<<<<< .merge_file_oGsxdx
-<<<<<<< .merge_file_RK0hrS
-=======
-<<<<<<< .merge_file_2qTOvh
->>>>>>> .merge_file_kvD2KI
 - [Struttura Template](./MAIL_TEMPLATES_STRUCTURE.md)
 - [Template Base](./BASE_TEMPLATES.md)
-=======
-- [Struttura Template](./mail_templates_structure.md)
-- [Template Base](./base_templates.md)
-<<<<<<< .merge_file_oGsxdx
->>>>>>> .merge_file_5WaG0l
-=======
->>>>>>> .merge_file_dmE9hi
->>>>>>> .merge_file_kvD2KI
 
 ## Supporto
 
