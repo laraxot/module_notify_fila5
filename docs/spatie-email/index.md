@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, spatie-email]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione spatie email index documentazione spatieemail index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -13,9 +13,15 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
+<<<<<<< .merge_file_A12QEG
   - ../notifications/readme.md
   - ../integrations/readme.md
   - ../templates/readme.md
+=======
+  - ../notifications/README.md
+  - ../integrations/README.md
+  - ../templates/README.md
+>>>>>>> .merge_file_DSmoxj
 ---
 # Documentazione SpatieEmail
 
@@ -30,6 +36,12 @@ Questa directory contiene la documentazione relativa all'implementazione delle e
 ## Riferimenti Esterni
 
 - [Documentazione Laravel Translatable](../lang/docs/translatable/index.md)
-- [Best Practices per Laravel Translatable](../lang/docs/translatable/best-practices.md)
+- [Best Practices per Laravel Translatable](../../../Activity/docs/best-practices.md)
 - [Documentazione Laravel Translatable](modules/lang/docs/translatable/index.md)
+<<<<<<< .merge_file_A12QEG
 - [Best Practices per Laravel Translatable](modules/lang/docs/translatable/best-practices.md)
+=======
+- [Best Practices per Laravel Translatable](../../../Activity/docs/best-practices.md)
+- [Documentazione Laravel Translatable](../lang/docs/translatable/index.md)
+- [Best Practices per Laravel Translatable](../lang/docs/translatable/best-practices.md)
+>>>>>>> .merge_file_DSmoxj

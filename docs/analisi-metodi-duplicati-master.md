@@ -3,7 +3,7 @@ title: "analisi metodi duplicati master"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "analisi metodi duplicati master"
 issues: []
 discussions: []
@@ -84,6 +84,11 @@ TOTALE METODI: 252 occorrenze duplicate
 - Anni 3-5: +265% (€39,000 cumulativo)
 
 ---
+
+## 🎯 Executive Summary Ultra-Preciso
+### Dati Reali dal Codebase
+### Duplicazione QUANTIFICATA
+### ROI PRECISISSIMO
 
 ## 📊 PARTE 1: BASEMODEL - ANALISI DETTAGLIATA
 
@@ -171,7 +176,7 @@ protected function casts(): array
 
 ### 2.1 Distribuzione ESATTA per Modulo
 
-**Dati Reali dai metodi_duplicati_analisi.md:**
+**Dati Reali dai metodi-duplicati-analisi-2.md:**
 
 | Modulo | getTableColumns | getTableFilters | getTableActions | getTableBulkActions | getHeaderActions | TOTALE |
 |--------|-----------------|-----------------|-----------------|---------------------|------------------|--------|
@@ -1188,4 +1193,3 @@ Dopo analisi approfondita con **dati REALI dal codebase**, la Super Mucca Divina
 *Versione: 2.0 ULTIMATE*  
 *Data: 2025-10-15*  
 *Status: READY FOR PRODUCTION*
-

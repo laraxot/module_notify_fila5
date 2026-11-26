@@ -7,7 +7,7 @@ module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-11-23
 ---
 
 # Project Agents (Modular)
@@ -89,8 +89,8 @@ docs/
 ---
 **See also:**
 - [CLAUDE.md](./CLAUDE.md)
-- [QWEN.md](./QWEN.md)
-- [GEMINI.md](./GEMINI.md)
+- [qwen-2.md](qwen.md)
+- [gemini-2.md](./gemini-2.md)
 
 *Ultimo aggiornamento: Aprile 2026*
 

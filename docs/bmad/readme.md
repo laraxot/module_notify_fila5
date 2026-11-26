@@ -64,11 +64,11 @@ Supporta template dinamici, allegati binari, multi-canale e integrazione complet
 - **[Spatie Mail Templates Deep Dive](./spatie-database-mail-templates-deep-dive.md)**  
   Sistema template email database
 
-- **[Email Layouts Best Practices](./mail-templates/EMAIL_LAYOUTS_BEST_PRACTICES.md)**  
+- **[Email Layouts Best Practices](../mail-templates/email-layouts-best-practices-2.md)**  
   Best practices layout email
 
 #### Notifications
-- **[Notifications Implementation Guide](./notifications/notifications_implementation_guide.md)**  
+- **[Notifications Implementation Guide](./notifications/notifications-implementation-guide-2.md)**  
   Come implementare notifiche custom
 
 - **[RecordNotification Usage](./notifications/record-notification.md)**  
@@ -112,7 +112,7 @@ Modules/Notify/
 └── docs/                                 # Documentazione
     ├── README.md                         ⭐ QUESTO FILE
     ├── email-sending/
-    │   └── attachments_usage.md
+    │   └── attachments-usage-2.md
     └── notifications/
         └── record-notification.md
 ```

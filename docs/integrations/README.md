@@ -4,18 +4,24 @@ type: index
 tags: [notify, docs, integrations]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione integrations readme integrazioni index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
 discussions:
   - "https://github.com/laraxot/module_notify_fila5/discussions/57"
 related:
-  - ../README.md
+  - ../index.md
   - ../wiki/index.md
+<<<<<<< .merge_file_JM1cIx
   - ../notifications/readme.md
   - readme.md
   - ../templates/readme.md
+=======
+  - ../notifications/README.md
+  - README.md
+  - ../templates/README.md
+>>>>>>> .merge_file_08zAcg
 ---
 # Integrazioni
 
@@ -139,20 +145,4 @@ class MailtrapService
 Per contribuire alla documentazione, seguire le [Linee Guida](../../../../../docs/linee-guida-documentazione.md) e le [Regole dei Collegamenti](../../../../../docs/regole_collegamenti_documentazione.md).
 
 ## Collegamenti Completi
-Per una lista completa di tutti i collegamenti tra i README.md, consultare il file [README_links.md](../../../../../docs/readme_links.md). 
----
-
-<!-- Merged from README.md, which collided with this file on case-insensitive filesystems. -->
-
----
-title: "Readme"
-type: concept
-tags: [readme]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "readme readme"
-issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
-discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
-related:
----
-
+Per una lista completa di tutti i collegamenti tra i README.md, consultare il file [README_links.md](../../../../../docs/readme_links.md).

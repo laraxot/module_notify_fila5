@@ -2,9 +2,10 @@
 title: "ECC — indice operativo Notify"
 type: index
 status: in-progress
-updated: 2026-11-16
+updated: 2026-11-23
 module: Notify
 qmd: "ECC indice Notify verification gates PHPStan Pest security-review"
+created: 2026-11-23
 ---
 
 # ECC — modulo Notify

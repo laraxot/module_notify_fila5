@@ -2,6 +2,9 @@
 title: "Notify console command ownership"
 type: decision
 tags: [notify, console, architecture, regression]
+created: 2026-11-23
+updated: 2026-11-23
+qmd: "command ownership notify console"
 ---
 
 # Notify console command ownership

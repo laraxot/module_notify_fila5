@@ -1,4 +1,5 @@
 ---
+<<<<<<< .merge_file_Va0Vhf
 title: "Theme Sixteen Analysis Index"
 type: index
 tags: [notify, docs, theme, sixteen, analysis]
@@ -16,15 +17,21 @@ related:
   - ../../../notifications/readme.md
   - ../../../integrations/readme.md
   - ../../../templates/readme.md
+=======
+title: "index.md (alias)"
+status: superseded
+superseded_by: "../../../../theme/sixteen/analysis/index.md"
+type: alias
+updated: 2026-11-25
+qmd: "index.md alias superseded consolidate"
+>>>>>>> .merge_file_R3b4Qx
 ---
-# Theme Sixteen Analysis Index
 
-## Homepage Comparison
+# Alias (superseded)
 
-| Document | Description |
-|---|---|
-| [homepage-comparison.md](./homepage-comparison.md) | Detailed HTML structure comparison between reference and local |
+Canonico: [`../../../../theme/sixteen/analysis/index.md`](../../../../theme/sixteen/analysis/index.md).
 
+<<<<<<< .merge_file_Va0Vhf
 ## Analysis Files
 
 - [homepage-comparison.md](./homepage-comparison.md) - Structure mapping and action items
@@ -39,3 +46,6 @@ related:
 
 *Last Updated: 2026-04-07*
 *Category: theme-analysis*
+=======
+Questo path resta solo per link storici; non aggiungere contenuto qui.
+>>>>>>> .merge_file_R3b4Qx

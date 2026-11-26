@@ -4,18 +4,25 @@ type: index
 tags: [notify, docs, notifications]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione notifications readme notifiche index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
 discussions:
   - "https://github.com/laraxot/module_notify_fila5/discussions/57"
 related:
-  - ../README.md
+  - ../index.md
   - ../wiki/index.md
+<<<<<<< .merge_file_FTDE1v
   - readme.md
   - ../integrations/readme.md
   - ../templates/readme.md
+=======
+  - README.md
+  - index.md
+  - ../integrations/README.md
+  - ../templates/README.md
+>>>>>>> .merge_file_OikOi6
 ---
 # Notifiche
 
@@ -182,6 +189,7 @@ class SmsChannel
 Per contribuire alla documentazione, seguire le [Linee Guida](../../../../../docs/linee-guida-documentazione.md) e le [Regole dei Collegamenti](../../../../../docs/regole_collegamenti_documentazione.md).
 
 ## Collegamenti Completi
+<<<<<<< .merge_file_FTDE1v
 Per una lista completa di tutti i collegamenti tra i README.md, consultare il file [README_links.md](../../../../../docs/readme_links.md). 
 ---
 
@@ -206,3 +214,6 @@ related:
   - "./netfun-sms-implementation.md"
 ---
 
+=======
+Per una lista completa di tutti i collegamenti tra i README.md, consultare il file [README_links.md](../../../../../docs/readme_links.md).
+>>>>>>> .merge_file_OikOi6

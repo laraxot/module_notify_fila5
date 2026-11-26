@@ -1,11 +1,16 @@
 ---
-title: "Laravel Boost Guidelines (../../../../docs/CLAUDE.md) Index"
+title: "Laravel Boost Guidelines (CLAUDE.md) Index"
 type: index
 tags: [notify, docs, ai-agents, split, claude]
 module: Notify
 created: 2026-07-20
+<<<<<<< .merge_file_bz9lNY
 updated: 2026-07-20
 qmd: "notify documentazione ai agents split claude index laravel boost guidelines (../../../../docs/claude.md) index index readme frontmatter qmd search"
+=======
+updated: 2026-11-23
+qmd: "notify documentazione ai agents split claude index laravel boost guidelines claude.md index index readme frontmatter qmd search"
+>>>>>>> .merge_file_VEtD7G
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
 discussions:
@@ -13,13 +18,19 @@ discussions:
 related:
   - ../../../README.md
   - ../../../wiki/index.md
+<<<<<<< .merge_file_bz9lNY
   - ../../../notifications/readme.md
   - ../../../integrations/readme.md
   - ../../../templates/readme.md
+=======
+  - ../../../notifications/README.md
+  - ../../../integrations/README.md
+  - ../../../templates/README.md
+>>>>>>> .merge_file_VEtD7G
 ---
-# Laravel Boost Guidelines (../../../../docs/CLAUDE.md) Index
+# Laravel Boost Guidelines (CLAUDE.md) Index
 
-**Source**: [`docs/../../../../docs/CLAUDE.md`](../../../../../../docs/../../../../docs/CLAUDE.md) (833 lines)  
+**Source**: [`CLAUDE.md`](../../../claude.md) (833 lines)  
 **Split Into**: 20 focused files  
 **Last Updated**: 2026-04-11  
 
@@ -83,7 +94,6 @@ related:
 |---------|----|----|----|
 | Pennant Rules | [pennant-rules.md](pennant-rules.md) | 8 | Laravel Pennant feature flags |
 | Theme Build | [theme-build-rules.md](theme-build-rules.md) | 33 | Theme build process (CRITICAL) |
-| Project Architecture | [project-architecture.md](project-architecture.md) | 130 | FixCity project architecture |
 | Project Architecture | [project-architecture.md](project-architecture.md) | 130 | Notify project architecture |
 
 ---
@@ -91,21 +101,21 @@ related:
 ## Cross-References
 
 ### Related Documentation
-- ← [BMad Agents Index](../../agents/index.md) — 10 agent definitions
+- ← [BMad Agents Index](../agents/index.md) — 10 agent definitions
 - ← [BMad Tasks Index](../tasks/index.md) — 22 reusable tasks
 - ← [GEMINI Index](../gemini/index.md) — Gemini-specific rules
 - ← [Main AI Docs Index](../index.md) — Master index
 
 ### Bidirectional Links
 - ← Back to [Main AI Docs Index](../index.md)
-- ← Back to [../../../../docs/CLAUDE.md](../../../../../../docs/../../../../docs/CLAUDE.md) (original source)
-- ← Back to [Project Docs](../../../docs/README.md)
+- ← Back to [CLAUDE.md](../../../claude.md) (original source)
+- ← Back to [Project Docs](../../../index.md)
 
 ---
 
 ## Usage
 
-These guidelines are automatically loaded by Claude/Laravel Boost MCP. For manual reference, see the original [`docs/../../../../docs/CLAUDE.md`](../../../../../../docs/../../../../docs/CLAUDE.md).
+These guidelines are automatically loaded by Claude/Laravel Boost MCP. For manual reference, see the original [`CLAUDE.md`](../../../claude.md).
 
 ---
 

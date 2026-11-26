@@ -4,14 +4,14 @@ type: index
 tags: [notify, docs, github]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione github readme github issues & discussions - laraxot platform index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
 discussions:
   - "https://github.com/laraxot/module_notify_fila5/discussions/57"
 related:
-  - ../README.md
+  - ../index.md
   - ../wiki/index.md
   - ../notifications/readme.md
   - ../integrations/readme.md
@@ -77,7 +77,10 @@ Alcuni file di documentazione facevano riferimento a directory del database con 
 
 #### References
 - [Database Naming Convention](../conventions/database-naming.md)
+<<<<<<< .merge_file_XX4RSw
 - [AGENTS.md](../../AGENTS.md)
+=======
+>>>>>>> .merge_file_UU7KXC
 - [AGENTS.md](../agents.md)
 
 ---

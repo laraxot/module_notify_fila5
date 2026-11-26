@@ -4,18 +4,24 @@ type: index
 tags: [notify, docs, project]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione project readme 📁 project documentation index index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
 discussions:
   - "https://github.com/laraxot/module_notify_fila5/discussions/57"
 related:
-  - ../README.md
+  - ../index.md
   - ../wiki/index.md
+<<<<<<< .merge_file_TGLQ6f
   - ../notifications/readme.md
   - ../integrations/readme.md
   - ../templates/readme.md
+=======
+  - ../notifications/README.md
+  - ../integrations/README.md
+  - ../templates/README.md
+>>>>>>> .merge_file_LQbT9Q
 ---
 # 📁 Project Documentation Index
 
@@ -44,11 +50,11 @@ This directory contains project-wide configuration and setup documentation for t
 
 | File | Description | Category |
 |------|-------------|----------|
-| [`AGENTS.md`](AGENTS.md) | AI agents configuration | AI |
-| [`AI_AGENT_LESSONS_LEARNED.md`](AI_AGENT_LESSONS_LEARNED.md) | AI agent learnings | AI |
-| [`AI_SKILLS_AND_PLUGINS_COMPLETE.md`](AI_SKILLS_AND_PLUGINS_COMPLETE.md) | AI skills setup | AI |
-| [`COMMIT_MESSAGE.md`](COMMIT_MESSAGE.md) | Commit message guidelines | Git |
-| [`VITE_FIX_AND_EXECUTION_PLAN.md`](VITE_FIX_AND_EXECUTION_PLAN.md) | Vite build fixes | Build |
+| [`agents.md`](../agents.md) | AI agents configuration | AI |
+| [`ai-agent-lessons-learned-2.md`](ai-agent-lessons-learned-2.md) | AI agent learnings | AI |
+| [`ai-skills-and-plugins-complete-2.md`](ai-skills-and-plugins-complete-2.md) | AI skills setup | AI |
+| [`commit-message-2.md`](commit-message-2.md) | Commit message guidelines | Git |
+| [`vite-fix-and-execution-plan-2.md`](vite-fix-and-execution-plan-2.md) | Vite build fixes | Build |
 
 ### Infrastructure
 
@@ -60,26 +66,26 @@ This directory contains project-wide configuration and setup documentation for t
 
 | File | Description | Category |
 |------|-------------|----------|
-| [`2-1-1-PLAN.md`](2-1-1-plan.md) | Sprint planning | Planning |
-| [`2-1-CONTEXT.md`](2-1-context.md) | Project context | Planning |
-| [`PROJECT.md`](project.md) | Project overview | Planning |
-| [`REQUIREMENTS.md`](requirements.md) | Requirements | Planning |
+| [`2-1-1-plan.md`](2-1-1-plan.md) | Sprint planning | Planning |
+| [`2-1-context.md`](2-1-context.md) | Project context | Planning |
+| [`project-2.md`](project.md) | Project overview | Planning |
+| [`requirements-2.md`](requirements.md) | Requirements | Planning |
 | [`roadmap.md`](roadmap.md) | Project roadmap | Planning |
-| [`STATE.md`](state.md) | Current state | Planning |
+| [`state-2.md`](state.md) | Current state | Planning |
 
 ### Philosophy
 
 | File | Description | Category |
 |------|-------------|----------|
 | [`philosophy.md`](philosophy.md) | Project philosophy | Guidelines |
-| [`NOTIFY_IMPROVEMENT_PLAN.md`](NOTIFY_IMPROVEMENT_PLAN.md) | Improvement plan | Planning |
-| [`NOTIFY_IMPROVEMENT_START_HERE.md`](NOTIFY_IMPROVEMENT_START_HERE.md) | Where to start | Planning |
+| [`NOTIFY_IMPROVEMENT_PLAN.md`](notify_improvement_plan.md) | Improvement plan | Planning |
+| [`NOTIFY_IMPROVEMENT_START_HERE.md`](notify_improvement_start_here.md) | Where to start | Planning |
 
 ### Integrations
 
 | File | Description | Category |
 |------|-------------|----------|
-| [`NOTEBOOKLM_SETUP_COMPLETE.md`](NOTEBOOKLM_SETUP_COMPLETE.md) | NotebookLM setup | AI |
+| [`notebooklm-setup-complete-2.md`](notebooklm-setup-complete-2.md) | NotebookLM setup | AI |
 | [`notebooklm-integration.md`](notebooklm-integration.md) | NotebookLM integration | AI |
 
 ---
@@ -140,10 +146,10 @@ echo "127.0.0.1 laraxot.local" | sudo tee -a /etc/hosts
 - [`vhost-configuration.md`](vhost-configuration.md) - Apache vhost setup
 
 **AI & Agents:**
-- [`AGENTS.md`](AGENTS.md)
-- [`AI_AGENT_LESSONS_LEARNED.md`](AI_AGENT_LESSONS_LEARNED.md)
-- [`AI_SKILLS_AND_PLUGINS_COMPLETE.md`](AI_SKILLS_AND_PLUGINS_COMPLETE.md)
-- [`NOTEBOOKLM_SETUP_COMPLETE.md`](NOTEBOOKLM_SETUP_COMPLETE.md)
+- [`agents.md`](../agents.md)
+- [`ai-agent-lessons-learned-2.md`](ai-agent-lessons-learned-2.md)
+- [`ai-skills-and-plugins-complete-2.md`](ai-skills-and-plugins-complete-2.md)
+- [`notebooklm-setup-complete-2.md`](notebooklm-setup-complete-2.md)
 - [`notebooklm-integration.md`](notebooklm-integration.md)
 
 **Configuration:**
@@ -151,21 +157,21 @@ echo "127.0.0.1 laraxot.local" | sudo tee -a /etc/hosts
 - [`kilo-configuration.md`](kilo-configuration.md)
 
 **Planning:**
-- [`PROJECT.md`](project.md)
-- [`REQUIREMENTS.md`](requirements.md)
+- [`project-2.md`](project.md)
+- [`requirements-2.md`](requirements.md)
 - [`roadmap.md`](roadmap.md)
-- [`STATE.md`](state.md)
-- [`2-1-1-PLAN.md`](2-1-1-plan.md)
-- [`2-1-CONTEXT.md`](2-1-context.md)
+- [`state-2.md`](state.md)
+- [`2-1-1-plan.md`](2-1-1-plan.md)
+- [`2-1-context.md`](2-1-context.md)
 
 **Development:**
-- [`COMMIT_MESSAGE.md`](COMMIT_MESSAGE.md)
-- [`VITE_FIX_AND_EXECUTION_PLAN.md`](VITE_FIX_AND_EXECUTION_PLAN.md)
+- [`commit-message-2.md`](commit-message-2.md)
+- [`vite-fix-and-execution-plan-2.md`](vite-fix-and-execution-plan-2.md)
 
 **Philosophy:**
 - [`philosophy.md`](philosophy.md)
-- [`NOTIFY_IMPROVEMENT_PLAN.md`](NOTIFY_IMPROVEMENT_PLAN.md)
-- [`NOTIFY_IMPROVEMENT_START_HERE.md`](NOTIFY_IMPROVEMENT_START_HERE.md)
+- [`NOTIFY_IMPROVEMENT_PLAN.md`](notify_improvement_plan.md)
+- [`NOTIFY_IMPROVEMENT_START_HERE.md`](notify_improvement_start_here.md)
 
 ---
 
@@ -176,8 +182,8 @@ echo "127.0.0.1 laraxot.local" | sudo tee -a /etc/hosts
 1. Create markdown file in this directory
 2. Add to this index under appropriate category
 3. Update main index: [`../index.md`](../index.md)
-4. Update modules index: [`../../Modules/docs/DOCUMENTATION_INDEX.md`](../../Modules/docs/DOCUMENTATION_INDEX.md)
-5. Update themes index: [`../../Themes/docs/DOCUMENTATION_INDEX.md`](../../Themes/docs/DOCUMENTATION_INDEX.md)
+4. Update modules index: [`../../Modules/docs/documentation-index.md`](../../../../Modules/docs/documentation-index.md)
+5. Update themes index: [`../../../docs/documentation-index.md`](../../../../../docs/documentation-index.md)
 
 ### Review Schedule
 

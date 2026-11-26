@@ -4,7 +4,7 @@ type: index
 tags: [notify, docs, ai-agents, split]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione ai agents split index ai agents documentation index index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -20,7 +20,6 @@ status: draft
 ---
 # AI Agents Documentation Index
 
-**Project**: FixCity Platform  
 **Project**: Notify Platform  
 **Purpose**: Centralized documentation for all AI assistant configurations  
 **Last Updated**: 2026-04-11  
@@ -29,17 +28,13 @@ status: draft
 
 ## Overview
 
-This directory contains split documentation files for AI assistants used in the FixCity project. Each file is focused on a specific area to improve readability and maintainability.
+This directory contains split documentation files for AI assistants used in the Notify project. Each file is focused on a specific area to improve readability and maintainability.
 
 **Original Files** (kept for backward compatibility):
-- [`AGENTS.md`](../../../../AGENTS.md): 5349 lines, comprehensive BMad agents + tasks
-- [`docs/CLAUDE.md`](../../../../docs/CLAUDE.md): 833 lines, Laravel Boost guidelines
-- [`qwen.md`](../../../../qwen.md): 47 lines, Qwen output language rules
-- [`laravel/gemini.md`](../../../../laravel/gemini.md): 581 lines, Gemini-specific rules
-- [`AGENTS.md`](../../../../../AGENTS.md): 5349 lines, comprehensive BMad agents + tasks
-- [`docs/CLAUDE.md`](../../claude.md): 833 lines, Laravel Boost guidelines
-- [`qwen.md`](../../../../qwen.md): 47 lines, Qwen output language rules
+- [`AGENTS.md`](../../agents.md): 5349 lines, comprehensive BMad agents + tasks
+- [`qwen.md`](../../qwen.md): 47 lines, Qwen output language rules
 - [`laravel/gemini.md`](../../../../../gemini.md): 581 lines, Gemini-specific rules
+- [`docs/CLAUDE.md`](../../claude.md): 833 lines, Laravel Boost guidelines
 
 ---
 
@@ -96,7 +91,6 @@ This directory contains split documentation files for AI assistants used in the 
 
 ## Laravel Boost (CLAUDE.md)
 
-Split from [`docs/CLAUDE.md`](../../../../docs/CLAUDE.md):
 Split from [`docs/CLAUDE.md`](../../claude.md):
 
 | Section | File | Lines |
@@ -119,14 +113,12 @@ Split from [`docs/CLAUDE.md`](../../claude.md):
 
 ## Gemini Rules
 
-Split from [`laravel/gemini.md`](../../../../laravel/gemini.md):
 Split from [`laravel/gemini.md`](../../../../../gemini.md):
 
 | Section | File | Lines |
 |---------|----|----|
 | Gemini Core Rules | [gemini/core-rules.md](gemini/core-rules.md) | ~200 |
 | Gemini Project Context | [gemini/project-context.md](gemini/project-context.md) | ~200 |
-| Gemini Project Context | [gemini/project-context.md](../project-context.md) | ~200 |
 | Gemini Development Rules | [gemini/development-rules.md](gemini/development-rules.md) | ~180 |
 
 **See Also**: [GEMINI Directory](gemini/)
@@ -137,7 +129,7 @@ Split from [`laravel/gemini.md`](../../../../../gemini.md):
 
 | File | Lines | Notes |
 |----|----|----|
-| [qwen.md](../../../../qwen.md) | 47 | Too small to split: kept as single file |
+| [qwen.md](../../qwen.md) | 47 | Too small to split: kept as single file |
 
 ---
 
@@ -145,27 +137,18 @@ Split from [`laravel/gemini.md`](../../../../../gemini.md):
 
 ### Related Documentation
 - [BMad Method Setup](../../bmad/setup-guide.md)
-- [Project Configuration](../../docs/project/configuration.md)
-- [Module Docs Index](../../docs/modules/index.md)
-- [BMad Method Setup](../../bmad/setup-guide.md)
 - [Project Configuration](../../project/configuration.md)
 - [Module Docs Index](../../modules/index.md)
-- [Theme Docs Index](../../docs/themes/index.md)
-- [AI Workflow](../../docs/project/ai-workflow/)
+- [Theme Docs Index](../../themes/index.md)
+- [AI Workflow](../../project/ai-workflow/)
 
 ### Bidirectional Links
 - ← Back to [Project Root](../../)
-- ← Back to [Docs Index](../../docs/README.md)
-- ← Back to [AGENTS.md](../../../../AGENTS.md) (original)
-- ← Back to [AGENTS.md](../../../../AGENTS.md) (original)
-- ← Back to [CLAUDE.md](../../../../docs/CLAUDE.md) (original)
-- ← Back to [gemini.md](../../../../laravel/gemini.md) (original)
-- ← Back to [Docs Index](../../README.md)
-- ← Back to [AGENTS.md](../../../../../AGENTS.md) (original)
-- ← Back to [AGENTS.md](../../../../../AGENTS.md) (original)
+- ← Back to [Docs Index](../../index.md)
+- ← Back to [AGENTS.md](../../agents.md) (original)
 - ← Back to [CLAUDE.md](../../claude.md) (original)
 - ← Back to [gemini.md](../../../../../gemini.md) (original)
-- ← Back to [qwen.md](../../../../qwen.md) (original)
+- ← Back to [qwen.md](../../qwen.md) (original)
 
 ---
 
@@ -175,18 +158,14 @@ Split from [`laravel/gemini.md`](../../../../../gemini.md):
 1. Create file in appropriate subdirectory (`agents/`, `tasks/`, `claude/`, `gemini/`)
 2. Add entry to this index.md table
 3. Add bidirectional link back to this index.md
-2. Add entry to this index.md table
-3. Add bidirectional link back to this index.md
 4. Update original file to reference split version
 
 ### Updating Split Files
 1. Update the split file
-2. Update line count in this index.md
 2. Update line count in this index.md
 3. Add changelog entry below
 
 ### Changelog
 | Date | Change | Author |
 |------|--------|--------|
-| 2026-04-11 | Initial split of AGENTS.md, CLAUDE.md, gemini.md | Qwen |
 | 2026-04-11 | Initial split of AGENTS.md, CLAUDE.md, gemini.md | Qwen |

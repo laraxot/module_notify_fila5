@@ -4,18 +4,24 @@ type: index
 tags: [notify, docs]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione index notify module documentation index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
 discussions:
   - "https://github.com/laraxot/module_notify_fila5/discussions/57"
 related:
-  - README.md
+  - ../README.md
   - wiki/index.md
+<<<<<<< .merge_file_hoqBuW
   - notifications/readme.md
   - integrations/readme.md
   - templates/readme.md
+=======
+  - notifications/README.md
+  - integrations/README.md
+  - templates/README.md
+>>>>>>> .merge_file_RZxPK4
 ---
 # Notify Module Documentation
 
@@ -65,12 +71,21 @@ This document serves as the central index for the Notify module, providing guida
 - Update this index if new features or significant changes are introduced to the Notify module.
 
 ## Links to Related Documentation
+<<<<<<< .merge_file_hoqBuW
 - [Architecture Overview](./ARCHITECTURE.md)
 - [Notification Channels Implementation](./NOTIFICATION_CHANNELS_IMPLEMENTATION.md)
 - [Email Templates](./EMAIL_TEMPLATES.md)
 - [SMS Implementation](./SMS_IMPLEMENTATION.md)
 - [Troubleshooting](./TROUBLESHOOTING.md)
 - [Architecture Overview](./architecture.md)
+=======
+- [Architecture Overview](./architecture.md)
+- [Notification Channels Implementation](./notification-channels-implementation.md)
+- [Email Templates](./email-templates.md)
+- [SMS Implementation](./sms-implementation-2.md)
+- [Troubleshooting](./troubleshooting.md)
+
+>>>>>>> .merge_file_RZxPK4
 # Indice della Documentazione - Modulo Notify
 
 ## Panoramica
@@ -87,10 +102,14 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 - **Configurazione**: Offre opzioni di configurazione flessibili per diversi provider di notifica
 
 ## Collegamenti Correlati
+<<<<<<< .merge_file_hoqBuW
 - [Documentazione Generale SaluteOra](../../../../docs/README.md)
 - [Documentazione Generale PTV](../../../../docs/README.md)
+=======
+- [Documentazione Generale <nome progetto>](../../../../docs/README.md)
+>>>>>>> .merge_file_RZxPK4
 - [Collegamenti Documentazione](../../../../docs/collegamenti-documentazione.md)
-- [Standard di Documentazione](../../../../docs/DOCUMENTATION_STANDARDS.md)
+- [Standard di Documentazione](../../../../docs/documentation_standards.md)
 - [Modulo Xot](../../Xot/docs/README.md)
 - [Modulo Lang](../../Lang/docs/README.md)
 - [Modulo UI](../../UI/docs/README.md)
@@ -98,7 +117,7 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 ## Categorie Principali
 
 ### Architettura e Struttura
-- [README](./README.md) - Panoramica generale del modulo
+- [README](../README.md) - Panoramica generale del modulo
 - [Architettura](./architecture.md) - Architettura generale del modulo
 - [Struttura](./structure.md) - Struttura delle directory e dei componenti
 - [Modelli](./models.md) - Documentazione dei modelli Eloquent
@@ -106,40 +125,51 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 
 ### Sistema Email
 - [Sistema Email Database](./database-mail-system.md) - Sistema di gestione delle email basato su database
-- [Code Email](./database_mail_queue.md) - Sistema di code per l'invio di email
-- [Template Email](./EMAIL_TEMPLATES.md) - Struttura e utilizzo dei template email
-- [Best Practices Email](./EMAIL_BEST_PRACTICES.md) - Linee guida per le email
-- [Template Responsivi](./RESPONSIVE_EMAIL_TEMPLATES.md) - Implementazione di template email responsivi
+- [Code Email](./database-mail-queue.md) - Sistema di code per l'invio di email
+- [Template Email](./email-templates.md) - Struttura e utilizzo dei template email
+- [Best Practices Email](./email-best-practices.md) - Linee guida per le email
+- [Template Responsivi](./responsive-email-templates.md) - Implementazione di template email responsivi
 
 ### Canali di Notifica
+<<<<<<< .merge_file_hoqBuW
 - [Implementazione Canali](./NOTIFICATION_CHANNELS_IMPLEMENTATION.md) - Implementazione dei canali di notifica
 - [SMS](./SMS_IMPLEMENTATION.md) - Implementazione del canale SMS
 - [WhatsApp](./WHATSAPP_CHANNEL.md) - Implementazione del canale WhatsApp
 - [Telegram](./TELEGRAM_CHANNEL.md) - Implementazione del canale Telegram
+=======
+- [Implementazione Canali](./notification-channels-implementation.md) - Implementazione dei canali di notifica
+- [SMS](./sms-implementation-2.md) - Implementazione del canale SMS
+- [WhatsApp](./whatsapp-channel.md) - Implementazione del canale WhatsApp
+- [Telegram](./telegram-channel.md) - Implementazione del canale Telegram
+>>>>>>> .merge_file_RZxPK4
 
 ### Filament UI
 - [Risorse Filament](./filament-resources.md) - Componenti Filament Resources
 - [Pagine Filament](./filament-pages.md) - Componenti Filament Pages
-- [Convenzioni Filament](./FILAMENT_EXTENSION_PATTERN.md) - Pattern di estensione per Filament
+- [Convenzioni Filament](./filament-extension-pattern.md) - Pattern di estensione per Filament
 
 ### Configurazione
-- [Struttura Config](./CONFIG_STRUCTURE.md) - Struttura dei file di configurazione
-- [Configurazione SMS](./SMS_CONFIG_STRUCTURE.md) - Struttura della configurazione SMS
-- [Principi di Configurazione](./CONFIGURATIONS_USAGE_PRINCIPLES.md) - Principi per l'utilizzo delle configurazioni
+- [Struttura Config](./config-structure.md) - Struttura dei file di configurazione
+- [Configurazione SMS](./sms-config-structure.md) - Struttura della configurazione SMS
+- [Principi di Configurazione](./configurations-usage-principles.md) - Principi per l'utilizzo delle configurazioni
 
 ### Pattern e Architettura
-- [Pattern Factory](./FACTORY_PATTERN_ANALYSIS.md) - Analisi del pattern Factory
-- [Risoluzione Dinamica delle Classi](./DYNAMIC_CLASS_RESOLUTION.md) - Pattern di risoluzione dinamica delle classi
+- [Pattern Factory](./factory-pattern-analysis.md) - Analisi del pattern Factory
+- [Risoluzione Dinamica delle Classi](./dynamic-class-resolution.md) - Pattern di risoluzione dinamica delle classi
 - [Queueable Actions](./queueable-action.md) - Utilizzo di Spatie Queueable Actions
 
 ### Standard e Traduzioni
-- [Convenzioni di Naming](./NAMING_CONVENTIONS.md) - Standard per i nomi di file e classi
+- [Convenzioni di Naming](./naming-conventions.md) - Standard per i nomi di file e classi
 - [Traduzioni](./translations.md) - Sistema di traduzioni
-- [Standard Traduzioni](./TRANSLATION_STANDARDS.md) - Standard per le chiavi di traduzione
+- [Standard Traduzioni](./translation-standards-2.md) - Standard per le chiavi di traduzione
 
 ### Testing e Qualità
+<<<<<<< .merge_file_hoqBuW
 - [PHPStan Level 10](./PHPSTAN_LEVEL10_FIXES.md) - Correzioni per PHPStan Level 10
 - [Testing](./TESTING.md) - Strategie e approcci per il testing
+=======
+- [PHPStan Level 10](./phpstan_level10_fixes.md) - Correzioni per PHPStan Level 10
+>>>>>>> .merge_file_RZxPK4
 - [Testing](./testing.md) - Strategie e approcci per il testing
 
 ## Linee Guida per l'Implementazione
@@ -173,18 +203,22 @@ Implementare una gestione robusta degli errori per gestire i fallimenti nella co
 ## Documentazione e Aggiornamenti
 - Documentare qualsiasi implementazione personalizzata o nuovi canali di notifica nella cartella di documentazione pertinente
 - Aggiornare questo indice se vengono introdotte nuove funzionalità o modifiche significative al modulo Notify
+<<<<<<< .merge_file_hoqBuW
 ## Documentazione e Aggiornamenti
 ## Documentazione e Aggiornamenti
 ## Documentazione e Aggiornamenti
 ## Documentazione e Aggiornamenti
+=======
+>>>>>>> .merge_file_RZxPK4
 
 ## Sottocartelle
 
 ### Mail Templates
-- [Index](./mail-templates/INDEX.md) - Indice della documentazione sui template email
-- [Implementazione Slug](./mail-templates/MAIL_TEMPLATE_SLUG_IMPLEMENTATION.md) - Implementazione del campo slug
+- [Index](./mail-templates/index.md) - Indice della documentazione sui template email
+- [Implementazione Slug](./mail-templates/mail-template-slug-implementation-2.md) - Implementazione del campo slug
 
 ### Notifications
+<<<<<<< .merge_file_hoqBuW
 - [Index](./notifications/INDEX.md) - Indice della documentazione sulle notifiche
 
 ## Collegamenti alla Documentazione Correlata
@@ -196,12 +230,23 @@ Implementare una gestione robusta degli errori per gestire i fallimenti nella co
 
 ## Collegamenti alla Documentazione Correlata
 - [Panoramica Architettura](./architecture.md)
+=======
+- [Index](./notifications/index.md) - Indice della documentazione sulle notifiche
+
+## Collegamenti alla Documentazione Correlata
+- [Panoramica Architettura](./architecture.md)
+- [Implementazione Canali Notifica](./notification-channels-implementation.md)
+- [Template Email](./email-templates.md)
+- [Implementazione SMS](./sms-implementation-2.md)
+- [Troubleshooting](./troubleshooting.md)
+>>>>>>> .merge_file_RZxPK4
 
 ## Note sulla Manutenzione
 Questa documentazione viene aggiornata regolarmente. Prima di apportare modifiche al codice, consultare la documentazione pertinente e aggiornare i documenti correlati.
 
 Ultimo aggiornamento: 14 Maggio 2025
 
+<<<<<<< .merge_file_hoqBuW
 ## Risoluzione conflitti e standard
 - Il file `lang/it/notify_theme.php` è stato risolto manualmente mantenendo PSR-12, strict_types, array short syntax e solo chiavi effettive, come richiesto dagli standard PHPStan livello 10.
 - Il file `NOTIFICATION_CHANNELS_IMPLEMENTATION.md` è stato risolto manualmente mantenendo la versione più aggiornata e coerente con le best practice architetturali del modulo Notify.
@@ -210,22 +255,19 @@ Ultimo aggiornamento: 14 Maggio 2025
 ## Note sulla Manutenzione
 Questa documentazione viene aggiornata regolarmente. Prima di apportare modifiche al codice, consultare la documentazione pertinente e aggiornare i documenti correlati.
 
+=======
+>>>>>>> .merge_file_RZxPK4
 ## Risoluzione Conflitti e Standard
 - **Gennaio 2025**: Risoluzione sistematica di tutti i conflitti Git nei file di documentazione:
   - `index.md` - Unificato contenuto italiano e inglese mantenendo struttura completa
-  - `database_mail_queue.md` - Rimossi marcatori conflitto, aggiornati path di sistema
-  - `database_mail_system.md` - Puliti conflitti nelle sezioni bash e riferimenti
-  - `database_mail.md` - Risolti conflitti nei template e riferimenti esterni
-- Il file `lang/it/notify_theme.php` è stato risolto manualmente mantenendo PSR-12, strict_types, array short syntax e solo chiavi effettive, come richiesto dagli standard PHPStan livello 10
-- Il file `NOTIFICATION_CHANNELS_IMPLEMENTATION.md` è stato risolto manualmente mantenendo la versione più aggiornata e coerente con le best practice architetturali del modulo Notify
-- **Filosofia di risoluzione**: Approccio olistico con analisi manuale approfondita, mantenimento integrità architetturale, documentazione bidirezionale aggiornata
-- Vedi anche: [../../../../docs/README.md](../../../../docs/README.md)
-Ultimo aggiornamento: 14 Maggio 2025
-
-## Risoluzione conflitti e standard
+  - `database-mail-queue.md` - Rimossi marcatori conflitto, aggiornati path di sistema
+  - `database-mail-system.md` - Puliti conflitti nelle sezioni bash e riferimenti
+  - `database-mail.md` - Risolti conflitti nei template e riferimenti esterni
 - Il file `lang/it/notify_theme.php` è stato risolto manualmente mantenendo PSR-12, strict_types, array short syntax e solo chiavi effettive, come richiesto dagli standard PHPStan livello 10.
 - Il file `NOTIFICATION_CHANNELS_IMPLEMENTATION.md` è stato risolto manualmente mantenendo la versione più aggiornata e coerente con le best practice architetturali del modulo Notify.
+- **Filosofia di risoluzione**: Approccio olistico con analisi manuale approfondita, mantenimento integrità architetturale, documentazione bidirezionale aggiornata
 - Vedi anche: [../../../../docs/README.md](../../../../docs/README.md)
+<<<<<<< .merge_file_hoqBuW
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 *Ultimo aggiornamento: Gennaio 2025*
 *Ultimo aggiornamento: Gennaio 2025*
@@ -240,3 +282,7 @@ Ultimo aggiornamento: 14 Maggio 2025
 *Ultimo aggiornamento: Gennaio 2025*
 *Ultimo aggiornamento: Gennaio 2025*
 *Ultimo aggiornamento: Gennaio 2025*
+=======
+- Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
+- Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
+>>>>>>> .merge_file_RZxPK4
