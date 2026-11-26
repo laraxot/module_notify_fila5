@@ -1,12 +1,13 @@
 ---
-title: "notify owns delivery contract"
+title: "ADR — Notify possiede l'orchestrazione della consegna"
 status: proposed
 type: decision
 date: 2026-11-23
-decision-makers: Notify module owner
+decision-makers: [Notify module owner]
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-11-26
 qmd: "notify owns delivery contract contesto driver decisione alternative scartate conseguenze conferma adr"
+module: Notify
 ---
 
 # Notify centralizza template e consegna delle notifiche
@@ -45,24 +46,22 @@ eventi inbound e callback dei provider.
 ## Conseguenze
 
 - Buono, perché i consumer invocano un contratto operativo comune.
-- Buono, perché un fallimento di un canale viene registrato senza interrompere
-  necessariamente gli altri canali selezionati.
+- Buono, perché un fallimento di un canale viene registrato (`Log::error`) senza interrompere gli altri canali selezionati (`SendNotificationAction::handle`, `try/catch` per canale).
 - Cattivo, perché un nuovo canale richiede modifica all'Action e verifica del provider.
-- Cattivo, perché gli endpoint inbound devono restare protetti da token e controlli.
+- Cattivo, perché gli endpoint inbound devono restare protetti da token e controlli (ADR 0004).
+- Debito: l'ADR è ancora `proposed` pur descrivendo codice in uso; l'isolamento dei canali non ha un test (NOTIFY-SEND-INV-3).
+
+## Stato attuale
+
+Il codice segue la decisione; due test citati dalla versione precedente non provano più nulla (lettura del 2026-11-26, Pest non eseguito):
+
+- `tests/Unit/Actions/SendNotificationActionTest.php` («returns false when template should not send», riga 94; «dispatches database notification from template channels», riga 115) si aspetta `false`/`true`, ma `SendNotificationAction::handle()` ritorna `?Notification` (`null` se il template non va inviato, il modello salvato per il canale `database`): i due test sono obsoleti.
+- `tests/Unit/Actions/SendNotificationFlowTest.php` prova quasi solo query sul modello e un mock di `handle`; l'unico controllo reale è il template assente.
 
 ## Conferma
 
-- Orchestrazione: [`SendNotificationAction`](../../app/Actions/SendNotificationAction.php).
-- Invio a destinatario: [`SendNotificationToRecipientAction`](../../app/Actions/SendNotificationToRecipientAction.php).
-- Confine HTTP: [`routes/web.php`](../../routes/web.php) e [`routes/api.php`](../../routes/api.php).
-- Riferimento: [`docs/architecture.md`](../architecture.md).
-
-## Verifica
-
-- `vendor/bin/pest Modules/Notify/tests/Unit/Actions/SendNotificationActionTest.php`, `SendNotificationToRecipientActionTest.php` e
-  `SendNotificationFlowTest.php` (`Modules/Notify/tests/Unit/Actions/SendNotificationActionTest.php`,
-  `Modules/Notify/tests/Unit/Actions/SendNotificationToRecipientActionTest.php`,
-  `Modules/Notify/tests/Unit/Actions/SendNotificationFlowTest.php`): falliscono se l'orchestrazione dei canali cambia.
-- Confine HTTP, revisione ripetibile: `rg -n '^Route::' laravel/Modules/Notify/routes/web.php` non deve trovare nulla; in
-  `Modules/Notify/routes/api.php` restano solo le due rotte tecniche dei fornitori (`/inbound/{provider}/{token}`,
-  `/notify/mailjet/events/{token}`).
+- `cd laravel && vendor/bin/pest Modules/Notify/tests --group=NOTIFY-SEND-INV-1` (`NotificationManagerTest.php`, «throws exception when template not found»): fallisce se un template assente non lancia `NotificationTemplateNotFoundException`.
+- `cd laravel && vendor/bin/pest Modules/Notify/tests/Unit/NotifyHighestMissCoverageTest.php --filter 'SendNotificationAction handle works with sqlite notify schema'`: canale `mail` che ritorna `null` e invia una `GenericNotification`.
+- `cd laravel && vendor/bin/pest Modules/Notify/tests --group=NOTIFY-RECIPIENT-INV-1` (e `-2`, `-3`): invio a destinatario con validazione dell'indirizzo (`SendNotificationToRecipientActionTest.php`).
+- Confine HTTP, review ripetibile: `cd laravel && rg -n '^Route::' Modules/Notify/routes/web.php` non deve trovare nulla; `Modules/Notify/routes/api.php` ha solo `/inbound/{provider}/{token}` e `/notify/mailjet/events/{token}`.
+- Nessuna conferma automatica per l'isolamento dei canali (NOTIFY-SEND-INV-3, non dimostrato); proposta: un test con tre canali di cui uno fallisce.

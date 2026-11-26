@@ -6813,8 +6813,8 @@ ContactTypeEnum gestisce i seguenti campi:
 
 Contratto di comportamento (regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`).
 Sorgente: `app/Actions/Mail/Mailjet/HandleMailjetEventsAction.php`. Studio e integrazione: `docs/email/mailjet.md`.
-Decisioni: [token nel percorso](../adr/webhooks-authenticate-with-a-token-in-the-path.md),
-[esiti come evento](../adr/mail-delivery-outcomes-are-events.md).
+Decisioni: [token nel percorso](../adr/0004-webhooks-authenticate-with-a-token-in-the-path.md),
+[esiti come evento](../adr/0001-mail-delivery-outcomes-are-events.md).
 
 ## Input
 
@@ -6833,7 +6833,7 @@ Decisioni: [token nel percorso](../adr/webhooks-authenticate-with-a-token-in-the
 # ProcessInboundMailAction
 
 Contratto di comportamento (regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`).
-Sorgente: `app/Actions/Mail/ProcessInboundMailAction.php`. Decisione: [token nel percorso](../adr/webhooks-authenticate-with-a-token-in-the-path.md).
+Sorgente: `app/Actions/Mail/ProcessInboundMailAction.php`. Decisione: [token nel percorso](../adr/0004-webhooks-authenticate-with-a-token-in-the-path.md).
 
 ## Input
 

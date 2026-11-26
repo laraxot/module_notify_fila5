@@ -5,12 +5,13 @@ status: accepted
 module: Notify
 tags: [adr, notify, webhook, mailjet, inbound, sicurezza]
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-11-26
 related:
   - ../contracts/handle-mailjet-events-action.md
   - ../contracts/process-inbound-mail-action.md
   - ../email/mailjet.md
 qmd: "webhooks authenticate with token path webhook"
+decision-makers: [team back office]
 ---
 
 # ADR: i webhook in ingresso si autenticano con un token segreto nel percorso
@@ -24,13 +25,11 @@ qmd: "webhooks authenticate with token path webhook"
 - Mailjet riprova ogni 30 secondi per 24 ore una risposta non 200 e poi sospende l'URL (`docs/email/mailjet.md`).
 - Domanda: come si rifiutano le chiamate false senza perdere quelle vere?
 
-## Decisione
+## Driver della decisione
 
-- Il segreto sta nel percorso: `notify.notify.mailjet_webhook_token` (`MAILJET_WEBHOOK_TOKEN`) e `notify.notify.inbound_token`
-  (`MAIL_INBOUND_TOKEN`), `config/notify.php`.
-- Confronto con `hash_equals`; token non configurato o vuoto = **401 per tutti** (un'installazione senza segreto non accetta nulla).
-- Superato il token, il webhook Mailjet risponde 200 anche a eventi sconosciuti o malformati (li salta): un errore non deve far sospendere
-  l'URL. Il webhook inbound risponde 422 solo a un payload che non sa leggere.
+- Un solo URL da configurare nel pannello del fornitore: niente header o firma aggiuntivi.
+- L'installazione deve poter vivere senza segreto configurato senza accettare tutto: fail-closed.
+- Un errore 4xx non deve far sospendere l'URL Mailjet dopo 24 ore di retry.
 
 ## Alternative scartate
 
@@ -39,14 +38,22 @@ qmd: "webhooks authenticate with token path webhook"
 - Lista di IP del fornitore: cambiano senza preavviso e non distinguono due account dello stesso fornitore.
 - Rispondere 4xx agli eventi sconosciuti: con Mailjet porta alla sospensione dell'URL.
 
+## Decisione
+
+- Il segreto sta nel percorso: `notify.notify.mailjet_webhook_token` (`MAILJET_WEBHOOK_TOKEN`) e `notify.notify.inbound_token`
+  (`MAIL_INBOUND_TOKEN`), `config/notify.php`.
+- Confronto con `hash_equals`; token non configurato o vuoto = **401 per tutti** (un'installazione senza segreto non accetta nulla).
+- Superato il token, il webhook Mailjet risponde 200 anche a eventi sconosciuti o malformati (li salta): un errore non deve far sospendere
+  l'URL. Il webhook inbound risponde 422 solo a un payload che non sa leggere.
+
 ## Conseguenze
 
 - Pro: un solo meccanismo, configurabile per installazione, senza dipendenze.
 - Contro: il token finisce nei log di accesso del server e del fornitore; ruotarlo vuol dire cambiare l'URL nel pannello.
 - Debito: nessun limite di frequenza sulle due rotte.
 
-## Verifica
+## Conferma
 
-- `vendor/bin/pest Modules/Notify/tests --group=NOTIFY-MAILJET-INV-1` e `--group=NOTIFY-INBOUND-INV-1`: falliscono se un token errato o
-  mancante passa.
+- `cd laravel && vendor/bin/pest Modules/Notify/tests --group=NOTIFY-MAILJET-INV-1` e `--group=NOTIFY-INBOUND-INV-1`: falliscono se un token errato, mancante o non configurato passa (`MailjetEventsWebhookTest.php`, `InboundMailWebhookTest.php`).
 - `--group=NOTIFY-MAILJET-INV-4`: fallisce se un evento sconosciuto non riceve 200.
+- Nessuna conferma automatica per il 422 dell'inbound (NOTIFY-INBOUND-INV-4, non dimostrato) né per l'assenza di un limite di frequenza; review ripetibile: `cd laravel && rg -n 'throttle' Modules/Notify/routes Modules/Notify/app/Providers bootstrap/app.php` non trova nulla (2026-11-26).

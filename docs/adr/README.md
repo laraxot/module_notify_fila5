@@ -5,7 +5,7 @@ module: Notify
 status: active
 tags: [adr, decisioni, notify]
 created: 2026-11-18
-updated: 2026-11-24
+updated: 2026-11-26
 qmd: "Notify adr architecture decision records madr formato"
 ---
 
@@ -39,8 +39,10 @@ Frontmatter: `title`, `type: decision`, `status` (`proposed` | `accepted` | `sup
 title: "ADR — <decisione in una riga>"
 type: decision
 status: proposed | accepted | superseded | deprecated
+module: Notify
 created: AAAA-MM-GG
 updated: AAAA-MM-GG
+decision-makers: [team back office]
 issues: []
 ---
 
@@ -49,27 +51,47 @@ issues: []
 ## Contesto
 Fatti e vincoli che hanno reso necessaria la scelta (misure, norme, policy, incidenti).
 
-## Decisione
-Cosa si fa, in concreto, e dove sta nel codice.
+## Driver della decisione
+Le forze che pesano sulla scelta, in elenco; ogni voce verificabile nel codice o in un documento del repo.
 
 ## Alternative scartate
-Ogni alternativa seria, con il motivo per cui non e' stata scelta.
+Ogni alternativa seria, con il motivo per cui non è stata scelta.
+
+## Decisione
+Cosa si fa, in concreto, e dove sta nel codice.
 
 ## Conseguenze
 Pro, contro, debito che resta, cosa misurare. Chi cambia la decisione scrive un nuovo ADR e segna questo `superseded`.
 
-## Verifica
-Comandi o test che esistono e falliscono se la decisione viene violata; solo cio' che si puo' ripetere.
+## Conferma
+Test (percorso e, se c'è, `--group`), comando eseguibile da `laravel/` o regola di review che falliscono se la decisione viene violata. Se non esiste una conferma automatica: «Nessuna conferma automatica oggi; proposta: …». Se il codice contraddice la decisione, prima di Conferma c'è `## Stato attuale`.
 ```
 
-Un ADR "sostanziale" aggiunge `## Driver della decisione` e `## Conferma` (come i due ADR sulla configurazione e sulla consegna).
+Ogni ADR ha i sei titoli sopra, in quest'ordine.
 
 ## Decisioni
 
-- [I webhook in ingresso si autenticano con un token nel percorso](0004-webhooks-authenticate-with-a-token-in-the-path.md) — `hash_equals`, 401 se il token non e' configurato, 200 a Mailjet anche per eventi sconosciuti.
-- [Gli esiti delle email sono un evento Laravel](0001-mail-delivery-outcomes-are-events.md) — `MailDeliveryEventReceived`, il progetto decide cosa farne.
-- [Configurazione Notify centralizzata](0002-notify-config-is-centralized.md) — niente `env()` sparsi: la configurazione passa dall'adapter del modulo.
-- [Notify centralizza template e consegna delle notifiche](0003-notify-owns-delivery-contract.md) — le Action possiedono l'orchestrazione dei canali; le route espongono solo endpoint tecnici (stato `proposed`).
+| ADR | Stato | Perché | Conferma |
+|---|---|---|---|
+| [0001-mail-delivery-outcomes-are-events](0001-mail-delivery-outcomes-are-events.md) | accepted | Gli esiti delle email sono un evento Laravel (`MailDeliveryEventReceived`): il modulo non scrive nulla. | Sì: `--group=NOTIFY-MAILJET-INV-2`, `-3` |
+| [0002-notify-config-is-centralized](0002-notify-config-is-centralized.md) | accepted | `env()` solo in `laravel/config`; il config del modulo è `notify.notify.<chiave>`; impostazioni per tenant in `NotifyConfigData`. | Sì: `NotifyConfigDataTest.php` e review con `rg`; Stato attuale con 3 scarti |
+| [0003-notify-owns-delivery-contract](0003-notify-owns-delivery-contract.md) | proposed | Notify possiede l'orchestrazione della consegna (template, canali, errori); le rotte web non hanno UI. | Parziale: `--group=NOTIFY-SEND-INV-1`, `NOTIFY-RECIPIENT-INV-1..3`; due test obsoleti (Stato attuale) |
+| [0004-webhooks-authenticate-with-a-token-in-the-path](0004-webhooks-authenticate-with-a-token-in-the-path.md) | accepted | I webhook in ingresso si autenticano con un token segreto nel percorso (fail-closed). | Sì: `--group=NOTIFY-MAILJET-INV-1`, `-4`, `NOTIFY-INBOUND-INV-1` |
+
+Elenco con stato: [index.md](index.md).
+
+## Stato di copertura
+
+ADR: 4. Con conferma automatica (test o comando eseguibile da `laravel/`): 3. ADR 0002 e 0003 hanno una sezione «Stato attuale» (scarti tra decisione, codice e test). ADR 0003 è ancora `proposed`: serve una decisione del proprietario per portarlo ad `accepted`.
+
+## Backlog
+
+- Riattivare `larastan.noEnvCallsOutsideOfConfig` in `laravel/phpstan.neon` (riga 27, commentata) e allineare Telegram a una sola chiave (`services.telegram.token` o `notify.telegram.*`) (ADR 0002).
+- `laravel/config/notify-env.php:18` riporta `noreply@fixcity.eu` come default del mittente e sovrascrive il default neutro del modulo (ADR 0002).
+- Riscrivere i due test obsoleti di `SendNotificationActionTest.php` (righe 94 e 115) e aggiungere un test sull'isolamento dei canali (ADR 0003).
+- Un limite di frequenza sulle due rotte dei webhook (ADR 0004, debito dichiarato).
+- Le copie senza numero (`mail-delivery-outcomes-are-events.md`, `notify-config-is-centralized.md`, `notify-owns-delivery-contract.md`, `webhooks-authenticate-with-a-token-in-the-path.md`) risultano cancellate nell'albero di lavoro (`git status` del 2026-11-26): il numerato è l'unico ADR.
+- `0000-template.md` è il modello, non una decisione.
 
 ## Decisioni precedenti (formato libero, non ancora ADR)
 

@@ -5,11 +5,12 @@ status: accepted
 module: Notify
 tags: [adr, notify, mailjet, eventi, agnostico]
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-11-26
 related:
   - ../contracts/handle-mailjet-events-action.md
   - ../email/mailjet.md
 qmd: "mail delivery outcomes are events esiti"
+decision-makers: [team back office]
 ---
 
 # ADR: gli esiti delle email sono un evento, non una scrittura nel modulo
@@ -22,12 +23,11 @@ qmd: "mail delivery outcomes are events esiti"
   uguali nel webhook (`docs/email/mailjet.md`).
 - Domanda: dove finisce un esito ricevuto dal fornitore?
 
-## Decisione
+## Driver della decisione
 
-- `HandleMailjetEventsAction` traduce ogni evento in `Datas\MailDeliveryEventData` (`provider`, `type`, `email`, `at`, `messageId`,
-  `customId`, `payload`, `reason`, `permanent`, `raw`) e lancia `Events\MailDeliveryEventReceived`.
-- Il modulo non scrive nulla: il progetto ascolta l'evento e decide. Gli esiti definitivi finiscono anche in `Log::warning`.
-- Il formato è indipendente dal fornitore (`provider`): un altro fornitore aggiunge un'Action che produce lo stesso Data.
+- Notify non conosce i modelli di dominio dei progetti che lo usano: una tabella di esiti
+  dentro il modulo sarebbe un dato orfano.
+- Il webhook deve restare leggero e non bloccare il fornitore: nessuna scrittura DB.
 
 ## Alternative scartate
 
@@ -35,13 +35,20 @@ qmd: "mail delivery outcomes are events esiti"
   comunque ricollegarli al suo dominio.
 - Aggiornare direttamente i modelli del progetto: Notify dipenderebbe dai moduli di dominio.
 
+## Decisione
+
+- `HandleMailjetEventsAction` traduce ogni evento in `Datas\MailDeliveryEventData` (`provider`, `type`, `email`, `at`, `messageId`,
+  `customId`, `payload`, `reason`, `permanent`, `raw`) e lancia `Events\MailDeliveryEventReceived`.
+- Il modulo non scrive nulla: il progetto ascolta l'evento e decide. Gli esiti definitivi finiscono anche in `Log::warning`.
+- Il formato è indipendente dal fornitore (`provider`): un altro fornitore aggiunge un'Action che produce lo stesso Data.
+
 ## Conseguenze
 
 - Pro: modulo agnostico; il progetto usa `customId`/`payload` per ritrovare il suo record.
 - Contro: senza un listener gli esiti si perdono (resta solo il log dei definitivi); nessuna deduplica degli eventi ritrasmessi.
 
-## Verifica
+## Conferma
 
-`vendor/bin/pest Modules/Notify/tests --group=NOTIFY-MAILJET-INV-2` (`tests/Feature/MailjetEventsWebhookTest.php`, `Event::fake`): fallisce
-se gli eventi validi non diventano `MailDeliveryEventReceived` con i campi attesi. Solo revisione: nessun `Model::create`/`save` in
-`app/Actions/Mail/Mailjet/HandleMailjetEventsAction.php`.
+- `cd laravel && vendor/bin/pest Modules/Notify/tests --group=NOTIFY-MAILJET-INV-2` (`tests/Feature/MailjetEventsWebhookTest.php`, `Event::fake`): fallisce se gli eventi validi non diventano `MailDeliveryEventReceived` con i campi attesi; `--group=NOTIFY-MAILJET-INV-3` fallisce se `permanent` è sbagliato.
+- Review: `cd laravel && rg -n '(::create\(|->save\(|->update\(|DB::)' Modules/Notify/app/Actions/Mail/Mailjet/HandleMailjetEventsAction.php` non deve trovare nulla (verificato il 2026-11-26: nessuna scrittura in `HandleMailjetEventsAction.php`).
+- Nessuna conferma automatica che gli eventi ritrasmessi non vengano deduplicati; è il contro dichiarato in Conseguenze.
