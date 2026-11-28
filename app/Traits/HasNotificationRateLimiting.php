@@ -5,12 +5,6 @@ declare(strict_types=1);
 namespace Modules\Notify\Traits;
 
 use Illuminate\Cache\RateLimiter;
-<<<<<<< HEAD
-use Webmozart\Assert\Assert;
-
-/**
- * Fornisce funzionalità per la gestione del rate limiting delle notifiche.
-=======
 use Modules\Notify\Notifications\GenericNotification;
 use Webmozart\Assert\Assert;
 
@@ -21,7 +15,6 @@ use Webmozart\Assert\Assert;
  * (sottoclassi / canali che devono rispettare max_attempts prima di spedire).
  *
  * @see Modules/Notify/docs/contracts/index.md
->>>>>>> laraxot/dev
  */
 trait HasNotificationRateLimiting
 {

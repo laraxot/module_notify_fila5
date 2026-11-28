@@ -159,8 +159,6 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
-<<<<<<< HEAD
-=======
         'lang' => [
             'label' => 'lang',
         ],
@@ -191,7 +189,6 @@ return [
         'updated_at' => [
             'label' => 'updated_at',
         ],
->>>>>>> laraxot/dev
     ],
     'actions' => [
         'preview' => [
@@ -238,20 +235,6 @@ return [
         ],
         'create' => [
             'icon' => 'create',
-<<<<<<< HEAD
-        ],
-        'layout' => [
-            'icon' => 'layout',
-        ],
-        'delete' => [
-            'icon' => 'delete',
-        ],
-        'view' => [
-            'icon' => 'view',
-        ],
-        'edit' => [
-            'icon' => 'edit',
-=======
             'label' => 'create',
         ],
         'layout' => [
@@ -269,7 +252,6 @@ return [
         'edit' => [
             'icon' => 'edit',
             'label' => 'edit',
->>>>>>> laraxot/dev
         ],
     ],
     'messages' => [

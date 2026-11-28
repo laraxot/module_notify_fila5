@@ -6,20 +6,6 @@ return [
     'actions' => [
         'create' => [
             'icon' => 'create',
-<<<<<<< HEAD
-        ],
-        'layout' => [
-            'icon' => 'layout',
-        ],
-        'delete' => [
-            'icon' => 'delete',
-        ],
-        'view' => [
-            'icon' => 'view',
-        ],
-        'edit' => [
-            'icon' => 'edit',
-=======
             'label' => 'create',
         ],
         'layout' => [
@@ -60,7 +46,6 @@ return [
         ],
         'updated_at' => [
             'label' => 'updated_at',
->>>>>>> laraxot/dev
         ],
     ],
 ];

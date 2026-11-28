@@ -6,14 +6,6 @@ return [
     'actions' => [
         'create' => [
             'icon' => 'create',
-<<<<<<< HEAD
-        ],
-        'layout' => [
-            'icon' => 'layout',
-        ],
-        'delete' => [
-            'icon' => 'delete',
-=======
             'label' => 'create',
         ],
         'layout' => [
@@ -63,7 +55,6 @@ return [
         ],
         'is_unread' => [
             'label' => 'is_unread',
->>>>>>> laraxot/dev
         ],
     ],
 ];

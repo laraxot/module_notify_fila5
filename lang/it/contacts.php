@@ -135,8 +135,6 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
-<<<<<<< HEAD
-=======
         'contact_type' => [
             'label' => 'contact_type',
         ],
@@ -167,7 +165,6 @@ return [
         'inactive' => [
             'label' => 'inactive',
         ],
->>>>>>> laraxot/dev
     ],
     'actions' => [
         'test_notification' => [
@@ -202,14 +199,6 @@ return [
         ],
         'create' => [
             'icon' => 'create',
-<<<<<<< HEAD
-        ],
-        'layout' => [
-            'icon' => 'layout',
-        ],
-        'delete' => [
-            'icon' => 'delete',
-=======
             'label' => 'create',
         ],
         'layout' => [
@@ -225,7 +214,6 @@ return [
         ],
         'edit' => [
             'label' => 'edit',
->>>>>>> laraxot/dev
         ],
     ],
     'messages' => [

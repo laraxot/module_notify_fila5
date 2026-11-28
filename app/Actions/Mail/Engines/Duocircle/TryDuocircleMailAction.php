@@ -9,14 +9,11 @@ use ReflectionMethod;
 use Spatie\QueueableAction\QueueableAction;
 use UnexpectedValueException;
 
-<<<<<<< HEAD
-=======
 /**
  * @see docs/contracts/try-duocircle-mail-action.md
  *
  * @contract docs/contracts/try-duocircle-mail-action.md
  */
->>>>>>> laraxot/dev
 class TryDuocircleMailAction
 {
     use QueueableAction;

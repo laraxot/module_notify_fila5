@@ -11,13 +11,10 @@ use Webmozart\Assert\Assert;
 
 /**
  * Invia un'email delegando l'invio all'engine configurato.
-<<<<<<< HEAD
-=======
  *
  * @see docs/contracts/send-mail-action.md
  *
  * @contract docs/contracts/send-mail-action.md
->>>>>>> laraxot/dev
  */
 class SendMailAction
 {

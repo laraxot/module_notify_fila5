@@ -16,13 +16,10 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Invia una notifica push a un singolo token su una specifica piattaforma
  * (fcm, apns, webpush).
-<<<<<<< HEAD
-=======
  *
  * @see docs/contracts/send-push-to-platform-action.md
  *
  * @contract docs/contracts/send-push-to-platform-action.md
->>>>>>> laraxot/dev
  */
 class SendPushToPlatformAction
 {

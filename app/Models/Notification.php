@@ -7,10 +7,7 @@ namespace Modules\Notify\Models;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Carbon;
-<<<<<<< HEAD
-=======
 use Modules\Notify\Traits\HasTenantNotifications;
->>>>>>> laraxot/dev
 use Modules\Xot\Contracts\ProfileContract;
 use Modules\Xot\Models\BaseModel;
 
@@ -20,11 +17,8 @@ use Modules\Xot\Models\BaseModel;
  * @property-read ProfileContract|null $creator
  * @property-read ProfileContract|null $updater
  *
-<<<<<<< HEAD
-=======
  * @see Modules/Notify/docs/contracts/index.md
  *
->>>>>>> laraxot/dev
  * @method static \Modules\Notify\Database\Factories\NotificationFactory factory($count = null, $state = [])
  * @method static Builder<static>|Notification newModelQuery()
  * @method static Builder<static>|Notification newQuery()
@@ -68,11 +62,8 @@ use Modules\Xot\Models\BaseModel;
  */
 class Notification extends BaseModel
 {
-<<<<<<< HEAD
-=======
     use HasTenantNotifications;
 
->>>>>>> laraxot/dev
     /** La chiave e' un UUID char(36): niente auto-increment, altrimenti dopo l'insert l'id diventa '0'. */
     public $incrementing = false;
 

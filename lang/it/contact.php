@@ -140,12 +140,9 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
-<<<<<<< HEAD
-=======
         'isActive' => [
             'label' => 'isActive',
         ],
->>>>>>> laraxot/dev
     ],
     'actions' => [
         'import' => [
@@ -176,17 +173,11 @@ return [
         ],
         'create' => [
             'icon' => 'create',
-<<<<<<< HEAD
-        ],
-        'createAnother' => [
-            'icon' => 'createAnother',
-=======
             'label' => 'create',
         ],
         'createAnother' => [
             'icon' => 'createAnother',
             'label' => 'createAnother',
->>>>>>> laraxot/dev
         ],
         'save' => [
             'icon' => 'save',
@@ -205,36 +196,13 @@ return [
         ],
         'applyFilters' => [
             'icon' => 'applyFilters',
-<<<<<<< HEAD
-=======
             'label' => 'applyFilters',
->>>>>>> laraxot/dev
         ],
         'openFilters' => [
             'icon' => 'openFilters',
         ],
         'resetFilters' => [
             'icon' => 'resetFilters',
-<<<<<<< HEAD
-        ],
-        'applyTableColumnManager' => [
-            'icon' => 'applyTableColumnManager',
-        ],
-        'openColumnManager' => [
-            'icon' => 'openColumnManager',
-        ],
-        'resetColumnManager' => [
-            'icon' => 'resetColumnManager',
-        ],
-        'reorderRecords' => [
-            'icon' => 'reorderRecords',
-        ],
-        'profile' => [
-            'icon' => 'profile',
-        ],
-        'logout' => [
-            'icon' => 'logout',
-=======
             'label' => 'resetFilters',
         ],
         'applyTableColumnManager' => [
@@ -263,7 +231,6 @@ return [
         ],
         'cancel' => [
             'label' => 'cancel',
->>>>>>> laraxot/dev
         ],
     ],
     'messages' => [

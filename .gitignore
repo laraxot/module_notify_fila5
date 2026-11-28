@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 
 ._*
 agentdb.rvf
@@ -16,7 +15,6 @@ audit-coverage/
 *.cache
 cache/
 # --- Cache & temporary ---
-=======
 # Deduplicated .gitignore - generated from original
 
 ._*
@@ -104,7 +102,6 @@ cache/
 .claude/
 .claude-audit/
 .codex/
->>>>>>> laraxot/dev
 composer.lock
 config/development.php
 config/local.php
@@ -113,7 +110,6 @@ database/Factories_old/
 database/Migrations_old/
 database_old/
 database/Seeders_old/
-<<<<<<< HEAD
 # --- Dependencies & packages ---
 .devcontainer/
 # --- Development tools / quality configs (forbidden at module root) ---
@@ -151,7 +147,6 @@ lerna-debug.log*
 *.new
 /node_modules/
 notification_test_data.json
-=======
 .devcontainer/
 /dist/
 _docs/
@@ -209,25 +204,17 @@ lerna-debug.log*
 notification_test_data.json
 notify.code-workspace
 notify_test_data.json
->>>>>>> laraxot/dev
 npm-debug.log*
 *.old
 *.old*
 *.old1
 *.old2
-<<<<<<< HEAD
 # --- Old directories (legacy cleanup) ---
-=======
 .opencode/
->>>>>>> laraxot/dev
 *.orig
 package-lock.json
 *.phar
 .php-cs-fixer.cache
-<<<<<<< HEAD
-phpinsights.php
-.phpintel
-=======
 .php-cs-fixer.dist.php
 .php-cs-fixer.php
 phpinsights.php
@@ -274,7 +261,6 @@ storage/queue/
 .phpstorm.meta.php
 .phpunit.result.cache
 phpinsights.php
->>>>>>> laraxot/dev
 phpmd*
 phpmd.ruleset.xml
 phpmd.ruleset.xml.bak
@@ -283,30 +269,25 @@ phpstan*
 .phpunit.result.cache
 phpunit.xml
 phpunit.xml.dist
-<<<<<<< HEAD
 # --- Project scratch ---
 rector.php
 *.rej
 resources/views/Components_old/
 # --- Second brain: docs/archive never tracked ---
-=======
 .qwen/
 rector.php
 *.rej
 resources/lang
 resources/views/Components_old/
->>>>>>> laraxot/dev
 .Spotlight-V100
 *.stackdump
 storage/notifications/
 storage/queue/
 *.swo
 *.swp
-<<<<<<< HEAD
 # --- System files ---
 test_notifications.sql
 tests/AuditCoverage/
-=======
 test_notifications.sql
 test-results/
 tests/AuditCoverage/
@@ -315,7 +296,6 @@ tests/coverage-*.*
 /tests/*coverage*.xml
 /tests/coverage.xml/
 tests/graphify-out/
->>>>>>> laraxot/dev
 Thumbs.db
 *.tmp
 .Trashes
@@ -327,7 +307,6 @@ v8-compile-cache-*
 yarn-error.log*
 yarn.lock
 *:Zone.Identifier
-<<<<<<< HEAD
 # graphify-out: generated AST/knowledge graph — never commit (no git-lfs; rebuild with graphify update)
 graphify-out/
 .claude/
@@ -342,7 +321,6 @@ notify.code-workspace
 docs/graphify
 resources/lang
 .github/issue_content/
-=======
 # ...ma le story/doc phpstan del modulo restano tracciabili
 !docs/**/phpstan*.md
 !docs/**/phpstan*.story.md
@@ -369,7 +347,6 @@ rector.php
 /tests/*coverage*.xml
 lang/lang/
 resources/lang
->>>>>>> laraxot/dev
 
 # Tooling/configurazione locale (module-theme-root-hygiene)
 .agents/
@@ -378,25 +355,14 @@ resources/lang
 .qwen/
 .php-cs-fixer.php
 .php-cs-fixer.dist.php
-<<<<<<< HEAD
-<<<<<<< .merge_file_3umjCt
 .github/ISSUE_CONTENT/
 .github/agents/
-=======
->>>>>>> .merge_file_8OfzL1
-<<<<<<< .merge_file_GaO1NU
-=======
->>>>>>> laraxot/dev
 
 # screenshot di comparazione visiva (artefatti locali)
 docs/project/visual-comparison/
 docs/visual-comparison/
-<<<<<<< HEAD
-=======
 tests/coverage-*.*
 docs/screenshots/
->>>>>>> .merge_file_s0ByZx
-=======
 
 # --- Output generati ---
 graphify-out/
@@ -422,4 +388,3 @@ docs/**/wiki-archive/
 
 # Indice vettoriale locale (non versionare)
 ruvector.db
->>>>>>> laraxot/dev

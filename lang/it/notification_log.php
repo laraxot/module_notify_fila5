@@ -9,8 +9,6 @@ return [
         'icon' => 'heroicon-o-bell',
         'sort' => 73,
     ],
-<<<<<<< HEAD
-=======
     'actions' => [
         'create' => [
             'label' => 'create',
@@ -32,5 +30,4 @@ return [
         ],
     ],
     'label' => 'notification log',
->>>>>>> laraxot/dev
 ];

@@ -74,17 +74,11 @@ return [
         'preview' => 'Anteprima',
         'create' => [
             'icon' => 'create',
-<<<<<<< HEAD
-        ],
-        'createAnother' => [
-            'icon' => 'createAnother',
-=======
             'label' => 'create',
         ],
         'createAnother' => [
             'icon' => 'createAnother',
             'label' => 'createAnother',
->>>>>>> laraxot/dev
         ],
         'delete' => [
             'icon' => 'delete',
@@ -98,8 +92,6 @@ return [
         'edit' => [
             'icon' => 'edit',
         ],
-<<<<<<< HEAD
-=======
         'applyTableColumnManager' => [
             'label' => 'applyTableColumnManager',
         ],
@@ -118,7 +110,6 @@ return [
         'cancel' => [
             'label' => 'cancel',
         ],
->>>>>>> laraxot/dev
     ],
     'enums' => [
         'notification_type' => [
