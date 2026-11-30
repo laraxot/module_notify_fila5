@@ -7,25 +7,15 @@ module: Notify
 status: active
 tags: [notify, notifications, channels, templates]
 created: 2026-09-14
-<<<<<<< HEAD
 updated: 2026-11-26
 qmd: "notify notifications mail push sms templates queue module documentation"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/84"
-=======
-updated: 2026-09-14
-qmd: "notify notifications mail push sms templates queue module documentation"
-issues:
-  - "https://github.com/laraxot/module_notify_fila5/issues/68"
-discussions:
-  - "https://github.com/laraxot/module_notify_fila5/discussions/69"
->>>>>>> laraxot/dev
 related:
   - "./docs/"
 sources: []
 ---
 
-<<<<<<< HEAD
 # Notify
 
 > **Notifiche multi-canale per applicazioni Laravel.**
@@ -39,9 +29,9 @@ nell'app ospite.
   <img src="https://raw.githubusercontent.com/laraxot/module_notify_fila5/dev/docs/test-smtp-page.jpg" width="880" alt="Pagina di test SMTP del modulo Notify">
 </p>
 
-[![PHP](https://img.shields.io/badge/PHP-%E2%89%A58.3-777BB4.svg)](composer.json)
+[![PHP](https://img.shields.io/badge/PHP-%5E8.4-777BB4.svg)](composer.json)
 [![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20.svg)](https://laravel.com/)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contribuire)
 
 ## Cosa fa
@@ -70,7 +60,7 @@ nell'app ospite.
 - Branch di lavoro: `dev`. Commit con convenzione
   [Conventional Commits](https://www.conventionalcommits.org/) e riferimento
   all'issue (`#N`) nel titolo o nel corpo.
-- Test Pest eseguiti nel contesto dell'applicazione Laravel ospite
+- Test Pest eseguiti nel contesto dell'applicazione Laravel ospita
   (`cd laravel && vendor/bin/pest Modules/Notify` nel checkout di sviluppo).
 - La documentazione del modulo vive in `docs/` e non supera le 100 pagine
   Markdown per cartella.
@@ -85,49 +75,3 @@ l'issue di riferimento.
 ---
 
 **Modulo** `notify` · **Laraxot ecosystem** · package standalone per applicazioni Laravel
-=======
-# 📬 Notify
-
-> **Consegna delle comunicazioni applicative.**
-
-Trasporti e template; la decisione di notificare resta nel dominio.
-
-## Cosa offre
-
-- **template**
-- **canali**
-- **queue/retry**
-- **eventi e stati**
-
-## Confini architetturali
-
-Questo modulo possiede le responsabilità elencate sopra e pubblica contratti riusabili agli altri moduli. La logica applicativa vive in Actions del modulo; l’interfaccia amministrativa segue le basi Laraxot/XotBase. Le dipendenze verso altri moduli devono restare esplicite e orientate verso contratti stabili.
-
-## Integrazione rapida
-
-Il modulo è caricato dall’architettura modulare Laraxot. Per verificarne lo stato:
-
-````bash
-cd laravel
-php artisan module:list
-./vendor/bin/phpstan analyse Modules/Notify
-````
-
-Per i test e le convenzioni operative, consultare la documentazione locale prima di introdurre nuove integrazioni.
-
-## Documentazione
-
-La mappa tecnica è in [docs/README.md](./docs/README.md).
-
-- [Story BMAD del modulo](./docs/stories/)
-- [Regole del progetto](../../../docs/wiki/)
-- [README del progetto](../../README.md)
-
-## Qualità e manutenzione
-
-Le modifiche devono mantenere `declare(strict_types=1);` nel codice PHP, rispettare PHPStan configurato dal progetto e aggiornare la documentazione tecnica quando cambiano contratti, dipendenze o flussi. Le story BMAD restano accanto al codice del modulo per conservare ownership e contesto.
-
----
-
-**Modulo** `notify` · **Laraxot ecosystem** · **Project-agnostic**
->>>>>>> laraxot/dev
