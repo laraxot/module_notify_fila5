@@ -13,23 +13,9 @@ discussions:
 related:
   - ../../../README.md
   - ../../../wiki/index.md
-<<<<<<< .merge_file_k43CFm
-<<<<<<< .merge_file_OpnP0V
-=======
-<<<<<<< .merge_file_f36uY4
->>>>>>> .merge_file_T7MkuM
-  - ../../../notifications/readme.md
-  - ../../../integrations/readme.md
-  - ../../../templates/readme.md
-=======
   - ../../../notifications/README.md
   - ../../../integrations/README.md
   - ../../../templates/README.md
-<<<<<<< .merge_file_k43CFm
->>>>>>> .merge_file_RLrfqJ
-=======
->>>>>>> .merge_file_7DsHFD
->>>>>>> .merge_file_T7MkuM
 ---
 # Theme Sixteen Analysis Index
 
@@ -42,7 +28,7 @@ related:
 ## Analysis Files
 
 - [homepage-comparison.md](./homepage-comparison.md) - Structure mapping and action items
-- [body-structure-parity.md](./body-structure-parity.md) - Neutral bridge between agnostic bashscripts tooling and Sixteen parity artifacts
+- [body-structure-parity.md](../../../../theme/sixteen/analysis/body-structure-parity.md) - Neutral bridge between agnostic bashscripts tooling and Sixteen parity artifacts
 
 ## Related Documentation
 

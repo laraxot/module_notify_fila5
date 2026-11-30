@@ -13,19 +13,6 @@ discussions:
 related:
   - ../../../README.md
   - ../../../wiki/index.md
-<<<<<<< .merge_file_RjYUaI
-<<<<<<< .merge_file_QFXK7t
-=======
-<<<<<<< .merge_file_5wQ8ng
->>>>>>> .merge_file_tUSM2U
-  - ../../../notifications/readme.md
-  - ../../../integrations/readme.md
-  - ../../../templates/readme.md
----
-# BMad Agents Index
-
-**Source**: [`../../../../agents.md`](../../../../../../../../../../agents.md) (lines 40-904)  
-=======
   - ../../../notifications/README.md
   - ../../../integrations/README.md
   - ../../../templates/README.md
@@ -33,11 +20,6 @@ related:
 # BMad Agents Index
 
 **Source**: [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md) (lines 40-904)  
-<<<<<<< .merge_file_RjYUaI
->>>>>>> .merge_file_SmLLAY
-=======
->>>>>>> .merge_file_aObLNR
->>>>>>> .merge_file_tUSM2U
 **Total Agents**: 10  
 **Last Updated**: 2026-04-11  
 
@@ -58,19 +40,7 @@ related:
 | 9 | Architect | architect | [architect.md](architect.md) | 82 | System design, architecture docs |
 | 10 | Business Analyst | analyst | [business-analyst.md](business-analyst.md) | 85 | Market research, competitive analysis |
 
-<<<<<<< .merge_file_RjYUaI
-<<<<<<< .merge_file_QFXK7t
-**Total Lines**: ~865 (split from ../../../../agents.md lines 40-904)
-=======
 **Total Lines**: ~865 (split from ../../../../AGENTS.md lines 40-904)
->>>>>>> .merge_file_SmLLAY
-=======
-<<<<<<< .merge_file_5wQ8ng
-**Total Lines**: ~865 (split from ../../../../agents.md lines 40-904)
-=======
-**Total Lines**: ~865 (split from ../../../../AGENTS.md lines 40-904)
->>>>>>> .merge_file_aObLNR
->>>>>>> .merge_file_tUSM2U
 
 ---
 
@@ -84,19 +54,7 @@ related:
 
 ### Bidirectional Links
 - ← Back to [Main AI Docs Index](../index.md)
-<<<<<<< .merge_file_RjYUaI
-<<<<<<< .merge_file_QFXK7t
-- ← Back to [../../../../agents.md](../../../../../../../../../../agents.md) (original source)
-=======
 - ← Back to [../../../../AGENTS.md](../../../../../../../../../../AGENTS.md) (original source)
->>>>>>> .merge_file_SmLLAY
-=======
-<<<<<<< .merge_file_5wQ8ng
-- ← Back to [../../../../agents.md](../../../../../../../../../../agents.md) (original source)
-=======
-- ← Back to [../../../../AGENTS.md](../../../../../../../../../../AGENTS.md) (original source)
->>>>>>> .merge_file_aObLNR
->>>>>>> .merge_file_tUSM2U
 - ← Back to [Project Docs](../../../docs/README.md)
 
 ---
@@ -108,19 +66,7 @@ To activate an agent, mention their ID or name in your request:
 - "Use Product Manager to create a PRD..."
 - "As dev, implement the story..."
 
-<<<<<<< .merge_file_RjYUaI
-<<<<<<< .merge_file_QFXK7t
-For full agent definitions, see the original [`../../../../agents.md`](../../../../../../../../../../agents.md).
-=======
 For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md).
->>>>>>> .merge_file_SmLLAY
-=======
-<<<<<<< .merge_file_5wQ8ng
-For full agent definitions, see the original [`../../../../agents.md`](../../../../../../../../../../agents.md).
-=======
-For full agent definitions, see the original [`../../../../AGENTS.md`](../../../../../../../../../../AGENTS.md).
->>>>>>> .merge_file_aObLNR
->>>>>>> .merge_file_tUSM2U
 
 ---
 

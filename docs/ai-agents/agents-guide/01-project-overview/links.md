@@ -23,6 +23,7 @@ status: draft
 - [Workflow](../workflow.md)
 - [PHPStan Guide](../../../phpstan.md)
 - [Filament Guide](../filament.md)
+- [MCP Guide](../mcp.md)
 - [MCP Guide](../../mcp.md)
 - [Agent docs index](../../../index.md)
 - [Agent Teams](../../agent-teams.md)
@@ -35,7 +36,6 @@ status: draft
 - [Workflow](../../workflow.md)
 - [PHPStan Guide](../../../phpstan.md)
 - [Filament Guide](../../filament.md)
-- [MCP Guide](../../mcp.md)
 
 ---
 [Back to index](../index.md) | [Overview](project-overview.md) | [Guidelines](guidelines.md)

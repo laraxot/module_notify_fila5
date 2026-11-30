@@ -170,23 +170,9 @@ return [
 
 ## Riferimenti
 
-<<<<<<< .merge_file_kfDDLw
-<<<<<<< .merge_file_rCRG1Q
-=======
-<<<<<<< .merge_file_3U24YR
->>>>>>> .merge_file_lqe53h
-- [Regole di Naming per i File di Traduzione](./TRANSLATION_FILE_NAMING_RULES.md)
-- [Guida alla Struttura dei File di Traduzione](./TRANSLATION_FILE_STRUCTURE_GUIDE.md)
-- [Progresso della Standardizzazione](./TRANSLATION_STANDARDS_PROGRESS.md)
-=======
 - [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
 - [Guida alla Struttura dei File di Traduzione](./translation_file_structure_guide.md)
 - [Progresso della Standardizzazione](./translation_standards_progress.md)
-<<<<<<< .merge_file_kfDDLw
->>>>>>> .merge_file_rF9Jhn
-=======
->>>>>>> .merge_file_5qO7YL
->>>>>>> .merge_file_lqe53h
 # Guida alla Correzione dei File di Traduzione
 
 ## Procedura Sistematica per la Standardizzazione
@@ -336,20 +322,6 @@ declare(strict_types=1);
 
 ## Riferimenti
 
-<<<<<<< .merge_file_kfDDLw
-<<<<<<< .merge_file_rCRG1Q
-=======
-<<<<<<< .merge_file_3U24YR
->>>>>>> .merge_file_lqe53h
-- [Regole di Naming per i File di Traduzione](./TRANSLATION_FILE_NAMING_RULES.md)
-- [Guida alla Struttura dei File di Traduzione](./TRANSLATION_FILE_STRUCTURE_GUIDE.md)
-- [Progresso della Standardizzazione](./TRANSLATION_STANDARDS_PROGRESS.md)
-=======
 - [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
 - [Guida alla Struttura dei File di Traduzione](./translation_file_structure_guide.md)
 - [Progresso della Standardizzazione](./translation_standards_progress.md)
-<<<<<<< .merge_file_kfDDLw
->>>>>>> .merge_file_rF9Jhn
-=======
->>>>>>> .merge_file_5qO7YL
->>>>>>> .merge_file_lqe53h

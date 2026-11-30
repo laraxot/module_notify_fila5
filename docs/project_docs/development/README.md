@@ -13,23 +13,9 @@ discussions:
 related:
   - ../../README.md
   - ../../wiki/index.md
-<<<<<<< .merge_file_NukmtJ
-<<<<<<< .merge_file_v8LAsg
-=======
-<<<<<<< .merge_file_WaTJka
->>>>>>> .merge_file_hzZcry
-  - ../../notifications/readme.md
-  - ../../integrations/readme.md
-  - ../../templates/readme.md
-=======
   - ../../notifications/README.md
   - ../../integrations/README.md
   - ../../templates/README.md
-<<<<<<< .merge_file_NukmtJ
->>>>>>> .merge_file_p4ffwh
-=======
->>>>>>> .merge_file_vS3IA8
->>>>>>> .merge_file_hzZcry
 ---
 # Guide di Sviluppo
 

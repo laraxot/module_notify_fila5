@@ -193,19 +193,7 @@ Total Documents: 5 (created Session 006)
 Total Characters: ~63,000
 - PHASE-1-STRATEGY.md (22,938 chars)
 - GSD-PHASE-1-EXECUTION.md (19,499 chars)
-<<<<<<< .merge_file_4vOjJr
-<<<<<<< .merge_file_2toNay
-- bashscripts/docs/html/INDEX.md (8,531 chars)
-=======
 - bashscripts/docs/html/index.md (8,531 chars)
->>>>>>> .merge_file_MYyo70
-=======
-<<<<<<< .merge_file_8ErStq
-- bashscripts/docs/html/INDEX.md (8,531 chars)
-=======
-- bashscripts/docs/html/index.md (8,531 chars)
->>>>>>> .merge_file_1sLBOS
->>>>>>> .merge_file_nAEDBu
 - bashscripts/html/extract-body-html.py (4,156 chars)
 - 00-index.md (12,926 chars)
 

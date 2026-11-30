@@ -18,36 +18,12 @@ discussions: []
 
 ---
 
-<<<<<<< .merge_file_26MF3T
-<<<<<<< .merge_file_9LW8IX
-title: "09 notebooklm skill"
-=======
 title: "09 NOTEBOOKLM SKILL"
->>>>>>> .merge_file_j5W46d
-=======
-<<<<<<< .merge_file_e771MN
-title: "09 notebooklm skill"
-=======
-title: "09 NOTEBOOKLM SKILL"
->>>>>>> .merge_file_Igf5g4
->>>>>>> .merge_file_M76rp9
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
-<<<<<<< .merge_file_26MF3T
-<<<<<<< .merge_file_9LW8IX
-qmd: "09 notebooklm skill"
-=======
 qmd: "09 NOTEBOOKLM SKILL"
->>>>>>> .merge_file_j5W46d
-=======
-<<<<<<< .merge_file_e771MN
-qmd: "09 notebooklm skill"
-=======
-qmd: "09 NOTEBOOKLM SKILL"
->>>>>>> .merge_file_Igf5g4
->>>>>>> .merge_file_M76rp9
 issues: []
 discussions: []
 ## Cosa fa

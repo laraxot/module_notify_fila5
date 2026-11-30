@@ -935,19 +935,7 @@ test('welcome email is sent', function () {
 - [SpatieEmail Class](../app/Emails/SpatieEmail.php)
 - [MailTemplate Model](../app/Models/MailTemplate.php)
 - [MailTemplateResource](../app/Filament/Resources/MailTemplateResource.php)
-<<<<<<< .merge_file_uc6wQ8
-<<<<<<< .merge_file_DLnRBd
-- [Mail Layouts README](../resources/mail-layouts/readme.md)
-=======
 - [Mail Layouts README](../resources/mail-layouts/README.md)
->>>>>>> .merge_file_UZO5EA
-=======
-<<<<<<< .merge_file_8530VZ
-- [Mail Layouts README](../resources/mail-layouts/readme.md)
-=======
-- [Mail Layouts README](../resources/mail-layouts/README.md)
->>>>>>> .merge_file_NGoMVj
->>>>>>> .merge_file_E1p6oP
 - [Spatie Translatable Integration](./spatie-translatable-integration.md)
 
 ---

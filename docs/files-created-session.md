@@ -63,17 +63,7 @@ bashscripts/
 ```
 laravel/Themes/Sixteen/docs/
 ├── index.md                                     ✨ NEW (theme index)
-<<<<<<< .merge_file_rP2ieM
-<<<<<<< .merge_file_SZZ37D
-=======
 ├── index.md                                     ✨ NEW (theme index)
->>>>>>> .merge_file_FhvtHj
-=======
-<<<<<<< .merge_file_bLod1j
-=======
-├── index.md                                     ✨ NEW (theme index)
->>>>>>> .merge_file_Uk5ufI
->>>>>>> .merge_file_isLi7M
 ├── COMPLETE-VISUAL-PARITY-REPORT.md            ✨ NEW (54-page ranking)
 ├── PRIORITY-MATRIX.json                        ✨ NEW (work planning)
 ├── CONTAINER-WIDTH-RESOLUTION.md               ✅ EXISTING (from prior sessions)

@@ -13,23 +13,9 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_weOO1a
-<<<<<<< .merge_file_xNtl2H
-=======
-<<<<<<< .merge_file_DTdOXZ
->>>>>>> .merge_file_Z4y13h
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
-<<<<<<< .merge_file_weOO1a
->>>>>>> .merge_file_vjb1CQ
-=======
->>>>>>> .merge_file_ZZfcm8
->>>>>>> .merge_file_Z4y13h
 ---
 # Notify Module Wiki Index
 

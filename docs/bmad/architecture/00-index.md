@@ -31,20 +31,23 @@ qmd: "**indice documentazione modulo notify** notify"
 - 📦 **[Riferimento pacchetti](../../../../docs/composer-packages-reference.md)** | [Inventario 312 pacchetti](../../../../docs/architecture/composer-packages-full-inventory.md) - AWS, Telegram, Postmark, Spatie mail templates
 - 🛠️ **[Channel Provider](./provider-actions-architecture.md)** - Come estendere il modulo con nuovi driver.
 - 🏷️ **[Acronym Naming](./acronym-naming-conventions.md)** - Standard per la denominazione dei driver e canali.
+- 🔄 **[Queue Management](./monitoring.md)** - Monitoraggio delle code e dei fallback.
+
+## 🧪 **Qualità e Sviluppo**
+- ✅ **[PHPStan Analysis](./phpstan-fixes.md)** - Report di conformità Level 10.
+- 🚨 **[PHPStan Cluster 2026-03-10](./phpstan-cluster-2026-03-10.md)** - Modelli canonici mancanti per log/canali e impatto su factory/controller.
+- 🧭 **[No Orphan Http Controllers](./no-orphan-http-controllers.md)** - I controller web senza route o boundary chiaro non devono restare nel modulo.
+- 🚫 **[No NotificationTrackingController](./no-notification-tracking-controller.md)** - Il tracking notifiche non deve vivere in un controller HTTP legacy.
 - 🔄 **[Queue Management](../../monitoring.md)** - Monitoraggio delle code e dei fallback.
 - 📧 **[Email System](../../email-templates.md)** - Gestione template dinamici e stagionali (Spatie integration).
 - 💬 **[SMS & WhatsApp](./whatsapp-integration.md)** - Integrazione con NetFun e altri provider.
 - 🚀 **[Bulk Notifications](./send-notification-bulk-action.md)** - Azioni massive per migliaia di utenti.
 - 🧱 **[Base Templates](../../base-templates.md)** - Struttura HTML responsive per messaggi transazionali.
-
 ## ⚙️ **Configurazione Avanzata**
 - 📦 **[Composer Dependencies](../../composer-dependencies.md)** - Firebase, FCM, Telegram: package nel modulo Notify, mai nel root.
 - 📦 **[Riferimento pacchetti](../../../../docs/composer-packages-reference.md)** | [Inventario 312 pacchetti](../../../../docs/architecture/composer-packages-full-inventory.md) - AWS, Telegram, Postmark, Spatie mail templates
 - 🛠️ **[Channel Provider](../../provider-actions-architecture.md)** - Come estendere il modulo con nuovi driver.
 - 🏷️ **[Acronym Naming](./acronym-naming-conventions.md)** - Standard per la denominazione dei driver e canali.
-- 🔄 **[Queue Management](../../monitoring.md)** - Monitoraggio delle code e dei fallback.
-
-## 🧪 **Qualità e Sviluppo**
 - ✅ **[PHPStan Analysis](../../phpstan-fixes.md)** - Report di conformità Level 10.
 - 🚨 **[PHPStan Cluster 2026-03-10](../../phpstan-cluster.md)** - Modelli canonici mancanti per log/canali e impatto su factory/controller.
 - 🧭 **[No Orphan Http Controllers](../../no-orphan-http-controllers.md)** - I controller web senza route o boundary chiaro non devono restare nel modulo.
@@ -87,5 +90,5 @@ qmd: "**indice documentazione modulo notify** notify"
 
 ## Dependency Intelligence
 
-- [Dependency intelligence](../../dependency-intelligence.md)
+- [Dependency intelligence](dependency-intelligence.md)
 - [Dependency intelligence](../../dependency-intelligence.md)

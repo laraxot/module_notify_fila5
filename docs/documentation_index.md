@@ -43,6 +43,7 @@ status: draft
 
 ### Documentazione Architetturale
 - [Design Patterns](./architecture.md) - Pattern architetturali
+- [Database Schema](./database/schema.md) - Schema database
 - [Database Schema](wiki/schema.md) - Schema database
 - [Database Schema](./wiki/schema.md) - Schema database
 - [API Documentation](./api/README.md) - Documentazione API
@@ -225,6 +226,7 @@ status: draft
 
 ### Coding Guidelines
 - [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
+- [Laravel Best Practices](./standards/laravel.md) - Best practices Laravel
 - [Laravel Best Practices](html2pdf/laravel.md) - Best practices Laravel
 - [Environment Setup](./ai-agents/setup.md) - Configurazione ambiente
 - [Docker Setup](./development/docker.md) - Configurazione Docker
@@ -238,6 +240,7 @@ status: draft
 
 ### Quality Assurance
 - [PHPStan Configuration](./phpstan/README.md) - Analisi statica
+- [Testing Strategy](./testing/strategy.md) - Strategia testing
 - [Testing Strategy](strategy.md) - Strategia testing
 - [Testing Strategy](./strategy.md) - Strategia testing
 - [CI/CD Pipeline](./ci-cd/README.md) - Continuous integration
@@ -280,6 +283,7 @@ status: draft
 - [Error Tracking](./monitoring/errors.md) - Tracking errori
 
 ### Analytics
+- [Usage Analytics](./analytics/usage.md) - Analisi utilizzo
 - [Usage Analytics](html2pdf/usage.md) - Analisi utilizzo
 - [Usage Analytics](./html2pdf/usage.md) - Analisi utilizzo
 - [Business Metrics](./analytics/business.md) - Metriche business
@@ -289,6 +293,7 @@ status: draft
 ## 🔒 Security
 
 ### Security Documentation
+- [Security Guidelines](./security/guidelines.md) - Linee guida sicurezza
 - [Security Guidelines](ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 - [Security Guidelines](./ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
 - [GDPR Compliance](./security/gdpr.md) - Conformità GDPR

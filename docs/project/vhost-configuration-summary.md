@@ -293,7 +293,7 @@ curl -I http://laraxot.local
 
 ### For DevOps
 
-- [Governance Rules](../rules/vhost-governance.md)
+- [Governance Rules](docs/rules/vhost-governance.md)
 - [Governance Rules](../rules/vhost-governance.md)
 - [Management Skill](.github/skills/vhost-management/SKILL.md)
 - [Configuration File](laravel/config/vhost/laraxot.local.conf)

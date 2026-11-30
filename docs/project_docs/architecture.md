@@ -1,34 +1,10 @@
 ---
-<<<<<<< .merge_file_7IuaND
-<<<<<<< .merge_file_FTtgYZ
-title: "architecture"
-=======
 title: "Architecture"
->>>>>>> .merge_file_ut70Jk
-=======
-<<<<<<< .merge_file_uUTYk5
-title: "architecture"
-=======
-title: "Architecture"
->>>>>>> .merge_file_FIaprb
->>>>>>> .merge_file_RcUSPG
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
-<<<<<<< .merge_file_7IuaND
-<<<<<<< .merge_file_FTtgYZ
-qmd: "architecture"
-=======
 qmd: "Architecture"
->>>>>>> .merge_file_ut70Jk
-=======
-<<<<<<< .merge_file_uUTYk5
-qmd: "architecture"
-=======
-qmd: "Architecture"
->>>>>>> .merge_file_FIaprb
->>>>>>> .merge_file_RcUSPG
 issues: []
 discussions: []
 ---
@@ -41,36 +17,12 @@ discussions: []
 
 ---
 
-<<<<<<< .merge_file_7IuaND
-<<<<<<< .merge_file_FTtgYZ
-title: "architecture"
-=======
 title: "ARCHITECTURE"
->>>>>>> .merge_file_ut70Jk
-=======
-<<<<<<< .merge_file_uUTYk5
-title: "architecture"
-=======
-title: "ARCHITECTURE"
->>>>>>> .merge_file_FIaprb
->>>>>>> .merge_file_RcUSPG
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
-<<<<<<< .merge_file_7IuaND
-<<<<<<< .merge_file_FTtgYZ
-qmd: "architecture"
-=======
 qmd: "ARCHITECTURE"
->>>>>>> .merge_file_ut70Jk
-=======
-<<<<<<< .merge_file_uUTYk5
-qmd: "architecture"
-=======
-qmd: "ARCHITECTURE"
->>>>>>> .merge_file_FIaprb
->>>>>>> .merge_file_RcUSPG
 issues: []
 discussions: []
 ## 📐 System Architecture

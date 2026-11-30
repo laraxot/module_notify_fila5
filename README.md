@@ -7,17 +7,85 @@ module: Notify
 status: active
 tags: [notify, notifications, channels, templates]
 created: 2026-09-14
+<<<<<<< HEAD
+updated: 2026-11-26
+qmd: "notify notifications mail push sms templates queue module documentation"
+issues:
+  - "https://github.com/laraxot/module_notify_fila5/issues/84"
+=======
 updated: 2026-09-14
 qmd: "notify notifications mail push sms templates queue module documentation"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/68"
 discussions:
   - "https://github.com/laraxot/module_notify_fila5/discussions/69"
+>>>>>>> laraxot/dev
 related:
   - "./docs/"
 sources: []
 ---
 
+<<<<<<< HEAD
+# Notify
+
+> **Notifiche multi-canale per applicazioni Laravel.**
+
+Modulo Composer standalone (`laraxot/module_notify_fila5`): un'applicazione ospite
+lo installa e decide quali canali abilitare, quali template usare e come
+personalizzare testi e layout. Il branding, i ruoli e la configurazione restano
+nell'app ospite.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/laraxot/module_notify_fila5/dev/docs/test-smtp-page.jpg" width="880" alt="Pagina di test SMTP del modulo Notify">
+</p>
+
+[![PHP](https://img.shields.io/badge/PHP-%E2%89%A58.3-777BB4.svg)](composer.json)
+[![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20.svg)](https://laravel.com/)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contribuire)
+
+## Cosa fa
+
+- **Notifiche multi-canale** — email, SMS, WhatsApp, Telegram e push FCM
+  (Firebase Cloud Messaging), attivabili singolarmente.
+- **Template email** — layout e template gestibili, con supporto per i template
+  email su database (Spatie) e tracciamento degli invii.
+- **Code e retry** — gli invii passano dalla coda di Laravel con gestione degli
+  errori e del logging.
+- **Configurazione per canale** — chiavi e provider (SMTP, Mailgun, Postmark,
+  Mailjet, Mailtrap, Resend e altri) configurati via `.env` dell'app ospite.
+- **Interfaccia admin Filament** — pagine di gestione e test degli invii
+  (es. pagina di verifica SMTP).
+
+## Documentazione
+
+- [Indice della documentazione](docs/index.md)
+- [ADR — decisioni architetturali](docs/adr)
+- [Contratti delle Action](docs/contracts)
+- [Profilo GitHub del repository](.github/README.md)
+- [Changelog](CHANGELOG.md)
+
+## Sviluppo
+
+- Branch di lavoro: `dev`. Commit con convenzione
+  [Conventional Commits](https://www.conventionalcommits.org/) e riferimento
+  all'issue (`#N`) nel titolo o nel corpo.
+- Test Pest eseguiti nel contesto dell'applicazione Laravel ospite
+  (`cd laravel && vendor/bin/pest Modules/Notify` nel checkout di sviluppo).
+- La documentazione del modulo vive in `docs/` e non supera le 100 pagine
+  Markdown per cartella.
+
+## Contribuire
+
+Issue e pull request sono benvenuti su
+[GitHub](https://github.com/laraxot/module_notify_fila5). Leggi prima
+`docs/index.md` e i contratti in `docs/contracts/`; ogni modifica deve citare
+l'issue di riferimento.
+
+---
+
+**Modulo** `notify` · **Laraxot ecosystem** · package standalone per applicazioni Laravel
+=======
 # 📬 Notify
 
 > **Consegna delle comunicazioni applicative.**
@@ -62,3 +130,4 @@ Le modifiche devono mantenere `declare(strict_types=1);` nel codice PHP, rispett
 ---
 
 **Modulo** `notify` · **Laraxot ecosystem** · **Project-agnostic**
+>>>>>>> laraxot/dev

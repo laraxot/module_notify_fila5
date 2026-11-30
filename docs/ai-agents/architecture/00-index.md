@@ -24,19 +24,7 @@ discussions: []
 ## Metodologia esecutiva collegata
 
 - [../../../../docs/project/gsd-and-bmad-workflow.md](../../../../docs/project/gsd-and-bmad-workflow.md) — ordine canonico BMAD -> GSD -> Ralph
-<<<<<<< .merge_file_rt7qVy
-<<<<<<< .merge_file_2DzhVd
-- [../../ralph/00-INDEX.md](../../ralph/00-INDEX.md) — albero Ralph locale, senza duplicare template nel root del repository
-=======
 - [../../ralph/00-index.md](../../ralph/00-index.md) — albero Ralph locale, senza duplicare template nel root del repository
->>>>>>> .merge_file_ZpG3ud
-=======
-<<<<<<< .merge_file_RUR61j
-- [../../ralph/00-INDEX.md](../../ralph/00-INDEX.md) — albero Ralph locale, senza duplicare template nel root del repository
-=======
-- [../../ralph/00-index.md](../../ralph/00-index.md) — albero Ralph locale, senza duplicare template nel root del repository
->>>>>>> .merge_file_T9y5u2
->>>>>>> .merge_file_lG2ism
 
 ## Quick Decision Guide
 

@@ -13,23 +13,9 @@ discussions:
 related:
   - ../../../README.md
   - ../../../wiki/index.md
-<<<<<<< .merge_file_tE4b5o
-<<<<<<< .merge_file_5Th0GY
-=======
-<<<<<<< .merge_file_XgXYi6
->>>>>>> .merge_file_XntgPw
-  - ../../../notifications/readme.md
-  - ../../../integrations/readme.md
-  - ../../../templates/readme.md
-=======
   - ../../../notifications/README.md
   - ../../../integrations/README.md
   - ../../../templates/README.md
-<<<<<<< .merge_file_tE4b5o
->>>>>>> .merge_file_iDhubJ
-=======
->>>>>>> .merge_file_GFVHpz
->>>>>>> .merge_file_XntgPw
 ---
 # Laravel Boost Guidelines (../../../../docs/CLAUDE.md) Index
 

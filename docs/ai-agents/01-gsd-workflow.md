@@ -11,46 +11,17 @@ discussions: []
 
 # 🚀 GSD Workflow (Get Shit Done)
 
-<<<<<<< .merge_file_hoz4gz
-<<<<<<< .merge_file_c8dDtW
-=======
-<<<<<<< .merge_file_sOCT21
->>>>>>> .merge_file_Lm48hk
-**Part of**: [00-INDEX.md](00-INDEX.md) — AI Agents Coordination  
-**Related**: [02-BMAD-WORKFLOW.md](02-BMAD-WORKFLOW.md) — BMAD Method
-
----
-
-title: "01 gsd workflow"
-=======
 **Part of**: [00-index.md](00-index.md) — AI Agents Coordination  
 **Related**: [02-bmad-workflow.md](02-bmad-workflow.md) — BMAD Method
 
 ---
 
 title: "01 GSD WORKFLOW"
-<<<<<<< .merge_file_hoz4gz
->>>>>>> .merge_file_5Nk1og
-=======
->>>>>>> .merge_file_gzCMx3
->>>>>>> .merge_file_Lm48hk
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
-<<<<<<< .merge_file_hoz4gz
-<<<<<<< .merge_file_c8dDtW
-qmd: "01 gsd workflow"
-=======
 qmd: "01 GSD WORKFLOW"
->>>>>>> .merge_file_5Nk1og
-=======
-<<<<<<< .merge_file_sOCT21
-qmd: "01 gsd workflow"
-=======
-qmd: "01 GSD WORKFLOW"
->>>>>>> .merge_file_gzCMx3
->>>>>>> .merge_file_Lm48hk
 issues: []
 discussions: []
 ## 📋 Overview

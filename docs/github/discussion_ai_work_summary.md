@@ -177,19 +177,7 @@ ssh-keygen -t ed25519 -C "actions@github.com"
 ## 📚 Resources
 
 ### Documentation
-<<<<<<< .merge_file_FcePrB
-<<<<<<< .merge_file_1i7zpb
-- [GitHub Action Setup Guide](GITHUB_ACTION_SETUP_REQUIRED.md)
-=======
 - [GitHub Action Setup Guide](github_action_setup_required.md)
->>>>>>> .merge_file_HNrZVN
-=======
-<<<<<<< .merge_file_cc5x44
-- [GitHub Action Setup Guide](GITHUB_ACTION_SETUP_REQUIRED.md)
-=======
-- [GitHub Action Setup Guide](github_action_setup_required.md)
->>>>>>> .merge_file_tJqcYZ
->>>>>>> .merge_file_HsrqYA
 - [AI Lessons Learned](../project/AI_AGENT_LESSONS_LEARNED.md)
 - [Critical AI Rules](docs/AI_RULES_CRITICAL.md)
 - [AI Lessons Learned](../project/AI_AGENT_LESSONS_LEARNED.md)

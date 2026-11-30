@@ -1,35 +1,23 @@
 ---
+<<<<<<< HEAD
 title: "Notifiche"
 type: index
 tags: [notify, docs, notifications]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione notifications readme notifiche index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
 discussions:
   - "https://github.com/laraxot/module_notify_fila5/discussions/57"
 related:
-  - ../README.md
+  - ../index.md
   - ../wiki/index.md
-<<<<<<< .merge_file_w7wedq
-<<<<<<< .merge_file_dMFoef
-=======
-<<<<<<< .merge_file_S593AH
->>>>>>> .merge_file_vPa5F0
-  - readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
-=======
   - README.md
+  - index.md
   - ../integrations/README.md
   - ../templates/README.md
-<<<<<<< .merge_file_w7wedq
->>>>>>> .merge_file_gTkY8B
-=======
->>>>>>> .merge_file_x89pnG
->>>>>>> .merge_file_vPa5F0
 ---
 # Notifiche
 
@@ -196,28 +184,46 @@ class SmsChannel
 Per contribuire alla documentazione, seguire le [Linee Guida](../../../../../docs/linee-guida-documentazione.md) e le [Regole dei Collegamenti](../../../../../docs/regole_collegamenti_documentazione.md).
 
 ## Collegamenti Completi
-Per una lista completa di tutti i collegamenti tra i README.md, consultare il file [README_links.md](../../../../../docs/readme_links.md). 
----
-
-<!-- Merged from README.md, which collided with this file on case-insensitive filesystems. -->
-
----
-title: "Readme"
-type: concept
-tags: [readme]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "readme readme"
-issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
-discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
+Per una lista completa di tutti i collegamenti tra i README.md, consultare il file [README_links.md](../../../../../docs/readme_links.md).
+=======
+title: "Notifiche Notify"
+type: index
+tags: [notify, notifications]
+module: Notify
+created: 2026-07-20
+updated: 2026-11-27
+qmd: "notify notifiche canali email SMS Telegram WhatsApp push multi-channel"
 related:
-  - "./errori-comuni-da-evitare-1.md"
-  - "./errori-comuni-da-evitare.md"
-  - "./index.md"
-  - "./multi-channel-notifications.md"
-  - "./multi-channel-notifications-2.md"
-  - "./multi-channel-notifications.md"
-  - "./netfun-sms-implementation-1.md"
-  - "./netfun-sms-implementation.md"
+  - ../index.md
+  - ../contracts/index.md
 ---
 
+# Notifiche Notify
+
+Questa directory documenta il comportamento dei canali di consegna del modulo
+Notify. La logica applicativa vive nelle Queueable Action e nei canali PHP; qui
+si descrivono flussi, configurazione e vincoli osservabili.
+
+## Canali
+
+- [Notifiche multi-canale](./multi_channel_notifications.md)
+- [Implementazione SMS](./sms_implementation_details.md)
+- [Configurazione provider SMS](./sms_provider_configuration.md)
+- [Guida Telegram](./telegram_notifications_guide.md)
+- [Implementazione Netfun](./archive/netfun-sms-implementation.md)
+
+## Regole
+
+1. Ogni provider deve avere una Action owner e una configurazione verificabile.
+2. I canali non duplicano la logica del provider: delegano alle Action e ai
+   Data object già presenti nel modulo.
+3. Le consegne lente devono usare il queueing previsto dal modulo.
+4. Errori, fallback e dati sensibili devono seguire i contratti in
+   `docs/contracts/`.
+
+## Manutenzione
+
+Aggiornare questa pagina solo per cambiare l'indice o le regole condivise. Le
+decisioni architetturali vanno in `docs/adr/`; una modifica di un canale va
+documentata vicino alla sua Action e verificata con il test del modulo.
+>>>>>>> laraxot/dev

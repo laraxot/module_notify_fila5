@@ -133,22 +133,8 @@ Per garantire la coerenza futura, si raccomanda di:
 
 ## Collegamenti Correlati
 
-- [Convenzioni di Traduzione nel Modulo Notify](./translation_conventions.md)
+- [Convenzioni di Traduzione nel Modulo Notify](./archive/historical/translation-conventions.md)
 - [Chiarimento sulle Convenzioni di Traduzione](./translation_conventions_clarification.md)
-<<<<<<< .merge_file_CBr2oY
-<<<<<<< .merge_file_NUQd6j
-=======
-<<<<<<< .merge_file_V8hVdz
->>>>>>> .merge_file_aV0x7D
-- [Regole Generali per le Chiavi di Traduzione](../../lang/docs/translation_keys_rules.md)
-- [Best Practices per le Chiavi di Traduzione](../../lang/docs/translation_keys_best_practices.md)
-- [Best Practices per le Chiavi di Traduzione](../../lang/docs/translation-keys-best-practices.md)
-=======
 - [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/translation_keys_rules.md)
 - [Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation_keys_best_practices.md)
 - [Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation-keys-best-practices.md)
-<<<<<<< .merge_file_CBr2oY
->>>>>>> .merge_file_U5HaNx
-=======
->>>>>>> .merge_file_1mxLrg
->>>>>>> .merge_file_aV0x7D

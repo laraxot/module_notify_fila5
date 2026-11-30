@@ -206,27 +206,12 @@ Themes/Sixteen/resources/views/
 ## 📚 Risorse
 
 ### Documentazione
-<<<<<<< .merge_file_uxs6to
-<<<<<<< .merge_file_zUphpQ
-=======
-<<<<<<< .merge_file_8g87eR
->>>>>>> .merge_file_mpSib0
-- [Analisi Visiva](screenshots/homepage/analisi-visiva.md)
-- [Screenshot Analysis](docs/screenshots/homepage/SCREENSHOT_analysis.md)
-- [Fix Plan](screenshots/homepage/fix-plan.md)
-- [Analisi Visiva](screenshots/homepage/analisi-visiva.md)
-=======
 - [Analisi Visiva](screenshots/homepage/ANALISI-VISIVA.md)
 - [Screenshot Analysis](docs/screenshots/homepage/SCREENSHOT_analysis.md)
+- [Fix Plan](docs/screenshots/homepage/fix-plan.md)
 - [Fix Plan](screenshots/homepage/FIX-PLAN.md)
 - [Analisi Visiva](screenshots/homepage/ANALISI-VISIVA.md)
-<<<<<<< .merge_file_uxs6to
->>>>>>> .merge_file_KAuySo
-=======
->>>>>>> .merge_file_aCUvgd
->>>>>>> .merge_file_mpSib0
 - [Screenshot Analysis](docs/screenshots/homepage/SCREENSHOT_analysis.md)
-- [Fix Plan](screenshots/homepage/FIX-PLAN.md)
 - [OpenViking Context](.openvikings/homepage_alignment_context.md)
 
 ### Link Esterni

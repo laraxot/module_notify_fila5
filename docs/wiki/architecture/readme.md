@@ -46,7 +46,7 @@ e
    - Alternative considerate e scartate
    - Raccomandazione finale: ✅ IMPLEMENTARE
 
-2. **[Strategia di Implementazione](../../architecture/xotbasepivot-strategy.md)** 📋
+2. **[Strategia di Implementazione](./xotbasepivot-strategy.md)** 📋
 2. **[Strategia di Implementazione](../../architecture/xotbasepivot-strategy.md)** 📋
    - Piano step-by-step (3-4 ore)
    - Moduli impattati (13 moduli, 26 file)
@@ -131,7 +131,7 @@ Leggere in ordine:
 
 ### 3. Implementation (3-4 ore)
 
-Seguire [xotbasepivot-strategy.md](../../architecture/xotbasepivot-strategy.md) step-by-step:
+Seguire [xotbasepivot-strategy.md](./xotbasepivot-strategy.md) step-by-step:
 Seguire [xotbasepivot-strategy.md](../../architecture/xotbasepivot-strategy.md) step-by-step:
 
 1. ✅ Creare XotBasePivot (30 min)

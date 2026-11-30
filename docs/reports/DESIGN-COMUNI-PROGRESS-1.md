@@ -252,21 +252,8 @@ Docs       [██████████] 100% (3/3)
 
 ### To Create
 
-<<<<<<< .merge_file_bQZk1Z
-<<<<<<< .merge_file_zOSVUp
-=======
-<<<<<<< .merge_file_U1oJwS
->>>>>>> .merge_file_RCcUDo
-1. **Component Index** (`components/00-INDEX.md`)
-2. **Page Index** (`pages/00-INDEX.md`)
-=======
 1. **Component Index** (`components/00-index.md`)
 2. **Page Index** (`pages/00-index.md`)
-<<<<<<< .merge_file_bQZk1Z
->>>>>>> .merge_file_yWKtz7
-=======
->>>>>>> .merge_file_XTPFSf
->>>>>>> .merge_file_RCcUDo
 3. **Usage Examples** (per component)
 
 ---

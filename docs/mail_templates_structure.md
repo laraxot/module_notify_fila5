@@ -131,19 +131,7 @@ $attachments = [
 ## Collegamenti Correlati
 
 - [Documentazione MailPace](https://github.com/mailpace/templates)
-<<<<<<< .merge_file_tSZ5fA
-<<<<<<< .merge_file_tFw2Xr
-- [Best Practices Email HTML](./EMAIL_HTML_BEST_PRACTICES.md)
-=======
 - [Best Practices Email HTML](./email_html_best_practices.md)
->>>>>>> .merge_file_WnQox9
-=======
-<<<<<<< .merge_file_3QhaC4
-- [Best Practices Email HTML](./EMAIL_HTML_BEST_PRACTICES.md)
-=======
-- [Best Practices Email HTML](./email_html_best_practices.md)
->>>>>>> .merge_file_LPy0mM
->>>>>>> .merge_file_QnXO5S
 - [Guida Testing](./EMAIL_TESTING.md)
 
 ## Supporto

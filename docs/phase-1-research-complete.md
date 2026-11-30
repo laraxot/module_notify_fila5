@@ -246,25 +246,10 @@ return [
 
 **Leggi in questo ordine**:
 
-<<<<<<< .merge_file_WlB3My
-<<<<<<< .merge_file_3jX5iz
-=======
-<<<<<<< .merge_file_l5TBXy
->>>>>>> .merge_file_eVH6pP
-1. **[00-INDEX.md](laravel/Themes/Sixteen/docs/00-INDEX.md)** - Master index (sei qui, ma online)
-2. **[PHASE-1-STRATEGY.md](laravel/Themes/Sixteen/docs/PHASE-1-STRATEGY.md)** - Strategia completa (22k chars)
-3. **[GSD-PHASE-1-EXECUTION.md](laravel/Themes/Sixteen/docs/GSD-PHASE-1-EXECUTION.md)** - Piano esecuzione (19k chars)
-4. **[bashscripts/docs/html/INDEX.md](bashscripts/docs/html/INDEX.md)** - Documentazione strumenti
-=======
 1. **[00-index.md](laravel/Themes/Sixteen/docs/00-index.md)** - Master index (sei qui, ma online)
 2. **[PHASE-1-STRATEGY.md](laravel/Themes/Sixteen/docs/PHASE-1-STRATEGY.md)** - Strategia completa (22k chars)
 3. **[GSD-PHASE-1-EXECUTION.md](laravel/Themes/Sixteen/docs/GSD-PHASE-1-EXECUTION.md)** - Piano esecuzione (19k chars)
 4. **[bashscripts/docs/html/index.md](bashscripts/docs/html/index.md)** - Documentazione strumenti
-<<<<<<< .merge_file_WlB3My
->>>>>>> .merge_file_K7kOaw
-=======
->>>>>>> .merge_file_4obLOo
->>>>>>> .merge_file_eVH6pP
 
 ---
 

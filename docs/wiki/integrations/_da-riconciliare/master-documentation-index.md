@@ -41,17 +41,17 @@ status: draft
 
 ### Per Sviluppatori
 - [Architecture Overview](./architecture/README.md)
+- [Getting Started](./GETTING_STARTED.md)
 - [Getting Started](../../../GETTING_STARTED.md)
 3. [Multi-Agent Collaboration](../../../multi-agent-collaboration.md) - Come lavorare con AI agents
 
 ### Per Sviluppatori
 - [Architecture Overview](./architecture/README.md)
-- [Getting Started](../../../GETTING_STARTED.md)
 - [Coding Standards](./conventions/README.md)
 
 ### Per AI Agents
 - [Project Context](./project/project.md)
-- [Agent Coordination](../../../multi-agent-collaboration.md)
+- [Agent Coordination](./multi-agent-collaboration.md)
 - [Agent Coordination](../../../multi-agent-collaboration.md)
 - [OpenViking Context](../bashscripts/ai/openviking.md)
 
@@ -78,7 +78,7 @@ status: draft
 - [Naming Conventions](./conventions/naming.md)
 
 ### 🤖 AI Tools
-- [Multi-Agent Guide](../../../multi-agent-collaboration.md)
+- [Multi-Agent Guide](./multi-agent-collaboration.md)
 - [Multi-Agent Guide](../../../multi-agent-collaboration.md)
 - [BMAD Framework](./bmad/README.md)
 - [GSD Workflow](./gsd/README.md)
@@ -87,7 +87,7 @@ status: draft
 
 ### 📊 Reports
 - [Status Reports](./reports/README.md)
-- [Quality Reports](../../../roadmap/quality.md)
+- [Quality Reports](./reports/quality.md)
 - [Quality Reports](../../../roadmap/quality.md)
 - [Performance Reports](./reports/performance.md)
 

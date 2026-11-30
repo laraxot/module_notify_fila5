@@ -98,17 +98,5 @@ discussions: []
 ## 🔗 Link
 
 - [Indice QWEN](./qwen-split-index.md)
-<<<<<<< .merge_file_z9ij68
-<<<<<<< .merge_file_HQi7Sv
-- [QWEN.md originale](../../QWEN.md)
-=======
 - [qwen.md originale](../../qwen.md)
->>>>>>> .merge_file_laWXlU
-=======
-<<<<<<< .merge_file_B6iFNN
-- [QWEN.md originale](../../QWEN.md)
-=======
-- [qwen.md originale](../../qwen.md)
->>>>>>> .merge_file_ZG0Ka1
->>>>>>> .merge_file_DAn82h
 - [Index principale](./index.md)

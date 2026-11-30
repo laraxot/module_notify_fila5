@@ -81,17 +81,5 @@ composer run test
 ## 🔗 Link
 
 - [Indice GEMINI](./gemini-split-index.md)
-<<<<<<< .merge_file_UiIC2T
-<<<<<<< .merge_file_w0Jcze
-- [GEMINI.md originale](../../GEMINI.md)
-=======
 - [gemini.md originale](../../gemini.md)
->>>>>>> .merge_file_rYcBxS
-=======
-<<<<<<< .merge_file_aQqsce
-- [GEMINI.md originale](../../GEMINI.md)
-=======
-- [gemini.md originale](../../gemini.md)
->>>>>>> .merge_file_4bqmia
->>>>>>> .merge_file_B1r78e
 - [Index principale](./index.md)

@@ -271,19 +271,7 @@ Schema::table('mail_templates', function (Blueprint $table) {
 
 ### Documentazione Interna
 - [Errore Plugin Not Registered](./errori/plugin-spatie-translatable-not-registered.md)
-<<<<<<< .merge_file_yaV5fa
-<<<<<<< .merge_file_RcCHhe
-- [Lang Module README](../../lang/docs/readme.md)
-=======
 - [Lang Module README](../../Lang/docs/readme.md)
->>>>>>> .merge_file_nu4zYG
-=======
-<<<<<<< .merge_file_A987v5
-- [Lang Module README](../../lang/docs/readme.md)
-=======
-- [Lang Module README](../../Lang/docs/readme.md)
->>>>>>> .merge_file_43JQvB
->>>>>>> .merge_file_4x5kvs
 - [Filament Panels Configuration](../../xot/docs/filament/panel-configuration.md)
 
 ---

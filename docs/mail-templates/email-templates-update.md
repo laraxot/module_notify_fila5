@@ -96,18 +96,5 @@ I modelli base si trovano in:
 
 - [Email Templates Structure](./EMAIL_TEMPLATES_STRUCTURE.md)
 - [Responsive Email Design](./RESPONSIVE_EMAIL_TEMPLATES.md)
-<<<<<<< .merge_file_pmFC95
-<<<<<<< .merge_file_A1piv6
-=======
-<<<<<<< .merge_file_j26Weo
->>>>>>> .merge_file_Akskzg
-- [Email HTML Best Practices](../EMAIL_HTML_BEST_PRACTICES.md)
-- [Email Templates Implementation](../EMAIL_TEMPLATES.md)
-=======
 - [Email HTML Best Practices](../email_html_best_practices.md)
 - [Email Templates Implementation](../email_templates.md)
-<<<<<<< .merge_file_pmFC95
->>>>>>> .merge_file_vf5wNt
-=======
->>>>>>> .merge_file_hCJ3AT
->>>>>>> .merge_file_Akskzg

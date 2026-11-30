@@ -1,71 +1,48 @@
 ---
+<<<<<<< HEAD
 title: "Indice Documentazione Notifiche"
 type: index
 tags: [notify, docs, notifications]
 module: Notify
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-11-23
 qmd: "notify documentazione notifications index indice documentazione notifiche index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
 discussions:
   - "https://github.com/laraxot/module_notify_fila5/discussions/57"
 related:
-  - ../README.md
+  - ../index.md
   - ../wiki/index.md
-  - README.md
-  - ../integrations/README.md
-  - ../templates/README.md
+  - readme.md
+  - ../integrations/readme.md
+  - ../templates/readme.md
 status: draft
 ---
 # Indice Documentazione Notifiche
 
 ## Collegamenti Correlati
 - [Indice Documentazione Notify](../index.md)
-<<<<<<< .merge_file_fLV2VV
-<<<<<<< .merge_file_WneFDe
-=======
-<<<<<<< .merge_file_UWhsJs
->>>>>>> .merge_file_ASvYm4
-- [README Modulo Notify](../readme.md)
-- [Documentazione Generale <nome progetto>](../../../../../../docs/readme.md)
-=======
-- [README Modulo Notify](../README.md)
-- [Documentazione Generale <nome progetto>](../../../../../../docs/README.md)
-<<<<<<< .merge_file_fLV2VV
->>>>>>> .merge_file_pIoklq
-=======
->>>>>>> .merge_file_r6RN7Z
->>>>>>> .merge_file_ASvYm4
+- [README Modulo Notify](../../README.md)
 - [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../../docs/collegamenti-documentazione.md)
 
 ## Guida Implementazione
-- [Guida Implementazione Notifiche](./notifications_implementation_guide.md) - Guida generale all'implementazione delle notifiche
-- [Notifiche Multi-Canale](./multi_channel_notifications.md) - Implementazione di notifiche su più canali
-- [Errori Comuni da Evitare](./errori_comuni_da_evitare.md) - Problemi comuni e come evitarli
 
 ## Canali di Notifica
 
 ### SMS
-- [Implementazione SMS Dettagliata](./sms_implementation_details.md) - Dettagli implementativi per il canale SMS
-- [Configurazione Provider SMS](./sms_provider_configuration.md) - Configurazione dei provider SMS
-- [Implementazione Netfun SMS](./netfun_sms_implementation.md) - Implementazione specifica per il provider Netfun
 
 ### Telegram
-- [Guida Notifiche Telegram](./telegram_notifications_guide.md) - Implementazione delle notifiche Telegram
 
 ## Architettura e Pattern
-- [Factory Pattern per Provider](../factory_pattern_analysis.md) - Analisi del pattern Factory per i provider
-- [Provider vs DTO](../channel_vs_dto_provider_selection.md) - Selezione tra provider e DTO
 - [Factory Pattern per Provider](../factory-pattern-analysis.md) - Analisi del pattern Factory per i provider
 - [Provider vs DTO](../channel-vs-dto-provider-selection.md) - Selezione tra provider e DTO
-- [Architettura Provider](../provider_actions_architecture.md) - Architettura delle azioni provider
 
 ## Documentazione Correlata
-- [Implementazione SMS](../sms_implementation.md) - Panoramica dell'implementazione SMS
-- [Canale WhatsApp](../whatsapp_channel.md) - Documentazione del canale WhatsApp
-- [Canale Telegram](../telegram_channel.md) - Documentazione del canale Telegram
+- [Implementazione SMS](../sms-implementation-2.md) - Panoramica dell'implementazione SMS
+- [Canale WhatsApp](../whatsapp-channel.md) - Documentazione del canale WhatsApp
+- [Canale Telegram](../telegram-channel.md) - Documentazione del canale Telegram
 
 ## Note Importanti
 - <nome progetto> utilizza il pattern Factory per la creazione delle azioni di invio messaggi
@@ -80,3 +57,29 @@ status: draft
 3. I canali devono utilizzare le factory per la creazione delle azioni
 4. Le factory devono gestire la selezione del driver predefinito
 
+=======
+title: "Indice notifiche Notify"
+type: index
+tags: [notify, notifications]
+module: Notify
+created: 2026-07-20
+updated: 2026-11-27
+qmd: "indice notifiche notify canali provider SMS Telegram"
+related:
+  - ../index.md
+  - README.md
+---
+
+# Indice notifiche Notify
+
+Per la regola generale dei canali leggere [README.md](./README.md). Le guide
+specifiche sono:
+
+- [Notifiche multi-canale](./multi_channel_notifications.md)
+- [Implementazione SMS](./sms_implementation_details.md)
+- [Configurazione provider SMS](./sms_provider_configuration.md)
+- [Guida Telegram](./telegram_notifications_guide.md)
+- [Implementazione Netfun](./archive/netfun-sms-implementation.md)
+
+Le Action e i loro contratti sono indicizzati da [../contracts/index.md](../contracts/index.md).
+>>>>>>> laraxot/dev

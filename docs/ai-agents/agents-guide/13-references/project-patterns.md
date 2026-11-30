@@ -29,6 +29,9 @@ app(MyAction::class)->createPersonalAccessClient();
 
 - **Short array syntax (CRITICAL)**: **ALWAYS** `[]`: **NEVER** `array()` in any PHP file.
 - **Packages**: Add to `Modules/{Module}/composer.json`, then run `composer go` from `laravel/`.
+- **Git Rules**: 
+  - NEVER `git remote set-url` — only project owner does this.
+  - Git goes forward only — never restore old versions.
 - **Git Rules**:
   - NEVER `git remote set-url`: only project owner does this.
   - Git goes forward only: never restore old versions.

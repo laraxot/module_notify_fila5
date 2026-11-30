@@ -46,21 +46,8 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_EPxRqm
-<<<<<<< .merge_file_TAF4DK
-=======
-<<<<<<< .merge_file_K6A2nM
->>>>>>> .merge_file_MT3pgt
-- ← [CLAUDE Index](INDEX.md) — All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md) — Master index
-=======
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_EPxRqm
->>>>>>> .merge_file_W50vMm
-=======
->>>>>>> .merge_file_8y8pkt
->>>>>>> .merge_file_MT3pgt
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source

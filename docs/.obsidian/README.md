@@ -13,23 +13,9 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_jbzZ2d
-<<<<<<< .merge_file_sPaYce
-=======
-<<<<<<< .merge_file_cfh1uA
->>>>>>> .merge_file_U4wwCd
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - ../templates/readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - ../templates/README.md
-<<<<<<< .merge_file_jbzZ2d
->>>>>>> .merge_file_8UkRjY
-=======
->>>>>>> .merge_file_WDRZFS
->>>>>>> .merge_file_U4wwCd
 ---
 # Obsidian Setup Guide
 

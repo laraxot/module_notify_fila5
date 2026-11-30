@@ -372,19 +372,7 @@ cat AGENTS.md
 - [Unified Workflow](./unified-ai-workflow.md)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
 - [AGENTS.md](../AGENTS.md)
-<<<<<<< .merge_file_HvqZJx
-<<<<<<< .merge_file_B5qZJF
-- [agents.md](../agents.md)
-=======
 - [AGENTS.md](../AGENTS.md)
->>>>>>> .merge_file_3TXSzD
-=======
-<<<<<<< .merge_file_Ek6EQW
-- [agents.md](../agents.md)
-=======
-- [AGENTS.md](../AGENTS.md)
->>>>>>> .merge_file_fWGXIA
->>>>>>> .merge_file_igXIxV
 
 ### Scripts
 - OpenViking Init: `bashscripts/ai/openviking-init.sh`

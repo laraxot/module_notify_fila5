@@ -415,19 +415,7 @@ echo "  snake_case: $(find laravel/Modules/*/docs/ -name '*_*.md' | wc -l)"
 
 - [documentation-governance.md](documentation-governance.md) - Governance framework
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
-<<<<<<< .merge_file_9jPZap
-<<<<<<< .merge_file_EEoRyl
-- [agents.md](../../../agents.md) - Agent guidelines
-=======
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
->>>>>>> .merge_file_iz5zyk
-=======
-<<<<<<< .merge_file_xzdmpd
-- [agents.md](../../../agents.md) - Agent guidelines
-=======
-- [AGENTS.md](../../../AGENTS.md) - Agent guidelines
->>>>>>> .merge_file_r8bNVe
->>>>>>> .merge_file_7eAHyO
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
 
 ---

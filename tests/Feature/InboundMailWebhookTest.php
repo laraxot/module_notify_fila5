@@ -19,7 +19,7 @@ test('inbound webhook rejects requests without valid token', function (): void {
         'To' => 'noreply@fixcity.eu',
         'Subject' => 'Test',
     ])->assertUnauthorized();
-});
+})->group('NOTIFY-INBOUND-INV-1');
 
 test('inbound webhook rejects requests when token is not configured', function (): void {
     config(['notify.notify.inbound_token' => null]);
@@ -28,7 +28,7 @@ test('inbound webhook rejects requests when token is not configured', function (
         'MessageID' => 'abc@postmarkapp.com',
         'From' => 'sender@example.com',
     ])->assertUnauthorized();
-});
+})->group('NOTIFY-INBOUND-INV-1');
 
 test('inbound webhook stores postmark payload', function (): void {
     $response = $this->postJson('/api/inbound/postmark/test-secret-token', [
@@ -70,4 +70,4 @@ test('inbound webhook is idempotent on message id', function (): void {
     $this->postJson('/api/inbound/postmark/test-secret-token', array_merge($payload, ['Subject' => 'Due']))->assertOk();
 
     expect(InboundEmail::query()->where('message_id', 'dup-1@postmarkapp.com')->count())->toBe(1);
-});
+})->group('NOTIFY-INBOUND-INV-2');

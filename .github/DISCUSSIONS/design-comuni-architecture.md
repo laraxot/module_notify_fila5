@@ -258,6 +258,7 @@ x-layouts.main (base HTML: DOCTYPE, head, body, scripts)
 ---
 
 niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
+### 9. Vite Build: outDir: './public' + symlink public_html/themes (npm run copy obsoleto) ✅
 
 **Decision**: Build theme independently, copy to public_html.
 
@@ -382,19 +383,8 @@ npm run build
 - [MASTER_IMPLEMENTATION_PLAN.md](../../laravel/Themes/Sixteen/docs/design-comuni/MASTER_IMPLEMENTATION_PLAN.md)
 - [ARCHITECTURAL_DECISIONS.md](../../laravel/Themes/Sixteen/docs/design-comuni/ARCHITECTURAL_DECISIONS.md)
 - [HTML_PARITY_VERIFICATION_REPORT.md](../../laravel/Themes/Sixteen/docs/design-comuni/HTML_PARITY_VERIFICATION_REPORT.md)
-<<<<<<< .merge_file_fIFJmf
-<<<<<<< .merge_file_OxdGbd
 - [QWEN.md](../../QWEN.md)
-=======
 - [qwen.md](../../qwen.md)
->>>>>>> .merge_file_sX0CwS
-=======
-<<<<<<< .merge_file_0bkQFQ
-- [QWEN.md](../../QWEN.md)
-=======
-- [qwen.md](../../qwen.md)
->>>>>>> .merge_file_rE7P3e
->>>>>>> .merge_file_aexOtU
 
 ---
 

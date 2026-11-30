@@ -15,7 +15,7 @@ related:
   - ../architecture/README.md
   - README.md
   - ../rules/README.md
-  - ../best-practices/naming-conventions.md
+  - ../naming-conventions.md
 ---
 # Database Directory Naming Convention
 
@@ -306,19 +306,7 @@ find laravel/Modules -type d -name "Seeders"
 - [Laravel Seeders](https://laravel.com/docs/seeding)
 - [PSR-4 Autoloading](https://www.php-fig.org/psr/psr-4/)
 - [AGENTS.md - Database Naming](../../AGENTS.md)
-<<<<<<< .merge_file_0Pop3e
-<<<<<<< .merge_file_Qqz1Q3
-- [agents.md - Database Naming](../../agents.md)
-=======
 - [AGENTS.md - Database Naming](../../AGENTS.md)
->>>>>>> .merge_file_esU8ap
-=======
-<<<<<<< .merge_file_rRKq5p
-- [agents.md - Database Naming](../../agents.md)
-=======
-- [AGENTS.md - Database Naming](../../AGENTS.md)
->>>>>>> .merge_file_RUqUQY
->>>>>>> .merge_file_MLfrvO
 
 ---
 

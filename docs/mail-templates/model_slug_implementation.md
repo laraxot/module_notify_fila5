@@ -185,19 +185,7 @@ echo $uniqueSlug;
 
 - [Struttura della Migrazione](migration_structure.md)
 - [Implementazione Campo Slug nella Migrazione](slug_field_implementation.md)
-<<<<<<< .merge_file_i3sjp9
-<<<<<<< .merge_file_ubln5Z
-- [Guida alla Migrazione MailTemplate](../MAIL_TEMPLATE_MIGRATION_GUIDE.md)
-=======
 - [Guida alla Migrazione MailTemplate](../mail_template_migration_guide.md)
->>>>>>> .merge_file_f0BD7N
-=======
-<<<<<<< .merge_file_oCHVvq
-- [Guida alla Migrazione MailTemplate](../MAIL_TEMPLATE_MIGRATION_GUIDE.md)
-=======
-- [Guida alla Migrazione MailTemplate](../mail_template_migration_guide.md)
->>>>>>> .merge_file_Eium9S
->>>>>>> .merge_file_9Gxmbj
 - [Struttura della Migrazione](./migration_structure.md)
 - [Implementazione Campo Slug nella Migrazione](./slug_field_implementation.md)
 - [Guida alla Migrazione MailTemplate](../mail_template_migration_guide.md)

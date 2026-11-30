@@ -47,21 +47,8 @@ issues: []
 discussions: []
 ## Cross-References
 
-<<<<<<< .merge_file_5ShiXb
-<<<<<<< .merge_file_ymsCn4
-=======
-<<<<<<< .merge_file_btf7aE
->>>>>>> .merge_file_RfU3bE
-- ← [CLAUDE Index](INDEX.md) — All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md) — Master index
-=======
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
-<<<<<<< .merge_file_5ShiXb
->>>>>>> .merge_file_7WH0vL
-=======
->>>>>>> .merge_file_Igx8cn
->>>>>>> .merge_file_RfU3bE
 - ← [CLAUDE Index](index.md) — All Laravel Boost guidelines
 - ← [Main AI Docs Index](../index.md) — Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md) — Original source

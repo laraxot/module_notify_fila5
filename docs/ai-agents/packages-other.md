@@ -22,6 +22,22 @@ Struttura moduli del progetto:
 
 ```
 Modules/
+  Activity/   — event sourcing, activity log
+  Chart/      — chart rendering (Chart.js + JpGraph)
+  Cms/        — content management
+  Gdpr/       — GDPR compliance
+  Geo/        — dati geografici (comuni)
+  Job/        — job queue management
+  Lang/       — traduzioni
+  Limesurvey/ — integrazione LimeSurvey
+  Media/      — file e media
+  Notify/     — notifiche (email, SMS, Telegram, WhatsApp)
+  Quaeris/    — survey management
+  App/    — survey management
+  Tenant/     — multi-tenancy
+  UI/         — componenti UI
+  User/       — autenticazione, Passport, Socialite
+  Xot/        — core module (XotBase, traits, utilities)
   Activity/  : event sourcing, activity log
   Chart/     : chart rendering (Chart.js + JpGraph)
   Cms/       : content management

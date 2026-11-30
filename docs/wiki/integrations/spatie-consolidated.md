@@ -1639,7 +1639,7 @@ Nel form di edit/create:
 ### Errore: Plugin Not Registered
 
 **Causa**: Plugin non registrato nel panel  
-**Soluzione**: Vedere [plugin-spatie-translatable-not-registered.md](../../errori/plugin-spatie-translatable-not-registered.md)
+**Soluzione**: Vedere [plugin-spatie-translatable-not-registered.md](./errori/plugin-spatie-translatable-not-registered.md)
 **Soluzione**: Vedere [plugin-spatie-translatable-not-registered.md](../../errori/plugin-spatie-translatable-not-registered.md)
 
 ### Errore: Undefined Method `getTranslation()`
@@ -1764,19 +1764,6 @@ Schema::table('mail_templates', function (Blueprint $table) {
 - [Spatie Laravel Translatable Docs](https://spatie.be/docs/laravel-translatable/v6/introduction)
 
 ### Documentazione Interna
-<<<<<<< .merge_file_js7Vei
-<<<<<<< .merge_file_Fz2Ulf
-- [Errore Plugin Not Registered](../../errori/plugin-spatie-translatable-not-registered.md)
-- [Lang Module README](../../lang/docs/readme.md)
-=======
->>>>>>> .merge_file_kMp1f1
-=======
-<<<<<<< .merge_file_2rPwNe
-- [Errore Plugin Not Registered](../../errori/plugin-spatie-translatable-not-registered.md)
-- [Lang Module README](../../lang/docs/readme.md)
-=======
->>>>>>> .merge_file_UmUtvY
->>>>>>> .merge_file_bhhtco
 - [Errore Plugin Not Registered](../../errori/plugin-spatie-translatable-not-registered.md)
 - [Lang Module README](../../lang/docs/README.md)
 - [Errore Plugin Not Registered](../../errori/plugin-spatie-translatable-not-registered.md)

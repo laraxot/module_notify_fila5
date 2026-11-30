@@ -158,23 +158,7 @@ gh run list --repo laraxot/<nome repitory>
 ## 📚 Related Documentation
 
 - [Multi-Agent Collaboration Guide](MULTI_AGENT_COLLABORATION_GUIDE.md)
-<<<<<<< .merge_file_GiBO5n
-<<<<<<< .merge_file_83KvV9
-- [GitHub Sync Rule](GITHUB_SYNC_RULE.md)
-=======
 - [GitHub Sync Rule](github_sync_rule.md)
->>>>>>> .merge_file_gh4F02
-=======
-<<<<<<< .merge_file_pDQhkC
-- [GitHub Sync Rule](GITHUB_SYNC_RULE.md)
-=======
-<<<<<<< .merge_file_eKuuLv
-- [GitHub Sync Rule](GITHUB_SYNC_RULE.md)
-=======
-- [GitHub Sync Rule](github_sync_rule.md)
->>>>>>> .merge_file_eppYG0
->>>>>>> .merge_file_Pkh52Z
->>>>>>> .merge_file_dICkX7
 - [AI Rules](../.qwen/AI_RULES_CRITICAL.md)
 
 ---

@@ -13,23 +13,9 @@ discussions:
 related:
   - ../README.md
   - ../wiki/index.md
-<<<<<<< .merge_file_m4aSdc
-<<<<<<< .merge_file_NqJT2Y
-=======
-<<<<<<< .merge_file_LoqVHk
->>>>>>> .merge_file_ZF6q4e
-  - ../notifications/readme.md
-  - ../integrations/readme.md
-  - readme.md
-=======
   - ../notifications/README.md
   - ../integrations/README.md
   - README.md
-<<<<<<< .merge_file_m4aSdc
->>>>>>> .merge_file_3lkA4P
-=======
->>>>>>> .merge_file_ibMtJn
->>>>>>> .merge_file_ZF6q4e
 ---
 # Template Email
 

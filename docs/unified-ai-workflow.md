@@ -582,19 +582,7 @@ cat .ralph/iteration-log.md
 - [BMAD-GSD-Ralph Integration](./bmad-gsd-ralph-integration.md)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
 - [AGENTS.md](../AGENTS.md)
-<<<<<<< .merge_file_zGfEmm
-<<<<<<< .merge_file_Rjlh16
-- [agents.md](../agents.md)
-=======
 - [AGENTS.md](../AGENTS.md)
->>>>>>> .merge_file_yZjV9P
-=======
-<<<<<<< .merge_file_vj0r2t
-- [agents.md](../agents.md)
-=======
-- [AGENTS.md](../AGENTS.md)
->>>>>>> .merge_file_fF6HQU
->>>>>>> .merge_file_iskk3u
 
 ### Scripts
 - OpenViking Init: `bashscripts/ai/openviking-init.sh`

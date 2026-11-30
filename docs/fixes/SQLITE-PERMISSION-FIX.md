@@ -231,23 +231,7 @@ bash bashscripts/fix-permissions.sh
 - [ ] Add permission fix to deployment docs
 - [ ] Create bash script for permissions
 - [ ] Add to pre-deployment checklist
-<<<<<<< .merge_file_NJjwru
-<<<<<<< .merge_file_KXnk67
-- [ ] Document in agents.md
-=======
 - [ ] Document in AGENTS.md
->>>>>>> .merge_file_3nMwZ1
-=======
-<<<<<<< .merge_file_7iXIXu
-- [ ] Document in agents.md
-=======
-<<<<<<< .merge_file_ysIJFI
-- [ ] Document in agents.md
-=======
-- [ ] Document in AGENTS.md
->>>>>>> .merge_file_DzWx0x
->>>>>>> .merge_file_L7enzG
->>>>>>> .merge_file_qdqU2n
 
 ---
 

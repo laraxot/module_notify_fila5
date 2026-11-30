@@ -56,23 +56,5 @@ return [
 ```
 
 ### Riferimenti
-<<<<<<< .merge_file_LARSEx
-<<<<<<< .merge_file_EL4DNk
-=======
-<<<<<<< .merge_file_O1aoqG
-- [TRANSLATION_KEYS_RULES.md](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
-- [TRANSLATION_KEYS_BEST_PRACTICES.md](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md) 
-=======
-<<<<<<< .merge_file_Wp9hJU
->>>>>>> .merge_file_sqHbq3
-- [TRANSLATION_KEYS_RULES.md](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
-- [TRANSLATION_KEYS_BEST_PRACTICES.md](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md) 
-=======
 - [TRANSLATION_KEYS_RULES.md](../../Lang/docs/translation_keys_rules.md)
 - [TRANSLATION_KEYS_BEST_PRACTICES.md](../../Lang/docs/translation_keys_best_practices.md) 
-<<<<<<< .merge_file_LARSEx
->>>>>>> .merge_file_lL8jOM
-=======
->>>>>>> .merge_file_mS0qaA
->>>>>>> .merge_file_aTyTeh
->>>>>>> .merge_file_sqHbq3

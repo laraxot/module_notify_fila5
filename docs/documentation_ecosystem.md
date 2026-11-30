@@ -274,19 +274,7 @@ Xot (Core) ◄──────────────────────
 | Send notifications | [Notify Docs](../laravel/Modules/Notify/docs/) | [Channels](../laravel/Modules/Notify/docs/guides/) | Examples |
 | Track changes | [Activity Docs](../laravel/Modules/Activity/docs/) | [Audit Trail](../laravel/Modules/Activity/docs/guides/) | Examples |
 | Code standards | [CLAUDE.md](../laravel/CLAUDE.md) | [Copilot Inst.](../../.github/copilot-instructions.md) | Review |
-<<<<<<< .merge_file_jD2cmd
-<<<<<<< .merge_file_AuJB5a
-| Architecture | [Architecture](ARCHITECTURE-DIAGRAMS.md) | [Design Comuni](../laravel/Themes/Sixteen/docs/design-comuni/) | Deep dive |
-=======
 | Architecture | [Architecture](architecture-diagrams.md) | [Design Comuni](../laravel/Themes/Sixteen/docs/design-comuni/) | Deep dive |
->>>>>>> .merge_file_VR4imC
-=======
-<<<<<<< .merge_file_KdIorY
-| Architecture | [Architecture](ARCHITECTURE-DIAGRAMS.md) | [Design Comuni](../laravel/Themes/Sixteen/docs/design-comuni/) | Deep dive |
-=======
-| Architecture | [Architecture](architecture-diagrams.md) | [Design Comuni](../laravel/Themes/Sixteen/docs/design-comuni/) | Deep dive |
->>>>>>> .merge_file_TVvF4R
->>>>>>> .merge_file_chQhte
 
 ---
 
@@ -561,23 +549,9 @@ Connected Via:
 ### For Developers
 
 1. Start: [Copilot Instructions](../../.github/copilot-instructions.md)
-<<<<<<< .merge_file_jD2cmd
-<<<<<<< .merge_file_AuJB5a
-=======
-<<<<<<< .merge_file_KdIorY
->>>>>>> .merge_file_chQhte
-2. Understand: [Architecture Diagrams](ARCHITECTURE-DIAGRAMS.md)
-3. Explore: [Module Index](MODULE_DOCS_INDEX.md) or [Theme Index](THEMES_DOCUMENTATION_INDEX.md)
-4. Deep Dive: Relevant module/theme 00-INDEX.md
-=======
 2. Understand: [Architecture Diagrams](architecture-diagrams.md)
 3. Explore: [Module Index](module_docs_index.md) or [Theme Index](themes_documentation_index.md)
 4. Deep Dive: Relevant module/theme 00-index.md
-<<<<<<< .merge_file_jD2cmd
->>>>>>> .merge_file_VR4imC
-=======
->>>>>>> .merge_file_TVvF4R
->>>>>>> .merge_file_chQhte
 5. Implement: Using guides and examples
 6. Validate: Against CLAUDE.md standards
 
