@@ -90,7 +90,11 @@ ADR: 4. Con conferma automatica (test o comando eseguibile da `laravel/`): 3. AD
 - `laravel/config/notify-env.php:18` riporta `noreply@fixcity.eu` come default del mittente e sovrascrive il default neutro del modulo (ADR 0002).
 - Riscrivere i due test obsoleti di `SendNotificationActionTest.php` (righe 94 e 115) e aggiungere un test sull'isolamento dei canali (ADR 0003).
 - Un limite di frequenza sulle due rotte dei webhook (ADR 0004, debito dichiarato).
+<<<<<<< HEAD
 - Le copie senza numero (`mail-delivery-outcomes-are-events.md`, `notify-config-is-centralized.md`, `notify-owns-delivery-contract.md`, `webhooks-authenticate-with-a-token-in-the-path.md`) risultano cancellate nell'albero di lavoro (`git status` del 2026-11-26): il numerato è l'unico ADR.
+=======
+- Le copie senza numero (`mail-delivery-outcomes-are-events.md`, `webhooks-authenticate-with-a-token-in-the-path.md`) erano duplicate dei canonici numerati e sono state eliminate; il file `NNNN-` è l'unico ADR per decisione.
+>>>>>>> laraxot/dev
 - `0000-template.md` è il modello, non una decisione.
 
 ## Decisioni precedenti (formato libero, non ancora ADR)
@@ -98,3 +102,15 @@ ADR: 4. Con conferma automatica (test o comando eseguibile da `laravel/`): 3. AD
 - [Consolidamento migrazioni notification_logs](../wiki/decisions/notification-logs-migration-consolidation.md) — lo schema del modello `NotificationLog` vince sulle due migrazioni duplicate.
 - [Consolidamento delle Action SMS](../wiki/index.md) — nota deprecata.
 - [Consolidamento delle Action SMS (copia con trattino finale)](../wiki/index.md) — nota deprecata.
+<<<<<<< HEAD
+=======
+
+## Harness minimo: ownership, evidenza e recupero (2026-11-27)
+
+Questo indice appartiene a **module_notify_fila5**: ogni decisione su codice, dominio o tema va nell'ADR del package owner; il root registra soltanto i vincoli di composizione. Un ADR richiede una scelta reale con alternative e conseguenze, più una **Conferma** ripetibile (oppure la dichiarazione esplicita che manca). Non creare ADR fittizi per riempire un indice.
+
+- [Confine LaravelDay/harness Xot](https://github.com/laraxot/module_xot_fila5/blob/dev/docs/adr/0042-laravel-day-harness-adoption-boundary.md); [ownership root](https://github.com/laraxot/base_ptvx_fila5/blob/dev/docs/adr/0001-harness-minimo-e-ownership.md).
+- **BMAD**: la story owner-local conserva `scope`, `must_not_change`, `evidence`, `approval_required` nei cambi rischiosi.
+- **ECC**: nessun marker di merge; distinguere la prova eseguita dal semplice riferimento a un test; se la conferma non è disponibile segnare `non eseguita`.
+- **Second Brain**: QMD/Graphify e `.harness/memory/{facts,lessons}.md` sono puntatori a evidenza datata, non copie degli ADR. [Runbook](https://github.com/laraxot/base_ptvx_fila5/blob/dev/docs/harness/README.md) · [Rollout #15](https://github.com/laraxot/base_ptvx_fila5/issues/15).
+>>>>>>> laraxot/dev

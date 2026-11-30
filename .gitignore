@@ -1,3 +1,23 @@
+<<<<<<< HEAD
+=======
+
+._*
+agentdb.rvf
+archive/
+audit-coverage/
+# --- Audit coverage bridge (never commit) ---
+*.backup
+*.backup.*
+*.lock
+# --- Backup files ---
+*.bak
+*.bakcup
+/build/
+# --- Build & compiled ---
+*.cache
+cache/
+# --- Cache & temporary ---
+>>>>>>> laraxot/dev
 # Deduplicated .gitignore - generated from original
 
 ._*
@@ -93,6 +113,46 @@ database/Factories_old/
 database/Migrations_old/
 database_old/
 database/Seeders_old/
+<<<<<<< HEAD
+=======
+# --- Dependencies & packages ---
+.devcontainer/
+# --- Development tools / quality configs (forbidden at module root) ---
+/dist/
+_docs/
+docs/archive/
+docs/cache/
+docs/phpstan/
+.DS_Store
+.DS_Store?
+ehthumbs.db
+# --- End of NOTIFY .gitignore ---
+.env
+.env.*
+!.env.example
+# --- Environment & configuration ---
+error_log
+*.fila2
+.git-blame-ignore-revs
+.git-rewrite/
+# --- Git specific ---
+# Grouped, deduped. See docs/wiki/rules/module-theme-root-cleanup.md
+Homestead.json
+Homestead.yaml
+/.idea
+# --- IDE / dev folders (personal, never commit) ---
+*.jar
+lang/lang/
+# LARAXOT MODULE: NOTIFY — .gitignore (organized)
+legacy/
+lerna-debug.log*
+*.log
+# --- Log files ---
+# --- Module specific ---
+*.new
+/node_modules/
+notification_test_data.json
+>>>>>>> laraxot/dev
 .devcontainer/
 /dist/
 _docs/
@@ -155,6 +215,10 @@ npm-debug.log*
 *.old*
 *.old1
 *.old2
+<<<<<<< HEAD
+=======
+# --- Old directories (legacy cleanup) ---
+>>>>>>> laraxot/dev
 .opencode/
 *.orig
 package-lock.json
@@ -214,6 +278,14 @@ phpstan*
 .phpunit.result.cache
 phpunit.xml
 phpunit.xml.dist
+<<<<<<< HEAD
+=======
+# --- Project scratch ---
+rector.php
+*.rej
+resources/views/Components_old/
+# --- Second brain: docs/archive never tracked ---
+>>>>>>> laraxot/dev
 .qwen/
 rector.php
 *.rej
@@ -225,6 +297,12 @@ storage/notifications/
 storage/queue/
 *.swo
 *.swp
+<<<<<<< HEAD
+=======
+# --- System files ---
+test_notifications.sql
+tests/AuditCoverage/
+>>>>>>> laraxot/dev
 test_notifications.sql
 test-results/
 tests/AuditCoverage/
@@ -244,6 +322,23 @@ v8-compile-cache-*
 yarn-error.log*
 yarn.lock
 *:Zone.Identifier
+<<<<<<< HEAD
+=======
+# graphify-out: generated AST/knowledge graph — never commit (no git-lfs; rebuild with graphify update)
+graphify-out/
+.claude/
+.claude-audit/
+test-results/
+notify.code-workspace
+
+# module-root-hygiene (story module-root-hygiene)
+/.github/skills/
+/.github/ISSUE_CONTENT/
+/.github/agents/
+docs/graphify
+resources/lang
+.github/issue_content/
+>>>>>>> laraxot/dev
 # ...ma le story/doc phpstan del modulo restano tracciabili
 !docs/**/phpstan*.md
 !docs/**/phpstan*.story.md
@@ -271,7 +366,10 @@ rector.php
 lang/lang/
 resources/lang
 
+<<<<<<< HEAD
 <<<<<<< .merge_file_jjQvFb
+=======
+>>>>>>> laraxot/dev
 # Tooling/configurazione locale (module-theme-root-hygiene)
 .agents/
 .codex/
@@ -279,10 +377,16 @@ resources/lang
 .qwen/
 .php-cs-fixer.php
 .php-cs-fixer.dist.php
+<<<<<<< HEAD
+=======
+.github/ISSUE_CONTENT/
+.github/agents/
+>>>>>>> laraxot/dev
 
 # screenshot di comparazione visiva (artefatti locali)
 docs/project/visual-comparison/
 docs/visual-comparison/
+<<<<<<< HEAD
 =======
 # --- Output generati ---
 graphify-out/
@@ -298,6 +402,15 @@ docs/**/wiki-archive/
 docs/**/historical/
 
 # No docs archive folders — restore via Git only (Xot ADR 0041)
+=======
+tests/coverage-*.*
+docs/screenshots/
+
+# --- Output generati ---
+graphify-out/
+
+# Niente cartelle di backup/archivio in docs: lo storico e' git (ADR Xot 0041)
+>>>>>>> laraxot/dev
 docs/archivio/
 docs/**/archivio/
 docs/archive/
@@ -312,8 +425,14 @@ docs/backup/
 docs/**/backup/
 docs/backups/
 docs/**/backups/
+<<<<<<< HEAD
 .docs-archive/
 >>>>>>> .merge_file_8lqfg9
+=======
+docs/**/*backup*/
+docs/**/wiki-archive/
+.docs-archive/
+>>>>>>> laraxot/dev
 
 # Indice vettoriale locale (non versionare)
 ruvector.db

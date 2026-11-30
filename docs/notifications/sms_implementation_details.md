@@ -188,6 +188,11 @@ $user->notify(new AppointmentReminder($appointment));
 
 ## Implementazione con Provider Italiani
 
+<<<<<<< HEAD
+=======
+### SMSHosting
+
+>>>>>>> laraxot/dev
 #### Installazione
 
 SMSHosting non ha un canale di notifica Laravel ufficiale, quindi creiamo un canale personalizzato con Queueable Actions.
@@ -334,8 +339,17 @@ class SMSHostingMessage
 }
 ```
 
+<<<<<<< HEAD
 Telcob offre un servizio SMS con API REST. Implementiamo l'invio usando le Queueable Actions di Spatie.
 
+=======
+### Telcob
+
+Telcob offre un servizio SMS con API REST. Implementiamo l'invio usando le Queueable Actions di Spatie.
+
+#### Creazione Queueable Action
+
+>>>>>>> laraxot/dev
 ```php
 namespace Modules\Notify\Actions\SMS;
 
@@ -798,6 +812,11 @@ class ConsentLog extends Model
 
 - [MULTI_CHANNEL_NOTIFICATIONS.md](multi_channel_notifications.md)
 - [SMS_PROVIDER_CONFIGURATION.md](./SMS_PROVIDER_CONFIGURATION.md)
+<<<<<<< HEAD
+=======
+- [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](./NOTIFICATIONS_IMPLEMENTATION_GUIDE.md)
+- [TELEGRAM_NOTIFICATIONS_GUIDE.md](./TELEGRAM_NOTIFICATIONS_GUIDE.md)
+>>>>>>> laraxot/dev
 - [SMS_PROVIDER_CONFIGURATION.md](./sms_provider_configuration.md)
 - [NOTIFICATIONS_IMPLEMENTATION_GUIDE.md](notifications_implementation_guide.md)
 - [TELEGRAM_NOTIFICATIONS_GUIDE.md](telegram_notifications_guide.md)
