@@ -125,6 +125,7 @@ class SendTelegramPage extends XotBasePage
         }
     }
 
+    /** @return array<int|string, string|Schema> */
     protected function getForms(): array
     {
         return [

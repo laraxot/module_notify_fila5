@@ -1,15 +1,13 @@
 ---
-title: " template"
 type: contract
 status: proposed
 action: <FQCN>
-created: 2026-11-23
-updated: 2026-11-23
 ---
 
 # <operazione> — contratto comportamentale
 
 Classe o superficie: `<FQCN>`  
+Sorgente: `app/<path>.php`  
 Riferimento nel codice: `@contract docs/contracts/<file>.md`
 
 ## Input
@@ -24,9 +22,10 @@ Riferimento nel codice: `@contract docs/contracts/<file>.md`
 
 | ID | Regola | Verifica |
 |---|---|---|
-| `<MODULE>-INV-1` | <regola che deve restare vera> | <test o controllo ripetibile> |
+| `NOTIFY-<AREA>-INV-1` | <regola che deve restare vera> | <test o controllo ripetibile> |
 
-Gli ID sono stabili: un test Pest li usa come `group` (`--group=<MODULE>-INV-1`).
+Gli ID sono stabili: un test Pest li usa come `group` (`--group=NOTIFY-<AREA>-INV-1`);
+senza test il group resta `—` (debito dichiarato).
 
 ## Effetti collaterali
 
@@ -39,4 +38,3 @@ Gli ID sono stabili: un test Pest li usa come `group` (`--group=<MODULE>-INV-1`)
 ## Non fa
 
 - <confine esplicito del contratto>
-
