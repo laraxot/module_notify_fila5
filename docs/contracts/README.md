@@ -150,9 +150,6 @@ Invarianti senza test con group (da scrivere, o da annotare con `->group('<ID>')
 - [INDEX.md](INDEX.md) — tabella operativa operazione, contratto, classe, invarianti; copertura e backlog.
 - [index.md](index.md) — inventario machine-readable dei file di contratto.
 - [Template di contratto](_template.md) — scheletro con le sei sezioni e la tabella degli invarianti, da copiare per una nuova Action.
-<<<<<<< HEAD
-=======
-
 ## Harness minimo: ownership, evidenza e recupero (2026-11-27)
 
 I contratti di **module_notify_fila5** restano accanto alle Action, interfacce o superfici di questo package; root e Xot definiscono lo standard, non copiano le promesse. Un contratto comportamentale esplicita **Input, Output, Invarianti, Effetti collaterali, Errori, Non fa**; ogni ID di invariante punta a un group Pest effettivo oppure segnala `non dimostrata`. Se esiste la classe, il docblock deve rimandare al file con `@contract` e `@see`; per temi senza classi PHP non inventare Action/contratti.
@@ -166,4 +163,3 @@ I contratti di **module_notify_fila5** restano accanto alle Action, interfacce o
 I seguenti file **esistono nel repository su `dev`** e non erano tutti collegati nel ramo d'indice più recente. Sono preservati come puntatori documentali; il loro stato di approvazione, la copertura e l'eventuale sostituzione con ADR numerati devono essere verificati nell'owner. Nessuna prova di esecuzione è implicita.
 
 - [HandleMailjetEventsAction](./handle-mailjet-events-action.md)
->>>>>>> laraxot/dev

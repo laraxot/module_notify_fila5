@@ -106,6 +106,7 @@ class SendTelegram extends XotBasePage
         Notification::route('telegram', $data['recipient'])->notify(new TelegramNotification($message));
     }
 
+    /** @return array<int|string, string|Schema> */
     protected function getForms(): array
     {
         return [

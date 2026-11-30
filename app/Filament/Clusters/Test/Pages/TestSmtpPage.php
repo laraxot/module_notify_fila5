@@ -105,6 +105,7 @@ class TestSmtpPage extends XotBasePage
             ->send();
     }
 
+    /** @return array<int|string, string|Schema> */
     protected function getForms(): array
     {
         return ['emailForm'];
