@@ -62,6 +62,7 @@ class TestSmtpPage extends XotBasePage
                     TextInput::make('port')->numeric()->default(Arr::get($smtpConfig, 'port')),
                     TextInput::make('username')->default(Arr::get($smtpConfig, 'username')),
                     // Il segreto SMTP non viene mai precompilato nel browser: va digitato per il test.
+                    // Non usare ->default() né fill() sulla password (base_quaeris_fila5#284).
                     TextInput::make('password')->password()->revealable(),
                     // Laravel 11+ usa `scheme`, le config legacy `encryption`.
                     TextInput::make('encryption')->default(Arr::get($smtpConfig, 'scheme', Arr::get($smtpConfig, 'encryption'))),
@@ -93,10 +94,6 @@ class TestSmtpPage extends XotBasePage
         $data = $this->emailForm->getState();
         $smtp = SmtpData::from($data);
         $emailData = EmailData::from($data);
-        // dddx([
-        //    'a' => $emailData,
-        // 'b' => EmailData::make(),
-        // ]);
         $smtp->send($emailData);
 
         Notification::make()
@@ -136,9 +133,11 @@ class TestSmtpPage extends XotBasePage
         Assert::isArray($mail_config = config('mail'));
         Assert::isArray($smtpConfig = Arr::get($mail_config, 'mailers.smtp'));
 
-        // Convertiamo l'array generico in un array<string, mixed>
+        // Solo campi non-segreto. La password resta vuota e va digitata a mano (#284).
+        $safeConfig = Arr::except($smtpConfig, ['password', 'pass', 'secret']);
+
         $typedConfig = [];
-        foreach ($smtpConfig as $key => $value) {
+        foreach ($safeConfig as $key => $value) {
             if (is_string($key)) {
                 $typedConfig[$key] = $value;
             }
