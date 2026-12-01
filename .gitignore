@@ -196,19 +196,9 @@ resources/lang
 .github/ISSUE_CONTENT/
 .github/agents/
 
-# screenshot di comparazione visiva (artefatti locali)
-# --- Output generati ---
-
-# Niente cartelle di backup/archivio in docs: lo storico e' git (ADR Xot 0041)
-
-# No docs archive folders — restore via Git only (Xot ADR 0041)
-
-# --- Output generati ---
-
-# Niente cartelle di backup/archivio in docs: lo storico e' git (ADR Xot 0041)
-
-# Indice vettoriale locale (non versionare)
+tests/graphify-out/
+docs/project/visual-comparison/
+docs/visual-comparison/
 ruvector.db
-# Dipendenze: mai nel repo di un modulo/tema, a qualsiasi profondita' (ADR Xot 0044)
 node_modules/
 vendor/
