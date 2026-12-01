@@ -130,6 +130,34 @@ class TestSmtpPage extends XotBasePage
 
     protected function fillForms(): void
     {
+        $this->emailForm->fill($this->smtpFormState());
+    }
+
+    /**
+     * La configurazione SMTP con cui si precompila il form, senza i segreti.
+     *
+     * Sta in un metodo proprio, e non dentro `fillForms()`, perche' e' l'unica parte
+     * verificabile senza montare un pannello Filament: `TestSmtpPagePasswordNotPrefilledTest`
+     * la chiama direttamente, senza database. Un primo tentativo di test via Livewire
+     * moriva sul ruolo `super-admin` e sulle tabelle dei permessi assenti nei database di
+     * test — un test che muore sull'ambiente non sorveglia l'invariante.
+     *
+     * I segreti NON entrano nello stato del form. Il campo `password` non ha
+     * `->default()` proprio per questo (vedi il commento in `emailForm()`), ma quella
+     * precauzione da sola non bastava: `fill()` scrive lo stato di OGNI chiave che gli si
+     * passa, e `mail.mailers.smtp` contiene `password` (da `MAIL_PASSWORD`). Il segreto
+     * arrivava nello stato Livewire da qui, e `->revealable()` lo mostrava in chiaro con
+     * un clic: e' cosi' che e' finito in uno screenshot pubblicato su tre repository
+     * pubblici (base_quaeris_fila5#284).
+     *
+     * Lo stato Livewire non e' un posto privato: viaggia al browser a ogni update e
+     * finisce in qualunque cattura dello schermo, log del browser o sessione condivisa.
+     * Una password che serve solo al momento dell'invio si digita.
+     *
+     * @return array<string, mixed>
+     */
+    private function smtpFormState(): array
+    {
         Assert::isArray($mail_config = config('mail'));
         Assert::isArray($smtpConfig = Arr::get($mail_config, 'mailers.smtp'));
 
@@ -143,6 +171,6 @@ class TestSmtpPage extends XotBasePage
             }
         }
 
-        $this->emailForm->fill($typedConfig);
+        return $typedConfig;
     }
 }
