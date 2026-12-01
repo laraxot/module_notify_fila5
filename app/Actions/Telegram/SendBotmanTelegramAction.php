@@ -8,7 +8,7 @@ use Exception;
 use GuzzleHttp\Client;
 use GuzzleHttp\Exception\ClientException;
 use Illuminate\Support\Facades\Log;
-use Modules\Notify\Contracts\TelegramProviderActionInterface;
+use Modules\Notify\Contracts\TelegramProviderActionContract;
 use Modules\Notify\Datas\TelegramData;
 use Modules\Xot\Actions\Cast\SafeIntCastAction;
 use Spatie\QueueableAction\QueueableAction;
@@ -21,7 +21,7 @@ use function Safe\json_encode;
  *
  * @contract docs/contracts/send-botman-telegram-action.md
  */
-final class SendBotmanTelegramAction implements TelegramProviderActionInterface
+final class SendBotmanTelegramAction implements TelegramProviderActionContract
 {
     use QueueableAction;
 
