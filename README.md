@@ -25,10 +25,6 @@ lo installa e decide quali canali abilitare, quali template usare e come
 personalizzare testi e layout. Il branding, i ruoli e la configurazione restano
 nell'app ospite.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/laraxot/module_notify_fila5/dev/docs/test-smtp-page.jpg" width="880" alt="Pagina di test SMTP del modulo Notify">
-</p>
-
 [![PHP](https://img.shields.io/badge/PHP-%5E8.4-777BB4.svg)](composer.json)
 [![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20.svg)](https://laravel.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
