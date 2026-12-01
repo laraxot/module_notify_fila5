@@ -137,27 +137,8 @@ class TestSmtpPage extends XotBasePage
      * La configurazione SMTP con cui si precompila il form, senza i segreti.
      *
      * Sta in un metodo proprio, e non dentro `fillForms()`, perche' e' l'unica parte
-<<<<<<< .merge_file_q6UAj3
      * che si possa verificare senza montare un pannello Filament: il test
      * `TestSmtpPagePasswordNotPrefilledTest` la chiama direttamente, senza database.
-=======
-     * verificabile senza montare un pannello Filament: `TestSmtpPagePasswordNotPrefilledTest`
-     * la chiama direttamente, senza database. Un primo tentativo di test via Livewire
-     * moriva sul ruolo `super-admin` e sulle tabelle dei permessi assenti nei database di
-     * test — un test che muore sull'ambiente non sorveglia l'invariante.
-     *
-     * I segreti NON entrano nello stato del form. Il campo `password` non ha
-     * `->default()` proprio per questo (vedi il commento in `emailForm()`), ma quella
-     * precauzione da sola non bastava: `fill()` scrive lo stato di OGNI chiave che gli si
-     * passa, e `mail.mailers.smtp` contiene `password` (da `MAIL_PASSWORD`). Il segreto
-     * arrivava nello stato Livewire da qui, e `->revealable()` lo mostrava in chiaro con
-     * un clic: e' cosi' che e' finito in uno screenshot pubblicato su tre repository
-     * pubblici (base_quaeris_fila5#284).
-     *
-     * Lo stato Livewire non e' un posto privato: viaggia al browser a ogni update e
-     * finisce in qualunque cattura dello schermo, log del browser o sessione condivisa.
-     * Una password che serve solo al momento dell'invio si digita.
->>>>>>> .merge_file_b97yZB
      *
      * @return array<string, mixed>
      */
@@ -166,7 +147,6 @@ class TestSmtpPage extends XotBasePage
         Assert::isArray($mail_config = config('mail'));
         Assert::isArray($smtpConfig = Arr::get($mail_config, 'mailers.smtp'));
 
-<<<<<<< .merge_file_q6UAj3
         // I segreti NON entrano nello stato del form.
         //
         // Il campo `password` del form non ha `->default()` proprio per questo (vedi il
@@ -184,9 +164,6 @@ class TestSmtpPage extends XotBasePage
         // Lo stato Livewire non e' un posto privato: viaggia al browser a ogni update e
         // finisce in qualunque cattura dello schermo, log del browser o sessione
         // condivisa. Una password che serve solo al momento dell'invio si digita.
-=======
-        // Solo campi non-segreto. La password resta vuota e va digitata a mano (#284).
->>>>>>> .merge_file_b97yZB
         $safeConfig = Arr::except($smtpConfig, ['password', 'pass', 'secret']);
 
         $typedConfig = [];
