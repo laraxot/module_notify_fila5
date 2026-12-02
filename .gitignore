@@ -315,3 +315,4 @@ docs/visual-comparison/
 ruvector.db
 node_modules/
 vendor/
+.github/discussions-queue/
