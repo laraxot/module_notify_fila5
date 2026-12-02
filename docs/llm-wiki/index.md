@@ -4,11 +4,7 @@ type: index
 tags: [notify, docs, llm-wiki]
 module: Notify
 created: 2026-07-20
-<<<<<<< HEAD
-updated: 2026-11-23
-=======
 updated: 2026-07-20
->>>>>>> laraxot/dev
 qmd: "notify documentazione llm wiki index notify module wiki index index readme frontmatter qmd search"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -66,11 +62,7 @@ _No troubleshooting pages created yet_
 ### Related Project Concepts
 
 - [Laraxot Architecture](../../docs/wiki/concepts/laraxot-architecture.md)
-<<<<<<< HEAD
-- [Actions Over Services](../../docs/wiki/concepts/0017-actions-over-services.md)
-=======
 - [Actions Over Services](../../docs/wiki/concepts/actions-over-services.md)
->>>>>>> laraxot/dev
 - [PHPStan Level 10](../../docs/wiki/concepts/phpstan-level10.md)
 
 ## Module's Role in Project

@@ -120,30 +120,18 @@ body:
         - **Documentation Team**: Created comprehensive docs ✅
 
         **For Other Agents**:
-<<<<<<< HEAD
         - See coordination log: `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
         - Add your tests to: `docs/github/sync-remote-repo-test-plan-3.md`
-=======
-        - See coordination log: `bashscripts/docs/git/sync_remote_repo_coordination.md`
-        - Add your tests to: `docs/github/sync_remote_repo_test_plan.md`
->>>>>>> laraxot/dev
         - Use lock file protocol for exclusive work
 
         ---
 
         ## Related Resources
 
-<<<<<<< HEAD
         - **Test Plan**: `docs/github/sync-remote-repo-test-plan-3.md`
         - **Script**: `bashscripts/git/subtrees/sync_remote_repo.sh`
         - **Workflow**: `.github/workflows/sync-remote-repo.yml`
         - **Coordination Log**: `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
-=======
-        - **Test Plan**: `docs/github/sync_remote_repo_test_plan.md`
-        - **Script**: `bashscripts/git/subtrees/sync_remote_repo.sh`
-        - **Workflow**: `.github/workflows/sync-remote-repo.yml`
-        - **Coordination Log**: `bashscripts/docs/git/sync_remote_repo_coordination.md`
->>>>>>> laraxot/dev
         - **Troubleshooting**: `bashscripts/docs/git/TROUBLESHOOTING.md`
 
         ---
