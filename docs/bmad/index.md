@@ -3,11 +3,6 @@ title: Notify — indice BMAD
 type: index
 tags: [docs, bmad, notify]
 qmd: "Notify indice BMAD documentazione"
-<<<<<<< HEAD
-created: 2026-11-23
-updated: 2026-11-23
-=======
->>>>>>> laraxot/dev
 ---
 
 # Notify — indice BMAD
@@ -34,8 +29,4 @@ La documentazione nuova va in `docs/bmad/`; le raccolte storiche restano referen
 
 ## Audit
 
-<<<<<<< HEAD
-- [Audit approfondito 2026-11-16](./audits/notify-audit.md) · [ECC](../ecc/00-index.md) · [Story audit](stories/0012-module-bmad-audit.story.md)
-=======
 - [Audit approfondito 2026-11-16](./audits/notify-audit.md) · [ECC](../ecc/00-index.md) · [Story audit](./stories/module-bmad-audit.story.md)
->>>>>>> laraxot/dev

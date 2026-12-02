@@ -5,11 +5,7 @@ module: Notify
 status: active
 tags: [contracts, actions, interfaces, notify]
 created: 2026-11-18
-<<<<<<< HEAD
-updated: 2026-11-24
-=======
 updated: 2026-11-26
->>>>>>> laraxot/dev
 qmd: "notify contracts readme azioni invarianti pest group notifiche invio"
 ---
 
@@ -18,13 +14,8 @@ qmd: "notify contracts readme azioni invarianti pest group notifiche invio"
 Cosa promette la superficie pubblica di Notify: le Action che scrivono dati, chiamano servizi esterni o hanno effetti collaterali,
 e le interfacce (`app/Contracts`). Un contratto descrive il comportamento promesso da una Action che invia comunicazioni ai
 destinatari (dati personali: email, telefono) o scrive lo stato delle notifiche.
-<<<<<<< HEAD
-Regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`; standard: `Modules/Xot/docs/contracts/contract-authoring-standard.md`;
-governance: `Modules/Xot/docs/adr/0012-behavioral-contract-governance.md`.
-=======
 Regola e governance: `Modules/Xot/docs/adr/0012-behavioral-contract-governance.md` e
 `Modules/Xot/docs/adr/0011-contract-docblock-reference.md`; standard: `Modules/Xot/docs/contracts/README.md`.
->>>>>>> laraxot/dev
 
 ## Metodo Harness
 
@@ -34,33 +25,18 @@ Ogni invariante ha un ID stabile; il test Pest corrispondente usa lo stesso ID c
 `NOTIFY-<OPERAZIONE>-INV-<N>`; il formato breve `NOTIFY-INV-N` resta nella tabella di [INDEX](index.md). La classe
 implementatrice deve contenere `@contract docs/contracts/<file>.md`; contratto, codice e test cambiano nello stesso commit.
 
-<<<<<<< HEAD
-Cosa promettono le Action di Notify che parlano con l'esterno o scrivono dati: i due webhook dei fornitori email (esiti Mailjet,
-posta in arrivo) e l'invio multicanale da template. Con un group Pest si lancia
-`vendor/bin/pest Modules/Notify/tests --group=<ID>`; un `—` nella colonna Group è debito dichiarato.
-=======
 Cosa promettono le Action di Notify che parlano con l'esterno o scrivono dati: orchestrazione da template, webhook dei
 provider email (esiti Mailjet, posta in arrivo), invio mail/SMS/push/Telegram/WhatsApp verso i gateway configurati.
 Con un group Pest si lancia `vendor/bin/pest Modules/Notify/tests --group=<ID>`; una cella «— (non dimostrato)» nella colonna
 Group Pest del contratto è debito dichiarato.
->>>>>>> laraxot/dev
 
 Quando leggerli: prima di chiamare, modificare o imitare una di queste Action, e prima di aggiungere un fornitore o un canale.
 Le interfacce di `app/Contracts` (SMS, Telegram, WhatsApp, push) non hanno ancora un documento qui.
 
-<<<<<<< HEAD
-Formato e regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`.
-
-## Contratto di comportamento di un'Action
-
-Un file per Action, nome in kebab-case della classe (`create-ticket-action.md`), frontmatter `type: contract` e
-`action: <FQCN>`, e queste sei sezioni nell'ordine:
-=======
 ## Contratto di comportamento di un'Action
 
 Un file per Action, nome in kebab-case della classe (`create-ticket-action.md`), frontmatter `type: contract` e
 `action: <FQCN>` (es. `Modules\Notify\Actions\...`), e queste sei sezioni nell'ordine:
->>>>>>> laraxot/dev
 
 ```markdown
 ## Input
@@ -77,34 +53,6 @@ contratto nello stesso commit.
 
 ## Contratti
 
-<<<<<<< HEAD
-- [HandleMailjetEventsAction](handle-mailjet-events-action.md) — webhook degli esiti Mailjet → evento `MailDeliveryEventReceived`; 4 invarianti, tutte con group.
-- [ProcessInboundMailAction](process-inbound-mail-action.md) — webhook della posta in arrivo → `inbound_emails` + `.eml` su disco; 4 invarianti, 1 con group.
-- [SendNotificationAction](send-notification-action.md) — invio da template su `mail`, `database`, `sms`; invarianti `NOTIFY-SEND-INV-<N>` nel contratto, debito dichiarato sui test.
-- [ModelWithStatusContract](modelwithstatuscontract.md) — rinvio all'interfaccia di Xot `Modules\Xot\Contracts\ModelWithStatusContract` (gestione degli stati via Spatie Model Status); nota legacy (`type: note`, `status: draft`), non è un contratto di comportamento di Notify e non segue il formato a sei sezioni.
-
-## Indice e template
-
-- [INDEX](index.md) — tabella operativa operazione, contratto, classe, invarianti; copertura e backlog.
-- [Template di contratto](template.md) — scheletro con le sei sezioni e la tabella degli invarianti, da copiare per una nuova Action.
-
-Un contract descrive il comportamento promesso da una Action che invia comunicazioni ai destinatari (dati personali: email, telefono) o scrive lo stato delle notifiche.
-Standard: `Modules/Xot/docs/contracts/contract-authoring-standard.md`; governance: `Modules/Xot/docs/adr/0012-behavioral-contract-governance.md`.
-
-## Formato
-
-- Frontmatter con `type: contract` e `action: "Modules\\Notify\\Actions\\..."`.
-- Sezioni nell'ordine: `## Input`, `## Output`, `## Invarianti`, `## Effetti collaterali`, `## Errori`, `## Non fa`.
-- Invarianti con ID `NOTIFY-<AREA>-INV-<N>`, ciascuno con test Pest `->group('<ID>')`.
-
-## File presenti
-
-- [send-notification-action.md](send-notification-action.md) (`NOTIFY-SEND-INV-1..5`)
-- [modelwithstatuscontract.md](modelwithstatuscontract.md): nota legacy (`type: note`, `status: draft`) che rimanda a `Modules/Xot/app/Contracts/ModelWithStatusContract.php`; non e' un contract di Action e non segue il formato a sei sezioni.
-- `template.md`: modello per i nuovi contract.
-
-Copertura e backlog: [index.md](index.md).
-=======
 54 contratti, uno per Action referenziata da un docblock `@contract`. L'inventario completo con classe e invarianti
 e' in [INDEX.md](INDEX.md); l'elenco file in [index.md](index.md). Riepilogo per area:
 
@@ -215,4 +163,3 @@ I contratti di **module_notify_fila5** restano accanto alle Action, interfacce o
 I seguenti file **esistono nel repository su `dev`** e non erano tutti collegati nel ramo d'indice più recente. Sono preservati come puntatori documentali; il loro stato di approvazione, la copertura e l'eventuale sostituzione con ADR numerati devono essere verificati nell'owner. Nessuna prova di esecuzione è implicita.
 
 - [HandleMailjetEventsAction](./handle-mailjet-events-action.md)
->>>>>>> laraxot/dev
