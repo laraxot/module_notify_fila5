@@ -1,3 +1,23 @@
+
+._*
+agentdb.rvf
+archive/
+audit-coverage/
+# --- Audit coverage bridge (never commit) ---
+*.backup
+*.backup.*
+*.lock
+# --- Backup files ---
+*.bak
+*.bakcup
+/build/
+# --- Build & compiled ---
+*.cache
+cache/
+# --- Cache & temporary ---
+# Deduplicated .gitignore - generated from original
+
+.agents/
 # LARAXOT MODULE: NOTIFY — .gitignore
 # Unione bonificata dei due lati del merge (HEAD + laraxot/dev), dedup e gruppi.
 # Regole: una sezione per tema, nessun marker di conflitto.
@@ -89,6 +109,12 @@ resources/views/Components_old/
 archive/
 audit-coverage/
 legacy/
+database/Factories_old/
+database/Migrations_old/
+database_old/
+database/Seeders_old/
+# --- Dependencies & packages ---
+# --- Development tools / quality configs (forbidden at module root) ---
 _docs/
 docs/archive/
 docs/cache/
@@ -97,6 +123,65 @@ docs/screenshots/
 docs/graphify
 docs/project/visual-comparison/
 docs/visual-comparison/
+# --- End of NOTIFY .gitignore ---
+# --- Environment & configuration ---
+*.fila2
+.git-blame-ignore-revs
+.git-rewrite/
+# --- Git specific ---
+# Grouped, deduped. See docs/wiki/rules/module-theme-root-cleanup.md
+# --- IDE / dev folders (personal, never commit) ---
+*.jar
+lang/lang/
+# LARAXOT MODULE: NOTIFY — .gitignore (organized)
+legacy/
+# --- Log files ---
+# --- Module specific ---
+*.new
+.docs-archive/
+docs/_archive/
+docs/**/_archive/
+docs/**/archive/
+docs/**/archived/
+docs/archived/
+docs/**/archivio/
+docs/archivio/
+docs/**/*backup*/
+docs/**/backup/
+docs/backup/
+docs/**/backups/
+docs/backups/
+docs/graphify
+docs/**/historical/
+docs/historical/
+!docs/**/phpstan*.md
+!docs/**/phpstan*.story.md
+docs/project/visual-comparison/
+docs/screenshots/
+docs/visual-comparison/
+docs/**/wiki-archive/
+/.github/agents/
+/.github/issue_content/
+/.github/ISSUE_CONTENT/
+/.github/skills/
+.git.polluted*
+graphify-out/
+/laravel/
+*.old
+*.old*
+*.old1
+*.old2
+# --- Old directories (legacy cleanup) ---
+*.orig
+.php-cs-fixer.cache
+.php-cs-fixer.dist.php
+.php-cs-fixer.php
+phpinsights.php
+.phpintel
+*.rej
+resources/views/Components_old/
+
+# --- Archivi / scratch locali ---
 
 # --- Coverage / risultati test ---
 tests/AuditCoverage/
@@ -118,10 +203,17 @@ storage/queue/
 .phpstorm.meta.php
 .phpunit.result.cache
 phpinsights.php
+.phpstorm.meta.php
+.phpunit.result.cache
 phpmd*
 phpmd.ruleset.xml
 phpmd.ruleset.xml.bak
 phpstan*
+# BMAD stories/docs named phpstan-* must remain trackable
+!docs/**/phpstan*.md
+!docs/**/phpstan*.story.md
+.phpstorm.meta.php
+.phpunit.result.cache
 # ...ma le story/doc phpstan del modulo restano tracciabili
 !docs/**/phpstan*.md
 !docs/**/phpstan*.story.md
@@ -149,6 +241,19 @@ rector.php
 lang/lang/
 resources/lang
 
+# Tooling/configurazione locale (module-theme-root-hygiene)
+.agents/
+.codex/
+.opencode/
+.qwen/
+.php-cs-fixer.php
+.php-cs-fixer.dist.php
+tests/coverage-*.*
+docs/screenshots/
+.github/ISSUE_CONTENT/
+
+# graphify lanciato su tests/ scrive tests/graphify-out/: output rigenerabile, mai committare
+tests/graphify-out/
 # --- Output generati ---
 graphify-out/
 docs/archivio/
@@ -178,3 +283,35 @@ docs/**/backup/
 docs/backups/
 docs/**/backups/
 .docs-archive/
+phpunit.xml
+phpunit.xml.dist
+# --- Project scratch ---
+rector.php
+# --- Second brain: docs/archive never tracked ---
+resources/lang
+# --- System files ---
+/tests/coverage/
+/tests/*coverage*.xml
+/tests/coverage.xml/
+# graphify-out: generated AST/knowledge graph — never commit (no git-lfs; rebuild with graphify update)
+
+# module-root-hygiene (story module-root-hygiene)
+.github/issue_content/
+# ...ma le story/doc phpstan del modulo restano tracciabili
+
+# --- Git ---
+
+# --- GitHub ---
+
+# --- Laraxot / guardia repo annidati ---
+
+# Tooling/configurazione locale (module-theme-root-hygiene)
+.github/ISSUE_CONTENT/
+.github/agents/
+
+tests/graphify-out/
+docs/project/visual-comparison/
+docs/visual-comparison/
+ruvector.db
+node_modules/
+vendor/
