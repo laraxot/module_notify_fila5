@@ -64,3 +64,14 @@ della milestone. Le issue esistenti vengono assegnate alla milestone pertinente.
   (General). Discussion claude (109) SOSPESE per non duplicare: serve decidere come legarle alle milestone.
 - Progressioni (`provtv/module_progressioni_fila5`): lock copilot-cli 10:20Z + opencode `progressioni_issues.py` attivi,
   20 milestone gia' create (P1-P10, Q1-Q4, M1-M6). claude non interviene (lock).
+
+## Decisione discussion (2026-12-02, delegata dall'utente)
+
+Censimento: 210 discussion. Le 100 `Ideas` di opencode (#534-#668) sono domande vere con contesto e
+opzioni, gia' 10 per ognuna delle 10 milestone aperte (link alla milestone nel corpo). Le 100 `[MSn]`
+(#684-#926) sono un template generico ripetuto ("Allineamento approccio", "Piano di rilascio"...).
+
+- Rinominate le 100 `Ideas` col prefisso `[Qn]` della milestone (le discussion non si collegano alle milestone: la convenzione e' il prefisso).
+- Chiuse (reason OUTDATED, reversibile, non cancellate) le 100 `[MSn]` generiche: rumore senza contenuto, coperte dalle domande tematiche.
+- Nessuna nuova discussion creata da `notify_backlog.py` (guardia `ALLOW_DISC` rimossa): sarebbero doppioni.
+- Le discussion precedenti (#37-#85) restano come sono.
