@@ -56,6 +56,7 @@ class SendSmsPage extends XotBasePage
         $this->fillForms();
     }
 
+    /** @return array<int|string, string|Schema> */
     protected function getForms(): array
     {
         return [

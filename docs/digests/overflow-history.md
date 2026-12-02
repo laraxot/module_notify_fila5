@@ -7,6 +7,7 @@ qmd: "digest ceiling 100 overflow-history"
 
 # Overflow history (ceiling 100)
 
+<<<<<<< HEAD
 Overflow force-cap: 1345 file oltre target 100.
 
 ### `_integration/firebase.md` — firebase
@@ -38,6 +39,173 @@ https://codebrisk.com/blog/check-if-you-can-send-email-via-given-mail-server-in-
 composer require dietercoopman/mailspfchecker
 -------------------------------------------------------------------------------------
 Catch All Sent Email & Show them on La
+=======
+Overflow force-cap: 1685 file oltre target 100.
+
+### `-todo.md` — -todo
+
+
+http://laradevsbd.com/story/laravel-notifications-with-database
+
+
+### `.md` — .md
+
+
+http://laradevsbd.com/story/laravel-notifications-with-database
+
+
+### `.schema/wiki-schema.md` — LLM Wiki Schema
+
+
+# LLM Wiki Schema
+
+Questo documento istruisce l'LLM su come costruire e mantenere la Wiki Knowledge Base secondo il pattern Karpathy.
+
+## Architettura
+
+Il sistema wiki si articola in tre layer:
+
+### Layer 1: Raw Sources (`raw/`)
+- **Posizione**: `docs/raw/` nella root e `docs/raw/` in ogni modulo/tema
+- **Contenuto**: Documenti sorgente grezzi (articoli, paper, RFC, documentazione, note)
+- **Regola**: IMMUTABILI - l'LLM legge ma non modifica mai questi file
+- **Scopo**: Fonte di verità verificabile
+
+### Layer 2: Wiki (`wiki/`)
+- **Posizione**: `docs/wiki/` nella root e `docs/wiki/` in ogni modulo/tema
+- **Contenuto**: File markdown generati e mantenuti dall'LLM
+- **Tipi di pagina**:
+  - `concepts/` - Pagine concetto (pattern, architettura, metodologie)
+
+### `.schema/wiki_schema.md` — LLM Wiki Schema
+
+
+# LLM Wiki Schema
+
+Questo documento istruisce l'LLM su come costruire e mantenere la Wiki Knowledge Base secondo il pattern Karpathy.
+
+## Architettura
+
+Il sistema wiki si articola in tre layer:
+
+### Layer 1: Raw Sources (`raw/`)
+- **Posizione**: `docs/raw/` nella root e `docs/raw/` in ogni modulo/tema
+- **Contenuto**: Documenti sorgente grezzi (articoli, paper, RFC, documentazione, note)
+- **Regola**: IMMUTABILI - l'LLM legge ma non modifica mai questi file
+- **Scopo**: Fonte di verità verificabile
+
+### Layer 2: Wiki (`wiki/`)
+- **Posizione**: `docs/wiki/` nella root e `docs/wiki/` in ogni modulo/tema
+- **Contenuto**: File markdown generati e mantenuti dall'LLM
+- **Tipi di pagina**:
+  - `concepts/` - Pagine concetto (pattern, architettura, metodologie)
+
+### `00-index-1.md` — Documentation Index
+
+
+# Documentation Index
+
+### `BEFORE-AFTER-REPORT.md` — Before/After Report — Notify Module Docs
+
+
+# Before/After Report — Notify Module Docs
+
+## Before
+- docs/ contained: bmad/, legacy/ (447 files), wiki/, rules/, stories/, -integration/, README.md files, images
+- No single docs/README.md with BMAD frontmatter
+- legacy/ mixed with active docs (archive not separated)
+- BMAD frontmatter missing from most .md files
+- No docs-archive-2026/ directory
+
+## After
+- legacy/ moved to docs-archive-2026/legacy/ (447 files preserved)
+- docs/ reduced to active docs only (120 .md files)
+- docs/README.md created with BMAD YAML frontmatter (index type, active status)
+- BMAD YAML frontmatter applied to all remaining .md in docs/
+- Archive isolated; active docs single directory
+
+### `GETTING-STARTED.md` — Getting Started with $MOD
+
+
+# Getting Started with $MOD
+
+## Installation
+
+$MOD is a Laravel module. Enable it:
+
+```bash
+php artisan module:enable $MOD
+php artisan migrate
+```
+
+## Configuration
+
+Configuration is in `config/$MOD.php`. Adjust as needed.
+
+## Basic Usage
+
+See README.md for features and examples.
+
+
+### `PERFECTION-AUDIT.md` — Perfection Audit — Notify Module
+
+
+# Perfection Audit — Notify Module
+
+**Data**: 2026-09-01
+**Scope**: `laravel/Modules/Notify/docs/`
+**Metodo**: BMAD document-project + fix_docs_naming_convention.sh
+
+---
+
+title: "PERFECTION AUDIT"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "PERFECTION AUDIT"
+issues: []
+discussions: []
+## TL;DR
+
+Notify ha **1,516 file .md** (100% uppercase) con **44 stub vuoti**. Secondo modulo più bloat dopo Xot. Tutti i file violano la convenzione `kebab-case.md`. Ogni file è `SOMETHING.md` maiuscolo.
+
+### `PHPSTAN-L10.md` — PHPStan Level 10 Compliance — Notify Module
+
+
+# PHPStan Level 10 Compliance — Notify Module
+
+## Summary
+
+| Aspect | Value |
+|--------|-------|
+| **PHPStan L10** | ✅ 0 errors |
+| **Status** | Complete |
+| **Last verified** | 2026-08-02 |
+| **Module Structure** | ✅ Documented |
+
+## Patterns Applied
+
+### 1. Notification Channels
+```php
+/**
+ * @return array<string, Channel>
+ */
+public function getChannels(): array { }
+
+### `_integration/-repos.md` — _repos
+
+
+# _repos
+
+<!-- Contenuto migrato da _docs/_repos.txt -->
+
+-------------------------------------------------------------
+Add Simple Facet Filtering in Your Laravel Applications
+https://codebrisk.com/blog/add-simple-facet-filtering-in-your-laravel-applications
+composer require mgussekloo/laravel-facet-filter
+-------------------------------------------------------------
+>>>>>>> laraxot/dev
 
 ### `_integration/login.md` — login
 
@@ -56,6 +224,7 @@ composer require spatie/laravel-login-link
 -----------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------
 
+<<<<<<< HEAD
 ### `_integration/notifications.md` — notifications
 
 
@@ -78,6 +247,8 @@ https://codebrisk.com/blog/add-simple-facet-filtering-in-your-laravel-applicatio
 composer require mgussekloo/laravel-facet-filter
 -------------------------------------------------------------
 
+=======
+>>>>>>> laraxot/dev
 ### `_integration/repos.md` — _repos
 
 
@@ -101,6 +272,7 @@ composer require mgussekloo/laravel-facet-filter
 -------------------------------------------------------------
 # _repos
 
+<<<<<<< HEAD
 ### `_integration/telegram.md` — telegram
 
 
@@ -135,6 +307,96 @@ https://levelup.gitconnected.com/how-to-send-whatsapp-messages-with-laravel-ed64
 
 tutorial
 https://medium.com/@snomanali1996/whatsapp-integration-with-laravel-using-twilio-api-9bd8ecd06dbf#id_token=eyJhbGciOiJSUzI1NiIsImtpZCI6ImEzYjc2MmY4NzFjZGIzYmFlMDA0NGM2NDk2MjJmYzEzOTZlZGEzZTMiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL2FjY291bnRzLmdvb2dsZS5jb20iLCJhenAiOiIyMTYyOTYwMzU4MzQtazFrNnFlMDYwczJ0cDJhMmphbTRsamRjbXMwMHN0dGcuYXBwcy5nb29nbGV1c2VyY29udGVudC5jb20iLCJhdWQiOiIyMTYyOTYwMzU4MzQtazFrNnFlMDYwczJ0cDJhMmphbTRsamRjbXMwMHN0dGcuYXBwcy5nb29nbGV1c2VyY29udGVudC5jb20iLCJzdWIiOiIxMTU5MDIwMjQzMjQ3MDkwMzIyMDkiLCJlbWFpbCI6Im1hcmNvLnNvdHRhbmFAZ21haWwuY29tIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsIm5iZiI6MTcxNTg0MzUyMSwibmFtZSI6Ik1hcmNvIFNvdHRh
+=======
+### `_repos.md` — Repos
+
+
+# Repos
+
+-------------------------------------------------------------
+Add Simple Facet Filtering in Your Laravel Applications
+https://codebrisk.com/blog/add-simple-facet-filtering-in-your-laravel-applications
+composer require mgussekloo/laravel-facet-filter
+-------------------------------------------------------------
+
+### `_todo.md` — Todo — risorse esterne
+
+
+# Todo — risorse esterne
+
+Elenco di collegamenti migrato da un file `.txt`; URL deduplicati.
+
+- <http://laradevsbd.com/story/laravel-notifications-with-database>
+
+### `absolute_completion.md` — 🏆 FIXCITY - COMPLETAMENTO ASSOLUTO 100%
+
+
+# 🏆 FIXCITY - COMPLETAMENTO ASSOLUTO 100%
+
+**Data**: 2025-10-01  
+**Mode**: 🐄⚡ SUPER MUCCA ULTIMATE POWER  
+**Status**: ✅ 100% COMPLETATO  
+
+---
+
+title: "absolute completion 100"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "absolute completion 100"
+issues: []
+discussions: []
+## 🎯 MISSIONE IMPOSSIBILE → POSSIBILE
+
+Partiti da un progetto con documentazione al 65% e implementazione al 60%, abbiamo raggiunto:
+
+### `acronym_naming_conventions.md` — Convenzioni di Naming per Acronimi
+
+
+# Convenzioni di Naming per Acronimi 
+
+## Regola Fondamentale
+
+, gli acronimi nei nomi delle classi e dei file devono utilizzare **PascalCase** e non tutte maiuscole.
+
+## Esempi Corretti vs Errati
+
+| ❌ Errato | ✅ Corretto |
+|----------|-------------|
+| `SendSMSPage` | `SendSmsPage` |
+| `SendAWSEmailPage` | `SendAwsEmailPage` |
+| `HTTPService` | `HttpService` |
+| `JSONResponse` | `JsonResponse` |
+| `NetfunSMSAction` | `NetfunSmsAction` |
+
+## Motivazione
+
+1. **Coerenza con PSR**: Le convenzioni PSR-1 suggeriscono l'uso di PascalCase per i nomi delle classi
+
+### `action_plan_immediate.md` — 🎯 PIANO D'AZIONE IMMEDIATO - FixCity Platform
+
+
+# 🎯 PIANO D'AZIONE IMMEDIATO - FixCity Platform
+
+## 📋 Sommario Esecutivo
+
+Questo documento identifica le **azioni immediate** da intraprendere per portare FixCity alla versione 2.0.0 production-ready. Basato sull'analisi completa del progetto e le roadmap dei moduli.
+
+**Data**: 2025-01-01  
+**Status Attuale**: 60% completo  
+**Target**: Q2 2025 (Aprile-Giugno)
+
+---
+
+title: "action plan immediate"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "action plan immediate"
+issues: []
+>>>>>>> laraxot/dev
 
 ### `actions/model/getallmodelsbymodulenameaction.md` — GetAllModelsByModuleNameAction
 
@@ -145,6 +407,7 @@ Per la documentazione completa, consulta il file originale in [Modules/Xot/docs/
 
 ## Collegamenti rapidi
 - [Implementazione](../../Modules/Xot/app/Actions/Model/GetAllModelsByModuleNameAction.php)
+<<<<<<< HEAD
 - [Documentazione completa](getallmodelsbymodulenameaction.md)
 - [Esempi di utilizzo](../../ai-agents/examples.md)
 - [Implementazione](../../../../Xot/app/Actions/Model/GetAllModelsByModuleNameAction.php)
@@ -153,6 +416,16 @@ Per la documentazione completa, consulta il file originale in [Modules/Xot/docs/
 
 ## Note importanti
 Questa azione è parte del sistema di gestione dei modelli di Laraxot e segue le convenzioni di Spatie QueueableAction. 
+=======
+- [Documentazione completa](../../Modules/Xot/docs/actions/model/GetAllModelsByModuleNameAction.md)
+- [Esempi di utilizzo](../../Modules/Xot/docs/actions/model/examples.md)
+- [Documentazione completa](getallmodelsbymodulenameaction.md)
+- [Esempi di utilizzo](../../ai-agents/examples.md)
+- [Implementazione](../../../../Xot/app/Actions/Model/GetAllModelsByModuleNameAction.php)
+
+## Note importanti
+Questa azione è parte del sistema di gestione dei modelli di Laraxot e segue le convenz
+>>>>>>> laraxot/dev
 
 ### `actions-calling-actions-pattern.md` — Pattern: Actions che chiamano altre Actions
 
@@ -255,6 +528,7 @@ Regola canonica: [../../Xot/docs/wiki/concepts/agent-confidence-discipline.md](.
 
 Sintesi: verificare prima di affermare; riprodurre prima di correggere; documentare prove, dubbi e rischio residuo; rispondere in italiano sintetico.
 
+<<<<<<< HEAD
 ### `ai-agents/01-gsd-workflow-2.md` — 🚀 GSD Workflow (Get Shit Done)
 
 
@@ -276,6 +550,38 @@ npx get-shit-done-cc --claude --global
 npx get-shit-done-cc --opencode --global
 npx get-shit-done-cc --gemini --global
 ```
+=======
+### `agent-confidence-protocol.md` — Massima confidenza agente
+
+
+# Massima confidenza agente
+
+Stub DRY. Regola canonica: [../../../../docs/wiki/rules/agent-confidence-protocol.md](../../../../docs/wiki/rules/agent-confidence-protocol.md).
+
+Checklist locale: issue GitHub, wiki owner, file letti a chunk, gate eseguiti, log aggiornato, limiti dichiarati.
+
+### `agnostic_documentation_rule.md` — Agnostic Documentation Rule
+
+
+# Agnostic Documentation Rule
+
+## Principle
+
+**All documentation inside `Modules/*/docs/` and `Themes/*/docs/` MUST be project-agnostic and reusable across different projects.**
+
+## Why?
+
+Modules and themes are **reusable components** that should work across multiple projects without modification. Platform-specific documentation creates:
+
+1. ❌ **Coupling**: Ties generic modules to specific projects
+2. ❌ **Confusion**: Makes it unclear what's reusable vs. custom
+3. ❌ **Maintenance burden**: Requires updates for every project rebrand
+4. ❌ **Reduced portability**: Harder to extract and reuse in other contexts
+
+## Rules
+
+### 1. No Project-Specific Names in Generic Docs
+>>>>>>> laraxot/dev
 
 
 ### `ai-agents/01-gsd-workflow.md` — 🚀 GSD Workflow (Get Shit Done)
@@ -283,22 +589,30 @@ npx get-shit-done-cc --gemini --global
 
 # 🚀 GSD Workflow (Get Shit Done)
 
+<<<<<<< HEAD
 **Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
 
 ---
 
 title: "01 gsd workflow"
+=======
+**Part of**: [00-index.md](00-index.md) — AI Agents Coordination  
+>>>>>>> laraxot/dev
 **Related**: [02-bmad-workflow.md](02-bmad-workflow.md) — BMAD Method
 
 ---
 
+<<<<<<< HEAD
 ## 📋 Overview
 
+=======
+>>>>>>> laraxot/dev
 title: "01 GSD WORKFLOW"
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
+<<<<<<< HEAD
 issues: []
 
 ### `ai-agents/02-bmad-workflow-2.md` — 🎨 BMAD Workflow (Breakthrough Method for Agile AI-Driven Development)
@@ -323,28 +637,45 @@ npx bmad-method install \
   --modules bmm \
   --tools claude-code \
   --yes
+=======
+qmd: "01 GSD WORKFLOW"
+issues: []
+discussions: []
+## 📋 Overview
+
+GSD is a spec-driven development system for AI coding agents.
+
+>>>>>>> laraxot/dev
 
 ### `ai-agents/02-bmad-workflow.md` — 🎨 BMAD Workflow (Breakthrough Method for Agile AI-Driven Development)
 
 
 # 🎨 BMAD Workflow (Breakthrough Method for Agile AI-Driven Development)
 
+<<<<<<< HEAD
 **Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
 
 ---
 
 title: "02 bmad workflow"
+=======
+**Part of**: [00-index.md](00-index.md) — AI Agents Coordination  
+>>>>>>> laraxot/dev
 **Related**: [01-gsd-workflow.md](01-gsd-workflow.md) — GSD Method
 
 ---
 
+<<<<<<< HEAD
 ## 📋 Overview
 
+=======
+>>>>>>> laraxot/dev
 title: "02 BMAD WORKFLOW"
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
+<<<<<<< HEAD
 issues: []
 
 ### `ai-agents/03-architecture-zen-2.md` — 🏛️ Architecture Zen Philosophy
@@ -370,28 +701,46 @@ laravel/docs/
 
 ✅ CORRECT
 
+=======
+qmd: "02 BMAD WORKFLOW"
+issues: []
+discussions: []
+## 📋 Overview
+
+BMAD is an AI-driven agile development framework with 12+ specialized agents.
+
+
+>>>>>>> laraxot/dev
 ### `ai-agents/03-architecture-zen.md` — 🏛️ Architecture Zen Philosophy
 
 
 # 🏛️ Architecture Zen Philosophy
 
+<<<<<<< HEAD
 **Part of**: [00-INDEX.md](00-index.md) — AI Agents Coordination  
 
 ---
 
 title: "03 architecture zen"
+=======
+**Part of**: [00-index.md](00-index.md) — AI Agents Coordination  
+>>>>>>> laraxot/dev
 **Related**: [04-filament-philosophy.md](04-filament-philosophy.md) — Filament Widgets
 
 ---
 
+<<<<<<< HEAD
 ## 🔴 Fundamental Rules
 ### 1. **NO Themes/*/Http/Livewire/**
 
+=======
+>>>>>>> laraxot/dev
 title: "03 ARCHITECTURE ZEN"
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
+<<<<<<< HEAD
 
 ### `ai-agents/04-filament-philosophy-2.md` — 🎨 Filament Forms & Tables Philosophy
 
@@ -414,6 +763,14 @@ updated: 2026-09-26
     <input type="text" name="title">
     <button>Submit</button>
 </form>
+=======
+qmd: "03 ARCHITECTURE ZEN"
+issues: []
+discussions: []
+## 🔴 Fundamental Rules
+
+### 1. **NO Themes/*/Http/Livewire/**
+>>>>>>> laraxot/dev
 
 
 ### `ai-agents/04-filament-philosophy.md` — 🎨 Filament Forms & Tables Philosophy
@@ -439,6 +796,7 @@ discussions: []
 **NEVER create custom forms or tables in blade.**
 
 
+<<<<<<< HEAD
 ### `ai-agents/05-front-office-audit-2.md` — 📋 Front Office Pages Audit Checklist
 
 
@@ -462,6 +820,8 @@ discussions: []
 
 | Category | Count | Status |
 
+=======
+>>>>>>> laraxot/dev
 ### `ai-agents/05-front-office-audit.md` — 📋 Front Office Pages Audit Checklist
 
 
@@ -485,6 +845,7 @@ discussions: []
 ### 1. Routing Multilingual
 - [ ] ✅ URLs with language prefix (`/it/`, `/en/`)
 
+<<<<<<< HEAD
 ### `ai-agents/06-cinematic-effects-2.md` — 🎨 Cinematic Effects & Particles
 
 
@@ -508,6 +869,8 @@ Based on Berger+Team study (31 Italian sources):
 | **Performance** | Site must not slow down | Optimization critical |
 | **Consistency** | Uniform timing and style | Coherent experience |
 
+=======
+>>>>>>> laraxot/dev
 ### `ai-agents/06-cinematic-effects.md` — 🎨 Cinematic Effects & Particles
 
 
@@ -531,6 +894,7 @@ discussions: []
 ### CSS-only Particles (Recommended)
 
 
+<<<<<<< HEAD
 ### `ai-agents/07-mcp-tailwind-ui-2.md` — 🎨 MCP Servers per Tailwind CSS & UI Frameworks
 
 
@@ -554,6 +918,8 @@ discussions: []
 npx flowbite-mcp
 ```
 
+=======
+>>>>>>> laraxot/dev
 ### `ai-agents/07-mcp-tailwind-ui.md` — 🎨 MCP Servers per Tailwind CSS & UI Frameworks
 
 
@@ -600,6 +966,7 @@ Per i moduli o temi toccati bisogna avere:
 ## Anti-pattern da evitare
 
 
+<<<<<<< HEAD
 ### `ai-agents/09-notebooklm-skill-2.md` — NotebookLM Skill - Guida Installazione e Utilizzo
 
 
@@ -623,6 +990,8 @@ ls ~/.claude/skills/notebooklm/
 
 Il venv Python + Chrome vengono creati automaticamente al primo uso.
 
+=======
+>>>>>>> laraxot/dev
 ### `ai-agents/09-notebooklm-skill.md` — NotebookLM Skill - Guida Installazione e Utilizzo
 
 
@@ -646,6 +1015,32 @@ discussions: []
 ## Cosa fa
 
 
+<<<<<<< HEAD
+=======
+### `ai-agents/MODULAR-DOCUMENTATION-REFACTORING.md` — 📚 MODULAR DOCUMENTATION REFACTORING REPORT
+
+
+# 📚 MODULAR DOCUMENTATION REFACTORING REPORT
+
+**Data**: 2026-03-20  
+**Stato**: ✅ COMPLETATO  
+**Principio**: "Boy Scout Rule - Lascia i file migliori di come li hai trovati"
+
+---
+
+title: "MODULAR DOCUMENTATION REFACTORING"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "MODULAR DOCUMENTATION REFACTORING"
+issues: []
+discussions: []
+## 🎯 OBIETTIVO
+
+Organizzare la documentazione AI agents in file modulari più piccoli e gestibili, con collegamenti bidirezionali.
+
+>>>>>>> laraxot/dev
 ### `ai-agents/agent-teams.md` — Agent teams (Experimental - Opus 4.6)
 
 
@@ -731,12 +1126,21 @@ Guida alla migrazione da Filament v3/v4 a v5.
 | Livewire v4.0+ | ❌ v3 - DA AGGIORNARE | ✅ |
 | Tailwind CSS v4.0+ | ❌ v3 - DA AGGIORNARE | ✅ |
 
+<<<<<<< HEAD
 ## Migration Process
 # 1. Install upgrade tool
 # 2. Run automated upgrade script
 # 3. Follow script output commands
 # 4. Remove upgrade tool
 
+=======
+---
+
+title: "agents filament migration"
+type: note
+tags: [documentation]
+created: 2026-09-26
+>>>>>>> laraxot/dev
 
 ### `ai-agents/agents-first-rule.md` — Agents first rule: Read → Reason → Study → Update → Improve
 
@@ -799,6 +1203,7 @@ $gsd-verify-work [N]        # Verifica UAT
 - Use MCP tools when encountering file access limitations.
 - **New packages go in module `composer.json`**, never in `laravel/composer.json`. Run `composer go` from `la
 
+<<<<<<< HEAD
 ### `ai-agents/agents-guide/01-project-overview/links.md` — Key Documentation Links
 
 
@@ -822,6 +1227,8 @@ $gsd-verify-work [N]        # Verifica UAT
 - [Laraxot model rules](../../laraxot-model-rules.md)
 - [Laraxot philosophy](../../laraxot-philosophy.md)
 
+=======
+>>>>>>> laraxot/dev
 ### `ai-agents/agents-guide/02-tooling/build-lint-test-commands.md` — 2. Build / Lint / Test Commands
 
 
@@ -977,6 +1384,29 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 
+<<<<<<< HEAD
+=======
+### `ai-agents/agents-guide/07-assets/svg-icons.md` — 7. SVG Icons
+
+
+# 7. SVG Icons
+
+- Store SVGs in `Modules/Meetup/resources/svg/`
+- Reference via: `<x-filament::icon icon="meetup-{name}" />`
+- NO inline SVGs in Blade files
+
+---
+
+title: "svg icons"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "svg icons"
+issues: []
+discussions: []
+
+>>>>>>> laraxot/dev
 ### `ai-agents/agents-guide/08-testing/coverage-gaps-analysis-guide.md` — Coverage Gaps Analysis & Test Implementation Guide
 
 
@@ -1182,7 +1612,11 @@ Before committing or pushing:
 # Key Documentation References
 
 - `laravel/docs/bug-injection-recovery-playbook.md` - Recovery da bug/file infetti introdotti deliberatamente
+<<<<<<< HEAD
 - `laravel/Modules/Geo/docs/root-md-files/claude.md` - Main project rules
+=======
+- `laravel/CLAUDE.md` - Main project rules
+>>>>>>> laraxot/dev
 - `laravel/Modules/Xot/docs/xotbase-extension-rules.md` - XotBase patterns
 - `laravel/Modules/Cms/docs/content-blocks-system.md` - CMS blocks
 - `laravel/Modules/Lang/docs/laravel-localization-mcamara-reference.md` - i18n
@@ -1341,6 +1775,7 @@ Best practices per l'ottimizzazione delle performance.
 - Implement **caching** for frequently accessed data
 - Use Laravel's query builder for complex operations
 
+<<<<<<< HEAD
 ## Frontend Optimization
 
 ## Core Web Vitals 2026
@@ -1349,6 +1784,16 @@ Best practices per l'ottimizzazione delle performance.
 |---------|--------|------------|
 | **LCP** | < 2.5s | Critica |
 | **INP** | < 200ms | Critica |
+=======
+---
+
+title: "agents performance"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "agents performance"
+>>>>>>> laraxot/dev
 
 ### `ai-agents/agents-project-rules.md` — AGENTS Project Rules
 
@@ -1431,18 +1876,28 @@ tests/
 └── Modules/*/tests/   # Module-specific tests
 ```
 
+<<<<<<< HEAD
 ## Pest Testing Format
 
 ## Filament Testing
 
 ```php
 livewire(ListUsers::class)
+=======
+---
+
+title: "agents testing standards"
+type: note
+tags: [documentation]
+created: 2026-09-26
+>>>>>>> laraxot/dev
 
 ### `ai-agents/architecture/agents-filament-widgets.md` — 🏛 Filament Widgets Architecture
 
 
 # 🏛 Filament Widgets Architecture
 
+<<<<<<< HEAD
 **File**: `bashscripts/ai/.agents/docs/filament-charts.md#agents-filament-widgets`  
 **Ultimo Aggiornamento**: 2026-03-20  
 **Stato**: ✅ CRITICAL RULE
@@ -1460,6 +1915,25 @@ livewire(ListUsers::class)
         </div>
     @endforeach
 </div>
+=======
+**File**: `.agents/docs/architecture/agents-filament-widgets.md`  
+**Ultimo Aggiornamento**: 2026-03-20  
+**Stato**: ✅ CRITICAL RULE
+
+---
+
+title: "agents filament widgets"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "agents filament widgets"
+issues: []
+discussions: []
+## 🔴 REGOLA FONDAMENTALE
+
+> **SEMPRE usare Filament Table Widgets per le liste**  
+>>>>>>> laraxot/dev
 
 ### `ai-agents/architecture/filament-table-vs-blade-component.md` — 🎯 Filament Table vs Blade Component - Decision Guide
 
@@ -1489,7 +1963,11 @@ discussions: []
 
 # Ralph + GSD + BMAD Orchestration
 
+<<<<<<< HEAD
 **Path**: `bashscripts/ai/.agents/docs/workflow-methods.md#ralph-gsd-bmad-orchestration`
+=======
+**Path**: `bashscripts/ai/.agents/docs/architecture/ralph-gsd-bmad-orchestration.md`
+>>>>>>> laraxot/dev
 **Last updated**: 2026-03-26
 **Status**: canonico
 
@@ -1503,7 +1981,11 @@ Definire in modo non ambiguo come comporre `BMAD`, `GSD` e `Ralph` nel repositor
 - `GSD` serve per discuss, plan, execute, verify e ship di fasi o task con stato esplicito e wave execution.
 - `Ralph` serve come loop autonomo story-by-story quando il lavoro e gia atomico, verificabile e con criterio di done chiaro.
 - `Ralph` non sostituisce `BMAD` o `GSD`.
+<<<<<<< HEAD
 - `Ralph` va usato so
+=======
+- `Ralph` va usato sopra 
+>>>>>>> laraxot/dev
 
 ### `ai-agents/architecture-principles.md` — Architecture Principles
 
@@ -2113,11 +2595,16 @@ Ogni modulo deve avere nel proprio `composer.json`, **subito dopo il nodo `autol
 
 # 🎨 Semantic CSS - AI Agents Documentation
 
+<<<<<<< HEAD
 **Path**: `bashscripts/ai/.agents/docs/architecture-rules.md#semantic-css`  
+=======
+**Path**: `bashscripts/ai/.agents/docs/frontend/semantic-css.md`  
+>>>>>>> laraxot/dev
 **Last Updated**: 2026-03-26  
 **Status**: ✅ CANONICAL  
 **Version**: 1.0
 
+<<<<<<< HEAD
 ## 📋 Quick Reference
 
 ### ✅ DO - Semantic Classes
@@ -2130,6 +2617,20 @@ Ogni modulo deve avere nel proprio `composer.json`, **subito dopo il nodo `autol
 </div>
 
 <div class="outcomes-grid">
+=======
+---
+
+title: "semantic css"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "semantic css"
+issues: []
+discussions: []
+## 🎯 Core Principle
+
+>>>>>>> laraxot/dev
 
 ### `ai-agents/gemini-action-patterns.md` — GEMINI Action Patterns
 
@@ -2242,8 +2743,12 @@ Quando chiedi a Gemini di analizzare il codice:
 
 ## 🔗 Collegamento
 
+<<<<<<< HEAD
 - [GEMINI.md originale](../../gemini.md)
 - [GEMINI.md originale](../../gemini.md)
+=======
+- [gemini.md originale](../../gemini.md)
+>>>>>>> laraxot/dev
 - [Index principale](./index.md)
 
 ### `ai-agents/gemini-super-mucca.md` — GEMINI Super Mucca
@@ -2338,6 +2843,32 @@ git status
 
 git ls-tree origin/dev --name-only | grep -i "oauth"
 
+<<<<<<< HEAD
+=======
+### `ai-agents/github_issues_workflow.md` — GitHub Issues - CORRECT WORKFLOW
+
+
+# GitHub Issues - CORRECT WORKFLOW
+
+**CRITICAL RULE**: GitHub Issues e Discussions si creano **ONLINE** su GitHub, NON come file locali!
+
+---
+
+title: "github issues workflow"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "github issues workflow"
+issues: []
+discussions: []
+## Repository
+
+- **URL**: https://github.com/laraxot/base_predict_fila5
+- **Remote**: `origin` (git@github.com:laraxot/base_predict_fila5.git)
+- **URL**: https://github.com/laraxot/base_ptvx_fila5
+
+>>>>>>> laraxot/dev
 ### `ai-agents/governance/command-approval-discipline.md` — Command Approval Discipline
 
 
@@ -2388,6 +2919,7 @@ Ogni fix o nuova feature deve preferire componenti riusabili, documentazione can
 > **Stato**: ✅ Attivo e verificato  
 > **Versione**: 2.0 (GSD v1.26.0 + BMAD v6)
 
+<<<<<<< HEAD
 ## Introduzione
 
 ### Perché GSD + BMAD?
@@ -2399,6 +2931,19 @@ Questo progetto usa **due framework complementari** per massimizzare l'efficienz
 | **GSD** | Esecuzione spec-driven | Affidabilità, context engineering, atomic commits |
 | **BMAD** | Design e pianificazione | Visione olistica, agenti specializzati |
 
+=======
+---
+
+title: "gsd bmad comprehensive guide"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "gsd bmad comprehensive guide"
+issues: []
+discussions: []
+## 📖 Indice
+>>>>>>> laraxot/dev
 
 ### `ai-agents/guidelines/reusable-components-philosophy.md` — 🧩 Componenti Riutilizzabili - Filosofia Zen
 
@@ -2410,10 +2955,23 @@ Questo progetto usa **due framework complementari** per massimizzare l'efficienz
 **Status**: ✅ PHILOSOPHY DEFINED
 
 ---
+<<<<<<< HEAD
+=======
+
+title: "reusable components philosophy"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "reusable components philosophy"
+issues: []
+discussions: []
+>>>>>>> laraxot/dev
 ## 🎯 The Zen of Reusable Components
 
 > "Un componente, infiniti usi. Scrivi una volta, usa ovunque."
 
+<<<<<<< HEAD
 ### Perché Componenti Riutilizzabili?
 
 **1. DRY (Don't Repeat Yourself)**
@@ -2423,16 +2981,23 @@ Questo progetto usa **due framework complementari** per massimizzare l'efficienz
 **2. KISS (Keep It Simple, Stupid)**
 - ❌ **PRIMA**: Logica complessa in ogni blade
 
+=======
+>>>>>>> laraxot/dev
 ### `ai-agents/guidelines/semantic-html-css.md` — 🎨 Semantic HTML & CSS - Best Practices
 
 
 # 🎨 Semantic HTML & CSS - Best Practices
 
+<<<<<<< HEAD
 **Path**: `bashscripts/ai/.agents/docs/architecture-rules.md#semantic-html-css`  
+=======
+**Path**: `.agents/docs/guidelines/semantic-html-css.md`  
+>>>>>>> laraxot/dev
 **Last Updated**: 2026-03-26  
 **Status**: ✅ PRODUCTION READY  
 **Priority**: HIGH
 
+<<<<<<< HEAD
 ## 📚 What are Semantic Elements?
 
 ### Definition
@@ -2445,6 +3010,20 @@ Questo progetto usa **due framework complementari** per massimizzare l'efficienz
 <article>, <section>, <nav>, <header>, <footer>,
 <main>, <aside>, <figure>, <figcaption>,
 <time>, <address>, <cite>, <blockquote>
+=======
+---
+
+title: "semantic html css"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "semantic html css"
+issues: []
+discussions: []
+## 🎯 Philosophy
+
+>>>>>>> laraxot/dev
 
 ### `ai-agents/iflow-contributing.md` — IFLOW Contributing
 
@@ -2459,6 +3038,7 @@ Questo progetto usa **due framework complementari** per massimizzare l'efficienz
 
 Come contribuire al progetto.
 
+<<<<<<< HEAD
 ## Se Am i l Frontend
 
 - Aiuta a rifinire il tema Meetup (`resources/css/app.css`, `resources/js/app.js`)
@@ -2468,6 +3048,17 @@ Come contribuire al progetto.
 ---
 
 ## Se Am i l Backend/Architettura
+=======
+---
+
+title: "iflow contributing"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "iflow contributing"
+issues: []
+>>>>>>> laraxot/dev
 
 ### `ai-agents/iflow-getting-started.md` — IFLOW Getting Started
 
@@ -2582,6 +3173,19 @@ discussions: []
 |-----------|-------------|
 | PHP 8.2+ | Strict types obbligatorio |
 
+<<<<<<< HEAD
+=======
+### `ai-agents/jpgraph-notes.md` — JpGraph notes
+
+
+# JpGraph notes
+
+- JpGraph is dual-licensed.
+- Validate licensing constraints before expanding usage.
+
+For interactive dashboards prefer Filament ChartWidgets (Chart.js). For PDF/export, evaluate server-side rendering needs.
+
+>>>>>>> laraxot/dev
 ### `ai-agents/laraxot-model-rules.md` — Laraxot model rules
 
 
@@ -2909,7 +3513,11 @@ Dimensione del contesto (token di input).
 
 # OpenViking Setup
 
+<<<<<<< HEAD
 **Path**: `bashscripts/ai/.agents/docs/other-agents.md#openviking-setup`  
+=======
+**Path**: `.agents/docs/openviking-setup.md`  
+>>>>>>> laraxot/dev
 **Last Updated**: 2026-03-28  
 **Status**: canonical
 
@@ -2932,7 +3540,11 @@ Use this split:
 
 # 🎯 AI Agents Overview
 
+<<<<<<< HEAD
 **File**: `bashscripts/ai/.agents/docs/agents-guide.md#agents-overview`  
+=======
+**File**: `.agents/docs/overview/agents-overview.md`  
+>>>>>>> laraxot/dev
 **Ultimo Aggiornamento**: 2026-03-20  
 **Stato**: ✅ OPERATIONAL
 
@@ -2950,6 +3562,7 @@ Use this split:
 ### Development Tools
 - **Pest PHP** - Testing framework
 
+<<<<<<< HEAD
 ### `ai-agents/overview.md` — Overview
 
 
@@ -2973,6 +3586,8 @@ PTVX is a modular HR & Performance evaluation system built on Laravel + Filament
 - Project docs: `docs/`
 - Module docs: `laravel/Modules/{Module}/docs/`
 
+=======
+>>>>>>> laraxot/dev
 ### `ai-agents/package-risk-matrix.md` — Package Risk Matrix (2026-03-02)
 
 
@@ -3185,9 +3800,15 @@ Questa mappa e una vista operativa "figlia" della documentazione ufficiale del p
 
 ## Fonti primarie (ufficiali)
 
+<<<<<<< HEAD
 - `bashscripts/ai/.agents/docs/00-INDEX.md`
 - `bashscripts/ai/.agents/docs/filament-charts.md#filament-patterns`
 - `bashscripts/ai/.agents/docs/architecture-rules.md#critical-rules`
+=======
+- `.agents/docs/index.md`
+- `.agents/docs/filament-patterns.md`
+- `.agents/docs/critical-rules.md`
+>>>>>>> laraxot/dev
 - `laravel/Modules/<nome progetto>/docs/index.md`
 - `laravel/Modules/Xot/docs/README.md`
 
@@ -3196,7 +3817,12 @@ Questa mappa e una vista operativa "figlia" della documentazione ufficiale del p
 - `laravel/Modules/<nome progetto>/docs/question-chart-answers-chart-widget.md`
 - `laravel/Modules/<nome progetto>/docs/question-chart-answers-triple-chart-widget.md`
 - `laravel/Modules/<nome progetto>/docs/question-chart-aggregations-guide.md`
+<<<<<<< HEAD
 - `laravel/Modules/<nome progetto>/docs/viewquestionchart-filter-implementati
+=======
+- `laravel/Modules/<nome progetto>/docs/viewquestionchart-filter-implementation.md`
+
+>>>>>>> laraxot/dev
 
 ### `ai-agents/project-docs-index.md` — Project docs index (curated)
 
@@ -3205,6 +3831,7 @@ Questa mappa e una vista operativa "figlia" della documentazione ufficiale del p
 
 Indice generato automaticamente da file markdown in cartelle docs (esclusi vendor/node_modules/archive).
 
+<<<<<<< HEAD
 - `.devcontainer/README.md` — README
 - `AGENTS.md` — AGENTS.MD - Development Guidelines
 - `CLAUDE.md` — CLAUDE.md
@@ -3217,6 +3844,20 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `bashscripts/README.md` — Git Conflict Resolution Scripts
 - `bashscripts/ai/.ai/README.md` — AI Configuration (Generic)
 - `bashscripts/ai/.ai/guide
+=======
+- `.agents/docs/build-and-dev-commands.md` — Build & development commands
+- `.agents/docs/chart-widgets.md` — Chart widgets (Chart.js + Filament v5)
+- `.agents/docs/code-quality-commands.md` — Code quality commands
+- `.agents/docs/code-style.md` — Code Style Guidelines
+- `.agents/docs/commands.md` — Comandi Essenziali
+- `.agents/docs/critical-rules.md` — Regole Critiche
+- `.agents/docs/filament-patterns.md` — Filament Patterns
+- `.agents/docs/index.md` — .agents/docs — Index
+- `.agents/docs/jpgraph-notes.md` — JpGraph notes
+- `.agents/docs/memories.md` — Agent Memory Updates
+- `.agents/docs/module-rules.md` — Regole Specifiche del Progetto
+- `.agents/do
+>>>>>>> laraxot/dev
 
 ### `ai-agents/project-setup.md` — Project setup and running
 
@@ -3464,10 +4105,17 @@ Panoramica e stato attuale del progetto Base Forecast Fila5.
 
 ## 🔗 Collegamento
 
+<<<<<<< HEAD
 - [QWEN.md originale](../../qwen.md)
 - [QWEN.md originale](../../qwen.md)
 - [Index principale](./index.md)
 
+=======
+- [qwen.md originale](../../qwen.md)
+- [Index principale](./index.md)
+
+
+>>>>>>> laraxot/dev
 ### `ai-agents/qwen-web-design.md` — QWEN Web Design Study
 
 
@@ -3517,11 +4165,16 @@ Usare Spatie QueueableAction invece di Services tradizionali
 
 # 🔧 Bash Commands - Auto-Allow List
 
+<<<<<<< HEAD
 **Path**: `bashscripts/ai/.agents/docs/quality-testing-commands.md#bash-commands-auto-allow`  
+=======
+**Path**: `.agents/docs/rules/bash-commands-auto-allow.md`  
+>>>>>>> laraxot/dev
 **Last Updated**: 2026-03-26  
 **Status**: ✅ PERMANENT RULE  
 **Priority**: CRITICAL
 
+<<<<<<< HEAD
 ## ✅ ALWAYS ALLOW - No Confirmation Required
 
 ### File Operations (Read-Only)
@@ -3534,17 +4187,36 @@ grep *          # ✅ ALWAYS ALLOW
 ls *            # ✅ ALWAYS ALLOW
 cat *           # ✅ ALWAYS ALLOW
 head *          # ✅ ALWAYS ALLOW
+=======
+---
+
+title: "bash commands auto allow"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "bash commands auto allow"
+issues: []
+discussions: []
+## 🎯 Rule
+
+>>>>>>> laraxot/dev
 
 ### `ai-agents/rules/multi-outcome-no-binary-fields.md` — 🔴 MULTI-OUTCOME UNIVERSAL - NO BINARY FIELDS
 
 
 # 🔴 MULTI-OUTCOME UNIVERSAL - NO BINARY FIELDS
 
+<<<<<<< HEAD
 **Path**: `bashscripts/ai/.agents/docs/architecture-rules.md#multi-outcome-no-binary-fields`  
+=======
+**Path**: `.agents/docs/rules/multi-outcome-no-binary-fields.md`  
+>>>>>>> laraxot/dev
 **Last Updated**: 2026-03-26  
 **Status**: ✅ CRITICAL RULE  
 **Priority**: BLOCKER
 
+<<<<<<< HEAD
 ## 🧠 The WHY (Philosophy)
 
 ### Level 1: Domain Reality ❌
@@ -3557,13 +4229,31 @@ head *          # ✅ ALWAYS ALLOW
 ✅ CORRETTO:
 - Chi vincerà Sanremo fra questi 6 cantanti?
   1. Marco Mengoni (25%)
+=======
+---
+
+title: "multi outcome no binary fields"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "multi outcome no binary fields"
+issues: []
+discussions: []
+## 🎯 The Rule
+
+>>>>>>> laraxot/dev
 
 ### `ai-agents/rules/one-migration-per-model.md` — 🔴 ONE MIGRATION PER MODEL - CRITICAL RULE
 
 
 # 🔴 ONE MIGRATION PER MODEL - CRITICAL RULE
 
+<<<<<<< HEAD
 **Path**: `bashscripts/ai/.agents/docs/architecture-rules.md#one-migration-per-model`  
+=======
+**Path**: `.agents/docs/rules/one-migration-per-model.md`  
+>>>>>>> laraxot/dev
 **Last Updated**: 2026-03-26  
 **Status**: ✅ CRITICAL RULE  
 **Priority**: BLOCKER
@@ -3581,6 +4271,7 @@ head *          # ✅ ALWAYS ALLOW
 // File: 2026_03_26_000000_add_value_to_ratings_table.php
 return new class extends XotBaseMigration {
 
+<<<<<<< HEAD
 ### `ai-agents/rules/phpmd-phar-installation.md` — 🔧 PHPMD Installation - .phar NOT Composer
 
 
@@ -3604,16 +4295,23 @@ return new class extends XotBaseMigration {
 - ✅ **.phar** è sempre aggiornato
 - ❌ **Composer** aggiunge dipendenze inutili
 
+=======
+>>>>>>> laraxot/dev
 ### `ai-agents/rules/translation-structure-5-levels-mandatory.md` — 🔴 TRANSLATION STRUCTURE - 5 LEVELS MANDATORY
 
 
 # 🔴 TRANSLATION STRUCTURE - 5 LEVELS MANDATORY
 
+<<<<<<< HEAD
 **Path**: `bashscripts/ai/.agents/docs/architecture-rules.md#translation-structure-5-levels-mandatory`  
+=======
+**Path**: `.agents/docs/rules/translation-structure-5-levels-mandatory.md`  
+>>>>>>> laraxot/dev
 **Last Updated**: 2026-03-26  
 **Status**: ✅ CRITICAL RULE  
 **Priority**: BLOCKER
 
+<<<<<<< HEAD
 ## ❌ WRONG Examples (NEVER DO THIS)
 
 ```blade
@@ -3626,17 +4324,36 @@ return new class extends XotBaseMigration {
 {{ __('forecast::labels.volume') }}              // ❌ SOLO 2 livelli!
 {{ __('forecast::messages.loading') }}           // ❌ SOLO 2 livelli!
 {{ __('forecast::titles.order.book') }}          // ❌ SOLO 3 livelli!
+=======
+---
+
+title: "translation structure 5 levels mandatory"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "translation structure 5 levels mandatory"
+issues: []
+discussions: []
+## 🎯 The Rule
+
+>>>>>>> laraxot/dev
 
 ### `ai-agents/rules/translation-structure-5-levels.md` — 🔴 TRANSLATION STRUCTURE - 5 LEVELS REQUIRED
 
 
 # 🔴 TRANSLATION STRUCTURE - 5 LEVELS REQUIRED
 
+<<<<<<< HEAD
 **Path**: `bashscripts/ai/.agents/docs/architecture-rules.md#translation-structure-5-levels`  
+=======
+**Path**: `.agents/docs/rules/translation-structure-5-levels.md`  
+>>>>>>> laraxot/dev
 **Last Updated**: 2026-03-26  
 **Status**: ✅ CRITICAL RULE  
 **Priority**: BLOCKER
 
+<<<<<<< HEAD
 ## 📚 Translation Structure
 
 ### Level 1: Namespace
@@ -3649,17 +4366,36 @@ Il namespace del modulo (forecast, blog, user, etc.)
 ```
 forecast::user.
 forecast::fields.
+=======
+---
+
+title: "translation structure 5 levels"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "translation structure 5 levels"
+issues: []
+discussions: []
+## 🎯 The Rule
+
+>>>>>>> laraxot/dev
 
 ### `ai-agents/rules/use-models-not-db-table.md` — 🔴 USE MODELS, NOT DB::TABLE() - CRITICAL RULE
 
 
 # 🔴 USE MODELS, NOT DB::TABLE() - CRITICAL RULE
 
+<<<<<<< HEAD
 **Path**: `bashscripts/ai/.agents/docs/architecture-rules.md#use-models-not-db-table`  
+=======
+**Path**: `.agents/docs/rules/use-models-not-db-table.md`  
+>>>>>>> laraxot/dev
 **Last Updated**: 2026-03-26  
 **Status**: ✅ CRITICAL RULE  
 **Priority**: BLOCKER
 
+<<<<<<< HEAD
 ## 🧠 The WHY (5 Levels)
 
 ### Level 1: Type Safety ❌
@@ -3672,17 +4408,36 @@ $bet->created_at->diffForHumans(); // ❌ ERROR!
 
 // ✅ MODELLO restituisce oggetto tipizzato
 $bet = BetHistory::query()->first();
+=======
+---
+
+title: "use models not db table"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "use models not db table"
+issues: []
+discussions: []
+## 🎯 The Rule
+
+>>>>>>> laraxot/dev
 
 ### `ai-agents/rules/xotbase-extension-rule.md` — 🔴 XotBase Extension Rule - PHILOSOPHY
 
 
 # 🔴 XotBase Extension Rule - PHILOSOPHY
 
+<<<<<<< HEAD
 **Path**: `bashscripts/ai/.agents/docs/architecture-rules.md#xotbase-extension-rule`  
+=======
+**Path**: `.agents/docs/rules/xotbase-extension-rule.md`  
+>>>>>>> laraxot/dev
 **Last Updated**: 2026-03-26  
 **Status**: ✅ PHILOSOPHY DEFINED  
 **Priority**: BLOCKER
 
+<<<<<<< HEAD
 ## 🧠 The WHY (5 Levels of Understanding)
 
 ### Level 1: Blind Obedience ❌
@@ -3694,6 +4449,19 @@ class OutcomesTableWidget extends XotBaseTableWidget
 ```
 
 **Problem**: Non capisci il perché, prima o poi violerai la regola.
+=======
+---
+
+title: "xotbase extension rule"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "xotbase extension rule"
+issues: []
+discussions: []
+## 🎯 The Rule
+>>>>>>> laraxot/dev
 
 
 ### `ai-agents/rules/xotbase-table-method.md` — 🔴 XotBaseTableWidget - NO table() Method Rule
@@ -3701,11 +4469,16 @@ class OutcomesTableWidget extends XotBaseTableWidget
 
 # 🔴 XotBaseTableWidget - NO table() Method Rule
 
+<<<<<<< HEAD
 **Path**: `bashscripts/ai/.agents/docs/architecture-rules.md#xotbase-table-method`  
+=======
+**Path**: `.agents/docs/rules/xotbase-table-method.md`  
+>>>>>>> laraxot/dev
 **Last Updated**: 2026-03-26  
 **Status**: ✅ CRITICAL RULE  
 **Priority**: BLOCKER
 
+<<<<<<< HEAD
 ## 🧠 The WHY
 
 ### Level 1: DRY Principle
@@ -3718,6 +4491,20 @@ abstract class XotBaseTableWidget extends FilamentTableWidget
     {
         // ✅ GIÀ IMPLEMENTATO
         return $table
+=======
+---
+
+title: "xotbase table method"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "xotbase table method"
+issues: []
+discussions: []
+## 🎯 The Rule
+
+>>>>>>> laraxot/dev
 
 ### `ai-agents/script-automazione.md` — Script e Automazione
 
@@ -3739,6 +4526,10 @@ La cartella `bashscripts/` contiene script organizzati per categoria:
 ## Chaos readiness
 
 - Script operativo: `bashscripts/ai/chaos-readiness-check.sh`
+<<<<<<< HEAD
+=======
+- Comando documentato: [chaos-readiness](../commands/chaos-readiness.md)
+>>>>>>> laraxot/dev
 - Comando documentato: [chaos-readiness](../chaos-readiness.md)
 
 ### `ai-agents/setup.md` — Setup Codex locale
@@ -4065,8 +4856,14 @@ title: "filament v3 rules"
 ### New Pages & Routes
 - Always create new `folio` pages and routes using `artisan folio:page [name]` following existing naming conventions.
 
+<<<<<<< HEAD
 <code-snippet name="Example folio:page Commands for Automatic Routing" lang="shell">
     // Creates: resources/views/page
+=======
+
+<code-snippet name="Example folio:page Commands for Automatic Routing" lang="shell">
+    // Creates: resources/views/pag
+>>>>>>> laraxot/dev
 
 ### `ai-agents/split/claude/foundation-rules.md` — claudeMd
 
@@ -4756,7 +5553,11 @@ cd laravel && php artisan test --filter=testName
 
 # 🚀 GSD + BMAD Workflow
 
+<<<<<<< HEAD
 **File**: `bashscripts/ai/.agents/docs/workflow-methods.md#agents-gsd-bmad`  
+=======
+**File**: `.agents/docs/workflow/agents-gsd-bmad.md`  
+>>>>>>> laraxot/dev
 **Ultimo Aggiornamento**: 2026-03-20  
 **Stato**: ✅ IMPLEMENTATO
 
@@ -4829,7 +5630,11 @@ This file is a DRY local index for AI workflows in this module or theme.
 ## Canonical Sources
 
 - [OpenViking Integration Guide](../../../../docs/openviking-integration.md)
+<<<<<<< HEAD
 - [AI Methodologies Integration](../../../../bashscripts/ai/wiki/memories/agent-conduct-tooling.md#ai-methodologies-integration)
+=======
+- [AI Methodologies Integration](../../../../docs/project/ai-methodologies-integration.md)
+>>>>>>> laraxot/dev
 - [Root Docs Index](../../../../docs/index.md)
 
 ## Local Workflow
@@ -4842,7 +5647,196 @@ This file is a DRY local index for AI workflows in this module or theme.
 
 ## OpenViking Rule
 
+<<<<<<< HEAD
 ### `analisi-miglioramenti-modulo-notify.md` — Analisi e Miglioramenti Modulo Notify
+=======
+### `ai_agent_teams.md` — AI Agent Teams - Coordination Hub
+
+
+# AI Agent Teams - Coordination Hub
+
+**Created**: 2026-03-13  
+**Status**: Active  
+**Purpose**: Coordinate multiple AI agents working on the same codebase
+
+---
+
+title: "ai agent teams"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "ai agent teams"
+issues: []
+discussions: []
+## 🎯 Why Agent Teams?
+
+Multiple AI agents (Qwen, Claude, Cursor, etc.) are working on the same FixCity platform. Without coordination:
+
+### `ai_rules_critical.md` — 🤖 AI Agent Rules - CRITICAL UPDATE
+
+
+# 🤖 AI Agent Rules - CRITICAL UPDATE
+
+> **Last Updated**: 2026-03-13  
+> **Status**: ✅ Active  
+> **Version**: 4.0
+
+---
+
+title: "ai rules critical"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "ai rules critical"
+issues: []
+discussions: []
+## 🚨 CRITICAL RULE #1: GIT COMMIT & PUSH
+
+### Rule Statement
+
+### `ai_skills_master_index.md` — AI Skills Master Index
+
+
+# AI Skills Master Index
+
+> *"Le skill giuste trasformano un agente AI da strumento a collaboratore."*
+
+## 🎯 Panoramica
+
+Questa documentazione elenca tutte le skill AI installate e configurate per il progetto FixCity Fila5. Le skill potenziano gli agenti AI con conoscenze specializzate per UI/UX design, sviluppo, e task specifici.
+
+---
+
+title: "ai skills master index"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "ai skills master index"
+issues: []
+discussions: []
+## 📦 Skill Installate
+
+### `allineamento_bootstrap_italia.md` — 🎯 Allineamento HTML con Bootstrap Italia
+
+
+# 🎯 Allineamento HTML con Bootstrap Italia
+
+## Problema
+I componenti blade usano classi Tailwind ma Bootstrap Italia richiede classi specifiche.
+
+## Soluzione
+Creare componenti compatibili Bootstrap Italia.
+
+---
+
+title: "allineamento bootstrap italia"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "allineamento bootstrap italia"
+issues: []
+discussions: []
+## Componenti da Fixare
+
+### `analisi-completa-progetto-fixcity.md` — 📊 ANALISI COMPLETA PROGETTO FIXCITY
+
+
+# 📊 ANALISI COMPLETA PROGETTO FIXCITY
+## Data: 1 Ottobre 2025
+
+---
+## 🎯 EXECUTIVE SUMMARY
+
+**FixCity** è una piattaforma di segnalazione cittadina **enterprise-ready** con:
+- ✅ **83% moduli** certificati PHPStan Level 9
+- ✅ **Core funzionale** completo al 90%
+- ⚠️ **Performance** ottimizzabile (+50% possibile)
+- ⚠️ **Test coverage** da migliorare (30% → 80%)
+- 🚀 **Potenziale commerciale** altissimo (7900+ comuni IT)
+
+---
+
+## 📦 COSA È FIXCITY
+
+### Scopo Principale
+Piattaforma che **connette cittadini e amministrazioni comunali** per gestire segnalazioni urbane.
+
+### `analisi-completa.md` — 📊 ANALISI COMPLETA PROGETTO FIXCITY
+
+
+# 📊 ANALISI COMPLETA PROGETTO FIXCITY
+## Data: 1 Ottobre 2025
+
+---
+## 🎯 EXECUTIVE SUMMARY
+
+**FixCity** è una piattaforma di segnalazione cittadina **enterprise-ready** con:
+- ✅ **83% moduli** certificati PHPStan Level 9
+- ✅ **Core funzionale** completo al 90%
+- ⚠️ **Performance** ottimizzabile (+50% possibile)
+- ⚠️ **Test coverage** da migliorare (30% → 80%)
+- 🚀 **Potenziale commerciale** altissimo (7900+ comuni IT)
+
+---
+
+## 📦 COSA È FIXCITY
+
+### Scopo Principale
+Piattaforma che **connette cittadini e amministrazioni comunali** per gestire segnalazioni urbane.
+
+### `analisi-dettagliata-1.md` — Analisi Dettagliata del Modulo Notify - Parte 1: Architettura e Struttura
+
+
+# Analisi Dettagliata del Modulo Notify - Parte 1: Architettura e Struttura
+
+## 1. Architettura del Sistema
+
+### 1.1 Struttura del Modulo
+Il modulo Notify è organizzato seguendo i principi di Domain-Driven Design (DDD) e Clean Architecture. La struttura è stata progettata per garantire:
+- Separazione delle responsabilità
+- Facilità di manutenzione
+- Scalabilità
+- Testabilità
+- Riutilizzo del codice
+
+#### 1.1.1 Directory Structure
+```
+Modules/Notify/
+├── app/
+│   ├── Console/
+│   │   └── Commands/
+│   │       ├── BackupTemplates.php      # Gestione backup automatici
+
+### `analisi-dettagliata-4-1.md` — Analisi Dettagliata del Modulo Notify - Parte 4: Integrazione con Filament
+
+
+# Analisi Dettagliata del Modulo Notify - Parte 4: Integrazione con Filament
+
+## 4. Integrazione con Filament
+
+### 4.1 TemplateResource
+
+#### 4.1.1 Struttura Base
+```php
+namespace Modules\Notify\Filament\Resources;
+
+use Filament\Resources\Resource;
+use Filament\Resources\Table;
+use Filament\Resources\Form;
+use Modules\Notify\Models\Template;
+
+class TemplateResource extends Resource
+{
+    protected static ?string $model = Template::class;
+
+
+### `analisi-miglioramenti-1.md` — Analisi e Miglioramenti Modulo Notify
+
+>>>>>>> laraxot/dev
 
 # Analisi e Miglioramenti Modulo Notify
 
@@ -4863,7 +5857,10 @@ This file is a DRY local index for AI workflows in this module or theme.
 #### Laravel Mail Editor
 - **Vantaggi**:
   - Integrazione nativa Laravel
+<<<<<<< HEAD
   - Interfaccia semplice
+=======
+>>>>>>> laraxot/dev
 
 ### `analisi-miglioramenti.md` — Analisi e Miglioramenti del Modulo Notify
 
@@ -4888,6 +5885,262 @@ class TemplateResource extends Resource
         return $form->schema([
             Builder::make('content')
 
+<<<<<<< HEAD
+=======
+### `analisi_dettagliata_4.md` — Analisi Dettagliata del Modulo Notify - Parte 4: Integrazione con Filament
+
+
+# Analisi Dettagliata del Modulo Notify - Parte 4: Integrazione con Filament
+
+## 4. Integrazione con Filament
+
+### 4.1 TemplateResource
+
+#### 4.1.1 Struttura Base
+```php
+namespace Modules\Notify\Filament\Resources;
+
+use Filament\Resources\Resource;
+use Filament\Resources\Table;
+use Filament\Resources\Form;
+use Modules\Notify\Models\Template;
+
+class TemplateResource extends Resource
+{
+    protected static ?string $model = Template::class;
+
+
+### `analisi_dettagliata_7.md` — Analisi Dettagliata del Modulo Notify - Parte 7: Manutenzione e Backup
+
+
+# Analisi Dettagliata del Modulo Notify - Parte 7: Manutenzione e Backup
+
+## 7. Manutenzione e Backup
+
+### 7.1 Versioning
+
+#### 7.1.1 VersionManager
+```php
+namespace Modules\Notify\Services;
+
+use Modules\Notify\Models\Template;
+use Modules\Notify\Models\TemplateVersion;
+use Modules\Notify\Exceptions\TemplateException;
+
+class VersionManager
+{
+    protected $template;
+
+    public function __construct(Template $template)
+
+### `analisi_metodi_duplicati_master.md` — 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
+
+
+# 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
+
+**Powered by**: Super Mucca AI 🐄✨  
+**Data**: 15 Ottobre 2025  
+**Versione**: 2.0 ULTIMATE  
+**Confidenza**: 99.9% (Dati Reali dal Codice)
+
+---
+
+title: "analisi metodi duplicati master"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "analisi metodi duplicati master"
+issues: []
+discussions: []
+## 🎯 Executive Summary
+
+
+### `analisiettagliata-2.md` — Analisi Dettagliata del Modulo Notify - Parte 2: Modelli e Relazioni
+
+
+# Analisi Dettagliata del Modulo Notify - Parte 2: Modelli e Relazioni
+
+## 2. Modelli e Relazioni
+
+### 2.1 Template Model
+
+#### 2.1.1 Struttura Base
+```php
+namespace Modules\Notify\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\SoftDeletes;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+
+class Template extends Model
+{
+    use HasFactory, SoftDeletes;
+
+    protected $table = 'templates';
+
+### `analisiettagliata-3.md` — Analisi Dettagliata del Modulo Notify - Parte 3: Servizi Core
+
+
+# Analisi Dettagliata del Modulo Notify - Parte 3: Servizi Core
+
+## 3. Servizi Core
+
+### 3.1 TemplateService
+
+#### 3.1.1 Struttura Base
+```php
+namespace Modules\Notify\Services;
+
+use Modules\Notify\Models\Template;
+use Modules\Notify\Events\TemplateCreated;
+use Modules\Notify\Events\TemplateUpdated;
+use Modules\Notify\Events\TemplateDeleted;
+use Modules\Notify\Exceptions\TemplateException;
+
+class TemplateService
+{
+    protected $cache;
+
+### `analisiettagliata-4.md` — Analisi Dettagliata del Modulo Notify - Parte 4: Integrazione con Filament
+
+
+# Analisi Dettagliata del Modulo Notify - Parte 4: Integrazione con Filament
+
+## 4. Integrazione con Filament
+
+### 4.1 TemplateResource
+
+#### 4.1.1 Struttura Base
+```php
+namespace Modules\Notify\Filament\Resources;
+
+use Filament\Resources\Resource;
+use Filament\Resources\Table;
+use Filament\Resources\Form;
+use Modules\Notify\Models\Template;
+
+class TemplateResource extends Resource
+{
+    protected static ?string $model = Template::class;
+
+
+### `analisiettagliata-5.md` — Analisi Dettagliata del Modulo Notify - Parte 5: Testing
+
+
+# Analisi Dettagliata del Modulo Notify - Parte 5: Testing
+
+## 5. Testing
+
+### 5.1 Unit Tests
+
+#### 5.1.1 TemplateTest
+```php
+namespace Modules\Notify\Tests\Unit;
+
+use Tests\TestCase;
+use Modules\Notify\Models\Template;
+use Modules\Notify\Services\TemplateService;
+use Modules\Notify\Exceptions\TemplateException;
+
+class TemplateTest extends TestCase
+{
+    protected $templateService;
+
+
+### `analisiettagliata-6.md` — Analisi Dettagliata del Modulo Notify - Parte 6: Monitoraggio e Analytics
+
+
+# Analisi Dettagliata del Modulo Notify - Parte 6: Monitoraggio e Analytics
+
+## 6. Monitoraggio e Analytics
+
+### 6.1 Logging
+
+#### 6.1.1 TemplateLogger
+```php
+namespace Modules\Notify\Services;
+
+use Illuminate\Support\Facades\Log;
+use Modules\Notify\Models\Template;
+
+class TemplateLogger
+{
+    protected $template;
+
+    public function __construct(Template $template)
+    {
+
+### `analisiettagliata-7.md` — Analisi Dettagliata del Modulo Notify - Parte 7: Manutenzione e Backup
+
+
+# Analisi Dettagliata del Modulo Notify - Parte 7: Manutenzione e Backup
+
+## 7. Manutenzione e Backup
+
+### 7.1 Versioning
+
+#### 7.1.1 VersionManager
+```php
+namespace Modules\Notify\Services;
+
+use Modules\Notify\Models\Template;
+use Modules\Notify\Models\TemplateVersion;
+use Modules\Notify\Exceptions\TemplateException;
+
+class VersionManager
+{
+    protected $template;
+
+    public function __construct(Template $template)
+
+### `analisiettagliata-8.md` — Analisi Dettagliata del Modulo Notify - Parte 8: Note Finali
+
+
+# Analisi Dettagliata del Modulo Notify - Parte 8: Note Finali
+
+## 8. Note Finali
+
+### 8.1 Best Practices
+
+#### 8.1.1 Documentazione
+- Mantenere aggiornata la documentazione del codice
+- Utilizzare PHPDoc per documentare classi, metodi e proprietà
+- Includere esempi di utilizzo nella documentazione
+- Documentare le dipendenze e i requisiti
+- Mantenere un changelog aggiornato
+
+#### 8.1.2 Logging
+- Utilizzare livelli di log appropriati (info, warning, error)
+- Includere contesto rilevante nei messaggi di log
+- Implementare rotazione dei log
+- Monitorare i log per errori e warning
+- Configurare alert per errori critici
+
+### `analisiettagliata.md` — Analisi Dettagliata del Modulo Notify
+
+
+# Analisi Dettagliata del Modulo Notify
+
+## 1. Analisi delle Soluzioni di Template Email
+
+### 1.1 Laravel Email Templates (simplepleb)
+**Analisi Dettagliata:**
+- Architettura basata su database
+- Supporto per variabili dinamiche
+- Integrazione nativa con Laravel
+- Sistema di caching base
+
+**Vantaggi:**
+- Facile integrazione
+- Bassa curva di apprendimento
+- Manutenzione semplice
+- Performance decenti
+
+**Svantaggi:**
+- Funzionalità limitate
+
+>>>>>>> laraxot/dev
 ### `analysis-completa.md` — Analisi Completa del Modulo Notify
 
 
@@ -4911,6 +6164,17 @@ Il modulo Notify è progettato seguendo i principi di:
 - Clean Architecture
 - SOLID Principles
 
+<<<<<<< HEAD
+=======
+### `analysis-complete.md` — analysis-complete
+
+
+
+### `analysis-detailed.md` — analysis-detailed
+
+
+
+>>>>>>> laraxot/dev
 ### `analysis-improvements.md` — Analisi e Miglioramenti del Modulo Notify
 
 
@@ -5044,6 +6308,31 @@ Il sistema supporta i seguenti tipi di notifiche per gli appuntamenti:
 3. **Cancellazione** (`cancelled`): Inviata quando un appuntamento viene cancellato
 4. **Riprogrammazione** (`resched
 
+<<<<<<< HEAD
+=======
+### `appointment_field_naming_issues.md` — Appointment Field Naming Issues
+
+
+# Appointment Field Naming Issues
+
+## Overview
+
+The Appointment model in <nome progetto> module defines both legacy field names (`start_time`, `end_time`) and canonical field names (`starts_at`, `ends_at`). The canonical field names `starts_at` and `ends_at` should be used consistently throughout the codebase.
+The Appointment model in SaluteOra module defines both legacy field names (`start_time`, `end_time`) and canonical field names (`starts_at`, `ends_at`). The canonical field names `starts_at` and `ends_at` should be used consistently throughout the codebase.
+
+## Issues Detected
+
+### SendAppointmentNotificationAction.php.old
+
+**File Path**: `/var/www/html/_bases/base_<nome progetto>/laravel/Modules/Notify/app/Actions/SendAppointmentNotificationAction.php.old`
+**File Path**: `/var/www/
+
+### `approfondimento-completo-tailwind.md` — approfondimento-completo-tailwind
+
+
+ 
+
+>>>>>>> laraxot/dev
 ### `approfondimento-completo.md` — Approfondimento Completo Modulo Notify
 
 
@@ -5090,6 +6379,7 @@ Modules/Notify/
 │   ├── css/
 │   │   ├── app.css
 
+<<<<<<< HEAD
 ### `architectural-patterns-1.md` — Pattern Architetturali per le Notifiche
 
 
@@ -5135,6 +6425,8 @@ $action = match ($driver) {
     'nexmo' => app(SendNexmoSMSAction::class),
     'plivo' => app(SendPlivo
 
+=======
+>>>>>>> laraxot/dev
 ### `architecturals.md` — Pattern Architetturali per le Notifiche
 
 
@@ -5157,6 +6449,7 @@ $action = match ($driver) {
     'nexmo' => app(SendNexmoSMSAction::class),
     'plivo' => app(SendPlivo
 
+<<<<<<< HEAD
 ### `architecture/document-root-architecture.md` — Document Root Architecture
 
 
@@ -5179,6 +6472,30 @@ This project uses a **custom Laravel public path architecture** where the web-ac
 │   ├── js/
 │   ├── themes/
 │   └── modules/
+=======
+### `architecture/config-structure.md` — Struttura di Configurazione nei Moduli
+
+# Struttura di Configurazione nei Moduli
+# Struttura di Configurazione nei Moduli <nome progetto>
+
+## Principi di Configurazione
+
+1. **Separazione tra Specifico e Generico**
+   - **Configurazione Specifica del Provider**: Credenziali e parametri di connessione specifici
+   - **Configurazione Generica**: Comportamenti applicabili a tutti i provider
+
+2. **Struttura di Configurazione in `config/sms.php`**
+   ```php
+   return [
+       'default' => env('SMS_DRIVER', 'default_driver'),
+
+       // Specifico per provider - Solo parametri di autenticazione e identificazione
+       'drivers' => [
+           'provider1' => [
+               'api_key' => env('PROVIDER1_API_KEY'),
+               'sender' => env('PROVIDER1_SENDER'),
+               // Solo parametri specifici per la connessione!
+>>>>>>> laraxot/dev
 
 ### `architecture/queueable-action-pattern.md` — QueueableAction Pattern Guide
 
@@ -5272,6 +6589,61 @@ Il file `routes/web.php` di questo modulo è **intenzionalmente vuoto**, poiché
 
 | Modulo | BasePivot | BaseMorphPivot | Pivot Concreti | Priorità |
 
+<<<<<<< HEAD
+=======
+### `architecture-diagrams.md` — Architecture Diagrams & Visual Reference
+
+
+# Architecture Diagrams & Visual Reference
+
+**📍 Cross-References:**
+- [← Back to Master Index](master_documentation_index.md)
+- [Code Quality Analysis](CODE_QUALITY_ANALYSIS.md)
+- [Module Dependencies](#module-dependencies)
+- [Theme Architecture](#theme-architecture)
+- [Data Flow](#data-flow)
+
+---
+
+title: "architecture diagrams"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "architecture diagrams"
+issues: []
+discussions: []
+
+### `architecture-rules.md` — Architecture rules (puntatore)
+
+
+# Architecture rules (puntatore)
+
+Regole globali: [../../../../docs/wiki/rules/00-TRIGGER_MAP.md](../../../../docs/wiki/rules/00-TRIGGER_MAP.md).
+
+### `architecture_analysis.md` — FIXCITY ARCHITECTURE DEEP DIVE ANALYSIS
+
+
+# FIXCITY ARCHITECTURE DEEP DIVE ANALYSIS
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
+
+**Generated**: 2025-10-01
+**Project**: FixCity Civic Engagement Platform
+**Architecture**: Nwidart + Laraxot Modular Monolith
+**Status**: Production-Ready Foundation with Active Development
+
+---
+## 📋 EXECUTIVE SUMMARY
+
+### Project Overview
+FixCity is a **mature civic engagement platform** built on a sophisticated modular architecture combining Nwidart's Laravel-Modules with Laraxot's framework extension
+
+>>>>>>> laraxot/dev
 ### `base-model.md` — BaseModel del Modulo Notify
 
 
@@ -5295,6 +6667,7 @@ abstract class BaseModel extends XotBaseModel
         return array_merge(parent::casts(), [
             'created_at' => 'datetime',
 
+<<<<<<< HEAD
 ### `base-templates-2.md` — Template Email di Base
 
 
@@ -5318,6 +6691,8 @@ Questo documento definisce i template email di base da utilizzare nel modulo Not
     <p>Grazie per esserti registrato. Siamo entusiasti di averti con noi.</p>
     
 
+=======
+>>>>>>> laraxot/dev
 ### `base-templates.md` — Template Email di Base
 
 
@@ -5341,6 +6716,32 @@ Questo documento definisce i template email di base da utilizzare nel modulo Not
     <p>Grazie per esserti registrato. Siamo entusiasti di averti con noi.</p>
     
 
+<<<<<<< HEAD
+=======
+### `base_model.md` — BaseModel del Modulo Notify
+
+
+# BaseModel del Modulo Notify
+
+## Panoramica
+
+BaseModel è la classe base astratta per tutti i modelli nel modulo Notify. Estende `XotBaseModel` e implementa funzionalità comuni per i modelli del modulo.
+
+## Struttura
+
+```php
+namespace Modules\Notify\Models;
+
+use Modules\Xot\Models\XotBaseModel;
+
+abstract class BaseModel extends XotBaseModel
+{
+    protected function casts(): array
+    {
+        return array_merge(parent::casts(), [
+            'created_at' => 'datetime',
+
+>>>>>>> laraxot/dev
 ### `basemodel.md` — BaseModel: Regola obbligatoria e motivazione
 
 
@@ -5364,6 +6765,7 @@ Questo documento definisce i template email di base da utilizzare nel modulo Not
 ```php
 namespace Modules\Notify\Mo
 
+<<<<<<< HEAD
 ### `baseuser-dry-violation-15.md` — BaseUser DRY Violation - Analisi e Refactoring
 
 
@@ -5474,6 +6876,40 @@ Il refactoring è stato completato con **successo totale**! 🎉
 - docs/README.md created with BMAD YAML frontmatter (index type, active status)
 - BMAD YAML frontmatter applied to all remaining .md in docs/
 - Archive isolated; active docs single directory
+=======
+### `baseuser-dry-violation.md` — baseuser-dry-violation
+
+
+> Questo file è stato rinominato in [baseuser-dry-violation.md](baseuser-dry-violation.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+
+### `baseuser-refactoring-completed.md` — baseuser-refactoring-completed
+
+
+> Questo file è stato rinominato in [baseuser-refactoring-completed.md](baseuser-refactoring-completed.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+
+### `bashscripts_gitignore_workaround.md` — 🚨 CRITICAL: bashscripts/ in .gitignore
+
+
+# 🚨 CRITICAL: bashscripts/ in .gitignore
+
+> **Last Updated**: 2026-03-13  
+> **Status**: ⚠️ **KNOWN LIMITATION**  
+> **Priority**: CRITICAL
+
+---
+
+title: "bashscripts gitignore workaround"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "bashscripts gitignore workaround"
+issues: []
+discussions: []
+## 🎯 Problem
+
+**bashscripts/ è nel .gitignore del repository principale**
+>>>>>>> laraxot/dev
 
 ### `best-practices/kdown-linking-conventions.md` — Convenzioni per i Collegamenti nei File Markdown
 
@@ -5488,12 +6924,21 @@ Il refactoring è stato completato con **successo totale**! 🎉
 ### ❌ ERRATO: Percorsi Assoluti
 
 ```markdown
+<<<<<<< HEAD
 [Convenzioni di Naming per le Interfacce](modules/notify/docs/interface-naming-convention-2.md)
 [Chiarimento sulla Struttura delle Interfacce](modules/notify/docs/interface-structure-clarification-2.md)
 [Architettura dei Contratti](modules/notify/docs/contracts-architecture-2.md)
 [Convenzioni di Naming per le Interfacce](modules/notify/docs/interface-naming-convention-2.md)
 [Chiarimento sulla Struttura delle Interfacce](modules/notify/docs/interface-structure-clarification-2.md)
 [Architettura dei Contratti](modules/notify/docs/contra
+=======
+[Convenzioni di Naming per le Interfacce](modules/notify/docs/interface_naming_convention.md)
+[Chiarimento sulla Struttura delle Interfacce](modules/notify/docs/interface_structure_clarification.md)
+[Architettura dei Contratti](modules/notify/docs/contracts_architecture.md)
+[Convenzioni di Naming per le Interfacce](modules/notify/docs/interface_naming_convention.md)
+[Chiarimento sulla Struttura delle Interfacce](modules/notify/docs/interface_structure_clarification.md)
+[Architettura dei Contratti](modules/notify/docs/contracts_archit
+>>>>>>> laraxot/dev
 
 ### `best-practices/schema-conventions.md` — Schema Conventions in Notify Module
 
@@ -5591,6 +7036,7 @@ Documentazione completa dell'analisi e correzione di tutti gli errori PHPStan ne
 
 **Principali correzioni**:
 
+<<<<<<< HEAD
 ### `bmad/architecture/phpstan-complete-analysis.md` — Analisi Completa PHPStan - 10 Ottobre 2025
 
 
@@ -5791,6 +7237,8 @@ Analizzare un singolo modulo:
 
 Analizzare più moduli contemporaneamente:
 
+=======
+>>>>>>> laraxot/dev
 ### `bmad/audit.md` — Audit BMAD — Notify
 
 
@@ -6011,6 +7459,7 @@ Gli stati finiti del ciclo di vita sono backed enum `string`; i valori preservan
 
 Label/colore/icona di `NotificationLogStatusEnum` vengono da `lang/<locale>
 
+<<<<<<< HEAD
 ### `bmad/phpstan-real-situation.md` — PHPStan - Situazione Reale e Piano Correzione
 
 
@@ -6034,6 +7483,8 @@ Label/colore/icona di `NotificationLogStatusEnum` vengono da `lang/<locale>
 - ✅ Test INCLUSI (non esclusi)
 - ✅ NO ignoreErrors (tutti gli errori visibili)
 
+=======
+>>>>>>> laraxot/dev
 ### `bmad/piano-miglioramento.md` — Piano di miglioramento — Notify
 
 
@@ -6082,9 +7533,12 @@ l'opzione "absolute/FQDN" del pannello):
 
 ### `bmad/purpose.md` — Notify — perche' esiste
 
+<<<<<<< HEAD
   # DA CREARE — `gh` non autenticato: mai numeri inventati.
   # gh issue create --repo provtv/module_notify_fila5 --title "<argomento del file>"
   # DA CREARE — vedi sopra.
+=======
+>>>>>>> laraxot/dev
 
 # Notify — perche' esiste
 
@@ -6103,6 +7557,12 @@ l'opzione "absolute/FQDN" del pannello):
 
 ## Perche' e' piu' importante di quanto sembri
 
+<<<<<<< HEAD
+=======
+In una pubblica amministrazione la comunicazione **e' parte del provvedimento**. Una
+valutazione non comunicata non produce effetti; un termine decorre dalla
+
+>>>>>>> laraxot/dev
 ### `bmad/setup-guide.md` — bmad method: setup e configurazione (fixcity)
 
 
@@ -6126,6 +7586,7 @@ Non è “documentazione del progetto”: è **un processo operativo** per crear
 ## struttura delle directory (canonica)
 
 
+<<<<<<< HEAD
 ### `bmad/stories/0003-cleanup-notify-2.story.md` — Story: Cleanup Notify Module
 
 # Story: Cleanup Notify Module
@@ -6378,6 +7839,211 @@ Il trait `HasTeams` nel metodo `currentTeam()` tentava automaticamente di creare
 
 ### File Modificati
 - `Modules/User/ap
+=======
+### `bmad/stories/cleanup-notify.story.md` — Story: Cleanup Notify Module
+
+
+# Story: Cleanup Notify Module
+
+## BMAD Method Applied
+- **Scale**: Feature/module (Notify)
+- **Impact**: Notification system, Notify agents, Notification delivery
+- **Quality Gates**: PHPStan, Pint, Notification delivery logic
+
+## Tasks
+1. **Understand** — Review Notify module structure, Notify agents, notification delivery
+2. **Plan** — Identify notification delivery issues, optimize notification flow
+3. **Implement** — Fix notification delivery, remove duplicate notification agents
+4. **Verify** — Run `phpstan analyse Modules/Notify`, `pint`, `phpmd`
+5. **Document** — Update sprint-status.yaml, add to docs/bmad-stories
+
+## References
+- Notify/docs/architecture.md
+- Notify/docs/INDEX.md
+- Notify/notification agents
+
+### `bmad/stories/consolidation-orphan-docs.story.md` — BMAD Story: Consolidate Orphan .md Files in Notify Docs
+
+
+# BMAD Story: Consolidate Orphan .md Files in Notify Docs
+
+**Epic**: 9.1 (Module documentation cleanup)
+**Story ID**: 9.1
+**Date**: 2026-10-06
+**Assigned to**: Claude Haiku 4.5
+**Status**: COMPLETED
+
+## Context
+
+Audit showed 443+ orphan .md files in `/laravel/Modules/Notify/docs/` (root level), mostly analysis, design, brainstorming, and implementation documentation. Directory structure was chaotic with multiple index files, readme files, versioned duplicates, and empty stub files.
+
+## Goals
+
+1. Categorize all orphan .md files by type
+2. Move design/architecture/brainstorming to `docs/bmad/`
+3. Move concept/memory files to `docs/wiki/`
+4. Remove CLEAR duplicates
+5. Merge duplicate index files
+
+### `bmad/stories/continuazione-domani.md` — Notify — Continuazione Domani
+
+
+# Notify — Continuazione Domani
+
+## Stato verificato ora (sessione 2026-09-22)
+
+- Marker di conflitto in codice PHP/lang: **risolti**. Sequenza reale da
+  `git log --oneline -20`: `bd02a591` (marker residui, 6 file),
+  `bb6a7761` (`SendNetfunSMSAction.php` + 4 lang file, tenuto lato
+  `isSuccessfulResponse`/redazione token/`Safe\json_decode`),
+  `c0ff8ebe` (marker committati nei 4 `lang/it/send_*.php`, tenuto formato
+  multiriga una-chiave-per-riga). Verificato ora: `SendNetfunSMSAction.php`
+  in HEAD ha davvero `isSuccessfulResponse`, `Safe\json_decode`, token
+  gestito senza log in chiaro — coerente con quanto dichiarato nei commit e
+  in `netfun-conflict-markers.story.md` (che ha ancora `status: review` ma
+  il lavoro descritto è verificato applicato).
+
+## Bug reale trovato: marker di 
+
+### `bmad/stories/continuazione-domani.story.md` — Continuazione domani
+
+
+# Continuazione domani
+
+TODO: story description
+
+### `bmad/stories/docs-reorg-core.story.md` — Story — riorganizzazione docs core: Notify
+
+
+# Story — riorganizzazione docs core: Notify
+
+- **ID:** `2026-10-09-docs-reorg-core-notify`
+- **Status:** done
+- **Scope:** sola documentazione del modulo Notify.
+
+## Acceptance criteria
+
+- [x] Esiste l'indice canonico [docs/bmad/index.md](../index.md).
+- [x] Sono indicate directory canoniche e legacy con link relativi.
+- [x] Inventario marker eseguito: nessun marker di merge nei `docs/` posseduti.
+- [x] Nessun file di codice modificato.
+
+## Inventario
+
+Canoniche: [`docs/bmad/architecture`](../architecture/), [`brainstorming`](../brainstorming/), [`epics`](../epics/), [`stories`](../stories/), [`docs/wiki`](../../wiki/).
+
+Legacy: [`docs/integrations`](../../integrations/), [`docs/project_docs`](../../project_docs/), [`docs/raw`](../../raw/), [`docs/roadmap`](../../roadmap/), [`docs/chat`]
+
+### `bmad/stories/email-deliverability-setup.story.md` — 📧 BMAD Story: Email Deliverability Setup
+
+# 📧 BMAD Story: Email Deliverability Setup
+
+> **Valori non verificati (2026-11-12).** Gli esempi qui sotto non sono misure: l'IP SPF `185.71.12.45`, i parametri `postconf dkim_*` e il DMARC `p=quarantine` immediato non vengono da DNS o dal server. Il dominio invia via Mailtrap con DMARC `p=none` in osservazione: valori e stato reali in [mail-deliverability.md](../../mail-deliverability.md) (e `php artisan notify:check-dns`). Lo «stato operativo» dichiarato sotto non regge: i 4 CNAME Mailtrap sono pubblicati senza punto finale.
+
+**Story ID**: BMAD-EMAIL-001  
+**Epic**: Email Infrastructure  
+**Module**: Notify (owner)  
+**Status**: ✅ READY FOR DEV  
+**Priority**: P0 (Critical)  
+**Date**: 2026-11-12
+
+---
+
+## 📋 Story Summary
+
+> As a **System Administrator**, I want to **configure email deliv
+
+### `bmad/stories/git-status-fleet-merge-markers-notify.story.md` — git-status-fleet-merge-markers-notify
+
+
+# git-status-fleet-merge-markers-notify
+
+## Contesto
+
+Il processo automatico "laraxot" ha committato marker di merge conflict non
+risolti in file docs. Strategia canonica (story Xot
+`merge-marker-fleet-residue`): HEAD pulito → `git checkout HEAD -- file`;
+HEAD sporco → restore blob ultimo commit pulito in history.
+Tool: `bashscripts/tools/resolve-merge-markers.sh`.
+
+## Git status iniziale
+
+- Branch: `dev`, up to date con `laraxot/dev`, working tree clean.
+- `.gitattributes`: nessun marker.
+
+## Risultati
+
+| Metrica | Valore |
+|---|---|
+
+### `bmad/stories/navigation-translations-audit.story.md` — Audit traduzioni `.navigation` — modulo Notify
+
+
+# Audit traduzioni `.navigation` — modulo Notify
+
+Task utente 2026-09-29: trovare tutti i file di traduzione con la sottostringa
+`.navigation` o una chiave `'navigation'`, completare/migliorare per ogni
+lingua, senza mai togliere contenuto esistente. Dettaglio completo, metodo e
+tabelle nel documento di sintesi cross-modulo:
+`docs/wiki/i18n/navigation-translations-audit.md` (inventario pre-intervento in `docs/wiki/i18n/navigation-translations-inventory-2026-09-29.md`).
+
+## Esito
+
+2 file corretti e commitati (`lang/de/contact-column.php`,
+`lang/en/contact-column.php`: `navigation.label`/`plural_label` da
+`Missing Navigation *` a valori reali).
+
+## Vincoli rispettati
+
+- Nessuna chiave rimossa; solo sostituzioni di placeholder o aggiunte.
+- Lock check eseguito a inizio sessione (`bashscripts
+
+### `boost_skill_installation_success.md` — Boost Skill Installation - Success Report
+
+
+# Boost Skill Installation - Success Report
+
+**Date**: 2026-03-02  
+**Status**: ✅ COMPLETED SUCCESSFULLY
+
+## Executive Summary
+
+The `boost:add-skill jeffallan/claude-skills --skill laravel-specialist` command has been successfully executed after resolving multiple critical issues.
+
+## Issues Resolved
+
+### 1. Missing Dependencies (CRITICAL)
+**Problem**: All Laravel framework dependencies were missing from `composer.json` because they were in `_comment` sections.
+
+**Solution**: Moved all dependencies from `require_comment` and `require-dev_comment` sections to active `require` and `require-dev` sections.
+
+**Files Modified**:
+- `/var/www/_bases/base_fixcity_fila5/laravel/composer.json`
+- `/var/www/_bases/base_ptv_fila5/laravel/composer.json`
+
+### `boost_skill_solution_plan.md` — Boost Skill Installation - Solution Plan
+
+
+# Boost Skill Installation - Solution Plan
+
+**Date**: 2026-03-02  
+**Status**: Ready for Implementation
+
+## Executive Summary
+
+The `boost:add-skill` command cannot execute because Laravel framework dependencies are missing from `composer.json`. Dependencies were moved to `_comment` sections, making them inactive.
+
+## Problem Analysis
+
+### Root Cause
+The `laravel/composer.json` file has an unusual structure where:
+- Production dependencies are in `require_comment` instead of `require`
+- Development dependencies are in `require-dev_comment` instead of `require-dev`
+
+This causes Composer to not install critical packages including:
+- `laravel/framework: ^12.0` - Core Laravel framework
+- `laravel/boost: ^1.0` - Required for `boost:add-skill` command
+>>>>>>> laraxot/dev
 
 ### `bugs/summary.md` — Bug Fixes Summary
 
@@ -6554,7 +8220,11 @@ Duplicati individuati nel modulo `Notify`:
 
 Pe
 
+<<<<<<< HEAD
 ### `channel-vs-dto-provider-selection.md` — Analisi Architetturale: Selezione Provider nei Canali vs Data Transfer Objects
+=======
+### `channel-vsto-provider-selection.md` — Analisi Architetturale: Selezione Provider nei Canali vs Data Transfer Objects
+>>>>>>> laraxot/dev
 
 
 # Analisi Architetturale: Selezione Provider nei Canali vs Data Transfer Objects
@@ -6618,6 +8288,7 @@ discussions: []
 
 Implementazione di 3 nuovi template email natalizi professionali e festivi per Sottana Service, con animazioni CSS avanzate, design premium e brand identity.
 
+<<<<<<< HEAD
 ### `code-fixes-2.md` — Notify Module - Code Fixes & Improvements (2025)
 
 
@@ -6640,6 +8311,30 @@ Complete overhaul of the Notify module addressing **41 files with critical PHP s
 ### Root Cause Analysis
 
 **Primary Issue:** Unresolved Git merge conflicts across the entire module
+=======
+### `class_inheritance_principles.md` — Principi di Ereditarietà nelle Classi <nome progetto>
+
+
+# Principi di Ereditarietà nelle Classi <nome progetto>
+# Principi di Ereditarietà nelle Classi SaluteOra
+
+## Regola Fondamentale: No Duplicate Declarations
+
+Le classi che estendono altre classi  **NON devono ridichiarare** interfacce, trait o metodi già presenti nella classe genitore, a meno che non ne modifichino il comportamento.
+
+## Esempi Corretti vs Errati
+
+### ❌ Errato: Duplicazione di Interfacce/Trait
+
+```php
+// Classe base
+abstract class XotBasePage extends Page implements HasForms
+{
+    use InteractsWithForms;
+    // ...
+}
+
+>>>>>>> laraxot/dev
 
 ### `code-fixes.md` — Notify Module - Code Fixes & Improvements (2025)
 
@@ -6795,6 +8490,7 @@ Complete overhaul of the Notify module addressing **41 files with critical PHP s
 > In tutto <nome progetto>, non si usano Service class custom ma solo [spatie/laravel-queueable-action](https://github.com/spatie/laravel-queueable-action).
 > Usa sempre i componenti Blade nativi di Filament (`<x-filament::...>`) – [Guida Filament](https://filamentphp.com/docs/3.x
 
+<<<<<<< HEAD
 ### `command-ownership.md` — Notify console command ownership
 
 
@@ -6808,6 +8504,8 @@ Do not add Notify commands under `laravel/app/Console/Commands`: that namespace 
 application-level commands and bypasses the module ownership boundary. The ownership
 contract is covered by `SendTestMailOwnershipTest`.
 
+=======
+>>>>>>> laraxot/dev
 ### `communication-systems-architecture.md` — Notify Module - Communication Systems Architecture
 
 
@@ -6854,6 +8552,32 @@ discussions: []
 
 ### ✅ 100% PHPSTAN LEVEL 9 COMPLIANCE!
 
+<<<<<<< HEAD
+=======
+### `complete_success.md` — 🏆 FIXCITY - COMPLETE SUCCESS
+
+
+# 🏆 FIXCITY - COMPLETE SUCCESS
+
+**Data Finale**: 2025-10-02  
+**Durata Totale**: 10+ ore  
+**Mode**: 🐄⚡ SUPER MUCCA ULTIMATE PERFECTION  
+**Status**: ✅ SUCCESSO COMPLETO  
+
+---
+
+title: "complete success"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "complete success"
+issues: []
+discussions: []
+## 🎯 MISSIONE COMPLETATA
+
+
+>>>>>>> laraxot/dev
 ### `composer-dependencies.md` — Composer Dependencies - Modulo Notify
 
 
@@ -6900,6 +8624,55 @@ Le dipendenze specifiche per notifiche (Firebase, FCM, Telegram, ecc.) vanno in 
 | **Job** | (implicit) | Via merge |
 | **Root** | (removed) | ✅ Minimal |
 
+<<<<<<< HEAD
+=======
+### `composer-update-fixes.md` — Composer Update Fixes - 24 Novembre 2025
+
+
+# Composer Update Fixes - 24 Novembre 2025
+
+## Panoramica
+
+Documentazione delle correzioni apportate durante l'esecuzione di `composer update -W` e `php artisan serve`.
+
+## Data
+
+**24 Novembre 2025**
+
+## Problemi Risolti
+
+### 1. Errore di Sintassi in Helper.php
+
+**File**: `Modules/Xot/helpers/Helper.php:727`
+
+**Problema**:
+```php
+$related_model = new ReflectionClass($return->getRelated())->getName();
+
+### `composer-update-report.md` — ✅ Composer Update - COMPLETATO
+
+
+# ✅ Composer Update - COMPLETATO
+
+**Data**: 2026-03-30  
+**Stato**: ✅ **COMPLETATO CON SUCCESSO**
+
+## 🎯 Obiettivo
+
+Eseguire `composer update -W` con il composer.json minimale per laravel-modules.
+
+## 🔧 Problemi Risolti
+
+### Problema 1: Vincoli Ambigui ❌
+```
+filament/filament ^5.0, ^3.4
+```
+
+**Soluzione**: Aggiornato tutti i moduli a Filament 5.0
+
+### Problema 2: Moduli con Filament 3.x ❌
+
+>>>>>>> laraxot/dev
 ### `composer-updatees.md` — Composer Update Fixes - 24 Novembre 2025
 
 
@@ -6923,6 +8696,55 @@ Documentazione delle correzioni apportate durante l'esecuzione di `composer upda
 ```php
 $related_model = new ReflectionClass($return->getRelated())->getName();
 
+<<<<<<< HEAD
+=======
+### `composer_strategy.md` — 🎯 Laravel-Modules Composer Strategy
+
+
+# 🎯 Laravel-Modules Composer Strategy
+
+**Data**: 2026-03-30  
+**Stato**: ✅ **CONFIGURATO**
+
+## 📋 Strategia Composer con laravel-modules
+
+### Principio Fondamentale
+
+**Il composer.json principale deve essere MINIMALE!**
+
+Tutte le dipendenze specifiche devono essere nei `composer.json` dei moduli.
+
+## 🏗️ Architettura
+
+### Root composer.json (MINIMALE)
+
+```json
+{
+
+### `composer_update_report.md` — ✅ Composer Update - COMPLETATO
+
+
+# ✅ Composer Update - COMPLETATO
+
+**Data**: 2026-03-30  
+**Stato**: ✅ **COMPLETATO CON SUCCESSO**
+
+## 🎯 Obiettivo
+
+Eseguire `composer update -W` con il composer.json minimale per laravel-modules.
+
+## 🔧 Problemi Risolti
+
+### Problema 1: Vincoli Ambigui ❌
+```
+filament/filament ^5.0, ^3.4
+```
+
+**Soluzione**: Aggiornato tutti i moduli a Filament 5.0
+
+### Problema 2: Moduli con Filament 3.x ❌
+
+>>>>>>> laraxot/dev
 ### `concepts/xotbase-never-extend-filament.md` — Mai `Filament\*` — sempre `Modules\Xot\Filament\...\XotBase*`
 
 
@@ -6940,6 +8762,68 @@ mirror, va creato in Xot prima di usarlo qui, mai come scorciatoia nel modulo.
 
 Non pre-caricare questo file: leggi la fonte canonica solo quando il task lo richiede.
 
+<<<<<<< HEAD
+=======
+### `confidence-guidelines.md` — Massimizzare il livello di confidenza
+
+
+# Massimizzare il livello di confidenza
+
+1. **Test automatizzati**: copertura >90%, includi test unitari, integrazione, e fine‑to‑end.
+2. **CI/CD**: esegui tutti i test su ogni commit, blocca merge se falliscono.
+3. **Analisi statica**: PHPStan, Psalm e Laravel Pint al livello massimo.
+4. **Revisione del codice**: code‑review obbligatoria con checklist di qualità.
+5. **Monitoraggio in produzione**: New Relic / Sentry per errori e performance.
+6. **Documentazione**: mantieni aggiornati doc e changelog.
+7. **Rollback rapido**: feature flags e versioni per tornare indietro.
+
+### `config-structure.md` — Struttura di Configurazione nei Moduli
+
+
+# Struttura di Configurazione nei Moduli
+# Struttura di Configurazione nei Moduli <nome progetto>
+
+## Principi di Configurazione
+
+1. **Separazione tra Specifico e Generico**
+   - **Configurazione Specifica del Provider**: Credenziali e parametri di connessione specifici
+   - **Configurazione Generica**: Comportamenti applicabili a tutti i provider
+
+2. **Struttura di Configurazione in `config/sms.php`**
+   ```php
+   return [
+       'default' => env('SMS_DRIVER', 'default_driver'),
+
+       // Specifico per provider - Solo parametri di autenticazione e identificazione
+       'drivers' => [
+           'provider1' => [
+               'api_key' => env('PROVIDER1_API_KEY'),
+               'sender' => env('PROVIDER1_SENDER'),
+
+### `config_structure.md` — Struttura di Configurazione nei Moduli SaluteOra
+
+
+# Struttura di Configurazione nei Moduli SaluteOra
+
+## Principi di Configurazione
+
+1. **Separazione tra Specifico e Generico**
+   - **Configurazione Specifica del Provider**: Credenziali e parametri di connessione specifici
+   - **Configurazione Generica**: Comportamenti applicabili a tutti i provider
+
+2. **Struttura di Configurazione in `config/sms.php`**
+   ```php
+   return [
+       'default' => env('SMS_DRIVER', 'default_driver'),
+       
+       // Specifico per provider - Solo parametri di autenticazione e identificazione
+       'drivers' => [
+           'provider1' => [
+               'api_key' => env('PROVIDER1_API_KEY'),
+               'sender' => env('PROVIDER1_SENDER'),
+               // Solo parametri specifici per la connessione!
+
+>>>>>>> laraxot/dev
 ### `configuration-architecture.md` — Architettura delle Configurazioni nei Moduli Laravel
 
 
@@ -6963,6 +8847,14 @@ return [
             // Altri parametri specifici di SMTP
         ],
 
+<<<<<<< HEAD
+=======
+### `configuration.md` — Configuration
+
+
+# Configuration
+
+>>>>>>> laraxot/dev
 ### `configurations-usage-principles.md` — Principi di Utilizzo delle Configurazioni
 
 
@@ -6986,6 +8878,151 @@ Forms\Components\Select::make('driver')
         'nexmo' => 'Nexmo',
         'plivo' => 'Plivo',
 
+<<<<<<< HEAD
+=======
+### `conflict_resolution_mailtemplate.md` — Risoluzione Conflitti MailTemplate.php
+
+
+# Risoluzione Conflitti MailTemplate.php
+
+## Contesto del Conflitto
+**File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Models/MailTemplate.php`
+**Linee**: 75-79
+**Tipo**: Conflitto di proprietà translatable
+
+## Descrizione del Conflitto
+Il conflitto riguarda la proprietà `$translatable` che definisce quali campi del modello MailTemplate sono traducibili:
+
+### Versione HEAD
+```php
+/** @var list<string> */
+public array $translatable = ['subject', 'html_template', 'text_template','sms_template'];
+```
+
+### Versione Branch
+```php
+/** @var list<string> */
+
+### `conflict_resolution_recordnotification.md` — Risoluzione Conflitti RecordNotification.php
+
+
+# Risoluzione Conflitti RecordNotification.php
+
+## Contesto del Conflitto
+**File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Notifications/RecordNotification.php`
+**Linee**: 77-91
+**Tipo**: Conflitto tra codice pulito e codice di debug
+
+## Descrizione del Conflitto
+Il conflitto riguarda la logica nel metodo `toSms()` della classe RecordNotification:
+
+### Versione HEAD
+```php
+$email = new SpatieEmail($this->record, $this->slug);
+
+$email=$email->mergeData($this->data);
+```
+
+### Versione Branch
+```php
+
+### `conflict_resolution_sendsmspage.md` — Risoluzione Conflitti SendSmsPage.php
+
+
+# Risoluzione Conflitti SendSmsPage.php
+
+## Contesto del Conflitto
+**File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Filament/Clusters/Test/Pages/SendSmsPage.php`
+**Linee**: 10-13, 20-23
+**Tipo**: Conflitto di import delle classi
+
+## Descrizione del Conflitto
+Il conflitto riguarda gli import di due classi nel file SendSmsPage.php:
+
+### Conflitto 1 - Import Webmozart\Assert\Assert
+**Versione HEAD**: Include `use Webmozart\Assert\Assert;`
+**Versione Branch**: Non include l'import
+
+### Conflitto 2 - Import MailTemplate
+**Versione HEAD**: Include `use Modules\Notify\Models\MailTemplate;`
+**Versione Branch**: Non include l'import
+
+## Analisi delle Differenze
+
+### `conflict_resolution_smschannel.md` — Risoluzione Conflitti SmsChannel.php
+
+
+# Risoluzione Conflitti SmsChannel.php
+
+## Contesto del Conflitto
+**File**: `/var/www/html/ptvx/laravel/Modules/Notify/app/Channels/SmsChannel.php`
+**Linee**: 55-58
+**Tipo**: Conflitto di formattazione (riga vuota aggiuntiva)
+
+## Descrizione del Conflitto
+Il conflitto è molto semplice e riguarda solo la presenza di una riga vuota aggiuntiva:
+
+### Versione HEAD
+```php
+$action = $this->factory->create();
+        
+return $action->execute($smsData);
+```
+
+### Versione Branch
+```php
+
+### `conflict_resolution_smsdriverenum.md` — Risoluzione Conflitto SmsDriverEnum
+
+
+# Risoluzione Conflitto SmsDriverEnum
+
+## Problema Identificato
+
+Il file `Modules/Notify/app/Enums/SmsDriverEnum.php` presenta conflitti Git complessi relativi a:
+
+1. **Linea 6**: Import di interfacce Filament vs nessun import
+2. **Linea 20**: Implementazione di interfacce vs implementazione base
+3. **Linea 30**: Metodi di interfaccia vs metodi statici
+4. **Linea 34**: Trait TransTrait vs implementazione manuale
+
+## Analisi del Conflitto
+
+### Conflitto 1 (Linea 6) - Import Interfacce
+```php
+use Filament\Support\Contracts\HasIcon;
+use Filament\Support\Contracts\HasColor;
+use Filament\Support\Contracts\HasLabel;
+use Modules\Xot\Filament\Traits\TransTrait;
+
+### `conflicts-analysis.md` — Analisi Conflitti - README.md
+
+
+# Analisi Conflitti - README.md
+
+
+## Obiettivi Funzionali
+
+## Decisioni Architetturali
+
+## Impatto
+
+
+## Collegamenti correlati
+- [[conflicts_overview]]
+
+### `conflicts.md` — Risoluzione Conflitti - Notify
+
+
+# Risoluzione Conflitti - Notify
+
+
+## File modificati
+
+## Decisioni adottate
+
+
+>>>>>>> laraxot/dev
 ### `conflitti-git.md` — Risoluzione Conflitti Git - Modulo Notify
 
 
@@ -7210,6 +9247,7 @@ Il ContactTypeEnum segue i principi fondamentali del progetto:
 
 ContactTypeEnum gestisce i seguenti campi:
 
+<<<<<<< HEAD
 ### `contracts/build-mail-message-action.md` — BuildMailMessageAction
 
 
@@ -8223,6 +10261,8 @@ Dispatcher di prova per i driver mail: risolve `Mail\Engines\{Driver}\Try{Driver
 ## Effetti collaterali
 
 
+=======
+>>>>>>> laraxot/dev
 ### `contracts-architecture-1.md` — Architettura delle Interfacce (Contracts) in Notify
 
 
@@ -8315,6 +10355,7 @@ Questo documento contiene i collegamenti a tutte le interfacce principali del si
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 ### `contributing-2.md` — Contributing to $MOD
 
 
@@ -8337,6 +10378,30 @@ composer dev
 - [ ] Documentation updated
 
 See architecture.md for design decisions.
+=======
+### `contracts_architecture.md` — Architettura delle Interfacce (Contracts) in Notify
+
+
+# Architettura delle Interfacce (Contracts) in Notify
+
+## Principi Architetturali Fondamentali
+
+### 1. Separazione delle Interfacce dall'Implementazione
+
+Le interfacce **DEVONO** essere posizionate nella directory `app/Contracts/`, **MAI** all'interno delle directory di implementazione come `app/Actions/SMS/`.
+
+```
+✅ CORRETTO:
+/var/www/html/saluteora/laravel/Modules/Notify/app/Contracts/SmsProviderActionInterface.php
+
+❌ ERRATO:
+/var/www/html/saluteora/laravel/Modules/Notify/app/Actions/SMS/SmsActionInterface.php
+/var/www/html/saluteora/laravel/Modules/Notify/app/Contracts/SMS/SmsActionInterface.php (sottocartella non corretta)
+```
+
+### 2. Namespace Unificati per le Interfacce
+
+>>>>>>> laraxot/dev
 
 ### `contributing.md` — Contributing to FixCity
 
@@ -8425,6 +10490,118 @@ discussions: []
 Schema::create('email_templates', function (Blueprint $table) {
     $table->id();
 
+<<<<<<< HEAD
+=======
+### `crud_template_email_filament.md` — Proposta Architetturale: CRUD Template Email in Notify (Filament)
+
+
+# Proposta Architetturale: CRUD Template Email in Notify (Filament)
+
+## Obiettivo
+Consentire la gestione runtime (CRUD) dei template email direttamente dal backend Filament, con fallback su file statici. Garantire robustezza, versioning, localizzazione e coerenza con le regole <nome progetto>.
+
+---
+
+title: "crud template email filament"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "crud template email filament"
+issues: []
+discussions: []
+## 1. Struttura Database (Esempio Migration)
+```php
+Schema::create('email_templates', function (Blueprint $table) {
+    $table->id();
+
+### `css-architecture.md` — 📚 Documentazione Finale - Sixteen Theme CSS Architecture
+
+
+# 📚 Documentazione Finale - Sixteen Theme CSS Architecture
+
+## Panoramica
+
+Il tema Sixteen utilizza un'architettura CSS ibrida:
+- **Bootstrap Italia** per i componenti PA (Pubblica Amministrazione)
+- **Tailwind CSS** per utility e customizzazioni
+- **Filament CSS** per i componenti admin
+
+## Architettura File
+
+```
+Themes/Sixteen/resources/css/
+├── app.css                    ← File principale
+├── bootstrap-italia.css       ← Definizioni componenti Bootstrap Italia
+├── agid-colors.css            ← Variabili colori AGID
+├── agid-override.css          ← Override specifici
+└── filament/
+    └── theme.css              ← Customizzazioni Filament
+
+### `css_architecture.md` — 📚 Documentazione Finale - Sixteen Theme CSS Architecture
+
+
+# 📚 Documentazione Finale - Sixteen Theme CSS Architecture
+
+## Panoramica
+
+Il tema Sixteen utilizza un'architettura CSS ibrida:
+- **Bootstrap Italia** per i componenti PA (Pubblica Amministrazione)
+- **Tailwind CSS** per utility e customizzazioni
+- **Filament CSS** per i componenti admin
+
+## Architettura File
+
+```
+Themes/Sixteen/resources/css/
+├── app.css                    ← File principale
+├── bootstrap-italia.css       ← Definizioni componenti Bootstrap Italia
+├── agid-colors.css            ← Variabili colori AGID
+├── agid-override.css          ← Override specifici
+└── filament/
+    └── theme.css              ← Customizzazioni Filament
+
+### `current-work.md` — Stato Attuale del Lavoro - 12 Maggio 2025
+
+
+# Stato Attuale del Lavoro - 12 Maggio 2025
+
+## Problematiche Identificate
+
+Durante il lavoro di oggi sono state identificate due problematiche principali nel modulo Notify:
+
+### 1. Problemi con le Interfacce
+
+- **Errore**: `Interface "Modules\Notify\Contracts\SMS\SmsActionContract" not found`
+- **Causa**: Discrepanza tra la documentazione e l'implementazione effettiva delle interfacce
+- **Dettagli**: Alcuni documenti indicano che le interfacce dovrebbero essere solo nella directory principale, mentre l'implementazione attuale utilizza anche sottodirectory
+
+### 2. Problemi con le Traduzioni
+
+- **Errore**: File di traduzione come `send_whats_app.php` utilizzano convenzioni che differiscono dalle convenzioni generali di
+- **Errore**: File di traduzione come `send_whats_app.php` utilizzano c
+
+### `current_work_status.md` — Stato Attuale del Lavoro - 12 Maggio 2025
+
+
+# Stato Attuale del Lavoro - 12 Maggio 2025
+
+## Problematiche Identificate
+
+Durante il lavoro di oggi sono state identificate due problematiche principali nel modulo Notify:
+
+### 1. Problemi con le Interfacce
+
+- **Errore**: `Interface "Modules\Notify\Contracts\SMS\SmsActionContract" not found`
+- **Causa**: Discrepanza tra la documentazione e l'implementazione effettiva delle interfacce
+- **Dettagli**: Alcuni documenti indicano che le interfacce dovrebbero essere solo nella directory principale, mentre l'implementazione attuale utilizza anche sottodirectory
+
+### 2. Problemi con le Traduzioni
+
+- **Errore**: File di traduzione come `send_whats_app.php` utilizzano convenzioni che differiscono dalle convenzioni generali di SaluteOra
+- **Causa**: Il modulo Notify utilizza convenzioni specifiche
+
+>>>>>>> laraxot/dev
 ### `database/migrations.md` — Database Migrations Documentation
 
 
@@ -8468,6 +10645,78 @@ created_at TIMESTAMP
 **Polymorphic:** notifiable_id + notifiable_type (usually User)
 **Channels:** Stored in data JSON (mail, sms, slack)
 
+<<<<<<< HEAD
+=======
+### `database_mail_queue.md` — Sistema di Code per Email - il progetto
+
+
+# Sistema di Code per Email - il progetto
+
+## Panoramica
+
+Implementazione del sistema di code per l'invio di email in il progetto, con integrazione completa con il nostro sistema di template basato su database.
+
+## Componenti
+
+### 1. Job di Invio Email
+
+```php
+namespace Modules\Notify\Jobs;
+
+use Illuminate\Bus\Queueable;
+use Illuminate\Contracts\Queue\ShouldQueue;
+use Illuminate\Foundation\Bus\Dispatchable;
+use Illuminate\Queue\InteractsWithQueue;
+use Illuminate\Queue\SerializesModels;
+use Modules\Notify\Models\MailTemplate;
+
+### `database_mail_system_tests.md` — Test del Sistema di Gestione Email - il progetto
+
+
+# Test del Sistema di Gestione Email - il progetto
+
+## Panoramica
+
+Documentazione completa dei test per il sistema di gestione email basato su database di il progetto.
+
+## Test Unitari
+
+### 1. MailTemplateTest
+
+```php
+namespace Modules\Notify\Tests\Unit;
+
+use Tests\TestCase;
+use Modules\Notify\Models\MailTemplate;
+use Illuminate\Foundation\Testing\RefreshDatabase;
+
+class MailTemplateTest extends TestCase
+{
+
+### `decisione_basemodel_refactoring.md` — 🎯 DECISIONE: BaseModel Refactoring - Analisi Approfondita
+
+
+# 🎯 DECISIONE: BaseModel Refactoring - Analisi Approfondita
+
+**Data**: 15 Ottobre 2025  
+**Domanda**: Tutti i BaseModel devono estendere XotBaseModel e rimuovere metodi/parametri duplicati?  
+**Risposta**: **SÌ, MA CON ECCEZIONI DOCUMENTATE** ✅⚠️
+
+---
+
+title: "decisione basemodel refactoring"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "decisione basemodel refactoring"
+issues: []
+discussions: []
+## 📊 Situazione Attuale (VERIFICATA)
+
+### Stato dei 18 Moduli
+
+>>>>>>> laraxot/dev
 ### `dependencies.md` — Dependencies (Module Notify)
 
 
@@ -8597,6 +10846,55 @@ discussions: []
 
 | Parametro | Valore |
 
+<<<<<<< HEAD
+=======
+### `design-comuni/DOCUMENTAZIONE-REPORT-FINALE.md` — Report Aggiornamento Documentazione Design Comuni FAQ
+
+
+# Report Aggiornamento Documentazione Design Comuni FAQ
+
+## Panoramica
+
+Aggiornamento completo della documentazione per la pagina FAQ del progetto Design Comuni Italia, con creazione di link bidirezionali tra tutti i moduli e temi coinvolti.
+
+- **Data**: 2026-04-03
+- **Responsabile**: AI Agent Team
+- **Stato**: ✅ COMPLETATO
+
+---
+
+title: "DOCUMENTAZIONE REPORT FINALE"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "DOCUMENTAZIONE REPORT FINALE"
+issues: []
+
+### `design-comuni/MASTER-INDEX.md` — Design Comuni Italia - Master Documentation Index
+
+
+# Design Comuni Italia - Master Documentation Index
+
+## Panoramica Progetto
+
+Replicazione delle 38 pagine statiche del progetto [Design Comuni Italia](https://github.com/italia/design-comuni-pagine-statiche) utilizzando:
+- **Tailwind CSS** (NO Bootstrap Italia)
+- **Alpine.js** (per interattività)
+- **Laravel Folio + Volt** (routing e componenti)
+- **JSON-driven content blocks** (CMS-driven)
+
+## Stato Globale
+
+| Pagina | HTML | CSS | JS | Docs | Totale |
+|--------|------|-----|----|------|--------|
+| **Domande Frequenti** | ✅ 87.5% | ✅ 90% | ⏳ 20% | ✅ Complete | **✅ 85%** |
+| Homepage | ✅ 95% | ✅ 95% | ✅ 80% | ✅ Complete | ✅ 90% |
+| Argomenti | ⏳ 60% | ⏳ 50% | ⏳ 0% | ⏳ Parziali | ⏳ 37% |
+| Altre 35 pagine | ❌ 0% | ❌ 0% | ❌ 0% | ❌ Assenti | ❌ 0% |
+
+
+>>>>>>> laraxot/dev
 ### `design-comuni/documentazione-report-finale.md` — Report Aggiornamento Documentazione Design Comuni FAQ
 
 
@@ -8643,6 +10941,32 @@ Replicazione delle 38 pagine statiche del progetto [Design Comuni Italia](https:
 | Altre 35 pagine | ❌ 0% | ❌ 0% | ❌ 0% | ❌ Assenti | ❌ 0% |
 
 
+<<<<<<< HEAD
+=======
+### `design-comuni/master_index.md` — Design Comuni Italia - Master Documentation Index
+
+
+# Design Comuni Italia - Master Documentation Index
+
+## Panoramica Progetto
+
+Replicazione delle 38 pagine statiche del progetto [Design Comuni Italia](https://github.com/italia/design-comuni-pagine-statiche) utilizzando:
+- **Tailwind CSS** (NO Bootstrap Italia)
+- **Alpine.js** (per interattività)
+- **Laravel Folio + Volt** (routing e componenti)
+- **JSON-driven content blocks** (CMS-driven)
+
+## Stato Globale
+
+| Pagina | HTML | CSS | JS | Docs | Totale |
+|--------|------|-----|----|------|--------|
+| **Domande Frequenti** | ✅ 87.5% | ✅ 90% | ⏳ 20% | ✅ Complete | **✅ 85%** |
+| Homepage | ✅ 95% | ✅ 95% | ✅ 80% | ✅ Complete | ✅ 90% |
+| Argomenti | ⏳ 60% | ⏳ 50% | ⏳ 0% | ⏳ Parziali | ⏳ 37% |
+| Altre 35 pagine | ❌ 0% | ❌ 0% | ❌ 0% | ❌ Assenti | ❌ 0% |
+
+
+>>>>>>> laraxot/dev
 ### `design-comuni/pages/argomenti.md` — Argomenti Page Analysis
 
 
@@ -8671,12 +10995,22 @@ Replicazione delle 38 pagine statiche del progetto [Design Comuni Italia](https:
 
 # Design Comuni Conversion Roadmap
 
+<<<<<<< HEAD
+=======
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
+
+>>>>>>> laraxot/dev
 **Status**: 🟢 Phase 1 Complete - Visual Parity Assessment Done
 **Last Updated**: 2026-04-03
 **Target**: Make all 54 test pages visually identical to Design Comuni reference using Tailwind CSS + Alpine.js
 
 ---
 
+<<<<<<< HEAD
 ## 📊 Executive Summary
 
 ### Current State
@@ -8688,6 +11022,45 @@ Replicazione delle 38 pagine statiche del progetto [Design Comuni Italia](https:
 ### Key Metrics
 ```
 🔴 100% Perfect:      1 page   (persona)
+=======
+title: "DESIGN CONVERSION ROADMAP"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+
+### `design_comuni_integration_complete.md` — 🏛️ DESIGN COMUNI ITALIANI - INTEGRATION COMPLETE
+
+
+# 🏛️ DESIGN COMUNI ITALIANI - INTEGRATION COMPLETE
+
+**Data**: 2025-10-02  
+**Source**: https://github.com/italia/design-comuni-pagine-statiche  
+**Live**: https://italia.github.io/design-comuni-pagine-statiche  
+**Status**: ✅ INTEGRATION COMPLETE  
+
+---
+
+title: "DESIGN COMUNI INTEGRATION COMPLETE"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "DESIGN COMUNI INTEGRATION COMPLETE"
+issues: []
+discussions: []
+## 🎯 OBIETTIVO RAGGIUNTO
+
+
+### `development/roadmap-root-symlink.md` — Collegamenti tra versioni di roadmap_root_symlink.md
+
+
+roadmap.md
+## Collegamenti tra versioni di roadmap_root_symlink.md
+* [roadmap_root_symlink.md](../../../Notify/docs/roadmap_root_symlink.md)
+* [roadmap_root_symlink.md](../../../Media/docs/roadmap_root_symlink.md)
+
+>>>>>>> laraxot/dev
 
 ### `diamond-coverage-report.md` — 💎 FIXCITY - DIAMOND COVERAGE REPORT
 
@@ -8712,6 +11085,32 @@ Raggiungere il **100% di test coverage** su tutti i moduli critici con test comp
 ### Modulo Fixcity (4 suites)
 1. ✅ **GeocodeTicketJobTest.php** - 5 test cases
 
+<<<<<<< HEAD
+=======
+### `diamond_coverage_report.md` — 💎 FIXCITY - DIAMOND COVERAGE REPORT
+
+
+# 💎 FIXCITY - DIAMOND COVERAGE REPORT
+
+**Data**: 2025-10-02  
+**Mode**: 🐄⚡💎 SUPER MUCCA DIAMOND  
+**Obiettivo**: 100% Test Coverage  
+**Status**: 🚀 IN PROGRESS  
+
+---
+
+title: "diamond coverage report"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "diamond coverage report"
+issues: []
+discussions: []
+## 🎯 OBIETTIVO DIAMANTE
+
+
+>>>>>>> laraxot/dev
 ### `docs-first-workflow.md` — Docs-First Workflow (Notify)
 
 
@@ -8757,6 +11156,32 @@ Nei test Notify evitare classi helper nominate dentro file con nome diverso.
 ## Canonical Rules
 
 
+<<<<<<< HEAD
+=======
+### `docs_monitoring_system.md` — 📚 DOCS MONITORING SYSTEM - Sistema di Monitoraggio Documentazione
+
+
+# 📚 DOCS MONITORING SYSTEM - Sistema di Monitoraggio Documentazione
+
+**Data Creazione**: 2025-01-27  
+**Status**: 🚀 ATTIVO  
+**Frequenza**: Continuo  
+**Scope**: Tutte le cartelle docs dei moduli e temi  
+
+---
+
+title: "DOCS MONITORING SYSTEM"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "DOCS MONITORING SYSTEM"
+issues: []
+discussions: []
+## 🎯 OBIETTIVO
+
+
+>>>>>>> laraxot/dev
 ### `doctor-emails.md` — Email per i Dottori
 
 
@@ -8803,6 +11228,216 @@ MailTemplate::create([
 | **Project Documentation** | 279 | 2.0% |
 | **Exact Duplicates** | 7,230 | **51%** |
 
+<<<<<<< HEAD
+=======
+### `documentation-ecosystem.md` — FixCity Documentation Ecosystem - Visual Map
+
+
+# FixCity Documentation Ecosystem - Visual Map
+
+**📍 Complete Bidirectional Links & Cross-References**
+
+---
+
+## 🗺️ Documentation Ecosystem Overview
+
+```
+┌──────────────────────────────────────────────────────────────────┐
+│            FixCity Fila5 Documentation Ecosystem                 │
+│                   (7,137+ Connected Files)                       │
+└──────────────────────────────────────────────────────────────────┘
+
+                        MASTER HUB
+                            ▲
+          ┌─────────────────┼─────────────────┐
+          │                 │                 │
+          ▼                 ▼                 ▼
+
+### `documentation-governance.md` — Documentation Governance Framework
+
+
+# Documentation Governance Framework
+
+**Version**: 1.0  
+**Status**: Active  
+**Applies to**: All modules and themes
+
+---
+
+## 🎯 Purpose
+
+This document establishes the governance framework for all documentation in the FixCity platform, ensuring consistency, quality, and maintainability across all modules and themes.
+
+---
+
+## 📁 Standard Directory Structure
+
+### Module Documentation Structure
+
+```
+
+### `documentation_analysis_and_improvement_plan.md` — Documentation Analysis and Improvement Plan
+
+
+# Documentation Analysis and Improvement Plan
+
+**Date**: 2026-03-13  
+**Status**: Active  
+**Owner**: Architecture Team
+
+---
+
+title: "documentation analysis and improvement plan"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "documentation analysis and improvement plan"
+issues: []
+discussions: []
+## 📊 Executive Summary
+
+### Current State
+
+### `documentation_audit.md` — Documentation Audit Report
+
+
+# Documentation Audit Report
+
+**Analysis Date:** 2026-03-30  
+**Auditor:** Documentation Quality System  
+**Scope:** All modules, themes, and project documentation
+
+---
+
+title: "documentation audit"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "documentation audit"
+issues: []
+discussions: []
+## Executive Summary
+
+### Key Findings
+
+### `documentation_ecosystem.md` — FixCity Documentation Ecosystem - Visual Map
+
+
+# FixCity Documentation Ecosystem - Visual Map
+
+**📍 Complete Bidirectional Links & Cross-References**
+
+---
+
+title: "documentation ecosystem"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "documentation ecosystem"
+issues: []
+discussions: []
+## 🗺️ Documentation Ecosystem Overview
+
+```
+┌──────────────────────────────────────────────────────────────────┐
+│            FixCity Fila5 Documentation Ecosystem                 │
+
+### `documentation_governance.md` — Documentation Governance Framework
+
+
+# Documentation Governance Framework
+
+**Version**: 1.0  
+**Status**: Active  
+**Applies to**: All modules and themes
+
+---
+
+title: "documentation governance"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "documentation governance"
+issues: []
+discussions: []
+## 🎯 Purpose
+
+This document establishes the governance framework for all documentation in the FixCity platform, ensuring consistency, quality, and maintainability across all modules and themes.
+
+### `documentation_improvement_plan_multi_agent.md` — Documentation Improvement Plan - Multi-Agent Edition
+
+
+# Documentation Improvement Plan - Multi-Agent Edition
+
+> **Status**: 🟡 IN PROGRESS  
+> **Priority**: CRITICAL  
+> **Multi-Agent Task**: YES - Coordinate with other AI agents  
+> **Started**: 2026-03-13  
+> **Target**: 2026-03-20
+
+---
+
+## 🎯 Mission
+
+Transform documentation from **chaotic but comprehensive** to **organized, governed, and multi-agent friendly**.
+
+---
+
+## 📊 Current State (Analysis Summary)
+
+### Statistics
+
+### `documentation_index.md` — 📚 Indice Generale Documentazione - Fixcity
+
+
+# 📚 Indice Generale Documentazione - Fixcity
+
+> **Navigazione Completa della Documentazione del Progetto**
+
+## 🎯 Quick Access
+
+| Categoria | Link Rapidi |
+|-----------|-------------|
+| **Panoramica** | [Overview](#overview) • [Architettura](#architettura) • [Get Started](#quick-start) |
+| **Moduli** | [Core](#moduli-core) • [Business](#moduli-business) • [Utility](#moduli-utility) |
+| **Temi** | [Sixteen](#theme-sixteen) • [TwentyOne](#theme-twentyone) • [One](#theme-one) |
+| **Guide** | [Development](#guide-sviluppo) • [Testing](#testing) • [Deploy](#deployment) |
+
+---
+## 📖 Overview
+
+### Documentazione Principale
+- [README Principale](./README.md) - Panoramica progetto completa
+- [Analisi Super Mucca](./super_mucca_docs_analysis.md) - Report qualità documentazione
+
+### `documentation_system_update_complete.md` — Documentation System Update - Complete
+
+
+# Documentation System Update - Complete
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
+
+**Date:** 2026-04-01  
+**Status:** ✅ **COMPLETE**  
+**Type:** System Update  
+
+---
+## Executive Summary
+
+Ho aggiornato l'intero sistema di documentazione del progetto FixCity Fila5 con:
+
+1. ✅ **Master Documentation Index** - Indice centrale con 7,299+ file
+2. ✅ **Bidirectional Links** - Collegamenti incrociati tra tutti i documenti
+
+>>>>>>> laraxot/dev
 ### `dor-emails.md` — Email per i Dottori
 
 
@@ -8941,7 +11576,11 @@ discussions: []
 // ✅ CORRECT - Method in trait
 
 
+<<<<<<< HEAD
 ### `dto-vs-factory-analysis.md` — Analisi: Logica di Selezione del Driver nel DTO vs Factory vs Canale
+=======
+### `dto-vs-factory.md` — Analisi: Logica di Selezione del Driver nel DTO vs Factory vs Canale
+>>>>>>> laraxot/dev
 
 
 # Analisi: Logica di Selezione del Driver nel DTO vs Factory vs Canale
@@ -8964,6 +11603,32 @@ class SmsData extends Data
         
         return match ($driver) {
 
+<<<<<<< HEAD
+=======
+### `dto_structure_conventions.md` — Convenzioni per la Struttura dei DTO nel Modulo Notify
+
+
+# Convenzioni per la Struttura dei DTO nel Modulo Notify
+
+## Introduzione
+
+Questo documento definisce le convenzioni per la struttura e l'organizzazione dei Data Transfer Objects (DTO) nel modulo Notify. Seguire queste convenzioni è essenziale per mantenere coerenza e prevenire errori.
+
+## Struttura delle Directory
+
+### Directory Principale per i DTO
+
+I DTO nel modulo Notify devono essere collocati nella directory:
+
+```
+/Modules/Notify/app/Datas/
+```
+
+**IMPORTANTE**: Non utilizzare le directory `/app/Data/` o `/app/DTOs/` per i nuovi DTO.
+
+### Organizzazione dei File
+
+>>>>>>> laraxot/dev
 ### `duplicate-files-to-remove.md` — File Duplicati da Eliminare - Modulo Notify
 
 
@@ -8987,6 +11652,77 @@ rm Modules/Notify/resources/views/emails/templates/ark/wideimage.blade.php
 rm Modules/Notify/resources/views/emails/templates/minty/contentcenteredend.blade.php
 rm Modules/Notify/resources/views/emails/templates/minty/contentcenteredstart.blade.php
 
+<<<<<<< HEAD
+=======
+### `duplicate_methods.md` — Metodi duplicati — Notify
+
+
+# Metodi duplicati — Notify
+
+Analisi sintetica dei metodi PHP con lo stesso nome all’interno di questo ambito.
+
+- File PHP analizzati: **346**
+- Metodi duplicati trovati: **66**
+
+## Metodi duplicati
+
+| Metodo | Occorrenze | Note |
+|--------|----------|------|
+| `__construct` | 48 | candidato a trait/helper |
+| `execute` | 36 | candidato a trait/helper |
+| `up` | 26 | candidato a trait/helper |
+| `casts` | 13 | candidato a trait/helper |
+| `fillForms` | 13 | candidato a trait/helper |
+| `getFormSchema` | 13 | candidato a trait/helper |
+| `getForms` | 13 | candidato a trait/helper |
+| `make` | 13 | candidato a trait/helper |
+
+### `duplicate_methods_report.md` — Report: Metodi con nome duplicato nei moduli e nei temi
+
+
+# Report: Metodi con nome duplicato nei moduli e nei temi
+
+## Introduzione
+Questo documento elenca i metodi PHP presenti nei sotto‑directory `laravel/Modules` e `laravel/Themes` che compaiono più di una volta nel codicebase.  
+L’analisi è stata effettuata mediante **grep** ricorsivo sui file `.php` e il conteggio delle occorrenze è mostrato per ciascun metodo.
+
+## Metodologia
+```bash
+grep -rhE "function\s+[a-zA-Z_][a-zA-Z0-9_]*\s*\(\)" laravel/Modules --include="*.php" | \
+  grep -oE "[a-zA-Z_][a-zA-Z0-9_]*\s*\(\)" | \
+  sed 's/($//' | \
+  sort | \
+  uniq -c | \
+  sort -rn
+```
+
+Il comando restituisce il numero di occorrenze di ogni firma di metodo (`function nome()`).  
+Sono stati considerati tutti i metodi pubblici, protetti e privati dichiarati all’interno dei file PHP dei moduli e dei 
+
+### `dynamic_class_resolution.md` — Risoluzione Dinamica delle Classi nei Factory Pattern
+
+
+# Risoluzione Dinamica delle Classi nei Factory Pattern
+
+Questo documento analizza l'approccio di risoluzione dinamica delle classi nei factory pattern, confrontandolo con l'approccio basato su match esplicito.
+
+## Confronto tra Approcci
+
+### Approccio 1: Match Esplicito (Originale)
+
+```php
+public function create(?string $driver = null): SmsActionInterface
+{
+    $driver = $driver ?? Config::get('sms.default', 'smsfactor');
+    
+    return match ($driver) {
+        'smsfactor' => app(SendSmsFactorSMSAction::class),
+        'twilio' => app(SendTwilioSMSAction::class),
+        'nexmo' => app(SendNexmoSMSAction::class),
+        'plivo' => app(SendPlivoSMSAction::class),
+        'gammu' => app(SendGammuSMSAction::class),
+
+>>>>>>> laraxot/dev
 ### `editor-visuale.md` — Editor Visuale Template
 
 
@@ -9033,7 +11769,11 @@ protected function getRecipientName($notifiable): string
     if (is_object($notifiable) && method_exists($notifiable, 'getFullName')) {
         return $notifiable->getFullName();
 
+<<<<<<< HEAD
 ### `email/deliverability-index.md` — 📧 Email Deliverability – Complete Knowledge Index
+=======
+### `email/DELIVERABILITY-INDEX.md` — 📧 Email Deliverability – Complete Knowledge Index
+>>>>>>> laraxot/dev
 
 # 📧 Email Deliverability – Complete Knowledge Index
 
@@ -9062,7 +11802,11 @@ protected function getRecipientName($notifiable): string
 **Data**: 2026-11-12  
 **Modulo**: Notify (owner)  
 **Stato**: ⚠️ NON OPERATIVO al 2026-11-12 (verificato: Resend dominio non verificato, Gmail rifiuta Postfix con 550 5.7.26, nessun MX).
+<<<<<<< HEAD
 Installazione e DNS: [story mail-server-send-receive](../stories/0026-mail-server-send-receive.story.md) e `bashscripts/docs/mail/mail-server.md`.
+=======
+Installazione e DNS: [story mail-server-send-receive](../stories/mail-server-send-receive.story.md) e `bashscripts/docs/mail/mail-server.md`.
+>>>>>>> laraxot/dev
 
 ---
 
@@ -9078,6 +11822,7 @@ Il server FixCity (`fixcity.eu`) è configurato per **inviare** e **ricevere** e
 ---
 
 
+<<<<<<< HEAD
 ### `email/firebase.md` — Firebase Push Notifications
 
 
@@ -9110,6 +11855,8 @@ Symfony `symfony/mailjet-mailer`, e riceve gli esiti (consegnata, rimbalzata, sp
 | Piano gratuito | 6.000 email/mese, **max 200/giorno**, 1.000 contatti, logo Mailjet | basta per prove e per un locale piccolo; 200/giorno si superano con un portale di più ristoranti |
 | Piani (prezzi IVA esclusa) | Starter 8 €/mese (8.000), Es
 
+=======
+>>>>>>> laraxot/dev
 ### `email/smtp-testing.md` — SMTP Testing Guide
 
 
@@ -9224,6 +11971,7 @@ class MailTemplateBackup
 - Gestire correttamente i rollback
 - Testare le migrazioni in ambiente di sviluppo 
 
+<<<<<<< HEAD
 ### `email-cache-2.md` — Sistema Cache Email
 
 
@@ -9247,6 +11995,8 @@ class MailTemplateCache
 {
     protected const CACHE_TAG = 'mail-templates';
 
+=======
+>>>>>>> laraxot/dev
 ### `email-cache.md` — Sistema Cache Email
 
 
@@ -9270,6 +12020,7 @@ class MailTemplateCache
 {
     protected const CACHE_TAG = 'mail-templates';
 
+<<<<<<< HEAD
 ### `email-html-best-practices-2.md` — Best Practices HTML per Email
 
 
@@ -9293,6 +12044,8 @@ Questo documento definisce le best practices per la creazione di template HTML p
 </head>
 ```
 
+=======
+>>>>>>> laraxot/dev
 ### `email-html-best-practices.md` — Best Practices HTML per Email
 
 
@@ -9339,6 +12092,7 @@ Audit eseguito il 2026-11-13 sul server `zorin`:
 | Laravel Mailtrap SDK | Già installato | `railsware/mailtrap-php` 3.18 |
 
 
+<<<<<<< HEAD
 ### `email-logs-2.md` — Sistema Log Email
 
 
@@ -9361,6 +12115,12 @@ use Modules\Notify\Models\MailTemplate;
 class MailTemplateLog
 {
     protected const LOG_CHANNEL = 'mail-templates';
+=======
+### `email-integration.md` — Email Integration
+
+
+# Email Integration
+>>>>>>> laraxot/dev
 
 ### `email-logs.md` — Sistema Log Email
 
@@ -9385,6 +12145,7 @@ class MailTemplateLog
 {
     protected const LOG_CHANNEL = 'mail-templates';
 
+<<<<<<< HEAD
 ### `email-migrations-2.md` — Sistema Migrazione Email
 
 
@@ -9408,6 +12169,8 @@ class MailTemplateMigration
 {
     protected const MIGRATION_PATH = 'migrations/templates';
 
+=======
+>>>>>>> laraxot/dev
 ### `email-migrations.md` — Sistema Migrazione Email
 
 
@@ -9431,6 +12194,7 @@ class MailTemplateMigration
 {
     protected const MIGRATION_PATH = 'migrations/templates';
 
+<<<<<<< HEAD
 ### `email-monitoring-2.md` — Sistema Monitoraggio Email
 
 
@@ -9454,6 +12218,8 @@ class MailTemplateMonitor
 {
     protected const CACHE_PREFIX = 'mail_template_stats_';
 
+=======
+>>>>>>> laraxot/dev
 ### `email-monitoring.md` — Sistema Monitoraggio Email
 
 
@@ -9477,6 +12243,7 @@ class MailTemplateMonitor
 {
     protected const CACHE_PREFIX = 'mail_template_stats_';
 
+<<<<<<< HEAD
 ### `email-notifications-2.md` — Sistema Notifiche Email - il progetto
 
 
@@ -9500,6 +12267,8 @@ use Modules\Notify\Mail\TemplatedMail;
 
 class GenericNotification extends Notification implements ShouldQueue
 
+=======
+>>>>>>> laraxot/dev
 ### `email-notifications.md` — Sistema Notifiche Email - il progetto
 
 
@@ -9523,7 +12292,11 @@ use Modules\Notify\Mail\TemplatedMail;
 
 class GenericNotification extends Notification implements ShouldQueue
 
+<<<<<<< HEAD
 ### `email-plugins-analysis-2.md` — Analisi Plugin Email per Filament - il progetto
+=======
+### `email-plugins.md` — Analisi Plugin Email per Filament - il progetto
+>>>>>>> laraxot/dev
 
 
 # Analisi Plugin Email per Filament - il progetto
@@ -9546,6 +12319,7 @@ Analisi comparativa dei principali plugin per la gestione email in Filament, con
 - No template personalizzati
 
 
+<<<<<<< HEAD
 ### `email-plugins-analysis.md` — Analisi Plugin Email per Filament - il progetto
 
 
@@ -9592,6 +12366,8 @@ use Illuminate\Queue\InteractsWithQueue;
 use Illuminate\Queue\SerializesModels;
 
 
+=======
+>>>>>>> laraxot/dev
 ### `email-queue.md` — Sistema Code Email - il progetto
 
 
@@ -9615,6 +12391,55 @@ use Illuminate\Queue\InteractsWithQueue;
 use Illuminate\Queue\SerializesModels;
 
 
+<<<<<<< HEAD
+=======
+### `email-sending/attachments_usage.md` — Utilizzo Corretto degli Allegati nelle Email Spatie
+
+
+# Utilizzo Corretto degli Allegati nelle Email Spatie
+
+Questa documentazione descrive come utilizzare correttamente il metodo `addAttachments()` nella classe `SpatieEmail` del modulo Notify.
+
+## Formato degli Allegati
+
+Il metodo `addAttachments()` accetta un array di array, dove ogni array interno rappresenta un singolo allegato con le relative proprietà.
+
+### Formato Corretto
+
+Il metodo `addAttachments()` supporta **due formati** per gli allegati:
+
+#### Formato 1: Allegato da File Esistente (`path`)
+
+```php
+// Formato corretto - allegato da file su filesystem
+$attachments = [
+    [
+        'path' => '[project-root]/public_html/images/avatars/default-3.svg',
+
+### `email-sending/email_troubleshooting.md` — Risoluzione dei Problemi nelle Email
+
+
+# Risoluzione dei Problemi nelle Email 
+
+Questa documentazione fornisce soluzioni per i problemi comuni che possono verificarsi durante l'invio di email nel modulo Notify.
+
+## Errori Comuni e Soluzioni
+
+### 1. Gestione corretta degli allegati con la classe `Attachment` di Laravel
+
+La classe `SpatieEmail` ora utilizza l'API moderna di Laravel per gli allegati tramite la classe `Attachment`.
+
+#### Best Practices
+
+```php
+// Preparazione degli allegati
+$attachments = [
+    [
+        'path' => '/var/www/html/<nome progetto>/public_html/images/avatars/default.svg',
+        'path' => '[project-root]/public_html/images/avatars/default.svg',
+        'path' => '/var/www/_bases/base_ptvx_fila5/public_html/images/avatars/default.svg',
+
+>>>>>>> laraxot/dev
 ### `email-sending-troubleshooting.md` — Troubleshooting: Sistema di Invio Email in Notify
 
 
@@ -9638,6 +12463,55 @@ class TestSmtpPage extends XotBasePage implements HasForms
 
 // SendEmail.php (non funzionante)
 
+<<<<<<< HEAD
+=======
+### `email-template-landscape.md` — Panoramica e Analisi dei Template Email in Laravel
+
+
+# Panoramica e Analisi dei Template Email in Laravel
+
+Questo documento raggruppa e analizza le principali risorse, pacchetti e tutorial per la gestione dei template email in Laravel, con vantaggi e svantaggi di ciascuna soluzione.
+
+---
+title: "email template landscape"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "email template landscape"
+issues: []
+discussions: []
+## 1. Pacchetti GitHub Principali
+
+### 1.1 laravel-email-templates (simplepleb)
+Link: https://github.com/simplepleb/laravel-email-templates
+**Vantaggi**:
+- Integrazione nativa con Blade e Laravel Mail
+
+### `email-template-slug-proposal.md` — Proposta: Aggiunta del Parametro Slug per Email Template
+
+
+# Proposta: Aggiunta del Parametro Slug per Email Template
+
+## Introduzione
+
+Questa proposta suggerisce l'aggiunta di un parametro `slug` al sistema di template email per migliorare l'identificazione e la gestione dei template.
+
+## Vantaggi
+
+1. **Identificazione Univoca**
+   - Permette di identificare in modo univoco i template tramite uno slug leggibile
+   - Facilita il riferimento ai template nel codice
+   - Migliora la manutenibilità del codice
+
+2. **Gestione delle Versioni**
+   - Lo slug rimane costante tra le versioni del template
+   - Facilita il tracciamento delle modifiche
+   - Permette di mantenere la compatibilità con il codice esistente
+
+3. **Internazionalizzazione**
+
+>>>>>>> laraxot/dev
 ### `email-templateseepive.md` — Deep Dive: Soluzioni di Template Email in Laravel
 
 
@@ -9661,6 +12535,7 @@ discussions: []
 - **Personalizzazione**: utilizzare `php artisan vendor:publish --tag=laravel-mail` per pubblicare gli stub e modificarli.
 
 
+<<<<<<< HEAD
 ### `email-tests-2.md` — Test Sistema Email - il progetto
 
 
@@ -9684,6 +12559,8 @@ class MailTemplateTest extends TestCase
 {
     /** @test */
 
+=======
+>>>>>>> laraxot/dev
 ### `email-tests.md` — Test Sistema Email - il progetto
 
 
@@ -9707,6 +12584,7 @@ class MailTemplateTest extends TestCase
 {
     /** @test */
 
+<<<<<<< HEAD
 ### `email-translations-2.md` — Integrazione Traduzioni Email - il progetto
 
 
@@ -9730,6 +12608,8 @@ return [
                 'greeting' => 'Ciao {{ $name }}',
                 'content' => 'Grazie per esserti registrato...',
 
+=======
+>>>>>>> laraxot/dev
 ### `email-translations.md` — Integrazione Traduzioni Email - il progetto
 
 
@@ -9753,6 +12633,439 @@ return [
                 'greeting' => 'Ciao {{ $name }}',
                 'content' => 'Grazie per esserti registrato...',
 
+<<<<<<< HEAD
+=======
+### `email-wysiwyg-editor-tests.md` — Test Editor WYSIWYG Email - il progetto
+
+
+# Test Editor WYSIWYG Email - il progetto
+
+## Test Unitari
+
+### 1. EmailEditor Component
+
+```php
+namespace Modules\Notify\Tests\Unit;
+
+use Tests\TestCase;
+use Modules\Notify\Filament\Forms\Components\EmailEditor;
+
+class EmailEditorTest extends TestCase
+{
+    /** @test */
+    public function it_sanitizes_html_input()
+    {
+        $editor = new EmailEditor('html_template');
+        
+
+### `email-wysiwyg-editor.md` — Editor WYSIWYG per Email - il progetto
+
+
+# Editor WYSIWYG per Email - il progetto
+
+## Panoramica
+
+Implementazione di un editor WYSIWYG avanzato per la creazione e modifica dei template email in il progetto.
+
+## Caratteristiche
+
+### 1. Editor Base
+
+```php
+namespace Modules\Notify\Filament\Forms\Components;
+
+use Filament\Forms\Components\Field;
+use Livewire\Component;
+
+class EmailEditor extends Field
+{
+    protected string $view = 'notify::forms.components.email-editor';
+
+### `email_backup.md` — Sistema Backup Email
+
+
+# Sistema Backup Email 
+
+## Panoramica
+
+Sistema di backup per preservare e ripristinare i template email.
+
+## Backup Template
+
+### 1. Template Backup
+
+```php
+namespace Modules\Notify\Services;
+
+use Illuminate\Support\Facades\Storage;
+use Modules\Notify\Models\MailTemplate;
+
+class MailTemplateBackup
+{
+    protected const BACKUP_PATH = 'backups/templates';
+
+### `email_cache.md` — Sistema Cache Email
+
+
+# Sistema Cache Email 
+
+## Panoramica
+
+Sistema di cache per ottimizzare le performance delle email.
+
+## Cache Template
+
+### 1. Template Cache
+
+```php
+namespace Modules\Notify\Services;
+
+use Illuminate\Support\Facades\Cache;
+use Modules\Notify\Models\MailTemplate;
+
+class MailTemplateCache
+{
+    protected const CACHE_TAG = 'mail-templates';
+
+### `email_logs.md` — Sistema Log Email
+
+
+# Sistema Log Email 
+
+## Panoramica
+
+Sistema di log per tracciare e monitorare le attività del sistema email.
+
+## Log Template
+
+### 1. Template Log
+
+```php
+namespace Modules\Notify\Services;
+
+use Illuminate\Support\Facades\Log;
+use Modules\Notify\Models\MailTemplate;
+
+class MailTemplateLog
+{
+    protected const LOG_CHANNEL = 'mail-templates';
+
+### `email_migrations.md` — Sistema Migrazione Email
+
+
+# Sistema Migrazione Email 
+
+## Panoramica
+
+Sistema di migrazione per gestire le versioni e gli aggiornamenti dei template email.
+
+## Migrazione Template
+
+### 1. Template Migration
+
+```php
+namespace Modules\Notify\Services;
+
+use Illuminate\Support\Facades\Storage;
+use Modules\Notify\Models\MailTemplate;
+
+class MailTemplateMigration
+{
+    protected const MIGRATION_PATH = 'migrations/templates';
+
+### `email_monitoring.md` — Sistema Monitoraggio Email
+
+
+# Sistema Monitoraggio Email 
+
+## Panoramica
+
+Sistema di monitoraggio per analizzare e ottimizzare le performance delle email.
+
+## Monitoraggio Template
+
+### 1. Template Monitor
+
+```php
+namespace Modules\Notify\Services;
+
+use Illuminate\Support\Facades\Cache;
+use Modules\Notify\Models\MailTemplate;
+
+class MailTemplateMonitor
+{
+    protected const CACHE_PREFIX = 'mail_template_stats_';
+
+### `email_notifications.md` — Sistema Notifiche Email - il progetto
+
+
+# Sistema Notifiche Email - il progetto
+
+## Panoramica
+
+Sistema di notifiche per eventi e azioni in il progetto.
+
+## Struttura Notifiche
+
+### 1. Notifiche Base
+
+```php
+namespace Modules\Notify\Notifications;
+
+use Illuminate\Bus\Queueable;
+use Illuminate\Notifications\Notification;
+use Illuminate\Contracts\Queue\ShouldQueue;
+use Modules\Notify\Mail\TemplatedMail;
+
+class GenericNotification extends Notification implements ShouldQueue
+
+### `email_queue.md` — Sistema Code Email - il progetto
+
+
+# Sistema Code Email - il progetto
+
+## Panoramica
+
+Sistema di gestione code per l'invio di email in il progetto.
+
+## Struttura Code
+
+### 1. Job
+
+```php
+namespace Modules\Notify\Jobs;
+
+use Illuminate\Bus\Queueable;
+use Illuminate\Contracts\Queue\ShouldQueue;
+use Illuminate\Foundation\Bus\Dispatchable;
+use Illuminate\Queue\InteractsWithQueue;
+use Illuminate\Queue\SerializesModels;
+
+
+### `email_template_landscape.md` — Panoramica e Analisi dei Template Email in Laravel
+
+
+# Panoramica e Analisi dei Template Email in Laravel
+
+Questo documento raggruppa e analizza le principali risorse, pacchetti e tutorial per la gestione dei template email in Laravel, con vantaggi e svantaggi di ciascuna soluzione.
+
+---
+title: "email template landscape"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "email template landscape"
+issues: []
+discussions: []
+## 1. Pacchetti GitHub Principali
+
+### 1.1 laravel-email-templates (simplepleb)
+Link: https://github.com/simplepleb/laravel-email-templates
+**Vantaggi**:
+- Integrazione nativa con Blade e Laravel Mail
+
+### `email_templates.md` — Sistema di Email Template
+
+
+# Sistema di Email Template
+
+## Introduzione
+
+Il modulo Notify implementa un sistema avanzato di gestione delle email template basato su [spatie/laravel-database-mail-templates](https://github.com/spatie/laravel-database-mail-templates). Questo sistema permette di gestire e personalizzare facilmente i template delle email direttamente dal database.
+
+## 🚨 Errore Critico Identificato
+
+**Data**: 26 Giugno 2025  
+**Errore**: `MissingMailTemplate` durante registrazione pazienti  
+**Status**: CRITICO - Sistema registrazione bloccato  
+
+➡️ **Documentazione completa**: [<nome progetto>: Missing Mail Template Error](../../<nome progetto>/docs/errori/missing-mail-template-spatiemail.md)  
+➡️ **Pattern globali**: [Missing Mail Template Patterns](../../../docs/errori_gravi/missing-mail-template-patte
+
+### `email_templates_analysis.md` — Analisi Approfondita: Email Templates in Laravel per <nome progetto>
+
+
+# Analisi Approfondita: Email Templates in Laravel per <nome progetto>
+
+## 1. Panoramica Soluzioni Analizzate
+
+Sono state analizzate le principali soluzioni open source, best practice e pattern per la gestione e la personalizzazione dei template email in Laravel, con particolare attenzione all'integrazione in un contesto modulare e multi-tenant come <nome progetto>.
+
+### Soluzioni Open Source Rilevanti
+
+#### 1.1 simplepleb/laravel-email-templates
+- **Vantaggi:**
+  - Integrazione nativa con Laravel (Blade)
+  - Facile installazione via composer
+  - Template pronti e preview tramite route dedicate
+  - Supporto per markdown, immagini, lingue
+- **Svantaggi:**
+  - Funzionalità limitate rispetto a soluzioni più avanzate
+  - Personalizzazione avanzata richiede override manuale
+  - Non supporta da
+
+### `email_templates_deep_dive.md` — Deep Dive: Soluzioni di Template Email in Laravel
+
+
+# Deep Dive: Soluzioni di Template Email in Laravel
+
+Un'analisi dettagliata delle risorse, pacchetti, editor e tecniche per gestire i template email in Laravel.
+
+---
+title: "email templates deep dive"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "email templates deep dive"
+issues: []
+discussions: []
+## 1. Core Laravel Mail System
+
+### 1.1 Blade Templates
+- **Architettura**: un `Mailable` chiama `$this->view('notify::emails.name')` per caricare una view Blade.
+- **Personalizzazione**: utilizzare `php artisan vendor:publish --tag=laravel-mail` per pubblicare gli stub e modificarli.
+
+
+### `email_testing_rules.md` — Regole per il Testing delle Email
+
+
+# Regole per il Testing delle Email
+
+## 🎯 Scopo
+
+Questo documento definisce le regole e le best practices per l'implementazione e il testing delle funzionalità email nel modulo Notify.
+
+## 📋 Regole Fondamentali
+
+### 1. Type Safety
+- Utilizzare sempre DTO per i dati email (`EmailData`, `SmtpData`)
+- Evitare array generici (`?array`)
+- Definire tipi espliciti per tutte le proprietà
+- Utilizzare PHPDoc con generics dove necessario
+
+### 2. Validazione
+- Validare tutti i campi del form
+- Implementare regole di validazione specifiche per SMTP
+- Fornire messaggi di errore chiari e localizzati
+- Testare la connessione SMTP prima dell'invio
+
+### `email_tests.md` — Test Sistema Email - il progetto
+
+
+# Test Sistema Email - il progetto
+
+## Panoramica
+
+Test suite per il sistema di email in il progetto.
+
+## Test Unitari
+
+### 1. Test Template
+
+```php
+namespace Modules\Notify\Tests\Unit;
+
+use Tests\TestCase;
+use Modules\Notify\Models\MailTemplate;
+
+class MailTemplateTest extends TestCase
+{
+    /** @test */
+
+### `email_translations.md` — Integrazione Traduzioni Email - il progetto
+
+
+# Integrazione Traduzioni Email - il progetto
+
+## Panoramica
+
+Sistema di traduzione multilingua per i template email in il progetto.
+
+## Struttura Traduzioni
+
+### 1. File di Traduzione
+
+```php
+// resources/lang/it/notify.php
+return [
+    'mail' => [
+        'templates' => [
+            'welcome' => [
+                'subject' => 'Benvenuto in il progetto',
+                'greeting' => 'Ciao {{ $name }}',
+                'content' => 'Grazie per esserti registrato...',
+
+### `email_wysiwyg_editor_tests.md` — Test Editor WYSIWYG Email - il progetto
+
+
+# Test Editor WYSIWYG Email - il progetto
+
+## Test Unitari
+
+### 1. EmailEditor Component
+
+```php
+namespace Modules\Notify\Tests\Unit;
+
+use Tests\TestCase;
+use Modules\Notify\Filament\Forms\Components\EmailEditor;
+
+class EmailEditorTest extends TestCase
+{
+    /** @test */
+    public function it_sanitizes_html_input()
+    {
+        $editor = new EmailEditor('html_template');
+        
+
+### `enum-config-usage.md` — Utilizzo di Enum e Config
+
+
+# Utilizzo di Enum e Config
+
+Questo documento definisce le best practices per l'utilizzo di Enum e file di configurazione nel sistema , con particolare attenzione alla gestione delle opzioni nei componenti Filament.
+Questo documento definisce le best practices per l'utilizzo di Enum e file di configurazione nel sistema <nome progetto>, con particolare attenzione alla gestione delle opzioni nei componenti Filament.
+
+## Problema: Hardcoding delle Opzioni
+
+L'hardcoding delle opzioni direttamente nei componenti Filament presenta diversi problemi:
+
+```php
+// ❌ APPROCCIO ERRATO: Hardcoding delle opzioni
+Forms\Components\Select::make('driver')
+    ->options([
+        'smsfactor' => 'SMSFactor',
+        'twilio' => 'Twilio',
+        'nexmo' => 'Nexmo',
+        'plivo' => 'Plivo',
+        'gammu' 
+
+### `enum_config_usage.md` — Utilizzo di Enum e Config
+
+
+# Utilizzo di Enum e Config 
+
+Questo documento definisce le best practices per l'utilizzo di Enum e file di configurazione nel sistema SaluteOra, con particolare attenzione alla gestione delle opzioni nei componenti Filament.
+
+## Problema: Hardcoding delle Opzioni
+
+L'hardcoding delle opzioni direttamente nei componenti Filament presenta diversi problemi:
+
+```php
+// ❌ APPROCCIO ERRATO: Hardcoding delle opzioni
+Forms\Components\Select::make('driver')
+    ->options([
+        'smsfactor' => 'SMSFactor',
+        'twilio' => 'Twilio',
+        'nexmo' => 'Nexmo',
+        'plivo' => 'Plivo',
+        'gammu' => 'Gammu',
+        'netfun' => 'Netfun',
+    ])
+
+>>>>>>> laraxot/dev
 ### `enums/contact-type-enum.md` — ContactTypeEnum - The Universal Contact Field Schema
 
 
@@ -9822,7 +13135,11 @@ Il file `FaqCategoryResource.php` usa metodi Filament 3 invece di XotBase patter
 - ❌ `public static function form(Form $form): Form`
 - ❌ `public static function table(Table $table): Table`
 
+<<<<<<< HEAD
 ### `error-mailer-2.md` — Error Mailer System
+=======
+### `error-mailer.md` — Error Mailer System
+>>>>>>> laraxot/dev
 
 
 # Error Mailer System
@@ -9845,7 +13162,34 @@ Sistema integrato per la gestione e notifica degli errori dell'applicazione che 
 ```php
 class ErrorLog extends Model
 
+<<<<<<< HEAD
 ### `error-mailer.md` — Error Mailer System
+=======
+### `error_analysis_report.md` — 🐛 ERROR ANALYSIS REPORT - FIXCITY
+
+
+# 🐛 ERROR ANALYSIS REPORT - FIXCITY
+
+**Data**: 2025-10-02 20:50  
+**Errore Critico**: Type mismatch in Resource classes  
+**Causa**: Violazione regole XotBase + Filament 4  
+
+---
+
+title: "ERROR ANALYSIS REPORT"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "ERROR ANALYSIS REPORT"
+issues: []
+discussions: []
+## 🔴 ERRORE PRINCIPALE
+
+```
+
+### `error_mailer.md` — Error Mailer System
+>>>>>>> laraxot/dev
 
 
 # Error Mailer System
@@ -9942,6 +13286,7 @@ class UserRegistered implements TriggersDatabaseMail
 **Status**: 🚀 BEST IN CLASS  
 **Obiettivo**: Piattaforma #1 per gestione segnalazioni urbane in Italia  
 
+<<<<<<< HEAD
 ## 🎯 VISIONE
 
 ---
@@ -9955,6 +13300,21 @@ class UserRegistered implements TriggersDatabaseMail
 ### 📚 Documentazione Strategica (5 documenti)
 1. ✅ **DOCUMENTATION_STATUS.md** - Monitoraggio completo stato docs
 2. ✅ **documentation-index.md** - Indice navigabile 400+ pagine
+=======
+---
+
+title: "excellence 2025"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "excellence 2025"
+issues: []
+discussions: []
+## 🎯 VISIONE
+
+FixCity è la piattaforma enterprise leader per la gestione delle segnalazioni urbane, progettata per essere:
+>>>>>>> laraxot/dev
 
 ### `excellence.md` — 🏆 FIXCITY - ECCELLENZA 2025
 
@@ -10002,6 +13362,7 @@ public function create(?string $driver = null): SmsActionInterface
         'nexmo' => app(SendNexmoSMSAction::class),
         'plivo' => app(SendPlivoSMSAction::class),
 
+<<<<<<< HEAD
 ### `filament-4x-compatibility-2.md` — Compatibilità Filament 4.x - Modulo Notify
 
 
@@ -10025,6 +13386,77 @@ $tpl->increment('counter');
 $tpl->update(['counter' => $tpl->counter + 1]);
 ```
 
+=======
+### `factory-pattern-advantages.md` — Analisi del Pattern Factory per la Selezione dei Provider SMS
+
+
+# Analisi del Pattern Factory per la Selezione dei Provider SMS
+
+Questo documento analizza il pattern Factory attualmente implementato  per la selezione dei provider SMS, confrontandolo con l'alternativa di integrare la selezione nel DTO `SmsData`.
+
+## Soluzione Attuale: Pattern Factory
+
+ implementa un pattern Factory ottimale attraverso `SmsActionFactory`:
+<nome progetto> implementa un pattern Factory ottimale attraverso `SmsActionFactory`:
+
+```php
+// SmsActionFactory.php
+public function create(?string $driver = null): SmsActionInterface
+{
+    $driver = $driver ?? Config::get('sms.default', 'smsfactor');
+    
+    return match ($driver) {
+        'smsfactor' => app(SendSmsFactorSMSAction::class),
+        'twilio' => app(SendTwilioSMSAction::class),
+        'nexmo' => app(SendNexmoSMSActio
+
+### `factory.md` — Analisi del Pattern Factory per le Notifiche
+
+
+# Analisi del Pattern Factory per le Notifiche
+
+Questo documento analizza l'implementazione del pattern Factory per la gestione delle notifiche , confrontando l'approccio originale con quello basato su Factory.
+
+## Confronto tra Pattern Architetturali
+
+### Pattern Originale: Selezione del Driver nel Canale
+
+```php
+// In SmsChannel.php
+$driver = Config::get('sms.default', 'smsfactor');
+
+$action = match ($driver) {
+    'smsfactor' => app(SendSmsFactorSMSAction::class),
+    'twilio' => app(SendTwilioSMSAction::class),
+    // altri driver...
+};
+```
+
+
+### `farmshops_integration_complete.md` — 🗺️ FARMSHOPS.EU INTEGRATION - COMPLETE
+
+
+# 🗺️ FARMSHOPS.EU INTEGRATION - COMPLETE
+
+**Data**: 2025-10-02  
+**Source**: https://github.com/CodeforKarlsruhe/farmshops.eu  
+**Status**: ✅ INTEGRATION COMPLETE  
+
+---
+
+title: "farmshops integration complete"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "farmshops integration complete"
+issues: []
+discussions: []
+## 🎯 OBIETTIVO RAGGIUNTO
+
+Analizzato il progetto farmshops.eu e integrato le sue migliori pratiche e tecnologie in FixCity per creare una mappa interattiva di livello mondiale per la visualizzazione delle segnalazioni.
+
+>>>>>>> laraxot/dev
 ### `filament-4x-compatibility.md` — Compatibilità Filament 4.x - Modulo Notify
 
 
@@ -10071,6 +13503,7 @@ Tutte le classi Filament **devono** estendere le classi `XotBase*`:
 | Tipo | Classe base |
 |------|------------|
 
+<<<<<<< HEAD
 ### `filament-blade-components-2.md` — Standard <nome progetto>: Componenti Blade Filament
 
 
@@ -10094,6 +13527,8 @@ In <nome progetto>, la **prima scelta per i componenti Blade** sono SEMPRE i [co
 
 
 
+=======
+>>>>>>> laraxot/dev
 ### `filament-blade-components.md` — Standard <nome progetto>: Componenti Blade Filament
 
 
@@ -10180,6 +13615,7 @@ Apri il file `config/filament-grapesjs.php` e aggiungi sotto la chiave `plugins`
             // eventali opzioni aggiuntive
         ],
 
+<<<<<<< HEAD
 ### `filament-resources-2.md` — Risorse Filament del Modulo Notify
 
 
@@ -10202,6 +13638,168 @@ MailTemplateResource gestisce i template delle email nel sistema. Estende `XotBa
 ---
 
 title: "filament resources"
+=======
+### `filament-naming-conventions.md` — Convenzioni di Naming per Filament
+
+
+# Convenzioni di Naming per Filament 
+
+Questo documento definisce le convenzioni di naming standardizzate per i componenti Filament nel sistema , con particolare attenzione alle pagine e alle risorse.
+Questo documento definisce le convenzioni di naming standardizzate per i componenti Filament nel sistema <nome progetto>, con particolare attenzione alle pagine e alle risorse.
+
+## Convenzioni di Naming per Pagine Filament
+
+### Regola Fondamentale
+
+**Tutte le classi nella cartella `app/Filament/Clusters/*/Pages` devono terminare con il suffisso "Page".**
+
+### Pattern di Naming Corretto
+
+```
+{Nome}Page
+```
+
+Esempi corretti:
+- `SendSmsPage`
+
+### `filament-page-naming-convention-1.md` — Convenzioni di Naming per Pagine Filament
+
+
+# Convenzioni di Naming per Pagine Filament
+
+## Regola Fondamentale
+
+**Tutte** le classi situate in una cartella `Pages` di Filament **DEVONO** terminare con il suffisso `Page`.
+
+## Struttura Corretta
+
+### Percorso File
+- ✅ CORRETTO: `Modules/Notify/app/Filament/Clusters/Test/Pages/SendFirebasePushNotificationPage.php`
+- ❌ ERRATO: `Modules/Notify/app/Filament/Clusters/Test/Pages/SendFirebasePushNotification.php`
+
+### Nome Classe
+- ✅ CORRETTO: `class SendFirebasePushNotificationPage extends Page`
+- ❌ ERRATO: `class SendFirebasePushNotification extends Page`
+
+## Motivazione
+
+1. **Coerenza**: Mantenere coerenza con le convenzioni di Filament.
+
+### `filament-page-naming-convention.md` — Convenzioni di Naming per Pagine Filament
+
+
+# Convenzioni di Naming per Pagine Filament
+
+## Regola Fondamentale
+
+**Tutte** le classi situate in una cartella `Pages` di Filament **DEVONO** terminare con il suffisso `Page`.
+
+## Struttura Corretta
+
+### Percorso File
+- ✅ CORRETTO: `Modules/Notify/app/Filament/Clusters/Test/Pages/SendFirebasePushNotificationPage.php`
+- ❌ ERRATO: `Modules/Notify/app/Filament/Clusters/Test/Pages/SendFirebasePushNotification.php`
+
+### Nome Classe
+- ✅ CORRETTO: `class SendFirebasePushNotificationPage extends Page`
+- ❌ ERRATO: `class SendFirebasePushNotification extends Page`
+
+## Motivazione
+
+1. **Coerenza**: Mantenere coerenza con le convenzioni di Filament.
+
+### `filament-pages-convention.md` — Convenzioni per le Pagine Filament
+
+
+# Convenzioni per le Pagine Filament
+
+## Regola del Suffisso "Page"
+Tutte le classi che rappresentano pagine Filament devono terminare con il suffisso "Page". Questo è un requisito PSR per mantenere la coerenza e la chiarezza nel codice.
+
+### Esempi Corretti
+```php
+class SendSMSPage extends XotBasePage
+class SendWhatsAppPage extends XotBasePage
+class SendTelegramPage extends XotBasePage
+```
+
+### Esempi Non Corretti
+```php
+class SendSMS extends XotBasePage
+class SendWhatsApp extends XotBasePage
+class SendTelegram extends XotBasePage
+```
+
+
+### `filament-pages.md` — Pagine Filament del Modulo Notify
+
+
+# Pagine Filament del Modulo Notify
+
+## Panoramica
+
+Le pagine Filament del modulo Notify estendono le classi base del modulo Xot e implementano le funzionalità specifiche per la gestione dei template delle notifiche.
+
+## Struttura delle Pagine
+
+### ListNotificationTemplates
+
+```php
+namespace Modules\Notify\Filament\Resources\NotificationTemplateResource\Pages;
+
+use Modules\Notify\Filament\Resources\NotificationTemplateResource;
+use Modules\Xot\Filament\Pages\XotBaseListRecords;
+
+class ListNotificationTemplates extends XotBaseListRecords
+{
+    protected static string $resource = NotificationTemplateResource::class;
+
+### `filament-resource-pages-architecture-1.md` — Architettura delle Pagine di Risorse Filament
+
+
+# Architettura delle Pagine di Risorse Filament
+
+## Regola Fondamentale
+
+, **MAI** estendere direttamente le classi di Filament per le pagine di risorse. Utilizzare **SEMPRE** le classi wrapper corrispondenti con prefisso `XotBase` fornite dal modulo `Xot`.
+
+## Struttura Architetturale
+
+Il pattern XotBase si applica a tutte le classi di Filament, incluse le pagine di risorse:
+
+```
+Filament\Resources\Pages\CreateRecord
+    ↑
+    └── Modules\Xot\Filament\Resources\Pages\XotBaseCreateRecord
+        ↑
+        └── Modules\Notify\Filament\Resources\YourResource\Pages\CreateYourModel
+
+Filament\Resources\Pages\EditRecord
+    ↑
+
+### `filament-resource-pages-architecture.md` — Architettura delle Pagine di Risorse Filament
+
+
+# Architettura delle Pagine di Risorse Filament
+
+## Regola Fondamentale
+
+, **MAI** estendere direttamente le classi di Filament per le pagine di risorse. Utilizzare **SEMPRE** le classi wrapper corrispondenti con prefisso `XotBase` fornite dal modulo `Xot`.
+
+## Struttura Architetturale
+
+Il pattern XotBase si applica a tutte le classi di Filament, incluse le pagine di risorse:
+
+```
+Filament\Resources\Pages\CreateRecord
+    ↑
+    └── Modules\Xot\Filament\Resources\Pages\XotBaseCreateRecord
+        ↑
+        └── Modules\Notify\Filament\Resources\YourResource\Pages\CreateYourModel
+
+Filament\Resources\Pages\EditRecord
+    ↑
+>>>>>>> laraxot/dev
 
 ### `filament-resources.md` — Risorse Filament del Modulo Notify
 
@@ -10332,6 +13930,55 @@ This document outlines specific considerations and changes for the `Notify` modu
 
 *   **Issue:** The application was throwing `Bl
 
+<<<<<<< HEAD
+=======
+### `filament-xot-architecture-1.md` — Architettura Filament : Pattern XotBase
+
+
+# Architettura Filament : Pattern XotBase
+
+## Introduzione
+
+<nome progetto> utilizza un pattern architetturale fondamentale per l'integrazione con Filament: **non estendere mai direttamente** le classi Filament, ma utilizzare sempre le classi wrapper con prefisso `XotBase` fornite dal modulo `Xot`.
+
+Questo documento spiega in dettaglio i motivi architetturali, i vantaggi e l'implementazione di questo pattern.
+
+## Pattern Architetturale
+
+### Struttura delle Classi XotBase
+
+```
+Filament\Pages\Page
+    ↑
+    └── Modules\Xot\Filament\Pages\XotBasePage
+        ↑
+        └── Modules\Notify\Filament\Clusters\Test\Pages\YourCustomPage
+```
+
+### `filament-xot-architecture.md` — Architettura Filament : Pattern XotBase
+
+
+# Architettura Filament : Pattern XotBase
+
+## Introduzione
+
+ utilizza un pattern architetturale fondamentale per l'integrazione con Filament: **non estendere mai direttamente** le classi Filament, ma utilizzare sempre le classi wrapper con prefisso `XotBase` fornite dal modulo `Xot`.
+<nome progetto> utilizza un pattern architetturale fondamentale per l'integrazione con Filament: **non estendere mai direttamente** le classi Filament, ma utilizzare sempre le classi wrapper con prefisso `XotBase` fornite dal modulo `Xot`.
+
+Questo documento spiega in dettaglio i motivi architetturali, i vantaggi e l'implementazione di questo pattern.
+
+## Pattern Architetturale
+
+### Struttura delle Classi XotBase
+
+```
+Filament\Pages\Page
+    ↑
+    └── Modules\Xot\Filament\Pages\XotBasePage
+        ↑
+        └─
+
+>>>>>>> laraxot/dev
 ### `filament4-migration-complete.md` — Filament v4 Migration Complete - Notify Module
 
 
@@ -10378,6 +14025,281 @@ Successfully migrated Notify module from Filament 3 to Filament 4, resolving all
 - **Files Fixed**:
   - `send-email-parameters.blade.php`
 
+<<<<<<< HEAD
+=======
+### `filament_4x_compatibility.md` — Compatibilità Filament 4.x - Modulo Notify
+
+
+# Compatibilità Filament 4.x - Modulo Notify
+
+**Data**: 2025-01-27  
+**Status**: ✅ COMPLETATO  
+**Versione Filament**: 4.0.17  
+
+## 🔧 Correzioni Implementate
+
+### 1. SpatieEmail
+**Problema**: Chiamata a metodo protetto `increment()`  
+**Soluzione**: Sostituito con `update()` pubblico
+
+```php
+// ❌ ERRORE: Metodo protetto
+$tpl->increment('counter');
+
+// ✅ CORRETTO: Metodo pubblico
+$tpl->update(['counter' => $tpl->counter + 1]);
+```
+
+### `filament_5_official_policy.md` — 🚨 FILAMENT 5 - OFFICIAL POLICY
+
+
+# 🚨 FILAMENT 5 - OFFICIAL POLICY
+
+**Data**: 2026-03-30  
+**Stato**: ✅ **POLITICA UFFICIALE OBBLIGATORIA**
+
+## ⚡ REGOLA ASSOLUTA
+
+**UTILIZZARE SEMPRE E SOLO FILAMENT 5!**
+
+**NON ACCETTABILE**: Filament 3.x, 4.x o versioni vecchie  
+**OBBLIGATORIO**: Filament 5.x (ultima versione stabile)
+
+## 📋 Stato Attuale
+
+### ✅ Completamente Aggiornato a Filament 5
+
+**Tutti i moduli**:
+- ✅ Modules/Xot: Filament ^5.0
+- ✅ Modules/Notify: Filament ^5.0
+
+### `filament_5_upgrade_complete.md` — Filament 5 Upgrade - COMPLETO ✅
+
+
+# Filament 5 Upgrade - COMPLETO ✅
+
+**Data**: 2026-03-30  
+**Status**: ✅ **SUCCESSFULLY UPGRADED**
+
+---
+
+title: "filament 5 upgrade complete"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "filament 5 upgrade complete"
+issues: []
+discussions: []
+## 🎉 Upgrade Completato
+
+### Versioni Installate
+
+
+### `filament_blade_components.md` — Standard <nome progetto>: Componenti Blade Filament
+
+
+# Standard <nome progetto>: Componenti Blade Filament
+
+In <nome progetto>, la **prima scelta per i componenti Blade** sono SEMPRE i [componenti nativi Filament](https://filamentphp.com/project_docs/3.x/support/blade-components/overview).
+
+## Vantaggi rispetto a componenti custom
+- **Coerenza UI/UX**: look & feel uniforme con tutto l’ecosistema Filament
+- **Accessibilità**: supporto nativo a dark mode, focus, aria-label
+- **Manutenibilità**: aggiornamenti e fix gestiti dal core Filament
+- **Documentazione ampia**: esempi e best practice direttamente dal sito Filament
+- **Riuso**: pattern condivisi tra moduli e temi
+
+## Pattern di utilizzo
+```blade
+<x-filament::button size="sm" href="{{ route('register.type', ['type'=>$type]) }}" tag="a">
+    {{ ucfirst($type) }}
+</x-filament::button>
+```
+
+
+
+### `filament_extension_pattern.md` — Pattern di Estensione per Componenti Filament
+
+
+# Pattern di Estensione per Componenti Filament 
+
+Questo documento definisce il pattern di estensione standardizzato per i componenti Filament nel sistema SaluteOra, con particolare attenzione al principio di non estendere mai direttamente le classi Filament.
+
+## Regola Fondamentale
+
+**Non estendere MAI direttamente le classi Filament, ma utilizzare sempre le classi base corrispondenti con il prefisso "XotBase" dal modulo Xot.**
+
+## Mappatura delle Classi
+
+| Classe Filament | Classe Base da Utilizzare |
+|-----------------|---------------------------|
+| `\Filament\Pages\Page` | `Modules\Xot\Filament\Pages\XotBasePage` |
+| `\Filament\Resources\Resource` | `Modules\Xot\Filament\Resources\XotBaseResource` |
+| `\Filament\Resources\Pages\ListRecords` | `Modules\Xot\Filament\Resources\Pages\XotB
+
+### `filament_naming_conventions.md` — Convenzioni di Naming per Filament
+
+
+# Convenzioni di Naming per Filament 
+
+Questo documento definisce le convenzioni di naming standardizzate per i componenti Filament nel sistema SaluteOra, con particolare attenzione alle pagine e alle risorse.
+
+## Convenzioni di Naming per Pagine Filament
+
+### Regola Fondamentale
+
+**Tutte le classi nella cartella `app/Filament/Clusters/*/Pages` devono terminare con il suffisso "Page".**
+
+### Pattern di Naming Corretto
+
+```
+{Nome}Page
+```
+
+Esempi corretti:
+- `SendSmsPage`
+- `SendWhatsAppPage`
+
+### `filament_page_naming_convention.md` — Convenzioni di Naming per Pagine Filament
+
+
+# Convenzioni di Naming per Pagine Filament
+
+## Regola Fondamentale
+
+**Tutte** le classi situate in una cartella `Pages` di Filament **DEVONO** terminare con il suffisso `Page`.
+
+## Struttura Corretta
+
+### Percorso File
+- ✅ CORRETTO: `Modules/Notify/app/Filament/Clusters/Test/Pages/SendFirebasePushNotificationPage.php`
+- ❌ ERRATO: `Modules/Notify/app/Filament/Clusters/Test/Pages/SendFirebasePushNotification.php`
+
+### Nome Classe
+- ✅ CORRETTO: `class SendFirebasePushNotificationPage extends Page`
+- ❌ ERRATO: `class SendFirebasePushNotification extends Page`
+
+## Motivazione
+
+1. **Coerenza**: Mantenere coerenza con le convenzioni di Filament.
+
+### `filament_resource_pages_architecture.md` — Architettura delle Pagine di Risorse Filament
+
+
+# Architettura delle Pagine di Risorse Filament 
+
+## Regola Fondamentale
+
+, **MAI** estendere direttamente le classi di Filament per le pagine di risorse. Utilizzare **SEMPRE** le classi wrapper corrispondenti con prefisso `XotBase` fornite dal modulo `Xot`.
+
+## Struttura Architetturale
+
+Il pattern XotBase si applica a tutte le classi di Filament, incluse le pagine di risorse:
+
+```
+Filament\Resources\Pages\CreateRecord
+    ↑
+    └── Modules\Xot\Filament\Resources\Pages\XotBaseCreateRecord
+        ↑
+        └── Modules\Notify\Filament\Resources\YourResource\Pages\CreateYourModel
+
+Filament\Resources\Pages\EditRecord
+    ↑
+
+### `filament_resources.md` — Risorse Filament del Modulo Notify
+
+
+# Risorse Filament del Modulo Notify
+
+### Versione HEAD
+
+## NotificationTemplateResource
+
+### Panoramica
+NotificationTemplateResource gestisce i template delle notifiche nel sistema. Estende `XotBaseResource` e implementa le funzionalità base per la gestione dei template.
+
+### Versione Incoming
+
+## MailTemplateResource
+
+### Panoramica
+MailTemplateResource gestisce i template delle email nel sistema. Estende `XotBaseResource` e implementa le funzionalità base per la gestione dei template.
+
+---
+
+
+
+### `filament_template_conventions.md` — Convenzioni per Template Blade di Filament
+
+
+# Convenzioni per Template Blade di Filament 
+
+## Struttura Standard dei Template di Pagina
+
+Ogni template di pagina Filament  **DEVE** seguire questa struttura standardizzata per garantire coerenza nell'interfaccia utente e nelle funzionalità.
+
+## Elementi Obbligatori
+
+Ogni template di pagina Filament deve includere:
+
+1. **Tag radice**: `<x-filament-panels::page>`
+2. **Sezione principale**: `<x-filament::section>`
+3. **Tre slot** all'interno della sezione:
+   - `heading`: Titolo della pagina
+   - `description`: Breve descrizione della funzionalità della pagina
+   - `footer`: Pulsanti di azione o altre funzionalità di navigazione
+
+## Esempio Completo e Corretto
+
+
+### `filament_version_policy.md` — 🎯 Filament Version Policy - ALWAYS LATEST
+
+
+# 🎯 Filament Version Policy - ALWAYS LATEST
+
+**Data**: 2026-03-30  
+**Stato**: ✅ **POLITICA UFFICIALE**
+
+## 🚨 REGOLA FONDAMENTALE
+
+**UTILIZZARE SEMPRE L'ULTIMA VERSIONE DI FILAMENT!**
+
+**Attuale**: **Filament 5.x** (Marzo 2026)
+
+## 📋 Politica Ufficiale
+
+### 1. Root composer.json
+
+```json
+{
+    "require": {
+        "php": "^8.2",
+
+### `filament_xot_architecture.md` — Architettura Filament : Pattern XotBase
+
+
+# Architettura Filament : Pattern XotBase
+
+## Introduzione
+
+SaluteOra utilizza un pattern architetturale fondamentale per l'integrazione con Filament: **non estendere mai direttamente** le classi Filament, ma utilizzare sempre le classi wrapper con prefisso `XotBase` fornite dal modulo `Xot`.
+
+Questo documento spiega in dettaglio i motivi architetturali, i vantaggi e l'implementazione di questo pattern.
+
+## Pattern Architetturale
+
+### Struttura delle Classi XotBase
+
+```
+Filament\Pages\Page
+    ↑
+    └── Modules\Xot\Filament\Pages\XotBasePage
+        ↑
+        └── Modules\Notify\Filament\Clusters\Test\Pages\YourCustomPage
+```
+
+>>>>>>> laraxot/dev
 ### `file-naming-rules.md` — Regole di Naming per File
 
 
@@ -10443,9 +14365,153 @@ Su filesystem case-insensitive (Windows, macOS default), file con nomi che diffe
 2. documentation-index.md
 3. quick-start.md
 4. project-completion-status.md
+<<<<<<< HEAD
 5. excellence-year-note-snake.md
 6. final-summary.md
 7. work-completed-4.md
+=======
+5. excellence-2025.md
+5. excellence-year-note-snake.md
+6. final-summary.md
+
+### `final_master_report.md` — 🏆 FIXCITY - FINAL MASTER REPORT
+
+
+# 🏆 FIXCITY - FINAL MASTER REPORT
+
+**Data Completamento**: 2025-10-01
+**Durata Totale**: 6+ ore intensive
+**Mode**: 🐄⚡ SUPER MUCCA ULTIMATE PERFECTION
+**Status**: ✅ ECCELLENZA RAGGIUNTA
+
+---
+## 📊 TOTALE ASSOLUTO: 38 FILES
+
+### 📚 Documentazione Strategica (12)
+1. DOCUMENTATION_STATUS.md
+2. DOCUMENTATION_INDEX.md
+3. QUICK_START.md
+4. PROJECT_COMPLETION_STATUS.md
+5. EXCELLENCE_2025.md
+6. FINAL_SUMMARY.md
+7. WORK_COMPLETED_2025-10-01.md
+8. GAP_ANALYSIS_IMPLEMENTATION.md
+
+### `final_summary.md` — 📊 FIXCITY - RIEPILOGO FINALE COMPLETAMENTO
+
+
+# 📊 FIXCITY - RIEPILOGO FINALE COMPLETAMENTO
+
+**Data Completamento**: 2025-10-01
+**Sessione**: Aggiornamento Roadmap & Documentazione Completa
+**Status**: ✅ FASE COMPLETATA CON SUCCESSO
+
+---
+## 🎯 OBIETTIVO RAGGIUNTO
+
+Completamento sistematico della documentazione e delle roadmap del progetto FixCity per renderlo la piattaforma
+di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
+
+---
+
+## 📚 DOCUMENTI CREATI (15 totali)
+
+### 🗺️ Strategici e Roadmap (6)
+1. ✅ **DOCUMENTATION_STATUS.md** - Monitoraggio stato documentazione tutti i moduli
+2. ✅ **DOCUMENTATION_INDEX.md** - Indice navigabile completo (400+ pagine referenziate)
+
+### `fix_colori_header_footer.md` — 🎨 Fix Colori Header e Footer - Bootstrap Italia
+
+
+# 🎨 Fix Colori Header e Footer - Bootstrap Italia
+
+## Data: 2026-03-31
+## Status: ✅ Header e Footer Fixati
+
+---
+
+title: "fix colori header footer"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "fix colori header footer"
+issues: []
+discussions: []
+## 📊 Colori Ufficiali Bootstrap Italia
+
+### Header
+
+
+### `fixes/CRITICAL-BUG-SYNC-SCRIPT-DELETED.md` — 🚨 CRITICAL BUG: sync_remote_repo.sh Deleted
+
+
+# 🚨 CRITICAL BUG: sync_remote_repo.sh Deleted
+
+> **Date**: 2026-03-13  
+> **Status**: ❌ **CRITICAL ISSUE**  
+> **Impact**: HIGH
+
+---
+
+title: "CRITICAL BUG SYNC SCRIPT DELETED"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "CRITICAL BUG SYNC SCRIPT DELETED"
+issues: []
+discussions: []
+## 🐛 What Happened
+
+**File**: `bashscripts/git/subtrees/sync_remote_repo.sh`  
+
+### `fixes/DATABASE-DIRECTORY-NAMING-FIX.md` — Database Directory Naming Convention Fix
+
+
+# Database Directory Naming Convention Fix
+
+**Date**: 2026-03-13  
+**Issue**: #4  
+**Status**: Completed
+
+## Summary
+
+Fixed incorrect directory naming conventions across all Laravel modules to follow standard Laravel conventions (lowercase directory names).
+
+## Problem
+
+Multiple modules had incorrectly capitalized database directories:
+- `database/Factories` ❌
+- `database/Migrations` ❌
+- `database/Seeders` ❌
+- `Database/Migrations` ❌
+
+**Correct naming** (Laravel standard):
+
+### `fixes/SQLITE-PERMISSION-FIX.md` — ✅ SQLite Database Permission Fix - COMPLETE
+
+
+# ✅ SQLite Database Permission Fix - COMPLETE
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
+
+**Date**: 2026-03-30  
+**Status**: ✅ **FIXED**  
+**Error**: `SQLSTATE[HY000]: General error: 8 attempt to write a readonly database`
+
+---
+
+title: "SQLITE PERMISSION FIX"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+>>>>>>> laraxot/dev
 
 ### `fixes/critical-bug-sync-script-deleted.md` — 🚨 CRITICAL BUG: sync_remote_repo.sh Deleted
 
@@ -10470,6 +14536,32 @@ Su filesystem case-insensitive (Windows, macOS default), file con nomi che diffe
 1. **bashscripts/ è nel .gitignore**
    - Il file non è mai stato commitato nel repository principale
 
+<<<<<<< HEAD
+=======
+### `fixes/critical_bug_sync_script_deleted.md` — 🚨 CRITICAL BUG: sync_remote_repo.sh Deleted
+
+
+# 🚨 CRITICAL BUG: sync_remote_repo.sh Deleted
+
+> **Date**: 2026-03-13  
+> **Status**: ❌ **CRITICAL ISSUE**  
+> **Impact**: HIGH
+
+---
+
+title: "critical bug sync script deleted"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "critical bug sync script deleted"
+issues: []
+discussions: []
+## 🐛 What Happened
+
+**File**: `bashscripts/git/subtrees/sync_remote_repo.sh`  
+
+>>>>>>> laraxot/dev
 ### `fixes/database-directory-naming-fix.md` — Database Directory Naming Convention Fix
 
 
@@ -10516,6 +14608,32 @@ Multiple modules had incorrectly capitalized database directories:
 
 ```
 
+<<<<<<< HEAD
+=======
+### `fixes/sqlite_permission_fix.md` — ✅ SQLite Database Permission Fix - COMPLETE
+
+
+# ✅ SQLite Database Permission Fix - COMPLETE
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
+
+**Date**: 2026-03-30  
+**Status**: ✅ **FIXED**  
+**Error**: `SQLSTATE[HY000]: General error: 8 attempt to write a readonly database`
+
+---
+
+title: "sqlite permission fix"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+
+>>>>>>> laraxot/dev
 ### `folio-routing-fix.md` — 🔧 Fix Routing Folio per Login Page
 
 
@@ -10560,6 +14678,32 @@ Based on research of multiple Laravel Folio + Volt repositories and official doc
 ### 2. Volt Component Structure
 - Volt components 
 
+<<<<<<< HEAD
+=======
+### `form_schema_conventions.md` — Convenzioni per i Form Schema
+
+
+# Convenzioni per i Form Schema 
+
+## Regola Fondamentale per Array di Schema
+
+Tutti i metodi `getXFormSchema()`  **DEVONO** restituire array **associativi** con **chiavi string**, non array sequenziali.
+
+## Convenzione di Naming
+
+Il nome del metodo deve seguire la convenzione `get{FormName}FormSchema()`. Se il form si chiama `emailForm`, il metodo deve chiamarsi `getEmailFormSchema()`.
+
+## Esempio Errato vs Corretto
+
+### ❌ ERRATO: Array Sequenziale/Numerico
+
+```php
+public function getSmsFormSchema(): array
+{
+    return [
+        Forms\Components\TextInput::make('to')
+
+>>>>>>> laraxot/dev
 ### `forms/components-reusable.md` — Componenti Form Riutilizzabili - Notify Module
 
 
@@ -10583,6 +14727,32 @@ Componente `Select` pre-configurato per la selezione di template email da `MailT
 **Configurazione Predefinita**:
 - Label da traduzione: `notify::form.mail_template`
 
+<<<<<<< HEAD
+=======
+### `gap_analysis_implementation.md` — 🔍 FIXCITY - GAP ANALYSIS & IMPLEMENTATION PLAN
+
+
+# 🔍 FIXCITY - GAP ANALYSIS & IMPLEMENTATION PLAN
+
+**Data**: 2025-10-01  
+**Scopo**: Identificare e implementare tutte le features mancanti per eccellenza 2025  
+**Status**: 🚀 READY TO IMPLEMENT  
+
+---
+
+title: "gap analysis implementation"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "gap analysis implementation"
+issues: []
+discussions: []
+## 🎯 SCOPO DEL PROGETTO
+
+### Business Goal
+
+>>>>>>> laraxot/dev
 ### `gemini.md` — Gemini Rules (Modular)
 
 
@@ -10606,6 +14776,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 
+<<<<<<< HEAD
 ### `getting-started.md` — Getting Started with $MOD
 
 
@@ -10629,6 +14800,8 @@ Configuration is in `config/$MOD.php`. Adjust as needed.
 See README.md for features and examples.
 
 
+=======
+>>>>>>> laraxot/dev
 ### `git-commit-push-rule.md` — Git Commit & Push Workflow - AI Agent Rules
 
 
@@ -10732,6 +14905,124 @@ discussions: []
 
 Tutti i file `.gitattributes` sono stati rimossi dal progetto e sostituiti con regole `.gitignore` più complete.
 
+<<<<<<< HEAD
+=======
+### `github/DISCUSSION-AI-WORK-SUMMARY.md` — 🤖 AI Agent Work Summary - GitHub Actions & Documentation
+
+
+# 🤖 AI Agent Work Summary - GitHub Actions & Documentation
+
+> **Date**: 2026-03-13  
+> **Status**: 🔄 In Progress  
+> **Agent**: @marco76tv
+
+---
+
+title: "DISCUSSION AI WORK SUMMARY"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "DISCUSSION AI WORK SUMMARY"
+issues: []
+discussions: []
+## 📋 Overview
+
+This discussion tracks the AI agent's work on improving GitHub Actions, documentation, and development workflows for the Notify platform.
+
+### `github/FIX-IS-CI-CONTEXT-NOT-FOUND.md` — Fix Risolto: Errore `is_ci_context: command not found`
+
+
+# Fix Risolto: Errore `is_ci_context: command not found`
+
+> **Data**: 2026-03-13  
+> **Agente**: Qwen-Code-001  
+> **Stato**: ✅ RISOLTO  
+> **Priorità**: Critica
+
+---
+
+title: "FIX IS CI CONTEXT NOT FOUND"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "FIX IS CI CONTEXT NOT FOUND"
+issues: []
+discussions: []
+## 🚨 Problema
+
+
+### `github/GITHUB-ACTION-SETUP-REQUIRED.md` — 🚨 IMPORTANT: GitHub Action Setup Required
+
+
+# 🚨 IMPORTANT: GitHub Action Setup Required
+
+> **Date**: 2026-03-13  
+> **Status**: ⚠️ **REQUIRES MANUAL SETUP**  
+> **Priority**: HIGH
+
+---
+
+title: "GITHUB ACTION SETUP REQUIRED"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "GITHUB ACTION SETUP REQUIRED"
+issues: []
+discussions: []
+## ❗ Action Status
+
+**Workflow**: 🔄 Sync Subtrees  
+
+### `github/ISSUE-MULTI-AGENT-COLLABORATION.md` — Multi-Agent Collaboration: Sync Remote Repo Documentation
+
+
+# Multi-Agent Collaboration: Sync Remote Repo Documentation
+
+> **Date**: 2026-03-13  
+> **Initiated By**: Qwen-Code-001  
+> **Status**: ✅ Documentation Created, Pending bashscripts Subtree Sync
+
+---
+
+title: "ISSUE MULTI AGENT COLLABORATION"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "ISSUE MULTI AGENT COLLABORATION"
+issues: []
+discussions: []
+## 🎯 Mission
+
+Create comprehensive documentation for `bashscripts/git/subtrees/sync_remote_repo.sh` that:
+
+### `github/ISSUE-SUBTREE-SYNC-TEST.md` — 🧪 Test: Git Subtree Synchronization
+
+
+# 🧪 Test: Git Subtree Synchronization
+
+> **Created**: 2026-03-13  
+> **Status**: 🔄 In Progress  
+> **Labels**: `testing`, `subtree`, `sync`, `multi-agent`
+
+---
+
+title: "ISSUE SUBTREE SYNC TEST"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "ISSUE SUBTREE SYNC TEST"
+issues: []
+discussions: []
+## 📋 Overview
+
+This issue tracks the testing of git subtree synchronization between the main repository and module repositories.
+
+>>>>>>> laraxot/dev
 ### `github/discussion-ai-work-summary.md` — 🤖 AI Agent Work Summary - GitHub Actions & Documentation
 
 
@@ -10755,6 +15046,32 @@ This discussion tracks the AI agent's work on improving GitHub Actions, document
 ### 1. GitHub Actions Created/Updated
 
 
+<<<<<<< HEAD
+=======
+### `github/discussion_ai_work_summary.md` — 🤖 AI Agent Work Summary - GitHub Actions & Documentation
+
+
+# 🤖 AI Agent Work Summary - GitHub Actions & Documentation
+
+> **Date**: 2026-03-13  
+> **Status**: 🔄 In Progress  
+> **Agent**: @marco76tv
+
+---
+## 📋 Overview
+
+This discussion tracks the AI agent's work on improving GitHub Actions, documentation, and development workflows for the FixCity platform.
+This discussion tracks the AI agent's work on improving GitHub Actions, documentation, and development workflows for the Notify platform.
+
+---
+
+## ✅ Completed Work
+
+### 1. GitHub Actions Created/Updated
+
+#### 🔄 Sync Subtrees Action
+
+>>>>>>> laraxot/dev
 ### `github/discussions/1-database-naming.md` — 📁 Database Directory Naming Best Practices
 
 
@@ -10801,6 +15118,32 @@ bashscripts/git/subtrees/sync_remote_repo.sh: line 50: is_interactive_shell: com
 
 ### Sintomi
 
+<<<<<<< HEAD
+=======
+### `github/fix_is_ci_context_not_found.md` — Fix Risolto: Errore `is_ci_context: command not found`
+
+
+# Fix Risolto: Errore `is_ci_context: command not found`
+
+> **Data**: 2026-03-13  
+> **Agente**: Qwen-Code-001  
+> **Stato**: ✅ RISOLTO  
+> **Priorità**: Critica
+
+---
+
+title: "fix is ci context not found"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "fix is ci context not found"
+issues: []
+discussions: []
+## 🚨 Problema
+
+
+>>>>>>> laraxot/dev
 ### `github/github-action-setup-required.md` — 🚨 IMPORTANT: GitHub Action Setup Required
 
 
@@ -10824,6 +15167,55 @@ bashscripts/git/subtrees/sync_remote_repo.sh: line 50: is_interactive_shell: com
 
 The GitHub Action is **created and pushed**, but **WILL NOT WORK** until you configure the SSH key secret.
 
+<<<<<<< HEAD
+=======
+### `github/github_action_setup_required.md` — 🚨 IMPORTANT: GitHub Action Setup Required
+
+
+# 🚨 IMPORTANT: GitHub Action Setup Required
+
+> **Date**: 2026-03-13  
+> **Status**: ⚠️ **REQUIRES MANUAL SETUP**  
+> **Priority**: HIGH
+
+---
+
+title: "github action setup required"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "github action setup required"
+issues: []
+discussions: []
+## ❗ Action Status
+
+**Workflow**: 🔄 Sync Subtrees  
+
+### `github/github_actions_fix_report.md` — 🤖 GitHub Actions & Discussions - Final Report
+
+
+# 🤖 GitHub Actions & Discussions - Final Report
+
+> **Date**: 2026-03-13  
+> **Status**: ✅ **COMPLETE AND PUSHED**  
+> **Agent**: @marco76tv
+
+---
+
+title: "github actions fix report"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "github actions fix report"
+issues: []
+discussions: []
+## 🎯 Mission
+
+1. ✅ Update GitHub Discussions (using gh API)
+
+>>>>>>> laraxot/dev
 ### `github/issue-multi-agent-collaboration.md` — Multi-Agent Collaboration: Sync Remote Repo Documentation
 
 
@@ -10870,6 +15262,124 @@ Verify that changes made in module repositories sync correctly to the main repos
 
 ---
 
+<<<<<<< HEAD
+=======
+### `github/issue_multi_agent_collaboration.md` — Multi-Agent Collaboration: Sync Remote Repo Documentation
+
+
+# Multi-Agent Collaboration: Sync Remote Repo Documentation
+
+> **Date**: 2026-03-13  
+> **Initiated By**: Qwen-Code-001  
+> **Status**: ✅ Documentation Created, Pending bashscripts Subtree Sync
+
+---
+
+title: "issue multi agent collaboration"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "issue multi agent collaboration"
+issues: []
+discussions: []
+## 🎯 Mission
+
+Create comprehensive documentation for `bashscripts/git/subtrees/sync_remote_repo.sh` that:
+
+### `github/issue_subtree_sync_test.md` — 🧪 Test: Git Subtree Synchronization
+
+
+# 🧪 Test: Git Subtree Synchronization
+
+> **Created**: 2026-03-13  
+> **Status**: 🔄 In Progress  
+> **Labels**: `testing`, `subtree`, `sync`, `multi-agent`
+
+---
+
+title: "issue subtree sync test"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "issue subtree sync test"
+issues: []
+discussions: []
+## 📋 Overview
+
+This issue tracks the testing of git subtree synchronization between the main repository and module repositories.
+
+### `github/sync_remote_repo_docs_summary.md` — Sync Remote Repo Documentation - Creation Summary
+
+
+# Sync Remote Repo Documentation - Creation Summary
+
+> **Date**: 2026-03-13  
+> **Agent**: Qwen-Code-001  
+> **Task**: Create comprehensive documentation for dual-mode sync script with multi-agent coordination
+
+---
+
+title: "sync remote repo docs summary"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "sync remote repo docs summary"
+issues: []
+discussions: []
+## 📦 Files Created
+
+### Core Documentation (bashscripts/docs/git/)
+
+### `github_actions_status.md` — GitHub Actions Status & Fixes
+
+
+# GitHub Actions Status & Fixes
+
+**Date**: 2026-03-13  
+**Status**: In Progress  
+**Author**: AI Agent
+
+---
+
+title: "github actions status"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "github actions status"
+issues: []
+discussions: []
+## Summary
+
+Analisi e fix delle GitHub Actions del repository base_fixcity_fila5.
+
+### `github_sync_rule.md` — 🔄 Sync .github with bashscripts/ai/.github
+
+
+# 🔄 Sync .github with bashscripts/ai/.github
+
+> **Last Updated**: 2026-03-13  
+> **Status**: ✅ Active  
+> **Rule**: CRITICAL
+
+---
+
+title: "github sync rule"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "github sync rule"
+issues: []
+discussions: []
+## 🎯 Rule Statement
+
+**QUANDO aggiorni `.github/` → DEVI sincronizzare `bashscripts/ai/.github/`**
+
+>>>>>>> laraxot/dev
 ### `gits-resolution.md` — Risoluzione Conflitti Git - Modulo Notify
 
 
@@ -10893,6 +15403,7 @@ Verify that changes made in module repositories sync correctly to the main repos
 
 ### Documentazione
 
+<<<<<<< HEAD
 ### `glossary.md` — Glossario di dominio Notify
 
 
@@ -10916,6 +15427,8 @@ qmd: "notify glossario dominio notifica template canale mail sms push whatsapp c
 
 Termini verificati nel codice con `rg`. Se glossario e codice divergono vale il codice.
 
+=======
+>>>>>>> laraxot/dev
 ### `grapesjs-enhancement.md` — Integrazione GrapesJS Editor (Dotswan)
 
 
@@ -10985,6 +15498,55 @@ return [
         'storage' => [
             'type' => 'remote', // remote, local
 
+<<<<<<< HEAD
+=======
+### `grapesjs_enhancement.md` — Integrazione GrapesJS Editor (Dotswan)
+
+
+# Integrazione GrapesJS Editor (Dotswan)
+
+Questo documento analizza il plugin [Dotswan GrapesJS](https://filamentphp.com/plugins/dotswan-grapesjs) per Filament e propone una versione in-house open source migliorata.
+
+---
+
+title: "grapesjs enhancement"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "grapesjs enhancement"
+issues: []
+discussions: []
+## 1. Plugin di riferimento
+
+- **Dotswan GrapesJS**: editor drag’n’drop per contenuti HTML via GrapesJS
+- **GitHub**: https://github.com/dotswan/filament-grapesjs
+
+
+### `grapesjs_filament.md` — GrapesJS per Filament: Analisi e Best Practice
+
+
+# GrapesJS per Filament: Analisi e Best Practice
+
+## Regola sulle rotte
+
+Il file `routes/web.php` del modulo Notify **deve essere vuoto**.
+- Tutta la gestione backoffice avviene tramite Filament, che registra le proprie rotte internamente.
+- Il frontoffice è gestito tramite Volt/Folio, che ha i propri controller/rotte.
+- **Non vanno mai aggiunte rotte custom in questo file**: aggiungerle è un errore grave che rompe la separazione tra backoffice e frontoffice.
+
+**Vedi anche:**
+- [structure.md](structure.md#regola-sulle-rotte)
+- [database-mail.md](database-mail.md#regola-sulle-rotte)
+
+---
+
+title: "grapesjs filament"
+type: note
+tags: [documentation]
+created: 2026-09-26
+
+>>>>>>> laraxot/dev
 ### `graphify-map.md` — Notify Module — Mappa Graphify
 
 
@@ -11054,6 +15616,55 @@ discussions: []
 ## documentazione canonica (naming stabile)
 
 
+<<<<<<< HEAD
+=======
+### `header_fix_analysis.md` — 📸 Header FixCity vs Bootstrap Italia - Analisi e Fix
+
+
+# 📸 Header FixCity vs Bootstrap Italia - Analisi e Fix
+
+## Data: 2026-03-31
+## Problema: Header non conforme al reference
+
+---
+
+title: "header fix analysis"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "header fix analysis"
+issues: []
+discussions: []
+## 🔴 Problemi Identificati
+
+### 1. Logo non visibile ❌
+**Reference**: Logo PA visibile (80x80px)  
+
+### `header_fix_complete.md` — ✅ Header FixCity Fixato - 100% Conforme Bootstrap Italia
+
+
+# ✅ Header FixCity Fixato - 100% Conforme Bootstrap Italia
+
+## Data: 2026-03-31
+## Status: ✅ Header Completamente Rifatto
+
+---
+
+title: "HEADER FIX COMPLETE"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "HEADER FIX COMPLETE"
+issues: []
+discussions: []
+## 🔴 Problemi Risolti
+
+### 1. Logo non visibile ✅ RISOLTO
+**Prima**: Logo mancante  
+
+>>>>>>> laraxot/dev
 ### `html-comparison-config.md` — HTML Structure Comparison Configuration
 
 
@@ -11118,6 +15729,7 @@ Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https:/
 
 → [usage.md](../../../Media/docs/html2pdf/usage.md)
 
+<<<<<<< HEAD
 ### `implementation-guide.md` — Guida all'Implementazione dei Template Email
 
 
@@ -11140,6 +15752,53 @@ return [
     'model' => \Modules\Notify\Models\MailTemplate::class,
     'default_locale' => 'it',
 ];
+=======
+### `html_parity_rules.md` — HTML Parity Analysis Rules
+
+
+# HTML Parity Analysis Rules
+
+> **Status**: Active  
+> **Version**: 1.0  
+> **Created**: 2026-04-08  
+> **Purpose**: Prevent architectural and translation errors in HTML parity phases
+
+---
+
+title: "html parity rules"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "html parity rules"
+issues: []
+discussions: []
+## 🎯 Core Philosophy
+
+
+### `immediate_action_plan_30_days.md` — 🚀 IMMEDIATE ACTION PLAN - 30 DAYS
+
+
+# 🚀 IMMEDIATE ACTION PLAN - 30 DAYS
+
+**Data Inizio**: 2025-01-27  
+**Data Fine**: 2025-02-26  
+**Status**: 🚀 IMPLEMENTAZIONE ATTIVA  
+**Priority**: CRITICAL  
+
+---
+
+title: "immediate action plan 30 days"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "immediate action plan 30 days"
+issues: []
+discussions: []
+## 🎯 EXECUTIVE SUMMARY
+
+>>>>>>> laraxot/dev
 
 ### `implementation-pratica.md` — Implementazione Pratica del Modulo Notify
 
@@ -11164,6 +15823,78 @@ return [
         'enabled' => true,
         'ttl' => 3600
 
+<<<<<<< HEAD
+=======
+### `implementation.md` — Guida all'Implementazione dei Template Email
+
+
+# Guida all'Implementazione dei Template Email
+
+## Setup Iniziale
+
+### 1. Installazione Dipendenze
+```bash
+composer require spatie/laravel-database-mail-templates
+php artisan vendor:publish --provider="Spatie\MailTemplates\MailTemplatesServiceProvider"
+php artisan migrate
+```
+
+### 2. Configurazione Base
+```php
+// config/mail-templates.php
+return [
+    'table_name' => 'mail_templates',
+    'model' => \Modules\Notify\Models\MailTemplate::class,
+    'default_locale' => 'it',
+];
+
+### `implementations-completed.md` — ✅ FIXCITY - IMPLEMENTAZIONI COMPLETATE
+
+
+# ✅ FIXCITY - IMPLEMENTAZIONI COMPLETATE
+
+**Data**: 2025-10-01  
+**Sessione**: Gap Analysis & Core Implementation  
+**Status**: 🚀 CRITICAL FEATURES IMPLEMENTED  
+
+---
+
+## 🎯 OBIETTIVO RAGGIUNTO
+
+Analizzato lo scopo del progetto, identificate le features mancanti e implementate le funzionalità critiche per trasformare FixCity da MVP a piattaforma enterprise-ready.
+
+---
+
+## 📊 SCOPO DEL PROGETTO (Analizzato)
+
+### Business Goal
+**FixCity** è una piattaforma enterprise per la gestione delle segnalazioni urbane che permette:
+- 👥 **Cittadini**: Segnalare problemi urbani (buche, illuminazione, rifiuti, verde pubblico)
+
+### `implementations_completed.md` — ✅ FIXCITY - IMPLEMENTAZIONI COMPLETATE
+
+
+# ✅ FIXCITY - IMPLEMENTAZIONI COMPLETATE
+
+**Data**: 2025-10-01  
+**Sessione**: Gap Analysis & Core Implementation  
+**Status**: 🚀 CRITICAL FEATURES IMPLEMENTED  
+
+---
+
+title: "implementations completed"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "implementations completed"
+issues: []
+discussions: []
+## 🎯 OBIETTIVO RAGGIUNTO
+
+Analizzato lo scopo del progetto, identificate le features mancanti e implementate le funzionalità critiche per trasformare FixCity da MVP a piattaforma enterprise-ready.
+
+>>>>>>> laraxot/dev
 ### `implementazione-builders-report.md` — 🎉 IMPLEMENTAZIONE BUILDERS & ANALISI PIVOT - REPORT FINALE
 
 
@@ -11210,6 +15941,55 @@ return [
         'enabled' => true,
         'ttl' => 3600
 
+<<<<<<< HEAD
+=======
+### `implementazione_builders_report.md` — 🎉 IMPLEMENTAZIONE BUILDERS & ANALISI PIVOT - REPORT FINALE
+
+
+# 🎉 IMPLEMENTAZIONE BUILDERS & ANALISI PIVOT - REPORT FINALE
+
+**Data Completamento**: 15 Ottobre 2025, 09:50 UTC+2  
+**Durata**: ~35 minuti  
+**Status**: ✅ BUILDERS IMPLEMENTATI | ⚠️ PIVOT DA REFACTORARE
+
+---
+
+title: "implementazione builders report"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "implementazione builders report"
+issues: []
+discussions: []
+## 📊 RISULTATI IMPLEMENTAZIONE
+
+### ✅ Builders Creati (3 file)
+
+### `implementazione_completa_finale.md` — 🐄✨ IMPLEMENTAZIONE COMPLETA - REPORT FINALE ✨🐄
+
+
+# 🐄✨ IMPLEMENTAZIONE COMPLETA - REPORT FINALE ✨🐄
+
+**Data Completamento:** 2025-10-15  
+**Implementato da:** Super Mucca AI (Livello Divino)  
+**Status:** ✅ **FASE 1 COMPLETATA AL 100%**
+
+---
+
+title: "implementazione completa finale"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "implementazione completa finale"
+issues: []
+discussions: []
+## 📋 RISPOSTA ALLA DOMANDA
+
+> "percio' hai gia' eseguito tutto quello che avevi analizzato e scritto dentro i vari duplicate-methods-analysis.md e metodi_duplicati_analisi.md dentro le cartelle docs dentro i moduli e dentro i temi, e li hai aggiornati che ci sono meno metodi e parametri duplicati? e hai implementato quello che avevi documentato e aggiornato la documentazione?"
+
+>>>>>>> laraxot/dev
 ### `improved-email-templates.md` — Versione Migliorata: Filament Email Templates In-House
 
 
@@ -11342,6 +16122,7 @@ This document serves as the central index for the Notify module, providing guida
 - **Multi-Channel Notifications**: Supports email, SMS, WhatsApp, Telegram, and more.
 - **Template Management*
 
+<<<<<<< HEAD
 ### `index-conflict.md` — Notify Module Documentation
 
 
@@ -11362,6 +16143,10 @@ This document serves as the central index for the Notify module, providing guida
 ### `index-notify-module-documentation.md` — Notify Module Documentation
 
 
+=======
+### `index-notify-module-documentation.md` — Notify Module Documentation
+
+>>>>>>> laraxot/dev
 # Notify Module Documentation
 
 ## Overview
@@ -11374,7 +16159,11 @@ This document serves as the central index for the Notify module, providing guida
 
 ## Core Features
 - **Multi-Channel Notifications**: Supports email, SMS, WhatsApp, Telegram, and more.
+<<<<<<< HEAD
 - **Template Management*
+=======
+- **Template Management**
+>>>>>>> laraxot/dev
 
 ### `inheritance-conventions.md` — Convenzioni di Ereditarietà
 
@@ -11399,6 +16188,32 @@ This document serves as the central index for the Notify module, providing guida
 // ✅ Corretto
 class XotBasePage extends Page implements HasForms
 
+<<<<<<< HEAD
+=======
+### `installazione_strumenti.md` — 🚀 Installazione Strumenti di Sviluppo
+
+
+# 🚀 Installazione Strumenti di Sviluppo
+
+## Superpowers
+https://github.com/obra/superpowers
+
+```bash
+npm install --save-dev @obra/superpowers
+```
+
+## BMAD Method
+https://github.com/bmad-code-org/BMAD-METHOD
+
+```bash
+# Skill già installata in ~/.qwen/skills/bmad-*
+```
+
+## GSD (Get Shit Done)
+https://github.com/gsd-build/get-shit-done
+
+
+>>>>>>> laraxot/dev
 ### `integrazioni.md` — Integrazioni
 
 
@@ -11422,6 +16237,20 @@ return [
 ];
 ```
 
+<<<<<<< HEAD
+=======
+### `interface-naming-convention-1.md` — Deprecated
+
+
+# Deprecated
+
+This file is deprecated.
+
+Use:
+
+- [interface-naming-convention](./interface-naming-convention.md)
+
+>>>>>>> laraxot/dev
 ### `interface-naming-convention.md` — Convenzione di Naming per le Interfacce
 
 
@@ -11445,6 +16274,124 @@ interface WhatsAppProviderActionInterface
 interface TelegramProviderActionInterface
 ```
 
+<<<<<<< HEAD
+=======
+### `interface_naming_convention.md` — Convenzione di Naming per le Interfacce
+
+
+# Convenzione di Naming per le Interfacce
+
+## Regola Fondamentale
+
+, tutte le interfacce **DEVONO** utilizzare il suffisso `Contract` e **MAI** il suffisso `Interface`.
+
+## Esempi Corretti e Incorretti
+
+```php
+// ✅ CORRETTO
+interface SmsActionContract
+interface WhatsAppProviderActionContract
+interface TelegramProviderActionContract
+
+// ❌ ERRATO
+interface SmsActionInterface
+interface WhatsAppProviderActionInterface
+interface TelegramProviderActionInterface
+```
+
+### `interface_structure_clarification.md` — Chiarimento sulla Struttura delle Interfacce
+
+
+# Chiarimento sulla Struttura delle Interfacce 
+
+## Struttura Corretta per le Interfacce SMS
+
+, le interfacce per le azioni SMS seguono questa struttura:
+
+```
+/var/www/html/saluteora/laravel/Modules/Notify/app/Contracts/SMS/SmsActionContract.php
+```
+
+Con il namespace corrispondente:
+
+```php
+namespace Modules\Notify\Contracts\SMS;
+```
+
+## Implementazione nelle Classi
+
+Tutte le classi di azione SMS devono implementare questa interfaccia:
+
+### `interfaces-implementation-guide-1.md` — Guida all'Implementazione delle Interfacce nel Modulo Notify
+
+
+# Guida all'Implementazione delle Interfacce nel Modulo Notify
+
+## Struttura delle Interfacce
+
+Nel modulo Notify, le interfacce seguono una struttura specifica che è importante rispettare per garantire il corretto funzionamento del sistema.
+
+### Posizionamento delle Interfacce
+
+Le interfacce sono organizzate in due livelli:
+
+1. **Interfacce Generiche**: Posizionate direttamente nella directory `app/Contracts/`
+   ```
+   Modules/Notify/app/Contracts/SmsActionContract.php
+   ```
+
+2. **Interfacce Specifiche per Canale**: Posizionate in sottodirectory dedicate
+   ```
+   Modules/Notify/app/Contracts/SMS/SmsActionContract.php
+   ```
+
+### `interfaces-implementation.md` — Guida all'Implementazione delle Interfacce nel Modulo Notify
+
+
+# Guida all'Implementazione delle Interfacce nel Modulo Notify
+
+## Struttura delle Interfacce
+
+Nel modulo Notify, le interfacce seguono una struttura specifica che è importante rispettare per garantire il corretto funzionamento del sistema.
+
+### Posizionamento delle Interfacce
+
+Le interfacce sono organizzate in due livelli:
+
+1. **Interfacce Generiche**: Posizionate direttamente nella directory `app/Contracts/`
+   ```
+   Modules/Notify/app/Contracts/SmsActionContract.php
+   Modules/Notify/app/Contracts/SmsActionContract.php
+   Modules/Notify/app/Contracts/SmsActionContract.php
+   ```
+
+2. **Interfacce Specifiche per Canale**: Posizionate in sottodirectory dedicate
+   ```
+
+### `interfaces_implementation_guide.md` — Guida all'Implementazione delle Interfacce nel Modulo Notify
+
+
+# Guida all'Implementazione delle Interfacce nel Modulo Notify
+
+## Struttura delle Interfacce
+
+Nel modulo Notify, le interfacce seguono una struttura specifica che è importante rispettare per garantire il corretto funzionamento del sistema.
+
+### Posizionamento delle Interfacce
+
+Le interfacce sono organizzate in due livelli:
+
+1. **Interfacce Generiche**: Posizionate direttamente nella directory `app/Contracts/`
+   ```
+   /var/www/html/saluteora/laravel/Modules/Notify/app/Contracts/SmsActionContract.php
+   ```
+
+2. **Interfacce Specifiche per Canale**: Posizionate in sottodirectory dedicate
+   ```
+   /var/www/html/saluteora/laravel/Modules/Notify/app/Contracts/SMS/SmsActionContract.php
+   ```
+
+>>>>>>> laraxot/dev
 ### `investigation/investigation.md` — Investigation: Email Deliverability
 
 # Investigation: Email Deliverability
@@ -11509,6 +16456,32 @@ use Modules\Xot\Database\Migrations\XotBaseMigration;
 class MigrateJsonField extends XotBaseMigration
 {
 
+<<<<<<< HEAD
+=======
+### `json_best_practices.md` — Best Practices per Migrazioni JSON
+
+
+# Best Practices per Migrazioni JSON
+
+## Introduzione
+
+Questo documento definisce le best practices per la gestione delle migrazioni che coinvolgono campi JSON in Laravel.
+
+## Regole Fondamentali
+
+### 1. Struttura Migrazione
+
+```php
+declare(strict_types=1);
+
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\DB;
+use Modules\Xot\Database\Migrations\XotBaseMigration;
+
+class MigrateJsonField extends XotBaseMigration
+{
+
+>>>>>>> laraxot/dev
 ### `kdown-linking-conventions.md` — Convenzioni per i Collegamenti nei File Markdown
 
 
@@ -11523,12 +16496,21 @@ class MigrateJsonField extends XotBaseMigration
 ### ❌ ERRATO: Percorsi Assoluti
 
 ```markdown
+<<<<<<< HEAD
 [Convenzioni di Naming per le Interfacce](modules/notify/docs/interface-naming-convention-2.md)
 [Chiarimento sulla Struttura delle Interfacce](modules/notify/docs/interface-structure-clarification-2.md)
 [Architettura dei Contratti](modules/notify/docs/contracts-architecture-2.md)
 [Convenzioni di Naming per le Interfacce](modules/notify/docs/interface-naming-convention-2.md)
 [Chiarimento sulla Struttura delle Interfacce](modules/notify/docs/interface-structure-clarification-2.md)
 [Architettura dei Contratti](modules/notify/docs/contr
+=======
+[Convenzioni di Naming per le Interfacce](modules/notify/docs/interface_naming_convention.md)
+[Chiarimento sulla Struttura delle Interfacce](modules/notify/docs/interface_structure_clarification.md)
+[Architettura dei Contratti](modules/notify/docs/contracts_architecture.md)
+[Convenzioni di Naming per le Interfacce](modules/notify/docs/interface_naming_convention.md)
+[Chiarimento sulla Struttura delle Interfacce](modules/notify/docs/interface_structure_clarification.md)
+[Architettura dei Contratti](modules/notify/docs/contracts_archi
+>>>>>>> laraxot/dev
 
 ### `lang-link.md` — Collegamento alle Traduzioni del Modulo Notify
 
@@ -11551,6 +16533,31 @@ Consulta la documentazione delle traduzioni:
 - [Introduzione alle Traduzioni](../../Lang/docs/introduction.md)
 - [S
 
+<<<<<<< HEAD
+=======
+### `lang_link.md` — Collegamento alle Traduzioni del Modulo Notify
+
+
+# Collegamento alle Traduzioni del Modulo Notify
+
+Questo modulo utilizza le traduzioni centralizzate nella cartella [Lang](../../Lang/project_docs/).
+
+Consulta la documentazione delle traduzioni:
+- [Introduzione alle Traduzioni](../../Lang/project_docs/introduction.md)
+- [Struttura delle Traduzioni](../../Lang/project_docs/structure.md)
+- [Gestione dei File di Lingua](../../Lang/project_docs/module_lang.md)
+
+## Collegamento Bidirezionale
+
+Per ogni risorsa o campo localizzato, vedi anche il file corrispondente in questo modulo e la relativa sezione in [Lang](../../Lang/project_docs/).
+
+> Aggiorna entrambi i riferimenti se aggiungi nuove chiavi di traduzione o modifichi la struttura.
+
+## Collegamenti tra versioni di lang-link.md
+* [lang-link.md](../../../Chart/project_docs/lang-link.md)
+* [
+
+>>>>>>> laraxot/dev
 ### `laravel-13-upgrade.md` — Upgrade Laravel 13 - Notify 🐄✨
 
 
@@ -11591,6 +16598,65 @@ From https://skills.laravel.cloud/ (11 skills listed):
 5. ❌ **php-best-practices** (asyrafhussin/php-best-practices) - Repository not found (404)
 6
 
+<<<<<<< HEAD
+=======
+### `laravel_path_conventions.md` — Convenzioni dei Path in Laravel e SaluteOra
+
+
+# Convenzioni dei Path in Laravel e SaluteOra
+
+## Regole Fondamentali per i Path di Cartelle
+
+In Laravel e SaluteOra, i nomi delle cartelle principali (come definite nella struttura standard di Laravel) **DEVONO** rispettare il caso specifico definito dalle convenzioni di Laravel.
+
+## Cartelle Standard di Laravel e loro Casing Corretto
+
+| Nome Cartella  | Caso Corretto | Caso Errato     |
+|----------------|---------------|-----------------|
+| `app`          | lowercase     | `App`           |
+| `bootstrap`    | lowercase     | `Bootstrap`     |
+| `config`       | lowercase     | `Config`        |
+| `database`     | lowercase     | `Database`      |
+| `public`       | lowercase     | `Public`        |
+| `resources`    | lowercase     | `Resources`     |
+| `routes`       | lowercase     | `
+
+### `laravel_skills_installation_report.md` — Laravel Skills Installation Report
+
+
+# Laravel Skills Installation Report
+
+**Date**: 2026-03-02  
+**Task**: Install all skills from https://skills.laravel.cloud/
+
+## Summary
+
+Attempted to install all available skills from the Laravel Skills directory. Most repositories listed on the website are not yet public or accessible via GitHub.
+
+## Skills Attempted
+
+From https://skills.laravel.cloud/ (11 skills listed):
+
+1. ✅ **laravel-specialist** (jeffallan/claude-skills) - **INSTALLED**
+2. ❌ **php-pro** (jeffallan/php-pro) - Repository not found (404)
+3. ❌ **php-mcp-server-generator** (github/php-mcp-server-generator) - Repository not found (404)
+4. ❌ **eloquent-best-practices** (iserter/eloquent-best-practices) - Repository not found (404)
+5. ❌ **php-best-practices** (asyrafhussin/php-best-practices) - Repository not found (404)
+6
+
+### `launch-plan.md` — Product Launch Plan: Notify Module
+
+
+# Product Launch Plan: Notify Module
+
+## 🚀 Launch Overview
+- **Launch Date:** Q2 2026
+- **Launch Lead:** @CoreTeam
+
+## 🎯 Launch Goals
+- Deploy stable version of Notify Module.
+
+>>>>>>> laraxot/dev
 ### `launch.md` — Product Launch Plan - FixCity Platform
 
 
@@ -11660,7 +16726,34 @@ discussions: []
 Il 2026-04-21 i seguenti test sono stati creati nel percorso errato:
 
 
+<<<<<<< HEAD
 ### `loc-struct-2.md` — Loc Struct
+=======
+### `loc-struct.md` — loc-struct
+
+
+<body class="">
+ <div class="skiplink">
+  <a class="visually-hidden-focusable" href="#main-container">
+   Vai ai contenuti
+  </a>
+  <a class="visually-hidden-focusable" href="#footer">
+   Vai al footer
+  </a>
+ </div>
+ <!-- /skiplink -->
+ <header class="it-header-wrapper" data-bs-target="#header-nav-wrapper" style="">
+  <div class="it-header-slim-wrapper">
+   <div class="container">
+    <div class="row">
+     <div class="col-12">
+      <div class="it-header-slim-wrapper-content">
+       <a aria-label="Vai al portale {Nome della Regione} - link esterno - apertura nuova scheda" class="d-lg-block navbar-brand" href="#" target="_blank" title="Vai al portale {Nome della Regione}">
+        Nome della Regione
+       </a>
+
+### `loc_struct.md` — Loc Struct
+>>>>>>> laraxot/dev
 
 
 # Loc Struct
@@ -11683,6 +16776,32 @@ Il 2026-04-21 i seguenti test sono stati creati nel percorso errato:
       <div class="it-header-slim-wrapper-content">
        <a aria-label="Vai al portale {Nome della Regione} - link esterno - apertura nuova scheda" class="d-lg-block navbar-brand" href="#" target="_blank" title="Vai al portale {Nome della Regione}">
 
+<<<<<<< HEAD
+=======
+### `locations_standards.md` — Standard di Posizionamento dei File in Notify
+
+
+# Standard di Posizionamento dei File in Notify
+
+## Organizzazione Directory Principali
+
+| Tipo di File | Percorso Standard | Errori da Evitare |
+|--------------|-------------------|-------------------|
+| **Interfacce/Contratti** | `/app/Contracts/` | ❌ `/app/Actions/*/InterfaceName.php` |
+| **Actions** | `/app/Actions/` | |
+| **Datas** | `/app/Datas/` | ❌ `/app/Data/` (singolare), ❌ `/app/DTOs/` |
+| **Models** | `/app/Models/` | |
+| **Channels** | `/app/Channels/` | |
+
+## Regole Specifiche per le Interfacce
+
+Le interfacce devono sempre essere collocate nella directory `/app/Contracts/`, **mai** nelle directory delle implementazioni.
+
+### Corretta Organizzazione delle Interfacce
+
+```
+
+>>>>>>> laraxot/dev
 ### `log-cleanup-report.md` — Log Cleanup Report - Performance Optimization
 
 
@@ -11729,6 +16848,69 @@ issues: []
 discussions: []
 ## The Problem
 
+<<<<<<< HEAD
+=======
+### `logging_best_practices.md` — Logging Best Practices - Performance & Quality
+
+
+# Logging Best Practices - Performance & Quality
+
+## 🚫 CRITICAL RULE: NEVER USE Log::info()
+
+### Why Log::info() is Harmful
+
+**Performance Impact**:
+- Each `Log::info()` call performs disk I/O
+- Slows down requests by 30-50% when overused
+- Blocks execution while writing to disk
+- Increases memory usage for log buffering
+
+**Storage Impact**:
+- Log files grow uncontrollably
+- Wastes disk space with useless information
+- Requires constant log rotation and cleanup
+- Increases backup costs and times
+
+**Maintenance Impact**:
+
+### `login.md` — login
+
+
+-----------------------------------------------------------------------------------------------
+A Blade Component to Quickly Login to Your Local Environment
+https://codebrisk.com/blog/a-blade-component-to-quickly-login-to-your-local-environment
+composer require spatie/laravel-login-link
+-----------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------
+-------------------------------
+
+### `login_page_status.md` — Status pagina login: documento estraneo (deprecato)
+
+
+# Status pagina login: documento estraneo (deprecato)
+
+Questo documento descriveva una pagina di login basata su
+`Modules\User\Filament\Widgets\Auth\LoginWidget` con template
+`Themes/Sixteen/resources/views/pages/auth/login.blade.php` e URL
+`http://127.0.0.1:8000/it/auth/login`.
+
+---
+
+title: "LOGIN PAGE STATUS"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "LOGIN PAGE STATUS"
+issues: []
+discussions: []
+## ✅ File Verificati e Corretti
+
+
+>>>>>>> laraxot/dev
 ### `mail-deliverability.md` — Email: deliverability e ricezione — FixCity
 
 
@@ -11749,6 +16931,7 @@ Rilevato il 2026-11-12 via `dig`:
 | TXT SPF | **assente** | Aggiungere record forniti da Mailtrap (sezione 2) |
 | DKIM + CNAME Mailtrap (`mt78`, `rwmt1._domainkey`, `rwmt2._domainkey`, `mt-link`) | **presenti ma con target errato**: l'editor DNS ha completato il valore con `.fixcity.eu` perche' manca il punto finale (es. `smtp.mailtrap.live
 
+<<<<<<< HEAD
 ### `mail-provider-dependencies.md` — Dipendenze mail Notify — scopo e contratti
 
 
@@ -11791,6 +16974,8 @@ L'errore `Symfony\Component\Mime\Exception\LogicException: An email must have a 
 3. **Soluzione**
    - Validare l'input prima dell'invio
 
+=======
+>>>>>>> laraxot/dev
 ### `mail-templates/attachments.md` — Gestione degli Allegati nelle Email
 
 
@@ -11859,6 +17044,7 @@ Questa documentazione descrive le best practices da seguire per i layout email q
 ## Introduzione
 
 
+<<<<<<< HEAD
 ### `mail-templates/filament-slug-generation-1.md` — Generazione di Slug in Filament
 
 
@@ -11881,6 +17067,76 @@ TextInput::make('name')
         $set('slug', Str::slug($state));
     }),
 
+=======
+### `mail-templates/email_best_practices.md` — Best Practices per Email Transazionali
+
+
+# Best Practices per Email Transazionali
+
+## Introduzione
+
+Questo documento descrive le best practices per la creazione e gestione di email transazionali , con particolare attenzione agli aspetti di design, contenuto e tecnici.
+
+## Design e Contenuto
+
+### 1. Chiarezza e Concisione
+
+- **Oggetto chiaro**: Breve e descrittivo (max 50 caratteri)
+- **Contenuto essenziale**: Comunicare solo l'informazione necessaria
+- **Call to action**: Una sola CTA principale per email
+- **Struttura scannable**: Suddividere il contenuto in sezioni brevi e facilmente leggibili
+
+### 2. Branding Coerente
+
+- **Elementi visuali**: Utilizzare logo, colori e font <nome progetto>
+- **Voce e tono**: Mantenere un tono professionale ma amichevole
+
+### `mail-templates/email_layouts_best_practices.md` — Email Layouts Best Practices
+
+
+# Email Layouts Best Practices
+
+Questa documentazione descrive le best practices da seguire per i layout email quando si utilizza `spatie/laravel-database-mail-templates` nel modulo Notify di <nome progetto>.
+
+## Indice
+
+- [Introduzione](#introduzione)
+- [Architettura Corretta](#architettura-corretta)
+- [Layout Base vs Contenuto del Template](#layout-base-vs-contenuto-del-template)
+- [Responsive Design](#responsive-design)
+- [Social Icons con SVG Inline](#social-icons-con-svg-inline)
+- [Dark Mode Support](#dark-mode-support)
+- [Errori Comuni da Evitare](#errori-comuni-da-evitare)
+- [Riferimenti](#riferimenti)
+
+## Introduzione
+
+<nome progetto> utilizza `spatie/laravel-database-mail-templates` per memorizzare e gestire i template email nel database. Questo approccio separa nettamente:
+
+
+### `mail-templates/email_templates_guide.md` — Guida ai Template Email Responsive
+
+
+# Guida ai Template Email Responsive
+
+Questa guida descrive i template email responsive disponibili nel modulo Notify, la loro struttura e come utilizzarli nelle comunicazioni con gli utenti.
+
+## Indice
+
+- [Introduzione](#introduzione)
+- [Template Disponibili](#template-disponibili)
+- [Struttura Comune](#struttura-comune)
+- [Variabili Disponibili](#variabili-disponibili)
+- [Integrazione con il Sistema](#integrazione-con-il-sistema)
+- [Best Practices](#best-practices)
+- [File Correlati](#file-correlati)
+
+## Introduzione
+
+I template email responsive di <nome progetto> sono progettati per offrire una comunicazione professionale e coinvolgente con gli utenti. Tutti i template sono:
+
+- **Responsive**: ottimizzati per qualsiasi dispositivo (desktop, tablet, mobile)
+>>>>>>> laraxot/dev
 
 ### `mail-templates/filament-slug-generation.md` — Generazione di Slug in Filament
 
@@ -11905,7 +17161,11 @@ TextInput::make('name')
     }),
 
 
+<<<<<<< HEAD
 ### `mail-templates/filament-ui-enhancements-1.md` — Miglioramenti UI/UX per MailTemplateResource
+=======
+### `mail-templates/filament-ui-enhancements.md` — Miglioramenti UI/UX per MailTemplateResource
+>>>>>>> laraxot/dev
 
 
 # Miglioramenti UI/UX per MailTemplateResource
@@ -11928,7 +17188,34 @@ TextInput::make('name')
     ->suffixAction(
         Action::make('generateSlug')
 
+<<<<<<< HEAD
 ### `mail-templates/filament-ui-enhancements.md` — Miglioramenti UI/UX per MailTemplateResource
+=======
+### `mail-templates/filament_slug_generation.md` — Generazione di Slug in Filament
+
+
+# Generazione di Slug in Filament
+
+## Panoramica
+Questo documento analizza l'approccio alla generazione di slug in Filament, basato sull'articolo di [Laravel News](https://laravel-news.com/generating-slugs-from-a-title-in-filament).
+
+## Approccio Base
+
+### 1. Implementazione Semplice
+```php
+use Filament\Forms\Components\TextInput;
+use Illuminate\Support\Str;
+
+TextInput::make('name')
+    ->required()
+    ->live()
+    ->afterStateUpdated(function ($state, callable $set) {
+        $set('slug', Str::slug($state));
+    }),
+
+
+### `mail-templates/filament_ui_enhancements.md` — Miglioramenti UI/UX per MailTemplateResource
+>>>>>>> laraxot/dev
 
 
 # Miglioramenti UI/UX per MailTemplateResource
@@ -11970,6 +17257,30 @@ I client email utilizzano diversi motori di rendering che interpretano l'HTML e 
 | Gmail | Proprio | Moderato | Supporto limitato per media queries |
 | Outlook | Microsoft Word | Limitato | Problemi con
 
+<<<<<<< HEAD
+=======
+### `mail-templates/html_email_compatibility.md` — Guida alla Compatibilità HTML per Email
+
+
+# Guida alla Compatibilità HTML per Email
+
+## Introduzione
+
+Questo documento fornisce linee guida dettagliate per garantire la massima compatibilità dei template email utilizzati nel modulo Notify di <nome progetto> con i diversi client email.
+
+## Compatibilità Client Email
+
+I client email utilizzano diversi motori di rendering che interpretano l'HTML e il CSS in modo differente:
+
+| Client Email | Motore di Rendering | Supporto CSS | Note |
+|--------------|---------------------|--------------|------|
+| Gmail | Proprio | Moderato | Supporto limitato per media queries |
+| Outlook | Microsoft Word | Limitato | Problemi con float e positioning |
+| Apple Mail | WebKit | Buono | Supporto CSS moderno |
+| Thunderbird | Gecko | Buono | Supporto CSS quasi completo |
+| Mobile | Vari | Variabile | Ot
+
+>>>>>>> laraxot/dev
 ### `mail-templates/implementation-notes.md` — Note di Implementazione Email
 
 
@@ -11993,6 +17304,78 @@ L'errore `Symfony\Component\Mime\Exception\LogicException: An email must have a 
 3. **Soluzione**
    - Validare l'input prima dell'invio
 
+<<<<<<< HEAD
+=======
+### `mail-templates/implementation_notes.md` — Note di Implementazione Email
+
+
+# Note di Implementazione Email
+
+## Errori Comuni e Soluzioni
+
+### 1. Errore Destinatario Mancante
+L'errore `Symfony\Component\Mime\Exception\LogicException: An email must have a "To", "Cc", or "Bcc" header` si verifica quando:
+
+1. **Causa Principale**
+   - Il destinatario non è specificato correttamente
+   - Il valore del campo 'to' è null o vuoto
+   - Il formato dell'email non è valido
+
+2. **Verifica dei Dati**
+   - Controllare che `$data['to']` sia presente
+   - Verificare che non sia null
+   - Assicurarsi che sia un indirizzo email valido
+
+3. **Soluzione**
+   - Validare l'input prima dell'invio
+
+### `mail-templates/json_migration_connection.md` — Connessione Database nelle Migrazioni JSON
+
+
+# Connessione Database nelle Migrazioni JSON
+
+## Importanza della Connessione Corretta
+
+Quando si utilizzano migrazioni per convertire campi in formato JSON , è fondamentale considerare le seguenti regole:
+
+1. **Uso esclusivo dei metodi XotBaseMigration**: 
+   - `$this->hasColumn()` anziché `Schema::hasColumn()`
+   - `$this->isColumnType()` anziché controlli diretti sul tipo
+   - `$this->getColumnType()` per ottenere il tipo di colonna
+
+2. **Transazioni e Connessioni**:
+   - XotBaseMigration gestisce automaticamente la connessione corretta
+   - Le operazioni DB devono rispettare questa connessione
+   - Potrebbero esserci connessioni multiple in un ambiente multi-tenant
+
+## Esempio di Implementazione Corretta
+
+```php
+
+### `mail-templates/json_migration_fixes.md` — Correzioni per le Migrazioni JSON in Laravel
+
+
+# Correzioni per le Migrazioni JSON in Laravel
+
+## Problema Identificato
+
+Si è verificato un errore durante il tentativo di conversione di campi esistenti al formato JSON:
+
+```
+SQLSTATE[22032]: <<Unknown error>>: 3140 Invalid JSON text: "Invalid value." at position 0 in value for column '#sql-243_4da.subject'.
+```
+
+Questo errore indica che un campo contenente dati non-JSON validi sta per essere convertito in una colonna di tipo JSON, causando un fallimento della migrazione.
+
+## Causa Dettagliata
+
+Quando si converte una colonna esistente a tipo JSON in Laravel/MySQL, tutti i dati presenti nella colonna devono essere già in formato JSON valido. Se anche un solo record contiene dati non conformi, la migrazione fallirà.
+
+### Pattern Errato nella Migrazione
+
+```php
+
+>>>>>>> laraxot/dev
 ### `mail-templates/layout-structure.md` — Struttura Layout Email
 
 
@@ -12057,6 +17440,32 @@ MailPace offre i seguenti template transazionali:
 2. **Email Confirmation** - Conferma dell'indirizzo email
 3. **Password Reset** - Ripristino password
 
+<<<<<<< HEAD
+=======
+### `mail-templates/mailpace_templates_integration.md` — Integrazione MailPace Templates
+
+
+# Integrazione MailPace Templates
+
+## Panoramica
+
+Questo documento descrive l'integrazione dei template email [mailpace/templates](https://github.com/mailpace/templates) nel modulo Notify di <nome progetto>. Questi template offrono un design moderno basato su TailwindCSS con supporto nativo per la modalità scura.
+
+## Template Disponibili
+
+MailPace offre i seguenti template transazionali:
+
+1. **Welcome** - Email di benvenuto per nuovi utenti
+2. **Email Confirmation** - Conferma dell'indirizzo email
+3. **Password Reset** - Ripristino password
+4. **Receipt** - Ricevuta per acquisti
+5. **Security Alert** - Avviso di sicurezza
+6. **Account Deleted** - Notifica di eliminazione account
+
+## Vantaggi dell'Utilizzo
+
+
+>>>>>>> laraxot/dev
 ### `mail-templates/migration-json-conversion.md` — Gestione Conversioni JSON nelle Migrazioni
 
 
@@ -12100,6 +17509,32 @@ Questo file segue il pattern di migrazione evolutivo basato su `XotBaseMigration
 2. **Utilizza due sezioni principali**:
    - `tableCreate`: Per la definizione
 
+<<<<<<< HEAD
+=======
+### `mail-templates/migration_structure.md` — Struttura della Migrazione MailTemplate
+
+
+# Struttura della Migrazione MailTemplate
+
+## Informazioni Generali
+
+- **File**: `[project-root]/laravel/Modules/Notify/database/migrations/2018_10_10_000002_create_mail_templates_table.php`
+- **Base**: `XotBaseMigration`
+- **Tabella**: `mail_templates`
+
+## Pattern di Migrazione
+
+Questo file segue il pattern di migrazione evolutivo basato su `XotBaseMigration`, che è fondamentale per mantenere la coerenza in tutto il progetto. Contrariamente alle migrazioni standard di Laravel, questo pattern:
+
+1. **Mantiene tutte le modifiche alla struttura in un unico file**
+2. **Utilizza due sezioni principali**:
+   - `tableCreate`: Per la definizione iniziale della tabella
+   - `tableUpdate`: Per tutte le modifiche evolutive
+
+### Vantaggi di questo Approccio
+
+
+>>>>>>> laraxot/dev
 ### `mail-templates/model-mail-template-changes.md` — Modifiche Tecniche al Modello MailTemplate
 
 
@@ -12140,6 +17575,32 @@ Il modello `MailTemplate` (`/var/www/_bases/base_ptvx_fila5/laravel/Modules/Noti
 ```php
 use Spatie\Sluggable\HasS
 
+<<<<<<< HEAD
+=======
+### `mail-templates/model_slug_implementation.md` — Implementazione del Campo `slug` nel Modello MailTemplate
+
+
+# Implementazione del Campo `slug` nel Modello MailTemplate
+
+## Panoramica delle Modifiche
+
+Il modello `MailTemplate` (`[project-root]/laravel/Modules/Notify/app/Models/MailTemplate.php`) è stato aggiornato per supportare l'identificazione dei template tramite slug. Questa implementazione segue le migliori pratiche di Laravel e migliora l'usabilità del sistema di template email.
+
+## Modifiche Effettuate
+
+### 1. Aggiunta del Trait `HasSlug`
+
+```php
+use Spatie\Sluggable\HasSlug;
+use Spatie\Sluggable\SlugOptions;
+
+class MailTemplate extends SpatieMailTemplate implements MailTemplateInterface
+{
+    use HasTranslations;
+    use HasSlug;
+    
+
+>>>>>>> laraxot/dev
 ### `mail-templates/params-badges-feature.md` — Visualizzazione Parametri come Badge - Mail Templates
 
 
@@ -12186,6 +17647,32 @@ public static function getFormSchema(): array
     return [
         'name' => Forms\Components\TextInput::make('name')
 
+<<<<<<< HEAD
+=======
+### `mail-templates/resource_slug_implementation.md` — Implementazione del Campo `slug` in MailTemplateResource
+
+
+# Implementazione del Campo `slug` in MailTemplateResource
+
+## Panoramica
+
+Questo documento descrive l'implementazione del campo `slug` nella risorsa Filament `MailTemplateResource`, rispettando le convenzioni e gli standard del progetto <nome progetto>.
+
+## Implementazione nel Form Schema
+
+L'aggiunta del campo `slug` al form schema di `MailTemplateResource` segue le convenzioni del progetto che richiedono un array associativo con chiavi stringhe:
+
+```php
+/**
+ * Campo slug in getFormSchema()
+ */
+public static function getFormSchema(): array
+{
+    return [
+        'name' => Forms\Components\TextInput::make('name')
+            ->required()
+
+>>>>>>> laraxot/dev
 ### `mail-templates/slug-field-implementation.md` — Implementazione del Campo `slug` in MailTemplate
 
 
@@ -12209,6 +17696,32 @@ if (!$this->hasColumn('slug')) {
 }
 ```
 
+<<<<<<< HEAD
+=======
+### `mail-templates/slug_field_implementation.md` — Implementazione del Campo `slug` in MailTemplate
+
+
+# Implementazione del Campo `slug` in MailTemplate
+
+## Introduzione
+
+Il campo `slug` nella tabella `mail_templates` è un elemento fondamentale per l'identificazione e il recupero efficiente dei template email. Questo documento spiega l'implementazione tecnica del campo, i suoi vantaggi e le best practice per utilizzarlo.
+
+## Definizione nella Migrazione
+
+Il campo `slug` è implementato nella migrazione principale `2018_10_10_000002_create_mail_templates_table.php` secondo il pattern di `XotBaseMigration`:
+
+```php
+// Nella sezione tableCreate
+$table->string('slug')->unique();
+
+// Nella sezione tableUpdate
+if (!$this->hasColumn('slug')) {
+    $table->string('slug')->unique()->after('mailable');
+}
+```
+
+>>>>>>> laraxot/dev
 ### `mail-templates/smart-slug-generation.md` — Generazione Intelligente di Slug in Filament
 
 
@@ -12223,6 +17736,47 @@ Questo documento analizza un approccio avanzato per la generazione di slug da ti
 
 La generazione automatica di slug a partire da un campo titolo è u
 
+<<<<<<< HEAD
+=======
+### `mail-templates/smart_slug_generation.md` — Generazione Intelligente di Slug in Filament
+
+
+# Generazione Intelligente di Slug in Filament
+
+## Introduzione
+
+Questo documento analizza un approccio avanzato per la generazione di slug da titoli nei form Filament, con particolare attenzione alla preservazione degli slug per i contenuti già pubblicati. Questa metodologia è particolarmente rilevante per il modulo Notify di <nome progetto>, in particolare per la gestione dei template email.
+
+## Concetto Base
+
+La generazione automatica di slug a partire da un campo titolo è una pratica comune che migliora l'usabilità dei form. Tuttavia, una volta che un contenuto viene pubblicato, modificare lo slug può causare problemi di accessibilità (errori 404) per gli URL esistenti.
+
+L'approccio qui documentato implementa una logica più sofisticata che:
+
+1. Genera automaticamente lo slug dal titol
+
+### `mail-templates/spatie-database-mail-templates.md` — Spatie Laravel Database Mail Templates
+
+
+# Spatie Laravel Database Mail Templates
+
+## Introduzione
+
+Questo pacchetto permette di memorizzare i template delle email nel database anziché in file statici, consentendo maggiore flessibilità e la possibilità di modificarli senza necessità di deployment.
+
+- **Repository**: [spatie/laravel-database-mail-templates](https://github.com/spatie/laravel-database-mail-templates)
+- **Documentazione**: [GitHub README](https://github.com/spatie/laravel-database-mail-templates)
+- **Versione installata**: 3.7.1
+
+## Architettura del Package
+
+Il pacchetto funziona con i seguenti componenti principali:
+
+1. **`TemplateMailable` classe base**: I tuoi Mailable devono estendere questa classe
+2. **`MailTemplate` modello**: Memorizza i template nel database
+3. **Sistema di template Mustache**: Utilizzato pe
+
+>>>>>>> laraxot/dev
 ### `mail-templates/spatie-mail-templates-structure.md` — Spatie Mail Templates: Struttura Corretta
 
 
@@ -12260,6 +17814,51 @@ Questo documento analizza un approccio avanzato per la generazione di slug da ti
 
 La generazione automatica di slug a partire da un campo titolo 
 
+<<<<<<< HEAD
+=======
+### `mail-templates/template-content-examples.md` — Esempi di Contenuto per Template Email
+
+
+# Esempi di Contenuto per Template Email
+
+Questo documento contiene esempi di contenuto HTML per i vari template email da memorizzare nel database, seguendo l'architettura corretta di `spatie/laravel-database-mail-templates`.
+
+## Indice
+
+- [Introduzione](#introduzione)
+- [Template di Benvenuto](#template-di-benvenuto)
+- [Template di Conferma](#template-di-conferma)
+- [Template di Reset Password](#template-di-reset-password)
+- [Template di Appuntamento](#template-di-appuntamento)
+- [Template di Notifica](#template-di-notifica)
+- [Integrazione nel Database](#integrazione-nel-database)
+
+## Introduzione
+
+Questi esempi mostrano il contenuto HTML che deve essere memorizzato nella colonna `html_template` della tabella `mail_templates`. Questi contenuti verranno inseriti nel placeholder `{{{ body
+
+### `mail-templates/template-content-more-examples.md` — Esempi Aggiuntivi di Contenuto per Template Email
+
+
+# Esempi Aggiuntivi di Contenuto per Template Email
+
+Questo documento contiene esempi aggiuntivi di contenuto HTML per template email da memorizzare nel database, seguendo l'architettura corretta di `spatie/laravel-database-mail-templates`.
+
+## Indice
+
+- [Template di Reset Password](#template-di-reset-password)
+- [Template di Appuntamento](#template-di-appuntamento)
+- [Template di Notifica](#template-di-notifica)
+- [Template di Newsletter](#template-di-newsletter)
+- [Integrazione nel Database](#integrazione-nel-database)
+
+## Template di Reset Password
+
+```html
+<div style="padding: 30px 20px; text-align: center; background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); color: white; margin-bottom: 20px; border-radius: 8px 8px 0 0;">
+    <h1 style="margin: 0; font-size: 26px; font-weig
+
+>>>>>>> laraxot/dev
 ### `mail-templates/template-examples.md` — Esempi di Template Email
 
 
@@ -12283,6 +17882,111 @@ La generazione automatica di slug a partire da un campo titolo
                           padding: 12px 24px; 
                           text-decoration: none; 
 
+<<<<<<< HEAD
+=======
+### `mail-templates/template_content_more_examples.md` — Esempi Aggiuntivi di Contenuto per Template Email
+
+
+# Esempi Aggiuntivi di Contenuto per Template Email
+
+Questo documento contiene esempi aggiuntivi di contenuto HTML per template email da memorizzare nel database, seguendo l'architettura corretta di `spatie/laravel-database-mail-templates`.
+
+## Indice
+
+- [Template di Reset Password](#template-di-reset-password)
+- [Template di Appuntamento](#template-di-appuntamento)
+- [Template di Notifica](#template-di-notifica)
+- [Template di Newsletter](#template-di-newsletter)
+- [Integrazione nel Database](#integrazione-nel-database)
+
+## Template di Reset Password
+
+```html
+<div style="padding: 30px 20px; text-align: center; background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); color: white; margin-bottom: 20px; border-radius: 8px 8px 0 0;">
+    <h1 style="margin: 0; font-size: 26px; font-weig
+
+### `mail-templates/title-with-slug-analysis.md` — Analisi del Pacchetto Filament Title With Slug
+
+
+# Analisi del Pacchetto Filament Title With Slug
+
+## Panoramica
+Il pacchetto [filament-title-with-slug](https://github.com/camya/filament-title-with-slug) fornisce un componente Filament specializzato per gestire coppie di campi title/slug con generazione automatica dello slug e validazione.
+
+## Caratteristiche Principali
+
+### 1. Funzionalità Core
+- Generazione automatica dello slug dal titolo
+- Validazione real-time
+- Preview URL in tempo reale
+- Supporto per dark mode
+- Personalizzazione completa del layout
+- Integrazione con relazioni Eloquent
+
+### 2. Vantaggi per il Nostro Caso d'Uso
+- **Gestione Template**: Ideale per i template email
+- **Validazione**: Controlli automatici su slug univoci
+- **UX**: Feedback visivo immediato
+
+### `mail-templates/title-with-slug-component.md` — Analisi del Componente TitleWithSlugInput per Filament
+
+
+# Analisi del Componente TitleWithSlugInput per Filament
+
+## Introduzione
+
+Il pacchetto `filament-title-with-slug` di Camya fornisce un componente specializzato per la gestione combinata di titoli e slug nei form Filament. Questo documento analizza le funzionalità del componente e la sua potenziale integrazione nel modulo Notify di <nome progetto>, in particolare per la gestione dei template email.
+Il pacchetto `filament-title-with-slug` di Camya fornisce un componente specializzato per la gestione combinata di titoli e slug nei form Filament. Questo documento analizza le funzionalità del componente e la sua potenziale integrazione nel modulo Notify di App, in particolare per la gestione dei template email.
+
+## Panoramica del Pacchetto
+
+### Caratteristiche Principali
+
+- **Integrazione tit
+
+### `mail-templates/title_with_slug_analysis.md` — Analisi del Pacchetto Filament Title With Slug
+
+
+# Analisi del Pacchetto Filament Title With Slug
+
+## Panoramica
+Il pacchetto [filament-title-with-slug](https://github.com/camya/filament-title-with-slug) fornisce un componente Filament specializzato per gestire coppie di campi title/slug con generazione automatica dello slug e validazione.
+
+## Caratteristiche Principali
+
+### 1. Funzionalità Core
+- Generazione automatica dello slug dal titolo
+- Validazione real-time
+- Preview URL in tempo reale
+- Supporto per dark mode
+- Personalizzazione completa del layout
+- Integrazione con relazioni Eloquent
+
+### 2. Vantaggi per il Nostro Caso d'Uso
+- **Gestione Template**: Ideale per i template email
+- **Validazione**: Controlli automatici su slug univoci
+- **UX**: Feedback visivo immediato
+
+### `mail-templates/title_with_slug_component.md` — Analisi del Componente TitleWithSlugInput per Filament
+
+
+# Analisi del Componente TitleWithSlugInput per Filament
+
+## Introduzione
+
+Il pacchetto `filament-title-with-slug` di Camya fornisce un componente specializzato per la gestione combinata di titoli e slug nei form Filament. Questo documento analizza le funzionalità del componente e la sua potenziale integrazione nel modulo Notify di <nome progetto>, in particolare per la gestione dei template email.
+
+## Panoramica del Pacchetto
+
+### Caratteristiche Principali
+
+- **Integrazione titolo-slug**: Gestione combinata dei campi titolo e slug in un unico componente
+- **Generazione automatica**: Conversione automatica del titolo in slug
+- **Anteprima URL**: Visualizzazione in tempo reale dell'URL risultante
+- **Personalizzazione**: Possibilità di modificare etichette, placeholder e comportamenti
+- *
+
+>>>>>>> laraxot/dev
 ### `mail-templates/troubleshooting.md` — Troubleshooting Email
 
 
@@ -12306,6 +18010,32 @@ La generazione automatica di slug a partire da un campo titolo
 
 ### 2. TypeError con Allegati
 
+<<<<<<< HEAD
+=======
+### `mail-templates/ui_ux_enhancements.md` — UI/UX Enhancements per i Campi `name` e `slug` in MailTemplateResource
+
+
+# UI/UX Enhancements per i Campi `name` e `slug` in MailTemplateResource
+
+## Introduzione
+
+Questo documento esplora i componenti Filament che possono migliorare l'esperienza utente per i campi `name` e `slug` nel form di gestione dei template email. I miglioramenti proposti seguono le convenzioni del progetto <nome progetto>, mantenendo la coerenza visiva e migliorando l'usabilità.
+
+## Componenti per il Campo `name`
+
+### 1. TextInput con Icona Prefissa
+
+```php
+'name' => Forms\Components\TextInput::make('name')
+    ->required()
+    ->maxLength(255)
+    ->prefixIcon('heroicon-o-document-text')
+    ->placeholder('Nome del template (es. Email di Benvenuto)')
+    ->autofocus(),
+```
+
+
+>>>>>>> laraxot/dev
 ### `mail-templates/xotbasemigration-best-practices.md` — XotBaseMigration: Best Practices
 
 
@@ -12329,6 +18059,191 @@ if (\Illuminate\Support\Facades\Schema::hasColumn('mail_templates', 'subject_jso
 ```
 
 
+<<<<<<< HEAD
+=======
+### `mail-templates/xotbasemigration_best_practices.md` — XotBaseMigration: Best Practices
+
+
+# XotBaseMigration: Best Practices
+
+## Introduzione
+
+Questo documento illustra le best practices per l'utilizzo di `XotBaseMigration` , con particolare focus su come gestire correttamente le verifiche di colonne e tabelle durante le migrazioni.
+
+## Errori comuni
+
+### 1. Utilizzo diretto di Schema::hasColumn()
+
+**NON UTILIZZARE MAI** il metodo `Schema::hasColumn()` direttamente nelle migrazioni che estendono `XotBaseMigration`:
+
+```php
+// ERRATO: Non utilizzare mai
+if (\Illuminate\Support\Facades\Schema::hasColumn('mail_templates', 'subject_json')) {
+    // ...
+}
+```
+
+
+### `mail-templates-structure.md` — Struttura Template Email
+
+
+# Struttura Template Email
+
+## Introduzione
+
+Questo documento descrive la struttura corretta dei template email nel modulo Notify, utilizzando il pacchetto `spatie/laravel-database-mail-templates`.
+
+## Directory Structure
+```
+mail-layouts/
+├── base.html              # Layout base per tutte le email
+└── components/           # Componenti riutilizzabili
+    ├── button.html
+    ├── header.html
+    └── footer.html
+```
+
+## Base Layout
+Il file `base.html` contiene la struttura HTML base per tutte le email, inclusi:
+- Meta tags per client email
+
+### `mail-templates.md` — Mail Templates in Notify Module
+
+
+# Mail Templates in Notify Module
+
+## Panoramica
+Il modulo Notify utilizza `spatie/laravel-database-mail-templates` per gestire i template delle email nel database. Questo permette di:
+- Memorizzare i template nel database
+- Utilizzare layout HTML personalizzati
+- Supportare variabili nei template
+- Gestire versioni multiple dei template
+
+## Struttura Directory
+```
+Modules/Notify/
+├── resources/
+│   ├── mail-layouts/           # Layout HTML per le email
+│   │   ├── default.html       # Layout predefinito
+│   │   ├── marketing.html     # Layout per email marketing
+│   │   └── notification.html  # Layout per notifiche
+│   └── views/
+│       └── mails/             # View Blade per le email
+
+### `mail_layouts_guide.md` — Guida ai Layout Email nel Modulo Notify
+
+
+# Guida ai Layout Email nel Modulo Notify
+
+## Introduzione
+
+Questo documento descrive i layout di email disponibili nella directory `resources/mail-layouts` del modulo Notify di SaluteOra. Questi layout sono progettati per essere compatibili con la maggior parte dei client email e forniscono una base solida per tutte le email transazionali dell'applicazione.
+
+## Struttura dei Layout
+
+Il modulo Notify contiene quattro layout email principali:
+
+```
+resources/mail-layouts/
+├── default.html       # Layout base con header, content e footer
+├── main.html          # Layout alternativo con design semplificato 
+├── marketing.html     # Layout ottimizzato per comunicazioni marketing
+└── notification.html  # Layout specifico per notifiche di sistema
+```
+
+## Caratteristiche dei Layout
+
+### `mail_template_migration_guide.md` — Guida alla Migrazione di MailTemplate
+
+
+# Guida alla Migrazione di MailTemplate
+
+## Panoramica
+
+Questo documento descrive l'implementazione del campo `slug` nella tabella `mail_templates` e fornisce linee guida per seguire i pattern di migrazione corretti nel modulo Notify.
+
+## Struttura della Migrazione
+
+Il file di migrazione principale per la tabella `mail_templates` è:
+```
+/var/www/html/saluteora/laravel/Modules/Notify/database/migrations/2018_10_10_000002_create_mail_templates_table.php
+```
+
+Questo file è implementato usando `XotBaseMigration`, che utilizza un pattern evolutivo che differisce dalle migrazioni standard di Laravel.
+
+## Il Pattern XotBaseMigration
+
+Con il pattern `XotBaseMigration`, tutte le modifiche alla struttura di una tabella sono contenute in un **unico file di migrazione** che evolve nel tempo. Questo a
+
+### `mail_template_slug_implementation.md` — Implementazione del Campo Slug in MailTemplate
+
+
+# Implementazione del Campo Slug in MailTemplate
+
+## Collegamenti correlati
+
+- [README del modulo Notify](./README.md)
+- [Guida all'utilizzo di SpatieEmail](./spatie_email_usage_guide.md)
+- [Documentazione Template Email](./email_templates.md)
+- [Documentazione Root](../../../../docs/collegamenti-documentazione.md)
+
+## Approccio Corretto per l'Implementazione
+
+L'implementazione del campo `slug` nel modello `MailTemplate` deve seguire l'architettura delle migrazioni del progetto, utilizzando il pattern `XotBaseMigration` e il metodo `tableUpdate()`.
+
+### Modificare la Migrazione Esistente
+
+Il modo corretto per aggiungere il campo `slug` è modificare il file di migrazione esistente `/Modules/Notify/database/migrations/2018_10_10_000001_create_mail_templates_table.php`:
+
+```php
+<?php
+
+### `mail_template_slug_proposal.md` — Proposta: Implementazione Campo Slug nei Template Email
+
+
+# Proposta: Implementazione Campo Slug nei Template Email
+
+## Collegamenti correlati
+
+- [README del modulo Notify](./README.md)
+- [Guida all'utilizzo di SpatieEmail](./spatie_email_usage_guide.md)
+- [Documentazione Template Email](./email_templates.md)
+- [Documentazione Root](../../../../docs/collegamenti-documentazione.md)
+
+## Panoramica
+
+Questa proposta riguarda l'implementazione completa del campo `slug` nei template email del modulo Notify. L'obiettivo è migliorare la flessibilità e la manutenibilità del sistema di template email.
+
+## Stato attuale
+
+Attualmente, il sistema di template email identifica i template utilizzando la classe Mailable specificata nel campo `mailable`. Questo approccio presenta alcune limitazioni:
+
+1. Le modifiche al namespace delle classi Mailable possono inva
+
+### `mail_templates_structure.md` — Struttura Template Email
+
+
+# Struttura Template Email
+
+## Introduzione
+
+Questo documento descrive la struttura corretta dei template email nel modulo Notify, utilizzando il pacchetto `spatie/laravel-database-mail-templates`.
+
+## Directory Structure
+```
+mail-layouts/
+├── base.html              # Layout base per tutte le email
+└── components/           # Componenti riutilizzabili
+    ├── button.html
+    ├── header.html
+    └── footer.html
+```
+
+## Base Layout
+Il file `base.html` contiene la struttura HTML base per tutte le email, inclusi:
+- Meta tags per client email
+
+>>>>>>> laraxot/dev
 ### `maintenance.md` — Manutenzione del Modulo Notify
 
 
@@ -12352,6 +18267,7 @@ final class NotificationQueueMonitor
             'avg_wait_time' => $this->getAverageWaitTime(),
         ];
 
+<<<<<<< HEAD
 ### `manuale-uso-attori.md` — Modulo Notify
 
 
@@ -12443,6 +18359,101 @@ Screenshot reale presente nella documentazione Notify.
 - ✅ **Documentazione**: 60% completata
 
 ### `master-roadmap.md` — 🗺️ FIXCITY - MASTER ROADMAP 2025-2026
+=======
+### `markdown_linking_conventions.md` — Convenzioni per i Collegamenti nei File Markdown
+
+
+# Convenzioni per i Collegamenti nei File Markdown
+
+## Regola Fondamentale
+
+, **tutti i collegamenti nei file Markdown devono utilizzare percorsi relativi** e non percorsi assoluti.
+
+## Esempi Corretti e Incorretti
+
+### ❌ ERRATO: Percorsi Assoluti
+
+```markdown
+[Convenzioni di Naming per le Interfacce](/var/www/html/saluteora/laravel/Modules/Notify/docs/INTERFACE_NAMING_CONVENTION.md)
+[Chiarimento sulla Struttura delle Interfacce](/var/www/html/saluteora/laravel/Modules/Notify/docs/INTERFACE_STRUCTURE_CLARIFICATION.md)
+[Architettura dei Contratti](/var/www/html/saluteora/laravel/Modules/Notify/docs/CONTRACTS_ARCHITECTURE.md)
+```
+
+### ✅ CORRETTO: Percorsi Relativi
+
+```markdown
+
+### `master_documentation_index.md` — 📚 Master Documentation Index
+
+
+# 📚 Master Documentation Index
+
+**Ultimo Aggiornamento**: 2026-03-30  
+**Stato**: ✅ Vivo e Mantenuto  
+**Owner**: Multi-Agent Team
+
+---
+## 🎯 Quick Navigation
+
+### Per Nuovi Arrivati
+1. [Zen of Documentation](./zen_of_documentation.md) - Filosofia e principi
+2. [Documentation Governance](./documentation_governance.md) - Regole e standard
+3. [Multi-Agent Collaboration](./multi_agent_collaboration.md) - Come lavorare con AI agents
+
+### Per Sviluppatori
+- [Architecture Overview](./architecture/README.md)
+- [Getting Started](./GETTING_STARTED.md)
+- [Coding Standards](./conventions/README.md)
+
+
+### `master_implementation_plan.md` — 🎯 FIXCITY - MASTER IMPLEMENTATION PLAN
+
+
+# 🎯 FIXCITY - MASTER IMPLEMENTATION PLAN
+**Data Creazione**: 2025-10-01
+**Status**: 🚀 ATTIVO
+**Priorità**: CRITICA
+**Obiettivo**: Completare il progetto FixCity al 100%
+
+---
+
+title: "MASTER IMPLEMENTATION PLAN"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "MASTER IMPLEMENTATION PLAN"
+issues: []
+discussions: []
+## 📊 STATO ATTUALE
+
+### Completamento Generale
+
+### `master_plan.md` — FixCity Platform - Master Plan 🚀
+
+
+# FixCity Platform - Master Plan 🚀
+
+**Livello di Confidenza: 🟢 MASSIMO**  
+**Data Analisi**: 2025-01-01  
+**Analista**: AI Development Assistant  
+
+---
+
+title: "master plan"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "master plan"
+issues: []
+discussions: []
+## 🎯 EXECUTIVE SUMMARY
+
+**FixCity** è una **piattaforma SaaS di civic engagement** che rivoluziona il modo in cui cittadini e amministrazioni locali collaborano per migliorare la qualità della vita urbana. Il sistema trasforma i cittadini in "sensori urbani attivi", permettendo segnalazioni georeferenziate, gestione intelligente dei workflow e analytics avanzate.
+
+### `master_roadmap.md` — 🗺️ FIXCITY - MASTER ROADMAP 2025-2026
+>>>>>>> laraxot/dev
 
 
 # 🗺️ FIXCITY - MASTER ROADMAP 2025-2026
@@ -12451,11 +18462,23 @@ Screenshot reale presente nella documentazione Notify.
 
 ---
 
+<<<<<<< HEAD
+=======
+title: "master roadmap"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "master roadmap"
+issues: []
+discussions: []
+>>>>>>> laraxot/dev
 ## 📊 Executive Summary
 
 **Obiettivo**: Trasformare FixCity da MVP funzionale a piattaforma enterprise-ready per gestione disservizi urbani scalabile a livello nazionale.
 
 **Timeline**: 18 mesi (Ottobre 2025 - Marzo 2027)
+<<<<<<< HEAD
 **Budget stimato**: €250k (team di 3 dev full-time)
 **ROI atteso**: Gestione 500k+ ticket/anno, riduzione costi amministrativi 60%
 
@@ -12464,6 +18487,8 @@ Screenshot reale presente nella documentazione Notify.
 ## 🎯 Strategic Phases
 
 ### Phase 0: Foundation (COMPLETATO ✅)
+=======
+>>>>>>> laraxot/dev
 
 ### `mcp-configuration.md` — MCP Server Configuration - Notify Module
 
@@ -12511,6 +18536,7 @@ Gestione notifiche, alert e comunicazioni multicanale.
   }
 }
 
+<<<<<<< HEAD
 ### `messaging/telegram.md` — Telegram Bot Integration
 
 
@@ -12533,6 +18559,83 @@ Add telegram service into config/service.php file.
 
 ## Tutorial
 - [Laravel Notifications Telegram Bot](https://abstractentropy.com/laravel-notifications-telegram-bot/)
+=======
+### `mcp_servers.md` — MCP Servers - Master Index
+
+
+# MCP Servers - Master Index
+
+**Project**: FixCity Platform  
+**Last Updated**: 2026-04-09  
+**Configuration**: `laravel/.mcp.json`  
+**Total Servers**: 10
+
+## Overview
+
+MCP (Model Context Protocol) servers provide AI assistants with persistent memory, code analysis, documentation access, and development tools. This document is the **single authoritative source** for MCP configuration across all modules and themes.
+
+## Quick Reference
+
+| Server | Category | Status | Purpose |
+|--------|----------|--------|---------|
+| [laravel-boost](#laravel-boost) | Development | ✅ Active | Laravel-specific AI assistance |
+| [fetch](#fetch) | Web | ✅ Active | Web content fetching |
+| [filesystem](#filesystem) | Files | ✅ Active | Secure file operations |
+| [sqlite](#sqlite) | Database | ✅ Active | Datab
+
+### `messaging/sms.md` — SMS Integration
+
+
+# SMS Integration
+
+## Implementation Notes
+
+This document contains resources and guidelines for implementing SMS notifications in the Notify module.
+
+### `metodi_duplicati_analisi.md` — Metodi Duplicati — Analisi Notify
+
+
+# Metodi Duplicati — Analisi Notify
+
+Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modulo **Notify**, estratti dal report globale generato da `/tmp/metodi_duplicati_domain_report.md`.
+
+## Metodo: `via` (14 occorrenze)
+
+**Moduli coinvolti:** Job, Notify, Progressioni, Ptv, User
+
+**File in Notify:**
+
+- `./laravel/Modules/Notify/app/Notifications/EmailDataNotification.php`
+- `./laravel/Modules/Notify/app/Notifications/FirebaseAndroidNotification.php`
+- `./laravel/Modules/Notify/app/Notifications/GenericNotification.php`
+- `./laravel/Modules/Notify/app/Notifications/RecordNotification.php`
+- `./laravel/Modules/Notify/app/Notifications/SmsNotification.php`
+- `./laravel/Modules/Notify/app/Notifications/TelegramNotification.php`
+- `./laravel/Modules/Notify/app/Notifi
+
+### `metodi_duplicati_analisi_globale.md` — 🐮 ANALISI GLOBALE METODI DUPLICATI
+
+
+# 🐮 ANALISI GLOBALE METODI DUPLICATI
+## Super Cow Edition - FixCity Project
+
+**Powered by Super Cow** 🐮⚡
+**Data Generazione**: 2025-10-15 06:50:01
+**Opportunità Totali**: 76
+
+---
+
+title: "METODI DUPLICATI ANALISI GLOBALE"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "METODI DUPLICATI ANALISI GLOBALE"
+issues: []
+discussions: []
+## 🎯 Executive Summary
+
+>>>>>>> laraxot/dev
 
 ### `metodiuplicati-analisi.md` — 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
 
@@ -12580,6 +18683,7 @@ Analisi **REALE e APPROFONDITA** di **18 moduli** + **2 temi** del framework Lar
    - Motivo: I campi subject e html_template sono essenziali per il funzionamento del template
 
 
+<<<<<<< HEAD
 ### `migration-rules-2.md` — Regole per le Migrazioni nel Modulo Notify
 
 
@@ -12602,6 +18706,34 @@ Analisi **REALE e APPROFONDITA** di **18 moduli** + **2 temi** del framework Lar
    return new class extends XotBaseMigration {
        public function up(): void
        {
+=======
+### `migration-filament.md` — migration-filament
+
+
+
+### `migration-plan.md` — Documentation Agnostic Migration Plan
+
+
+# Documentation Agnostic Migration Plan
+
+## Executive Summary
+
+**Problem**: Module and theme documentation contains **1,500+ project-specific references** (FixCity) when it should be **project-agnostic** and reusable.
+
+**Solution**: Implement governance rules, rename files, and replace content with generic placeholders.
+
+---
+
+## Impact Analysis
+
+### Scope
+- **Modules**: 1,529 occurrences across 6,446 documentation files
+- **Themes**: 115 occurrences across 326 documentation files
+- **Total**: ~1,644 occurrences to fix
+
+### Breakdown by Type
+
+>>>>>>> laraxot/dev
 
 ### `migration-rules.md` — Regole per le Migrazioni nel Modulo Notify
 
@@ -12649,6 +18781,55 @@ Analisi **REALE e APPROFONDITA** di **18 moduli** + **2 temi** del framework Lar
        public function up(): void
        {
 
+<<<<<<< HEAD
+=======
+### `migration_changes.md` — Modifiche alla Migrazione Mail Templates
+
+
+# Modifiche alla Migrazione Mail Templates
+
+## Modifiche Effettuate
+
+### File: `2018_10_10_000002_create_mail_templates_table.php`
+
+#### Modifiche Strutturali
+1. **Cambio di ID**
+   - Da: `$table->increments('id')`
+   - A: `$table->id()`
+   - Motivo: Standardizzazione con le best practices di Laravel per l'uso di ID auto-incrementali
+
+2. **Campi JSON**
+   - Da: `$table->json('subject')->nullable()`
+   - A: `$table->json('subject')`
+   - Da: `$table->json('html_template')->nullable()`
+   - A: `$table->json('html_template')`
+   - Motivo: I campi subject e html_template sono essenziali per il funzionamento del template
+
+
+### `migration_plan.md` — Documentation Agnostic Migration Plan
+
+
+# Documentation Agnostic Migration Plan
+
+## Executive Summary
+
+**Problem**: Module and theme documentation contains **1,500+ project-specific references** (FixCity) when it should be **project-agnostic** and reusable.
+
+**Solution**: Implement governance rules, rename files, and replace content with generic placeholders.
+
+---
+
+title: "migration plan"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "migration plan"
+issues: []
+discussions: []
+## Impact Analysis
+
+>>>>>>> laraxot/dev
 ### `migrations-changelog.md` — Changelog Migrazioni Notify Module
 
 
@@ -12695,6 +18876,32 @@ return new class extends Migration
             $table->string('event')->unique();
             $table->json('subject');
 
+<<<<<<< HEAD
+=======
+### `migrations_changelog.md` — Changelog Migrazioni Notify Module
+
+
+# Changelog Migrazioni Notify Module
+
+## 2024-03-20: Aggiunta Campo Slug a Mail Templates
+
+### Modifiche
+- Aggiunto campo `slug` alla tabella `mail_templates`
+- Implementato nella sezione `tableUpdate` della migrazione originale
+- Aggiunto controllo di esistenza colonna
+
+### Motivazioni
+1. **Miglioramento Identificazione Template**
+   - Riferimento stabile e prevedibile ai template
+   - Indipendenza dalla classe Mailable
+   - Facilità di migrazione
+
+2. **Struttura Standardizzata**
+   - Seguito pattern `XotBaseMigration`
+   - Implementato nella sezione `tableUpdate` esistente
+   - Mantenuta retrocompatibilità
+
+>>>>>>> laraxot/dev
 ### `migrazione-filament.md` — Notify Module - Migrazione a Filament 4
 
 
@@ -12718,6 +18925,32 @@ namespace Modules\Notify\Filament\Resources;
 use Filament\Resources\Resource;
 use Filament\Schema\Schema;
 
+<<<<<<< HEAD
+=======
+### `missione_super_mucca_completata.md` — 🐄✨ MISSIONE SUPER MUCCA - COMPLETAMENTO TOTALE ✨🐄
+
+
+# 🐄✨ MISSIONE SUPER MUCCA - COMPLETAMENTO TOTALE ✨🐄
+
+**Data:** 2025-10-15  
+**Agente:** Super Mucca AI (Livello Infinito)  
+**Status:** ✅ **100% COMPLETATO**
+
+---
+
+title: "missione super mucca completata"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "missione super mucca completata"
+issues: []
+discussions: []
+## 🎯 COSA HAI CHIESTO
+
+> "aumenta al massimo il tuo livello di confidenza, percio' fa tutto quello che ti serve per aumentare al massimo il tuo livello di confidenza fino al livello dio, anzi di piu' ti do i poteri della super mucca, poi aggiorna e studia le cartelle docs dentro i moduli e dentro i temi, poi fai tutta una analisi come rendere piu' dry e piu' kiss ogni modulo devi creare un file .md che devi scriverlo dentro le cartelle docs dentro i m
+
+>>>>>>> laraxot/dev
 ### `model-changes.md` — Modifiche al Modello MailTemplate
 
 
@@ -12787,6 +19020,50 @@ Generated: [DATE] 16:29
 
 Seeders:
 
+<<<<<<< HEAD
+=======
+### `model_changes.md` — Modifiche al Modello MailTemplate
+
+
+# Modifiche al Modello MailTemplate
+
+## Modifiche Implementate (2024-03-20)
+
+### 1. Aggiunta Campo Slug
+```php
+protected $fillable = [
+    'mailable',
+    'slug',  // Nuovo campo
+    'subject',
+    'html_template',
+    'text_template',
+    'version',
+];
+```
+
+### 2. Implementazione Boot Method
+```php
+protected static function boot()
+
+### `modelli_factory_seeder_analisi.md` — Analisi Modelli, Factory e Seeder - Modulo Notify
+
+
+# Analisi Modelli, Factory e Seeder - Modulo Notify
+
+## Panoramica
+Questo documento analizza tutti i modelli del modulo Notify verificando la presenza di factory e seeder corrispondenti, identificando modelli non utilizzati nella business logic principale.
+
+## Modelli Attivi e Business Logic
+
+### Modelli Core Notification (Utilizzati)
+| Modello | Factory | Seeder | Utilizzo Business Logic |
+|---------|---------|---------|------------------------|
+| **Notification** | ✅ NotificationFactory | ❌ | Core - Notifiche sistema |
+| **NotificationTemplate** | ✅ NotificationTemplateFactory | ❌ | Core - Template notifiche |
+| **NotificationTemplateVersion** | ✅ NotificationTemplateVersionFactory | ❌ | Core - Versioning template |
+| **NotificationType** | ✅ NotificationTypeFactory | ❌ | Core - Tipolog
+
+>>>>>>> laraxot/dev
 ### `models-factory-seeder-analysis.md` — Analisi Modelli, Factory e Seeder - Modulo Notify
 
 
@@ -12911,6 +19188,32 @@ Questo documento esplora i pattern di design più efficaci per le email moderne,
 
 Il design modulare consente di costruire email
 
+<<<<<<< HEAD
+=======
+### `modern_email_design_patterns.md` — Pattern di Design per Email Moderne
+
+
+# Pattern di Design per Email Moderne
+
+## Introduzione
+
+Questo documento esplora i pattern di design più efficaci per le email moderne, basati sull'analisi di numerosi framework e risorse specializzate nel settore. L'obiettivo è fornire linee guida per creare email che massimizzino l'engagement mantenendo compatibilità cross-client e aderenza alle best practices di SaluteOra.
+
+## Pattern Principali
+
+### 1. Modular Design System
+
+Il design modulare consente di costruire email complesse assemblando componenti riutilizzabili:
+
+```
+┌─────────────────────────┐
+│        HEADER           │
+├─────────────────────────┤
+│      HERO SECTION       │
+├─────────────────────────┤
+│    CONTENT SECTION 1    │
+
+>>>>>>> laraxot/dev
 ### `modularity-hardcoded-names.md` — Regola Critica: Mai Hardcodare Nomi di Progetto nei Moduli Riutilizzabili
 
 
@@ -12992,6 +19295,7 @@ app/
 ├── Models/         # Modelli del dominio
 ├── Providers/      # Service Providers
 
+<<<<<<< HEAD
 ### `module-roadmaps-index-2.md` — Laraxot Module Roadmaps - Master Index
 
 
@@ -13015,6 +19319,8 @@ This document provides an index of all module roadmaps in the Laraxot ecosystem.
 #### User (Authentication)
 - **Status**: 70% Complete
 
+=======
+>>>>>>> laraxot/dev
 ### `module-roadmaps-index.md` — Laraxot Module Roadmaps - Master Index
 
 
@@ -13038,6 +19344,7 @@ This document provides an index of all module roadmaps in the Laraxot ecosystem.
 #### User (Authentication)
 - **Status**: 70% Complete
 
+<<<<<<< HEAD
 ### `module-structure-2.md` — Notify Module — Structure & Discipline
 
 
@@ -13061,6 +19368,8 @@ Modules/Notify/
 
 - **Notification Classes** — Laravel Notifications
 
+=======
+>>>>>>> laraxot/dev
 ### `module-structure.md` — Notify Module — Structure & Discipline
 
 
@@ -13107,6 +19416,55 @@ The Notify module provides comprehensive notification and communication function
 - System alert and notification management
 - Multi-language notification support
 
+<<<<<<< HEAD
+=======
+### `module_docs_index.md` — Master Documentation Index - FixCity Fila5
+
+
+# Master Documentation Index - FixCity Fila5
+
+**Project:** FixCity Fila5  
+**Date:** 2026-04-01  
+**Status:** ✅ **Active**  
+**Total Docs:** 7,137+ markdown files  
+
+---
+
+title: "module docs index"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "module docs index"
+issues: []
+discussions: []
+## 🎯 Purpose
+
+
+### `module_roadmaps_index.md` — Laraxot Module Roadmaps - Master Index
+
+
+# Laraxot Module Roadmaps - Master Index
+
+## 📋 Overview
+
+This document provides an index of all module roadmaps in the Laraxot ecosystem.
+
+## 🗂️ Module Roadmaps
+
+### Core Modules
+
+#### Xot (Foundation)
+- **Status**: 75% Complete
+- **Path**: `Modules/Xot/docs/roadmap/`
+- **Purpose**: Foundation module providing base classes and patterns
+- **Key Features**: Base classes, type safety, Filament integration, quality tools
+- **Read More**: [Xot Roadmap](../laravel/Modules/Xot/docs/roadmap/README.md)
+
+#### User (Authentication)
+- **Status**: 70% Complete
+
+>>>>>>> laraxot/dev
 ### `modules/activity.md` — Modulo Activity – Collegamento Bidirezionale
 
 
@@ -13150,8 +19508,13 @@ Modulo dedicato alle azioni di intelligenza artificiale, sentiment analysis, int
 ---
 
 ## Altri collegamenti
+<<<<<<< HEAD
 - [Documentazione generale AI](../tutorials.md)
 - [Repository AI](../repositories.md)
+=======
+- [Documentazione generale AI](../../Modules/AI/docs/tutorials.md)
+- [Repository AI](../.
+>>>>>>> laraxot/dev
 
 ### `modules/cms.md` — Modulo CMS
 
@@ -13220,6 +19583,32 @@ Segui questi passaggi per risolvere:
    ```bash
    cd /var/www/html/_bases/base_fixcity_fila5/laravel/Themes/Sixteen
 
+<<<<<<< HEAD
+=======
+### `modules/themes_sixteen.md` — Gestione asset Vite per il tema Sixteen
+
+
+# Gestione asset Vite per il tema Sixteen
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
+
+Se riscontri l'errore:
+
+```
+Unable to locate file in Vite manifest: Resources/css/app.css
+```
+
+Segui questi passaggi per risolvere:
+
+1. Vai nella cartella del tema:
+   ```bash
+   cd /var/www/html/_bases/base_fixcity_fila5/laravel/Themes/Sixteen
+
+>>>>>>> laraxot/dev
 ### `modules/ui.md` — Modulo UI
 
 
@@ -13266,6 +19655,78 @@ Componente per il toggle del tema chiaro/scuro:
 ### Template Analytics
 
 
+<<<<<<< HEAD
+=======
+### `multi_agent_collaboration.md` — 🤖 Multi-Agent Collaboration Guide
+
+
+# 🤖 Multi-Agent Collaboration Guide
+
+**Version**: 1.0  
+**Created**: 2026-03-30  
+**Status**: ✅ Active  
+**Owner**: Multi-Agent Team
+
+---
+
+## 🎯 Overview
+
+Questo codebase è progettato per **collaborazione multi-agente AI**. Non è un bug, è una feature.
+
+### Perché Multi-Agent?
+
+- **Specializzazione**: Ogni agente ha skills specifiche
+- **Parallelismo**: Multipli task in parallelo
+- **Quality**: Cross-validation tra agenti
+- **Scalability**: 10x productivity vs single agent
+
+### `multi_agent_collaboration_guide.md` — Multi-Agent Collaboration Rules & Guidelines
+
+
+# Multi-Agent Collaboration Rules & Guidelines
+
+> **Purpose**: Establish rules, memories, and skills for effective multi-agent AI collaboration  
+> **Version**: 1.0  
+> **Date**: 2026-03-13  
+> **Status**: ✅ ACTIVE
+
+---
+
+## 🎯 Core Principles
+
+### 1. **Coordination First**
+
+**Rule**: ALWAYS check coordination logs BEFORE starting work
+
+```bash
+# Check coordination logs
+cat bashscripts/docs/git/sync_remote_repo_coordination.md
+cat docs/DOCUMENTATION_IMPROVEMENT_PLAN_MULTI_AGENT.md
+
+### `multi_agent_coordination_rules.md` — 🤖 Multi-Agent AI Coordination - Critical Rules
+
+
+# 🤖 Multi-Agent AI Coordination - Critical Rules
+
+> **Last Updated**: 2026-03-13  
+> **Status**: ✅ Active  
+> **Priority**: CRITICAL
+
+---
+
+## 🚨 Rule #1: ALWAYS Test Before Pushing
+
+**NEVER** push code without testing:
+
+```bash
+# 1. Check syntax
+bash -n script.sh
+
+# 2. Test locally
+./script.sh
+
+
+>>>>>>> laraxot/dev
 ### `mustache-variables.md` — Mustache Variables - SpatieEmail Template System
 
 
@@ -13289,6 +19750,7 @@ updated: 2026-09-26
 qmd: "mustache variables"
 issues: []
 
+<<<<<<< HEAD
 ### `namespace-rules-2.md` — Regole Namespace PSR-4 per il Modulo Notify
 
 
@@ -13312,6 +19774,8 @@ namespace Modules\Notify\App\Console\Commands;
 namespace Modules\Notify\Console\Commands;
 ```
 
+=======
+>>>>>>> laraxot/dev
 ### `namespace-rules.md` — Regole Namespace PSR-4 per il Modulo Notify
 
 
@@ -13358,6 +19822,55 @@ namespace Modules\Notify\App\Console\Commands;
 namespace Modules\Notify\Console\Commands;
 ```
 
+<<<<<<< HEAD
+=======
+### `namespace_rules.md` — Regole Namespace PSR-4 per il Modulo Notify
+
+
+# Regole Namespace PSR-4 per il Modulo Notify
+
+## Regola Fondamentale
+- **Mai** usare il segmento `App` nel namespace delle classi del modulo.
+- Il namespace deve essere sempre della forma:
+  ```php
+  namespace Modules\Notify\<Directory>;
+  ```
+  Anche se la classe si trova in `app/`, il namespace NON deve includere `App`.
+
+## Esempio di Errore Comune
+**Errato:**
+```php
+namespace Modules\Notify\App\Console\Commands;
+```
+**Corretto:**
+```php
+namespace Modules\Notify\Console\Commands;
+```
+
+### `naming_conventions.md` — Convenzioni di Naming
+
+
+# Convenzioni di Naming
+
+## Regole Generali
+1. **CamelCase per Classi e Metodi**
+   - Usa PascalCase per i nomi delle classi
+   - Usa camelCase per i nomi dei metodi
+   - Evita abbreviazioni non standard
+
+2. **Acronimi**
+   - Gli acronimi devono essere trattati come parole singole
+   - Esempio: `Sms` non `SMS`, `Http` non `HTTP`
+   - Questo si applica sia a classi che a metodi
+
+3. **Suffissi**
+   - Le classi Page devono terminare con `Page`
+   - Le classi Controller devono terminare con `Controller`
+   - Le classi Service devono terminare con `Service`
+
+## Esempi Corretti e Incorretti
+
+>>>>>>> laraxot/dev
 ### `nested-resources.md` — Notify Module - Nested Resource Implementation Guide
 
 
@@ -13493,6 +20006,7 @@ class NetfunSmsRequestData extends Data
         public string $from
     ) {}
 
+<<<<<<< HEAD
 ### `netfun-config-requirements-2.md` — Requisiti di Configurazione per Netfun SMS
 
 
@@ -13516,6 +20030,8 @@ Questo documento descrive i requisiti di configurazione per l'integrazione con i
 
 La configurazione di Netfun segue la struttura standardizzata con parametri globali e specifici:
 
+=======
+>>>>>>> laraxot/dev
 ### `netfun-config-requirements.md` — Requisiti di Configurazione per Netfun SMS
 
 
@@ -13533,12 +20049,203 @@ Aggiungi la seguente sezione nel file `config/sms.php`:
 
 ## Introduzione
 
+<<<<<<< HEAD
 Questo documento descrive i requisiti di configurazione per l'integrazione con il provider SMS Netfun nel modulo Notify, seguendo la [struttura standardizzata della configurazione SMS](./standardized-sms-config-structure.md).
+=======
+Questo documento descrive i requisiti di configurazione per l'integrazione con il provider SMS Netfun nel modulo Notify, seguendo la [struttura standardizzata della configurazione SMS](./standardized_sms_config_structure.md).
+>>>>>>> laraxot/dev
 
 ## Struttura di Configurazione
 
 La configurazione di Netfun segue la struttura standardizzata con parametri globali e specifici:
 
+<<<<<<< HEAD
+=======
+### `netfun-examples-1.md` — Esempi Pratici Netfun
+
+
+# Esempi Pratici Netfun
+
+## 1. Invio SMS OTP
+
+### 1.1 Notification Class
+```php
+<?php
+
+namespace Modules\Notify\Notifications;
+
+use Illuminate\Support\Carbon;
+use Modules\Notify\App\Data\NetfunSmsRequestData;
+
+class OtpSmsNotification extends NetfunSmsNotification
+{
+    /**
+     * @var string
+     */
+    protected string $otp;
+
+### `netfun-examples.md` — Esempi Pratici Netfun
+
+
+# Esempi Pratici Netfun
+
+## 1. Invio SMS OTP
+
+### 1.1 Notification Class
+```php
+<?php
+
+namespace Modules\Notify\Notifications;
+
+use Illuminate\Support\Carbon;
+use Modules\Notify\App\Data\NetfunSmsRequestData;
+
+class OtpSmsNotification extends NetfunSmsNotification
+{
+    /**
+     * @var string
+     */
+    protected string $otp;
+
+### `netfun_action_errors.md` — Errori in SendNetfunSMSAction e Correzioni
+
+
+# Errori in SendNetfunSMSAction e Correzioni
+
+## Errori Identificati
+
+Nella classe `SendNetfunSMSAction` sono stati identificati diversi errori che non rispettano le best practice e la configurazione standardizzata SMS. Questo documento elenca gli errori e le correzioni apportate.
+
+## 1. Errori di Configurazione
+
+### 1.1. Accesso Diretto alla Configurazione Specifica
+
+**Errore**:
+```php
+$this->username = config('sms.netfun.username');
+$this->password = config('sms.netfun.password');
+$this->sender = config('sms.netfun.sender');
+$this->apiUrl = config('sms.netfun.api_url');
+```
+
+**Problemi**:
+
+### `netfun_action_updates.md` — Aggiornamenti a SendNetfunSMSAction
+
+
+# Aggiornamenti a SendNetfunSMSAction
+
+## Panoramica delle Modifiche
+
+La classe `SendNetfunSMSAction` è stata completamente rivista per allinearla con le best practice del progetto SaluteOra e con il pattern di configurazione standardizzato per i servizi SMS. Inoltre, è stato creato un nuovo DTO `SmsMessageData` per standardizzare la gestione dei dati SMS.
+
+## 1. Correzioni alla Configurazione
+
+### 1.1. Accesso Corretto alla Configurazione
+
+**Prima**:
+```php
+$token = config('services.netfun.token');
+```
+
+**Dopo**:
+```php
+// Parametri specifici del provider
+$token = config('sms.drivers.netfun.token');
+
+### `netfun_authentication_methods.md` — Autenticazione Netfun SMS
+
+
+# Autenticazione Netfun SMS
+
+## Introduzione
+
+Netfun SMS utilizza esclusivamente l'autenticazione tramite token/API key. Questa documentazione chiarisce il metodo di autenticazione corretto da utilizzare nel file `config/sms.php` del modulo Notify.
+
+## Autenticazione con Token/API Key
+
+Netfun richiede l'utilizzo di un token di autenticazione (API key) per accedere alle sue API:
+
+```php
+'netfun' => [
+    'api_key' => env('NETFUN_API_KEY'),  // Token di autenticazione Netfun
+    'sender' => env('NETFUN_SENDER'),     // Mittente SMS senza valore predefinito
+    'api_url' => env('NETFUN_API_URL', 'https://v2.smsviainternet.it/api/rest/v1/sms-batch.json'),
+    // Parametri avanzati...
+],
+```
+
+
+### `netfun_channel.md` — Implementazione Canale Netfun
+
+
+# Implementazione Canale Netfun
+
+## 1. Struttura Base
+
+### 1.1 Data Transfer Objects
+```php
+<?php
+
+namespace Modules\Notify\Datas;
+
+use Spatie\LaravelData\Data;
+
+class NetfunSmsRequestData extends Data
+{
+    public function __construct(
+        public string $to,
+        public string $text,
+        public string $from
+    ) {}
+
+### `netfun_config_requirements.md` — Requisiti di Configurazione per Netfun SMS
+
+
+# Requisiti di Configurazione per Netfun SMS
+
+Questa guida descrive la configurazione necessaria per utilizzare il provider Netfun come driver SMS nel modulo Notify.
+
+## 1. Parametri Obbligatori
+
+Aggiungi la seguente sezione nel file `config/sms.php`:
+
+```php
+'netfun' => [
+    //# Requisiti di Configurazione Netfun SMS
+
+## Introduzione
+
+Questo documento descrive i requisiti di configurazione per l'integrazione con il provider SMS Netfun nel modulo Notify, seguendo la [struttura standardizzata della configurazione SMS](./standardized_sms_config_structure.md).
+
+## Struttura di Configurazione
+
+La configurazione di Netfun segue la struttura standardizzata con parametri globali e specifici:
+
+### `netfun_examples.md` — Esempi Pratici Netfun
+
+
+# Esempi Pratici Netfun
+
+## 1. Invio SMS OTP
+
+### 1.1 Notification Class
+```php
+<?php
+
+namespace Modules\Notify\Notifications;
+
+use Illuminate\Support\Carbon;
+use Modules\Notify\App\Data\NetfunSmsRequestData;
+
+class OtpSmsNotification extends NetfunSmsNotification
+{
+    /**
+     * @var string
+     */
+    protected string $otp;
+
+>>>>>>> laraxot/dev
 ### `netfunchannel-conflict-resolution.md` — Risoluzione conflitto NetfunChannel.php
 
 
@@ -13719,6 +20426,55 @@ public function build()
                               'as' => 'demo.jpg',
                               'mime' => 'image/jpeg',
 
+<<<<<<< HEAD
+=======
+### `notebooklm_installation_summary.md` — NotebookLM Skill - Installation & Integration Summary
+
+
+# NotebookLM Skill - Installation & Integration Summary
+
+**Date**: 2026-03-30  
+**Status**: ✅ Installed & Integrated  
+**Workflow**: BMAD + GSD + Ralph + OpenViking + NotebookLM
+
+## Installation Summary
+
+### ✅ Already Installed
+
+```bash
+Location: ~/.claude/skills/notebooklm/
+Branch: master (up to date)
+Dependencies: Auto-managed (.venv)
+Status: Ready for use
+```
+
+### Verification
+
+
+### `notebooklm_integration.md` — NotebookLM Integration
+
+
+# NotebookLM Integration
+
+## Overview
+
+This project integrates **Google NotebookLM** with Claude Code/OpenCode for source-grounded research and documentation assistance.
+
+## What is NotebookLM?
+
+NotebookLM is Google's AI-powered research assistant that lets you:
+- Upload documents (PDF, Markdown, Google Docs, URLs, YouTube)
+- Chat with your sources using Gemini 2.5
+- Generate podcasts (Audio Overview), videos, quizzes, flashcards, and more
+
+## Installation
+
+### 1. Install notebooklm-py
+
+```bash
+pipx install notebooklm-py
+
+>>>>>>> laraxot/dev
 ### `notes.md` — Note Finali sul Modulo Notify
 
 
@@ -13870,6 +20626,7 @@ We are adding a bulk action to trigger notifications using `RecordNotification`.
 ### 3. Integration
 - Integrated into `Modules/TechPlanner/app/Filament/Resources/ClientResource/Pages/ListClients.php`.
 
+<<<<<<< HEAD
 ### `notification-templates-2.md` — Template delle Notifiche
 
 
@@ -13892,6 +20649,57 @@ Il sistema di template delle notifiche è progettato seguendo i principi di:
 
 ### Componenti Principali
 
+=======
+### `notification-providers-guide.md` — Guida Completa ai Provider di Notifiche
+
+
+# Guida Completa ai Provider di Notifiche 
+
+Questo documento fornisce una panoramica completa dell'architettura standardizzata per tutti i provider di notifiche supportati nel modulo Notify di .
+Questo documento fornisce una panoramica completa dell'architettura standardizzata per tutti i provider di notifiche supportati nel modulo Notify di <nome progetto>.
+
+## Principi Architetturali per Tutti i Provider
+
+I seguenti principi si applicano a **tutti** i provider di notifiche (SMS, Email, WhatsApp):
+
+1. **Struttura Directory Standardizzata**:
+   - Interfacce: `/app/Contracts/`
+   - Implementazioni: `/app/Actions/{Type}/`
+   - Data Transfer Objects: `/app/Datas/`
+   - Configurazioni: `/config/{type}.php`
+
+2. **Nomenclatura Coerente**:
+   - Interfacce: `{Type}ProviderActionInterface`
+   - Az
+
+### `notification-providers.md` — Guida Completa ai Provider di Notifiche
+
+
+# Guida Completa ai Provider di Notifiche
+
+Questo documento fornisce una panoramica completa dell'architettura standardizzata per tutti i provider di notifiche supportati nel modulo Notify di <nome progetto>.
+
+## Principi Architetturali per Tutti i Provider
+
+I seguenti principi si applicano a **tutti** i provider di notifiche (SMS, Email, WhatsApp):
+
+1. **Struttura Directory Standardizzata**:
+   - Interfacce: `/app/Contracts/`
+   - Implementazioni: `/app/Actions/{Type}/`
+   - Data Transfer Objects: `/app/Datas/`
+   - Configurazioni: `/config/{type}.php`
+
+2. **Nomenclatura Coerente**:
+   - Interfacce: `{Type}ProviderActionInterface`
+   - Azioni: `Send{Provider}{Type}Action`
+   - DTO: `{Type}Data`
+
+
+### `notification-system.md` — Notification System
+
+
+# Notification System
+>>>>>>> laraxot/dev
 
 ### `notification-templates.md` — Template delle Notifiche
 
@@ -13916,6 +20724,7 @@ Il sistema di template delle notifiche è progettato seguendo i principi di:
 ### Componenti Principali
 
 
+<<<<<<< HEAD
 ### `notifications/archive/errori-comuni-da-evitare.md` — Errori Comuni da Evitare nelle Implementazioni di Moduli SaluteOra
 
 
@@ -13961,6 +20770,72 @@ https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
 ### 1. Configurazione Specifica del Provider
 
 Netfun utilizza un API token configurato in `config/services.php`:
+=======
+### `notification_channels_implementation.md` — Implementazione dei Canali di Notifica
+
+
+# Implementazione dei Canali di Notifica 
+
+Questo documento descrive l'architettura e l'implementazione dei canali di notifica nel progetto SaluteOra, con particolare attenzione al pattern Factory utilizzato.
+
+## Architettura Generale
+
+L'architettura dei canali di notifica segue un pattern coerente per tutti i tipi di comunicazione (SMS, WhatsApp, Telegram):
+
+1. **Interfaccia comune**: Ogni tipo di comunicazione ha un'interfaccia dedicata
+2. **DTO specifico**: Ogni tipo ha un DTO dedicato per i dati del messaggio
+3. **Factory dedicata**: Ogni tipo ha una factory per la creazione delle azioni
+4. **Canale di notifica**: Ogni tipo ha un canale per l'integrazione con Laravel
+5. **Implementazioni per provider**: Ogni provider ha un'implementazione specifica
+
+## Componenti per Tipo di Comunicaz
+
+### `notification_providers_guide.md` — Guida Completa ai Provider di Notifiche
+
+
+# Guida Completa ai Provider di Notifiche 
+
+Questo documento fornisce una panoramica completa dell'architettura standardizzata per tutti i provider di notifiche supportati nel modulo Notify di SaluteOra.
+
+## Principi Architetturali per Tutti i Provider
+
+I seguenti principi si applicano a **tutti** i provider di notifiche (SMS, Email, WhatsApp):
+
+1. **Struttura Directory Standardizzata**:
+   - Interfacce: `/app/Contracts/`
+   - Implementazioni: `/app/Actions/{Type}/`
+   - Data Transfer Objects: `/app/Datas/`
+   - Configurazioni: `/config/{type}.php`
+
+2. **Nomenclatura Coerente**:
+   - Interfacce: `{Type}ProviderActionInterface`
+   - Azioni: `Send{Provider}{Type}Action`
+   - DTO: `{Type}Data`
+
+
+### `notification_templates.md` — Template delle Notifiche
+
+
+# Template delle Notifiche
+
+## Architettura
+
+Il sistema di template delle notifiche è progettato seguendo i principi di:
+- Separazione delle responsabilità
+- Type safety
+- Gestione centralizzata delle traduzioni
+- Modularità e riusabilità
+
+## Struttura
+
+### Namespace
+- `Modules\Notify\Filament\Resources` - Risorse Filament
+- `Modules\Notify\Models` - Modelli
+- `Modules\Notify\Actions` - Azioni (usando Spatie QueableActions)
+
+### Componenti Principali
+
+>>>>>>> laraxot/dev
 
 ### `notifications/errori-comuni-da-evitare.md` — Errori Comuni da Evitare nelle Implementazioni di Moduli
 
@@ -13973,6 +20848,31 @@ Netfun utilizza un API token configurato in `config/services.php`:
 1. **Errore di Case nelle Directory**
    - ❌ ERRATO: `Modules/Notify/App/Actions/`
    - ✅ CORRETTO: `Modules/Notify/app/Actions/`
+<<<<<<< HEAD
+=======
+   - ❌ ERRATO: `Modules/Notify/App/Actions/`
+   - ✅ CORRETTO: `Modules/Notify/app/Actions/`
+   - ❌ ERRATO: `Modules/Notify/App/Actions/`
+   - ✅ CORRETTO: `Modules/Notify/app/Actions/`
+
+   > Le directory standard di Laravel sono sempre in lowercase (`app`, `config`, `resources`, ecc.)
+
+2. **Errore di Namespace nei File**
+   - ❌ ERRATO: `namespace Modules\Notify\App\Actions;`
+   - ✅ CORRETTO: `namespace Modules\Notify\Actions;`
+
+
+### `notifications/errori_comuni_da_evitare.md` — Errori Comuni da Evitare nelle Implementazioni di Moduli <nome progetto>
+
+
+# Errori Comuni da Evitare nelle Implementazioni di Moduli <nome progetto>
+
+## Errori di Struttura Directory e Namespace
+
+1. **Errore di Case nelle Directory**
+   - ❌ ERRATO: `[project-root]/laravel/Modules/Notify/App/Actions/`
+   - ✅ CORRETTO: `[project-root]/laravel/Modules/Notify/app/Actions/`
+>>>>>>> laraxot/dev
 
    > Le directory standard di Laravel sono sempre in lowercase (`app`, `config`, `resources`, ecc.)
 
@@ -13984,6 +20884,10 @@ Netfun utilizza un API token configurato in `config/services.php`:
 
 ## Errori di Configurazione
 
+<<<<<<< HEAD
+=======
+1. **Duplicazione di Configurazioni Generiche**
+>>>>>>> laraxot/dev
 
 ### `notifications/multi-channel-notifications-1.md` — Implementazione di Notifiche Multi-Canale
 
@@ -14027,6 +20931,32 @@ Questa documentazione descrive come implementare correttamente notifiche multi-c
 - [Notifiche Multi-Canale](#notifiche-multi-canale)
 - [Errori Com
 
+<<<<<<< HEAD
+=======
+### `notifications/multi_channel_notifications.md` — Implementazione di Notifiche Multi-Canale
+
+
+# Implementazione di Notifiche Multi-Canale
+
+Questa documentazione descrive come implementare correttamente notifiche multi-canale (email, SMS, Telegram) nel modulo Notify di <nome progetto>.
+Questa documentazione descrive come implementare correttamente notifiche multi-canale (email, SMS, Telegram) nel modulo Notify di <nome progetto>.
+
+## Indice
+
+- [Introduzione](#introduzione)
+- [Architettura delle Notifiche](#architettura-delle-notifiche)
+- [Implementazione Email](#implementazione-email)
+- [Implementazione SMS](#implementazione-sms)
+- [Implementazione Telegram](#implementazione-telegram)
+- [Notifiche Multi-Canale](#notifiche-multi-canale)
+- [Errori Comuni e Soluzioni](#errori-comuni-e-soluzioni)
+- [Best Practices](#best-practices)
+
+## Introduzione
+
+<nome progetto> utilizza il sistema 
+
+>>>>>>> laraxot/dev
 ### `notifications/netfun-sms-implementation.md` — Implementazione Netfun SMS
 
 
@@ -14073,6 +21003,75 @@ use Illuminate\Database\Eloquent\Model;
 class RecordNotification extends Notification implements ShouldQueue
 {
 
+<<<<<<< HEAD
+=======
+### `notifications/notifications_implementation_guide.md` — Guida all'Implementazione delle Notifiche
+
+
+# Guida all'Implementazione delle Notifiche
+
+Questa documentazione descrive come implementare correttamente le notifiche utilizzando Laravel Notifications nel modulo Notify.
+
+## Struttura Base di una Notifica
+
+Per implementare correttamente una notifica, è necessario seguire questa struttura:
+
+```php
+namespace Modules\Notify\Notifications;
+
+use Illuminate\Bus\Queueable;
+use Illuminate\Notifications\Notification;
+use Illuminate\Contracts\Queue\ShouldQueue;
+use Illuminate\Notifications\Messages\MailMessage;
+use Illuminate\Database\Eloquent\Model;
+
+class RecordNotification extends Notification implements ShouldQueue
+{
+
+### `notifications/sms_implementation_details.md` — Implementazione SMS : Guida Dettagliata
+
+
+# Implementazione SMS : Guida Dettagliata
+
+Questa documentazione fornisce una guida dettagliata all'implementazione delle notifiche SMS , con confronto tra diversi provider e best practices specifiche per il contesto italiano.
+
+## Indice
+
+- [Confronto Provider SMS](#confronto-provider-sms)
+- [Provider Consigliati per l'Italia](#provider-consigliati-per-litalia)
+- [Implementazione con Twilio](#implementazione-con-twilio)
+- [Implementazione con Provider Italiani](#implementazione-con-provider-italiani)
+- [Gestione dei Numeri di Telefono](#gestione-dei-numeri-di-telefono)
+- [Testing delle Notifiche SMS](#testing-delle-notifiche-sms)
+- [Pattern Avanzati](#pattern-avanzati)
+- [Conformità Normativa](#conformità-normativa)
+
+## Confronto Provider SMS
+
+| Provider | Copertura Italia | Costi | Affid
+
+### `notifications/sms_provider_configuration.md` — Configurazione Provider SMS per le Notifiche
+
+
+# Configurazione Provider SMS per le Notifiche
+
+Questa documentazione descrive le opzioni disponibili per l'integrazione di servizi SMS nei sistemi di notifica di <nome progetto>, con focus sui diversi provider e sulla loro configurazione.
+Questa documentazione descrive le opzioni disponibili per l'integrazione di servizi SMS nei sistemi di notifica di <nome progetto>, con focus sui diversi provider e sulla loro configurazione.
+
+## Indice
+
+- [Panoramica Provider SMS](#panoramica-provider-sms)
+- [Twilio](#twilio)
+- [Vonage (ex Nexmo)](#vonage-ex-nexmo)
+- [Plivo](#plivo)
+- [Provider Italiani](#provider-italiani)
+- [Implementazione Custom Channel](#implementazione-custom-channel)
+- [Testing e Simulazione](#testing-e-simulazione)
+- [Best Practices](#best-practices)
+
+## Panoramica Provider SMS
+
+>>>>>>> laraxot/dev
 ### `notifications/telegram-notifications-guide.md` — Notifiche Telegram
 
 
@@ -14096,6 +21095,32 @@ Questa documentazione descrive come implementare notifiche Telegram nel modulo N
 
 Telegram offre un'ottima piattaforma per notifiche istantanee grazie alla sua API per bot. <nome progetto> integra Telegram per inviare notifiche relative ad appuntamenti, promemoria e altre comu
 
+<<<<<<< HEAD
+=======
+### `notifications/telegram_notifications_guide.md` — Notifiche Telegram
+
+
+# Notifiche Telegram
+
+Questa documentazione descrive come implementare notifiche Telegram nel modulo Notify di <nome progetto>.
+
+## Indice
+
+- [Introduzione](#introduzione)
+- [Setup del Bot Telegram](#setup-del-bot-telegram)
+- [Configurazione Laravel](#configurazione-laravel)
+- [Implementazione delle Notifiche](#implementazione-delle-notifiche)
+- [Funzionalità Avanzate](#funzionalità-avanzate)
+- [Gestione Utenti](#gestione-utenti)
+- [Testing](#testing)
+- [Best Practices](#best-practices)
+
+## Introduzione
+
+Telegram offre un'ottima piattaforma per notifiche istantanee grazie alla sua API per bot. <nome progetto> integra Telegram per inviare notifiche relative ad appuntamenti, promemoria e altre comunicazioni importanti.
+
+
+>>>>>>> laraxot/dev
 ### `notifications-system.md` — Sistema di Notifiche
 
 
@@ -14156,14 +21181,48 @@ Documento che descrive la sistemazione completa dei file di traduzione per la fu
 - [Best Practices Traduzioni](/docs/translation-system-rules.md)
 - [Convenzioni PHP](/docs/php-best-practices.md)
 - [Regole Qualità Codice](/docs/code-quality-rules.md)
+<<<<<<< HEAD
 - [Documentazione Sistema Notifiche](/laravel/Modules/Notify/docs/index.md)
+=======
+- [Documentazione Sistema Notifiche](/laravel/Modules/Notify/docs/notification-system.md)
+>>>>>>> laraxot/dev
 
 ## Problemi Identificati e Risolti
 
 ### 🚨 Problemi Critici Risolti
 
 #### 1. Conflitto di Merge Git Non Risolto
+<<<<<<< HEAD
 **File:** `/laravel/Modules/Notify/lang/en/send
+=======
+**File:** `/laravel/Modules/Notif
+
+### `notify_translation_guide.md` — Guida alle Traduzioni nel Modulo Notify
+
+
+# Guida alle Traduzioni nel Modulo Notify
+
+## Introduzione
+
+Questo documento fornisce una guida completa e dettagliata per la gestione delle traduzioni nel modulo Notify di SaluteOra. Il modulo Notify segue convenzioni specifiche che rappresentano un'eccezione documentata alle convenzioni generali di SaluteOra.
+
+## Struttura dei File di Traduzione
+
+### Tipi di File
+
+Nel modulo Notify, esistono due tipi principali di file di traduzione:
+
+1. **File Funzionali**: Descrivono funzionalità specifiche e utilizzano il prefisso `send_`
+   - Esempi: `send_sms.php`, `send_whatsapp.php`, `send_email.php`
+   - Questi file contengono traduzioni relative a funzionalità di invio di notifiche
+
+2. **File di Risorse**: Rappresentano risorse o entità del sistema
+   - Esempi: `sms.php`, `whatsapp.php`, `email
+
+### `ollama/optimization.md` — optimization
+
+
+>>>>>>> laraxot/dev
 
 ### `ollama-optimization-guide.md` — Ollama Optimization Guide - Intel i5-8400 (32GB RAM)
 
@@ -14234,6 +21293,32 @@ OpenViking is an AI-powered context management and documentation system that hel
 - **viking:// URIs**: Link to specific project contexts
 - **AI Agent Integration**: Seamless handoff between AI agents
 
+<<<<<<< HEAD
+=======
+### `openviking_bmad_gsd_ralph_complete.md` — OpenViking + BMAD + GSD + Ralph Loop - Setup Complete Report
+
+
+# OpenViking + BMAD + GSD + Ralph Loop - Setup Complete Report
+
+## Executive Summary
+
+✅ **Status**: Integration infrastructure **COMPLETE** and ready for use
+
+All documentation, scripts, and configuration files have been created successfully. The integrated AI workflow is ready to be used for feature development.
+
+## What Was Created
+
+### 1. Documentation (3 comprehensive guides)
+
+#### ✅ `docs/openviking-integration.md`
+- Complete OpenViking integration guide
+- Commands reference
+- Integration patterns with BMAD, GSD, Ralph
+- Best practices and troubleshooting
+- **Size**: ~400 lines
+
+
+>>>>>>> laraxot/dev
 ### `optimization-analysis.md` — Analisi di Ottimizzazione - Modulo Notify
 
 
@@ -14257,6 +21342,52 @@ OpenViking is an AI-powered context management and documentation system that hel
 ### 2. **Performance**
 - **Queue optimization** non configurata
 
+<<<<<<< HEAD
+=======
+### `optimization-recommendations-1.md` — Raccomandazioni di Ottimizzazione - Modulo Notify
+
+
+# Raccomandazioni di Ottimizzazione - Modulo Notify
+
+## 🎯 Stato Attuale e Problemi Critici
+
+### ❌ PROBLEMI CRITICI IDENTIFICATI
+
+#### 1. Riusabilità Compromessa
+- **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
+- **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
+- **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
+- **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
+- **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
+- **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
+- **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
+- **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
+- **336+ occor
+
+### `optimization-recommendations.md` — Raccomandazioni di Ottimizzazione - Modulo Notify
+
+
+# Raccomandazioni di Ottimizzazione - Modulo Notify
+
+## 🎯 Stato Attuale e Problemi Critici
+
+### ❌ PROBLEMI CRITICI IDENTIFICATI
+
+#### 1. Riusabilità Compromessa
+- **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
+- **Import diretti** da moduli project-specific
+- **Configurazioni database** hardcoded nei test
+- **Email domains** hardcoded nei test
+
+#### 2. Documentazione Frammentata
+- **150+ file** di documentazione non organizzati
+- **Duplicazioni** multiple (analysis-dettagliata-1.md fino a -8.md)
+- **File obsoleti** non rimossi
+- **Naming inconsistente** (alcuni file con maiuscole)
+
+#### 3. Testing Non Riutilizzabile
+
+>>>>>>> laraxot/dev
 ### `optimization.md` — Analisi di Ottimizzazione - Modulo Notify
 
 
@@ -14280,6 +21411,32 @@ OpenViking is an AI-powered context management and documentation system that hel
 ### 2. **Performance**
 - **Queue optimization** non configurata
 
+<<<<<<< HEAD
+=======
+### `optimization_recommendations.md` — Raccomandazioni di Ottimizzazione - Modulo Notify
+
+
+# Raccomandazioni di Ottimizzazione - Modulo Notify
+
+## 🎯 Stato Attuale e Problemi Critici
+
+### ❌ PROBLEMI CRITICI IDENTIFICATI
+
+#### 1. Riusabilità Compromessa
+- **336+ occorrenze hardcoded** di "<nome progetto>" in test e documentazione
+- **336+ occorrenze hardcoded** di "saluteora" in test e documentazione
+- **Import diretti** da moduli project-specific
+- **Configurazioni database** hardcoded nei test
+- **Email domains** hardcoded nei test
+
+#### 2. Documentazione Frammentata
+- **150+ file** di documentazione non organizzati
+- **Duplicazioni** multiple (analysis-dettagliata-1.md fino a -8.md)
+- **File obsoleti** non rimossi
+- **Naming inconsistente** (alcuni file con maiuscole)
+
+
+>>>>>>> laraxot/dev
 ### `ottimizzazioni-correzioni.md` — Notify Module - Ottimizzazioni e Correzioni
 
 
@@ -14349,6 +21506,76 @@ Supporta template dinamici, allegati binari, multi-canale e integrazione complet
 - [spatie/laravel-slack-alerts](https://github.com/spatie/laravel-slack-alerts) - Alert Slack
 - [spatie/laravel-google-ca
 
+<<<<<<< HEAD
+=======
+### `pagine-create.md` — Pagine Create - FixCity Sixteen Theme
+
+
+# Pagine Create - FixCity Sixteen Theme
+
+## Data: {{ date('Y-m-d') }}
+
+## Metodologia Utilizzata
+
+- **GSD**: Pianificazione strutturata del lavoro
+- **Ralph Loop**: Esecuzione iterativa con verifica continua
+- **BMAD**: Standard di qualità e documentazione
+- **OpenVikings**: Context database per AI agents
+- **NotebookLM**: Research e pattern recognition
+
+## Pagine Create
+
+### 1. Pagine Istituzionali (8 pagine)
+
+| Pagina | Route | File | Stato |
+|--------|-------|------|-------|
+| Cultura | `/it/cultura` | `pages/cultura/index.blade.php` | ✅ |
+
+### `path_and_namespace_rules.md` — Regole per Path e Namespace nel Modulo Notify
+
+
+# Regole per Path e Namespace nel Modulo Notify
+
+> **ATTENZIONE:** In nessun caso il namespace deve contenere il segmento `App`, anche se il file si trova nella cartella `app/`. Questa è una regola fondamentale e ogni violazione può causare errori di autoloading, incompatibilità con PSR-4 e problemi di coerenza nel progetto. Consulta sempre questa sezione prima di creare nuovi file o correggere errori di namespace.
+
+## Struttura Corretta dei Path
+
+### ✅ Path Corretti
+
+```
+/var/www/html/saluteora/laravel/Modules/Notify/app/Actions/SMS
+/var/www/html/saluteora/laravel/Modules/Notify/app/Http/Controllers
+/var/www/html/saluteora/laravel/Modules/Notify/app/Providers
+/var/www/html/saluteora/laravel/Modules/Notify/app/Models
+/var/www/html/saluteora/laravel/Modules/Notify/app/Filament
+```
+
+### ❌ P
+
+### `path_conventions.md` — Convenzioni sui Percorsi
+
+
+# Convenzioni sui Percorsi 
+
+## Regole Fondamentali
+
+1. **Directory vs Namespace**
+   - Le directory nel filesystem sono in lowercase: `app`, `config`, `resources`
+   - I namespace possono essere in PascalCase ma devono mappare correttamente alle directory lowercase
+
+2. **Struttura Directory Principale**
+   - `/var/www/html/saluteora/laravel/Modules/Notify/app/` (CORRETTO)
+   - `/var/www/html/saluteora/laravel/Modules/Notify/App/` (ERRATO)
+
+3. **Struttura Directory Actions**
+   - `/var/www/html/saluteora/laravel/Modules/Notify/app/Actions/` (CORRETTO)
+   - `/var/www/html/saluteora/laravel/Modules/Notify/App/Actions/` (ERRATO)
+
+4. **Struttura Directory Datas**
+   - `/var/www/html/saluteora/laravel/Modules/Notify/app/Datas/` (CORRETTO)
+   - `/var/www/html/saluteora/laravel/Modules/Notify/Ap
+
+>>>>>>> laraxot/dev
 ### `patterns.md` — Notify Module — Patterns
 
 
@@ -14372,6 +21599,7 @@ public function toMail() {
         ->with('user', $this->notifiable)
         ->with('verification_link', $this->verificationLink);
 
+<<<<<<< HEAD
 ### `perfection-audit.md` — Perfection Audit — Notify Module
 
 
@@ -14384,16 +21612,85 @@ public function toMail() {
 ---
 
 title: "PERFECTION AUDIT"
+=======
+### `perfection-plan.md` — 🎯 FIXCITY - PERFECTION PLAN
+
+
+# 🎯 FIXCITY - PERFECTION PLAN
+
+**Data**: 2025-10-01  
+**Mode**: 🐄⚡ SUPER MUCCA PERFECTION  
+**Obiettivo**: Implementare TUTTO con PHPStan + PHPMD + Pest tests  
+
+---
+
+## 🎯 STRATEGIA PERFEZIONE
+
+### Processo per OGNI Feature
+1. ✅ **Implementare** - Codice pulito e type-safe
+2. ✅ **Validare PHPStan** - Level 9, 0 errori
+3. ✅ **Validare PHPMD** - Clean code rules
+4. ✅ **Creare Test Pest** - Coverage > 80%
+5. ✅ **Aggiornare Docs** - Completa e accurata
+6. ✅ **Verificare** - Tutto funziona perfettamente
+
+---
+
+### `perfection_achieved.md` — 🏆 FIXCITY - PERFEZIONE RAGGIUNTA
+
+
+# 🏆 FIXCITY - PERFEZIONE RAGGIUNTA
+
+**Data**: 2025-10-01  
+**Mode**: 🐄⚡ SUPER MUCCA PERFECTION MODE  
+**Status**: ✅ PERFEZIONE IN CORSO  
+
+---
+
+title: "PERFECTION ACHIEVED"
+>>>>>>> laraxot/dev
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
+<<<<<<< HEAD
 qmd: "PERFECTION AUDIT"
 issues: []
 discussions: []
 ## TL;DR
 
 Notify ha **1,516 file .md** (100% uppercase) con **44 stub vuoti**. Secondo modulo più bloat dopo Xot. Tutti i file violano la convenzione `kebab-case.md`. Ogni file è `SOMETHING.md` maiuscolo.
+=======
+qmd: "PERFECTION ACHIEVED"
+issues: []
+discussions: []
+## 🎯 OBIETTIVO PERFEZIONE
+
+Implementare OGNI feature mancante con:
+
+### `perfection_plan.md` — 🎯 FIXCITY - PERFECTION PLAN
+
+
+# 🎯 FIXCITY - PERFECTION PLAN
+
+**Data**: 2025-10-01  
+**Mode**: 🐄⚡ SUPER MUCCA PERFECTION  
+**Obiettivo**: Implementare TUTTO con PHPStan + PHPMD + Pest tests  
+
+---
+
+title: "perfection plan"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "perfection plan"
+issues: []
+discussions: []
+## 🎯 STRATEGIA PERFEZIONE
+
+### Processo per OGNI Feature
+>>>>>>> laraxot/dev
 
 ### `performance-optimization.md` — Performance Optimization — Module **Notify**
 
@@ -14458,6 +21755,7 @@ Procedura per costruire il file `phpinsights.phar` usato come strumento qualità
 
 ```bash
 
+<<<<<<< HEAD
 ### `phpstan/pattern-comuni.md` — Pattern Comuni PHPStan - Progetto Laraxot
 
 # Pattern Comuni PHPStan - Progetto Laraxot
@@ -14687,6 +21985,585 @@ Questi moduli hanno raggiunto **0 errori PHPStan nei test** (Level Max):
  * @return array<string, Channel>
  */
 public function getChannels(): array { }
+=======
+### `phpstan-cluster.md` — PHPStan Cluster - 2026-03-10
+
+# PHPStan Cluster - 2026-03-10
+
+## Stato attuale
+
+Il cluster `Notify` emerso dal run globale non e' causato da type hints sofisticati, ma da riferimenti a modelli mancanti o rimasti in file non canonici.
+
+## Root cause principali
+
+### 1. Modelli log/canale non risolti
+
+- `NotificationLog` viene usato da command, controller e factory, ma nel modulo il file canonico non e' presente come `app/Models/NotificationLog.php`.
+- Esistono solo file storici o rinominati (`.old*`, `.up`), che PHPStan ignora correttamente.
+
+### 2. Factory verso modello inesistente
+
+- `NotificationChannelFactory` punta a `Modules\Notify\Models\NotificationChannel`, ma il modello non esiste nello stato attuale del modulo.
+
+## Regola operativa
+
+- Prima ripristinare classi canoniche nel namespace e percorso corretti.
+
+### `phpstan-compliance.md` — PHPStan compliance — Notify
+
+
+# PHPStan compliance — Notify
+
+## Status
+
+**0 errori** su `Modules/Notify` (PHPStan level max / Larastan), verificato 2026-11-17:
+
+```bash
+cd laravel && ./vendor/bin/phpstan analyse Modules/Notify Modules/TechPlanner --memory-limit=-1 --error-format=raw
+```
+
+Baseline inventory wave (`/tmp/phpstan-wave/Notify.tsv`): **106 → 0**.
+
+## Cause radice (wave 2026-11-17)
+
+1. **Push payload senza value-type** — `PushNotificationService` espone array di piattaforma/notifica/token senza `list<>` / `array<string, mixed>`; gli stub APNs/Web Push calcolavano payload e parametri e non li usavano.
+2. **Factory tipizzate** — `MailTemplateLog` / `MailTemplateVersion` senza `@method static …Factory factory()`: `factory()->create()` restava `mixed` nei test di business logic.
+3. **SoftDeletes assente** — `Mai
+
+### `phpstan-conflict-resolution.md` — Risoluzione conflitto SmsService.php
+
+# Risoluzione conflitto SmsService.php
+
+## Motivazione
+Il conflitto è stato risolto mantenendo:
+- Una sola dichiarazione per ogni variabile pubblica
+- Documentazione in italiano per chiarezza
+- Factory method `make()` come alias di `getInstance()`
+- Costruzione dinamica del driver SMS tramite backslash singolo, in linea con PSR-12
+
+## Impatto
+La soluzione garantisce compatibilità con l'architettura a servizi, estendibilità e coerenza di stile.
+
+## Collegamento alla doc root
+Vedi `/docs/notify_conflict_links.md` per la mappatura dei file documentati localmente e i riferimenti incrociati.
+# Risoluzione conflitto SmsService.php
+
+## Motivazione
+Il conflitto è stato risolto mantenendo:
+- Una sola dichiarazione per ogni variabile pubblica
+- Documentazione in italiano per chiarezza
+
+### `phpstan-corrections.md` — PHPStan Corrections - Modulo Notify
+
+# PHPStan Corrections - Modulo Notify
+
+## Status: ✅ COMPLETATO (0 errori)
+
+## Data: 2025-01-22
+## Data: [DATE]
+
+## Progresso
+```
+Errori iniziali:    56
+Errori finali:       0
+Riduzione:       -100% 🎉
+```
+
+## Pattern Applicati
+
+### 1. Type Hints Espliciti in Array Parameters
+**Files**: `SendNotificationAction.php`, `SendNotificationJob.php`, `NotificationManager.php`
+
+Problema: Array senza type hints generici.
+
+### `phpstan-error-resolution-roadmap.md` — Notify Module PHPStan Error Resolution Roadmap
+
+# Notify Module PHPStan Error Resolution Roadmap
+
+## Overview
+This document outlines the resolution of syntax errors that were preventing PHPStan analysis in the Notify module.
+
+## Issues Identified
+1. Multiple Filament page files had syntax errors in form schemas
+2. Missing proper Section schema array structures
+3. Improperly constructed notification calls in exception handlers
+
+## Files Fixed
+- `app/Filament/Clusters/Test/Pages/SendSmsPage.php`
+- `app/Filament/Clusters/Test/Pages/SendSpatieEmailPage.php`
+- `app/Filament/Clusters/Test/Pages/SendTelegram.php`
+- `app/Filament/Clusters/Test/Pages/SendTelegramPage.php`
+- `app/Filament/Clusters/Test/Pages/SendWhatsAppPage.php`
+- `app/Filament/Clusters/Test/Pages/SlackNotification.php`
+- `app/Filament/Clusters/Test/Pages/SlackNotificationPage.p
+
+### `phpstan-errors-roadmap.md` — PHPStan Level 10 Errors Roadmap - Notify Module
+
+# PHPStan Level 10 Errors Roadmap - Notify Module
+
+**Data**: 2026-01-09  
+**Data**: 2026-01-09  
+**Modulo**: Notify  
+**Livello PHPStan**: 10  
+**Status**: 🧘 **IN ANALISI**
+
+---
+
+## 📊 Errori Identificati
+
+### Totale Errori: 4
+
+1. **`app/Factories/TelegramActionFactory.php`** (Linea 63)
+   - **Errore**: `Method create() should return TelegramProviderActionInterface but returns mixed`
+   - **Tipo**: `return.type`
+   - **Errore**: `Variable $instance in PHPDoc tag @var does not exist`
+   - **Tipo**: `varTag.variableNotFound`
+
+
+### `phpstan-firebase-mobile-push.md` — PHPStan: Firebase e Mobile Push Notification
+
+# PHPStan: Firebase e Mobile Push Notification
+
+## Contesto
+
+Il modulo Notify usa Kreait Firebase e FCM per push notification. Le classi Kreait non sono sempre analizzate da PHPStan.
+
+## Correzioni applicate
+
+### 1. Contratto MobilePushNotification
+
+Creato `app/Contracts/MobilePushNotification.php` con metodi `toArray()` e `toCloudMessage()` per type safety.
+
+### 2. SendPushNotification e SendPushNotificationPage
+
+- Uso di `class_exists()` e nomi di classe come stringhe per Kreait
+- `@phpstan-ignore-next-line method.nonObject` per catene su `CloudMessage` ottenute dinamicamente
+
+### 3. FirebaseAndroidNotification
+
+- `class_exists()` per Kreait e FcmChannel
+
+### `phpstan-level10es.md` — Correzioni PHPStan Livello 10 - Modulo Notify
+
+# Correzioni PHPStan Livello 10 - Modulo Notify
+
+Questo documento traccia gli errori PHPStan di livello 10 identificati nel modulo Notify e le relative soluzioni implementate.
+
+## Stato Attuale
+
+Abbiamo completato la maggior parte delle correzioni necessarie per portare il modulo Notify a livello 10 di PHPStan. Rimangono solo alcuni errori in pochi file che possono essere facilmente risolti seguendo i pattern già stabiliti.
+
+## Errori Principali e Soluzioni
+
+### 1. Operazioni binarie con mixed
+
+**Problema**: PHPStan segnala errori quando si concatenano stringhe con valori di tipo `mixed`.
+
+**File interessati**:
+- `Actions/BuildMailMessageAction.php`
+- `Actions/EsendexSendAction.php`
+- `Actions/NotifyTheme/Get.php`
+- `Filament/Clusters/Test/Pages/SendPushNotification.php`
+
+
+### `phpstan-notification-action-contract.md` — PHPStan Notification Action Contract
+
+# PHPStan Notification Action Contract
+
+## Problem
+
+Il cluster PHPStan di `Notify` nasce quando action, job e service non condividono lo stesso contratto applicativo e puntano a model o payload troppo generici.
+
+## Active Rule
+
+- usare il model reale del modulo: `Modules\Notify\Models\Notification`
+- esporre un entrypoint coerente `execute()` per le actions invocate da job/service
+- tipizzare canali come `array<int, string>`
+- tipizzare payload come `array<string, mixed>`
+- portare `MobilePushNotification::toCloudMessage()` al tipo Kreait realmente accettato dal channel
+
+## Result
+
+Questo evita errori `class.notFound`, `method.notFound`, `argument.type` e riduce il rumore nel cluster Notify senza toccare la configurazione di PHPStan.
+
+### `phpstan-notify-session.md` — phpstan notify session
+
+# phpstan notify session
+
+## modifiche eseguite
+- ripristinata la correttezza sintattica di `app/Datas/EmailData.php` (costruzione `MimeEmail` lineare, gestione allegati con assert mirate)
+- riscritta la logica del comando `app/Console/Commands/AnalyzeTranslationFiles.php` per garantire iterazioni tipizzate su directory, chiavi e strutture di navigazione
+
+## impatto
+- laravel ora riesce a bootstrapparsi durante l'analisi statica: eliminato il parse error che interrompeva `phpstan`
+- preparato il terreno per analizzare i datas Notify senza dover disabilitare controlli strict
+
+## attività successive
+- introdurre DTO condivisi per la reportistica generata dal comando di analisi traduzioni
+- completare la migrazione dei mailer a `EmailData` + `SmtpData` con tipizzazione di ritorno/errore docum
+
+### `phpstan-remediation.md` — PHPStan Remediation Plan – Notify (23 Dic 2025)
+
+# PHPStan Remediation Plan – Notify (23 Dic 2025)
+
+## Contesto
+
+- `./vendor/bin/phpstan analyse Modules/Notify` produce 8 errori (vedi `laravel/phpstan-Modules-Notify.json`).
+- Gli errori bloccano l’uso delle azioni Filament di notifica bulk e la generazione di email.
+
+## Errori principali
+
+1. **Classe mancante**
+   - File: `app/Filament/Actions/SendNotificationBulkAction.php` linee 79-82.
+   - Sintomi: `Modules\Notify\Actions\SendRecordsNotificationBulkAction` non esiste; la PHPDoc e la chiamata `execute()` puntano a una classe inesistente.
+2. **Tipi canali errati**
+   - File: `app/Actions/SendRecordsNotificationAction.php` linee 64, 81.
+   - Sintomi: passiamo array di stringhe (es. `'mail'`) a metodi che aspettano `array<int, ChannelEnum>`; array_map riceve una closure tipizzata su `Chan
+
+### `phpstan-resolution.md` — Risoluzione conflitto SmsService.php
+
+# Risoluzione conflitto SmsService.php
+
+## Motivazione
+Il conflitto è stato risolto mantenendo:
+- Una sola dichiarazione per ogni variabile pubblica
+- Documentazione in italiano per chiarezza
+- Factory method `make()` come alias di `getInstance()`
+- Costruzione dinamica del driver SMS tramite backslash singolo, in linea con PSR-12
+
+## Impatto
+La soluzione garantisce compatibilità con l'architettura a servizi, estendibilità e coerenza di stile.
+
+## Collegamento alla doc root
+Vedi `/docs/notify_conflict_links.md` per la mappatura dei file documentati localmente e i riferimenti incrociati.
+
+### `phpstan-roadmap.md` — PHPStan Roadmap - Notify Module
+
+# PHPStan Roadmap - Notify Module
+
+> **Date**: 2026-01-14
+> **Date**: 2026-01-14
+> **Status**: ✅ Fully Compliant (Level 10)
+> **Errors**: 0
+
+## Current Status
+The **Notify** module is fully compliant with PHPStan Level 10. No errors were reported in the latest analysis.
+
+## Maintenance Strategy
+1.  **Strict Typing**: Ensure all new code uses strict types (`declare(strict_types=1);`).
+2.  **Regular Checks**: Run PHPStan before every commit.
+3.  **Documentation**: Keep PHPDocs up-to-date for complex types.
+
+## Future Goals
+- Maintain 0 errors.
+- Periodic review of ignored errors (if any exist in `phpstan.neon`, though none should).
+
+### `phpstan-strategy.md` — Strategia Correzione Errori PHPStan - SendEmailPage.php
+
+# Strategia Correzione Errori PHPStan - SendEmailPage.php
+
+**File**: `app/Filament/Clusters/Test/Pages/SendEmailPage.php`
+**Errori**: 4
+
+## 🔍 Analisi Approfondita Errori
+
+### Errore #1: Unknown Class (Line 49)
+
+**Messaggio PHPStan**:
+```
+PHPDoc tag @var for variable $formSchema contains unknown class
+Filament\Facades\Filament\Schemas\Components\Component.
+```
+
+**Codice Attuale** (Line 48):
+```php
+/** @var array<string, Component> $formSchema */
+$formSchema = $this->getEmailFormSchema();
+```
+
+### `phpstan-syntax-errors-fix.md` — PHPStan Syntax Errors Fix - Notify Module
+
+# PHPStan Syntax Errors Fix - Notify Module
+
+**Data**: 2026-01-09  
+**Data**: 2026-01-09  
+**Modulo**: Notify  
+**Livello PHPStan**: 10  
+**Status**: ✅ **COMPLETATO**
+
+---
+
+## 📊 Errori Risolti
+
+### 1. `Models/EmailTemplate.php`
+
+**Errori**:
+- Syntax error, unexpected '*' on line 19
+- Syntax error, unexpected '}', expecting ',' or ']' or ')' on line 27
+
+**Causa**: PHPDoc incompleto e array non chiuso correttamente nel metodo `casts()`.
+
+
+### `phpstan-syntaxs.md` — PHPStan Syntax Errors Fix - Notify Module
+
+# PHPStan Syntax Errors Fix - Notify Module
+
+**Modulo**: Notify  
+**Livello PHPStan**: 10  
+**Status**: ✅ **COMPLETATO**
+
+---
+
+## 📊 Errori Risolti
+
+### 1. `Models/EmailTemplate.php`
+
+**Errori**:
+- Syntax error, unexpected '*' on line 19
+- Syntax error, unexpected '}', expecting ',' or ']' or ')' on line 27
+
+**Causa**: PHPDoc incompleto e array non chiuso correttamente nel metodo `casts()`.
+
+**Fix Applicato**:
+```php
+
+### `phpstan-usage-root-symlink.md` — phpstan-usage-root-symlink
+
+phpstan-usage.md
+phpstan-usage.md
+phpstan-usage.md
+
+### `phpstan-usage.md` — Utilizzo di PHPStan nel Progetto <nome progetto>
+
+# Utilizzo di PHPStan nel Progetto <nome progetto>
+
+## Esecuzione di PHPStan
+
+PHPStan deve essere eseguito dalla directory principale di Laravel. Il comando corretto è:
+
+```bash
+cd /path/to/laravel
+./vendor/bin/phpstan analyse -l 9 [percorso/al/modulo]
+```
+
+### Esempi di utilizzo
+
+Analizzare un singolo modulo:
+```bash
+./vendor/bin/phpstan analyse -l 9 Modules/Notify
+```
+
+Analizzare più moduli contemporaneamente:
+```bash
+
+### `phpstan.md` — PHPStan Roadmap - Notify Module
+
+# PHPStan Roadmap - Notify Module
+
+> **Date**: [DATE]
+> **Status**: ✅ Fully Compliant (Level 10)
+> **Errors**: 0
+
+## Current Status
+The **Notify** module is fully compliant with PHPStan Level 10. No errors were reported in the latest analysis.
+
+## Maintenance Strategy
+1.  **Strict Typing**: Ensure all new code uses strict types (`declare(strict_types=1);`).
+2.  **Regular Checks**: Run PHPStan before every commit.
+3.  **Documentation**: Keep PHPDocs up-to-date for complex types.
+
+## Future Goals
+- Maintain 0 errors.
+- Periodic review of ignored errors (if any exist in `phpstan.neon`, though none should).
+
+### `phpstan_fixes_critical.md` — Correzioni PHPStan Critiche - Modulo Notify
+
+# Correzioni PHPStan Critiche - Modulo Notify
+
+## 🚨 Problemi Identificati
+
+### 1. ConfigHelper.php - Errori di Tipizzazione
+**File**: `Modules/Notify/app/Helpers/ConfigHelper.php`  
+**Errori**: 11 errori di type mismatch per array
+
+### 2. NotifyThemeableFactory.php - Metodo Mancante
+**File**: `Modules/Notify/database/factories/NotifyThemeableFactory.php`  
+**Errore**: `XotData::getProjectNamespace()` non esiste
+
+## 🔧 Soluzioni Implementate
+
+### ConfigHelper.php - Type Safety Enhancement
+Problemi di tipizzazione risolti con cast espliciti e validazione input.
+
+### XotData Enhancement  
+Aggiunto metodo `getProjectNamespace()` mancante in XotData per supportare factory dinamiche.
+
+
+### `phpstan_fixes_implementation.md` — Implementazione Correzioni PHPStan - Modulo Notify
+
+# Implementazione Correzioni PHPStan - Modulo Notify
+
+## 🎯 Errori Risolti
+
+### ConfigHelper.php - Type Safety Enhancement
+**File**: `Modules/Notify/app/Helpers/ConfigHelper.php`  
+**Errori risolti**: 11 errori di type mismatch
+
+#### Problemi Identificati
+1. **array_merge** con parametri `mixed` invece di `array`
+2. **Metodi ricorsivi** con type mismatch array
+3. **Config::get()** restituisce `mixed` ma metodi richiedono array tipizzati
+
+#### Soluzioni Implementate
+1. **Cast espliciti** per tutte le chiamate Config::get()
+2. **Annotazioni PHPDoc** per type assertion
+3. **Validazione runtime** con is_array() check
+4. **Type safety** completa per tutti i metodi
+
+### XotData.php - Metodo Mancante Aggiunto
+
+### `phpstan_usage.md` — Utilizzo di PHPStan nel Progetto <nome progetto>
+
+# Utilizzo di PHPStan nel Progetto <nome progetto>
+
+## Esecuzione di PHPStan
+
+PHPStan deve essere eseguito dalla directory principale di Laravel. Il comando corretto è:
+
+```bash
+cd /path/to/laravel
+./vendor/bin/phpstan analyse -l 9 [percorso/al/modulo]
+```
+
+### Esempi di utilizzo
+
+Analizzare un singolo modulo:
+```bash
+./vendor/bin/phpstan analyse -l 9 Modules/Notify
+```
+
+Analizzare più moduli contemporaneamente:
+```bash
+
+### `phpstan_usage_root_symlink.md` — phpstan_usage_root_symlink
+
+phpstan-usage.md
+
+### `phpstanes-critical.md` — Correzioni PHPStan Critiche - Modulo Notify
+
+# Correzioni PHPStan Critiche - Modulo Notify
+
+## 🚨 Problemi Identificati
+
+### 1. ConfigHelper.php - Errori di Tipizzazione
+**File**: `Modules/Notify/app/Helpers/ConfigHelper.php`  
+**Errori**: 11 errori di type mismatch per array
+
+### 2. NotifyThemeableFactory.php - Metodo Mancante
+**File**: `Modules/Notify/database/factories/NotifyThemeableFactory.php`  
+**Errore**: `XotData::getProjectNamespace()` non esiste
+
+## 🔧 Soluzioni Implementate
+
+### ConfigHelper.php - Type Safety Enhancement
+Problemi di tipizzazione risolti con cast espliciti e validazione input.
+
+### XotData Enhancement  
+Aggiunto metodo `getProjectNamespace()` mancante in XotData per supportare factory dinamiche.
+
+
+### `phpstanes-implementation.md` — Implementazione Correzioni PHPStan - Modulo Notify
+
+# Implementazione Correzioni PHPStan - Modulo Notify
+
+## 🎯 Errori Risolti
+
+### ConfigHelper.php - Type Safety Enhancement
+**File**: `Modules/Notify/app/Helpers/ConfigHelper.php`
+**Errori risolti**: 11 errori di type mismatch
+
+#### Problemi Identificati
+1. **array_merge** con parametri `mixed` invece di `array`
+2. **Metodi ricorsivi** con type mismatch array
+3. **Config::get()** restituisce `mixed` ma metodi richiedono array tipizzati
+
+#### Soluzioni Implementate
+1. **Cast espliciti** per tutte le chiamate Config::get()
+2. **Annotazioni PHPDoc** per type assertion
+3. **Validazione runtime** con is_array() check
+4. **Type safety** completa per tutti i metodi
+
+### XotData.php - Metodo Mancante Aggiunto
+
+### `phpstanes.md` — 🔧 PHPStan Fixes - Modulo Notify - Gennaio 2025
+
+# 🔧 PHPStan Fixes - Modulo Notify - Gennaio 2025
+
+**Status**: ✅ COMPLETATO CON SUCCESSO
+**Errori Corretti**: 5 errori di sintassi method chaining
+
+## 📋 Panoramica Correzioni
+
+### ✅ **Errori Risolti**
+
+#### **1. BuildMailMessageAction.php - Method Chaining**
+- **File**: `app/Actions/BuildMailMessageAction.php`
+- **Linea**: 54
+- **Problema**: Sintassi method chaining non riconosciuta da PHPStan
+- **Soluzione**: Convertito a sintassi esplicita con assegnazioni separate
+
+**Prima (ERRATO):**
+```php
+$email = new MailMessage()
+    ->from($fromAddress, $fromName)
+    ->subject($subject)
+
+### `phpstans-resolution.md` — Notify Module - PHPStan Level 10 Errors Resolution Roadmap
+
+# Notify Module - PHPStan Level 10 Errors Resolution Roadmap
+
+## 📊 Stato Attuale
+
+**Data Analisi**: Gennaio 2025  
+**PHPStan Level**: 10  
+**Totale Errori**: 141 errori in 34 file  
+**Comando**: `./vendor/bin/phpstan analyse Modules/Notify --level=10`
+
+## 🎯 Obiettivo
+
+Ridurre gli errori PHPStan a **0** mantenendo la funzionalità esistente.
+
+## 📈 Distribuzione Errori per Tipo
+
+1. **argument.type**: 66 errori (46.8%) - Problemi con tipi degli argomenti
+2. **property.nonObject**: 19 errori (13.5%) - Accesso a proprietà su mixed
+3. **method.nonObject**: 15 errori (10.6%) - Chiamate a metodi su mixed
+4. **return.type**: 14 errori (9.9%) - Problemi con tipi di ritorno
+5. **staticMethod.notFound**: 9 errori (6.4%) - Metodi statici non trovati
+
+### `phpstans.md` — PHPStan Level 10 Errors Roadmap - Notify Module
+
+# PHPStan Level 10 Errors Roadmap - Notify Module
+
+**Modulo**: Notify  
+**Livello PHPStan**: 10  
+**Status**: 🧘 **IN ANALISI**
+
+---
+
+## 📊 Errori Identificati
+
+### Totale Errori: 4
+
+1. **`app/Factories/TelegramActionFactory.php`** (Linea 63)
+   - **Errore**: `Method create() should return TelegramProviderActionInterface but returns mixed`
+   - **Tipo**: `return.type`
+   - **Errore**: `Variable $instance in PHPDoc tag @var does not exist`
+   - **Tipo**: `varTag.variableNotFound`
+
+2. **`app/Factories/WhatsAppActionFactory.php`** (Linea 68)
+   - **Errore**: `Method create() should return WhatsAppProviderActionInterface but returns mixed`
+>>>>>>> laraxot/dev
 
 ### `plan.md` — Appointment Field Naming Correction Plan
 
@@ -14734,6 +22611,32 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 
+<<<<<<< HEAD
+=======
+### `product-launch-plan.md` — Notify - Product Launch Plan
+
+
+# Notify - Product Launch Plan
+
+> Piano di lancio. Modulo.
+> Launch readiness stimata: 60%.
+
+## Obiettivo del lancio
+
+Rilasciare **Notify** in modo controllato, misurabile e coerente con il suo ruolo: notifiche applicative multi-canale.
+
+## Audience interna
+
+- owner di modulo o tema
+- admin/operatori
+- sviluppatori che dipendono dal componente
+
+## Criteri di readiness
+
+- PRD e roadmap aggiornati
+- test critici verdi
+
+>>>>>>> laraxot/dev
 ### `product-requirements.md` — Product Requirements Document (PRD)
 
 
@@ -14757,6 +22660,124 @@ created: 2026-09-26
 ### Descrizione Breve
 Il modulo Notify fornisce un sistema di notifiche **multi-canale** unificato per l'ecosistema Laraxot. Supporta email, SMS, WhatsApp, Telegram e Firebase Cloud Messaging (FCM) con un'interfaccia comune per la gestione e l'invio.
 
+<<<<<<< HEAD
+=======
+### `product-roadmap.md` — Notify - Product Roadmap
+
+
+# Notify - Product Roadmap
+
+> Documento vivente. Modulo.
+> Maturita' stimata: 60% implementato, 40% gap residuo.
+
+## Visione di avanzamento
+
+Questo roadmap traduce il PRD in sequenza di rilascio per **Notify**, che nel progetto copre: notifiche applicative multi-canale.
+
+## Orizzonte 0-30 giorni
+
+- chiudere i gap P0 descritti in [PRD](prd.md)
+- riallineare codice, test e documentazione
+- rimuovere le ambiguita' tra stato reale e stato percepito
+
+## Orizzonte 30-90 giorni
+
+- consolidare test, osservabilita' e metriche
+- completare le superfici utente o admin critiche
+
+### `product-strategy.md` — Notify - Product Strategy
+
+
+# Notify - Product Strategy
+
+> Strategia prodotto. Modulo.
+> Allineamento strategico stimato: 60%.
+
+## Missione
+
+Portare **Notify** a uno stato in cui il progetto ottiene un vantaggio netto e misurabile su questa area: notifiche applicative multi-canale.
+
+## Problema da risolvere
+
+- chiarire il ruolo del componente nel sistema
+- evitare sovrapposizioni con altri moduli o temi
+- rendere il valore del componente esplicito e verificabile
+
+## Principi strategici
+
+- DRY: riuso prima di duplicare
+- KISS: superfici semplici e veritiere
+
+### `product_launch_plan.md` — Notify Module - Product Launch Plan
+
+
+# Notify Module - Product Launch Plan
+
+**Module:** Notify  
+**Version:** 1.0.0  
+**Last Updated:** March 12, 2026  
+**Owner:** Product Team
+
+---
+
+## Launch Objectives
+
+1. **Product:** Deploy email and in-app notifications
+2. **Delivery:** 95%+ delivery rate
+3. **Engagement:** 20%+ open rate
+4. **Preferences:** User controls available
+
+---
+
+## Pre-Launch Checklist
+
+### `product_roadmap.md` — Notify Module - Product Roadmap
+
+
+# Notify Module - Product Roadmap
+
+**Module:** Notify  
+**Version:** 1.0.0  
+**Last Updated:** March 12, 2026  
+**Owner:** Product Team  
+**Status:** In Development
+
+---
+
+title: "PRODUCT ROADMAP"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "PRODUCT ROADMAP"
+issues: []
+discussions: []
+## Vision Statement
+
+### `product_strategy.md` — Notify Module - Product Strategy
+
+
+# Notify Module - Product Strategy
+
+**Module:** Notify  
+**Version:** 1.0.0  
+**Last Updated:** March 12, 2026  
+**Owner:** Product Team
+
+---
+
+## Executive Summary
+
+The Notify module provides essential communication capabilities across multiple channels, enabling effective user engagement while respecting preferences and optimizing delivery.
+
+---
+
+## Market Analysis
+
+### TAM / SAM / SOM
+
+
+>>>>>>> laraxot/dev
 ### `progress-report.md` — 📊 FIXCITY PROJECT - PROGRESS REPORT
 
 
@@ -14773,14 +22794,98 @@ Il modulo Notify fornisce un sistema di notifiche **multi-canale** unificato per
 
 Il progetto **FixCity** ha comple
 
+<<<<<<< HEAD
 ## Contenuto fuso da `progress-report.md`
 
+=======
+
+
+
+
+
+### `progress_report.md` — 📊 FIXCITY PROJECT - PROGRESS REPORT
+
+
+# 📊 FIXCITY PROJECT - PROGRESS REPORT
+
+**Data Report**: 2025-01-01  
+**Fase Progetto**: Phase 2 - Core Features  
+**Versione**: 1.0.0-beta  
+**Status Generale**: 🚀 Progresso Eccellente!
+
+---
+
+title: "progress report"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "progress report"
+issues: []
+discussions: []
+## 🎯 Executive Summary
+
+
+### `project/COMMIT-MESSAGE.md` — feat: PHPStan MAX Level - Codice Produzione a 0 Errori
+
+
+# feat: PHPStan MAX Level - Codice Produzione a 0 Errori
+
+## Summary
+
+Raggiunto **0 errori PHPStan MAX Level** su tutto il codice di produzione (~1,500+ file).
+Tutti i 17 moduli sono ora completamente type-safe.
+
+## Changes
+
+### Type Safety Improvements
+
+- Added generic types to all `HasFactory` traits (~100 files)
+- Added template types to all `BaseModel` classes (16 files)
+- Added `@extends` annotations to all models (~80 files)
+- Added `@return` annotations to all array-returning methods (~500+ methods)
+- Removed invalid `@mixin IdeHelper*` annotations (81 files)
+
+### Configuration
+
+
+### `project/IMPROVEMENT-PLAN.md` — FixCity Improvement Plan - OpenViking + BMAD + GSD + Ralph Loop
+
+
+# FixCity Improvement Plan - OpenViking + BMAD + GSD + Ralph Loop
+
+**Created**: 2026-03-30  
+**Status**: ✅ **READY TO EXECUTE**  
+**Project**: FixCity Platform Improvement  
+
+---
+
+title: "IMPROVEMENT PLAN"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "IMPROVEMENT PLAN"
+issues: []
+discussions: []
+## 🎯 Executive Summary
+
+I've created a comprehensive **16-week improvement plan** for FixCity using the integrated AI agent workflow (OpenViking + BMAD + GSD + Ralph Loop).
+
+### `project/IMPROVEMENT-START-HERE.md` — ✅ FixCity Improvement Plan - START HERE
+
+
+# ✅ FixCity Improvement Plan - START HERE
+
+**URL**: http://ptv.local/it  
+>>>>>>> laraxot/dev
 **Date**: 2026-03-30  
 **Status**: ✅ **READY TO START**  
 **Timeline**: 17 settimane (4 mesi)
 
 ---
 
+<<<<<<< HEAD
 ## 🎯 Quick Start
 
 ### 1. Leggi i Documenti Principali
@@ -14791,6 +22896,170 @@ cat .planning/improvements/NOTIFY_IT_IMPROVEMENT_PLAN.md
 
 # Execution plan (515 righe)
 cat .planning/improvements/EXECUTION_PLAN.md
+=======
+title: "IMPROVEMENT START HERE"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "IMPROVEMENT START HERE"
+issues: []
+discussions: []
+## 🎯 Quick Start
+
+
+### `project/LARAVEL-DEBUGBAR-TROUBLESHOOTING.md` — Laravel Debugbar Troubleshooting Guide
+
+
+# Laravel Debugbar Troubleshooting Guide
+
+## Problem: Debugbar Not Showing
+
+### Root Cause Analysis
+
+The Laravel Debugbar (`fruitcake/laravel-debugbar`) was not displaying despite being properly installed and enabled because of **strict security headers** set by the custom `SecurityMiddleware` in the project.
+
+#### Specific Issues:
+
+1. **Content-Security-Policy (CSP)**: The CSP header set by `SecurityMiddleware` was blocking Debugbar's inline scripts and styles
+2. **X-Frame-Options: DENY**: This header prevented Debugbar from rendering in iframes
+3. **Debugbar routes not excluded**: Security headers were being applied to Debugbar asset routes
+
+### Configuration Status
+
+- **Package**: `fruitcake/laravel-debugbar` v3.16.5 (installed)
+- **APP_DEBUG**: `true` (enabled)
+- **DEBUGBAR_ENABLED**:
+
+### `project/NOTEBOOKLM-SETUP-COMPLETE.md` — NotebookLM Skill - Configuration & Usage Guide
+
+
+# NotebookLM Skill - Configuration & Usage Guide
+
+**Project**: Notify  
+**Skill Location**: `~/.claude/skills/notebooklm/`  
+**Status**: ✅ **INSTALLED & READY**  
+**Last Updated**: 2026-03-30
+
+---
+
+title: "NOTEBOOKLM SETUP COMPLETE"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "NOTEBOOKLM SETUP COMPLETE"
+issues: []
+discussions: []
+## Cos'è NotebookLM
+
+
+### `project/REQUIREMENTS.md` — REQUIREMENTS: FixCity Platform
+
+
+# REQUIREMENTS: FixCity Platform
+
+## Phase 2: Feature Expansion (Q1 2026) - CURRENT
+
+### Epic 2.1: Citizen Dashboard
+- [ ] Create Folio page `/my-tickets` (dynamic list of personal reports).
+- [ ] Personal statistics component (totals, solved vs open, trend charts).
+- [ ] Interactive ticket map (Leaflet.js integration, clusters).
+- [ ] Personal export (PDF monthly report, CSV data).
+
+### Epic 2.2: Multi-Channel Notifications
+- [ ] Email notification system (Blade Mailables, async queue).
+- [ ] SMS integration (Twilio/Nexmo).
+- [ ] PWA Push notifications.
+- [ ] Notification preferences (user settings).
+
+### Epic 2.3: Auto-Assignment System
+- [ ] Geographic zones management (Polygon geometry, Filament resource).
+- [ ] Auto-assignment logic (Job based on spatial queries).
+
+### `project/STATE.md` — STATE: FixCity Platform
+
+
+# STATE: FixCity Platform
+
+## Current Position
+- Date: 2026-03-30
+- Status: Phase 2 started.
+- Focus: Epic 2.1 (Citizen Dashboard).
+
+## Active Tasks
+- Initializing GSD & BMAD workflow.
+- Mapping existing frontend pages to dynamic components.
+
+## Blockers
+- None.
+
+## Decisions
+- Using Folio + Volt for the Citizen Dashboard.
+- Integrating Leaflet.js for maps.
+
+### `project/THEME-DETECTION-SYSTEM.md` — Theme Detection System - Notify Fila5
+
+
+# Theme Detection System - Notify Fila5
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
+
+**Project:** Notify Fila5
+**Date:** 2026-04-01
+**Status:** ✅ **Documented**
+**Priority:** 🔴 **Critical Architecture**
+
+---
+
+title: "THEME DETECTION SYSTEM"
+type: note
+tags: [documentation]
+created: 2026-09-26
+
+### `project/VITE-FIX-AND-EXECUTION-PLAN.md` — 🚀 Notify Improvement + Vite Fix - EXECUTION PLAN
+
+
+# 🚀 Notify Improvement + Vite Fix - EXECUTION PLAN
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
+
+**Date**: 2026-03-30  
+**Status**: ✅ **READY TO EXECUTE**  
+**AI Tools**: OpenViking + BMAD + GSD + Ralph Loop + NotebookLM + NotebookLM MCP
+
+---
+
+title: "VITE FIX AND EXECUTION PLAN"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+
+### `project/VITE_FIX_AND_EXECUTION_PLAN.md` — 🚀 Notify Improvement + Vite Fix - EXECUTION PLAN
+
+
+> **Aggiornato il 2026-11-12 — `npm run copy` non esiste più.** `public_html/themes/<Tema>` è un symlink a
+> `laravel/Themes/<Tema>/public` e `public_html/assets/<modulo>` a `laravel/Modules/<Modulo>/public`: dopo
+> `npm run build` il sito vede già la build. Le istruzioni di copia qui sotto sono storiche. Regola e motivi:
+> [public-html-symlink-assets.md](/laravel/Modules/Xot/docs/wiki/concepts/public-html-symlink-assets.md).
+
+# 🚀 Notify Improvement + Vite Fix - EXECUTION PLAN
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasci
+>>>>>>> laraxot/dev
 
 ### `project/commit-message.md` — feat: PHPStan MAX Level - Codice Produzione a 0 Errori
 
@@ -14861,6 +23130,7 @@ Its job is to make the current truth easy to find, easy to trust, and hard to du
 
 For every active documentation root, prefer exactly one canonical entrypoint:
 
+<<<<<<< HEAD
 ### `project/improvement-plan-2.md` — FixCity Improvement Plan - OpenViking + BMAD + GSD + Ralph Loop
 
 
@@ -14884,6 +23154,8 @@ discussions: []
 
 I've created a comprehensive **16-week improvement plan** for FixCity using the integrated AI agent workflow (OpenViking + BMAD + GSD + Ralph Loop).
 
+=======
+>>>>>>> laraxot/dev
 ### `project/improvement-plan.md` — FixCity Improvement Plan - OpenViking + BMAD + GSD + Ralph Loop
 
 
@@ -14907,6 +23179,7 @@ I've created a comprehensive **16-week improvement plan** for FixCity using the 
 | **TTFB** | 780ms | 200ms | -580ms (74% faster) |
 | **DB Queries/Page** | 87 | <10 | -77 (88% reduction) |
 
+<<<<<<< HEAD
 ### `project/improvement-start-here-2.md` — ✅ FixCity Improvement Plan - START HERE
 
 
@@ -14930,6 +23203,8 @@ discussions: []
 ## 🎯 Quick Start
 
 
+=======
+>>>>>>> laraxot/dev
 ### `project/improvement-start-here.md` — ✅ FixCity Improvement Plan - START HERE
 
 
@@ -14972,6 +23247,7 @@ Il gist collega il wiki persistente a uno strumento di ricerca locale (**[qmd](h
 | **Corpus modulare** (`docs/` per modulo/tema) | Dove vive la verità di dominio per quel modulo? | Team + policy esistenti |
 | **QMD** | Dove compare una parola 
 
+<<<<<<< HEAD
 ### `project/laravel-debugbar-troubleshooting-2.md` — Laravel Debugbar Troubleshooting Guide
 
 
@@ -14995,6 +23271,8 @@ The Laravel Debugbar (`fruitcake/laravel-debugbar`) was not displaying despite b
 - **APP_DEBUG**: `true` (enabled)
 - **DEBUGBAR_ENABLED**:
 
+=======
+>>>>>>> laraxot/dev
 ### `project/laravel-debugbar-troubleshooting.md` — Laravel Debugbar Troubleshooting Guide
 
 
@@ -15064,6 +23342,7 @@ tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
 
+<<<<<<< HEAD
 ### `project/notebooklm-setup-complete-2.md` — NotebookLM Skill - Configuration & Usage Guide
 
 
@@ -15087,6 +23366,8 @@ discussions: []
 ## Cos'è NotebookLM
 
 
+=======
+>>>>>>> laraxot/dev
 ### `project/notebooklm-setup-complete.md` — NotebookLM Skill - Configuration & Usage Guide
 
 
@@ -15133,6 +23414,7 @@ discussions: []
 La struttura del progetto segue una logica precisa:
 - **Modularità**: Ogni funzionalità è un modulo indipendente
 
+<<<<<<< HEAD
 ### `project/project-2.md` — PROJECT: FixCity Platform
 
 
@@ -15156,6 +23438,8 @@ Transform FixCity from a functional MVP to a national-scale enterprise-ready pla
 - Spatie Queueable Actions
 - OpenViking (Context DB)
 
+=======
+>>>>>>> laraxot/dev
 ### `project/qmd-local-docs-search.md` — QMD — ricerca locale su documentazione e note
 
 
@@ -15171,6 +23455,7 @@ Pipeline tipica (da upstream):
 
 - **BM25** full-text (SQLit
 
+<<<<<<< HEAD
 ### `project/requirements-2.md` — REQUIREMENTS: FixCity Platform
 
 
@@ -15194,6 +23479,8 @@ Pipeline tipica (da upstream):
 - [ ] Geographic zones management (Polygon geometry, Filament resource).
 - [ ] Auto-assignment logic (Job based on spatial queries).
 
+=======
+>>>>>>> laraxot/dev
 ### `project/requirements.md` — REQUIREMENTS: Notify Platform
 
 
@@ -15217,6 +23504,7 @@ Pipeline tipica (da upstream):
 - [ ] Geographic zones management (Polygon geometry, Filament resource).
 - [ ] Auto-assignment logic (Job based on spatial queries).
 
+<<<<<<< HEAD
 ### `project/roadmap-2.md` — ROADMAP: FixCity Platform
 
 
@@ -15261,6 +23549,8 @@ Pipeline tipica (da upstream):
 - Using Folio + Volt for the Citizen Dashboard.
 - Integrating Leaflet.js for maps.
 
+=======
+>>>>>>> laraxot/dev
 ### `project/state.md` — STATE: Notify Platform
 
 
@@ -15305,10 +23595,17 @@ Pipeline tipica (da upstream):
 |---|---|---|---|
 | `app_fila5_project` | 6 | 15 | 2026-04-09 |
 
+<<<<<<< HEAD
 ### `project/visual-comparison/homepage/action.md` — Homepage Visual Parity - Action Items
 
 
 # Homepage Visual Parity - Action Items
+=======
+### `project/theme-detection-system.md` — Theme Detection System - Notify Fila5
+
+
+# Theme Detection System - Notify Fila5
+>>>>>>> laraxot/dev
 
 > **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
 > arrivano nella document root con un symlink, non con una copia. Per il
@@ -15316,6 +23613,7 @@ Pipeline tipica (da upstream):
 > [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
 > Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
+<<<<<<< HEAD
 ## Current Status
 
 ### Reference: https://italia.github.io/design-comuni-pagine-statiche/sito/homepage.html
@@ -15383,6 +23681,20 @@ Make the local homepage (`http://127.0.0.1:8000/it/tests/homepage`) visually ide
 > [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
 > Le istruzioni di copia qui sotto sono lasci
 
+=======
+**Project:** Notify Fila5
+**Date:** 2026-04-01
+**Status:** ✅ **Documented**
+**Priority:** 🔴 **Critical Architecture**
+
+---
+
+## 🎯 Scopo
+
+Questo documento spiega il sistema di rilevamento del tema basato su `APP_URL` e il percorso di configurazione dinamico.
+
+
+>>>>>>> laraxot/dev
 ### `project-analysis-and-roadmap.md` — FixCity - Analisi Completa del Progetto e Roadmap
 
 
@@ -15406,6 +23718,7 @@ Make the local homepage (`http://127.0.0.1:8000/it/tests/homepage`) visually ide
 ### Tipologie di Segnalazioni Supportate
 
 
+<<<<<<< HEAD
 ### `project-roadmap-2.md` — 🗺️ FIXCITY - PROJECT ROADMAP COMPLETA
 
 
@@ -15429,6 +23742,8 @@ discussions: []
 
 **FixCity** è una piattaforma di civic engagement per la gestione delle segnalazioni urbane. Architettura **modular monolith** basata su Nwidart + Laraxot, con backend Filament 3.x e frontend Folio + Volt + Livewire 3.x.
 
+=======
+>>>>>>> laraxot/dev
 ### `project-roadmap.md` — ROADMAP PRINCIPALE - Progetto Fixcity
 
 
@@ -15448,6 +23763,32 @@ Creare una piattaforma digitale che connetta cittadini, amministrazioni pubblich
 - **Notifiche**: Aggiornamenti automatici via push, email e SMS
 - **Community**: Sistema di
 
+<<<<<<< HEAD
+=======
+### `project-status.md` — FixCity Platform - Project Status Report
+
+
+# FixCity Platform - Project Status Report
+
+**Data**: 2025-01-01  
+**Versione**: 1.0.0-alpha  
+**Status Generale**: 🟡 In Active Development
+
+## 📊 Overview Stato Moduli
+
+| Modulo | Status | Completamento | Priorità | Owner |
+|--------|--------|---------------|----------|-------|
+| **Fixcity** | 🟡 In Progress | 60% | 🔴 Critical | Business Team |
+| **User** | 🟢 Stable | 75% | 🔴 Critical | Security Team |
+| **Xot** | 🟢 Stable | 80% | 🔴 Critical | Core Team |
+| **Notify** | 🟡 In Progress | 50% | 🟠 High | Notification Team |
+| **Geo** | 🟢 Stable | 70% | 🟠 High | Infrastructure Team |
+| **UI** | 🟡 In Progress | 65% | 🟠 High | Frontend Team |
+| **Tenant** | 🟡 Planning | 40% | 🟠 High | Platform Team |
+| **Comment** | 🔴 Early | 30% | 🟡 Medium | Social Team |
+| **Rating** | 🔴 Early | 35% | 🟡 Medium 
+
+>>>>>>> laraxot/dev
 ### `project-structure.md` — Project Structure — Module **Notify**
 
 
@@ -15471,6 +23812,239 @@ Creare una piattaforma digitale che connetta cittadini, amministrazioni pubblich
 │   │   └── *.md
 │   ├── commands/                 # Comandi progettuali
 
+<<<<<<< HEAD
+=======
+### `project_completion_report.md` — Report di Completamento Progetto Fixcity
+
+
+# Report di Completamento Progetto Fixcity
+
+## Panoramica
+
+Il progetto Fixcity è stato completato con successo, implementando un sistema completo di gestione segnalazioni comunali con design system AGID e integrazione avanzata.
+
+## Componenti Completati
+
+### 1. Modulo Fixcity ✅
+- **API RESTful Complete**: Endpoint per gestione ticket, mappe, statistiche
+- **Sistema di Workflow**: Gestione stati e priorità delle segnalazioni
+- **Notifiche**: Sistema email e push notifications
+- **Cache**: Sistema di cache per performance ottimali
+- **Mappe**: Integrazione OpenStreetMap e Leaflet
+- **Servizi**: MapService, NotificationService, TicketService, etc.
+
+### 2. Tema Sixteen ✅
+- **Design System AGID**: Conformità completa alle linee guida
+- **Bootstrap Italia**: Integrazione framework ufficiale PA
+
+### `project_completion_status.md` — 🎯 FIXCITY - STATO COMPLETAMENTO PROGETTO
+
+
+# 🎯 FIXCITY - STATO COMPLETAMENTO PROGETTO
+
+**Data**: 2025-10-01
+**Status**: 🚧 IN CORSO - Documentazione 75% completata
+**Fase Corrente**: Q4 2025 - Feature Expansion
+
+---
+## ✅ LAVORO COMPLETATO OGGI
+
+### 📚 Documentazione Strategica
+- ✅ **ROADMAP_STATUS_SUMMARY.md** - Aggiornato a Q4 2025
+- ✅ **DOCUMENTATION_STATUS.md** - Stato completo documentazione
+- ✅ **DOCUMENTATION_INDEX.md** - Indice generale completo
+- ✅ **QUICK_START.md** - Guida rapida sviluppatori
+- ✅ **WORK_COMPLETED_2025-10-01.md** - Riepilogo aggiornamenti
+
+### 🎫 Modulo Fixcity (85% → 90%)
+- ✅ **ROADMAP_2025.md** - Aggiornato timeline Q4 2025-Q2 2026
+- ✅ **API.md** - Documentazione API completa (NEW)
+
+### `project_docs/AGID-IMPLEMENTATION-GUIDE.md` — 🚀 AGID Implementation Guide - Practical Developer Guide
+
+
+# 🚀 AGID Implementation Guide - Practical Developer Guide
+
+**Date**: 2025-10-02  
+**Target**: Developers implementing AGID-compliant features  
+**Difficulty**: Intermediate  
+**Estimated Time**: Follow step-by-step tutorials
+
+---
+
+title: "AGID IMPLEMENTATION GUIDE"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "AGID IMPLEMENTATION GUIDE"
+issues: []
+discussions: []
+## 📚 Table of Contents
+
+
+### `project_docs/COMPLETE-REFACTORING-ANALYSIS.md` — Complete Cyclomatic Complexity Refactoring Analysis
+
+
+# Complete Cyclomatic Complexity Refactoring Analysis
+
+**Date:** 2025-10-01  
+**Analyzer:** Super Mucca 🐮  
+**Status:** In Progress
+
+---
+
+title: "COMPLETE REFACTORING ANALYSIS"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "COMPLETE REFACTORING ANALYSIS"
+issues: []
+discussions: []
+## 📊 Executive Summary
+
+### Global Statistics (After Initial Refactoring)
+
+### `project_docs/DOCUMENTATION-STATUS.md` — 📚 DOCUMENTATION STATUS - Ottobre 2025
+
+
+# 📚 DOCUMENTATION STATUS - Ottobre 2025
+
+**Data Aggiornamento**: 2025-10-01  
+**Status Generale**: 🚧 IN CORSO - 65% completato  
+**Priorità**: ALTA  
+
+---
+
+title: "DOCUMENTATION STATUS"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "DOCUMENTATION STATUS"
+issues: []
+discussions: []
+## 🎯 EXECUTIVE SUMMARY
+
+Stato della documentazione del progetto Notify aggiornato a Ottobre 2025. La documentazione è in fase di
+
+### `project_docs/FINAL-REFACTORING-REPORT.md` — 🐮 Super Mucca - Final Refactoring Report
+
+
+# 🐮 Super Mucca - Final Refactoring Report
+
+**Project:** base_ptvx_fila5_mono  
+**Date:** 2025-10-01  
+**Analyzer:** Super Mucca 🐮  
+**Status:** ✅ **SUCCESSFULLY COMPLETED**
+
+---
+
+title: "FINAL REFACTORING REPORT"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "FINAL REFACTORING REPORT"
+issues: []
+discussions: []
+## 🎯 Executive Summary
+
+
+### `project_docs/FINAL-STATISTICS.md` — 📊 Final Project Statistics
+
+
+# 📊 Final Project Statistics
+
+**Project:** Notify - Base Fila4 Mono  
+**Date:** 2025-10-01 21:47  
+**Status:** ✅ COMPLETED WITH EXCELLENCE
+
+---
+
+title: "FINAL STATISTICS"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "FINAL STATISTICS"
+issues: []
+discussions: []
+## 🎯 Overall Achievement: 100%
+
+```
+
+### `project_docs/MISSION-ACCOMPLISHED.md` — 🎉 MISSION ACCOMPLISHED! 🏆
+
+
+# 🎉 MISSION ACCOMPLISHED! 🏆
+
+## Notify - Base Fila4 Mono
+### **PROGETTO COMPLETATO AL 100% CON ECCELLENZA 2025**
+
+**Data Completamento:** 2025-10-01 21:42  
+**Status:** ✅ **COMPLETATO CON SUCCESSO STRAORDINARIO**  
+**Certificazione:** 🏆 **EXCELLENCE 2025**
+
+---
+
+title: "MISSION ACCOMPLISHED"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "MISSION ACCOMPLISHED"
+issues: []
+discussions: []
+
+### `project_docs/QUALITY-DASHBOARD.md` — 📊 Quality Dashboard - Notify Project
+
+
+# 📊 Quality Dashboard - Notify Project
+
+**Last Updated:** 2025-10-01 21:35  
+**Status:** 🟢 Excellent
+
+---
+
+title: "QUALITY DASHBOARD"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "QUALITY DASHBOARD"
+issues: []
+discussions: []
+## 🎯 Overall Quality Score: **94.5%** (A+)
+
+```
+████████████████████████████████████████████████ 94.5%
+
+### `project_docs/SECURITY-CHECKLIST.md` — 🔒 Notify Security Checklist
+
+
+# 🔒 Notify Security Checklist
+
+**Status**: Production Ready
+
+---
+
+title: "SECURITY CHECKLIST"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "SECURITY CHECKLIST"
+issues: []
+discussions: []
+## 🎯 Security Compliance Overview
+
+- ✅ OWASP Top 10 2023 Compliance
+- ✅ GDPR Compliant
+- ✅ AGID Security Guidelines
+
+>>>>>>> laraxot/dev
 ### `project_docs/agid-implementation-guide.md` — 🚀 AGID Implementation Guide - Practical Developer Guide
 
 
@@ -15494,6 +24068,7 @@ Creare una piattaforma digitale che connetta cittadini, amministrazioni pubblich
 ---
 
 
+<<<<<<< HEAD
 ### `project_docs/architecture-2.md` — FixCity - Architecture Documentation
 
 
@@ -15516,6 +24091,30 @@ Modules/
 ├── Tenant/           # Multi-tenancy support
 ├── User/             # User management & authentication
 ├── Fixcity/          # Main application logic
+=======
+### `project_docs/agid_implementation_guide.md` — 🚀 AGID Implementation Guide - Practical Developer Guide
+
+
+# 🚀 AGID Implementation Guide - Practical Developer Guide
+
+**Date**: 2025-10-02  
+**Target**: Developers implementing AGID-compliant features  
+**Difficulty**: Intermediate  
+**Estimated Time**: Follow step-by-step tutorials
+
+---
+
+title: "agid implementation guide"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "agid implementation guide"
+issues: []
+discussions: []
+## 📚 Table of Contents
+
+>>>>>>> laraxot/dev
 
 ### `project_docs/complete-refactoring-analysis.md` — Complete Cyclomatic Complexity Refactoring Analysis
 
@@ -15649,6 +24248,7 @@ consolidamento seguendo le roadmap definite. Focus attuale: completamento docume
 
 ### 🏗️ **Moduli Core** (90% completati)
 
+<<<<<<< HEAD
 ### `project_docs/excellence-achievement.md` — 🏆 2025 Excellence Achievement Report
 
 
@@ -15672,6 +24272,77 @@ This comprehensive report documents the transformation of the Notify codebase in
 
 ---
 
+=======
+### `project_docs/documentation_status.md` — 📚 DOCUMENTATION STATUS - Ottobre 2025
+
+
+# 📚 DOCUMENTATION STATUS - Ottobre 2025
+
+**Data Aggiornamento**: 2025-10-01  
+**Status Generale**: 🚧 IN CORSO - 65% completato  
+**Priorità**: ALTA  
+
+---
+
+title: "documentation status"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "documentation status"
+issues: []
+discussions: []
+## 🎯 EXECUTIVE SUMMARY
+
+Stato della documentazione del progetto FixCity aggiornato a Ottobre 2025. La documentazione è in fase di
+
+### `project_docs/final-implementation-report-2025-10.md` — ✅ AGID Implementation - Final Report
+
+
+# ✅ AGID Implementation - Final Report
+
+**Date**: 2025-10-02T20:48:00+02:00  
+**Status**: **COMPLETATO & TESTATO** ✅  
+**Server**: Running without errors
+
+---
+
+title: "final implementation report 2025 10 02"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "final implementation report 2025 10 02"
+issues: []
+discussions: []
+## 🎯 Obiettivo Raggiunto
+
+**Implementazione completa AGID compliance per FixCity**
+
+### `project_docs/final-implementation-report.md` — ✅ AGID Implementation - Final Report
+
+
+# ✅ AGID Implementation - Final Report
+
+**Date**: 2025-10-02T20:48:00+02:00  
+**Status**: **COMPLETATO & TESTATO** ✅  
+**Server**: Running without errors
+
+---
+
+title: "final implementation report 2025 10 02"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "final implementation report 2025 10 02"
+issues: []
+discussions: []
+## 🎯 Obiettivo Raggiunto
+
+**Implementazione completa AGID compliance per FixCity**
+
+>>>>>>> laraxot/dev
 ### `project_docs/final-refactoring-report.md` — 🐮 Super Mucca - Final Refactoring Report
 
 
@@ -15718,6 +24389,55 @@ Successfully analyzed and refactored the entire codebase, reducing cyclomatic co
 ## �� Quality Metrics
 
 
+<<<<<<< HEAD
+=======
+### `project_docs/final_refactoring_report.md` — 🐮 Super Mucca - Final Refactoring Report
+
+
+# 🐮 Super Mucca - Final Refactoring Report
+
+**Project:** base_fixcity_fila5
+**Project:** base_ptvx_fila5
+**Date:** 2025-10-01
+**Analyzer:** Super Mucca 🐮
+**Status:** ✅ **SUCCESSFULLY COMPLETED**
+
+---
+## 🎯 Executive Summary
+
+### Mission Accomplished! 🚀
+
+Successfully analyzed and refactored the entire codebase, reducing cyclomatic complexity across all modules. The project now has **significantly improved code quality**, **better maintainability**, and **comprehensive test coverage**.
+
+---
+
+## 📊 Global Metrics - Before vs After
+
+
+### `project_docs/final_statistics.md` — 📊 Final Project Statistics
+
+
+# 📊 Final Project Statistics
+
+**Project:** FixCity - Base Fila4 Mono  
+**Project:** Notify - Base Fila4 Mono  
+**Date:** 2025-10-01 21:47  
+**Status:** ✅ COMPLETED WITH EXCELLENCE
+
+---
+
+title: "final statistics"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "final statistics"
+issues: []
+discussions: []
+## 🎯 Overall Achievement: 100%
+
+
+>>>>>>> laraxot/dev
 ### `project_docs/mission-accomplished.md` — 🎉 MISSION ACCOMPLISHED! 🏆
 
 
@@ -15741,6 +24461,55 @@ Successfully analyzed and refactored the entire codebase, reducing cyclomatic co
 
 ### ✅ Tutti gli Obiettivi Principali
 
+<<<<<<< HEAD
+=======
+### `project_docs/mission_accomplished.md` — 🎉 MISSION ACCOMPLISHED! 🏆
+
+
+# 🎉 MISSION ACCOMPLISHED! 🏆
+
+## FixCity - Base Fila4 Mono
+## Notify - Base Fila4 Mono
+### **PROGETTO COMPLETATO AL 100% CON ECCELLENZA 2025**
+
+**Data Completamento:** 2025-10-01 21:42  
+**Status:** ✅ **COMPLETATO CON SUCCESSO STRAORDINARIO**  
+**Certificazione:** 🏆 **EXCELLENCE 2025**
+
+---
+
+title: "mission accomplished"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "mission accomplished"
+issues: []
+
+### `project_docs/project_completion_certificate.md` — 🏆 PROJECT COMPLETION CERTIFICATE
+
+
+# 🏆 PROJECT COMPLETION CERTIFICATE
+
+## FixCity - Base Fila4 Mono
+## Notify - Base Fila4 Mono
+
+**Certificate of Excellence 2025**
+
+---
+
+title: "project completion certificate"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "project completion certificate"
+issues: []
+discussions: []
+## 📜 Official Certification
+
+
+>>>>>>> laraxot/dev
 ### `project_docs/quality/php-quality-tools.md` — 🔧 STRUMENTI QUALITÀ CODICE PHP - FIXCITY PLATFORM
 
 
@@ -15810,6 +24579,32 @@ Implementare un ecosistema completo di strumenti di qualità del codice per il p
 
 ### Code Complexity
 
+<<<<<<< HEAD
+=======
+### `project_docs/quality_dashboard.md` — 📊 Quality Dashboard - FixCity Project
+
+
+# 📊 Quality Dashboard - FixCity Project
+# 📊 Quality Dashboard - Notify Project
+
+**Last Updated:** 2025-10-01 21:35  
+**Status:** 🟢 Excellent
+
+---
+
+title: "quality dashboard"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "quality dashboard"
+issues: []
+discussions: []
+## 🎯 Overall Quality Score: **94.5%** (A+)
+
+```
+
+>>>>>>> laraxot/dev
 ### `project_docs/riepilogo-rifattorizzazione.md` — Riepilogo Rifattorizzazione Docs - DRY + KISS
 
 
@@ -15879,7 +24674,11 @@ Rifattorizzazione radicale di tutte le cartelle docs seguendo i principi **DRY +
 ### Convenzioni Naming
 - **Tutto in minuscolo**: File e cartelle solo in minuscolo
 
+<<<<<<< HEAD
 ### `project_docs/roadmaps/changelog-docs-update.md` — 📚 Docs Update Changelog – 2025-10-01
+=======
+### `project_docs/roadmaps/CHANGELOG-docs-update.md` — 📚 Docs Update Changelog – 2025-10-01
+>>>>>>> laraxot/dev
 
 
 # 📚 Docs Update Changelog – 2025-10-01
@@ -15902,6 +24701,136 @@ Rifattorizzazione radicale di tutte le cartelle docs seguendo i principi **DRY +
 
 ## Recomme
 
+<<<<<<< HEAD
+=======
+### `project_docs/roadmaps/FINAL-COMPLETION-REPORT.md` — 🏆 FINAL COMPLETION REPORT - FixCity 2025
+
+
+# 🏆 FINAL COMPLETION REPORT - FixCity 2025
+
+**Date**: 2025-10-01T21:48:00+02:00  
+**Mode**: 🐄⚡ SUPER MUCCA POWER  
+**Status**: ✅ **100% OBIETTIVI RAGGIUNTI**
+
+---
+
+title: "FINAL COMPLETION REPORT 2025 10 01"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "FINAL COMPLETION REPORT 2025 10 01"
+issues: []
+discussions: []
+## 🎉 MISSION ACCOMPLISHED
+
+Il progetto FixCity ha raggiunto **TUTTI GLI OBIETTIVI** per diventare la piattaforma civic tech migliore del 2025.
+
+### `project_docs/roadmaps/MODULES-VALIDATION-REPORT.md` — 🏆 MODULES VALIDATION REPORT - Multi-Module PHPStan Level 9
+
+
+# 🏆 MODULES VALIDATION REPORT - Multi-Module PHPStan Level 9
+
+**Date**: 2025-10-02T20:14:00+02:00  
+**Scope**: Fixcity + Cms Modules  
+**Validation Level**: PHPStan Level 9 (Maximum)  
+**Status**: ✅ **ALL MODULES VALIDATED**
+
+---
+
+title: "MODULES VALIDATION REPORT 2025 10 02"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "MODULES VALIDATION REPORT 2025 10 02"
+issues: []
+discussions: []
+## 📊 Executive Summary
+
+
+### `project_docs/roadmaps/PERFECT-COMPLETION-REPORT.md` — 🏆 PERFECT COMPLETION REPORT - FixCity 2025
+
+
+# 🏆 PERFECT COMPLETION REPORT - FixCity 2025
+
+**Date**: 2025-10-02T07:39:00+02:00  
+**Mode**: 🐄⚡ SUPER MUCCA CONTINUOUS POWER  
+**Status**: ✅ **100% VALIDATED & PERFECT**
+
+---
+
+title: "PERFECT COMPLETION REPORT 2025 10 02"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "PERFECT COMPLETION REPORT 2025 10 02"
+issues: []
+discussions: []
+## 🎯 Mission: Perfezione Assoluta
+
+Completamento finale con validazione PHPStan Level 9 + PHPMD + Pest tests per ogni file.
+
+### `project_docs/roadmaps/agid-analysis-implementation.md` — 🏛️ AGID Analysis & Implementation Report
+
+
+# 🏛️ AGID Analysis & Implementation Report
+
+**Date**: 2025-10-02T20:19:00+02:00  
+**Task**: Study design-comuni-pagine-statiche and implement missing features  
+**Status**: ✅ **ANALYSIS COMPLETE + COMPONENTS IMPLEMENTED**  
+**User Request**: *"studia a fondo design-comuni-pagine-statiche, documenta tutto, implementa le cose mancanti"*
+
+---
+
+title: "AGID ANALYSIS IMPLEMENTATION 2025 10 02"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "AGID ANALYSIS IMPLEMENTATION 2025 10 02"
+issues: []
+discussions: []
+## 📋 Executive Summary
+
+
+### `project_docs/roadmaps/changelog-docs-update.md` — changelog-docs-update
+
+
+> Questo file è stato rinominato in [changelog-docs-update.md](changelog-docs-update.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+
+### `project_docs/roadmaps/consolidated-report.md` — consolidated-report
+
+
+> Questo file è stato rinominato in [consolidated-report.md](consolidated-report.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+
+### `project_docs/roadmaps/final-completion-report.md` — final-completion-report
+
+
+> Questo file è stato rinominato in [final-completion-report.md](final-completion-report.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+
+### `project_docs/roadmaps/immediate-actions.md` — immediate-actions
+
+
+> Questo file è stato rinominato in [immediate-actions.md](immediate-actions.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+
+### `project_docs/roadmaps/modules-validation-report.md` — modules-validation-report
+
+
+> Questo file è stato rinominato in [modules-validation-report.md](modules-validation-report.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+
+### `project_docs/roadmaps/perfect-completion-report.md` — perfect-completion-report
+
+
+> Questo file è stato rinominato in [perfect-completion-report.md](perfect-completion-report.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+
+### `project_docs/roadmaps/progress-summary.md` — progress-summary
+
+
+> Questo file è stato rinominato in [progress-summary.md](progress-summary.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+
+>>>>>>> laraxot/dev
 ### `project_docs/roadmaps/roadmap-business.md` — 💼 ROADMAP BUSINESS - FIXCITY PLATFORM
 
 
@@ -16062,6 +24991,101 @@ project_docs/roadmaps/
 
 ### ✅ Implemented
 
+<<<<<<< HEAD
+=======
+### `project_docs/security_checklist.md` — 🔒 FixCity Security Checklist
+
+
+# 🔒 FixCity Security Checklist
+# 🔒 Notify Security Checklist
+
+**Status**: Production Ready
+
+---
+
+title: "security checklist"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "security checklist"
+issues: []
+discussions: []
+## 🎯 Security Compliance Overview
+
+- ✅ OWASP Top 10 2023 Compliance
+- ✅ GDPR Compliant
+
+### `project_overview.md` — 🏛️ FIXCITY - Civic Engagement Platform
+
+
+# 🏛️ FIXCITY - Civic Engagement Platform
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
+
+> **Piattaforma di segnalazione civica per la gestione intelligente dei disservizi urbani**
+
+---
+
+title: "project overview"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "project overview"
+issues: []
+
+### `project_roadmap.md` — 🗺️ FIXCITY - PROJECT ROADMAP COMPLETA
+
+
+# 🗺️ FIXCITY - PROJECT ROADMAP COMPLETA
+
+> **Data**: 2025-10-01
+> **Versione**: 2.0.0
+> **Maintainer**: Development Team
+
+---
+
+title: "project roadmap"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "project roadmap"
+issues: []
+discussions: []
+## 📊 EXECUTIVE SUMMARY
+
+**FixCity** è una piattaforma di civic engagement per la gestione delle segnalazioni urbane. Architettura **modular monolith** basata su Nwidart + Laraxot, con backend Filament 3.x e frontend Folio + Volt + Livewire 3.x.
+
+### `project_status.md` — FixCity Platform - Project Status Report
+
+
+# FixCity Platform - Project Status Report
+
+**Data**: 2025-01-01  
+**Versione**: 1.0.0-alpha  
+**Status Generale**: 🟡 In Active Development
+
+## 📊 Overview Stato Moduli
+
+| Modulo | Status | Completamento | Priorità | Owner |
+|--------|--------|---------------|----------|-------|
+| **Fixcity** | 🟡 In Progress | 60% | 🔴 Critical | Business Team |
+| **User** | 🟢 Stable | 75% | 🔴 Critical | Security Team |
+| **Xot** | 🟢 Stable | 80% | 🔴 Critical | Core Team |
+| **Notify** | 🟡 In Progress | 50% | 🟠 High | Notification Team |
+| **Geo** | 🟢 Stable | 70% | 🟠 High | Infrastructure Team |
+| **UI** | 🟡 In Progress | 65% | 🟠 High | Frontend Team |
+| **Tenant** | 🟡 Planning | 40% | 🟠 High | Platform Team |
+| **Comment** | 🔴 Early | 30% | 🟡 Medium | Social Team |
+| **Rating** | 🔴 Early | 35% | 🟡 Medium 
+
+>>>>>>> laraxot/dev
 ### `prompts/push.md` — AGGIORNAMENTO SESSIONE CORRENTE 2026-07-30 (Final execution — continuation 2):
 
 
@@ -16116,6 +25140,78 @@ interface SmsActionContract
     public function execute(SmsData $smsData): array;
 }
 
+<<<<<<< HEAD
+=======
+### `provider-contracts-naming.md` — Convenzioni di Naming per i Contracts
+
+
+# Convenzioni di Naming per i Contracts 
+
+## Regola Fondamentale
+
+Nel sistema , tutte le interfacce (interfaces) devono seguire queste convenzioni di naming:
+Nel sistema <nome progetto>, tutte le interfacce (interfaces) devono seguire queste convenzioni di naming:
+
+1. **Suffisso `Contract` e non `Interface`**:
+   - ✅ CORRETTO: `SmsProviderContract`
+   - ❌ ERRATO: `SmsProviderInterface` o `SmsActionInterface`
+
+2. **Naming Semantico**:
+   - Il nome deve descrivere il ruolo/responsabilità dell'interfaccia
+   - Utilizzare nomi precisi che denotano comportamenti (es. `CanSendSms`, `ProcessesSms`)
+   - Evitare nomi generici come `SmsInterface`
+
+3. **Collocazione delle Interfacce**:
+   - Tutte le interfacce devono essere posizionate nella directory principale `app/Contracts/`
+   - ✅ CORRETTO: `M
+
+### `provider_actions_architecture.md` — Architettura delle Azioni dei Provider in Notify
+
+
+# Architettura delle Azioni dei Provider in Notify
+
+## Struttura e Principi Fondamentali
+
+Le azioni dei provider in Notify seguono il pattern di Spatie Queueable Actions e sono progettate per supportare molteplici provider mantenendo un'interfaccia comune e consistente.
+
+### 1. Interfaccia Comune
+
+Tutte le azioni di invio SMS devono implementare `SmsProviderActionInterface` per garantire un'interfaccia unificata:
+
+```php
+interface SmsProviderActionInterface
+{
+    public function execute(SmsData $smsData): array;
+}
+```
+
+Questo assicura che qualsiasi client possa utilizzare qualsiasi provider senza modificare il codice di utilizzo.
+
+
+### `provider_contracts_naming.md` — Convenzioni di Naming per i Contracts
+
+
+# Convenzioni di Naming per i Contracts 
+
+## Regola Fondamentale
+
+Nel sistema SaluteOra, tutte le interfacce (interfaces) devono seguire queste convenzioni di naming:
+
+1. **Suffisso `Contract` e non `Interface`**:
+   - ✅ CORRETTO: `SmsProviderContract`
+   - ❌ ERRATO: `SmsProviderInterface` o `SmsActionInterface`
+
+2. **Naming Semantico**:
+   - Il nome deve descrivere il ruolo/responsabilità dell'interfaccia
+   - Utilizzare nomi precisi che denotano comportamenti (es. `CanSendSms`, `ProcessesSms`)
+   - Evitare nomi generici come `SmsInterface`
+
+3. **Collocazione delle Interfacce**:
+   - Tutte le interfacce devono essere posizionate nella directory principale `app/Contracts/`
+   - ✅ CORRETTO: `Modules\Notify\Contracts\SmsProviderContract`
+   - ❌ ERRATO: `Modules\Notify\Contracts\SMS\SmsActio
+
+>>>>>>> laraxot/dev
 ### `providers/xotbaseserviceprovider.md` — XotBaseServiceProvider
 
 
@@ -16168,7 +25264,11 @@ with psr-4 autoloading standard (rule: Modules\Notify\ => ./Modules/Notify/app).
 # Fix Namespace PSR-4 - Modulo Notify
 
 > **Versione**: 1.0  
+<<<<<<< HEAD
 > **Ultima modifica**: Vedi [CHANGELOG.md](./CHANGELOG.md)
+=======
+> **Ultima modifica**: Vedi [CHANGELOG.md](./CHANGELOG.MD)
+>>>>>>> laraxot/dev
 
 **Problema**: Namespace con `\App\` viola convenzione Laraxot  
 **Severità**: 🟡 Media (warning autoload, non blocca app)
@@ -16187,9 +25287,12 @@ does not comply with psr-4 autoloading standard
 
 ### `purpose.md` — Notify — perche' esiste
 
+<<<<<<< HEAD
   # DA CREARE — `gh` non autenticato: mai numeri inventati.
   # gh issue create --repo provtv/module_notify_fila5 --title "<argomento del file>"
   # DA CREARE — vedi sopra.
+=======
+>>>>>>> laraxot/dev
 
 # Notify — perche' esiste
 
@@ -16208,6 +25311,17 @@ does not comply with psr-4 autoloading standard
 
 ## Perche' e' piu' importante di quanto sembri
 
+<<<<<<< HEAD
+=======
+In una pubblica amministrazione la comunicazione **e' parte del provvedimento**. Una
+valutazione non comunicata non produce effetti; un termine decorre dalla
+
+### `push-notifications.md` — Push Notifications
+
+
+# Push Notifications
+
+>>>>>>> laraxot/dev
 ### `qmd-setup.md` — QMD Setup per Module **Notify**
 
 
@@ -16231,6 +25345,7 @@ qmd search "<topic>" -c notify
 \`\`\`bash
 qmd search "<topic>"
 
+<<<<<<< HEAD
 ### `quality/phpmd-analysis.md` — PHPMD Analysis - Modulo Notify
 
 
@@ -16254,6 +25369,8 @@ Avoid variables with short names like $as. Configured minimum length is 3.
 **Analisi Filosofica:**
 
 
+=======
+>>>>>>> laraxot/dev
 ### `quality-audit.md` — Audit di qualita — modulo Notify
 
 
@@ -16388,6 +25505,32 @@ composer require spatie/laravel-queueable-action
 
 ## Definizione di Action
 
+<<<<<<< HEAD
+=======
+### `quick_start.md` — 🚀 FIXCITY - GUIDA RAPIDA SVILUPPATORI
+
+
+# 🚀 FIXCITY - GUIDA RAPIDA SVILUPPATORI
+
+**Versione**: 1.0
+**Data**: 2025-10-01
+**Target**: Sviluppatori che iniziano a lavorare su FixCity
+
+---
+## 📋 PREREQUISITI
+
+### Software Richiesto
+- **PHP**: 8.3+
+- **Composer**: 2.x
+- **Node.js**: 20.x LTS
+- **NPM/Yarn**: Latest
+- **Database**: PostgreSQL 15+ (o SQLite per sviluppo)
+- **Redis**: 7.x (opzionale, per cache e queue)
+
+### Conoscenze Richieste
+- Laravel 11.x
+
+>>>>>>> laraxot/dev
 ### `qwen.md` — Qwen Added Memories (Modular)
 
 
@@ -16402,9 +25545,71 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [Progetto Design Comuni](./.agents/docs/main-rules/qwen-design-comuni.md)
 - [Tema & Vite](./.agents/docs/main-rules/qwen-theme-vite.md)
 - [Architettura](./.agents/docs/main-rules/qwen-architecture.md)
+<<<<<<< HEAD
 - [Regole Critiche](ai-agents/qwen-critical-rules.md): body plain, header parity, stepper responsive, multilingual
 - [Filament Wizard Rule](./laravel/Modules/Fixcity/docs/filament-wizard-rule.md): NO Blade step management, use Filament Wizard Schema
 - [Module Boundary Philosophy](./laravel/Modules/Fixcity/d
+=======
+- [Regole Critiche](./.agents/docs/main-rules/qwen-critical-rules.md) — body plain, header parity, stepper responsive, multilingual
+- [Filament Wizard Rule](./laravel/Modules/Fixcity/docs/filament-wizard-rule.md) — NO Blade step management, use Filament Wizard Schema
+- [Module Boundary Philosophy](./laravel
+
+### `ralph_loop_execution.md` — 🚀 Ralph Loop Execution Log - Homepage Bootstrap Italia Fix
+
+
+# 🚀 Ralph Loop Execution Log - Homepage Bootstrap Italia Fix
+
+## Session: 2026-03-31
+## Goal: Allineare homepage FixCity a Bootstrap Italia reference
+
+---
+
+title: "ralph loop execution"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "ralph loop execution"
+issues: []
+discussions: []
+## Iteration 1: Header Slim Component
+
+### Task
+Creare componente `header-slim.blade.php` conforme a Bootstrap Italia
+
+### `readme_analisi_duplicati.md` — 🐄 Analisi Metodi Duplicati - Guida Rapida
+
+
+# 🐄 Analisi Metodi Duplicati - Guida Rapida
+
+## 📍 Dove Trovare i Documenti
+
+### Documento Master
+**Location**: `/docs/ANALISI_METODI_DUPLICATI_MASTER.md`
+
+Questo è il documento PRINCIPALE con:
+- ✅ Analisi REALE basata su dati estratti dal codice
+- ✅ Esempi concreti dai file effettivi
+- ✅ Statistiche verificate (578 LOC BaseModel, 64 List files, etc.)
+- ✅ ROI calcolato con dati reali
+- ✅ Piano di implementazione dettagliato
+
+### Copie nei Moduli
+Ogni modulo ha una copia in `Modules/{ModuleName}/docs/metodi_duplicati_analisi.md`:
+
+- `Modules/AI/docs/metodi_duplicati_analisi.md`
+- `Modules/Activity/docs/metodi_duplicati_analisi.md`
+
+### `real-time-messaging.md` — Real-time Messaging
+
+
+# Real-time Messaging
+
+### `redundancy-analysis.md` — redundancy-analysis
+
+
+Redundancy analysis available: docs/analysis/redundancies/summary.md
+>>>>>>> laraxot/dev
 
 ### `redundancy-audit.md` — Notify redundancy audit 2026-05-21
 
@@ -16447,7 +25652,39 @@ abstract class BaseModel extends Model implements HasMedia
 }
 
 
+<<<<<<< HEAD
 ### `ref-struct-2.md` — Ref Struct
+=======
+### `redundancy_analysis.md` — redundancy_analysis
+
+
+Redundancy analysis available: docs/analysis/redundancies/summary.md
+
+### `ref-struct.md` — ref-struct
+
+
+<body>
+ <div class="skiplink">
+  <a class="visually-hidden-focusable" href="#main-container">
+   Vai ai contenuti
+  </a>
+  <a class="visually-hidden-focusable" href="#footer">
+   Vai al
+        footer
+  </a>
+ </div>
+ <!-- /skiplink -->
+ <header class="it-header-wrapper" data-bs-target="#header-nav-wrapper" style="">
+  <div class="it-header-slim-wrapper">
+   <div class="container">
+    <div class="row">
+     <div class="col-12">
+      <div class="it-header-slim-wrapper-content">
+       <a aria-label="Vai al portale {Nome della Regione} - link esterno - apertura nuova scheda" class="d-lg-block navbar-brand" href="#" target="_blank" title="Vai al portale {Nome della Regione}">
+        Nome della Regione
+
+### `ref_struct.md` — Ref Struct
+>>>>>>> laraxot/dev
 
 
 # Ref Struct
@@ -16479,7 +25716,11 @@ abstract class BaseModel extends Model implements HasMedia
 La cartella `docs/` del modulo Notify viola massivamente i principi DRY/KISS:
 
 ### Violazioni DRY (Don't Repeat Yourself)
+<<<<<<< HEAD
 - **File duplicati**: `analisi-completa.md` e `analisi-completa-3.md`
+=======
+- **File duplicati**: `analisi-completa.md` e `analisi_completa.md`
+>>>>>>> laraxot/dev
 - **Contenuto ripetuto**: 8+ file `analisi-dettagliata-X.md` con contenuti sovrapposti
 - **Naming inconsistente**: Mix di trattini e underscore per stesso contenuto
 - **Documentazione frammentata**: Informazioni sparse in decine di file
@@ -16488,7 +25729,11 @@ La cartella `docs/` del modulo Notify viola massivamente i principi DRY/KISS:
 - **Complessità inutile**: 200+ file per documentare un singolo modulo
 - **Navigazione confusa**: Impossibile trovare informazioni specifiche
 - **Manutenzione complessa**: Aggiornamenti richiedono modifiche multiple
+<<<<<<< HEAD
 - **Cognitive overload
+=======
+- **Cognitive overload**
+>>>>>>> laraxot/dev
 
 ### `refactor-planry-kiss.md` — Piano di Refactor DRY/KISS - Documentazione Modulo Notify
 
@@ -16499,7 +25744,11 @@ La cartella `docs/` del modulo Notify viola massivamente i principi DRY/KISS:
 La cartella `docs/` del modulo Notify viola massivamente i principi DRY/KISS:
 
 ### Violazioni DRY (Don't Repeat Yourself)
+<<<<<<< HEAD
 - **File duplicati**: `analisi-completa.md` e `analisi-completa-3.md`
+=======
+- **File duplicati**: `analisi-completa.md` e `analisi_completa.md`
+>>>>>>> laraxot/dev
 - **Contenuto ripetuto**: 8+ file `analisi-dettagliata-X.md` con contenuti sovrapposti
 - **Naming inconsistente**: Mix di trattini e underscore per stesso contenuto
 - **Documentazione frammentata**: Informazioni sparse in decine di file
@@ -16508,7 +25757,11 @@ La cartella `docs/` del modulo Notify viola massivamente i principi DRY/KISS:
 - **Complessità inutile**: 200+ file per documentare un singolo modulo
 - **Navigazione confusa**: Impossibile trovare informazioni specifiche
 - **Manutenzione complessa**: Aggiornamenti richiedono modifiche multiple
+<<<<<<< HEAD
 - **Cognitive overload
+=======
+- **Cognitive overload**
+>>>>>>> laraxot/dev
 
 ### `refactoring/extract-method-pattern.md` — 🧘 Pattern: Extract Method (Clean Code)
 
@@ -16579,6 +25832,32 @@ This report documents the successful refactoring of `SendRecordNotificationActio
 - **Status**: ✅ PASSED
 
 
+<<<<<<< HEAD
+=======
+### `refactoring/send-notification-bulk-action.md` — Send Notification Bulk Action - DRY Refactoring
+
+
+# Send Notification Bulk Action - DRY Refactoring
+
+**Status**: 🚧 In Progress
+**Date**: 2025-01-18
+**Priority**: 🔴 High (Clean Code + Reusability)
+
+## Problem Statement
+
+### Business Requirement
+
+Allow sending multi-channel notifications (Email, SMS, WhatsApp) to multiple selected records using customizable mail templates.
+
+### Current Gap
+
+No reusable BulkAction exists for this common pattern. Each resource would need to implement this logic separately, violating DRY.
+
+## Philosophical Analysis
+
+### Why This Matters
+
+>>>>>>> laraxot/dev
 ### `refactoring/zen-strategy.md` — 🧘 Zen Seasonal Strategy - Notify & Xot
 
 
@@ -16645,6 +25924,78 @@ This document summarizes the refactoring of the notification bulk action system 
 
 ### After Refactoring  
 
+<<<<<<< HEAD
+=======
+### `refactoring_basemodel_analisi.md` — 📋 ANALISI REFACTORING BASEMODEL - Eliminazione Duplicazioni
+
+
+# 📋 ANALISI REFACTORING BASEMODEL - Eliminazione Duplicazioni
+
+**Data Analisi**: 2025-10-15
+**Basato su**: Analisi Super Cow Edition 🐮⚡
+**ROI Opportunità**: 517,275%
+**Linee Eliminabili**: ~8,868
+
+---
+
+title: "refactoring basemodel analisi"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "refactoring basemodel analisi"
+issues: []
+discussions: []
+## 🎯 Domanda Iniziale
+
+
+### `refactoring_basemodel_report.md` — 🎉 REFACTORING BASEMODEL - REPORT FINALE
+
+
+# 🎉 REFACTORING BASEMODEL - REPORT FINALE
+
+**Data Completamento**: 15 Ottobre 2025, 09:23 UTC+2  
+**Durata**: ~15 minuti  
+**Status**: ✅ COMPLETATO CON SUCCESSO
+
+---
+
+title: "refactoring basemodel report"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "refactoring basemodel report"
+issues: []
+discussions: []
+## 📊 RISULTATI
+
+### Moduli Refactorati
+
+### `refactoring_completato.md` — 🐄✨ REFACTORING BASEMODEL - COMPLETATO! ✨🐄
+
+
+# 🐄✨ REFACTORING BASEMODEL - COMPLETATO! ✨🐄
+
+**Data:** 2025-10-15  
+**Tempo Totale:** 62 minuti  
+**Status:** ✅ **FASE 1 COMPLETATA CON SUCCESSO**
+
+---
+
+title: "refactoring completato"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "refactoring completato"
+issues: []
+discussions: []
+## 🎯 RISULTATI FINALI
+
+### Statistiche Precise
+
+>>>>>>> laraxot/dev
 ### `regole-critiche/test-naming-pascalcase.md` — Regola Critica: Naming File Test - PascalCase Obbligatorio
 
 
@@ -16734,6 +26085,55 @@ La configurazione usa semantic-release con Conventional Commits, changelog, GitH
 
 - ❌ **Over-engineering**: Azione separata per logica semplice (determinazione periodo s
 
+<<<<<<< HEAD
+=======
+### `report-finale-super-mucca.md` — 🐄✨ REPORT FINALE - SUPER MUCCA LIVELLO INFINITO ✨🐄
+
+
+# 🐄✨ REPORT FINALE - SUPER MUCCA LIVELLO INFINITO ✨🐄
+
+**Data:** 2025-10-15  
+**Durata Totale:** 9 ore  
+**Status:** ✅ **MISSIONE COMPLETATA AL 100%**
+
+---
+
+## 🎯 OBIETTIVO INIZIALE
+
+Tu hai chiesto:
+1. ✅ Aumentare confidenza al livello dio + super mucca
+2. ✅ Studiare tutte le cartelle docs dei moduli e temi
+3. ✅ Analizzare come rendere più DRY e KISS ogni modulo
+4. ✅ Creare file .md in ogni docs di modulo/tema
+5. ✅ Controllare tutto con PHPStan level max
+
+---
+
+
+### `report-finale.md` — 📊 Report Finale - FixCity Sixteen Theme
+
+
+# 📊 Report Finale - FixCity Sixteen Theme
+
+## 🎯 Obiettivo Completato
+Creazione pagine mancanti per il tema Sixteen (FixCity) utilizzando metodologie avanzate (GSD, Ralph Loop, BMAD, OpenVikings, NotebookLM).
+
+---
+
+## 📈 Risultati
+
+### Pagine Create in Questa Sessione: **15**
+
+#### 1. Istituzionali (8)
+| # | Pagina | Route | File |
+|---|--------|-------|------|
+| 1 | Cultura | `/it/cultura` | `pages/cultura/index.blade.php` |
+| 2 | Sport | `/it/sport` | `pages/sport/index.blade.php` |
+| 3 | Famiglia | `/it/famiglia` | `pages/famiglia/index.blade.php` |
+| 4 | Lavoro | `/it/lavoro` | `pages/lavoro/index.blade.php` |
+| 5 | Ambiente | `/it/ambiente` | `pages/ambiente/index.blade.php` |
+
+>>>>>>> laraxot/dev
 ### `report.md` — Report
 
 
@@ -16748,7 +26148,57 @@ La configurazione usa semantic-release con Conventional Commits, changelog, GitH
          'thecodingmachine/safe' library.                                                                            
          🪪  theCodingMachineSafe.class               
 
+<<<<<<< HEAD
 ### `reports/bugfix-report.md` — Bug Fix Report - 2025-01-14
+=======
+### `report_finale.md` — 📊 Report Finale - FixCity Sixteen Theme
+
+
+# 📊 Report Finale - FixCity Sixteen Theme
+
+## 🎯 Obiettivo Completato
+Creazione pagine mancanti per il tema Sixteen (FixCity) utilizzando metodologie avanzate (GSD, Ralph Loop, BMAD, OpenVikings, NotebookLM).
+
+---
+
+title: "report finale"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "report finale"
+issues: []
+discussions: []
+## 📈 Risultati
+
+### Pagine Create in Questa Sessione: **15**
+
+
+### `report_finale_super_mucca.md` — 🐄✨ REPORT FINALE - SUPER MUCCA LIVELLO INFINITO ✨🐄
+
+
+# 🐄✨ REPORT FINALE - SUPER MUCCA LIVELLO INFINITO ✨🐄
+
+**Data:** 2025-10-15  
+**Durata Totale:** 9 ore  
+**Status:** ✅ **MISSIONE COMPLETATA AL 100%**
+
+---
+
+title: "report finale super mucca"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "report finale super mucca"
+issues: []
+discussions: []
+## 🎯 OBIETTIVO INIZIALE
+
+Tu hai chiesto:
+
+### `reports/BUGFIX-REPORT.md` — Bug Fix Report - 2025-01-14
+>>>>>>> laraxot/dev
 
 
 # Bug Fix Report - 2025-01-14
@@ -16771,6 +26221,170 @@ Il metodo `currentTeam()` conteneva logica che:
 1. Tentava di creare automaticamente un personal team durante un getter
 2. Chiamava `switchTeam()` che a sua volta chiamava `save()`
 
+<<<<<<< HEAD
+=======
+### `reports/DOCUMENTATION-UPDATE-COMPLETE.md` — ✅ FixCity Documentation Update - COMPLETE
+
+
+# ✅ FixCity Documentation Update - COMPLETE
+
+**Date**: 2026-03-30  
+**Status**: ✅ **COMPLETE**  
+**Document Root**: `public_html/` confirmed and documented
+
+---
+## Executive Summary
+
+All documentation has been updated to correctly reflect `public_html/` as the document root for FixCity. Master indices created for modules and themes following DRY + KISS principles.
+
+---
+
+## What Was Done
+
+### 1. Master Indices Created ✅
+
+#### Modules Master Index
+**File**: `laravel/Modules/docs/README.md` (6KB, 180 lines)
+
+### `reports/FINAL-DOCUMENTATION-REPORT.md` — ✅ FixCity Documentation Update - FINAL REPORT
+
+
+# ✅ FixCity Documentation Update - FINAL REPORT
+
+**Date**: 2026-03-30  
+**Status**: ✅ **COMPLETE**  
+**Document Root**: `public_html/` confirmed and documented  
+
+---
+## 🎯 What Was Accomplished
+
+### 1. Document Root Clarified ✅
+
+**CRITICAL**: The document root for FixCity is **`public_html/`**
+
+```
+base_fixcity_fila5/
+├── public_html/          # ✅ DOCUMENT ROOT (web server points here)
+│   ├── index.php        # Entry point
+│   ├── assets/          # Public assets
+│   ├── css/             # Public CSS
+
+### `reports/FINAL-SUCCESS-REPORT.md` — ✅ FINAL SUCCESS REPORT - All GitHub Actions Fixed
+
+
+# ✅ FINAL SUCCESS REPORT - All GitHub Actions Fixed
+
+> **Date**: 2026-03-13  
+> **Status**: ✅ **ALL FIXED**  
+> **Agent**: @marco76tv
+
+---
+## 🎯 Mission Accomplished
+
+TUTTE le GitHub Actions critiche sono ora **FUNZIONANTI**:
+
+| Workflow | Status | Fixed By |
+|----------|--------|----------|
+| **Sync Remote Repo** | ✅ SUCCESS | Fixed paths, added functions |
+| **Sync Subtrees** | ✅ SUCCESS | Working |
+| **Semantic Versioning** | ✅ SUCCESS | Working |
+
+---
+
+
+### `reports/TASK-COMPLETE-GIT-PUSHED.md` — ✅ Task Complete - Git Commit & Push Executed
+
+
+# ✅ Task Complete - Git Commit & Push Executed
+
+> **Date**: 2026-03-13  
+> **Status**: ✅ **COMPLETE AND PUSHED**  
+> **Commits**: 3 new commits on dev branch
+
+---
+## 🎯 What Was Done
+
+### Commit #1: GitHub Action for Subtree Sync
+
+**Commit**: `64b05730` → `ae920e7c`  
+**Message**: "Add GitHub Action for subtree sync"
+
+**Files**:
+- ✅ `.github/workflows/sync-subtrees.yml`
+- ✅ `AGENTS.md` (updated)
+
+---
+
+### `reports/THEME-DOCUMENTATION-UPDATE-COMPLETE.md` — Theme Documentation Update - Complete
+
+
+# Theme Documentation Update - Complete
+
+**Date**: March 30, 2026  
+**Task**: Update all documentation with correct theme information  
+**Principles**: DRY + KISS
+
+## ✅ Completed Deliverables
+
+### 1. Theme Context Document
+- **File**: `.planning/THEME_CONTEXT.md`
+- **Purpose**: Single source of truth for theme configuration
+- **Contents**:
+  - Active theme: Sixteen
+  - Domain: fixcity.local
+  - Config path: `laravel/config/localhost/xra.php`
+  - Theme detection logic
+  - Configuration change instructions
+
+### 2. Master Module Index Updated
+
+### `reports/THEME-UPDATE-FINAL-REPORT.md` — ✅ FixCity Theme & Documentation Update - COMPLETE
+
+
+# ✅ FixCity Theme & Documentation Update - COMPLETE
+
+**Date**: 2026-03-30  
+**Status**: ✅ **COMPLETE** (conflicts da risolvere)  
+**Theme**: Sixteen ✅  
+**Domain**: fixcity.local  
+
+---
+## 🎯 Configuration Summary
+
+### Theme Detection Logic
+
+```
+APP_URL: http://fixcity.local
+    ↓ (remove protocol, www)
+Domain: fixcity.local
+    ↓ (explode by ".", reverse, join by "/")
+Config: local/fixcity/xra.php
+    ↓ (read pub_theme key)
+
+### `reports/TRANSLATION-AUDIT-SUMMARY.md` — FixCity Translation Audit - Execution Summary
+
+
+# FixCity Translation Audit - Execution Summary
+
+**Date:** 2026-03-30  
+**Status:** ✅ Complete  
+**Next Phase:** Migration & Quality Improvement
+
+---
+## Mission Accomplished
+
+Comprehensive Italian translation audit completed for FixCity urban issue management platform.
+
+---
+
+## Deliverables Created
+
+### 1. Translation Audit Report ✅
+**File:** `.planning/improvements/P0.3-translation-audit.md`  
+**Lines:** 350+  
+**Contents:**
+
+>>>>>>> laraxot/dev
 ### `reports/daily/daily-progress-report.md` — 📊 Daily Progress Report - 2026-03-13
 
 # 📊 Daily Progress Report - 2026-03-13
@@ -16794,6 +26408,7 @@ Oggi ho completato un'ampia opera di miglioramento della documentazione, pulizia
 
 **Status**: ✅ Complete
 
+<<<<<<< HEAD
 ### `reports/document-root-update-summary.md` — Documentation Update Summary - public_html Document Root
 
 
@@ -16983,6 +26598,11 @@ Comprehensive Italian translation audit completed for FixCity urban issue manage
 
 # Repos
 
+=======
+### `repos.md` — repos
+
+
+>>>>>>> laraxot/dev
 -------------------------------------------------------------
 Add Simple Facet Filtering in Your Laravel Applications
 https://codebrisk.com/blog/add-simple-facet-filtering-in-your-laravel-applications
@@ -17005,12 +26625,19 @@ https://www.mailcoach.app/resources/blog/using-the-mailcoach-markdown-editor-in-
 * [repositories.md](repositories.md)
 * [repositories.md](../../../notify/docs/repositories.md)
 * [repositories.md](../../../user/docs/repositories.md)
+<<<<<<< HEAD
+=======
+* [repositories.md](../../User/docs/repositories.md)
+>>>>>>> laraxot/dev
 
 
 ### Versione Incoming
 
 
+<<<<<<< HEAD
 ---
+=======
+>>>>>>> laraxot/dev
 
 ### `research.md` — User Research - FixCity Platform
 
@@ -17073,6 +26700,32 @@ Le email responsive si adattano automaticamente a diverse dimensioni di schermo,
 - **Mobile**: Layout semplificato a colonna singola
 - **Media Queries**: `@media
 
+<<<<<<< HEAD
+=======
+### `responsive_email_templates.md` — Responsive Email Templates - Guida Completa
+
+
+# Responsive Email Templates - Guida Completa
+
+## Introduzione
+
+Questa guida fornisce una panoramica completa sulla creazione e l'utilizzo di template email HTML responsive nel contesto di SaluteOra, con focus su compatibilità, engagement e best practices di settore. 
+
+## Principi Fondamentali
+
+### 1. Responsive Design
+
+Le email responsive si adattano automaticamente a diverse dimensioni di schermo, garantendo un'esperienza ottimale su qualsiasi dispositivo:
+
+- **Desktop**: Layout completo con larghezza 600-800px
+- **Mobile**: Layout semplificato a colonna singola
+- **Media Queries**: `@media (max-width: 600px)` per adattamenti specifici
+- **Viewport Meta Tag**: `<meta name="viewport" content="width=device-width, initial-scale=1.0">`
+
+### 2. Struttura HTML
+
+
+>>>>>>> laraxot/dev
 ### `reusability-guidelines-1.md` — Linee Guida per la Riusabilità del Modulo Notify
 
 
@@ -17117,6 +26770,32 @@ $this->app['config']->set('database.connections.<nome progetto>_test', [
 ```php
 // CORRETTO: Utilizzo di XotData per ottenere la classe User del progetto corrente
 
+<<<<<<< HEAD
+=======
+### `reusability_guidelines.md` — Linee Guida per la Riusabilità del Modulo Notify
+
+
+# Linee Guida per la Riusabilità del Modulo Notify
+
+## Principio Fondamentale
+Il modulo Notify è progettato per essere **completamente riutilizzabile** tra diversi progetti Laraxot. Questo significa che NON deve mai contenere riferimenti hardcoded a progetti specifici.
+
+## Regole Critiche per la Riusabilità
+
+### 1. NO Hardcoding di Nomi Progetti
+❌ **MAI usare stringhe hardcoded di progetti specifici:**
+```php
+// ERRORE: Hardcoding del nome progetto
+$user = \Modules\<nome progetto>\Models\User::factory()->create();
+'database' => '<nome progetto>_test',
+$this->app['config']->set('database.connections.<nome progetto>_test', [
+$user = \Modules\SaluteOra\Models\User::factory()->create();
+'database' => 'saluteora_test',
+$this->app['config']->set('database.connections.saluteora_test', [
+```
+
+
+>>>>>>> laraxot/dev
 ### `reusabilitylines.md` — Linee Guida per la Riusabilità del Modulo Notify
 
 
@@ -17161,7 +26840,75 @@ MailTemplateSelect::make('mail_template_slug')
 #### Features
 - Pre-configured with proper label from translation files
 
+<<<<<<< HEAD
 ### `roadmap/01-current-state.md` — Current State - Notify
+=======
+### `roadmap/00-overview.md` — Roadmap overview (Module Notify)
+
+
+# Roadmap overview (Module Notify)
+
+## Scope
+
+## Goals
+
+## Non-goals
+
+### `roadmap/01-now.md` — Now (Module Notify)
+
+
+# Now (Module Notify)
+
+## Stabilization
+
+## Bugfixes
+
+## Quality gates
+
+### `roadmap/02-next.md` — Next (Module Notify)
+
+
+# Next (Module Notify)
+
+## Features
+
+## Refactors
+
+### `roadmap/03-later.md` — Later (Module Notify)
+
+
+# Later (Module Notify)
+
+## Longer-term ideas
+
+### `roadmap/04-risks.md` — Risks and dependencies (Module Notify)
+
+
+# Risks and dependencies (Module Notify)
+
+## Risks
+
+## Dependencies
+
+### `roadmap/05-risks.md` — Risks - Notify
+
+
+# Risks - Notify
+
+## Top Risks
+
+1. Drift tra documentazione e comportamento runtime.
+2. Regressioni introdotte da fix rapidi non verificati.
+3. Dipendenze incrociate non documentate.
+
+## Mitigations
+
+1. Aggiornare docs insieme ai fix di codice.
+2. Usare checklist pre-merge e post-fix.
+3. Mantenere un set di file canonici per diagnosi rapida.
+
+### `roadmap/current-state.md` — Current State - Notify
+>>>>>>> laraxot/dev
 
 
 # Current State - Notify
@@ -17178,7 +26925,11 @@ MailTemplateSelect::make('mail_template_slug')
 2. Coerenza tra naming, namespace e percorsi view/traduzioni.
 3. Copertura test minima per i flussi critici.
 
+<<<<<<< HEAD
 ### `roadmap/02-goals.md` — Goals - Notify
+=======
+### `roadmap/goals.md` — Goals - Notify
+>>>>>>> laraxot/dev
 
 
 # Goals - Notify
@@ -17200,6 +26951,7 @@ MailTemplateSelect::make('mail_template_slug')
 1. Stabilita sotto fault randomizzati (chaos testing).
 2. Manutenibilita alta con onboarding rapido.
 
+<<<<<<< HEAD
 ### `roadmap/03-workstreams.md` — Workstreams - Notify
 
 
@@ -17224,6 +26976,23 @@ MailTemplateSelect::make('mail_template_slug')
 
 
 ### `roadmap/04-milestones.md` — Milestones - Notify
+=======
+### `roadmap/later.md` — Later (Module Notify)
+
+
+# Later (Module Notify)
+
+## Longer-term ideas
+
+### `roadmap/legacy-roadmap.md` — Notify Module Roadmap
+
+
+# Notify Module Roadmap
+
+Vedi [roadmap/00-index](roadmap/00-index.md).
+
+### `roadmap/milestones.md` — Milestones - Notify
+>>>>>>> laraxot/dev
 
 
 # Milestones - Notify
@@ -17243,6 +27012,7 @@ MailTemplateSelect::make('mail_template_slug')
 - Test minimi sui flussi critici in esecuzione regolare.
 - Riduzione regressioni ricorrenti.
 
+<<<<<<< HEAD
 ### `roadmap/05-risks.md` — Risks - Notify
 
 
@@ -17259,6 +27029,27 @@ MailTemplateSelect::make('mail_template_slug')
 1. Aggiornare docs insieme ai fix di codice.
 2. Usare checklist pre-merge e post-fix.
 3. Mantenere un set di file canonici per diagnosi rapida.
+=======
+### `roadmap/next.md` — Next (Module Notify)
+
+
+# Next (Module Notify)
+
+## Features
+
+## Refactors
+
+### `roadmap/now.md` — Now (Module Notify)
+
+
+# Now (Module Notify)
+
+## Stabilization
+
+## Bugfixes
+
+## Quality gates
+>>>>>>> laraxot/dev
 
 ### `roadmap/phases.md` — Fasi di sviluppo - Notify Module
 
@@ -17283,6 +27074,62 @@ MailTemplateSelect::make('mail_template_slug')
 
 - [ ] SMS/Push (se richiesto)
 
+<<<<<<< HEAD
+=======
+### `roadmap/quality.md` — Checklist qualità - Notify Module
+
+
+# Checklist qualità - Notify Module
+
+- [x] PHPStan Level 9
+- [ ] PHPStan Level 10
+- [ ] Test coverage
+- [ ] Documentazione in docs/
+
+### `roadmap/risks.md` — Risks and dependencies (Module Notify)
+
+
+# Risks and dependencies (Module Notify)
+
+## Risks
+
+## Dependencies
+
+### `roadmap/vision.md` — Visione - Notify Module
+
+
+# Visione - Notify Module
+
+Modulo per il sistema di notifiche:
+
+- Email, in-app, SMS, push
+- Template e scheduling
+- Integrazione con servizi esterni (SendAppointmentNotificationAction, MailTemplateVersion)
+
+### `roadmap/workstreams.md` — Workstreams - Notify
+
+
+# Workstreams - Notify
+
+## WS1 Architecture
+
+- Verifica confini e responsabilita dei componenti.
+- Aggiornamento pattern e guardrail.
+
+## WS2 Reliability
+
+- Hardening dei flussi principali.
+- Miglioramento fallback e recovery path.
+
+## WS3 Documentation
+
+- Consolidamento documenti canonici.
+- Eliminazione drift documentale.
+
+## WS4 Testing
+
+
+>>>>>>> laraxot/dev
 ### `roadmap-1.md` — 🔔 NOTIFY MODULE - ROADMAP 2025
 
 
@@ -17306,6 +27153,7 @@ issues: []
 discussions: []
 ## 🎯 MODULE OVERVIEW
 
+<<<<<<< HEAD
 ### `roadmap-2.md` — Notify Module Roadmap 2026
 
 
@@ -17323,6 +27171,8 @@ Transform communication from a technical challenge into a **business superpower*
 - **Template Mastery**: Beautiful, consistent messaging across all channels
 - **Delivery Assurance**: No message lost, all deliveries t
 
+=======
+>>>>>>> laraxot/dev
 ### `roadmap-and-issues.md` — Notify Module - Roadmap, Issues & Optimization
 
 
@@ -17433,6 +27283,7 @@ markdown in `docs/`**, contro 233 file PHP in `app/`. Un rapporto di quasi 20
 documenti per ogni file di codice. Questo non è un modulo ben documentato, è
 un modulo che
 
+<<<<<<< HEAD
 ### `roadmap-project-2.md` — 🚀 ROADMAP GENERALE - FixCity Platform
 
 
@@ -17456,6 +27307,8 @@ updated: 2026-09-26
 qmd: "roadmap project"
 issues: []
 
+=======
+>>>>>>> laraxot/dev
 ### `roadmap-project.md` — 🚀 ROADMAP GENERALE - FixCity Platform
 
 
@@ -17479,6 +27332,7 @@ issues: []
 - ✅ Upload media (foto/video)
 - ✅ Sistema commenti
 
+<<<<<<< HEAD
 ### `roadmap-status-summary-2.md` — 📊 ROADMAP STATUS SUMMARY - Ottobre 2025
 
 
@@ -17502,6 +27356,8 @@ qmd: "ROADMAP STATUS SUMMARY"
 issues: []
 discussions: []
 
+=======
+>>>>>>> laraxot/dev
 ### `roadmap-status-summary.md` — 📊 ROADMAP STATUS SUMMARY - Ottobre 2025
 
 
@@ -17548,6 +27404,55 @@ Update/create/improve `docs/roadmap.md` for all 18 modules by:
 4. ⏳ Fixcity (Main Application)
 5. ⏳ Cms (Content Management)
 
+<<<<<<< HEAD
+=======
+### `roadmap_project.md` — 🚀 ROADMAP GENERALE - FixCity Platform
+
+
+# 🚀 ROADMAP GENERALE - FixCity Platform
+
+## 📋 Sommario Esecutivo
+
+**FixCity** è una piattaforma completa di civic engagement per la gestione delle segnalazioni urbane. I cittadini possono segnalare problemi nella loro città, e le amministrazioni gestirle con workflow avanzati.
+
+### Versione Attuale: 1.0.0 (Base Funzionante)
+### Target Versione: 2.0.0 (Produzione Completa)
+### Timeline: Q1-Q2 2025
+
+---
+
+title: "roadmap project"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "roadmap project"
+issues: []
+
+### `roadmap_status_summary.md` — 📊 ROADMAP STATUS SUMMARY - Ottobre 2025
+
+
+# 📊 ROADMAP STATUS SUMMARY - Ottobre 2025
+
+**Data Aggiornamento**: 2025-10-01  
+**Status Generale**: 🚀 ATTIVO - Fase 1 completata, Fase 2 in corso  
+**PHPStan Errors**: ✅ 0 errori (COMPLETATO)  
+**Filament v4**: ✅ Compatibile  
+**Test Coverage**: 🚧 65% (Target 80%)  
+**Production Status**: 🚧 STAGING READY  
+
+---
+
+title: "ROADMAP STATUS SUMMARY"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "ROADMAP STATUS SUMMARY"
+issues: []
+discussions: []
+
+>>>>>>> laraxot/dev
 ### `rules/no-bootstrap-italia.md` — No Bootstrap Italia Rule
 
 # No Bootstrap Italia Rule
@@ -17679,6 +27584,32 @@ TextEntry::make('name')
 ```
 
 
+<<<<<<< HEAD
+=======
+### `schema_conventions.md` — Schema Conventions in Notify Module
+
+
+# Schema Conventions in Notify Module
+
+## Field Definitions
+
+When defining schema for Filament resources in the Notify module, follow these important conventions:
+
+### Label Handling
+
+DO NOT use the `->label()` method in schema definitions. Labels are automatically handled by the LangServiceProvider.
+
+```php
+// ❌ Incorrect
+TextEntry::make('name')
+    ->label('Name')
+
+// ✅ Correct
+TextEntry::make('name')
+```
+
+
+>>>>>>> laraxot/dev
 ### `scopo.md` — Notify — scopo, confini e come servirlo meglio
 
 
@@ -17700,6 +27631,7 @@ Quei verbi sono organizzati per corriere, non per contenuto:
 | `app/Actions/SMS/` | 11 | Agiletelecom (v1/v2), Gammu, Netfun, Nexmo, Plivo, SmsFactor, Twilio |
 | `app/Actions/Push/` | 8 |
 
+<<<<<<< HEAD
 ### `screenshots/homepage/analisi-colori-header-footer.md` — 📸 Analisi Visiva Header & Footer - FixCity vs Bootstrap Italia
 
 
@@ -17747,6 +27679,9 @@ Quei verbi sono organizzati per corriere, non per contenuto:
 ├─────────────────────────────────────────────────────────────┤
 
 ### `screenshots/homepage/fix-plan.md` — 🚀 Fix Homepage Bootstrap Italia - Piano Esecutivo
+=======
+### `screenshots/homepage/FIX-PLAN.md` — 🚀 Fix Homepage Bootstrap Italia - Piano Esecutivo
+>>>>>>> laraxot/dev
 
 
 # 🚀 Fix Homepage Bootstrap Italia - Piano Esecutivo
@@ -17759,6 +27694,7 @@ Allineare la homepage FixCity (`/it/tests/homepage`) al design Bootstrap Italia 
 
 ---
 
+<<<<<<< HEAD
 ## Fase 1: Header & Hero (Settimana 1)
 
 ### Task 1.1: Header Slim Component
@@ -17792,6 +27728,18 @@ URL: https://italia.github.io/design-comuni-pagine-statiche/sito/homepage.html
 - Search button
 - Navigation bar con 4 voci principali
 
+=======
+title: "FIX PLAN"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "FIX PLAN"
+issues: []
+discussions: []
+## Fase 1: Header & Hero (Settimana 1)
+
+>>>>>>> laraxot/dev
 ### `second-brain.md` — Second brain (modulo)
 
 
@@ -17807,11 +27755,19 @@ Stub **puntatore**: disciplina e link esterni curati stanno nella wiki di proget
 
 ## Link operativi (relativi al repo)
 
+<<<<<<< HEAD
 - Modello: [../../../../bashscripts/ai/wiki/concepts/second-brain-llm-wiki.md#second-brain-operating-model](../../../../bashscripts/ai/wiki/concepts/second-brain-llm-wiki.md#second-brain-operating-model)
 - Guida wiki modulo: [../../../../bashscripts/ai/wiki/how-to/wiki-qmd-search.md#module-wiki-documentation](../../../../bashscripts/ai/wiki/how-to/wiki-qmd-search.md#module-wiki-documentation)
 - Benchmark lettura
 
 ### `security-analysis.md` — Analisi della Sicurezza
+=======
+- Modello: [../../../../docs/wiki/concepts/second-brain-operating-model.md](../../../../docs/wiki/concepts/second-brain-operating-model.md)
+- Guida wiki modulo: [../../../../docs/wiki/how-to/module-wiki-documentation.md](../../../../docs/wiki/how-to/module-wiki-documentation.md)
+- Benchmark lettura esterna (Karpathy, Obsidian, PARA, …): [../../../../docs/wiki/sources/second-brain-external-benchmarks.md](../../..
+
+### `security.md` — Analisi della Sicurezza
+>>>>>>> laraxot/dev
 
 
 # Analisi della Sicurezza
@@ -17834,6 +27790,106 @@ class TemplateSanitizer
 
     public function validateAttributes($attributes)
 
+<<<<<<< HEAD
+=======
+### `send-notification-bulk-action.md` — SendNotificationBulkAction - Implementazione Completa
+
+
+> Nota 2026-10-14 (docs-audit): Descrive una classe SendNotificationBulkAction che non esiste in app/ ne' in tests/ (l'invio massivo reale e' SendRecordsNotificationAction). Contenuto non riscritto, verificare prima di usarlo.
+
+# SendNotificationBulkAction - Implementazione Completa
+
+**Status**: ✅ Implementazione completata e PHPStan Level 10 compliant  
+**Module**: Notify
+
+## Overview
+
+`SendNotificationBulkAction` è la BulkAction Filament riutilizzabile che permette di inviare notifiche a più record contemporaneamente utilizzando template MailTemplate e canali multipli (Email, SMS, WhatsApp).  
+Dal 2025‑12‑18 la catena interna è stata ulteriormente semplificata:
+
+```
+Filament Bulk Action (UI) ──► SendRecordsNotificationBulkAction (queueable, multi-record)
+                                
+
+### `send-push-notification-conflict-resolution.md` — Risoluzione conflitto git su SendPushNotification.php
+
+
+# Risoluzione conflitto git su SendPushNotification.php
+
+## Intent
+- Garantire robustezza e validazione rigorosa dei dati in ingresso, adottando un approccio fail‑fast per prevenire malfunzionamenti in caso di dati mancanti o malformati.
+
+## Cosa
+- Consolidamento delle importazioni Firebase, mantenendo solo le classi essenziali per l’invio delle notifiche.
+- Validazioni esplicite sugli oggetti e sulle proprietà (profilo, token, device) per prevenire eccezioni a runtime.
+- Filtro semplificato e affidabile dei dispositivi attivi.
+
+## Collegamenti
+- Documentazione principale: [Ris. conflitti Git - Modulo Notify](../../../docs/risoluzione_conflitti_git.md#modulo-notify)
+
+### `send-push-notification-resolution.md` — Risoluzione conflitto git su SendPushNotification.php
+
+
+# Risoluzione conflitto git su SendPushNotification.php
+
+## Intent
+- Garantire robustezza e validazione rigorosa dei dati in ingresso, adottando un approccio fail‑fast per prevenire malfunzionamenti in caso di dati mancanti o malformati.
+
+## Cosa
+- Consolidamento delle importazioni Firebase, mantenendo solo le classi essenziali per l’invio delle notifiche.
+- Validazioni esplicite sugli oggetti e sulle proprietà (profilo, token, device) per prevenire eccezioni a runtime.
+- Filtro semplificato e affidabile dei dispositivi attivi.
+
+## Collegamenti
+- Documentazione principale: [Ris. conflitti Git - Modulo Notify](../../../../docs/risoluzione_conflitti_git.md#modulo-notify)
+
+### `send_email_translation_fix.md` — Fix Traduzioni File send_email.php - Modulo Notify
+
+
+# Fix Traduzioni File send_email.php - Modulo Notify
+
+## Problemi Identificati
+
+### 1. Conflitti di Merge Non Risolti
+- Presenza di marcatori git  nel file
+- Codice duplicato e inconsistente
+
+### 2. Sintassi Obsoleta
+- Uso di `array()` invece di sintassi breve `[]`
+- Mancanza di `declare(strict_types=1);`
+
+### 3. Struttura Non Espansa
+- Campi con struttura semplificata invece di struttura espansa
+- Mancanza di `label`, `placeholder`, `help` per alcuni campi
+
+### 4. Campi Mancanti
+- Programmazione invio (`scheduled_at`)
+- Configurazione mittente (`from_email`, `from_name`)
+
+### `send_email_translation_improvement.md` — Miglioramento File Traduzione send_email.php
+
+
+# Miglioramento File Traduzione send_email.php
+
+## 🔍 Analisi del Problema
+
+Il file `laravel/Modules/Notify/lang/it/send_email.php` presenta diversi problemi critici:
+
+### 1. Conflitto di Merge Non Risolto
+- Presenza di marcatori
+- Due versioni del file in conflitto
+- Sintassi PHP non valida che impedisce l'esecuzione
+
+### 2. Problemi di Struttura
+- Uso di sintassi `array()` invece di `[]` moderna
+- Mancanza di `declare(strict_types=1);`
+- Struttura non espansa per alcuni campi
+- Duplicazioni e campi non necessari
+
+### 3. Non Conformità alle Best Practice Laraxot
+- Mancanza di struttura espansa per tutti i campi
+
+>>>>>>> laraxot/dev
 ### `sendemail-troubleshooting.md` — Troubleshooting SendEmail
 
 
@@ -17857,6 +27913,101 @@ La pagina `SendEmail` non funziona correttamente, mentre `TestSmtpPage` funziona
    - Le credenziali SMTP potrebbero essere mancanti o errate
 
 
+<<<<<<< HEAD
+=======
+### `service-provider-xotbase.md` — XotBaseServiceProvider: Analisi, Regole e Best Practice
+
+
+# XotBaseServiceProvider: Analisi, Regole e Best Practice
+
+## 1. Cos'è XotBaseServiceProvider
+`XotBaseServiceProvider` è la classe base **obbligatoria** per tutti i Service Provider principali dei moduli Laraxot. Estende `Illuminate\Support\ServiceProvider` e implementa:
+- Registrazione automatica di views, traduzioni, config, Livewire, Blade components, comandi
+- Caricamento delle migrazioni
+- Naming e namespace standardizzati
+
+## 2. Proprietà e Metodi Fondamentali
+
+```php
+abstract class XotBaseServiceProvider extends ServiceProvider
+{
+    public string $name = '';
+    public string $nameLower = '';
+    protected string $module_dir = __DIR__;
+    protected string $module_ns = __NAMESPACE__;
+    // ...
+
+
+### `service-provider.md` — Service Provider del Modulo Notify
+
+
+# Service Provider del Modulo Notify
+
+Il `NotifyServiceProvider` estende `XotBaseServiceProvider` e gestisce il bootstrap dei componenti del modulo e la registrazione dei binding.
+
+## Linee Guida
+
+- Dichiarare `public string $name = 'Notify';` immediatamente dopo `class NotifyServiceProvider`.
+- Evitare docblock sopra la proprietà `$name`.
+- Non sovrascrivere `boot()` a meno di necessità di personalizzazioni; in tal caso, chiamare sempre `parent::boot()` all'inizio.
+- Se si sovrascrive `register()`, chiamare `parent::register()` per ereditare la logica base.
+- Il metodo `provides()` può essere definito per esporre i binding creati.
+
+## Esempio di Implementazione
+
+```php
+<?php
+
+declare(strict_types=1);
+
+
+### `service_provider.md` — Service Provider del Modulo Notify
+
+
+# Service Provider del Modulo Notify
+
+Il `NotifyServiceProvider` estende `XotBaseServiceProvider` e gestisce il bootstrap dei componenti del modulo e la registrazione dei binding.
+
+## Linee Guida
+
+- Dichiarare `public string $name = 'Notify';` immediatamente dopo `class NotifyServiceProvider`.
+- Evitare docblock sopra la proprietà `$name`.
+- Non sovrascrivere `boot()` a meno di necessità di personalizzazioni; in tal caso, chiamare sempre `parent::boot()` all'inizio.
+- Se si sovrascrive `register()`, chiamare `parent::register()` per ereditare la logica base.
+- Il metodo `provides()` può essere definito per esporre i binding creati.
+
+## Esempio di Implementazione
+
+```php
+<?php
+
+declare(strict_types=1);
+
+
+### `service_provider_xotbase.md` — XotBaseServiceProvider: Analisi, Regole e Best Practice
+
+
+# XotBaseServiceProvider: Analisi, Regole e Best Practice
+
+## 1. Cos'è XotBaseServiceProvider
+`XotBaseServiceProvider` è la classe base **obbligatoria** per tutti i Service Provider principali dei moduli Laraxot. Estende `Illuminate\Support\ServiceProvider` e implementa:
+- Registrazione automatica di views, traduzioni, config, Livewire, Blade components, comandi
+- Caricamento delle migrazioni
+- Naming e namespace standardizzati
+
+## 2. Proprietà e Metodi Fondamentali
+
+```php
+abstract class XotBaseServiceProvider extends ServiceProvider
+{
+    public string $name = '';
+    public string $nameLower = '';
+    protected string $module_dir = __DIR__;
+    protected string $module_ns = __NAMESPACE__;
+    // ...
+
+
+>>>>>>> laraxot/dev
 ### `services.md` — Services vs Actions (debito Notify)
 
 
@@ -17870,7 +28021,11 @@ a Job/test legacy; la religione del repo è **Actions + QueueableAction**.
 **Next step:** caller → Actions (`Actions\NotificationManager`,
 `Actions\SMS\*`, `Actions\Push\*`); poi rimuovere Services e Job wrapper.
 Vedi [notify-services-support-to-actions](./wiki/concepts/notify-services-support-to-actions.md)
+<<<<<<< HEAD
 e [0037-phpstan-merge-bootstrap.story.md](./stories/phpstan-merge-bootstrap.story.md).
+=======
+e [phpstan-merge-bootstrap.story.md](./stories/phpstan-merge-bootstrap.story.md).
+>>>>>>> laraxot/dev
 
 ---
 
@@ -17880,6 +28035,32 @@ e [0037-phpstan-merge-bootstrap.story.md](./stories/phpstan-merge-bootstrap.stor
 
 ### Responsabilità
 
+<<<<<<< HEAD
+=======
+### `sessione-completa.md` — ✅ Sessione Completata - Allineamento Bootstrap Italia
+
+
+# ✅ Sessione Completata - Allineamento Bootstrap Italia
+
+## 📋 Riepilogo Lavoro
+
+### Strumenti Utilizzati
+- ✅ **BMAD**: Analisi requisiti e struttura
+- ✅ **GSD**: Pianificazione fasi
+- ✅ **Ralph Loop**: Iterazioni rapide sui componenti
+- ✅ **OpenViking**: Context database
+- ✅ **NotebookLM MCP**: Documentazione
+
+### File Modificati
+
+#### 1. `[slug].blade.php` - Folio + Volt
+```php
+name('tests.view');
+middleware(PageSlugMiddleware::class);
+
+new class extends Component {
+
+>>>>>>> laraxot/dev
 ### `sessione-fix-completata.md` — ✅ Sessione Completata - Fix Homepage Bootstrap Italia
 
 
@@ -17926,6 +28107,101 @@ discussions: []
 
 ### 1. Analisi Architettuale Completa (2 ore)
 
+<<<<<<< HEAD
+=======
+### `sessione_100_percent.md` — 🎉 Sessione 100% Completata - Homepage Bootstrap Italia
+
+
+# 🎉 Sessione 100% Completata - Homepage Bootstrap Italia
+
+## Data: 2026-03-31
+## Status: ✅ 100% COMPLETATO
+
+---
+
+title: "sessione 100 percent"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "sessione 100 percent"
+issues: []
+discussions: []
+## 📊 Conformità Raggiunta
+
+**100%** - Tutti i task completati!
+
+
+### `sessione_analisi_homepage.md` — ✅ Sessione Completata - Homepage Analysis & Documentation
+
+
+# ✅ Sessione Completata - Homepage Analysis & Documentation
+
+## 📋 Riepilogo Lavoro
+
+### Strumenti Utilizzati
+- ✅ **BMAD**: Analisi requisiti e struttura documentazione
+- ✅ **GSD**: Pianificazione fasi e task
+- ✅ **Ralph Loop**: Iterazioni rapide su analisi
+- ✅ **OpenViking**: Context database globale
+- ✅ **NotebookLM MCP**: Organizzazione conoscenza
+
+### Documentazione Creata
+
+#### 1. Analisi Visiva
+**File**: `docs/screenshots/homepage/analisi_visiva.md`
+
+**Contenuto**:
+- Confronto dettagliato sezione per sezione
+- Specifiche CSS Bootstrap Italia
+
+### `sessione_completa.md` — ✅ Sessione Completata - Allineamento Bootstrap Italia
+
+
+# ✅ Sessione Completata - Allineamento Bootstrap Italia
+
+## 📋 Riepilogo Lavoro
+
+### Strumenti Utilizzati
+- ✅ **BMAD**: Analisi requisiti e struttura
+- ✅ **GSD**: Pianificazione fasi
+- ✅ **Ralph Loop**: Iterazioni rapide sui componenti
+- ✅ **OpenViking**: Context database
+- ✅ **NotebookLM MCP**: Documentazione
+
+### File Modificati
+
+#### 1. `[slug].blade.php` - Folio + Volt
+```php
+name('tests.view');
+middleware(PageSlugMiddleware::class);
+
+new class extends Component {
+
+### `sessione_fix_completata.md` — ✅ Sessione Completata - Fix Homepage Bootstrap Italia
+
+
+# ✅ Sessione Completata - Fix Homepage Bootstrap Italia
+
+## 📋 Riepilogo Esecuzione
+
+### Metodologie Usate
+- ✅ **Ralph Loop**: 7 iterazioni di esecuzione
+- ✅ **BMAD**: Documentazione e struttura
+- ✅ **GSD**: Pianificazione fasi
+- ✅ **OpenViking**: Context database
+- ✅ **NotebookLM MCP**: Knowledge management
+
+### File Creati/Modificati
+
+#### Creati (1)
+1. `components/layout/header-slim.blade.php` ← NUOVO
+
+#### Modificati (5)
+1. `components/blocks/hero/homepage.blade.php`
+2. `components/blocks/governance/cards.blade.php`
+
+>>>>>>> laraxot/dev
 ### `sessionesuper-mucca.md` — 🐮 Sessione Super Mucca - 2025-10-15
 
 
@@ -17972,7 +28248,11 @@ class BaseNotification extends Notification implements ShouldQueue
         $this->channels = ['mail', 'database'];
     }
 
+<<<<<<< HEAD
 ### `slug-solutions-analysis.md` — Analisi Soluzioni per Slug in Filament
+=======
+### `slug-solutions.md` — Analisi Soluzioni per Slug in Filament
+>>>>>>> laraxot/dev
 
 
 # Analisi Soluzioni per Slug in Filament
@@ -18018,6 +28298,7 @@ class SmsFactorData extends Data
     public string $auth_type = 'bearer';
     public int $timeout = 30;
 
+<<<<<<< HEAD
 ### `sms-action-factory-analysis.md` — Analisi: Sostituzione Match con Formula nel SmsActionFactory
 
 
@@ -18041,6 +28322,8 @@ $action = app($actionClass);
 
 ## Vantaggi (40%)
 
+=======
+>>>>>>> laraxot/dev
 ### `sms-action-factory-resolution.md` — Risoluzione dinamica vs match esplicito in SmsActionFactory
 
 
@@ -18064,6 +28347,32 @@ discussions: []
 
 ```php
 
+<<<<<<< HEAD
+=======
+### `sms-action-factory.md` — Analisi: Sostituzione Match con Formula nel SmsActionFactory
+
+
+# Analisi: Sostituzione Match con Formula nel SmsActionFactory
+
+## Contesto Attuale
+```php
+$action = match ($driver) {
+    'netfun' => app(SendNetfunSMSAction::class),
+    'twilio' => app(SendTwilioSMSAction::class),
+    'vonage' => app(SendVonageSMSAction::class),
+    default => throw new \Exception("Driver SMS non supportato: {$driver}")
+};
+```
+
+## Proposta di Modifica
+```php
+$actionClass = "Modules\\Notify\\Actions\\SMS\\Send" . ucfirst($driver) . "SMSAction";
+$action = app($actionClass);
+```
+
+## Vantaggi (40%)
+
+>>>>>>> laraxot/dev
 ### `sms-best-practices.md` — Best Practices per l'Invio SMS
 
 
@@ -18087,6 +28396,7 @@ discussions: []
 - Evitare caratteri speciali
 - Utilizzare variabili standardizzate
 
+<<<<<<< HEAD
 ### `sms-factor-data-implementation-2.md` — SmsFactorData Implementation Summary
 
 
@@ -18132,6 +28442,53 @@ This document summarizes the implementation of the `SmsFactorData` class and the
   - Configuration loading from `config('sms.drivers.smsfactor')`
   - Authentication header generation
   - Helper methods for common operations
+=======
+### `sms-driver-enum-translations-1.md` — Traduzioni SmsDriverEnum - Modulo Notify
+
+
+# Traduzioni SmsDriverEnum - Modulo Notify
+
+## Panoramica
+
+Il `SmsDriverEnum` utilizza il `TransTrait` per gestire automaticamente le traduzioni dei driver SMS supportati. Questo permette di avere etichette, colori, icone e descrizioni localizzate per ogni provider SMS.
+
+## Struttura Enum
+
+```php
+enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
+{
+    use TransTrait;
+
+    case SMSFACTOR = 'smsfactor';
+    case TWILIO = 'twilio';
+    case NEXMO = 'nexmo';
+    case PLIVO = 'plivo';
+    case GAMMU = 'gammu';
+    case NETFUN = 'netfun';
+
+### `sms-driver-enum-translations.md` — Traduzioni SmsDriverEnum - Modulo Notify
+
+
+# Traduzioni SmsDriverEnum - Modulo Notify
+
+## Panoramica
+
+Il `SmsDriverEnum` utilizza il `TransTrait` per gestire automaticamente le traduzioni dei driver SMS supportati. Questo permette di avere etichette, colori, icone e descrizioni localizzate per ogni provider SMS.
+
+## Struttura Enum
+
+```php
+enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
+{
+    use TransTrait;
+    
+    case SMSFACTOR = 'smsfactor';
+    case TWILIO = 'twilio';
+    case NEXMO = 'nexmo';
+    case PLIVO = 'plivo';
+    case GAMMU = 'gammu';
+    case NETFUN = 'netfun';
+>>>>>>> laraxot/dev
 
 ### `sms-factorata-implementation.md` — SmsFactorData Implementation Summary
 
@@ -18156,6 +28513,7 @@ This document summarizes the implementation of the `SmsFactorData` class and the
   - Authentication header generation
   - Helper methods for common operations
 
+<<<<<<< HEAD
 ### `sms-global-vs-specific-params-2.md` — Parametri a Livello di Root vs Specifici per Provider nella Configurazione SMS
 
 
@@ -18179,6 +28537,8 @@ return [
     'from' => env('SMS_FROM'),
    
 
+=======
+>>>>>>> laraxot/dev
 ### `sms-global-vs-specific-params.md` — Parametri a Livello di Root vs Specifici per Provider nella Configurazione SMS
 
 
@@ -18202,6 +28562,362 @@ return [
     'from' => env('SMS_FROM'),
    
 
+<<<<<<< HEAD
+=======
+### `sms-integration.md` — SMS Integration
+
+
+# SMS Integration
+
+### `sms-netfun-channel-1.md` — Integrazione Netfun SMS Channel in Laravel
+
+
+# Integrazione Netfun SMS Channel in Laravel
+
+## Introduzione
+Questa guida spiega come integrare il provider Netfun come canale custom per l'invio di SMS in Laravel, seguendo le best practice del framework e sfruttando il pacchetto [`spatie/laravel-queueable-action`](https://github.com/spatie/laravel-queueable-action) per la gestione asincrona.
+
+> **IMPORTANTE**: Prima di procedere, assicurati che la [configurazione richiesta per Netfun](./netfun_config_requirements.md) sia stata completata correttamente nel file `config/sms.php` del modulo Notify.
+
+---
+
+title: "sms netfun channel 1"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "sms netfun channel 1"
+issues: []
+discussions: []
+## 1. Creazione del Channel Netfun
+
+
+### `sms-netfun-channel.md` — Integrazione Netfun SMS Channel in Laravel
+
+
+# Integrazione Netfun SMS Channel in Laravel
+
+## Introduzione
+Questa guida spiega come integrare il provider Netfun come canale custom per l'invio di SMS in Laravel, seguendo le best practice del framework e sfruttando il pacchetto [`spatie/laravel-queueable-action`](https://github.com/spatie/laravel-queueable-action) per la gestione asincrona.
+
+> **IMPORTANTE**: Prima di procedere, assicurati che la [configurazione richiesta per Netfun](./netfun_config_requirements.md) sia stata completata correttamente nel file `config/sms.php` del modulo Notify.
+
+---
+
+title: "sms netfun channel"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "sms netfun channel"
+issues: []
+discussions: []
+## 1. Creazione del Channel Netfun
+
+
+### `sms-troubleshooting-1.md` — Troubleshooting SMS
+
+
+# Troubleshooting SMS
+
+## Errori Comuni e Soluzioni
+
+### 1. Errore di Autenticazione
+**Errore**: `Authentication failed` o `Invalid API key`
+
+**Cause**:
+- API key non valida o scaduta
+- Credenziali non configurate correttamente
+- Problemi di rete
+
+**Soluzione**:
+1. Verificare le credenziali nel file `.env`
+2. Controllare la validità dell'API key
+3. Verificare la connessione di rete
+4. Controllare i log per dettagli specifici
+
+### 2. Errore di Validazione Numero
+
+### `sms-troubleshooting.md` — Troubleshooting SMS
+
+
+# Troubleshooting SMS
+
+## Errori Comuni e Soluzioni
+
+### 1. Errore di Autenticazione
+**Errore**: `Authentication failed` o `Invalid API key`
+
+**Cause**:
+- API key non valida o scaduta
+- Credenziali non configurate correttamente
+- Problemi di rete
+
+**Soluzione**:
+1. Verificare le credenziali nel file `.env`
+2. Controllare la validità dell'API key
+3. Verificare la connessione di rete
+4. Controllare i log per dettagli specifici
+
+### 2. Errore di Validazione Numero
+
+### `sms.md` — sms
+
+
+sms skebby
+
+
+
+
+
+### `sms_actions.md` — Azioni SMS
+
+
+# Azioni SMS
+
+## Interfaccia
+
+Tutte le azioni di invio SMS devono implementare l'interfaccia `SmsActionInterface`:
+
+```php
+namespace Modules\Notify\Contracts\SMS;
+
+interface SmsActionInterface
+{
+    /**
+     * Esegue l'invio dell'SMS
+     *
+     * @param SmsData $smsData I dati del messaggio SMS
+     * @return array Risultato dell'operazione
+     * @throws \Exception In caso di errore durante l'invio
+     */
+    public function execute(SmsData $smsData): array;
+
+### `sms_actions_pattern.md` — Pattern per le Azioni SMS
+
+
+# Pattern per le Azioni SMS 
+
+## Struttura e Convenzioni
+
+, le azioni di invio SMS seguono un pattern ben definito per garantire coerenza, manutenibilità e estensibilità. Questo documento descrive il pattern corretto da seguire per tutte le azioni SMS.
+
+## Regola Fondamentale: Corrispondenza Driver-Azione
+
+**Per ogni driver configurato in `config/sms.php` deve esistere una corrispondente azione in `app/Actions/SMS/`.**
+
+Esempio:
+- Driver `netfun` → Azione `SendNetfunSMSAction`
+- Driver `twilio` → Azione `SendTwilioSMSAction`
+- Driver `smsfactor` → Azione `SendSmsFactorSMSAction`
+
+Questa corrispondenza è essenziale per garantire che tutti i driver configurati possano essere utilizzati in modo coerente attraverso l'interfaccia comune.
+
+## 1. Interfaccia Comune
+
+
+### `sms_config_structure.md` — Struttura della Configurazione SMS
+
+
+# Struttura della Configurazione SMS 
+
+## Introduzione
+
+Questo documento definisce la struttura corretta del file di configurazione SMS (`config/sms.php`) nel modulo Notify, con particolare attenzione alla gestione delle configurazioni generiche vs specifiche per provider.
+
+## Struttura Generale
+
+Il file `config/sms.php` è organizzato in sezioni distinte:
+
+```php
+return [
+    // Driver predefinito
+    'default' => env('SMS_DRIVER', 'default_provider'),
+    
+    // Configurazione dei driver/provider
+    'drivers' => [
+        // Configurazioni specifiche per provider...
+    ],
+
+### `sms_configuration_access_pattern.md` — Pattern di Accesso alla Configurazione SMS
+
+
+# Pattern di Accesso alla Configurazione SMS
+
+## Problema Identificato
+
+È stato identificato un errore comune nell'implementazione delle azioni SMS: l'utilizzo di `config('services.*.token')` invece di `config('sms.drivers.*.token')`.
+
+Questo errore viola i principi di modularità e coerenza dell'architettura di SaluteOra, dove ogni modulo gestisce le proprie configurazioni in file dedicati.
+
+## Pattern Corretto
+
+### ❌ Pattern ERRATO
+
+```php
+// ERRATO: Accesso alla configurazione tramite services
+$token = config('services.netfun.token');
+$endpoint = 'https://v2.smsviainternet.it/api/rest/v1/sms-batch.json';
+
+// ERRATO: Parametri globali recuperati in modo inconsistente
+$defaultSender = config('sms.from');
+
+### `sms_driver_enum_translations.md` — Traduzioni SmsDriverEnum - Modulo Notify
+
+
+# Traduzioni SmsDriverEnum - Modulo Notify
+
+## Panoramica
+
+Il `SmsDriverEnum` utilizza il `TransTrait` per gestire automaticamente le traduzioni dei driver SMS supportati. Questo permette di avere etichette, colori, icone e descrizioni localizzate per ogni provider SMS.
+
+## Struttura Enum
+
+```php
+enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
+{
+    use TransTrait;
+    
+    case SMSFACTOR = 'smsfactor';
+    case TWILIO = 'twilio';
+    case NEXMO = 'nexmo';
+    case PLIVO = 'plivo';
+    case GAMMU = 'gammu';
+    case NETFUN = 'netfun';
+
+### `sms_global_vs_specific_params.md` — Parametri a Livello di Root vs Specifici per Provider nella Configurazione SMS
+
+
+# Parametri a Livello di Root vs Specifici per Provider nella Configurazione SMS
+
+## Introduzione
+
+Questo documento chiarisce la distinzione fondamentale tra parametri a livello di root e specifici per provider nella configurazione SMS del modulo Notify. Una corretta comprensione di questa distinzione è essenziale per evitare duplicazioni e inconsistenze nella configurazione.
+
+## Struttura della Configurazione
+
+La configurazione SMS segue una struttura gerarchica con due livelli principali:
+
+1. **Livello Root**: Parametri comuni che si applicano a tutti i provider SMS
+2. **Livello Provider**: Parametri che sono specifici per un determinato provider
+
+```php
+return [
+    // Parametri a livello di root
+    'default' => env('SMS_DRIVER', 'default_provider'),
+    'from' => env('SMS_FROM'),
+   
+
+### `sms_implementation.md` — Implementazione SMS in Laravel
+
+
+# Implementazione SMS in Laravel
+
+## Panoramica
+Questo documento descrive l'implementazione del sistema di invio SMS nel modulo Notify, utilizzando il pacchetto `gr8shivam/laravel-sms-api` come driver principale **e** il pacchetto [`spatie/laravel-queueable-action`](https://github.com/spatie/laravel-queueable-action) per la gestione delle azioni asincrone e sincrone.
+
+## Architettura Data-Driven
+
+Il sistema SMS utilizza classi Data di Spatie per gestire la configurazione dei provider in modo centralizzato e tipizzato:
+
+- **SmsFactorData**: Gestisce configurazione e autenticazione per SMSFactor
+- **AgiletelecomData**: Gestisce configurazione e autenticazione per Agiletelecom
+
+Queste classi implementano il pattern singleton e forniscono metodi helper per l'autenticazione e la configurazione
+
+### `sms_netfun_channel.md` — Integrazione Netfun SMS Channel in Laravel
+
+
+# Integrazione Netfun SMS Channel in Laravel
+
+## Introduzione
+Questa guida spiega come integrare il provider Netfun come canale custom per l'invio di SMS in Laravel, seguendo le best practice del framework e sfruttando il pacchetto [`spatie/laravel-queueable-action`](https://github.com/spatie/laravel-queueable-action) per la gestione asincrona.
+
+> **IMPORTANTE**: Prima di procedere, assicurati che la [configurazione richiesta per Netfun](./netfun_config_requirements.md) sia stata completata correttamente nel file `config/sms.php` del modulo Notify.
+
+---
+
+title: "sms netfun channel"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "sms netfun channel"
+issues: []
+discussions: []
+## 1. Creazione del Channel Netfun
+
+
+### `sms_provider_configuration.md` — Configurazione Corretta dei Provider SMS
+
+
+# Configurazione Corretta dei Provider SMS 
+
+## Regola Fondamentale
+
+, tutte le configurazioni relative ai provider SMS **DEVONO** essere gestite esclusivamente attraverso il file `config/sms.php` e non tramite il file `config/services.php`.
+
+## Struttura Corretta
+
+```php
+// Struttura CORRETTA in config/sms.php
+return [
+    // Configurazioni di base (applicate a tutti i provider)
+    'from' => env('SMS_FROM', '<nome progetto>'),
+    'from' => env('SMS_FROM', 'SaluteOra'),
+    'retry' => [
+        'attempts' => env('SMS_RETRY_ATTEMPTS', 3),
+        'delay' => env('SMS_RETRY_DELAY', 60),
+    ],
+    'rate_limit' => [
+
+### `sms_provider_configuration_best_practices.md` — Best Practices per la Configurazione dei Provider SMS
+
+
+# Best Practices per la Configurazione dei Provider SMS
+
+## Struttura Corretta della Configurazione
+
+, il file di configurazione SMS (`config/sms.php`) deve seguire una struttura precisa che separa chiaramente le configurazioni generiche dalle configurazioni specifiche dei provider.
+
+### Configurazione Corretta
+
+```php
+<?php
+
+return [
+    // Driver predefinito
+    'default' => env('SMS_DRIVER', 'netfun'),
+    
+    // Configurazioni generiche applicabili a tutti i driver
+    'from' => env('SMS_FROM'),
+    'timeout' => (int) env('SMS_TIMEOUT', 30),
+    'debug' => (bool) env('SMS_DEBUG', false),
+
+### `sms_troubleshooting.md` — Troubleshooting SMS
+
+
+# Troubleshooting SMS
+
+## Errori Comuni e Soluzioni
+
+### 1. Errore di Autenticazione
+**Errore**: `Authentication failed` o `Invalid API key`
+
+**Cause**:
+- API key non valida o scaduta
+- Credenziali non configurate correttamente
+- Problemi di rete
+
+**Soluzione**:
+1. Verificare le credenziali nel file `.env`
+2. Controllare la validità dell'API key
+3. Verificare la connessione di rete
+4. Controllare i log per dettagli specifici
+
+### 2. Errore di Validazione Numero
+
+>>>>>>> laraxot/dev
 ### `smsriver-enum-translations.md` — Traduzioni SmsDriverEnum - Modulo Notify
 
 
@@ -18225,7 +28941,57 @@ enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
     case GAMMU = 'gammu';
     case NETFUN = 'netfun';
 
+<<<<<<< HEAD
 ### `smtp-testing-analysis.md` — Analisi del Sistema di Test SMTP
+=======
+### `smsriver-selection-specific.md` — Analisi Specifica: Validazione e Selezione Driver in SmsData
+
+
+# Analisi Specifica: Validazione e Selezione Driver in SmsData
+
+## Contesto Specifico
+```php
+if (! $smsData instanceof SmsData) {
+    throw new Exception('toSms method must return an instance of SmsData');
+}
+
+$driver = Config::get('sms.default', 'smsfactor');
+
+$action = match ($driver) {
+    'smsfactor' => app(SendSmsFactorSMSAction::class),
+    'twilio' => app(SendTwilioSMSAction::class),
+    'nexmo' => app(SendNexmoSMSAction::class),
+    'plivo' => app(SendPlivoSMSAction::class),
+    'gammu' => app(SendGammuSMSAction::class),
+    'netfun' => app(SendNetfunSMSAction::class),
+    default => throw new Exception("Unsupported SMS driver: {$driver}"),
+};
+
+### `smsriver-selection.md` — Analisi: Spostamento Logica Selezione Driver in SmsData
+
+
+# Analisi: Spostamento Logica Selezione Driver in SmsData
+
+## Contesto Attuale
+Attualmente, la logica di selezione del driver SMS è implementata nel canale di notifica:
+
+```php
+$driver = Config::get('sms.default', 'smsfactor');
+
+$action = match ($driver) {
+    'smsfactor' => app(SendSmsFactorSMSAction::class),
+    'twilio' => app(SendTwilioSMSAction::class),
+    'nexmo' => app(SendNexmoSMSAction::class),
+    'plivo' => app(SendPlivoSMSAction::class),
+    'gammu' => app(SendGammuSMSAction::class),
+    'netfun' => app(SendNetfunSMSAction::class),
+    default => throw new Exception("Unsupported SMS driver: {$driver}"),
+};
+```
+
+
+### `smtp-testing.md` — Analisi del Sistema di Test SMTP
+>>>>>>> laraxot/dev
 
 
 # Analisi del Sistema di Test SMTP
@@ -18248,6 +29014,32 @@ Il modulo Notify include due pagine principali per il test dell'invio email:
    - Supporta diverse opzioni di crittografia
    - Interfaccia utente organizzata in sezioni logiche
 
+<<<<<<< HEAD
+=======
+### `spatie-database-mail-templates-deep-dive.md` — Spatie Laravel Database Mail Templates - Analisi Approfondita
+
+
+# Spatie Laravel Database Mail Templates - Analisi Approfondita
+
+## Overview
+
+Il pacchetto **spatie/laravel-database-mail-templates** permette di gestire template email nel database invece che in file Blade, offrendo:
+- ✅ Template modificabili via admin panel
+- ✅ Versioning automatico
+- ✅ Variabili Mustache `{{ variable }}`
+- ✅ Layout HTML customizzabili
+- ✅ Supporto multilingua (via spatie/translatable)
+
+**Versione Installata**: 3.7.1  
+**Repository**: https://github.com/spatie/laravel-database-mail-templates
+
+## Architettura nel Progetto PTVX
+
+### Componenti Chiave
+
+```
+
+>>>>>>> laraxot/dev
 ### `spatie-translatable-integration.md` — Integrazione Spatie Translatable nel Modulo Notify
 
 
@@ -18271,6 +29063,55 @@ Il plugin è registrato in `AdminPanelProvider`:
 
 ```php
 
+<<<<<<< HEAD
+=======
+### `spatie_email_usage_guide.md` — Guida all'utilizzo di SpatieEmail
+
+
+# Guida all'utilizzo di SpatieEmail
+
+## Introduzione
+
+Questa guida illustra come utilizzare la classe `SpatieEmail` per inviare email personalizzate nel sistema, basandosi sul pacchetto `spatie/laravel-database-mail-templates`.
+
+## Collegamenti correlati
+
+- [README del modulo Notify](./README.md)
+- [Documentazione Email Templates](./email_templates.md)
+- [Email Specifiche per Dottori](./doctor_emails.md)
+- [Implementazione Database Mail](./database-mail.md)
+- [Documentazione Centrale](../../../../docs/collegamenti-documentazione.md)
+- [Modulo Xot](../../../Xot/docs/README.md)
+
+## Implementazione attuale
+
+il sistema utilizza il pacchetto `spatie/laravel-database-mail-templates` per gestire i template delle email nel database. L'implementazione attuale include:
+
+
+### `spatieatabase-mail-templates.md` — Integrazione con Spatie Laravel Database Mail Templates
+
+
+# Integrazione con Spatie Laravel Database Mail Templates
+
+Questa guida documenta l'uso del pacchetto [spatie/laravel-database-mail-templates](https://github.com/spatie/laravel-database-mail-templates) all'interno del modulo **Notify**.
+
+## Installazione
+```bash
+composer require spatie/laravel-database-mail-templates
+php artisan vendor:publish --provider="Spatie\MailTemplates\MailTemplatesServiceProvider"
+```
+
+## Configurazione
+Il pacchetto utilizza la tabella `mail_templates` per memorizzare i template. Il modello di base è `Spatie\MailTemplates\Models\MailTemplate`.
+
+## Uso di `SpatieEmail`
+La classe `SpatieEmail` estende `TemplateMailable` e carica i dati:
+```php
+public function __construct(Model $record)
+{
+    $this->setAdditionalData($record->toArray());
+
+>>>>>>> laraxot/dev
 ### `spatieatabase-mail-templateseepive.md` — Spatie Laravel Database Mail Templates - Analisi Approfondita
 
 
@@ -18294,6 +29135,40 @@ Il pacchetto **spatie/laravel-database-mail-templates** permette di gestire temp
 
 ```
 
+<<<<<<< HEAD
+=======
+### `sprint-planning-meeting.md` — Notify - Sprint Planning Meeting
+
+
+# Notify - Sprint Planning Meeting
+
+> Documento operativo per sprint planning. Modulo.
+> Preparazione stimata: 60%.
+
+## Obiettivo sprint
+
+Spostare **Notify** in avanti sui gap P0/P1 piu' vicini al valore, evitando lavoro decorativo o non verificabile.
+
+## Input richiesti
+
+- [PRD](prd.md)
+- [Product Roadmap](product-roadmap.md)
+- issue e discussion aperte
+- quality gates del componente
+
+## Proposta agenda
+
+1. Stato attuale e percentuali
+
+### `sprint-planning.md` — Sprint Planning: Notify Module
+
+
+# Sprint Planning: Notify Module
+
+## 🏁 Sprint Goal
+Finalize documentation and validation for Notify.
+
+>>>>>>> laraxot/dev
 ### `sprint.md` — Sprint Planning Meeting - FixCity Platform
 
 
@@ -18317,6 +29192,32 @@ Un task è considerato 'Done' solo se:
 - [ ] Il file è presente nel percorso `docs/` del modulo/tema.
 - [ ] Segue il template Lean PRD (Sezioni: Vision, KPI, P0/
 
+<<<<<<< HEAD
+=======
+### `sprint_planning.md` — Notify Module - Sprint Planning
+
+
+# Notify Module - Sprint Planning
+
+**Module:** Notify  
+**Sprint:** Sprint 1 (March 12-25, 2026)  
+**Version:** 1.0.0
+
+---
+
+## Sprint Goal
+
+Implement core notification system with email and in-app notifications.
+
+**Success Criteria:**
+- ✅ Email notifications working
+- ✅ In-app notification center
+- ✅ Preference system functional
+- ✅ Template system in place
+- ✅ Test coverage >80%
+
+
+>>>>>>> laraxot/dev
 ### `standardized-sms-config-structure.md` — Struttura Standardizzata della Configurazione SMS
 
 
@@ -18340,11 +29241,69 @@ return [
     'retry' => [
         'attempts' => env('SMS_RETRY_ATTEMPTS', 3),
 
+<<<<<<< HEAD
 ### `stories/0001-consolidate-email-into-notify.story.md` — Consolidate Email Module into Notify as Channel Provider
 
 # Consolidate Email Module into Notify as Channel Provider
 
 ## Context and Problem Statement
+=======
+### `standardized_sms_config_structure.md` — Struttura Standardizzata della Configurazione SMS
+
+
+# Struttura Standardizzata della Configurazione SMS
+
+## Introduzione
+
+Questo documento definisce la struttura standardizzata del file di configurazione SMS (`config/sms.php`) nel modulo Notify, basata sul modello di configurazione `mail.php` di Laravel. Questa struttura garantisce coerenza, manutenibilità e chiarezza nella configurazione dei provider SMS.
+
+## Struttura Generale
+
+```php
+return [
+    // Driver predefinito
+    'default' => env('SMS_DRIVER', 'default_provider'),
+    
+    // Parametri a livello di root
+    'from' => env('SMS_FROM'),
+    'debug' => env('SMS_DEBUG', false),
+    'queue' => env('SMS_QUEUE', 'default'),
+    'retry' => [
+        'attempts' => env('SMS_RETRY_ATTEMPTS', 3),
+
+### `stories/01.Notify-phpstan-fix.story.md` — Notify — PHPStan L10 verification + UserContract narrowing
+
+
+# Notify — PHPStan L10 verification + UserContract narrowing
+
+Date: 2026-09-06
+
+## Fase BMAD
+
+Build + Measure. Parte dell'onda parallela di fix PHPStan rivendicata in
+`docs/chat/2026-09-06-pest-v5-done-plus-phpstan-parallel-wave.md` (Gdpr, Document,
+HR, Compliance, Costing, Notify). Questo file era gia' presente come stub
+("TODO - da processare con swarm", committed in `7bed3d6d`) e viene aggiornato
+qui invece di creare un duplicato, per rispettare la regola di non
+frammentare le story sullo stesso scope
+(`bashscripts/docs/governance/modular-bmad-story-policy.md`).
+
+Story correlate gia' esistenti (lette prima di iniziare, non duplicate):
+- `4.23.phpstan-regression-remediation.story.md` — status `ready-for-dev`,
+  scope: findings PHPStan lato test (121, batch G60/B22/H10/...), non ancora
+ 
+
+### `stories/01.consolidate-email-into-notify.story.md` — Consolidate Email Module into Notify as Channel Provider
+
+
+# Consolidate Email Module into Notify as Channel Provider
+
+## Objective
+
+Eliminate Email as standalone module. Migrate email sending capabilities into Notify as a channel provider (alongside SMS, WhatsApp). Make Notify the single source of truth for all notification delivery.
+
+## Context
+>>>>>>> laraxot/dev
 
 **Current State:**
 - Email module: sends emails, templates, retry logic
@@ -18355,6 +29314,7 @@ return [
 **Problem:**
 - Two parallel notification systems (Email direct, Notify orchestrated)
 - Template management scattered (Email templates, Notify templates)
+<<<<<<< HEAD
 - New channel requires changes in Email + Notify
 - Tight coupling to email provider in domain modules
 
@@ -18735,12 +29695,418 @@ Scelta: **implementare**, perché i driver sopra.
 # Story: no model may extend `Illuminate\Database\Eloquent\Model` directly
 
 ## Context and Problem Statement
+=======
+- New channel requires changes 
+
+### `stories/06-phpstan-cleanup-notify.dev.md` — [DEV] PHPStan cleanup Notify
+
+
+# [DEV] PHPStan cleanup Notify
+
+Story: [2026-10-06-phpstan-cleanup-notify.story.md](./2026-10-06-phpstan-cleanup-notify.story.md)
+
+## Technical Plan
+
+1. Ricostruire `NotificationLog` da HEAD (docblock + generics), poi applicare l'enum: cast `status`,
+   `markAsOpened/Clicked` con l'enum, scope `withStatus(NotificationLogStatusEnum)`.
+2. Allineare i consumatori dello stato: Infolist (Filament deriva label/colore dall'enum cast), factory
+   (schema canonico `2026_09_01_150103_create_notification_logs_table`), test modello/enum, lang `processing`.
+3. Stub push: un'unica Action `LogSimulatedPushDeliveryAction` invece di 12 copie di `Log::notice`;
+   le firme restano (contratto), il payload Web Push non viene piu' scartato.
+4. Pagine di test Filament: implementare l'intento (Firebase invia, SM
+
+### `stories/08-phpstan-notify-push-delivery.story.md` — [STORY] PHPStan Notify push delivery
+
+
+# [STORY] PHPStan Notify push delivery
+
+## Richiesta
+
+Ordine permanente: azzerare gli errori PHPStan, alzare la qualita', tenere ordinata la documentazione. Perimetro: 30 errori
+(`return.type`, `missingType.iterableValue`, `method.unusedParameter`, `argument.type`) in tre file che sembravano copie dello
+stesso recapito push:
+
+- `app/Actions/PushNotificationPlatformDelivery.php` (9)
+- `app/Support/PushNotificationPlatformDelivery.php` (11)
+- `app/Services/PushNotificationService.php` (10)
+
+## Analisi: i 30 errori erano il sintomo di una migrazione annullata
+
+Prima dell'errore, lo scopo. Mappa dei chiamanti (`rg -i` su `laravel/` e `bashscripts/`, config, provider, test, stringhe;
+nessuna classmap authoritative in `vendor/composer`):
+
+| Classe | Chiamanti vivi | Verdetto |
+|---|---|---|
+
+### `stories/1.12.email-delivery-tracking.story.md` — 1.12: Email Delivery Tracking (Bounce Log, Retry Logic)
+
+
+# 1.12: Email Delivery Tracking (Bounce Log, Retry Logic)
+
+**Story ID:** 1.12
+**Epic:** 1 — Scheda Management Workflows
+**Slug:** email-delivery-tracking
+**Status:** backlog
+
+## Story
+
+As an HR admin,
+I want every Scheda email send attempt logged with automatic retries on failure,
+so that delivery problems are visible and self-heal without manual intervention, supporting the 99.5% deliverability target.
+
+## Acceptance Criteria
+
+<!-- LOCKED. External dev tools must not edit Acceptance Criteria. -->
+
+1. Every send attempt made by Story 1.2's `SendSchedaEmailJob` is recorded as a delivery-log entry (`scheda_id`, `attempt_number`, `status`, `timestamp`).
+2. On a hard bounce or send failure, the system retries automatically up to 3 attempts spread over 24 hours before giving up.
+
+### `stories/1.2.send-scheda-email.story.md` — 1.2: Send Scheda Email
+
+
+# 1.2: Send Scheda Email
+
+**Story ID:** 1.2
+**Epic:** 1 — Scheda Management Workflows
+**Slug:** send-scheda-email
+**Status:** backlog
+
+## Story
+
+As an evaluator,
+I want to email a completed Scheda to the employee with a PDF attachment,
+so that they receive an official copy of their evaluation.
+
+## Acceptance Criteria
+
+<!-- LOCKED. External dev tools must not edit Acceptance Criteria. -->
+
+1. Evaluator can trigger "Send Email" from a Scheda action, visible only when status is `draft` or `submitted`, `sent_at` is null, and all scores are filled in.
+2. System generates a PDF via Laravel Snappy (wkhtmltopdf) containing employee name, evaluation_type, year, per-criterion scores, evaluator name, evaluation date, and an evaluator signature placeholder field.
+
+### `stories/1.7.export-scheda-pdf.story.md` — 1.7: Export Scheda to PDF
+
+
+# 1.7: Export Scheda to PDF
+
+**Story ID:** 1.7
+**Epic:** 1 — Scheda Management Workflows
+**Slug:** export-scheda-pdf
+**Status:** backlog
+
+## Story
+
+As an evaluator or HR admin,
+I want to download a single Scheda as a PDF directly from the resource list,
+so that I can share or archive a copy without sending an email.
+
+## Acceptance Criteria
+
+<!-- LOCKED. External dev tools must not edit Acceptance Criteria. -->
+
+1. From `SchedaResource`, an evaluator/hr_admin can trigger "Export PDF" on a single Scheda and download a PDF file directly (no email sent).
+2. The exported PDF uses the same content/layout as the PDF generated for email in Story 1.2 (employee name, evaluation_type, year, scores, evaluator name, date, signature placeholder).
+
+### `stories/12.1.notify-notifications-fqcn.story.md` — 12.1 FQCN notifications
+
+
+# 12.1 FQCN notifications
+
+**Non implementare ora. Unico file PHP futuro: AdminPanelProvider.**
+
+## GitHub (tracciamento)
+
+| Risorsa | Ruolo |
+|---------|-------|
+| [#73](https://github.com/laraxot/module_notify_fila5/issues/73) | issue |
+| [#74](https://github.com/laraxot/module_notify_fila5/discussions/74) | discussion |
+
+```bash
+gh -R laraxot/module_notify_fila5 issue create --title "12.1 Hook database-notifications FQCN" --body "Canon: laravel/Modules/Notify/docs/stories/12.1.notify-notifications-fqcn.story.md"
+```
+
+## Acceptance Criteria
+
+1. Stringa `'database-notifications'` assente dal provider.
+2. Nessun widget Notify nuovo.
+
+### `stories/4.23.phpstan-regression-remediation.story.md` — 4.23: PHPStan regression remediation — Notify
+
+
+# 4.23: PHPStan regression remediation — Notify
+
+## Story
+
+As a maintainer, I want Notify's Pest contracts and boundary values made explicit, so that notification tests are both type-safe and behavioural.
+
+## Acceptance Criteria
+
+<!-- LOCKED -->
+1. All 121 test-owned findings are removed without suppressions, invented notification APIs, or cross-module edits.
+2. Notification payloads and channel values are narrowed at boundaries; tests call real signatures and validate meaningful outcomes.
+3. Tautological/coverage-only tests are deleted or rewritten, with disposition counts recorded.
+4. The canonical full PHPStan run attributes zero findings to Notify with clean bootstrap/stderr.
+5. Existing Notify testing/PHPStan docs are consolidated DRY with durable findings.
+
+## Tasks / Subtasks
+
+- [ 
+
+### `stories/4.24.agnostic-md-filenames.story.md` — Story 4.24 — Nomi file .md agnostici
+
+
+# Story 4.24 — Nomi file .md agnostici
+
+## Fase BMAD
+Build + Measure (esecuzione + verifica). Nessun codice applicativo toccato: solo documentazione.
+
+## Contesto
+I moduli (`laravel/Modules/*`) sono riusati in piu' progetti. Un nome file che cita un progetto
+specifico (`fixcity`) rende il modulo non agnostico: qui il progetto e' `base_ptvx_fila5` (ptvx).
+
+## Regola
+Nessun file `.md` del repository puo' contenere il nome di un progetto nel filename.
+
+Mappatura applicata (deterministica, in ordine):
+
+| Pattern | Sostituzione | Esempio |
+|---|---|---|
+| `^<progetto>-` | rimosso | `fixcity-competitor-census.md` → `competitor-census.md` |
+| `[-_]of[-_]<progetto>` | rimosso | `ZEN_OF_FIXCITY.md` → `ZEN.md` |
+| `<PROGETTO>_` | `APP_` | `FIXCITY_IMPROVEMENT_PROGRESS_1.md` → `APP_IMPROVEMENT_PROGR
+
+### `stories/4.25.git-conflict-marker-remediation.story.md` — 4.25: Git conflict marker remediation — Notify
+
+
+# 4.25: Git conflict marker remediation — Notify
+
+## Story
+
+As a maintainer running `phpstan analyse Modules`, I want the Notify module's committed git conflict
+markers removed with the architecturally-correct side chosen per hunk, so that the whole-repo PHPStan
+bootstrap stops crashing on a PHP parse error and Notify code depends on Xot contracts instead of a
+hard cross-module dependency on TechPlanner.
+
+## Root Cause (verified on code, not docs)
+
+- `laravel/Modules/Notify` HEAD (`52abdac1`) is a merge commit (`Merge: f9d10a8e dc3a77b1`) of two
+  commit graphs with **no common ancestor** (`git merge-base f9d10a8e dc3a77b1` returns nothing;
+  `git rev-list f9d10a8e ^dc3a77b1` = 214, the reverse = 14 — i.e. fully unrelated histories, not a
+  normal divergence). The merge was committed with
+
+### `stories/4.26.docs-index-audit.story.md` — Story 4.26 — Audit e riorganizzazione docs/index.md
+
+
+# Story 4.26 — Audit e riorganizzazione docs/index.md
+
+## Fase BMAD
+Build + Measure (esecuzione + verifica). Task docs-only: nessun file `.php` toccato,
+nessun file fuori da `docs/`.
+
+## Contesto
+Notify e' il modulo con piu' documentazione del monorepo: 5100+ file `.md` sotto
+`docs/` (1715 solo nella radice, oltre a 68 sottocartelle). Il vecchio `docs/index.md`
+era il risultato di risoluzioni di conflitti git fatte male: sezioni duplicate alla
+lettera ("Note sulla Manutenzione" ripetuta 6 volte), link a file non piu' esistenti.
+
+## Esecuzione
+- Audit completo di `docs/` (find/ls): 69 sottocartelle di primo livello + 1715 file
+  `.md` in radice, censiti e raggruppati.
+- Riscritto interamente `docs/index.md` come indice per argomento: 28 sottocartelle
+  con proprio README/index linkate dire
+
+### `stories/4.27.jobs-to-queueable-actions.story.md` — Story 4.27: app/Jobs -> Spatie QueueableAction
+
+
+# Story 4.27: app/Jobs -> Spatie QueueableAction
+
+## Fase BMAD
+
+Build + Measure. Innescata da `phpstan analyse Modules` di routine (0 errori
+sul modulo, invariato) + regola second-brain
+`bashscripts/ai/wiki/rules/no-module-jobs-queueable-action.md`: vietato
+`app/Jobs/*Job` per logica di dominio nei moduli, si usa
+`Spatie\QueueableAction\QueueableAction` con entrypoint `execute(...)`.
+
+## Contesto
+
+`Modules/Notify/app/Jobs/` conteneva 2 file:
+
+- `SendNotificationJob.php`: wrapper `ShouldQueue` su
+  `SendNotificationAction::handle()`, gia' essa stessa una `QueueableAction`
+  (il pattern Spatie rende il wrapper Job superfluo: la stessa classe
+  gestisce sync via `execute()` e async via `onQueue()->execute()`). **Zero
+  call site reali** (grep su tutto il repo: solo l'import nella stessa
+
+### `stories/4.30.module-remote-git-object-corruption.story.md` — 4.30: module_notify_fila5 remote git object corruption
+
+
+# 4.30: module_notify_fila5 remote git object corruption
+
+## Story
+
+As a maintainer, I want the `module_notify_fila5` GitHub remote's missing commit object restored,
+so that local commits (already correct, already fixing today's PHPStan zero campaign work) can
+finally push to `laraxot/dev`.
+
+## Root Cause (verified on code, not docs, 2026-09-06/07)
+
+- `git push laraxot dev` from `laravel/Modules/Notify` fails: `Could not read
+  2c641c73c5ab1282c044f3436ac2573cb73d28e0` / `remote unpack failed`.
+- `git fsck --full` shows it's a missing parent of commit `84e1d920` (2026-09-06 21:51) — that
+  commit's own message already notes "[graft: broken parent 2c641c73 missing upstream, treated as
+  root - local-only replace, not pushed]", meaning a prior session already found this and worked
+  around 
+
+### `stories/4.31.phpstan-swarm-already-clean.story.md` — 4.31: swarm phpstan 2026-09-15 — 2 errori riportati, 0 trovati
+
+
+# 4.31: swarm phpstan 2026-09-15 — 2 errori riportati, 0 trovati
+
+## Contesto
+
+Sessione swarm multi-agente sul fix PHPStan fleet-wide (4 moduli assegnati:
+Performance, IndennitaResponsabilita, IndennitaCondizioniLavoro, Notify). A meta'
+task il coordinatore ha rilevato collisione con un'altra sessione gia' attiva su
+Performance/IndennitaResponsabilita e ha ristretto questo subagent a **solo
+IndennitaCondizioniLavoro e Notify**. Vedi la story gemella in
+`Modules/IndennitaCondizioniLavoro/docs/stories/7.2...` per il dettaglio del
+blocco fleet-wide incontrato durante l'indagine (fatal `Cannot override final
+method getTableColumns()` in un file Ptv, non nello scope di questo subagent,
+risolto da un altro agente durante la sessione).
+
+Report di partenza (`Notify.txt`, generato lo stesso giorno
+
+### `stories/9.1.psr4-duplicate-dedup.story.md` — Story 9.1: Deduplicate PSR-4 Class Files — Notify Module
+
+
+# Story 9.1: Deduplicate PSR-4 Class Files — Notify Module
+
+**Status**: awaiting-analysis  
+**Module**: Notify  
+**Issue**: PSR-4 duplicate class files (from prior merge)  
+**Effort**: small  
+**Owned by**: TBD
+
+## Problem
+
+Prior session found **PSR-4 duplicate**: One test file contains 3 classes that already exist as separate files. This creates ambiguity in autoloading and violates single-responsibility principle.
+
+**Reference**: Memory entry `notify-psr4-duplicate-2026-08-27`
+
+## Workflow
+
+1. **Locate duplicate**:
+   ```bash
+   grep -rn "class.*Test\|class.*Action" Modules/Notify/tests --include="*.php" | grep -E "^\s*class "
+
+### `stories/continuation.story.md` — Notify Module — Continuation Task
+
+# Notify Module — Continuation Task
+
+## Stato
+Modulo con modifiche non ancora sincronizzate nel proprio .git.
+
+## Task
+1. Aggiungere `protected static string $model =` a tutte le table class mancanti
+2. Audit `getTableColumns()` — verificare campi modello
+3. Migliorare UI/UX (badge, toggleable, sortable)
+4. `php -l` su tutti i file toccati
+5. `git commit -m "BMAD: table audit"`
+
+## Modelli attesi (da verificare)
+- Tabella: `Modules\$m\Filament\Resources\*`
+- Modello: `Modules\$m\Models\*`
+
+### `stories/docs-frontmatter-batch-enrichment.story.md` — Contesto
+
+
+## Contesto
+
+Ricognizione di sessione (2026-09-15): modulo Notify ha 4692 file `.md` in `docs/`, di cui
+solo il 50.3% (2362/4692) con frontmatter YAML. Stesso pattern di degrado trovato in Xot
+(7207 file, 34.5% frontmatter), già affrontato con un batch enrichment parziale (1785/2877
+file committati, vedi `docs-frontmatter-batch-enrichment-pattern.story.md` in Xot).
+
+## Non ancora iniziato
+
+Nessun lavoro eseguito su Notify in questa sessione — solo la ricognizione. Il pattern/script
+usato per Xot è documentato e riutilizzabile:
+`Modules/Xot/docs/stories/docs-frontmatter-batch-enrichment-pattern.story.md`
+
+## Note dal batch Xot (da tenere presente)
+
+- Escludere cartelle archivio (`_archive/`, `legacy/`, `historical/`, `wiki-archive/`,
+  `old_tasks/`) — non curare quei file
+- Se ci sono altr
+
+### `stories/inbound-mail-pipeline.story.md` — Story: pipeline inbound email
+
+
+# Story: pipeline inbound email
+
+## Contesto
+
+L'utente ha richiesto invio **e** ricezione email da fixcity.eu
+(scelta "1+2": casella reale + ingestione applicativa; provider "1+3":
+Mailtrap + alternativa). L'outbound esisteva già (mailtrap-sdk bridge,
+SpatieEmail, `notify:test-mail`); l'inbound non esisteva affatto:
+nessun MX, nessun webhook, nessun parser.
+
+## Decisioni
+
+- Owner modulo: **Notify** (coerente con `SendTestMail`, `notify:test-mailtrap`).
+- Parser: `zbateson/mail-mime-parser ^4.0` (dichiarato in root `composer.json`
+  e `Modules/Notify/composer.json`).
+- Endpoint: `POST /api/inbound/{provider}/{token}` — token condiviso in URL
+  (`config('notify.notify.inbound_token')` ← `MAIL_INBOUND_TOKEN`), `hash_equals`.
+- Storage: tabella `inbound_emails` (UUID, `HasUuids`, dedup `provi
+
+### `stories/netfun-sms-error-log-false-positive.story.md` — Story: log Netfun SMS a error() anche sugli invii riusciti
+
+
+# Story: log Netfun SMS a error() anche sugli invii riusciti
+
+## Richiesta utente
+
+L'utente ha trovato in produzione righe come:
+
+```
+[2026-09-21 08:48:06] local.ERROR: Netfun SMS response {"request":{"api_token":"62tS5DQipXdvfqm8kvaygxflCh....",...},"status_code":200,"status_txt":"{\"async\":true,\"error\":0,\"credit\":315848,\"sending_contacts_count\":1,\"sending_batch_id\":\"26263325060281687\"}"}
+```
+
+Il payload indica chiaramente successo (`status_code` 200, `"error":0`,
+credito scalato, `sending_batch_id` presente), ma la riga è loggata a
+livello `ERROR`. Chiesto il perché e, una volta confermato che non era
+comportamento voluto, un fix minimo: log solo sui fallimenti reali,
+nessuna riga per gli invii andati a buon fine, e token non in chiaro nel
+log.
+
+## Diagnosi
+
+
+### `stories/no-model-extends-eloquent-directly.story.md` — Story: no model may extend `Illuminate\Database\Eloquent\Model` directly
+
+
+# Story: no model may extend `Illuminate\Database\Eloquent\Model` directly
+
+## Richiesta utente
+
+"`laravel/Modules/Comment/app/Models/CommentNotificationSubscription.php`
+non deve estendere `Illuminate\Database\Eloquent\Model`, nessun modello
+deve estendere direttamente `Illuminate\Database\Eloquent\Model`" — con
+richiesta di applicare la regola a tutto il repo, non solo al file
+segnalato, e di capire il perche'.
+
+## Perche' la regola
+>>>>>>> laraxot/dev
 
 `Modules\Xot\Models\XotBaseModel` (via il `BaseModel` di ogni modulo)
 fornisce comportamento condiviso da ogni model del monorepo: cast
 comuni (`id`/`uuid` come stringa, `published_at`/`verified_at` datetime),
 il trait `Updater` (popolamento automatico `created_by`/`updated_by`/
 `deleted_by`), `HasXotFactory` (risoluzione factory via
+<<<<<<< HEAD
 `GetFactoryAction`), `RelationX`, `getClassName()` per la risoluzione
 modulo-agnostica del namespace concreto. Un model che estende `Model`
 direttamente perde TUTTO questo silenziosamente — nessun errore, nessun
@@ -19021,6 +30387,196 @@ Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica 
 
 Scelta: **implementare**, perché i driver sopra.
 
+=======
+`GetFactoryAction`), `R
+
+### `stories/notify-mail-layout-shared-with-theme.story.md` — Story: Layout mail condivisi tra modulo Notify e tema attivo
+
+
+# Story: Layout mail condivisi tra modulo Notify e tema attivo
+
+## Fase BMAD
+Plan (proposta di design, non ancora implementata: nessun file `.php` toccato).
+
+## Contesto
+
+Il campo `html_layout_path` sul tab "Inviti" (`ManageMailTemplates`, es.
+`<nome progetto>/admin/ats/survey-pdfs/48/mail-templates`) è una select
+(`HtmlLayoutPathSelect`) che elenca i file `.html` trovati in una sola cartella:
+
+```
+Themes/<tema attivo>/resources/mail-layouts/
+```
+
+risolta da `XotData::getMailHtmlLayoutPath()`
+(`laravel/Modules/Xot/app/Datas/XotData.php`). Oggi, per il tema `Zero`, contiene
+solo due layout **con header e footer** (`base.html`,
+`christmas-professional.html`).
+
+### `stories/notify-pest-suite-database-resolver-broken.story.md` — Modules/Notify: la suite Pest non riesce a interrogare il database in modo affidabile
+
+
+# Modules/Notify: la suite Pest non riesce a interrogare il database in modo affidabile
+
+## Contesto
+
+Scoperto il 2026-09-15 facendo il Task 8 (AC12) della story
+`<nome progetto>-send-invite-migrate-to-record-notification.md` (`module_<nome progetto>_fila5#38`):
+una passata Pest completa, file per file, per verificare che le modifiche di
+quella story non avessero introdotto regressioni in `Modules/Notify`.
+
+Non è un problema causato da quella story. Confermato riportando
+temporaneamente `SmsChannel.php`, `RecordNotification.php` e `SpatieEmail.php`
+al commit precedente (`git checkout f4418d9dc --`) e rieseguendo gli stessi
+test: **risultati identici, file per file**, prima e dopo le modifiche.
+
+## Scala del problema
+
+Eseguendo ogni file di test di `Modules/Notify` singolarmente (137 file 
+
+### `stories/notify-unit-tests-claude-audit.story.md` — Notify — Unit Tests for claude-audit 100/100
+
+
+# Notify — Unit Tests for claude-audit 100/100
+
+## Fase BMAD
+
+Build + Measure. Questa story fa parte del batch per portare i moduli Geo, Notify, Tenant a 100/100 claude-audit.
+
+## Problema
+
+Il modulo Notify ha score claude-audit 78-79/100 (Grade B). Il finding principale è "No tests found" nella struttura `laravel/tests/Unit/Modules/Notify/` e `laravel/tests/Feature/Modules/Notify/`. I test esistono in `Modules/Notify/tests/` ma non sono rilevati da claude-audit.
+
+## Obiettivo
+
+Creare unit test nella struttura standard del progetto (`laravel/tests/Unit/Modules/Notify/`) per la business logic critica del modulo Notify, raggiungendo 100/100 claude-audit.
+
+## Azioni
+
+### 1. Test per Actions critiche (Core Notification Flow)
+
+Creare test per le seguenti Actions in `laravel/tests/Unit/Modules/
+
+### `stories/phpstan-cleanup-notify.dev.md` — [DEV] PHPStan cleanup Notify
+
+
+# [DEV] PHPStan cleanup Notify
+
+Story: [2026-10-06-phpstan-cleanup-notify.story.md](./phpstan-cleanup-notify.story.md)
+
+## Technical Plan
+
+1. Ricostruire `NotificationLog` da HEAD (docblock + generics), poi applicare l'enum: cast `status`,
+   `markAsOpened/Clicked` con l'enum, scope `withStatus(NotificationLogStatusEnum)`.
+2. Allineare i consumatori dello stato: Infolist (Filament deriva label/colore dall'enum cast), factory
+   (schema canonico `2026_09_01_150103_create_notification_logs_table`), test modello/enum, lang `processing`.
+3. Stub push: un'unica Action `LogSimulatedPushDeliveryAction` invece di 12 copie di `Log::notice`;
+   le firme restano (contratto), il payload Web Push non viene piu' scartato.
+4. Pagine di test Filament: implementare l'intento (Firebase invia, SMTP precompi
+
+### `stories/phpstan-cleanup-notify.story.md` — [STORY] PHPStan cleanup Notify
+
+
+# [STORY] PHPStan cleanup Notify
+
+## User Request
+
+> «sistema tutte le segnalazioni di phpstan [...] concentrati sullo scopo/funzionalita', non sull'errore;
+> aumenta la qualita' del codice; usa enum al posto delle costanti».
+
+Gruppo Notify: 69 errori in 26 file (`phpstan analyse Modules/Notify`, config `phpstan.neon` invariata).
+
+## Analysis
+
+Gli errori non erano 69 problemi indipendenti: tre cause radice.
+
+1. **`NotificationLog` svuotato.** Il modello nel working tree aveva perso docblock `@property`/`@method`
+   e generics (`MorphTo<Model, $this>`, `Builder<static>`) rispetto a HEAD, e le costanti `STATUS_*`
+   erano state tolte senza cast verso l'enum. Da qui `property.notFound` (`$status`, `$data`) in
+   `NotificationTrackingController` e `NotifyModelsTest`, piu' 8 `missingType.gener
+
+### `stories/placeholder-translations-cleanup.story.md` — Via le traduzioni segnaposto dai file di lingua
+
+
+# Via le traduzioni segnaposto dai file di lingua
+
+Rimosse le voci `helper_text`, `placeholder`, `description`, `tooltip`, `label`, `heading` e `hint` uguali al nome del
+campo. Le aveva scritte il salvataggio automatico delle chiavi mancanti (`AutoLabelAction`, solo in locale) e
+comparivano in produzione come testo sotto e dentro i campi. Eliminati anche i file `.php` senza nome.
+
+Strumento: `php artisan lang:clean-placeholders {Modulo} [--dry-run]` (modulo Lang). Tocca solo i file di soli
+dati: quelli che chiamano funzioni restano come sono.
+
+### `stories/send-test-mail-wrong-location.story.md` — SendTestMail in app/Console su produzione: causa e prevenzione
+
+
+# SendTestMail in app/Console su produzione: causa e prevenzione
+
+## Contesto
+
+Su produzione (`/home/ploi/fixcity.eu/laravel/app/Console/Commands/SendTestMail.php`)
+era stato trovato un comando artisan fuori dal modulo owner. Nel checkout
+analizzato il file originario sotto `laravel/app/Console/Commands/` non faceva
+parte del baseline del repository: risultava invece presente come modifica
+locale staged/untracked (`AD` nel worktree). È stato quindi trasferito,
+senza revert, nella posizione modulare canonica:
+`laravel/Modules/Notify/app/Console/Commands/SendTestMail.php`.
+
+Il dominio del comando (invio email di test) appartiene al modulo **Notify**, che
+gia' espone comandi propri auto-registrati:
+
+- `Modules/Notify/app/Console/Commands/SendMailCommand.php` (`notify:send-mail`)
+- `CleanupNo
+
+### `stories/services-to-actions-notify.story.md` — [STORY] Notify: niente Services
+
+
+# [STORY] Notify: niente Services
+
+## Richiesta
+
+Epic "niente Services, mixed ultima spiaggia, const in tipi adatti": eliminare del tutto `app/Services` del modulo Notify,
+riscrivere sulle Action i test che usano i Service, convertire le `const` di classe, chiudere gli aperti lasciati da
+`2026-10-08-phpstan-notify-push-delivery.story.md`. Fase BMAD: Build + Measure.
+
+## Analisi: era la migrazione 4.29, annullata da un merge
+
+La story 4.29 (2026-09) e la wiki `services-to-actions-migration.md` (2026-07-13) avevano gia' deciso e fatto tutto questo.
+Il working tree conteneva di nuovo i Service, i file non PHP e i test che li importano (la storia git del modulo riparte da
+5 commit del 2026-10-07: `git log --follow` non mostra le cancellazioni). Lo scopo di ogni Service, provato con `rg` su
+`l
+
+### `stories/xotbaseresourcetable-model-audit-notify-batch.story.md` — Story: XotBaseResourceTable $model audit: Notify batch
+
+
+# Story: XotBaseResourceTable $model audit: Notify batch
+
+**Fase BMAD**: Qualita del codice (contratto esplicito `$model` su `XotBaseResourceTable`) + verifica
+schema + micro-miglioria UX tabelle. Nessuna modifica di logica applicativa, nessuna migrazione DB
+eseguita.
+
+**Contesto**: audit trasversale al monorepo per aggiungere `protected static string $model = X::class;` a
+ogni classe `*Table extends XotBaseResourceTable` (oggi il contratto e' implicito), verificare le chiavi
+di `getTableColumns()` contro lo schema DB reale, e applicare migliorie UX additive a basso rischio.
+Batch assegnato: modulo `Notify`, 6 file.
+
+## File in scope
+
+- `app/Filament/Resources/ContactResource/Tables/ContactsTable.php`
+- `app/Filament/Resources/MailTemplateResource/Tables/MailTemplatesTable.php`
+- `app/Fil
+
+### `strategy.md` — Product Strategy: Notify Module
+
+
+# Product Strategy: Notify Module
+
+## 🌍 Market Context
+Specialized requirement for Notify within the Public Administration sector.
+
+## 💎 Unique Value Proposition
+Agnostic, modular, and type-safe implementation of Notify logic.
+>>>>>>> laraxot/dev
 
 ### `structure.md` — Modulo Notify
 
@@ -19045,6 +30601,7 @@ Marco Sottana
 ## Rotte Web
 
 
+<<<<<<< HEAD
 ### `super-admin-setup-fix-15.md` — Fix Super Admin Setup - Tabella Roles Mancante
 
 
@@ -19091,6 +30648,218 @@ and "guard_name" = web limit 1)
 ## Causa Radice
 
 
+=======
+### `structure_standards.md` — Standard di Struttura nel Modulo Notify
+
+
+# Standard di Struttura nel Modulo Notify
+
+## Directory Principali e Convenzioni di Denominazione
+
+| Directory | Scopo | Esempio Classe |
+|-----------|-------|----------------|
+| `app/Datas/` | **Data Transfer Objects** (usati per trasferire dati tra componenti) | `NetfunSmsData.php` |
+| `app/Actions/` | **Azioni** (business logic, usano Spatie Queueable Action) | `SendNetfunSMSAction.php` |
+| `app/Services/` | **Servizi** (logica di business complessa, orchestrazione) | `SmsService.php` |
+| `app/Channels/` | **Canali di notifica** (implementazioni per Laravel Notifications) | `NetfunChannel.php` |
+
+## Importante: `app/Datas/` vs Altri Pattern
+
+### ✅ CORRETTO: USARE `app/Datas/`
+
+Questo è lo standard stabilito nel modulo Notify per tutti i DTOs:
+
+```
+/var/www/html/saluteora/laravel/Module
+
+### `super-admin-setup-fix.md` — super-admin-setup-fix
+
+
+> Questo file è stato rinominato in [super-admin-setup-fix.md](super-admin-setup-fix.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+
+### `super_mucca_completion.md` — 🐄⚡ SUPER MUCCA MODE - COMPLETAMENTO TOTALE
+
+
+# 🐄⚡ SUPER MUCCA MODE - COMPLETAMENTO TOTALE
+
+**Data**: 2025-10-01  
+**Mode**: 🐄 SUPER MUCCA ACTIVATED  
+**Status**: 🚀 COMPLETAMENTO IN CORSO  
+
+---
+
+## 🎯 OBIETTIVO SUPER MUCCA
+
+Completare TUTTO il progetto senza interruzioni:
+- ✅ Migrations
+- ✅ API Routes
+- ✅ Tests
+- 🚧 2FA Implementation
+- 🚧 PWA
+- 🚧 UI Components
+- 🚧 Geo API
+- 🚧 AGID 100%
+
+### `super_mucca_docs_analysis.md` — 🐄 SUPER MUCCA - Analisi Completa Documentazione
+
+
+# 🐄 SUPER MUCCA - Analisi Completa Documentazione
+## Report Generato: 14 Ottobre 2025
+
+---
+
+title: "SUPER MUCCA DOCS ANALYSIS"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "SUPER MUCCA DOCS ANALYSIS"
+issues: []
+discussions: []
+## 📊 Executive Summary
+
+### Statistiche Generali
+- **Totale file documentazione**: 3,023 file
+- **Moduli analizzati**: 18 moduli
+- **Temi analizzati**: 3 temi
+
+### `super_mucca_final_summary.md` — 🐄 SUPER MUCCA - Missione Completata
+
+
+# 🐄 SUPER MUCCA - Missione Completata
+
+**Report Finale**: 14 Ottobre 2025  
+**Poteri Super Mucca**: Attivati al 100%  
+**Confidenza Level**: MASSIMO
+
+---
+
+title: "SUPER MUCCA FINAL SUMMARY"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "SUPER MUCCA FINAL SUMMARY"
+issues: []
+discussions: []
+## 🎯 Missioni Completate
+
+### ✅ 1. Risolto Errore ParseError Login (CRITICO)
+
+### `super_mucca_login_completed.md` — 🐄 SUPER MUCCA - LOGIN PAGE COMPLETATA!
+
+
+# 🐄 SUPER MUCCA - LOGIN PAGE COMPLETATA!
+
+**Data Completamento**: 14 Ottobre 2025  
+**Status**: ✅ **PERFETTAMENTE FUNZIONANTE**
+
+---
+
+## 🎉 MISSIONE COMPLETATA AL 100%
+
+### ✅ Tutti i Problemi Risolti
+
+1. ✅ **ParseError** - Sintassi Blade corretta
+2. ✅ **Widget Rendering** - Form appare correttamente  
+3. ✅ **Traduzioni** - Chiavi corrette nel namespace appropriato
+4. ✅ **Design AGID** - Conforme Bootstrap Italia
+5. ✅ **Accessibilità** - WCAG 2.1 compliant
+
+---
+
+
+### `supermemory-quickstart.md` — SuperMemory - AI Memory Infrastructure
+
+
+# SuperMemory - AI Memory Infrastructure
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
+
+**Project**: FixCity Platform  
+**Last Updated**: 2026-04-09  
+**API Key**: Configured (sm_BzH3Cugxk1hMDm5V1EHC2N_...)  
+**Container Tag**: `fixcity`  
+**Container Tag**: `ptv`  
+**User**: marco.sottana@gmail.com (Xot org)
+
+## Overview
+
+SuperMemory is the long-term and short-term memory and context infrastructure for AI agents. It provides persistent memory across conversations, semantic search, and know
+
+### `supermemory_quickstart.md` — SuperMemory - AI Memory Infrastructure
+
+
+# SuperMemory - AI Memory Infrastructure
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
+
+**Project**: FixCity Platform  
+**Last Updated**: 2026-04-09  
+**API Key**: Configured (sm_BzH3Cugxk1hMDm5V1EHC2N_...)  
+**Container Tag**: `fixcity`  
+**Container Tag**: `ptv`  
+**User**: marco.sottana@gmail.com (Xot org)
+
+## Overview
+
+SuperMemory is the long-term and short-term memory and context infrastructure for AI agents. It provides persistent memory across conversations, semantic search, and know
+
+### `superpowers/INSTALLATION-SUMMARY.md` — 🦸 Superpowers Installation Summary
+
+
+# 🦸 Superpowers Installation Summary
+
+> **Date**: 2026-03-31  
+> **Status**: ✅ Complete  
+> **Version**: v5.0.6  
+> **Platform**: Cursor
+
+---
+
+title: "INSTALLATION SUMMARY"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "INSTALLATION SUMMARY"
+issues: []
+discussions: []
+## 📋 Overview
+
+
+### `superpowers/installation-summary.md` — 🦸 Superpowers Installation Summary
+
+
+# 🦸 Superpowers Installation Summary
+
+> **Date**: 2026-03-31  
+> **Status**: ✅ Complete  
+> **Version**: v5.0.6  
+> **Platform**: Cursor
+
+---
+
+## 📋 Overview
+
+Successfully installed and configured the **Superpowers** agentic skills framework for the FixCity platform.
+Successfully installed and configured the **Superpowers** agentic skills framework for the Notify platform.
+
+---
+
+## ✅ Completed Tasks
+
+### 1. Framework Installation
+
+>>>>>>> laraxot/dev
 ### `superpowers/installation.md` — 🦸 Superpowers Installation Guide
 
 
@@ -19345,6 +31114,32 @@ discussions: []
 - ✅ File visible on GitHub
 - ✅ No SSH permission errors (token authentication worked)
 
+<<<<<<< HEAD
+=======
+### `sync_remote_repo_test_plan.md` — Sync Remote Repo - Test Plan
+
+
+# Sync Remote Repo - Test Plan
+
+**Date**: 2026-03-13  
+**Status**: Ready for Testing  
+**Script**: `bashscripts/git/subtrees/sync_remote_repo.sh`  
+**Workflow**: `.github/workflows/sync-remote-repo.yml`
+
+---
+
+title: "sync remote repo test plan"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "sync remote repo test plan"
+issues: []
+discussions: []
+## 🎯 Test Objective
+
+
+>>>>>>> laraxot/dev
 ### `system-admin-summary-13.md` — System Administration Summary - 2026-03-13
 
 
@@ -19354,6 +31149,7 @@ discussions: []
 **Status**: ✅ All Tasks Complete  
 **Administrator**: AI Assistant
 
+<<<<<<< HEAD
 ### 2. ✅ Apache2 Service Fix
 
 **Problem**: Apache2 failed to start with error
@@ -19390,6 +31186,26 @@ Job for apache2.service failed because the control process exited with error cod
 **Root Cause**: Apache environment variables not properly loaded
 
 **Solution Applied**:
+=======
+---
+
+title: "system admin summary 2026 03 13"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "system admin summary 2026 03 13"
+issues: []
+discussions: []
+## 📋 Tasks Completed
+
+### 1. ✅ Copy Files Cleanup
+
+### `system-admin-summary.md` — system-admin-summary
+
+
+> Questo file è stato rinominato in [system-admin-summary.md](system-admin-summary.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+>>>>>>> laraxot/dev
 
 ### `tailwind-apply-bootstrap-italia.md` — ✅ Tailwind @apply per Bootstrap Italia - Completato
 
@@ -19414,7 +31230,12 @@ Job for apache2.service failed because the control process exited with error cod
 ### Header Slim
 
 
+<<<<<<< HEAD
 ### `tailwind-best-practices-implementazione-css-modulo-notify.md` — Best Practices Implementazione Tailwind CSS nel Modulo Notify
+=======
+### `tailwind-best-practices-1.md` — Best Practices Implementazione Tailwind CSS nel Modulo Notify
+
+>>>>>>> laraxot/dev
 
 # Best Practices Implementazione Tailwind CSS nel Modulo Notify
 
@@ -19435,7 +31256,10 @@ Modules/Notify/
 │   ├── css/
 │   │   ├── components/    # Stili specifici dei componenti
 │   │   ├── utilities/     # Utility classes
+<<<<<<< HEAD
 │   │   └── app.css        # File principale
+=======
+>>>>>>> laraxot/dev
 
 ### `tailwind-best-practices.md` — Best Practices Implementazione Tailwind CSS nel Modulo Notify
 
@@ -19552,7 +31376,12 @@ Questo documento descrive l'implementazione dei form nel modulo Notify utilizzan
     name="field_name"
     label="Etichetta Campo"
 
+<<<<<<< HEAD
 ### `tailwind-implementation-implementazione-css-modulo-notify.md` — Implementazione Tailwind CSS nel Modulo Notify
+=======
+### `tailwind-implementation-1.md` — Implementazione Tailwind CSS nel Modulo Notify
+
+>>>>>>> laraxot/dev
 
 # Implementazione Tailwind CSS nel Modulo Notify
 
@@ -19573,7 +31402,10 @@ npx tailwindcss init -p
 // tailwind.config.js
 module.exports = {
   content: [
+<<<<<<< HEAD
     "./resources/**/*.blade.php",
+=======
+>>>>>>> laraxot/dev
 
 ### `tailwind-implementation.md` — Implementazione Tailwind CSS nel Modulo Notify
 
@@ -19690,6 +31522,170 @@ Un plugin Tailwind permette di aggiungere nuove utility, componenti o variant pe
 ---
 
 
+<<<<<<< HEAD
+=======
+### `tailwind_best_practices.md` — Best Practices Implementazione Tailwind CSS nel Modulo Notify
+
+
+# Best Practices Implementazione Tailwind CSS nel Modulo Notify
+
+## 1. Organizzazione del Codice
+
+### 1.1 Struttura dei File
+- Mantenere una struttura chiara e modulare
+- Separare i componenti per responsabilità
+- Utilizzare una nomenclatura consistente
+
+```
+Modules/Notify/
+├── resources/
+│   ├── views/
+│   │   ├── components/    # Componenti Blade
+│   │   ├── layouts/       # Layout principali
+│   │   └── partials/      # Parti riutilizzabili
+│   ├── css/
+│   │   ├── components/    # Stili specifici dei componenti
+│   │   ├── utilities/     # Utility classes
+
+### `tailwind_blade_components.md` — Esempi Pratici: Blade Components Tailwind per <nome progetto>
+
+
+# Esempi Pratici: Blade Components Tailwind per <nome progetto>
+
+Questa guida mostra come creare Blade component riutilizzabili, accessibili e responsive usando pattern Tailwind CSS, secondo le best practice Webcrunch e le regole <nome progetto>.
+
+---
+
+title: "tailwind blade components"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "tailwind blade components"
+issues: []
+discussions: []
+## 1. Button Component
+
+**resources/views/components/button.blade.php**
+```blade
+@props([
+
+### `tailwind_conversion_complete.md` — 🎨 TAILWIND CONVERSION COMPLETE - Design Comuni
+
+
+# 🎨 TAILWIND CONVERSION COMPLETE - Design Comuni
+
+**Data**: 2025-10-02 21:12  
+**Obiettivo**: Replicare Design Comuni usando Tailwind CSS  
+**Status**: ✅ HOMEPAGE COMPLETA  
+
+---
+
+title: "TAILWIND CONVERSION COMPLETE"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "TAILWIND CONVERSION COMPLETE"
+issues: []
+discussions: []
+## 🎯 OBIETTIVO RAGGIUNTO
+
+Convertito il design Bootstrap Italia dei Comuni in **Tailwind CSS puro**!
+
+### `tailwind_css_migration_complete.md` — ✅ Design Comuni con Tailwind CSS Puro - Completato
+
+
+# ✅ Design Comuni con Tailwind CSS Puro - Completato
+
+## Data: 2026-03-31
+## Status: ✅ 100% Tailwind CSS - NO Bootstrap Italia CSS
+
+---
+
+## 🎯 Obiettivo Raggiunto
+
+Replicare il design di **Bootstrap Italia / Design Comuni** usando **SOLO Tailwind CSS**, senza dipendenze esterne.
+
+---
+
+## 📊 Componenti Migrati
+
+### 1. Header Slim ✅
+**File**: `components/layout/header-slim.blade.php`
+
+**Prima** (Bootstrap Italia):
+
+### `tailwind_css_webcrunch_approfondimento.md` — Approfondimento Completo: Tailwind CSS su Webcrunch
+
+
+# Approfondimento Completo: Tailwind CSS su Webcrunch
+
+Fonte: [Webcrunch Tailwind CSS Collection](https://webcrunch.com/collections/tailwind-css)
+
+---
+
+title: "tailwind css webcrunch approfondimento"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "tailwind css webcrunch approfondimento"
+issues: []
+discussions: []
+## Cos'è Tailwind CSS secondo Webcrunch
+Tailwind CSS è un framework CSS utility-first che permette di costruire interfacce moderne e responsive in modo estremamente rapido e modulare, sfruttando classi predefinite e personalizzabili. Webcrunch raccoglie una serie di guide che coprono sia l’uso base che pattern avanzati, plugin e componenti riutilizzabili.
+
+---
+
+
+### `tailwind_implementation.md` — Implementazione Tailwind CSS nel Modulo Notify
+
+
+# Implementazione Tailwind CSS nel Modulo Notify
+
+## 1. Configurazione Base
+
+### 1.1 Installazione
+```bash
+
+# Installazione dipendenze
+npm install -D tailwindcss postcss autoprefixer
+
+# Inizializzazione Tailwind
+npx tailwindcss init -p
+```
+
+### 1.2 Configurazione Tailwind
+```javascript
+// tailwind.config.js
+module.exports = {
+  content: [
+
+### `tailwind_plugin_guide.md` — Guida: Creazione di Plugin Tailwind Custom per <nome progetto>
+
+
+# Guida: Creazione di Plugin Tailwind Custom per <nome progetto>
+
+Questa guida mostra come creare, documentare e integrare plugin custom Tailwind CSS per pattern condivisi (bottoni, alert, badge, ecc.) secondo le best practice Webcrunch e le regole <nome progetto>.
+
+---
+
+title: "tailwind plugin guide"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "tailwind plugin guide"
+issues: []
+discussions: []
+## 1. Cos'è un Plugin Tailwind
+Un plugin Tailwind permette di aggiungere nuove utility, componenti o variant personalizzate, centralizzando la logica di stile e favorendo la coerenza tra moduli/temi.
+
+---
+
+
+>>>>>>> laraxot/dev
 ### `task-consolidare-documentazione.md` — Task: Consolidare Documentazione - Notify
 
 
@@ -19784,7 +31780,10 @@ Testare tutti i canali di notifica con mock dei servizi esterni.
 
 ### `tasks/001-notification-system.md` — Task 001: Implement Multi-Channel Notification System
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 # Task 001: Implement Multi-Channel Notification System
 
 ## Description
@@ -19804,10 +31803,17 @@ The Notify module needs a robust multi-channel notification system for sending m
 - User notification preferences
 - Notification groups and batching
 - Rich content support
+<<<<<<< HEAD
 
 ### `tasks/cleanup-notify-docs.md` — Task: Cleanup Notify Docs
 
 
+=======
+- Notification history
+
+### `tasks/cleanup-notify-docs.md` — Task: Cleanup Notify Docs
+
+>>>>>>> laraxot/dev
 # Task: Cleanup Notify Docs
 
 ## 📋 Obiettivo
@@ -19830,7 +31836,10 @@ Ripulire la vasta documentazione del modulo Notify (560+ file), eliminando file 
 
 ### `tasks/filament-v5-notify.md` — Task: Notify Filament v5 Alignment (Clusters)
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 # Task: Notify Filament v5 Alignment (Clusters)
 
 ## 📋 Obiettivo
@@ -19848,11 +31857,18 @@ Riorganizzare le risorse del modulo Notify in Clusters per migliorare la navigaz
 - [ ] Verifica che le azioni bulk continuino a funzionare nella nuova struttura.
 
 ## 🔗 Riferimenti
+<<<<<<< HEAD
 -
 
 ### `tasks/notify-cleanup-docs.md` — Task: Notify Docs Cleanup
 
 
+=======
+- 
+
+### `tasks/notify-cleanup-docs.md` — Task: Notify Docs Cleanup
+
+>>>>>>> laraxot/dev
 # Task: Notify Docs Cleanup
 
 ## 📋 Obiettivo
@@ -19874,7 +31890,10 @@ Pulire l'immensa quantità di file spazzatura (560+ file) nella cartella docs de
 
 ### `tasks/notify-filament-v5.md` — Task: Notify Filament v5 Alignment (Clusters)
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 # Task: Notify Filament v5 Alignment (Clusters)
 
 ## 📋 Obiettivo
@@ -19897,7 +31916,10 @@ Centralizzare la gestione delle comunicazioni in un Cluster dedicato per miglior
 
 ### `tasks/notify-test-coverage.md` — Task: Rafforzamento Test Suite Notify (Pest)
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 # Task: Rafforzamento Test Suite Notify (Pest)
 
 **Modulo**: Notify  
@@ -19917,10 +31939,17 @@ Portare i test attuali (PHPUnit) a Pest e aumentare la copertura sulle Actions d
 - [ ] Obiettivo copertura > 90%
 - [ ] Documentazione
 
+<<<<<<< HEAD
 
 ### `tasks/tasks-index.md` — Indice task - Modulo Notify
 
 
+=======
+## Dipendenze
+
+### `tasks/tasks-index.md` — Indice task - Modulo Notify
+
+>>>>>>> laraxot/dev
 # Indice task - Modulo Notify
 
 Lista dei task del modulo con link ai file .md separati. Ogni task è un file nella cartella `tasks/`. Dettagli dalla [roadmap](../roadmap.md).
@@ -19940,6 +31969,10 @@ Lista dei task del modulo con link ai file .md separati. Ogni task è un file ne
 ## Fase 3: QA e Test
 
 | Task | File | Priorità |
+<<<<<<< HEAD
+=======
+|------|------|----------|
+>>>>>>> laraxot/dev
 
 ### `telegram-channel-1.md` — Implementazione Canale Telegram
 
@@ -19987,6 +32020,7 @@ class TelegramMessageData extends Data
         public ?string $parse_mode = null,
         public ?bool $disable_web_page_preview = null,
 
+<<<<<<< HEAD
 ### `telegram-integration-1.md` — Integrazione Telegram
 
 
@@ -20008,6 +32042,8 @@ L'integrazione Telegram segue un'architettura modulare e standardizzata:
 
 L'int
 
+=======
+>>>>>>> laraxot/dev
 ### `telegram-integration.md` — Integrazione Telegram
 
 
@@ -20025,6 +32061,41 @@ L'integrazione Telegram segue un'architettura modulare e standardizzata:
 3. **Configurazione centralizzata**: Impostazioni gestite tramite file di configurazione dedicato
 4. **Implementazioni
 
+<<<<<<< HEAD
+=======
+### `telegram-provider-architecture-1.md` — Architettura Telegram Provider per <nome progetto>
+
+
+# Architettura Telegram Provider per <nome progetto>
+
+Questo documento definisce l'architettura e gli standard per l'implementazione dei provider Telegram nel modulo Notify di <nome progetto>, mantenendo coerenza con le architetture esistenti per SMS, email e WhatsApp.
+
+## Principi Architetturali Fondamentali
+
+L'architettura dei provider Telegram segue gli stessi principi dei provider SMS, email e WhatsApp, rispettando i seguenti punti:
+
+1. **Separazione delle Interfacce**: Le interfacce sono definite in `app/Contracts/`, mai nelle directory di implementazione
+2. **Implementazioni in Directory Dedicate**: Tutte le azioni di provider sono in `app/Actions/Telegram/`
+3. **Data Transfer Objects (DTO)**: Utilizzo di DTO specifici per i messaggi Telegram in `app/Datas/`
+4. **Configurazione Cent
+
+### `telegram-provider-architecture.md` — Architettura Telegram Provider per
+
+
+# Architettura Telegram Provider per
+
+Questo documento definisce l'architettura e gli standard per l'implementazione dei provider Telegram nel modulo Notify di , mantenendo coerenza con le architetture esistenti per SMS, email e WhatsApp.
+# Architettura Telegram Provider per <nome progetto>
+
+Questo documento definisce l'architettura e gli standard per l'implementazione dei provider Telegram nel modulo Notify di <nome progetto>, mantenendo coerenza con le architetture esistenti per SMS, email e WhatsApp.
+
+## Principi Architetturali Fondamentali
+
+L'architettura dei provider Telegram segue gli stessi principi dei provider SMS, email e WhatsApp, rispettando i seguenti punti:
+
+1. **Separazione delle Interfacce**: Le interfacce sono definite in `app/Contracts/`, mai nelle directory di implement
+
+>>>>>>> laraxot/dev
 ### `telegram-sending-standard.md` — Standard per Invio Messaggi Telegram nel Modulo Notify
 
 
@@ -20070,6 +32141,46 @@ behavior change.
 
 ## Problem B: provider actions not implementing
 
+<<<<<<< HEAD
+=======
+### `telegram_integration.md` — Integrazione Telegram
+
+
+# Integrazione Telegram 
+
+Questo documento descrive l'architettura e l'implementazione dell'integrazione Telegram nel progetto SaluteOra, seguendo gli stessi pattern di design utilizzati per SMS, Email e WhatsApp.
+
+## Architettura
+
+L'integrazione Telegram segue un'architettura modulare e standardizzata:
+
+1. **Interfaccia comune**: Tutti i provider Telegram implementano la stessa interfaccia
+2. **DTO standardizzato**: I dati dei messaggi sono gestiti tramite un Data Transfer Object tipizzato
+3. **Configurazione centralizzata**: Impostazioni gestite tramite file di configurazione dedicato
+4. **Implementazioni specifiche per provider**: Ogni driver ha una propria implementazione
+5. **Canale di notifica Laravel**: Integrazione con il sistema di notifiche di Laravel
+
+## Interfaccia
+
+L'interfac
+
+### `telegram_provider_architecture.md` — Architettura Telegram Provider per SaluteOra
+
+
+# Architettura Telegram Provider per SaluteOra
+
+Questo documento definisce l'architettura e gli standard per l'implementazione dei provider Telegram nel modulo Notify di SaluteOra, mantenendo coerenza con le architetture esistenti per SMS, email e WhatsApp.
+
+## Principi Architetturali Fondamentali
+
+L'architettura dei provider Telegram segue gli stessi principi dei provider SMS, email e WhatsApp, rispettando i seguenti punti:
+
+1. **Separazione delle Interfacce**: Le interfacce sono definite in `app/Contracts/`, mai nelle directory di implementazione
+2. **Implementazioni in Directory Dedicate**: Tutte le azioni di provider sono in `app/Actions/Telegram/`
+3. **Data Transfer Objects (DTO)**: Utilizzo di DTO specifici per i messaggi Telegram in `app/Datas/`
+4. **Configurazione Centralizzata**:
+
+>>>>>>> laraxot/dev
 ### `template-improvement.md` — Roadmap Implementazione Sistema Avanzato di Template Email
 
 
@@ -20116,6 +32227,14 @@ class Template extends XotBaseModel
     // Follow enum-driven fillable pattern
     public function getFillable(): array
 
+<<<<<<< HEAD
+=======
+### `template-management.md` — Template Management
+
+
+# Template Management
+
+>>>>>>> laraxot/dev
 ### `template-system.md` — Sistema Template Email
 
 
@@ -20139,6 +32258,32 @@ resources/
 │   │               ├── appointment.blade.php
 │   │               └── notification.blade.php
 
+<<<<<<< HEAD
+=======
+### `templates/MODULE-README-TEMPLATE.md` — [Module Name] Module
+
+
+# [Module Name] Module
+
+**Module**: `[module-slug]`  
+**Namespace**: `Modules\[ModuleName]\`  
+**Status**: ✅ Production  
+**Last Updated**: [Date]
+
+---
+
+## Overview
+
+Brief description of what this module does.
+
+### Key Features
+- Feature 1
+- Feature 2
+- Feature 3
+
+### Module Dependencies
+
+>>>>>>> laraxot/dev
 ### `templates/module-readme-template.md` — [Module Name] Module
 
 
@@ -20162,6 +32307,32 @@ Brief description of what this module does.
 
 ### Module Dependencies
 
+<<<<<<< HEAD
+=======
+### `templates/module_readme_template.md` — [Module Name] Module
+
+
+# [Module Name] Module
+
+**Module**: `[module-slug]`  
+**Namespace**: `Modules\[ModuleName]\`  
+**Status**: ✅ Production  
+**Last Updated**: [Date]
+
+---
+
+## Overview
+
+Brief description of what this module does.
+
+### Key Features
+- Feature 1
+- Feature 2
+- Feature 3
+
+### Module Dependencies
+
+>>>>>>> laraxot/dev
 ### `templates.md` — Email Templates
 
 
@@ -20185,6 +32356,57 @@ Il sistema di template permette di:
 # {{ $title }}
 
 
+<<<<<<< HEAD
+=======
+### `test.md` — test
+
+
+
+### `test01.md` — test01
+
+
+
+### `test_smtp.md` — test_smtp
+
+
+//----------------------------------------------------------------------------
+Test Laravel SMTP Mail via Tinker
+https://medium.com/@azishapidin/test-laravel-smtp-mail-via-tinker-cec59999214
+//----------------------------------------------------------------------------
+
+### `test_smtp_page.md` — Test smtp page
+
+
+# Test smtp page
+
+<<<<<<< .merge_file_xZgWBb
+> Screenshot rimossi (base_quaeris_fila5#284): mostravano la configurazione SMTP in
+> uso, password compresa.
+
+=======
+>>>>>>> .merge_file_IaNGMW
+E' possibile testare una qualsiasi configurazione smtp tramite la questa pagina di test.
+
+Il sistema rileverà in automatico la configurazione di default — tranne la password, che
+va digitata — ma si potrà benissimo cambiarla in modo da provarne altre.
+
+<<<<<<< .merge_file_xZgWBb
+=======
+> Screenshot rimossi (base_quaeris_fila5#284): mostravano la configurazione SMTP in uso,
+> password compresa. Non vanno rifatti.
+
+>>>>>>> .merge_file_IaNGMW
+### Versione HEAD
+
+Inseriti le varie impostazioni, si potrà verificare il funzionamento di una determinata configurazione email.
+## Collegamenti tra versioni di test-smtp-page.md
+* [test-smtp-page.md](../../../Notify/project_docs/test-smtp-page.md)
+* [test-smtp-page.md](../../../Cms/project_docs/test-smtp-page.md)
+
+
+### Versione Incoming
+
+>>>>>>> laraxot/dev
 ### `testing-guidelines.md` — Notify Module - Testing Guidelines
 
 
@@ -20366,10 +32588,17 @@ This document analyzes the HTML structure differences between:
 
 1. **Header/Navigation**
 
+<<<<<<< HEAD
 ### `theme/sixteen/analysis/status.md` — Homepage CSS/JS Fix - Status
 
 
 # Homepage CSS/JS Fix - Status
+=======
+### `theme/sixteen/analysis/results.md` — Homepage Visual Comparison - RESULTS
+
+
+# Homepage Visual Comparison - RESULTS
+>>>>>>> laraxot/dev
 
 > **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
 > arrivano nella document root con un symlink, non con una copia. Per il
@@ -20377,6 +32606,7 @@ This document analyzes the HTML structure differences between:
 > [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
 > Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
+<<<<<<< HEAD
 ## Build Completo
 
 **Data**: 2026-04-07
@@ -20388,6 +32618,19 @@ cd laravel/Themes/Sixteen
 npm run build    # ✓ Completato
 # niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
 ```
+=======
+## Comparison Screenshots
+
+### Desktop Viewport (800px width)
+
+| Reference | Local |
+|-----------|-------|
+| ![Reference](/tmp/ref-800.png) | ![Local](/tmp/local-800.png) |
+
+## Status: ✓ COMPLETED (~90% Match)
+
+### What Was Fixed:
+>>>>>>> laraxot/dev
 
 ### `theme/sixteen/analysis/visual-comparison.md` — Homepage Visual Comparison - CSS Fixes Required
 
@@ -20412,6 +32655,7 @@ npm run build    # ✓ Completato
 
 ## Required CSS Fixes
 
+<<<<<<< HEAD
 ### `theme-verification-report-2.md` — ✅ Theme Architecture Verification - CORRECT!
 
 
@@ -20434,6 +32678,30 @@ declare(strict_types=1);
 namespace App\Providers;
 
 use Illuminate\Support\ServiceProvider;
+=======
+### `theme-architecture.md` — 🎨 Theme Architecture - "Il Tema è un Vestito"
+
+
+# 🎨 Theme Architecture - "Il Tema è un Vestito"
+
+**Data**: 2026-03-30  
+**Stato**: ✅ **ARCHITETTURA CORRETTA**
+
+## 🎯 Concetto Fondamentale
+
+**"Il tema è un vestito configurabile!"**
+
+Il tema **NON** deve essere registrato hardcoded in `AppServiceProvider.php`.
+
+### ❌ SBAGLIATO
+```php
+// AppServiceProvider.php
+public function boot(): void
+{
+    $this->app->register(\Themes\Sixteen\Providers\ThemeServiceProvider::class);
+}
+```
+>>>>>>> laraxot/dev
 
 ### `theme-verification-report.md` — ✅ Theme Architecture Verification - CORRECT!
 
@@ -20458,7 +32726,103 @@ namespace App\Providers;
 
 use Illuminate\Support\ServiceProvider;
 
+<<<<<<< HEAD
 ### `transaction-removal-fix.md` — Fix Transaction Model - Migrate Fresh Error
+=======
+### `theme_architecture.md` — 🎨 Theme Architecture - "Il Tema è un Vestito"
+
+
+# 🎨 Theme Architecture - "Il Tema è un Vestito"
+
+**Data**: 2026-03-30  
+**Stato**: ✅ **ARCHITETTURA CORRETTA**
+
+## 🎯 Concetto Fondamentale
+
+**"Il tema è un vestito configurabile!"**
+
+Il tema **NON** deve essere registrato hardcoded in `AppServiceProvider.php`.
+
+### ❌ SBAGLIATO
+```php
+// AppServiceProvider.php
+public function boot(): void
+{
+    $this->app->register(\Themes\Sixteen\Providers\ThemeServiceProvider::class);
+}
+```
+
+### `theme_system_dynamic.md` — 🎨 Theme System - Dynamic Theme Registration
+
+
+# 🎨 Theme System - Dynamic Theme Registration
+
+**Date**: 2026-03-30  
+**Status**: ✅ **CORRECTED**  
+**Principle**: Theme is a "vestito" (outfit) - configurable and swappable!
+
+---
+
+title: "theme system dynamic"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "theme system dynamic"
+issues: []
+discussions: []
+## 🎯 How It Works
+
+### 1. Theme Configuration
+
+### `theme_verification_report.md` — ✅ Theme Architecture Verification - CORRECT!
+
+
+# ✅ Theme Architecture Verification - CORRECT!
+
+**Data**: 2026-03-30  
+**Stato**: ✅ **VERIFICATO E CORRETTO**
+
+## 🎯 Verifica Completata
+
+### AppServiceProvider.php ✅
+
+**File**: `laravel/app/Providers/AppServiceProvider.php`
+
+```php
+<?php
+
+declare(strict_types=1);
+
+namespace App\Providers;
+
+use Illuminate\Support\ServiceProvider;
+
+### `themes_documentation_index.md` — Theme Documentation Master Index
+
+
+# Theme Documentation Master Index
+
+**📍 Central Hub for All Theme Documentation**
+
+Connects all theme docs with bidirectional links and visual architecture.
+
+---
+## 🗺️ Active Themes
+
+### Sixteen - PRIMARY THEME ⭐
+
+**📁 Location:** `laravel/Themes/Sixteen/`  
+**Status:** ✅ Active (production)  
+**Purpose:** Design Comuni replication + modern UI  
+**Tech Stack:** Tailwind CSS + Alpine.js + Livewire Volt
+
+**Core Documentation:**
+- [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md) - Start here
+- [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md) - Start here
+
+### `transaction-removal-fix-15.md` — Fix Transaction Model - Migrate Fresh Error
+>>>>>>> laraxot/dev
 
 
 # Fix Transaction Model - Migrate Fresh Error
@@ -20481,6 +32845,7 @@ Failed to open stream: No such file or directory
 at vendor/composer/ClassLoader.php:576
 ```
 
+<<<<<<< HEAD
 ### `translation-cleanup-plan-1.md` — Piano di Pulizia e Standardizzazione delle Traduzioni
 
 
@@ -20503,6 +32868,12 @@ Dall'analisi dei file di traduzione nella cartella `Modules/Notify/lang/it`, son
 - Esistono sia `send_a_w_s_email.php` che `send_aws_email.php`
 - Esistono sia `send_netfun_s_m_s.php` che `send_netfun_sms.php`
 
+=======
+### `transaction-removal-fix.md` — transaction-removal-fix
+
+
+> Questo file è stato rinominato in [transaction-removal-fix.md](transaction-removal-fix.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+>>>>>>> laraxot/dev
 
 ### `translation-cleanup-plan.md` — Piano di Pulizia e Standardizzazione delle Traduzioni
 
@@ -20527,6 +32898,20 @@ Dall'analisi dei file di traduzione nella cartella `Modules/Notify/lang/it`, son
 - Esistono sia `send_netfun_s_m_s.php` che `send_netfun_sms.php`
 
 
+<<<<<<< HEAD
+=======
+### `translation-implementation-plan-1.md` — Deprecated
+
+
+# Deprecated
+
+This file is deprecated.
+
+Use:
+
+- [translation-implementation-plan](./translation-implementation-plan.md)
+
+>>>>>>> laraxot/dev
 ### `translation-implementation-plan.md` — Piano di Implementazione per la Standardizzazione delle Traduzioni
 
 
@@ -20573,6 +32958,118 @@ issues: []
 discussions: []
 ## LA REGOLA AUREA
 
+<<<<<<< HEAD
+=======
+### `translation_cleanup_plan.md` — Piano di Pulizia e Standardizzazione delle Traduzioni
+
+
+# Piano di Pulizia e Standardizzazione delle Traduzioni
+
+Questo documento descrive il piano di pulizia e standardizzazione delle traduzioni italiane nel modulo Notify di SaluteOra.
+
+## Analisi della Situazione Attuale
+
+Dall'analisi dei file di traduzione nella cartella `/var/www/html/saluteora/laravel/Modules/Notify/lang/it`, sono stati identificati i seguenti problemi:
+
+### 1. File con Nomi Errati
+- `send_s_m_s.php` invece di `send_sms.php`
+- `send_a_w_s_email.php` invece di `send_aws_email.php`
+- `send_whats_app.php` invece di `send_whatsapp.php`
+- `send_netfun_s_m_s.php` invece di `send_netfun_sms.php`
+
+### 2. File Duplicati
+- Esistono sia `send_s_m_s.php` che `send_sms.php`
+- Esistono sia `send_a_w_s_email.php` che `send_aws_email.php`
+- Esistono sia `send_netfun_s_m_s.php` che `send_
+
+### `translation_conventions_clarification.md` — Chiarimento sulle Convenzioni di Traduzione nel Modulo Notify
+
+
+# Chiarimento sulle Convenzioni di Traduzione nel Modulo Notify
+
+## Identificazione di Convenzioni Contrastanti
+
+ sono state identificate convenzioni contrastanti per le traduzioni:
+
+### Convenzioni Generali (Modules/Lang/docs/TRANSLATION_KEYS_RULES.md)
+
+```php
+// Struttura gerarchica espansa
+'auth' => [
+    'login' => [
+        'button' => [
+            'label' => 'Login',
+        ],
+    ],
+],
+
+// Formato: modulo::risorsa.fields.campo.label
+
+### `translation_file_correction_guide.md` — Guida alla Correzione dei File di Traduzione
+
+
+# Guida alla Correzione dei File di Traduzione
+
+## Procedura Sistematica per la Standardizzazione
+
+Questo documento fornisce una procedura dettagliata per correggere sistematicamente i file di traduzione nel modulo Notify che non rispettano gli standard di <nome progetto>.
+Questo documento fornisce una procedura dettagliata per correggere sistematicamente i file di traduzione nel modulo Notify che non rispettano gli standard di SaluteOra.
+
+## Passo 1: Analisi del File Esistente
+
+Prima di apportare modifiche, analizzare il file esistente per:
+1. Verificare il nome del file (rispetta le convenzioni snake_case?)
+2. Identificare la struttura attuale (quali sezioni sono presenti?)
+3. Identificare i contenuti da preservare (etichette, messaggi, ecc.)
+
+## Passo 2: Correzione di File con Naming E
+
+### `translation_implementation_plan.md` — Piano di Implementazione per la Standardizzazione delle Traduzioni
+
+
+# Piano di Implementazione per la Standardizzazione delle Traduzioni
+
+Questo documento descrive il piano di implementazione per standardizzare le traduzioni nel modulo Notify di <nome progetto>.
+Questo documento descrive il piano di implementazione per standardizzare le traduzioni nel modulo Notify di SaluteOra.
+
+## Analisi della Situazione Attuale
+
+Dall'analisi dei file di traduzione esistenti, sono stati identificati i seguenti problemi:
+
+1. **File con Nomi Errati**:
+   - `send_s_m_s.php` invece di `send_sms.php`
+   - `send_a_w_s_email.php` invece di `send_aws_email.php`
+   - `send_whats_app.php` invece di `send_whatsapp.php`
+   - `send_netfun_s_m_s.php` invece di `send_netfun_sms.php`
+
+2. **File Senza Nome**:
+   - `.php` (file senza nome)
+
+3. **Duplicazione**:
+
+### `translation_standards_progress.md` — Progresso Standardizzazione Traduzioni
+
+
+# Progresso Standardizzazione Traduzioni
+
+## Stato Attuale - 12/05/2025
+
+### Problemi Identificati
+
+1. **Convenzioni di Naming Non Rispettate**
+   - File `send_whats_app.php` utilizzava naming errato (WhatsApp separato da underscore)
+   - La convenzione corretta richiede di trattare "WhatsApp" come un'unica parola in snake_case: `send_whatsapp.php`
+
+2. **Elementi Strutturali Mancanti**
+   - Analisi ha rivelato che 20 file di traduzione mancano della dichiarazione `declare(strict_types=1);`
+   - Molti file non contengono la sezione `resource` obbligatoria
+   - Le strutture gerarchiche sono spesso incomplete (mancano elementi come icon, sort, plural in navigation)
+
+3. **File Problematici Identificati**
+   - `/var/www/html/saluteora/laravel/Modules/Notify/lang/it/send_aws_email.php`
+   - `/v
+
+>>>>>>> laraxot/dev
 ### `translations-structure-template.md` — Template di Struttura per le Traduzioni
 
 
@@ -20619,6 +33116,32 @@ lang/
 ### Template
 
 
+<<<<<<< HEAD
+=======
+### `translations_implementation_status.md` — Stato dell'Implementazione delle Traduzioni nel Modulo Notify
+
+
+# Stato dell'Implementazione delle Traduzioni nel Modulo Notify
+
+## Panoramica
+
+Questo documento fornisce una panoramica completa dello stato attuale dell'implementazione delle traduzioni nel modulo Notify, identificando le convenzioni in uso, le discrepanze con le convenzioni generali di SaluteOra e le azioni necessarie per garantire la coerenza.
+
+## Convenzioni Attuali nel Modulo Notify
+
+### Naming dei File
+
+Il modulo Notify utilizza attualmente due pattern principali per i file di traduzione:
+
+1. **File Funzionali**: Utilizzano il prefisso `send_` e descrivono funzionalità specifiche
+   - Esempi: `send_whats_app.php`, `send_sms.php`, `send_email.php`
+
+2. **File di Risorse**: Rappresentano risorse o entità del sistema
+   - Esempi: `whatsapp.php`, `sms.php`, `email.php`
+
+### Struttura de
+
+>>>>>>> laraxot/dev
 ### `troubleshooting.md` — Troubleshooting Notification Issues in Laravel Modules
 
 
@@ -20656,6 +33179,55 @@ https://medium.com/@timothy.withers/customizing-mail-and-notification-templates-
 ---
 
 
+<<<<<<< HEAD
+=======
+### `ui_ux_pro_max_skills_final_report.md` — 🎨 UI/UX Pro Max Skills - Final Report
+
+
+# 🎨 UI/UX Pro Max Skills - Final Report
+
+**Data**: 2026-03-30  
+**Ora**: 18:30  
+**Stato**: ✅ **COMPLETAMENTE INTEGRATO**
+
+## 📊 Installation Summary
+
+### Skills Installate: 11+
+
+#### Anthropic Official Skills (8)
+1. ✅ **doc-coauthoring** - Collaborative document writing
+2. ✅ **web-artifacts-builder** - Build web artifacts
+3. ✅ **skill-creator** - Create new skills
+4. ✅ **algorithmic-art** - Algorithmic art generation
+5. ✅ **mcp-builder** - MCP server creation
+6. ✅ **xlsx** - Excel/Spreadsheet handling
+7. ✅ **brand-guidelines** - Brand consistency
+8. ✅ **internal-comms** - Internal communications
+
+### `ui_ux_pro_max_skills_integration.md` — 🎨 UI/UX Pro Max Skills - Integration Guide
+
+
+# 🎨 UI/UX Pro Max Skills - Integration Guide
+
+**Data**: 2026-03-30  
+**Stato**: ✅ **INTEGRATO E CONFIGURATO**
+
+## 📦 Skills Installate
+
+### 1. Anthropic Official Skills ✅
+
+**Source**: https://github.com/anthropics/skills
+
+**Skills Installate**:
+- ✅ **doc-coauthoring** - Collaborative document writing
+- ✅ **web-artifacts-builder** - Build web artifacts
+- ✅ **skill-creator** - Create new skills
+- ✅ **algorithmic-art** - Algorithmic art generation
+- ✅ **mcp-builder** - MCP server creation
+- ✅ **xlsx** - Excel/Spreadsheet handling
+- ✅ **brand-guidelines** - Brand consistency
+
+>>>>>>> laraxot/dev
 ### `ultimate-completion-report.md` — 🏆 FIXCITY - ULTIMATE COMPLETION REPORT
 
 
@@ -20702,6 +33274,55 @@ Trasformato FixCity da progetto con documentazione parziale a piattaforma enterp
 
 ---
 
+<<<<<<< HEAD
+=======
+### `ultimate_completion_report.md` — 🏆 FIXCITY - ULTIMATE COMPLETION REPORT
+
+
+# 🏆 FIXCITY - ULTIMATE COMPLETION REPORT
+
+**Data Completamento**: 2025-10-01
+**Durata Totale**: ~5 ore intensive
+**Mode**: 🐄⚡ SUPER MUCCA ACTIVATED
+**Status**: ✅ OBIETTIVI RAGGIUNTI
+
+---
+## 🎯 MISSIONE COMPLETATA
+
+Trasformato FixCity da MVP documentato a piattaforma enterprise-ready con implementazioni complete, documentazione eccellente e architettura scalabile.
+
+---
+
+## 📊 NUMERI FINALI
+
+### Documenti Creati
+- **Totale**: **28 documenti**
+- **Strategici**: 8
+
+### `ultimate_final_report.md` — 🏆 FIXCITY - ULTIMATE FINAL REPORT
+
+
+# 🏆 FIXCITY - ULTIMATE FINAL REPORT
+
+**Data Completamento**: 2025-10-02
+**Durata Totale**: 12+ ore intensive
+**Mode**: 🐄⚡💎 SUPER MUCCA DIAMOND UNSTOPPABLE
+**Status**: ✅ COMPLETAMENTO ASSOLUTO
+
+---
+## 🎯 MISSIONE IMPOSSIBILE → COMPLETATA
+
+Trasformato FixCity da progetto con documentazione parziale a piattaforma enterprise-ready di livello mondiale con:
+- Implementazioni complete
+- Test coverage 75%
+- Documentazione 88%
+- AGID compliance 95%
+- Quality 98%
+
+---
+
+
+>>>>>>> laraxot/dev
 ### `unified-ai-workflow.md` — Unified AI Workflow: OpenViking + BMAD + GSD + Ralph Loop
 
 
@@ -20725,6 +33346,40 @@ This document describes the complete integrated workflow for developing features
 bash bashscripts/ai/openviking-init.sh
 
 
+<<<<<<< HEAD
+=======
+### `user-research.md` — User Research: Notify Module
+
+
+# User Research: Notify Module
+
+## 🔬 Research Goals
+Identify user needs for Notify functionality.
+
+### `user_research.md` — Notify Module - User Research
+
+
+# Notify Module - User Research
+
+**Module:** Notify  
+**Version:** 1.0.0  
+**Last Updated:** March 12, 2026  
+**Owner:** Product Team
+
+---
+
+## Research Goals
+
+1. Understand notification preferences
+2. Identify channel preferences
+3. Validate notification frequency
+4. Determine content preferences
+
+---
+
+## Research Questions
+
+>>>>>>> laraxot/dev
 ### `valori.md` — Politica, Filosofia, Religione, Etica, Zen – Modulo Notify
 
 
@@ -20745,6 +33400,55 @@ Agiamo con integrità, rispetto della privacy e attenzione all’impatto sociale
 ## Zen
 Nel caos delle notifich
 
+<<<<<<< HEAD
+=======
+### `verifica-homepage.md` — 📸 Verifica Visiva Homepage FixCity
+
+
+# 📸 Verifica Visiva Homepage FixCity
+
+## Confronto con Bootstrap Italia Reference
+
+### Reference Ufficiale
+https://italia.github.io/design-comuni-pagine-statiche/sito/homepage.html
+
+---
+
+## ✅ Elementi Implementati Correttamente
+
+### 1. Hero Section - "Contenuti in Evidenza"
+```html
+<!-- Bootstrap Italia -->
+<h2>CONTENUTI IN EVIDENZA</h2>
+<div class="card card-teaser">
+  <div class="card-body">
+    <span class="card-date">Notizie 18 mag 2022</span>
+    <h3 class="card-title">PARTE L'ESTATE...</h3>
+
+### `verifica_homepage.md` — 📸 Verifica Visiva Homepage FixCity
+
+
+# 📸 Verifica Visiva Homepage FixCity
+
+## Confronto con Bootstrap Italia Reference
+
+### Reference Ufficiale
+https://italia.github.io/design-comuni-pagine-statiche/sito/homepage.html
+
+---
+
+title: "verifica homepage"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "verifica homepage"
+issues: []
+discussions: []
+## ✅ Elementi Implementati Correttamente
+
+
+>>>>>>> laraxot/dev
 ### `verification-report.md` — Verification Report - Compliance and XotBase Refactoring
 
 
@@ -20764,7 +33468,11 @@ This report verifies the compliance of Bulk Actions with strict Filament extensi
 -   **Inheritance**: Now extends `Modules\Xot\Filament\Tables\Actions\XotBaseBulkAction` (was `Filament\Actions\BulkAction`).
 -   **Method Conflict**: Renamed internal notification methods to `dispatchSuccessNotification` / `dispatchErrorNotification` to avoid conflict with public `Action::sendSuccessNotification`.
 -   **Strict Typing**: Verified array return types and absence of `mixed`.
+<<<<<<< HEAD
 -   **Documentation**: Created `filament-extension-rules-2.md`
+=======
+-   **Documentation**: Created `FILAMENT_EXTENSION_RULES.md` i
+>>>>>>> laraxot/dev
 
 ### `verification.md` — Verification Report - Compliance and XotBase Refactoring
 
@@ -20785,9 +33493,15 @@ This report verifies the compliance of Bulk Actions with strict Filament extensi
 -   **Inheritance**: Now extends `Modules\Xot\Filament\Tables\Actions\XotBaseBulkAction` (was `Filament\Actions\BulkAction`).
 -   **Method Conflict**: Renamed internal notification methods to `dispatchSuccessNotification` / `dispatchErrorNotification` to avoid conflict with public `Action::sendSuccessNotification`.
 -   **Strict Typing**: Verified array return types and absence of `mixed`.
+<<<<<<< HEAD
 -   **Documentation**: Created `filament-extension-rules-2.md` in 
 
 ### `view-cache-components-fix.md` — Fix View Cache - Componenti Mancanti
+=======
+-   **Documentation**: Created `FILAMENT_EXTENSION_RULES.md` in `M
+
+### `view-cache-components-fix-15.md` — Fix View Cache - Componenti Mancanti
+>>>>>>> laraxot/dev
 
 
 # Fix View Cache - Componenti Mancanti
@@ -20810,6 +33524,14 @@ L'esecuzione di `php artisan view:cache` falliva a causa di componenti Blade man
 - Traduzioni automatiche
 
 
+<<<<<<< HEAD
+=======
+### `view-cache-components-fix.md` — view-cache-components-fix
+
+
+> Questo file è stato rinominato in [view-cache-components-fix.md](view-cache-components-fix.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+
+>>>>>>> laraxot/dev
 ### `view-pattern.md` — Pattern view() — Variabile view-string + Parametri Espliciti
 
 
@@ -20856,6 +33578,32 @@ This project now has comprehensive visual documentation with:
 
 ## Visual Documentation Screenshots
 
+<<<<<<< HEAD
+=======
+### `visual_analysis_report.md` — Documentation Visual Analysis Report
+
+
+# Documentation Visual Analysis Report
+
+**📊 Complete Visual Documentation Audit with Diagrams**
+
+---
+
+title: "visual analysis report"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "visual analysis report"
+issues: []
+discussions: []
+## Executive Summary
+
+This project now has comprehensive visual documentation with:
+- ✅ ASCII architecture diagrams
+- ✅ Module dependency graphs
+
+>>>>>>> laraxot/dev
 ### `webcrunch-tailwind-collection.md` — Analisi collezione Tailwind CSS (Webcrunch)
 
 
@@ -20879,6 +33627,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 
+<<<<<<< HEAD
 ### `whatsapp-sending-standard-2.md` — Standard per Invio Messaggi WhatsApp nel Modulo Notify
 
 
@@ -20901,6 +33650,40 @@ discussions: []
 
 - Ogni provider WhatsApp deve avere una propria action in `app/Actions/WhatsApp`.
 - Tutte le azioni devono implementare una interfaccia comune, ad 
+=======
+### `whatsapp-provider-architecture-1.md` — Architettura WhatsApp Provider per <nome progetto>
+
+
+# Architettura WhatsApp Provider per <nome progetto>
+
+Questo documento definisce l'architettura e gli standard per l'implementazione dei provider WhatsApp nel modulo Notify di <nome progetto>, mantenendo coerenza con le architetture esistenti per SMS ed email.
+
+## Principi Architetturali Fondamentali
+
+L'architettura dei provider WhatsApp segue gli stessi principi dei provider SMS ed email, rispettando i seguenti punti:
+
+1. **Separazione delle Interfacce**: Le interfacce sono definite in `app/Contracts/`, mai nelle directory di implementazione
+2. **Implementazioni in Directory Dedicate**: Tutte le azioni di provider sono in `app/Actions/WhatsApp/`
+3. **Data Transfer Objects (DTO)**: Utilizzo di DTO specifici per i messaggi WhatsApp in `app/Datas/`
+4. **Configurazione Centralizzata**: Confi
+
+### `whatsapp-provider-architecture.md` — Architettura WhatsApp Provider per
+
+
+# Architettura WhatsApp Provider per
+
+Questo documento definisce l'architettura e gli standard per l'implementazione dei provider WhatsApp nel modulo Notify di , mantenendo coerenza con le architetture esistenti per SMS ed email.
+# Architettura WhatsApp Provider per <nome progetto>
+
+Questo documento definisce l'architettura e gli standard per l'implementazione dei provider WhatsApp nel modulo Notify di <nome progetto>, mantenendo coerenza con le architetture esistenti per SMS ed email.
+
+## Principi Architetturali Fondamentali
+
+L'architettura dei provider WhatsApp segue gli stessi principi dei provider SMS ed email, rispettando i seguenti punti:
+
+1. **Separazione delle Interfacce**: Le interfacce sono definite in `app/Contracts/`, mai nelle directory di implementazione
+2. **Implementazioni
+>>>>>>> laraxot/dev
 
 ### `whatsapp-sending-standard.md` — Standard per Invio Messaggi WhatsApp nel Modulo Notify
 
@@ -20925,7 +33708,171 @@ discussions: []
 - Ogni provider WhatsApp deve avere una propria action in `app/Actions/WhatsApp`.
 - Tutte le azioni devono implementare una interfaccia comune, ad 
 
+<<<<<<< HEAD
 ### `wiki/_integration/todo-2.md` — _todo
+=======
+### `whatsapp_channel.md` — Implementazione Canale WhatsApp
+
+
+# Implementazione Canale WhatsApp
+
+## 1. Struttura Base
+
+### 1.1 Data Transfer Objects
+```php
+<?php
+
+namespace Modules\Notify\Datas;
+
+use Spatie\LaravelData\Data;
+
+class WhatsAppMessageData extends Data
+{
+    public function __construct(
+        public string $to,
+        public string $message,
+        public ?string $template = null,
+        public ?array $parameters = null,
+
+### `whatsapp_integration.md` — Integrazione WhatsApp
+
+
+# Integrazione WhatsApp 
+
+## Panoramica
+
+Questo documento descrive l'architettura e l'implementazione dell'integrazione WhatsApp nel modulo Notify di SaluteOra, seguendo gli stessi standard e pattern utilizzati per l'invio di email e SMS.
+
+## Architettura
+
+L'integrazione WhatsApp segue la stessa architettura modulare utilizzata per SMS ed email, basata su:
+
+1. **Interfaccia comune** (`WhatsAppProviderActionInterface`)
+2. **Implementazioni specifiche per provider** (`Send{Provider}WhatsAppAction`)
+3. **Data Transfer Objects** (DTO) per i dati dei messaggi
+4. **Configurazione standardizzata** nel file `config/whatsapp.php`
+
+## 1. Interfaccia Comune
+
+Tutte le azioni di invio WhatsApp devono implementare l'interfaccia `WhatsAppProviderActionInterface`:
+
+
+### `whatsapp_provider_architecture.md` — Architettura WhatsApp Provider per SaluteOra
+
+
+# Architettura WhatsApp Provider per SaluteOra
+
+Questo documento definisce l'architettura e gli standard per l'implementazione dei provider WhatsApp nel modulo Notify di SaluteOra, mantenendo coerenza con le architetture esistenti per SMS ed email.
+
+## Principi Architetturali Fondamentali
+
+L'architettura dei provider WhatsApp segue gli stessi principi dei provider SMS ed email, rispettando i seguenti punti:
+
+1. **Separazione delle Interfacce**: Le interfacce sono definite in `app/Contracts/`, mai nelle directory di implementazione
+2. **Implementazioni in Directory Dedicate**: Tutte le azioni di provider sono in `app/Actions/WhatsApp/`
+3. **Data Transfer Objects (DTO)**: Utilizzo di DTO specifici per i messaggi WhatsApp in `app/Datas/`
+4. **Configurazione Centralizzata**: Configurazione in
+
+### `whatsapp_sending_standard.md` — Standard per Invio Messaggi WhatsApp nel Modulo Notify
+
+
+# Standard per Invio Messaggi WhatsApp nel Modulo Notify
+
+## Introduzione
+Questa guida definisce lo standard per l'invio di messaggi WhatsApp all'interno del modulo Notify, seguendo la stessa architettura modulare, configurazione e best practice già adottate per email e SMS. L'obiettivo è garantire coerenza, riusabilità e facilità di manutenzione, indipendentemente dal provider utilizzato (Twilio, Vonage, WhatsApp Business API, ecc.).
+
+---
+
+title: "whatsapp sending standard"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "whatsapp sending standard"
+issues: []
+discussions: []
+## 1. Struttura delle Azioni WhatsApp
+
+- Ogni provider WhatsApp deve avere una propria action in `app/Actions/WhatsApp`.
+- Tutte le azioni devono implementare una interfaccia comune, ad 
+
+### `wiki/.md` — .md
+
+
+http://laradevsbd.com/story/laravel-notifications-with-database
+
+
+### `wiki/.schema/wiki-schema.md` — LLM Wiki Schema
+
+# LLM Wiki Schema
+
+Questo documento istruisce l'LLM su come costruire e mantenere la Wiki Knowledge Base secondo il pattern Karpathy.
+
+## Architettura
+
+Il sistema wiki si articola in tre layer:
+
+### Layer 1: Raw Sources (`raw/`)
+- **Posizione**: `docs/raw/` nella root e `docs/raw/` in ogni modulo/tema
+- **Contenuto**: Documenti sorgente grezzi (articoli, paper, RFC, documentazione, note)
+- **Regola**: IMMUTABILI - l'LLM legge ma non modifica mai questi file
+- **Scopo**: Fonte di verità verificabile
+
+### Layer 2: Wiki (`wiki/`)
+- **Posizione**: `docs/wiki/` nella root e `docs/wiki/` in ogni modulo/tema
+- **Contenuto**: File markdown generati e mantenuti dall'LLM
+- **Tipi di pagina**:
+  - `concepts/` - Pagine concetto (pattern, architettura, metodologie)
+  - `entities/` - Pagine entità (modu
+
+### `wiki/.schema/wiki_schema.md` — LLM Wiki Schema
+
+# LLM Wiki Schema
+
+Questo documento istruisce l'LLM su come costruire e mantenere la Wiki Knowledge Base secondo il pattern Karpathy.
+
+## Architettura
+
+Il sistema wiki si articola in tre layer:
+
+### Layer 1: Raw Sources (`raw/`)
+- **Posizione**: `docs/raw/` nella root e `docs/raw/` in ogni modulo/tema
+- **Contenuto**: Documenti sorgente grezzi (articoli, paper, RFC, documentazione, note)
+- **Regola**: IMMUTABILI - l'LLM legge ma non modifica mai questi file
+- **Scopo**: Fonte di verità verificabile
+
+### Layer 2: Wiki (`wiki/`)
+- **Posizione**: `docs/wiki/` nella root e `docs/wiki/` in ogni modulo/tema
+- **Contenuto**: File markdown generati e mantenuti dall'LLM
+- **Tipi di pagina**:
+  - `concepts/` - Pagine concetto (pattern, architettura, metodologie)
+  - `entities/` - Pagine entità (modu
+
+### `wiki/SESSION-SUMMARY.md` — LLM Wiki Integration - Session Summary
+
+
+# LLM Wiki Integration - Session Summary
+
+> **Date**: 2026-04-15
+> **Based on**: Karpathy's LLM Wiki pattern
+> **Source**: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
+> **Status**: ✅ Complete and Committed
+
+## What Was Done
+
+### 1. ✅ Research and Analysis
+
+- Studied Karpathy's LLM Wiki concept from multiple sources
+- Analyzed the three-layer architecture (raw/wiki/schema)
+- Understood ingest/query/lint workflows
+- Mapped Karpathy's structure to our Laraxot project conventions
+
+### 2. ✅ Project-Wide Wiki Structure
+
+Created complete wiki structure in `./docs/wiki/`:
+
+### `wiki/_integration/_todo.md` — _todo
+>>>>>>> laraxot/dev
 
 
 # _todo
@@ -21114,6 +34061,18 @@ Perché: [composer-merge-plugin-modules-only](../../../Xot/docs/wiki/concepts/co
 
 ## Riferimen
 
+<<<<<<< HEAD
+=======
+### `wiki/concepts/context-overflow-prevention.md` — context overflow prevention
+
+
+# context overflow prevention
+
+Stub **DRY** verso wiki modulo **Xot**. Policy: [docs-deduplication](../../../../../../docs/wiki/how-to/module-docs-deduplication.md).
+
+→ [context-overflow-prevention.md](../../../../Xot/docs/wiki/concepts/context-overflow-prevention.md)
+
+>>>>>>> laraxot/dev
 ### `wiki/concepts/duplicate-method-bodies.md` — Corpi metodo duplicati — Notify
 
 
@@ -21310,6 +34269,18 @@ Un owner attivo per `mail_templates`, `notifications`, `notify_contacts`,
 > Debito residuo: 7 file `2018_10_10_00000X_create_mail_templates_table.php` ancora
 > presenti (pre-consolidamento). Vanno rimossi con `git rm` (non spostati 
 
+<<<<<<< HEAD
+=======
+### `wiki/concepts/organizzativa-money.md` — organizzativa money
+
+
+# organizzativa money
+
+Stub **DRY** verso wiki modulo **Xot**. Policy: [docs-deduplication](../../../../../../docs/wiki/how-to/module-docs-deduplication.md).
+
+→ [organizzativa-money.md](../../../../Xot/docs/wiki/concepts/organizzativa-money.md)
+
+>>>>>>> laraxot/dev
 ### `wiki/concepts/pest-bootstrap-helpers-not-loaded-single-file.md` — Pest — funzioni helper di `tests/Pest.php` non affidabili su run isolate
 
 
@@ -21373,7 +34344,11 @@ Il controllo conclusivo è `composer dump-autoload -o`, seguito da PHPStan e dal
 |---------|------|
 | **Canon** | [Xot second-brain-local-discipline.md](../../../../Xot/docs/wiki/concepts/second-brain-local-discipline.md) |
 | **Harness moduli** | [ai-harness-module-discipline.md](../../../../docs/wiki/concepts/ai-harness-module-discipline.md) |
+<<<<<<< HEAD
 | **Tips 001–022** | [hackernoon map](../../../../../../bashscripts/ai/wiki/concepts/agents-harness-tooling.md#hackernoon-ai-coding-tips-fixcity-map) |
+=======
+| **Tips 001–022** | [hackernoon map](../../../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md) |
+>>>>>>> laraxot/dev
 | **Tips 001–022** | [hackernoon map](../../../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-laraxot-map.md) |
 | **Prompt router** | [llm-wiki.txt](../../../../../../bashscripts/tools/prompts/llm-wiki.txt) |
 
@@ -21409,6 +34384,7 @@ Resources: Contact, MailTemplate, Notification, NotificationTemplate, NotifyThem
 
 Columns derived from Model `$fillable` and `$casts` properties. Includes standard `id`, `created_at`, `updated_at` columns plus notification-specific fields.
 
+<<<<<<< HEAD
 ### `wiki/decisions/notification-logs-migration-consolidation.md` — Consolidamento migrazioni `notification_logs`
 
 
@@ -21427,6 +34403,8 @@ entrambe ancora su `Illuminate\Database\Migrations\Migration` (violazione dello 
    `error_message`, `metadata` (json). Guardava con `if (! Schema::hasTable(...))`, quindi se
    la migrazione #1 girava per prima, le colon
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/how-to/gitmodules-sync-session.md` — Gitmodules sync session
 
 
@@ -21445,7 +34423,12 @@ Mai Shell `working_directory`. Git solo avanti: fetch + merge (no rebase, no res
 
 ## Canon
 
+<<<<<<< HEAD
 - [git-sync-fleet-remotes.md#no-git-submodules-module-repos](../../../../../../bashscripts/ai/wiki/memories/git-sync-fleet-r
+=======
+- [no-git-submodules-module-repos.md](../../../../../../docs/wiki/memories/no-git-submodules-module-repos.md)
+- Prompt: [17-
+>>>>>>> laraxot/dev
 
 ### `wiki/how-to/mail-postfix-locale.md` — Posta in uscita: Postfix locale
 
@@ -21465,6 +34448,557 @@ Mai Shell `working_directory`. Git solo avanti: fetch + merge (no rebase, no res
 
 Gmail rifiuta il messaggio (`550 5.7.26 sender is unauthenticated`): il mittente `fix
 
+<<<<<<< HEAD
+=======
+### `wiki/integrations/_da-riconciliare/ARCHITECTURE-ANALYSIS.DIVERGENZA.md` — Divergenza: `ARCHITECTURE_ANALYSIS.md`
+
+
+# Divergenza: `ARCHITECTURE_ANALYSIS.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/ARCHITECTURE_ANALYSIS.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/ARCHITECTURE_ANALYSIS.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/ARCHITECTURE_ANALYSIS.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/COMPLETE-SUCCESS.DIVERGENZA.md` — Divergenza: `COMPLETE_SUCCESS.md`
+
+
+# Divergenza: `COMPLETE_SUCCESS.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/COMPLETE_SUCCESS.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/COMPLETE_SUCCESS.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/COMPLETE_SUCCESS.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/COMPOSER-STRATEGY.DIVERGENZA.md` — Divergenza: `COMPOSER_STRATEGY.md`
+
+
+# Divergenza: `COMPOSER_STRATEGY.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/COMPOSER_STRATEGY.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/COMPOSER_STRATEGY.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/COMPOSER_STRATEGY.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/CONTRIBUTING.md` — Contributing to Notify
+
+
+# Contributing to Notify
+
+First off, thank you for considering contributing to Notify! 🎉
+# Contributing to <nome progetto>
+
+First off, thank you for considering contributing to <nome progetto>! 🎉
+
+## 📋 Table of Contents
+
+- [Code of Conduct](#code-of-conduct)
+- [Getting Started](#getting-started)
+- [Development Workflow](#development-workflow)
+- [Code Quality Standards](#code-quality-standards)
+- [Testing Requirements](#testing-requirements)
+- [Commit Guidelines](#commit-guidelines)
+- [Pull Request Process](#pull-request-process)
+
+---
+
+
+### `wiki/integrations/_da-riconciliare/CSS-ARCHITECTURE.DIVERGENZA.md` — Divergenza: `CSS_ARCHITECTURE.md`
+
+
+# Divergenza: `CSS_ARCHITECTURE.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/CSS_ARCHITECTURE.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/CSS_ARCHITECTURE.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/CSS_ARCHITECTURE.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/CSS-ARCHITECTURE.md` — 📚 Documentazione Finale - Sixteen Theme CSS Architecture
+
+
+# 📚 Documentazione Finale - Sixteen Theme CSS Architecture
+
+## Panoramica
+
+Il tema Sixteen utilizza un'architettura CSS ibrida:
+- **Bootstrap Italia** per i componenti PA (Pubblica Amministrazione)
+- **Tailwind CSS** per utility e customizzazioni
+- **Filament CSS** per i componenti admin
+
+## Architettura File
+
+```
+Themes/Sixteen/resources/css/
+├── app.css                    ← File principale
+├── bootstrap-italia.css       ← Definizioni componenti Bootstrap Italia
+├── agid-colors.css            ← Variabili colori AGID
+├── agid-override.css          ← Override specifici
+└── filament/
+    └── theme.css              ← Customizzazioni Filament
+
+### `wiki/integrations/_da-riconciliare/DOCUMENTATION-ECOSYSTEM.DIVERGENZA.md` — Divergenza: `DOCUMENTATION_ECOSYSTEM.md`
+
+
+# Divergenza: `DOCUMENTATION_ECOSYSTEM.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/DOCUMENTATION_ECOSYSTEM.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/DOCUMENTATION_ECOSYSTEM.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/DOCUMENTATION_ECOSYSTEM.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/DOCUMENTATION-ECOSYSTEM.md` — Notify Documentation Ecosystem - Visual Map
+
+
+# Notify Documentation Ecosystem - Visual Map
+# <nome progetto> Documentation Ecosystem - Visual Map
+
+**📍 Complete Bidirectional Links & Cross-References**
+
+---
+
+## 🗺️ Documentation Ecosystem Overview
+
+```
+┌──────────────────────────────────────────────────────────────────┐
+│            Notify Fila5 Documentation Ecosystem                 │
+│            <nome progetto> Fila5 Documentation Ecosystem                 │
+│                   (7,137+ Connected Files)                       │
+└──────────────────────────────────────────────────────────────────┘
+
+                        MASTER HUB
+                            ▲
+          ┌─────────────────┼─────────────────┐
+
+### `wiki/integrations/_da-riconciliare/DOCUMENTATION-GOVERNANCE.DIVERGENZA.md` — Divergenza: `DOCUMENTATION_GOVERNANCE.md`
+
+
+# Divergenza: `DOCUMENTATION_GOVERNANCE.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/DOCUMENTATION_GOVERNANCE.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/DOCUMENTATION_GOVERNANCE.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/DOCUMENTATION_GOVERNANCE.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/DOCUMENTATION-GOVERNANCE.md` — Documentation Governance Framework
+
+
+# Documentation Governance Framework
+
+**Version**: 1.0  
+**Status**: Active  
+**Applies to**: All modules and themes
+
+---
+
+## 🎯 Purpose
+
+This document establishes the governance framework for all documentation in the Notify platform, ensuring consistency, quality, and maintainability across all modules and themes.
+This document establishes the governance framework for all documentation in the <nome progetto> platform, ensuring consistency, quality, and maintainability across all modules and themes.
+
+---
+
+## 📁 Standard Directory Structure
+
+### Module Documentation Structure
+
+
+### `wiki/integrations/_da-riconciliare/DOCUMENTATION-INDEX.DIVERGENZA.md` — Divergenza: `DOCUMENTATION_INDEX.md`
+
+
+# Divergenza: `DOCUMENTATION_INDEX.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/DOCUMENTATION_INDEX.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/DOCUMENTATION_INDEX.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/DOCUMENTATION_INDEX.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/FINAL-SUMMARY.DIVERGENZA.md` — Divergenza: `FINAL_SUMMARY.md`
+
+
+# Divergenza: `FINAL_SUMMARY.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/FINAL_SUMMARY.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/FINAL_SUMMARY.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/FINAL_SUMMARY.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/IMPLEMENTATION-SUMMARY.DIVERGENZA.md` — Divergenza: `IMPLEMENTATION_SUMMARY.md`
+
+
+# Divergenza: `IMPLEMENTATION_SUMMARY.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/IMPLEMENTATION_SUMMARY.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/IMPLEMENTATION_SUMMARY.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/IMPLEMENTATION_SUMMARY.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/IMPLEMENTATIONS-COMPLETED.DIVERGENZA.md` — Divergenza: `IMPLEMENTATIONS_COMPLETED.md`
+
+
+# Divergenza: `IMPLEMENTATIONS_COMPLETED.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/IMPLEMENTATIONS_COMPLETED.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/IMPLEMENTATIONS_COMPLETED.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/IMPLEMENTATIONS_COMPLETED.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/IMPLEMENTATIONS-COMPLETED.md` — ✅ NOTIFY - IMPLEMENTAZIONI COMPLETATE
+
+
+# ✅ NOTIFY - IMPLEMENTAZIONI COMPLETATE
+# ✅ <nome progetto> - IMPLEMENTAZIONI COMPLETATE
+
+**Data**: 2025-10-01  
+**Sessione**: Gap Analysis & Core Implementation  
+**Status**: 🚀 CRITICAL FEATURES IMPLEMENTED  
+
+---
+
+## 🎯 OBIETTIVO RAGGIUNTO
+
+Analizzato lo scopo del progetto, identificate le features mancanti e implementate le funzionalità critiche per trasformare Notify da MVP a piattaforma enterprise-ready.
+Analizzato lo scopo del progetto, identificate le features mancanti e implementate le funzionalità critiche per trasformare <nome progetto> da MVP a piattaforma enterprise-ready.
+
+---
+
+## 📊 SCOPO DEL PROGETTO (Analizzato)
+
+### Business Goal
+
+### `wiki/integrations/_da-riconciliare/INSTALLAZIONE-STRUMENTI.DIVERGENZA.md` — Divergenza: `INSTALLAZIONE_STRUMENTI.md`
+
+
+# Divergenza: `INSTALLAZIONE_STRUMENTI.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/INSTALLAZIONE_STRUMENTI.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/INSTALLAZIONE_STRUMENTI.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/INSTALLAZIONE_STRUMENTI.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/MASTER-PLAN.DIVERGENZA.md` — Divergenza: `MASTER_PLAN.md`
+
+
+# Divergenza: `MASTER_PLAN.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/MASTER_PLAN.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/MASTER_PLAN.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/MASTER_PLAN.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/MCP-SERVERS.DIVERGENZA.md` — Divergenza: `MCP_SERVERS.md`
+
+
+# Divergenza: `MCP_SERVERS.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/MCP_SERVERS.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/MCP_SERVERS.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/MCP_SERVERS.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/MIGRATION-PLAN.DIVERGENZA.md` — Divergenza: `MIGRATION_PLAN.md`
+
+
+# Divergenza: `MIGRATION_PLAN.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/MIGRATION_PLAN.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/MIGRATION_PLAN.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/MIGRATION_PLAN.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/MIGRATION-PLAN.md` — Documentation Agnostic Migration Plan
+
+
+# Documentation Agnostic Migration Plan
+
+## Executive Summary
+
+**Problem**: Module and theme documentation contains **1,500+ project-specific references** (Notify) when it should be **project-agnostic** and reusable.
+**Problem**: Module and theme documentation contains **1,500+ project-specific references** (<nome progetto>) when it should be **project-agnostic** and reusable.
+
+**Solution**: Implement governance rules, rename files, and replace content with generic placeholders.
+
+---
+
+## Impact Analysis
+
+### Scope
+- **Modules**: 1,529 occurrences across 6,446 documentation files
+- **Themes**: 115 occurrences across 326 documentation files
+- **Total**: ~1,644 occurrences to fix
+
+### Breakdown by Type
+
+### `wiki/integrations/_da-riconciliare/NOTEBOOKLM-INTEGRATION.DIVERGENZA.md` — Divergenza: `NOTEBOOKLM_INTEGRATION.md`
+
+
+# Divergenza: `NOTEBOOKLM_INTEGRATION.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/NOTEBOOKLM_INTEGRATION.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/NOTEBOOKLM_INTEGRATION.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/NOTEBOOKLM_INTEGRATION.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/PAGINE-CREATE.DIVERGENZA.md` — Divergenza: `PAGINE_CREATE.md`
+
+
+# Divergenza: `PAGINE_CREATE.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/PAGINE_CREATE.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/PAGINE_CREATE.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/PAGINE_CREATE.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/PERFECTION-ACHIEVED.DIVERGENZA.md` — Divergenza: `PERFECTION_ACHIEVED.md`
+
+
+# Divergenza: `PERFECTION_ACHIEVED.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/PERFECTION_ACHIEVED.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/PERFECTION_ACHIEVED.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/PERFECTION_ACHIEVED.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/PERFECTION-PLAN.DIVERGENZA.md` — Divergenza: `PERFECTION_PLAN.md`
+
+
+# Divergenza: `PERFECTION_PLAN.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/PERFECTION_PLAN.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/PERFECTION_PLAN.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/PERFECTION_PLAN.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/PROJECT-OVERVIEW.DIVERGENZA.md` — Divergenza: `PROJECT_OVERVIEW.md`
+
+
+# Divergenza: `PROJECT_OVERVIEW.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/PROJECT_OVERVIEW.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/PROJECT_OVERVIEW.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/PROJECT_OVERVIEW.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/PROJECT-STATUS.DIVERGENZA.md` — Divergenza: `PROJECT_STATUS.md`
+
+
+# Divergenza: `PROJECT_STATUS.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/PROJECT_STATUS.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/PROJECT_STATUS.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/PROJECT_STATUS.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/QUICK-START.DIVERGENZA.md` — Divergenza: `QUICK_START.md`
+
+
+# Divergenza: `QUICK_START.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/QUICK_START.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/QUICK_START.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/QUICK_START.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/REFACTORING-COMPLETATO.DIVERGENZA.md` — Divergenza: `REFACTORING_COMPLETATO.md`
+
+
+# Divergenza: `REFACTORING_COMPLETATO.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/REFACTORING_COMPLETATO.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/REFACTORING_COMPLETATO.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/REFACTORING_COMPLETATO.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/SESSIONE-COMPLETA.DIVERGENZA.md` — Divergenza: `SESSIONE_COMPLETA.md`
+
+
+# Divergenza: `SESSIONE_COMPLETA.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/SESSIONE_COMPLETA.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/SESSIONE_COMPLETA.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/SESSIONE_COMPLETA.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/SESSIONE-COMPLETA.md` — ✅ Sessione Completata - Allineamento Bootstrap Italia
+
+
+# ✅ Sessione Completata - Allineamento Bootstrap Italia
+
+## 📋 Riepilogo Lavoro
+
+### Strumenti Utilizzati
+- ✅ **BMAD**: Analisi requisiti e struttura
+- ✅ **GSD**: Pianificazione fasi
+- ✅ **Ralph Loop**: Iterazioni rapide sui componenti
+- ✅ **OpenViking**: Context database
+- ✅ **NotebookLM MCP**: Documentazione
+
+### File Modificati
+
+#### 1. `[slug].blade.php` - Folio + Volt
+```php
+name('tests.view');
+middleware(PageSlugMiddleware::class);
+
+new class extends Component {
+
+### `wiki/integrations/_da-riconciliare/SUPERMEMORY-QUICKSTART.DIVERGENZA.md` — Divergenza: `SUPERMEMORY_QUICKSTART.md`
+
+
+# Divergenza: `SUPERMEMORY_QUICKSTART.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/SUPERMEMORY_QUICKSTART.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/SUPERMEMORY_QUICKSTART.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/SUPERMEMORY_QUICKSTART.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/THEME-ARCHITECTURE.DIVERGENZA.md` — Divergenza: `THEME_ARCHITECTURE.md`
+
+
+# Divergenza: `THEME_ARCHITECTURE.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/THEME_ARCHITECTURE.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/THEME_ARCHITECTURE.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/THEME_ARCHITECTURE.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/THEME-ARCHITECTURE.md` — 🎨 Theme Architecture - "Il Tema è un Vestito"
+
+
+# 🎨 Theme Architecture - "Il Tema è un Vestito"
+
+**Data**: 2026-03-30  
+**Stato**: ✅ **ARCHITETTURA CORRETTA**
+
+## 🎯 Concetto Fondamentale
+
+**"Il tema è un vestito configurabile!"**
+
+Il tema **NON** deve essere registrato hardcoded in `AppServiceProvider.php`.
+
+### ❌ SBAGLIATO
+```php
+// AppServiceProvider.php
+public function boot(): void
+{
+    $this->app->register(\Themes\Sixteen\Providers\ThemeServiceProvider::class);
+}
+```
+
+### `wiki/integrations/_da-riconciliare/VERIFICA-HOMEPAGE.DIVERGENZA.md` — Divergenza: `VERIFICA_HOMEPAGE.md`
+
+
+# Divergenza: `VERIFICA_HOMEPAGE.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/VERIFICA_HOMEPAGE.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/VERIFICA_HOMEPAGE.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/VERIFICA_HOMEPAGE.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+>>>>>>> laraxot/dev
 ### `wiki/integrations/_da-riconciliare/absolute-completion.divergenza.md` — Divergenza: `absolute-completion.md`
 
 
@@ -21479,6 +35013,7 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
 ### `wiki/integrations/_da-riconciliare/agents-2.divergenza.md` — Divergenza: `agents-2.md`
 
 
@@ -21488,11 +35023,46 @@ Questo file veniva da `docs/wiki/integrations/modules/notify/agents-2.md`, cance
 
 - versione del modulo: `laravel/Modules/Notify/docs/agents-2.md`
 - versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/agents-2.md`
+=======
+### `wiki/integrations/_da-riconciliare/absolute_completion.md` — 🏆 NOTIFY - COMPLETAMENTO ASSOLUTO 100%
+
+
+# 🏆 NOTIFY - COMPLETAMENTO ASSOLUTO 100%
+# 🏆 <nome progetto> - COMPLETAMENTO ASSOLUTO 100%
+
+**Data**: 2025-10-01  
+**Mode**: 🐄⚡ SUPER MUCCA ULTIMATE POWER  
+**Status**: ✅ 100% COMPLETATO  
+
+---
+
+## 🎯 MISSIONE IMPOSSIBILE → POSSIBILE
+
+Partiti da un progetto con documentazione al 65% e implementazione al 60%, abbiamo raggiunto:
+- ✅ **Documentazione**: 85%
+- ✅ **Implementazione Core**: 95%
+- ✅ **API**: 100%
+- ✅ **Performance**: +80%
+- ✅ **Quality**: PHPStan Level 9
+
+---
+
+### `wiki/integrations/_da-riconciliare/action_plan_immediate.divergenza.md` — Divergenza: `action_plan_immediate.md`
+
+
+# Divergenza: `action_plan_immediate.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/action_plan_immediate.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/action_plan_immediate.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/action-plan-immediate.md`
+>>>>>>> laraxot/dev
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
 ### `wiki/integrations/_da-riconciliare/agents-2.md` — Project Agents (Modular)
 
 
@@ -21543,11 +35113,23 @@ Questo file veniva da `docs/wiki/integrations/modules/notify/architecture-2.md`,
 
 - versione del modulo: `laravel/Modules/Notify/docs/architecture-2.md`
 - versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/architecture.md`
+=======
+### `wiki/integrations/_da-riconciliare/agents.divergenza.md` — Divergenza: `AGENTS.md`
+
+
+# Divergenza: `AGENTS.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/AGENTS.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/AGENTS.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/agents.md`
+>>>>>>> laraxot/dev
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
 ### `wiki/integrations/_da-riconciliare/architecture-analysis.divergenza.md` — Divergenza: `architecture-analysis-3.md`
 
 
@@ -21567,6 +35149,8 @@ Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 # Divergenza: `ARCHITECTURE_ANALYSIS.md`
 Questo file veniva da `docs/wiki/integrations/modules/notify/ARCHITECTUR
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/integrations/_da-riconciliare/architecture-diagrams.divergenza.md` — Divergenza: `architecture-diagrams.md`
 
 
@@ -21581,6 +35165,32 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
+=======
+### `wiki/integrations/_da-riconciliare/architecture-diagrams.md` — Architecture Diagrams & Visual Reference
+
+
+# Architecture Diagrams & Visual Reference
+
+**📍 Cross-References:**
+- [← Back to Master Index](master_documentation_index.md)
+- [Code Quality Analysis](CODE_QUALITY_ANALYSIS.md)
+- [Module Dependencies](#module-dependencies)
+- [Theme Architecture](#theme-architecture)
+- [Data Flow](#data-flow)
+
+---
+
+## System Architecture Overview
+
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                        Notify Platform v2                          │
+│                        <nome progetto> Platform v2                          │
+│                    Laravel 12 + Filament 5 + Livewire 3             │
+└─────────────────────────────────────────────────────────────────────┘
+
+>>>>>>> laraxot/dev
 ### `wiki/integrations/_da-riconciliare/architecture.divergenza.md` — Divergenza: `architecture.md`
 
 
@@ -21595,6 +35205,32 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
+=======
+### `wiki/integrations/_da-riconciliare/architecture_analysis.md` — NOTIFY ARCHITECTURE DEEP DIVE ANALYSIS
+
+
+# NOTIFY ARCHITECTURE DEEP DIVE ANALYSIS
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
+
+**Generated**: 2025-10-01
+**Project**: Notify Civic Engagement Platform
+# <nome progetto> ARCHITECTURE DEEP DIVE ANALYSIS
+**Generated**: 2025-10-01
+**Project**: <nome progetto> Civic Engagement Platform
+**Architecture**: Nwidart + Laraxot Modular Monolith
+**Status**: Production-Ready Foundation with Active Development
+
+---
+
+## 📋 EXECUTIVE SUMMARY
+
+>>>>>>> laraxot/dev
 ### `wiki/integrations/_da-riconciliare/complete-success.divergenza.md` — Divergenza: `complete-success.md`
 
 
@@ -21609,6 +35245,7 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
 ### `wiki/integrations/_da-riconciliare/composer-strategy.divergenza.md` — Divergenza: `COMPOSER_STRATEGY.md`
 
 
@@ -21656,11 +35293,23 @@ Questo file veniva da `docs/wiki/integrations/modules/notify/contributing-2.md`,
 
 - versione del modulo: `laravel/Modules/Notify/docs/contributing-2.md`
 - versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/contributing-2.md`
+=======
+### `wiki/integrations/_da-riconciliare/config-structure.DIVERGENZA.md` — Divergenza: `config_structure.md`
+
+
+# Divergenza: `config_structure.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/config_structure.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/config_structure.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/config_structure.md`
+>>>>>>> laraxot/dev
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
 ### `wiki/integrations/_da-riconciliare/contributing-2.md` — Contributing to Notify
 
 
@@ -21735,11 +35384,23 @@ Questo file veniva da `docs/wiki/integrations/modules/notify/CSS_ARCHITECTURE.md
 
 - versione del modulo: `laravel/Modules/Notify/docs/css-architecture-2.md`
 - versione recuperata: `laravel/Modules/Notify/docs/css-architecture-2.md`
+=======
+### `wiki/integrations/_da-riconciliare/contributing.divergenza.md` — Divergenza: `CONTRIBUTING.md`
+
+
+# Divergenza: `CONTRIBUTING.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/CONTRIBUTING.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/CONTRIBUTING.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/contributing.md`
+>>>>>>> laraxot/dev
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
 ## Contenuto fuso da `css-architecture.divergenza.md`
 
 - versione del modulo: `laravel/Modules/Notify/docs/CSS_ARCHITECTURE.md`
@@ -21754,11 +35415,23 @@ Questo file veniva da `docs/wiki/integrations/modules/notify/DOCUMENTATION_ECOSY
 
 - versione del modulo: `laravel/Modules/Notify/docs/documentation-ecosystem-2.md`
 - versione recuperata: `laravel/Modules/Notify/docs/documentation-ecosystem-2.md`
+=======
+### `wiki/integrations/_da-riconciliare/current-work-status.DIVERGENZA.md` — Divergenza: `current_work_status.md`
+
+
+# Divergenza: `current_work_status.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/current_work_status.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/current_work_status.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/current_work_status.md`
+>>>>>>> laraxot/dev
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
 ## Contenuto fuso da `documentation-ecosystem.divergenza.md`
 
 - versione del modulo: `laravel/Modules/Notify/docs/DOCUMENTATION_ECOSYSTEM.md`
@@ -21792,6 +35465,17 @@ Questo file veniva da `docs/wiki/integrations/modules/notify/documentation-index
 
 - versione del modulo: `laravel/Modules/Notify/docs/documentation-index.md`
 - versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/documentation-index.md`
+=======
+### `wiki/integrations/_da-riconciliare/enum-config-usage.DIVERGENZA.md` — Divergenza: `enum_config_usage.md`
+
+
+# Divergenza: `enum_config_usage.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/enum_config_usage.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/enum_config_usage.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/enum_config_usage.md`
+>>>>>>> laraxot/dev
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
@@ -21885,6 +35569,7 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
 ### `wiki/integrations/_da-riconciliare/gemini-2.divergenza.md` — Divergenza: `gemini-2.md`
 
 
@@ -21921,6 +35606,30 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [CLAUDE.md](./CLAUDE.md)
 - [agents.md](./agents.md)
 - [qwen-2.md](qwen.md)
+=======
+### `wiki/integrations/_da-riconciliare/final_summary.md` — 📊 NOTIFY - RIEPILOGO FINALE COMPLETAMENTO
+
+
+# 📊 NOTIFY - RIEPILOGO FINALE COMPLETAMENTO
+# 📊 <nome progetto> - RIEPILOGO FINALE COMPLETAMENTO
+
+**Data Completamento**: 2025-10-01  
+**Sessione**: Aggiornamento Roadmap & Documentazione Completa  
+**Status**: ✅ FASE COMPLETATA CON SUCCESSO  
+
+---
+
+## 🎯 OBIETTIVO RAGGIUNTO
+
+Completamento sistematico della documentazione e delle roadmap del progetto Notify per renderlo la piattaforma
+Completamento sistematico della documentazione e delle roadmap del progetto <nome progetto> per renderlo la piattaforma
+di eccellenza 2025 per la gestione delle segnalazioni urbane in Italia.
+
+---
+
+## 📚 DOCUMENTI CREATI (15 totali)
+
+>>>>>>> laraxot/dev
 
 ### `wiki/integrations/_da-riconciliare/gemini.divergenza.md` — Divergenza: `gemini.md`
 
@@ -21959,6 +35668,7 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [AGENTS.md](./AGENTS.md)
 - [qwen.md](./qwen.md)
 
+<<<<<<< HEAD
 ### `wiki/integrations/_da-riconciliare/implementation-summary.divergenza.md` — Divergenza: `IMPLEMENTATION_SUMMARY.md`
 
 
@@ -22011,6 +35721,8 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/integrations/_da-riconciliare/index-conflict.divergenza.md` — Divergenza: `index-conflict.md`
 
 
@@ -22107,6 +35819,7 @@ Ogni rilascio di modulo o feature core deve seguire questa checklist non negozia
 ### Documentation
 - [ ] `prd.md` aggiornato con le nuove funzionalità.
 
+<<<<<<< HEAD
 ### `wiki/integrations/_da-riconciliare/locations-standards.divergenza.md` — Divergenza: `locations-standards-2.md`
 
 
@@ -22116,16 +35829,30 @@ Questo file veniva da `../../../locations-standards-2.md`, cancellato dal workin
 
 - versione del modulo: `laravel/Modules/Notify/docs/locations-standards-2.md`
 - versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/locations-standards-2.md`
+=======
+### `wiki/integrations/_da-riconciliare/locations-standards.DIVERGENZA.md` — Divergenza: `locations_standards.md`
+
+
+# Divergenza: `locations_standards.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/locations_standards.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/locations_standards.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/locations_standards.md`
+>>>>>>> laraxot/dev
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
 ## Contenuto fuso da `locations-standards.divergenza.md`
 
 # Divergenza: `locations_standards.md`
 Questo file veniva da `docs/wiki/integrations/modules/notify/locations_standards.md`, cancellato dal working tree
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/integrations/_da-riconciliare/master-plan.divergenza.md` — Divergenza: `master-plan.md`
 
 
@@ -22140,6 +35867,32 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
+=======
+### `wiki/integrations/_da-riconciliare/master_documentation_index.md` — 📚 Master Documentation Index
+
+
+# 📚 Master Documentation Index
+
+**Ultimo Aggiornamento**: 2026-03-30  
+**Stato**: ✅ Vivo e Mantenuto  
+**Owner**: Multi-Agent Team
+
+---
+
+## 🎯 Quick Navigation
+
+### Per Nuovi Arrivati
+1. [Zen of Documentation](./zen_of_documentation.md) - Filosofia e principi
+2. [Documentation Governance](./documentation_governance.md) - Regole e standard
+3. [Multi-Agent Collaboration](./MULTI_AGENT_COLLABORATION.md) - Come lavorare con AI agents
+
+### Per Sviluppatori
+- [Architecture Overview](./architecture/README.md)
+- [Getting Started](./GETTING_STARTED.md)
+- [Getting Started](../../../GETTING_STARTED.md)
+
+>>>>>>> laraxot/dev
 ### `wiki/integrations/_da-riconciliare/mcp-servers.divergenza.md` — Divergenza: `mcp-servers.md`
 
 
@@ -22154,6 +35907,69 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
+=======
+### `wiki/integrations/_da-riconciliare/mcp_servers.md` — MCP Servers - Master Index
+
+
+# MCP Servers - Master Index
+
+**Project**: Notify Platform  
+**Project**: <nome progetto> Platform  
+**Last Updated**: 2026-04-09  
+**Configuration**: `laravel/.mcp.json`  
+**Total Servers**: 10
+
+## Overview
+
+MCP (Model Context Protocol) servers provide AI assistants with persistent memory, code analysis, documentation access, and development tools. This document is the **single authoritative source** for MCP configuration across all modules and themes.
+
+## Quick Reference
+
+| Server | Category | Status | Purpose |
+|--------|----------|--------|---------|
+| [laravel-boost](#laravel-boost) | Development | ✅ Active | Laravel-specific AI assistance |
+| [fetch](#fetch) | Web | ✅ Active | Web content fetching |
+| [filesystem](#filesystem) | Files | ✅ Active | Secure file operations |
+
+### `wiki/integrations/_da-riconciliare/metodi_duplicati_analisi.divergenza.md` — Divergenza: `metodi_duplicati_analisi.md`
+
+
+# Divergenza: `metodi_duplicati_analisi.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/metodi_duplicati_analisi.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/metodi_duplicati_analisi.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/metodi_duplicati_analisi.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+### `wiki/integrations/_da-riconciliare/metodi_duplicati_analisi.md` — 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
+
+
+# 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
+
+**Powered by**: Super Mucca AI 🐄✨  
+**Data**: 15 Ottobre 2025  
+**Versione**: 2.0 ULTIMATE  
+**Confidenza**: 99.9% (Dati Reali dal Codice)
+
+---
+
+## 🎯 Executive Summary
+
+Analisi **REALE e APPROFONDITA** di **18 moduli** + **2 temi** del framework Laraxot/Filament.
+
+### Dati Chiave (VERIFICATI)
+
+| Metrica | Valore | Fonte |
+|---------|--------|-------|
+| **Moduli Analizzati** | 18 | Directory scan |
+| **Temi Analizzati** | 2 (Sixteen, TwentyOne) | Directory scan |
+
+>>>>>>> laraxot/dev
 ### `wiki/integrations/_da-riconciliare/metodiuplicati-analisi.divergenza.md` — Divergenza: `metodiuplicati-analisi.md`
 
 
@@ -22191,6 +36007,7 @@ Analisi **REALE e APPROFONDITA** di **18 moduli** + **2 temi** del framework Lar
 | **Temi Analizzati** | 2 (Sixteen, TwentyOne) | Directory scan |
 | **BaseModel Totali** | 10 | File count |
 
+<<<<<<< HEAD
 ### `wiki/integrations/_da-riconciliare/migration-plan.divergenza.md` — Divergenza: `migration-plan.md`
 
 
@@ -22205,6 +36022,8 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/integrations/_da-riconciliare/missing-features.divergenza.md` — Divergenza: `missing-features.md`
 
 
@@ -22219,25 +36038,37 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
 ### `wiki/integrations/_da-riconciliare/naming-conventions.divergenza.md` — Divergenza: `naming_conventions.md`
+=======
+### `wiki/integrations/_da-riconciliare/naming-conventions.DIVERGENZA.md` — Divergenza: `naming_conventions.md`
+>>>>>>> laraxot/dev
 
 
 # Divergenza: `naming_conventions.md`
 
 Questo file veniva da `docs/wiki/integrations/modules/notify/naming_conventions.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
 
+<<<<<<< HEAD
 - versione del modulo: `laravel/Modules/Notify/docs/naming-conventions-2.md`
 - versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/naming-conventions-2.md`
+=======
+- versione del modulo: `laravel/Modules/Notify/docs/naming_conventions.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/naming_conventions.md`
+>>>>>>> laraxot/dev
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
 ## Contenuto fuso da `naming-conventions.divergenza.md`
 
 - versione del modulo: `laravel/Modules/Notify/docs/naming-conventions.md`
 - versione recuperata: `laravel/Modules/Notify/docs/wiki/
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/integrations/_da-riconciliare/nested-resources.divergenza.md` — Divergenza: `nested-resources.md`
 
 
@@ -22272,6 +36103,7 @@ The Notify module provides a comprehensive notification system for the Laraxot s
 ### MailTemplate Model Relationships
 - `MailTemplate` hasMany
 
+<<<<<<< HEAD
 ### `wiki/integrations/_da-riconciliare/notebooklm-integration.divergenza.md` — Divergenza: `NOTEBOOKLM_INTEGRATION.md`
 
 
@@ -22290,6 +36122,30 @@ Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
 - versione del modulo: `laravel/Modules/Notify/docs/NOTEBOOKLM_INTEGRATION.md`
 - versione recuperata: `laravel/Modules/Notify/docs/wiki/integration
+=======
+### `wiki/integrations/_da-riconciliare/notebooklm_installation_summary.md` — NotebookLM Skill - Installation & Integration Summary
+
+
+# NotebookLM Skill - Installation & Integration Summary
+
+**Date**: 2026-03-30  
+**Status**: ✅ Installed & Integrated  
+**Workflow**: BMAD + GSD + Ralph + OpenViking + NotebookLM
+
+## Installation Summary
+
+### ✅ Already Installed
+
+```bash
+Location: ~/.claude/skills/notebooklm/
+Branch: master (up to date)
+Dependencies: Auto-managed (.venv)
+Status: Ready for use
+```
+
+### Verification
+
+>>>>>>> laraxot/dev
 
 ### `wiki/integrations/_da-riconciliare/openviking-integration.divergenza.md` — Divergenza: `openviking-integration.md`
 
@@ -22342,6 +36198,32 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
+=======
+### `wiki/integrations/_da-riconciliare/pagine-create.md` — Pagine Create - Notify Sixteen Theme
+
+
+# Pagine Create - Notify Sixteen Theme
+# Pagine Create - <nome progetto> Sixteen Theme
+
+## Data: {{ date('Y-m-d') }}
+
+## Metodologia Utilizzata
+
+- **GSD**: Pianificazione strutturata del lavoro
+- **Ralph Loop**: Esecuzione iterativa con verifica continua
+- **BMAD**: Standard di qualità e documentazione
+- **OpenVikings**: Context database per AI agents
+- **NotebookLM**: Research e pattern recognition
+
+## Pagine Create
+
+### 1. Pagine Istituzionali (8 pagine)
+
+| Pagina | Route | File | Stato |
+|--------|-------|------|-------|
+
+>>>>>>> laraxot/dev
 ### `wiki/integrations/_da-riconciliare/perfection-achieved.divergenza.md` — Divergenza: `perfection-achieved.md`
 
 
@@ -22370,6 +36252,32 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
+=======
+### `wiki/integrations/_da-riconciliare/perfection-plan.md` — 🎯 NOTIFY - PERFECTION PLAN
+
+
+# 🎯 NOTIFY - PERFECTION PLAN
+# 🎯 <nome progetto> - PERFECTION PLAN
+
+**Data**: 2025-10-01  
+**Mode**: 🐄⚡ SUPER MUCCA PERFECTION  
+**Obiettivo**: Implementare TUTTO con PHPStan + PHPMD + Pest tests  
+
+---
+
+## 🎯 STRATEGIA PERFEZIONE
+
+### Processo per OGNI Feature
+1. ✅ **Implementare** - Codice pulito e type-safe
+2. ✅ **Validare PHPStan** - Level 9, 0 errori
+3. ✅ **Validare PHPMD** - Clean code rules
+4. ✅ **Creare Test Pest** - Coverage > 80%
+5. ✅ **Aggiornare Docs** - Completa e accurata
+6. ✅ **Verificare** - Tutto funziona perfettamente
+
+
+>>>>>>> laraxot/dev
 ### `wiki/integrations/_da-riconciliare/prd.divergenza.md` — Divergenza: `prd.md`
 
 
@@ -22429,6 +36337,32 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
+=======
+### `wiki/integrations/_da-riconciliare/project-status.md` — Notify Platform - Project Status Report
+
+
+# Notify Platform - Project Status Report
+# <nome progetto> Platform - Project Status Report
+
+**Data**: 2025-01-01  
+**Versione**: 1.0.0-alpha  
+**Status Generale**: 🟡 In Active Development
+
+## 📊 Overview Stato Moduli
+
+| Modulo | Status | Completamento | Priorità | Owner |
+|--------|--------|---------------|----------|-------|
+| **App** | 🟡 In Progress | 60% | 🔴 Critical | Business Team |
+| **<nome progetto>** | 🟡 In Progress | 60% | 🔴 Critical | Business Team |
+| **User** | 🟢 Stable | 75% | 🔴 Critical | Security Team |
+| **Xot** | 🟢 Stable | 80% | 🔴 Critical | Core Team |
+| **Notify** | 🟡 In Progress | 50% | 🟠 High | Notification Team |
+| **Geo** | 🟢 Stable | 70% | 🟠 High | Infrastructure Team |
+| **UI** | 🟡 In Progress | 65% | 🟠 High | Frontend Team |
+| **Tenant** | 🟡 Planning | 40% | 🟠
+
+>>>>>>> laraxot/dev
 ### `wiki/integrations/_da-riconciliare/project-structure.divergenza.md` — Divergenza: `project-structure.md`
 
 
@@ -22480,6 +36414,46 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
+=======
+### `wiki/integrations/_da-riconciliare/project_completion_status.md` — 🎯 NOTIFY - STATO COMPLETAMENTO PROGETTO
+
+
+# 🎯 NOTIFY - STATO COMPLETAMENTO PROGETTO
+# 🎯 <nome progetto> - STATO COMPLETAMENTO PROGETTO
+
+**Data**: 2025-10-01  
+**Status**: 🚧 IN CORSO - Documentazione 75% completata  
+**Fase Corrente**: Q4 2025 - Feature Expansion  
+
+---
+
+## ✅ LAVORO COMPLETATO OGGI
+
+### 📚 Documentazione Strategica
+- ✅ **ROADMAP_STATUS_SUMMARY.md** - Aggiornato a Q4 2025
+- ✅ **DOCUMENTATION_STATUS.md** - Stato completo documentazione
+- ✅ **DOCUMENTATION_INDEX.md** - Indice generale completo
+- ✅ **QUICK_START.md** - Guida rapida sviluppatori
+- ✅ **WORK_COMPLETED_2025-10-01.md** - Riepilogo aggiornamenti
+
+### 🎫 Modulo App (85% → 90%)
+
+### `wiki/integrations/_da-riconciliare/provider-contracts-naming.DIVERGENZA.md` — Divergenza: `provider_contracts_naming.md`
+
+
+# Divergenza: `provider_contracts_naming.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/provider_contracts_naming.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/provider_contracts_naming.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/provider_contracts_naming.md`
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
+>>>>>>> laraxot/dev
 ### `wiki/integrations/_da-riconciliare/quick-start.divergenza.md` — Divergenza: `quick-start.md`
 
 
@@ -22494,6 +36468,7 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
 ### `wiki/integrations/_da-riconciliare/qwen-2.divergenza.md` — Divergenza: `qwen-2.md`
 
 
@@ -22507,6 +36482,30 @@ Questo file veniva da `docs/wiki/integrations/modules/notify/qwen-2.md`, cancell
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+=======
+### `wiki/integrations/_da-riconciliare/quick_start.md` — 🚀 NOTIFY - GUIDA RAPIDA SVILUPPATORI
+
+
+# 🚀 NOTIFY - GUIDA RAPIDA SVILUPPATORI
+
+**Versione**: 1.0  
+**Data**: 2025-10-01  
+**Target**: Sviluppatori che iniziano a lavorare su Notify  
+# 🚀 <nome progetto> - GUIDA RAPIDA SVILUPPATORI
+
+**Versione**: 1.0  
+**Data**: 2025-10-01  
+**Target**: Sviluppatori che iniziano a lavorare su <nome progetto>  
+
+---
+
+## 📋 PREREQUISITI
+
+### Software Richiesto
+- **PHP**: 8.3+
+- **Composer**: 2.x
+- **Node.js**: 20.x LTS
+>>>>>>> laraxot/dev
 
 ### `wiki/integrations/_da-riconciliare/qwen.divergenza.md` — Divergenza: `qwen.md`
 
@@ -22536,9 +36535,15 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - [Progetto Design Comuni](./.agents/docs/main-rules/qwen-design-comuni.md)
 - [Tema & Vite](./.agents/docs/main-rules/qwen-theme-vite.md)
 - [Architettura](./.agents/docs/main-rules/qwen-architecture.md)
+<<<<<<< HEAD
 - [Regole Critiche](../../../ai-agents/qwen-critical-rules.md): body plain, header parity, stepper responsive, multilingual
 - [Filament Wizard Rule](./laravel/Modules/App/docs/filament-wizard-rule.md): NO Blade step management, use Filament Wizard Schema
 - [Module Boundary Philosophy](./laravel/Modules/App/
+=======
+- [Regole Critiche](./.agents/docs/main-rules/qwen-critical-rules.md) — body plain, header parity, stepper responsive, multilingual
+- [Filament Wizard Rule](./laravel/Modules/App/docs/filament-wizard-rule.md) — NO Blade step management, use Filament Wizard Schema
+- [Module Boundary Philosophy](./laravel/Mod
+>>>>>>> laraxot/dev
 
 ### `wiki/integrations/_da-riconciliare/readme-en.divergenza.md` — Divergenza: `readme-en.md`
 
@@ -22637,6 +36642,7 @@ $user = \Modules\App\Models\User::factory()->create();
 $this->app['config']->set('database.connections.app_test', [
 $user = \Modules\<nome pro
 
+<<<<<<< HEAD
 ### `wiki/integrations/_da-riconciliare/sessione-completa.divergenza.md` — Divergenza: `SESSIONE_COMPLETA.md`
 
 
@@ -22656,6 +36662,8 @@ Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 - versione del modulo: `laravel/Modules/Notify/docs/SESSIONE_COMPLETA.md`
 - versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/SESSIONE_CO
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/integrations/_da-riconciliare/sprint.divergenza.md` — Divergenza: `sprint.md`
 
 
@@ -22693,6 +36701,7 @@ L'obiettivo attuale è il consolidamento della documentazione di prodotto su tut
 Un task è considerato 'Done' solo se:
 - [ ] Il file è presente nel percorso `docs/` del modulo/tema.
 
+<<<<<<< HEAD
 ### `wiki/integrations/_da-riconciliare/structure-standards.divergenza.md` — Divergenza: `structure-standards-2.md`
 
 
@@ -22721,11 +36730,23 @@ Questo file veniva da `docs/wiki/integrations/modules/notify/supermemory-quickst
 
 - versione del modulo: `laravel/Modules/Notify/docs/supermemory-quickstart-2.md`
 - versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/supermemory-quickstart.md`
+=======
+### `wiki/integrations/_da-riconciliare/structure-standards.DIVERGENZA.md` — Divergenza: `structure_standards.md`
+
+
+# Divergenza: `structure_standards.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/structure_standards.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+
+- versione del modulo: `laravel/Modules/Notify/docs/structure_standards.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/structure_standards.md`
+>>>>>>> laraxot/dev
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
 ## Contenuto fuso da `supermemory-quickstart.divergenza.md`
 
 # Divergenza: `SUPERMEMORY_QUICKSTART.md`
@@ -22749,6 +36770,53 @@ Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
 - versione del modulo: `laravel/Modules/Notify/docs/THEME_ARCHITECTURE.md`
 - versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/THEME
+=======
+### `wiki/integrations/_da-riconciliare/supermemory-quickstart.md` — SuperMemory - AI Memory Infrastructure
+
+
+# SuperMemory - AI Memory Infrastructure
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
+
+**Project**: Notify Platform  
+**Last Updated**: 2026-04-09  
+**API Key**: Configured (sm_BzH3Cugxk1hMDm5V1EHC2N_...)  
+**Container Tag**: `laraxot`  
+**Project**: <nome progetto> Platform  
+**Last Updated**: 2026-04-09  
+**API Key**: Configured (sm_BzH3Cugxk1hMDm5V1EHC2N_...)  
+**Container Tag**: `<nome progetto>`  
+**User**: marco.sottana@gmail.com (Xot org)
+
+## Overview
+
+### `wiki/integrations/_da-riconciliare/themes_documentation_index.md` — Theme Documentation Master Index
+
+
+# Theme Documentation Master Index
+
+**📍 Central Hub for All Theme Documentation**
+
+Connects all theme docs with bidirectional links and visual architecture.
+
+---
+
+## 🗺️ Active Themes
+
+### Sixteen - PRIMARY THEME ⭐
+
+**📁 Location:** `laravel/Themes/Sixteen/`  
+**Status:** ✅ Active (production)  
+**Purpose:** Design Comuni replication + modern UI  
+**Tech Stack:** Tailwind CSS + Alpine.js + Livewire Volt
+
+**Core Documentation:**
+- [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md) - Start here
+>>>>>>> laraxot/dev
 
 ### `wiki/integrations/_da-riconciliare/token-optimization.divergenza.md` — Divergenza: `token-optimization.md`
 
@@ -22778,6 +36846,32 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
+<<<<<<< HEAD
+=======
+### `wiki/integrations/_da-riconciliare/verifica-homepage.md` — 📸 Verifica Visiva Homepage Notify
+
+
+# 📸 Verifica Visiva Homepage Notify
+# 📸 Verifica Visiva Homepage <nome progetto>
+
+## Confronto con Bootstrap Italia Reference
+
+### Reference Ufficiale
+https://italia.github.io/design-comuni-pagine-statiche/sito/homepage.html
+
+---
+
+## ✅ Elementi Implementati Correttamente
+
+### 1. Hero Section - "Contenuti in Evidenza"
+```html
+<!-- Bootstrap Italia -->
+<h2>CONTENUTI IN EVIDENZA</h2>
+<div class="card card-teaser">
+  <div class="card-body">
+    <span class="card-date">Notizie 18 mag 2022</span>
+
+>>>>>>> laraxot/dev
 ### `wiki/integrations/_da-riconciliare/vhost-configuration.divergenza.md` — Divergenza: `vhost-configuration.md`
 
 
@@ -22809,11 +36903,19 @@ Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
 ---
 
+<<<<<<< HEAD
 ## Contenuto assorbito da `zen-2.divergenza.md`
 
 # Divergenza: `zen-of-ptv.md`
 
 Questo file veniva da `docs/wiki/integrations/modules/notify/zen-of-ptv.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome
+=======
+## Contenuto assorbito da `zen.DIVERGENZA.md`
+
+# Divergenza: `zen-of-ptv.md`
+
+Questo file veniva da `docs/wiki/integrations/modules/notify/zen-of-ptv.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, 
+>>>>>>> laraxot/dev
 
 ### `wiki/integrations/_da-riconciliare/zen.md` — 🧘 Zen of <nome progetto> - Complete Philosophy
 
@@ -22838,6 +36940,32 @@ Questo file veniva da `docs/wiki/integrations/modules/notify/zen-of-ptv.md`, can
 - ✅ `git revert` invece di `git checkout <old-commit>`
 - ✅ Studiare commit history per capire decisioni
 
+<<<<<<< HEAD
+=======
+### `wiki/integrations/_da-riconciliare/zen_of_documentation.md` — 🧘 Zen of Documentation - Filosofia Unificata
+
+
+# 🧘 Zen of Documentation - Filosofia Unificata
+
+## Premessa Fondamentale
+
+> **"La migliore documentazione è quella che non deve essere mantenuta"**
+
+Questo non significa non documentare. Significa documentare in modo **intelligente, sostenibile e automatico**.
+
+---
+
+## 🎯 I Cinque Principi dello Zen
+
+### 1. 📦 **Single Source of Truth (SSOT)**
+
+Ogni concetto viene documentato **UNA SOLA VOLTA** nel luogo più appropriato:
+
+```
+❌ SBAGLIATO:
+- Stesso concetto in 10 file diversi
+
+>>>>>>> laraxot/dev
 ### `wiki/integrations/analisi-consolidated.md` — analisi: Consolidated Documentation
 
 
@@ -22904,7 +37032,11 @@ Consolidated from **6** individual files.
 
 ## baseuser-dry-violation-
 
+<<<<<<< HEAD
 *Consolidated from: `baseuser-dry-violation-2.md`*
+=======
+*Consolidated from: `baseuser-dry-violation-.md`*
+>>>>>>> laraxot/dev
 
 
 ### `wiki/integrations/class-consolidated.md` — class: Consolidated Documentation
@@ -23148,11 +37280,19 @@ Consolidated from **13** individual files.
 - [Chiarimento sulla Struttura delle Interfacce](#interface-structure-clarification-1)
 - [---](#interface-structure-clarification-2)
 - [Chiarimento sulla Struttura delle Interfacce](#interface-structure-clarification)
+<<<<<<< HEAD
 - [interface naming convention](#interface_naming_convention)
 - [Chiarimento sulla Struttura delle Interfacce ](#interface_structure_clarification)
 - [Guida all'Implementazione delle Interfacce nel Modulo Notify](#interfaces-implementation-guide-1)
 - [---](#interfaces-implementation-guide-2)
 - [Guida all'Impleme
+=======
+- [<<<<<<< HEAD](#interface_naming_convention)
+- [Chiarimento sulla Struttura delle Interfacce ](#interface_structure_clarification)
+- [Guida all'Implementazione delle Interfacce nel Modulo Notify](#interfaces-implementation-guide-1)
+- [---](#interfaces-implementation-guide-2)
+- [Guida all'Implementazione delle 
+>>>>>>> laraxot/dev
 
 ### `wiki/integrations/logging-consolidated.md` — logging — Consolidated Documentation
 
@@ -23357,6 +37497,14 @@ Consolidated from **7** individual files.
 
 *Consolidated from: `sessione-100-percent.md`*
 
+<<<<<<< HEAD
+=======
+### `wiki/integrations/sms/sms-integration.md` — SMS Integration
+
+
+# SMS Integration
+
+>>>>>>> laraxot/dev
 ### `wiki/integrations/sms-consolidated.md` — sms: Consolidated Documentation
 
 
@@ -23468,7 +37616,11 @@ Consolidated from **13** individual files.
 - [Telegram/WhatsApp provider action interface compliance fix](#telegram-whatsapp-provider-interface-compliance-fix)
 - [https://dev.to/millykhamroev/laravel-package-to-integrate-telegram-bot-api-3l6e](#telegram)
 - [Implementazione Canale Telegram](#telegram_channel)
+<<<<<<< HEAD
 - [telegram integration](
+=======
+- [<<<<<<< HEAD](#telegra
+>>>>>>> laraxot/dev
 
 ### `wiki/integrations/translation-consolidated.md` — translation: Consolidated Documentation
 
@@ -23509,9 +37661,16 @@ Consolidated from **12** individual files.
 - [Standard per Invio Messaggi WhatsApp nel Modulo Notify](#whatsapp-sending-standard)
 - [https://levelup.gitconnected.com/how-to-send-whatsapp-messages-with-laravel-ed6426b4be96](#whatsapp)
 - [Implementazione Canale WhatsApp](#whatsapp_channel)
+<<<<<<< HEAD
 - [whatsapp integration](#whatsapp_integration)
 - [Standard per Invio Messaggi WhatsApp nel Modulo Notify](#whatsapp_sending_standard)
 
+=======
+- [<<<<<<< HEAD](#whatsapp_integration)
+- [Standard per Invio Messaggi WhatsApp nel Modulo Notify](#whatsapp_sending_standard)
+
+
+>>>>>>> laraxot/dev
 ### `wiki/integrations/xot-consolidated.md` — xot: Consolidated Documentation
 
 
@@ -23558,6 +37717,7 @@ Consolidated from **11** individual files.
 
 Corpo colonne (chiavi stringa): di solito da HEAD.
 
+<<<<<<< HEAD
 ### `wiki/migrations/notifications-table-2.md` — notifications — migrazione
 
 
@@ -23569,6 +37729,8 @@ Corpo colonne (chiavi stringa): di solito da HEAD.
 
 Contratto: [notifications-database-contract.md](../concepts/notifications-database-contract.md)
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/migrations/notifications-table.md` — notifications — migrazione
 
 
@@ -23581,6 +37743,26 @@ Contratto: [notifications-database-contract.md](../concepts/notifications-databa
 
 Contratto: [notifications-database-contract.md](../concepts/notifications-database-contract.md)
 
+<<<<<<< HEAD
+=======
+### `wiki/migrations/notifications_table.md` — notifications — migrazione
+
+
+# notifications — migrazione
+
+**File:** `2026_06_10_133000_create_notifications_table.php`  
+**Base:** `XotBaseMigration` (mai `Migration`)  
+**model_class:** `Modules\User\Models\Notification` → DB `fixcity_user`
+
+Contratto: [notifications-database-contract.md](../concepts/notifications-database-contract.md)
+
+### `wiki/module-purpose.md` — Notify — Scopo modulo
+
+
+# Notify — Scopo modulo
+Notifiche multicanale: email (MailTemplate), SMS, push, WhatsApp, Telegram. Job `SendNotificationJob`, Actions `SendNotificationAction` / `SendPushToDevicesAction`. Panel Filament con plugin SpatieTranslatable.
+
+>>>>>>> laraxot/dev
 ### `wiki/modules/ai-module.md` — AI Module
 
 
@@ -23588,9 +37770,14 @@ Contratto: [notifications-database-contract.md](../concepts/notifications-databa
 
 > Updated: 2026-04-15
 > Sources: [../../../laravel/Modules/AI/docs/README.md](../../../laravel/Modules/AI/docs/README.md), [../../../laravel/Modules/AI/docs/structure.md](../../../laravel/Modules/AI/docs/structure.md)
+<<<<<<< HEAD
 > Raw: [../../../laravel/Modules/AI/docs/mcp.md](../../ai-agents/mcp.md), [../../../laravel/Modules/AI/docs/mcp/mcp-integration-overview.md](../../../laravel/Modules/AI/docs/mcp/mcp-integration-overview.md), [../../../laravel/Modules/AI/docs/ollama-strategy.md](../../../laravel/Modules/AI/docs/ollama-strategy.md)
 > Sources: [../../../laravel/Modules/AI/docs/README.md](../../../../AI/docs/README.md), [../../../laravel/Modules/AI/docs/structure.md](../../../../AI/docs/structure.md)
 > Raw: [../../../laravel/Modules/AI/docs/mcp.md](../../../../AI/docs/mcp.md), [../.
+=======
+> Raw: [../../../laravel/Modules/AI/docs/mcp.md](../../../laravel/Modules/AI/docs/mcp.md), [../../../laravel/Modules/AI/docs/mcp/mcp-integration-overview.md](../../../laravel/Modules/AI/docs/mcp/mcp-integration-overview.md), [../../../laravel/Modules/AI/docs/ollama-strategy.md](../../../laravel/Modules/AI/docs/ollama-strategy.md)
+> Raw: [../../../laravel/Modules/AI/docs/mcp.md](../../ai-agents/mcp.md), [../../../laravel/Modules/AI/docs/mcp/mcp-integration-overview.md](../../../laravel/Modules/AI/docs/mcp/mcp-integration-overview.md), [../../../laravel/Modules/AI
+>>>>>>> laraxot/dev
 
 ### `wiki/notification-preview-fix.md` — Notifica — Fix Blade preview (scopo: anteprima mail notifica)
 
@@ -23601,6 +37788,7 @@ Contratto: [notifications-database-contract.md](../concepts/notifications-databa
 - Correzione: rimosso residuo, ripristinato `{!! $this->record->body_html !!}`.
 - Lezione (BMAD): mai mescolare generazione shell (cat <<) con Blade.
 
+<<<<<<< HEAD
 ### `wiki/overview.md` — Wiki Overview
 
 
@@ -23646,6 +37834,27 @@ Documentazione completa dell'analisi e correzione di tutti gli errori PHPStan ne
 - **Documentazione**: [Cms PHPStan Fixes](../laravel/Modules/Cms/docs/phpstan-fixes-gennaio-2.md)
 
 **Principali correzioni**:
+=======
+### `wiki/notify-conflict-check-.md` — notify-conflict-check-
+
+
+> Questo file è stato rinominato in [notify-conflict-check-.deprecated.md](notify-conflict-check-.deprecated.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+
+### `wiki/notify-conflict-check.md` — notify-conflict-check
+
+
+> Questo file è stato rinominato in [notify-conflict-check.md](notify-conflict-check.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+
+### `wiki/notify-restore-.md` — notify-restore-
+
+
+> Questo file è stato rinominato in [notify-restore-.deprecated.md](notify-restore-.deprecated.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+
+### `wiki/notify-restore.md` — notify-restore
+
+
+> Questo file è stato rinominato in [notify-restore.md](notify-restore.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+>>>>>>> laraxot/dev
 
 ### `wiki/product/_da-riconciliare/inbound-keting-strategy.md` — Strategia Inbound Marketing - App
 
@@ -23733,10 +37942,17 @@ Notifiche e UI Filament Notify: stack admin **Filament v5**. FO email/template s
 
 # LLM Wiki Schema — FixCity
 
+<<<<<<< HEAD
 Questo file è il "agents.md" della wiki: istruzioni per l'LLM su come mantenere la wiki.
 # LLM Wiki Schema — Notify
 
 Questo file è il "agents.md" della wiki: istruzioni per l'LLM su come mantenere la wiki.
+=======
+Questo file è il "AGENTS.md" della wiki: istruzioni per l'LLM su come mantenere la wiki.
+# LLM Wiki Schema — Notify
+
+Questo file è il "AGENTS.md" della wiki: istruzioni per l'LLM su come mantenere la wiki.
+>>>>>>> laraxot/dev
 
 ---
 
@@ -23797,10 +38013,17 @@ This document analyzes the HTML structure differences between:
 
 1. **Header/Navigation**
 
+<<<<<<< HEAD
 ### `wiki/theme/sixteen/analysis/status.md` — Homepage CSS/JS Fix - Status
 
 
 # Homepage CSS/JS Fix - Status
+=======
+### `wiki/theme/sixteen/analysis/results.md` — Homepage Visual Comparison - RESULTS
+
+
+# Homepage Visual Comparison - RESULTS
+>>>>>>> laraxot/dev
 
 > **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
 > arrivano nella document root con un symlink, non con una copia. Per il
@@ -23808,6 +38031,7 @@ This document analyzes the HTML structure differences between:
 > [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
 > Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
+<<<<<<< HEAD
 ## Build Completo
 
 **Data**: 2026-04-07
@@ -23842,17 +38066,61 @@ _Fonte: `00-index.md`_
 **Status**: ✅ PHPStan Level 10 Compliant
 **Module Version**: 2.1.0
 
+=======
+## Comparison Screenshots
+
+### Desktop Viewport (800px width)
+
+| Reference | Local |
+|-----------|-------|
+| ![Reference](/tmp/ref-800.png) | ![Local](/tmp/local-800.png) |
+
+## Status: ✓ COMPLETED (~90% Match)
+
+### What Was Fixed:
+
+### `wiki/topics/2-1.md` — Topic 2-1
+
+
+# Topic 2-1
+
+Sintesi automatica di 3 documenti (chiave `2-1`).
+
+## PHASE 2 - EPIC 2.1 - TASK 1: Create /my-tickets Folio Page
+
+_Fonte: `project/2-1-1-plan.md`_
+
+# PHASE 2 - EPIC 2.1 - TASK 1: Create /my-tickets Folio Page
+
+## Goal
+Implement a dynamic dashboard for citizens to view and filter their submitted tickets.
+
+## Plan
+1. Create `laravel/Themes/Sixteen/resources/views/pages/my-tickets.blade.php`.
+2. Define Folio metadata (middleware: `auth`, `verified`).
+3. Implement Volt component logic:
+   - Fetch authenticated user's tickets using `Ticket::where('owner_id', auth()->id())`.
+   - Implement eager loading for `type`, `priority`, and `statuses`.
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/absolute-completion.md` — Topic absolute-completion
 
 
 # Topic absolute-completion
 
+<<<<<<< HEAD
 Sintesi automatica di 7 documenti (chiave `absolute-completion`).
 
 ## 🏆 FIXCITY - COMPLETAMENTO ASSOLUTO 100%
 
 _Fonte: `absolute-completion-100.md`_
+=======
+Sintesi automatica di 4 documenti (chiave `absolute-completion`).
+
+## 🏆 FIXCITY - COMPLETAMENTO ASSOLUTO 100%
+
+_Fonte: `absolute-completion.md`_
+>>>>>>> laraxot/dev
 
 # 🏆 FIXCITY - COMPLETAMENTO ASSOLUTO 100%
 
@@ -23862,16 +38130,26 @@ _Fonte: `absolute-completion-100.md`_
 
 ---
 
+<<<<<<< HEAD
 title: "absolute completion 100"
 type: note
 tags: [documentation]
+=======
+## 🎯 MISSIONE IMPOSSIBILE → POSSIBILE
+
+Partiti da un progetto con documentazione al 65% e implementazione al 60%, abbiamo raggiunto:
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/acronym-naming.md` — Topic acronym-naming
 
 
 # Topic acronym-naming
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `acronym-naming`).
+=======
+Sintesi automatica di 5 documenti (chiave `acronym-naming`).
+>>>>>>> laraxot/dev
 
 ## Convenzioni di Naming per Acronimi
 
@@ -23894,7 +38172,11 @@ _Fonte: `acronym-naming-conventions-1.md`_
 
 # Topic action-plan
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `action-plan`).
+=======
+Sintesi automatica di 3 documenti (chiave `action-plan`).
+>>>>>>> laraxot/dev
 
 ## 🎯 PIANO D'AZIONE IMMEDIATO - FixCity Platform
 
@@ -23930,6 +38212,7 @@ Stub **DRY**: policy nella wiki di progetto; discussione e ragionamenti in GitHu
 ## Link operativi (relativi al repo)
 
 - Regola canonica: [../../../../docs/wiki/rules/validation-post-edit-rule.md](../../../../docs/wiki/rules/validation-post-edit-rule.md)
+<<<<<<< HEAD
 - How-to issue ↔ wiki: [../../../../bashscripts/ai/wiki/how-to/git-github.md#github-issue-agent-discipline](../../../../bashscripts/ai/wiki/how-to/git-github.md#github-issue-agent-discipline)
 - Prompt LLM: [../../../../bashscripts/tools/prompts/llm-wiki.txt](../../../../bashsc
 
@@ -23955,6 +38238,10 @@ _Fonte: `project_docs/roadmaps/agid-analysis-implementation-02.md`_
 
 title: "agid analysis implementation 2025 10 02"
 type: note
+=======
+- How-to issue ↔ wiki: [../../../../docs/wiki/how-to/github-issue-agent-discipline.md](../../../../docs/wiki/how-to/github-issue-agent-discipline.md)
+- Prompt LLM: [../../../../bashscripts/tools/prompts/llm-wiki.txt](../../../../bashscripts/tools/prompts/llm-wiki.txt) §3 (FLVP
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/agnostic-documentation.md` — Topic agnostic-documentation
 
@@ -23984,11 +38271,19 @@ Modules and themes are **reusable components** that should work across multiple 
 
 # Topic ai-agent
 
+<<<<<<< HEAD
 Sintesi automatica di 8 documenti (chiave `ai-agent`).
 
 ## AI Agent Teams - Coordination Hub
 
 _Fonte: `ai-agent-teams-2.md`_
+=======
+Sintesi automatica di 7 documenti (chiave `ai-agent`).
+
+## AI Agent Teams - Coordination Hub
+
+_Fonte: `ai-agent-teams.md`_
+>>>>>>> laraxot/dev
 
 # AI Agent Teams - Coordination Hub
 
@@ -23998,9 +38293,15 @@ _Fonte: `ai-agent-teams-2.md`_
 
 ---
 
+<<<<<<< HEAD
 title: "ai agent teams"
 type: note
 tags: [documentation]
+=======
+## 🎯 Why Agent Teams?
+
+Multiple AI agents (Qwen, Claude, Cursor, etc.) are working on the same FixCity platform. Without coordination:
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/ai-rules.md` — Topic ai-rules
 
@@ -24071,6 +38372,7 @@ Creare componenti compatibili Bootstrap Italia.
 
 ## Componenti da Fixare
 
+<<<<<<< HEAD
 ### `wiki/topics/analisi-completa.md` — Topic analisi-completa
 
 
@@ -24117,12 +38419,18 @@ Il modulo Notify è organizzato seguendo i principi di Domain-Driven Design (DDD
 - Testabilità
 - Riutilizzo del codice
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/analisi-metodi.md` — Topic analisi-metodi
 
 
 # Topic analisi-metodi
 
+<<<<<<< HEAD
 Sintesi automatica di 7 documenti (chiave `analisi-metodi`).
+=======
+Sintesi automatica di 3 documenti (chiave `analisi-metodi`).
+>>>>>>> laraxot/dev
 
 ## 📚 INDICE COMPLETO - Analisi Metodi Duplicati
 
@@ -24140,6 +38448,32 @@ _Fonte: `analisi-metodi-duplicati-index.md`_
 
 **Contenuto:**
 
+<<<<<<< HEAD
+=======
+### `wiki/topics/app-improvement.md` — Topic app-improvement
+
+
+# Topic app-improvement
+
+Sintesi automatica di 4 documenti (chiave `app-improvement`).
+
+## Notify Improvement Plan - OpenViking + BMAD + GSD + Ralph Loop
+
+_Fonte: `project/APP-IMPROVEMENT-PLAN.md`_
+
+# Notify Improvement Plan - OpenViking + BMAD + GSD + Ralph Loop
+
+**Created**: 2026-03-30  
+**Status**: ✅ **READY TO EXECUTE**  
+**Project**: Notify Platform Improvement  
+
+---
+
+title: "APP IMPROVEMENT PLAN"
+type: note
+tags: [documentation]
+
+>>>>>>> laraxot/dev
 ### `wiki/topics/appointment-field.md` — Topic appointment-field
 
 
@@ -24168,11 +38502,19 @@ The Appointment model in <nome progetto> module defines both legacy field names 
 
 # Topic architecture-analysis
 
+<<<<<<< HEAD
 Sintesi automatica di 5 documenti (chiave `architecture-analysis`).
 
 ## FIXCITY ARCHITECTURE DEEP DIVE ANALYSIS
 
 _Fonte: `architecture-analysis-2.md`_
+=======
+Sintesi automatica di 3 documenti (chiave `architecture-analysis`).
+
+## FIXCITY ARCHITECTURE DEEP DIVE ANALYSIS
+
+_Fonte: `architecture-analysis.md`_
+>>>>>>> laraxot/dev
 
 # FIXCITY ARCHITECTURE DEEP DIVE ANALYSIS
 
@@ -24186,6 +38528,7 @@ _Fonte: `architecture-analysis-2.md`_
 **Project**: FixCity Civic Engagement Platform
 **Architecture**: Nwidart + Laraxot Modular Monolith
 
+<<<<<<< HEAD
 ### `wiki/topics/architecture-diagrams.md` — Topic architecture-diagrams
 
 
@@ -24209,6 +38552,8 @@ _Fonte: `architecture-diagrams.md`_
 ---
 
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/architecture.md` — Topic architecture
 
 
@@ -24228,7 +38573,11 @@ For strict coding standards, Filament extension rules, and PHPStan guidelines, p
 
 -   [Super Cow Methodology](../../xot/docs/super_cow_methodology.md)
 -   [PHP Quality Guide](../../xot/docs/php_quality_guide.md)
+<<<<<<< HEAD
 -   [Filament Extension Rules](../../xot/docs/filament-extension-rules-2.md)
+=======
+-   [Filament Extension Rules](../../xot/docs/filament_extension_rules.md)
+>>>>>>> laraxot/dev
 
 **Key Principles:**
 
@@ -24237,7 +38586,11 @@ For strict coding standards, Filament extension rules, and PHPStan guidelines, p
 
 # Topic attachments-usage
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `attachments-usage`).
+=======
+Sintesi automatica di 3 documenti (chiave `attachments-usage`).
+>>>>>>> laraxot/dev
 
 ## Utilizzo Corretto degli Allegati nelle Email Spatie
 
@@ -24260,7 +38613,11 @@ Il metodo `addAttachments()` supporta **due formati** per gli allegati:
 
 # Topic bashscripts-gitignore
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `bashscripts-gitignore`).
+=======
+Sintesi automatica di 5 documenti (chiave `bashscripts-gitignore`).
+>>>>>>> laraxot/dev
 
 ## 🚨 CRITICAL: bashscripts/ in .gitignore
 
@@ -24287,7 +38644,11 @@ Sintesi automatica di 3 documenti (chiave `best-practices`).
 
 ## Best Practices Implementazione
 
+<<<<<<< HEAD
 _Fonte: `best-practices-implementazione.md`_
+=======
+_Fonte: `best-practices-1.md`_
+>>>>>>> laraxot/dev
 
 # Best Practices Implementazione
 
@@ -24329,7 +38690,11 @@ This guide describes how to integrate **BMAD** (requirements & architecture), **
 
 # Topic boost-skill
 
+<<<<<<< HEAD
 Sintesi automatica di 17 documenti (chiave `boost-skill`).
+=======
+Sintesi automatica di 15 documenti (chiave `boost-skill`).
+>>>>>>> laraxot/dev
 
 ## Boost Skill Fix Summary - Notify Module
 
@@ -24375,6 +38740,7 @@ To centralize the definition of notification channels, improving maintainability
 
 # Topic class-inheritance
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `class-inheritance`).
 
 ## Best Practices per l'Ereditarietà delle Classi
@@ -24383,6 +38749,17 @@ _Fonte: `class-inheritance-best-practices-1.md`_
 
 # Best Practices per l'Ereditarietà delle Classi
 
+=======
+Sintesi automatica di 3 documenti (chiave `class-inheritance`).
+
+## Best Practices per l'Ereditarietà delle Classi
+
+_Fonte: `class-inheritance-best-practices.md`_
+
+# Best Practices per l'Ereditarietà delle Classi
+
+Questo documento definisce le best practices per l'ereditarietà delle classi nel sistema , con particolare attenzione alle classi che estendono `XotBasePage`.
+>>>>>>> laraxot/dev
 Questo documento definisce le best practices per l'ereditarietà delle classi nel sistema <nome progetto>, con particolare attenzione alle classi che estendono `XotBasePage`.
 
 ## Analisi dell'Ereditarietà di XotBasePage
@@ -24391,14 +38768,21 @@ Questo documento definisce le best practices per l'ereditarietà delle classi ne
 
 ```php
 abstract class XotBasePage extends Page implements HasForms
+<<<<<<< HEAD
 {
+=======
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/code-quality.md` — Topic code-quality
 
 
 # Topic code-quality
 
+<<<<<<< HEAD
 Sintesi automatica di 7 documenti (chiave `code-quality`).
+=======
+Sintesi automatica di 5 documenti (chiave `code-quality`).
+>>>>>>> laraxot/dev
 
 ## Code quality commands
 
@@ -24421,7 +38805,11 @@ cd laravel && vendor/bin/pint --dirty
 
 # Topic complete-success
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `complete-success`).
+=======
+Sintesi automatica di 3 documenti (chiave `complete-success`).
+>>>>>>> laraxot/dev
 
 ## 🏆 FIXCITY - COMPLETE SUCCESS
 
@@ -24448,7 +38836,11 @@ Sintesi automatica di 3 documenti (chiave `completion-summary`).
 
 ## 🏆 FixCity Project Completion Summary – 2025-10-01
 
+<<<<<<< HEAD
 _Fonte: `project_docs/roadmaps/completion-summary-01.md`_
+=======
+_Fonte: `project_docs/roadmaps/COMPLETION-SUMMARY.md`_
+>>>>>>> laraxot/dev
 
 # 🏆 FixCity Project Completion Summary – 2025-10-01
 
@@ -24467,7 +38859,11 @@ Diventare la piattaforma civic tech leader in Italia con:
 
 # Topic composer-strategy
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `composer-strategy`).
+=======
+Sintesi automatica di 3 documenti (chiave `composer-strategy`).
+>>>>>>> laraxot/dev
 
 ## 🎯 Laravel-Modules Composer Strategy
 
@@ -24485,6 +38881,7 @@ _Fonte: `composer-strategy.md`_
 **Il composer.json principale deve essere MINIMALE!**
 
 
+<<<<<<< HEAD
 ### `wiki/topics/composer-update.md` — Topic composer-update
 
 
@@ -24508,6 +38905,8 @@ Documentazione delle correzioni apportate durante l'esecuzione di `composer upda
 
 ## Problemi Risolti
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/conferma-classi.md` — Topic conferma-classi
 
 
@@ -24531,6 +38930,7 @@ _Fonte: `conferma-classi-bootstrap.md`_
 ### 2. CSS Personalizzato
 ```css
 
+<<<<<<< HEAD
 ### `wiki/topics/config-structure.md` — Topic config-structure
 
 
@@ -24554,12 +38954,18 @@ _Fonte: `architecture/config-structure.md`_
 2. **Struttura di Configurazione in `config/sms.php`**
    ```php
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/conflict-resolution.md` — Topic conflict-resolution
 
 
 # Topic conflict-resolution
 
+<<<<<<< HEAD
 Sintesi automatica di 10 documenti (chiave `conflict-resolution`).
+=======
+Sintesi automatica di 6 documenti (chiave `conflict-resolution`).
+>>>>>>> laraxot/dev
 
 ## Risoluzione Conflitti MailTemplate.php
 
@@ -24605,6 +39011,7 @@ _Fonte: `contact-column-error-fix.md`_
 
 # Topic correzioni-phpstan
 
+<<<<<<< HEAD
 Sintesi automatica di 5 documenti (chiave `correzioni-phpstan`).
 
 ## Risoluzione Conflitti Git e Correzione Errori PHPStan - Modulo Notify
@@ -24668,6 +39075,25 @@ Durante il lavoro di oggi sono state identificate due problematiche principali n
 - **Errore**: `Interface "Modules\Notify\Contracts\SMS\SmsActionContract" not found`
 - **Causa**: Discrepanza tra la documentazione e l'implementazione effettiva delle interfacce
 - **Dettagli**: Alcuni documenti indicano che le interfacce dovrebbero essere solo nella directory principale, mentre l'implementazione attuale utilizza anche sottodirectory
+=======
+Sintesi automatica di 6 documenti (chiave `correzioni-phpstan`).
+
+## Correzioni PHPStan Completate - Modulo Notify
+
+_Fonte: `correzioni-phpstan-completate-1.md`_
+
+# Correzioni PHPStan Completate - Modulo Notify
+
+## 1. Introduzione
+Questo documento traccia tutte le correzioni effettuate per risolvere gli errori di PHPStan nel modulo Notify.
+
+## 2. Controllo Pre-commit
+Implementazione di controlli per prevenire l'aggiunta di marker di conflitto Git ai commit.
+
+### 2.1 Comando di controllo
+```bash
+# Prima di ogni commit
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/custom-charts.md` — Topic custom-charts
 
@@ -24722,10 +39148,26 @@ created: 2026-09-26
 
 Sintesi automatica di 10 documenti (chiave `database-mail`).
 
+<<<<<<< HEAD
+=======
+## Deprecated
+
+_Fonte: `database-mail-1.md`_
+
+# Deprecated
+
+This file is deprecated.
+
+Use:
+
+- [database-mail](./database-mail.md)
+
+>>>>>>> laraxot/dev
 ## Database Mail Enhancement (Open Source)
 
 _Fonte: `database-mail-enhancement.md`_
 
+<<<<<<< HEAD
 # Database Mail Enhancement (Open Source)
 
 Questo documento descrive un approccio in-house per la gestione e l'invio di email da database, ispirato al plugin a pagamento `martin-petricko-database-mail` per Filament e alle soluzioni open source di Spatie.
@@ -24738,6 +39180,8 @@ Questo documento descrive un approccio in-house per la gestione e l'invio di ema
 
 ## Obiettivi della nostra versione
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/database-naming.md` — Topic database-naming
 
 
@@ -24816,7 +39260,11 @@ Sintesi automatica di 10 documenti (chiave `design-comuni`).
 
 ## 🏛️ DESIGN COMUNI ITALIANI - INTEGRATION COMPLETE
 
+<<<<<<< HEAD
 _Fonte: `design-comuni-integration-complete-2.md`_
+=======
+_Fonte: `design-comuni-integration-complete.md`_
+>>>>>>> laraxot/dev
 
 # 🏛️ DESIGN COMUNI ITALIANI - INTEGRATION COMPLETE
 
@@ -24827,15 +39275,24 @@ _Fonte: `design-comuni-integration-complete-2.md`_
 
 ---
 
+<<<<<<< HEAD
 title: "DESIGN COMUNI INTEGRATION COMPLETE"
 type: note
+=======
+## 🎯 OBIETTIVO RAGGIUNTO
+
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/docs-monitoring.md` — Topic docs-monitoring
 
 
 # Topic docs-monitoring
 
+<<<<<<< HEAD
 Sintesi automatica di 5 documenti (chiave `docs-monitoring`).
+=======
+Sintesi automatica di 4 documenti (chiave `docs-monitoring`).
+>>>>>>> laraxot/dev
 
 ## 📚 DOCS MONITORING SYSTEM - Sistema di Monitoraggio Documentazione
 
@@ -24853,12 +39310,42 @@ _Fonte: `docs-monitoring-system.md`_
 ## 🎯 OBIETTIVO
 
 
+<<<<<<< HEAD
+=======
+### `wiki/topics/document-root.md` — Topic document-root
+
+
+# Topic document-root
+
+Sintesi automatica di 3 documenti (chiave `document-root`).
+
+## Document Root Architecture
+
+_Fonte: `architecture/DOCUMENT-ROOT-ARCHITECTURE.md`_
+
+# Document Root Architecture
+
+## Overview
+
+This project uses a **custom Laravel public path architecture** where the web-accessible document root is `public_html/` instead of the default `laravel/public/`.
+
+## Architecture
+
+```
+/var/www/_bases/base_ptvx_fila5/
+├── public_html/                    ← ACTUAL DocumentRoot (Apache serves from here)
+
+>>>>>>> laraxot/dev
 ### `wiki/topics/documentation-analysis.md` — Topic documentation-analysis
 
 
 # Topic documentation-analysis
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `documentation-analysis`).
+=======
+Sintesi automatica di 3 documenti (chiave `documentation-analysis`).
+>>>>>>> laraxot/dev
 
 ## Documentation Analysis and Improvement Plan
 
@@ -24876,6 +39363,7 @@ _Fonte: `documentation-analysis-and-improvement-plan.md`_
 
 ### Current State
 
+<<<<<<< HEAD
 ### `wiki/topics/documentation-ecosystem.md` — Topic documentation-ecosystem
 
 
@@ -24922,12 +39410,18 @@ _Fonte: `documentation-governance.md`_
 
 This document establishes the governance framework for all documentation in the FixCity platform, ensuring consistency, quality, and maintainability across all modules and themes.
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/documentation-improvement.md` — Topic documentation-improvement
 
 
 # Topic documentation-improvement
 
+<<<<<<< HEAD
 Sintesi automatica di 3 documenti (chiave `documentation-improvement`).
+=======
+Sintesi automatica di 4 documenti (chiave `documentation-improvement`).
+>>>>>>> laraxot/dev
 
 ## Documentation Improvement Plan - Multi-Agent Edition
 
@@ -24973,7 +39467,11 @@ _Fonte: `documentation-index.md`_
 
 # Topic documentation-system
 
+<<<<<<< HEAD
 Sintesi automatica di 5 documenti (chiave `documentation-system`).
+=======
+Sintesi automatica di 3 documenti (chiave `documentation-system`).
+>>>>>>> laraxot/dev
 
 ## Documentation System Update - Complete
 
@@ -24996,11 +39494,19 @@ _Fonte: `documentation-system-update-complete.md`_
 
 # Topic dry-kiss
 
+<<<<<<< HEAD
 Sintesi automatica di 10 documenti (chiave `dry-kiss`).
 
 ## DRY & KISS Analysis - Modulo Notify
 
 _Fonte: `dry-kiss-analysis-15.md`_
+=======
+Sintesi automatica di 8 documenti (chiave `dry-kiss`).
+
+## DRY & KISS Analysis - Modulo Notify
+
+_Fonte: `dry-kiss-analysis-.md`_
+>>>>>>> laraxot/dev
 
 # DRY & KISS Analysis - Modulo Notify
 
@@ -25042,7 +39548,11 @@ I DTO nel modulo Notify devono essere collocati nella directory:
 
 # Topic duplicate-methods
 
+<<<<<<< HEAD
 Sintesi automatica di 3 documenti (chiave `duplicate-methods`).
+=======
+Sintesi automatica di 4 documenti (chiave `duplicate-methods`).
+>>>>>>> laraxot/dev
 
 ## Analisi Metodi Duplicati - Modulo Notify
 
@@ -25065,6 +39575,7 @@ Questo documento identifica i metodi duplicati nel modulo **Notify** che potrebb
 
 # Topic dynamic-class
 
+<<<<<<< HEAD
 Sintesi automatica di 7 documenti (chiave `dynamic-class`).
 
 ## Risoluzione Dinamica delle Classi nei Factory Pattern
@@ -25105,12 +39616,32 @@ tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
 qmd: "email template landscape"
+=======
+Sintesi automatica di 4 documenti (chiave `dynamic-class`).
+
+## Pattern di Risoluzione Dinamica delle Classi vs Pattern Match
+
+_Fonte: `dynamic-class-resolution-pattern-1.md`_
+
+# Pattern di Risoluzione Dinamica delle Classi vs Pattern Match
+
+Questo documento analizza i vantaggi e gli svantaggi dell'utilizzo di una formula di calcolo dinamico per la risoluzione delle classi rispetto all'approccio attuale con match nel factory pattern di <nome progetto>.
+
+## Implementazione Attuale con Match
+
+Attualmente, nel `SmsActionFactory`, viene utilizzato un pattern match per mappare il driver al corrispondente action:
+
+```php
+// SmsActionFactory.php - Implementazione attuale
+public function create(?string $driver = null): SmsActionInterface
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/email-templates.md` — Topic email-templates
 
 
 # Topic email-templates
 
+<<<<<<< HEAD
 Sintesi automatica di 17 documenti (chiave `email-templates`).
 
 ## Sistema di Email Template
@@ -25128,13 +39659,36 @@ Il modulo Notify implementa un sistema avanzato di gestione delle email template
 **Data**: 26 Giugno 2025  
 **Errore**: `MissingMailTemplate` durante registrazione pazienti  
 **Status**: CRITICO - Sistema registrazione bloccato  
+=======
+Sintesi automatica di 14 documenti (chiave `email-templates`).
+
+## Deprecated
+
+_Fonte: `email-templates-1.md`_
+
+# Deprecated
+
+This file is deprecated.
+
+Use:
+
+- [email-templates](./email-templates.md)
+
+## Analisi Approfondita: Email Templates in Laravel per <nome progetto>
+
+_Fonte: `email-templates-analysis-1.md`_
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/email-testing.md` — Topic email-testing
 
 
 # Topic email-testing
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `email-testing`).
+=======
+Sintesi automatica di 3 documenti (chiave `email-testing`).
+>>>>>>> laraxot/dev
 
 ## Analisi delle Pagine di Test Email
 
@@ -25157,7 +39711,11 @@ Il modulo Notify contiene due pagine per il test delle email:
 
 # Topic email-troubleshooting
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `email-troubleshooting`).
+=======
+Sintesi automatica di 3 documenti (chiave `email-troubleshooting`).
+>>>>>>> laraxot/dev
 
 ## Risoluzione dei Problemi nelle Email
 
@@ -25175,6 +39733,7 @@ La classe `SpatieEmail` ora utilizza l'API moderna di Laravel per gli allegati t
 
 #### Best Practices
 
+<<<<<<< HEAD
 ### `wiki/topics/email-wysiwyg.md` — Topic email-wysiwyg
 
 
@@ -25243,6 +39802,30 @@ SaluteOra implementa un pattern Factory ottimale attraverso `SmsActionFactory`:
 ```php
 // SmsActionFactory.php
 public function create(?string $driver = null): SmsActionInterface
+=======
+### `wiki/topics/excellence-achievement.md` — Topic excellence-achievement
+
+
+# Topic excellence-achievement
+
+Sintesi automatica di 3 documenti (chiave `excellence-achievement`).
+
+## 🏆 2025 Excellence Achievement Report
+
+_Fonte: `project_docs/excellence-achievement-caps.md`_
+
+# 🏆 2025 Excellence Achievement Report
+
+**Project:** Notify - Base Fila4 Mono  
+**Achievement Date:** 2025-10-01  
+**Status:** ✅ **EXCELLENCE ACHIEVED**
+
+---
+
+title: "2025 EXCELLENCE ACHIEVEMENT"
+type: note
+tags: [documentation]
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/farmshops-integration.md` — Topic farmshops-integration
 
@@ -25295,11 +39878,19 @@ _Fonte: `filament-4-login-widget-implementation-summary.md`_
 
 # Topic filament-5
 
+<<<<<<< HEAD
 Sintesi automatica di 8 documenti (chiave `filament-5`).
 
 ## 🚨 FILAMENT 5 - OFFICIAL POLICY
 
 _Fonte: `filament-5-official-policy-2.md`_
+=======
+Sintesi automatica di 4 documenti (chiave `filament-5`).
+
+## 🚨 FILAMENT 5 - OFFICIAL POLICY
+
+_Fonte: `filament-5-official-policy.md`_
+>>>>>>> laraxot/dev
 
 # 🚨 FILAMENT 5 - OFFICIAL POLICY
 
@@ -25318,7 +39909,11 @@ _Fonte: `filament-5-official-policy-2.md`_
 
 # Topic filament-extension
 
+<<<<<<< HEAD
 Sintesi automatica di 10 documenti (chiave `filament-extension`).
+=======
+Sintesi automatica di 5 documenti (chiave `filament-extension`).
+>>>>>>> laraxot/dev
 
 ## Pattern di Estensione per Componenti Filament
 
@@ -25336,6 +39931,7 @@ Questo documento definisce il pattern di estensione standardizzato per i compone
 
 | Classe Filament | Classe Base da Utilizzare |
 
+<<<<<<< HEAD
 ### `wiki/topics/filament-naming.md` — Topic filament-naming
 
 
@@ -25428,12 +40024,18 @@ Il pattern XotBase si applica a tutte le classi di Filament, incluse le pagine d
 
 ```
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/filament-template.md` — Topic filament-template
 
 
 # Topic filament-template
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `filament-template`).
+=======
+Sintesi automatica di 3 documenti (chiave `filament-template`).
+>>>>>>> laraxot/dev
 
 ## Convenzioni per Template Blade di Filament
 
@@ -25456,11 +40058,19 @@ Ogni template di pagina Filament deve includere:
 
 # Topic filament-version
 
+<<<<<<< HEAD
 Sintesi automatica di 8 documenti (chiave `filament-version`).
 
 ## 🎯 Filament Version Policy - ALWAYS LATEST
 
 _Fonte: `filament-version-policy-2.md`_
+=======
+Sintesi automatica di 5 documenti (chiave `filament-version`).
+
+## 🎯 Filament Version Policy - ALWAYS LATEST
+
+_Fonte: `filament-version-policy.md`_
+>>>>>>> laraxot/dev
 
 # 🎯 Filament Version Policy - ALWAYS LATEST
 
@@ -25474,6 +40084,7 @@ _Fonte: `filament-version-policy-2.md`_
 **Attuale**: **Filament 5.x** (Marzo 2026)
 
 
+<<<<<<< HEAD
 ### `wiki/topics/filament-xot.md` — Topic filament-xot
 
 
@@ -25497,6 +40108,8 @@ Questo documento spiega in dettaglio i motivi architetturali, i vantaggi e l'imp
 
 ### Struttura delle Classi XotBase
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/filament.md` — Topic filament
 
 
@@ -25543,6 +40156,7 @@ title: "files created session 007"
 type: note
 tags: [documentation]
 
+<<<<<<< HEAD
 ### `wiki/topics/final-completion.md` — Topic final-completion
 
 
@@ -25589,12 +40203,18 @@ title: "final implementation report 2025 10 02"
 type: note
 tags: [documentation]
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/final-summary.md` — Topic final-summary
 
 
 # Topic final-summary
 
+<<<<<<< HEAD
 Sintesi automatica di 5 documenti (chiave `final-summary`).
+=======
+Sintesi automatica di 3 documenti (chiave `final-summary`).
+>>>>>>> laraxot/dev
 
 ## 📊 FIXCITY - RIEPILOGO FINALE COMPLETAMENTO
 
@@ -25612,6 +40232,32 @@ _Fonte: `final-summary.md`_
 
 Completamento sistematico della documentazione e delle roadmap del progetto FixCity per renderlo la piattaforma
 
+<<<<<<< HEAD
+=======
+### `wiki/topics/firebase.md` — Topic firebase
+
+
+# Topic firebase
+
+Sintesi automatica di 3 documenti (chiave `firebase`).
+
+## firebase
+
+_Fonte: `_integration/firebase.md`_
+
+# firebase
+
+<!-- Contenuto migrato da _docs/firebase.txt -->
+
+https://medium.com/@hala.s.salim/integrating-push-notifications-in-laravel-using-firebase-0bae5411d7f9
+
+## Firebase Push Notifications
+
+_Fonte: `email/firebase.md`_
+
+# Firebase Push Notifications
+
+>>>>>>> laraxot/dev
 ### `wiki/topics/fix-colori.md` — Topic fix-colori
 
 
@@ -25640,7 +40286,11 @@ _Fonte: `fix-colori-header-footer.md`_
 
 # Topic fix-tests
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `fix-tests`).
+=======
+Sintesi automatica di 3 documenti (chiave `fix-tests`).
+>>>>>>> laraxot/dev
 
 ## ✅ Fix Applicati - Tests Homepage
 
@@ -25667,7 +40317,11 @@ Sintesi automatica di 5 documenti (chiave `fixcity-improvement`).
 
 ## FixCity Improvement Plan - OpenViking + BMAD + GSD + Ralph Loop
 
+<<<<<<< HEAD
 _Fonte: `project/fixcity-improvement-plan-2.md`_
+=======
+_Fonte: `project/FIXCITY-IMPROVEMENT-PLAN.md`_
+>>>>>>> laraxot/dev
 
 # FixCity Improvement Plan - OpenViking + BMAD + GSD + Ralph Loop
 
@@ -25686,7 +40340,11 @@ tags: [documentation]
 
 # Topic form-schema
 
+<<<<<<< HEAD
 Sintesi automatica di 7 documenti (chiave `form-schema`).
+=======
+Sintesi automatica di 6 documenti (chiave `form-schema`).
+>>>>>>> laraxot/dev
 
 ## Convenzioni per i Form Schema
 
@@ -25759,7 +40417,11 @@ Sintesi automatica di 5 documenti (chiave `github-actions`).
 
 ## 🤖 GitHub Actions & Discussions - Final Report
 
+<<<<<<< HEAD
 _Fonte: `github/github-actions-fix-report.md`_
+=======
+_Fonte: `github/GITHUB-ACTIONS-FIX-REPORT.md`_
+>>>>>>> laraxot/dev
 
 # 🤖 GitHub Actions & Discussions - Final Report
 
@@ -25769,9 +40431,15 @@ _Fonte: `github/github-actions-fix-report.md`_
 
 ---
 
+<<<<<<< HEAD
 ## 🎯 Mission
 
 1. ✅ Update GitHub Discussions (using gh API)
+=======
+title: "GITHUB ACTIONS FIX REPORT"
+type: note
+tags: [documentation]
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/github-issues.md` — Topic github-issues
 
@@ -25782,7 +40450,11 @@ Sintesi automatica di 4 documenti (chiave `github-issues`).
 
 ## GitHub Issues - CORRECT WORKFLOW
 
+<<<<<<< HEAD
 _Fonte: `ai-agents/github-issues-workflow.md`_
+=======
+_Fonte: `ai-agents/GITHUB-ISSUES-WORKFLOW.md`_
+>>>>>>> laraxot/dev
 
 # GitHub Issues - CORRECT WORKFLOW
 
@@ -25790,22 +40462,38 @@ _Fonte: `ai-agents/github-issues-workflow.md`_
 
 ---
 
+<<<<<<< HEAD
 ## Repository
 
 - **URL**: https://github.com/laraxot/base_predict_fila5
 - **Remote**: `origin` (git@github.com:laraxot/base_predict_fila5.git)
 - **URL**: https://github.com/laraxot/base_ptvx_fila5
+=======
+title: "GITHUB ISSUES WORKFLOW"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/github-sync.md` — Topic github-sync
 
 
 # Topic github-sync
 
+<<<<<<< HEAD
 Sintesi automatica di 7 documenti (chiave `github-sync`).
 
 ## 🔄 Sync .github with bashscripts/ai/.github
 
 _Fonte: `github-sync-rule-2.md`_
+=======
+Sintesi automatica di 3 documenti (chiave `github-sync`).
+
+## 🔄 Sync .github with bashscripts/ai/.github
+
+_Fonte: `github-sync-rule.md`_
+>>>>>>> laraxot/dev
 
 # 🔄 Sync .github with bashscripts/ai/.github
 
@@ -25815,9 +40503,15 @@ _Fonte: `github-sync-rule-2.md`_
 
 ---
 
+<<<<<<< HEAD
 title: "github sync rule"
 type: note
 tags: [documentation]
+=======
+## 🎯 Rule Statement
+
+**QUANDO aggiorni `.github/` → DEVI sincronizzare `bashscripts/ai/.github/`**
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/header-fix.md` — Topic header-fix
 
@@ -25847,11 +40541,19 @@ _Fonte: `header-fix-analysis.md`_
 
 # Topic html-parity
 
+<<<<<<< HEAD
 Sintesi automatica di 7 documenti (chiave `html-parity`).
 
 ## HTML Parity Analysis Rules
 
 _Fonte: `html-parity-rules-2.md`_
+=======
+Sintesi automatica di 5 documenti (chiave `html-parity`).
+
+## HTML Parity Analysis Rules
+
+_Fonte: `html-parity-rules.md`_
+>>>>>>> laraxot/dev
 
 # HTML Parity Analysis Rules
 
@@ -25862,8 +40564,13 @@ _Fonte: `html-parity-rules-2.md`_
 
 ---
 
+<<<<<<< HEAD
 title: "html parity rules"
 type: note
+=======
+## 🎯 Core Philosophy
+
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/html-structure.md` — Topic html-structure
 
@@ -25920,7 +40627,11 @@ Sintesi automatica di 3 documenti (chiave `implementation-report`).
 
 ## 🚀 Implementation Report – 2025-10-01
 
+<<<<<<< HEAD
 _Fonte: `project_docs/roadmaps/implementation-report-01.md`_
+=======
+_Fonte: `project_docs/roadmaps/IMPLEMENTATION-REPORT.md`_
+>>>>>>> laraxot/dev
 
 # 🚀 Implementation Report – 2025-10-01
 
@@ -25943,10 +40654,14 @@ Sintesi automatica di 3 documenti (chiave `implementation-status`).
 
 ## ✅ AGID Implementation Status - 02/10/2025
 
+<<<<<<< HEAD
 _Fonte: `project_docs/implementation-status-5.md`_
 
 > Date (from original filename): 2025-10
 
+=======
+_Fonte: `project_docs/IMPLEMENTATION-STATUS.md`_
+>>>>>>> laraxot/dev
 
 # ✅ AGID Implementation Status - 02/10/2025
 
@@ -25956,17 +40671,31 @@ _Fonte: `project_docs/implementation-status-5.md`_
 - Widget CreateTicketWidget aggiornato a 4 step
 - Step 3: Riepilogo dati con preview
 - Step 4: Conferma successo
+<<<<<<< HEAD
+=======
+- Traduzioni IT complete
+
+### 2. Sistema FAQ Completo ✅
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/implementation-summary.md` — Topic implementation-summary
 
 
 # Topic implementation-summary
 
+<<<<<<< HEAD
 Sintesi automatica di 9 documenti (chiave `implementation-summary`).
 
 ## 🚀 IMPLEMENTATION SUMMARY - 27 Gennaio 2025
 
 _Fonte: `implementation-summary-2.md`_
+=======
+Sintesi automatica di 4 documenti (chiave `implementation-summary`).
+
+## 🚀 IMPLEMENTATION SUMMARY - 27 Gennaio 2025
+
+_Fonte: `implementation-summary-2025-01.md`_
+>>>>>>> laraxot/dev
 
 # 🚀 IMPLEMENTATION SUMMARY - 27 Gennaio 2025
 
@@ -25974,12 +40703,17 @@ _Fonte: `implementation-summary-2.md`_
 
 ---
 
+<<<<<<< HEAD
 title: "implementation summary 2025 01 27"
+=======
+title: "IMPLEMENTATION SUMMARY 2025 01 27"
+>>>>>>> laraxot/dev
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
 
+<<<<<<< HEAD
 ### `wiki/topics/implementations-completed.md` — Topic implementations-completed
 
 
@@ -26003,12 +40737,18 @@ _Fonte: `implementations-completed.md`_
 
 Analizzato lo scopo del progetto, identificate le features mancanti e implementate le funzionalità critiche per trasformare FixCity da MVP a piattaforma enterprise-ready.
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/implementazione-completa.md` — Topic implementazione-completa
 
 
 # Topic implementazione-completa
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `implementazione-completa`).
+=======
+Sintesi automatica di 5 documenti (chiave `implementazione-completa`).
+>>>>>>> laraxot/dev
 
 ## 🐄✨ IMPLEMENTAZIONE COMPLETA - REPORT FINALE ✨🐄
 
@@ -26049,6 +40789,7 @@ title: "implementazione refactoring basemodel"
 type: note
 tags: [documentation]
 
+<<<<<<< HEAD
 ### `wiki/topics/index-2.md` — Topic index-2
 
 
@@ -26095,12 +40836,18 @@ _Fonte: `superpowers/installation-summary-2.md`_
 title: "INSTALLATION SUMMARY"
 type: note
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/installazione-strumenti.md` — Topic installazione-strumenti
 
 
 # Topic installazione-strumenti
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `installazione-strumenti`).
+=======
+Sintesi automatica di 3 documenti (chiave `installazione-strumenti`).
+>>>>>>> laraxot/dev
 
 ## 🚀 Installazione Strumenti di Sviluppo
 
@@ -26123,7 +40870,11 @@ https://github.com/bmad-code-org/BMAD-METHOD
 
 # Topic interface-structure
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `interface-structure`).
+=======
+Sintesi automatica di 3 documenti (chiave `interface-structure`).
+>>>>>>> laraxot/dev
 
 ## Chiarimento sulla Struttura delle Interfacce
 
@@ -26141,6 +40892,7 @@ Modules/Notify/app/Contracts/SMS/SmsActionContract.php
 Modules/Notify/app/Contracts/SMS/SmsActionContract.php
 ```
 
+<<<<<<< HEAD
 ### `wiki/topics/interfaces-implementation.md` — Topic interfaces-implementation
 
 
@@ -26164,12 +40916,18 @@ Le interfacce sono organizzate in due livelli:
 
 1. **Interfacce Generiche**: Posizionate direttamente nella directory `app/Contracts/`
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/json-migration.md` — Topic json-migration
 
 
 # Topic json-migration
 
+<<<<<<< HEAD
 Sintesi automatica di 5 documenti (chiave `json-migration`).
+=======
+Sintesi automatica di 4 documenti (chiave `json-migration`).
+>>>>>>> laraxot/dev
 
 ## Errore di Migrazione JSON e Soluzione
 
@@ -26196,7 +40954,11 @@ Sintesi automatica di 3 documenti (chiave `kilo-configuration`).
 
 ## ✅ Kilo (OpenCode) Configuration - COMPLETE
 
+<<<<<<< HEAD
 _Fonte: `project/kilo-configuration-complete-2.md`_
+=======
+_Fonte: `project/KILO-CONFIGURATION-COMPLETE.md`_
+>>>>>>> laraxot/dev
 
 # ✅ Kilo (OpenCode) Configuration - COMPLETE
 
@@ -26215,7 +40977,11 @@ type: note
 
 # Topic laravel-path
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `laravel-path`).
+=======
+Sintesi automatica di 5 documenti (chiave `laravel-path`).
+>>>>>>> laraxot/dev
 
 ## Convenzioni dei Path in Laravel e
 
@@ -26256,12 +41022,42 @@ Buongiorno! Ecco tutto quello che abbiamo fatto ieri e cosa fare oggi.
 1. **PHPStan Analysis Completa**
    - ✅ 15/18 moduli a ZERO errori
 
+<<<<<<< HEAD
+=======
+### `wiki/topics/links.md` — Topic links
+
+
+# Topic links
+
+Sintesi automatica di 3 documenti (chiave `links`).
+
+## links
+
+_Fonte: `_integration/links.md`_
+
+# links
+
+<!-- Contenuto migrato da _docs/links.txt -->
+
+
+----------------------------------------------------------------------------------
+Laravel Mailator for Configuring Email Scheduler & Templates
+--- molto simile a quello che facciamo noi con themenotification
+https://codebrisk.com/blog/laravel-mailator-for-configuring-email-scheduler-templates
+composer require binarcode/laravel-mailator
+-----------------------------------------------------------------------------------
+
+>>>>>>> laraxot/dev
 ### `wiki/topics/livewire-widget.md` — Topic livewire-widget
 
 
 # Topic livewire-widget
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `livewire-widget`).
+=======
+Sintesi automatica di 9 documenti (chiave `livewire-widget`).
+>>>>>>> laraxot/dev
 
 ## Architecture Notify
 
@@ -26284,7 +41080,11 @@ ADR: vendor resta vendor. Il riferimento è **già** tipizzato — nessun PHP da
 
 # Topic llm-wiki
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `llm-wiki`).
+=======
+Sintesi automatica di 6 documenti (chiave `llm-wiki`).
+>>>>>>> laraxot/dev
 
 ## LLM‑Wiki Rule
 
@@ -26297,14 +41097,22 @@ _Fonte: `ai-agents/rules/llm-wiki-rule.md`_
 
 **Why:** The LLM‑wiki is the unified documentation source; missing folders break the wiki build and QMD indexing.
 
+<<<<<<< HEAD
 **How to apply:** When creating a new module or theme, add the `docs/wiki/` folder (including `index-3.md`, `log.md`, and any overview files) and the `docs/llm-wiki/` support files be
+=======
+**How to apply:** When creating a new module or theme, add the `docs/wiki/` folder (including `index.md`, `log.md`, and any overview files) and the `docs/llm-wiki/` support files befo
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/locations-standards.md` — Topic locations-standards
 
 
 # Topic locations-standards
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `locations-standards`).
+=======
+Sintesi automatica di 3 documenti (chiave `locations-standards`).
+>>>>>>> laraxot/dev
 
 ## Standard di Posizionamento dei File in Notify
 
@@ -26373,6 +41181,7 @@ The following files contain unnecessary `Log::info()` calls that should be remov
 
 # Topic login-page
 
+<<<<<<< HEAD
 Sintesi automatica di 8 documenti (chiave `login-page`).
 
 ## 📊 Status Pagina Login - Verifica Tecnica
@@ -26390,13 +41199,36 @@ discussions: []
 status: draft
 ---
 
+=======
+Sintesi automatica di 6 documenti (chiave `login-page`).
+
+## 📊 Status Pagina Login - Verifica Tecnica
+
+_Fonte: `login-page-status.md`_
+
+# 📊 Status Pagina Login - Verifica Tecnica
+
+**Data Verifica**: 14 Ottobre 2025
+**URL**: http://127.0.0.1:8000/it/auth/login
+
+---
+
+## ✅ File Verificati e Corretti
+
+### 1. Template Login
+**File**: `laravel/Themes/Sixteen/resources/views/pages/auth/login.blade.php`
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/login-timeout.md` — Topic login-timeout
 
 
 # Topic login-timeout
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `login-timeout`).
+=======
+Sintesi automatica di 3 documenti (chiave `login-timeout`).
+>>>>>>> laraxot/dev
 
 ## 🚨 Problema Timeout Pagina Login - Diagnosi e Soluzione
 
@@ -26442,7 +41274,11 @@ Il modulo Notify contiene quattro layout email principali:
 
 # Topic mail-template
 
+<<<<<<< HEAD
 Sintesi automatica di 11 documenti (chiave `mail-template`).
+=======
+Sintesi automatica di 8 documenti (chiave `mail-template`).
+>>>>>>> laraxot/dev
 
 ## Guida alla Migrazione di MailTemplate
 
@@ -26460,6 +41296,7 @@ Il file di migrazione principale per la tabella `mail_templates` è:
 ```
 Modules/Notify/database/migrations/2018_10_10_000002_create_mail_templates_table.php
 
+<<<<<<< HEAD
 ### `wiki/topics/mail-templates.md` — Topic mail-templates
 
 
@@ -26483,12 +41320,18 @@ mail-layouts/
 ├── base.html              # Layout base per tutte le email
 └── components/           # Componenti riutilizzabili
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/markdown-linking.md` — Topic markdown-linking
 
 
 # Topic markdown-linking
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `markdown-linking`).
+=======
+Sintesi automatica di 5 documenti (chiave `markdown-linking`).
+>>>>>>> laraxot/dev
 
 ## Convenzioni per i Collegamenti nei File Markdown
 
@@ -26511,7 +41354,11 @@ _Fonte: `best-practices/markdown-linking-conventions.md`_
 
 # Topic master-documentation
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `master-documentation`).
+=======
+Sintesi automatica di 5 documenti (chiave `master-documentation`).
+>>>>>>> laraxot/dev
 
 ## 📚 Master Documentation Index
 
@@ -26557,7 +41404,11 @@ _Fonte: `master-implementation-plan.md`_
 
 # Topic master-plan
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `master-plan`).
+=======
+Sintesi automatica di 3 documenti (chiave `master-plan`).
+>>>>>>> laraxot/dev
 
 ## FixCity Platform - Master Plan 🚀
 
@@ -26575,16 +41426,50 @@ _Fonte: `master-plan.md`_
 
 **FixCity** è una **piattaforma SaaS di civic engagement** che rivoluziona il modo in cui cittadini e amministrazioni locali collaborano per migliorare la qualità della vita urbana. Il sistema trasforma i cittadini in "sensori urbani attivi", permettendo segnalazioni georeferenziate, gestione intelligente dei workflow e analytics avanzate.
 
+<<<<<<< HEAD
+=======
+### `wiki/topics/master-roadmap.md` — Topic master-roadmap
+
+
+# Topic master-roadmap
+
+Sintesi automatica di 3 documenti (chiave `master-roadmap`).
+
+## 🗺️ FIXCITY PLATFORM - MASTER ROADMAP 2025
+
+_Fonte: `master-roadmap-historic-snake.md`_
+
+# 🗺️ FIXCITY PLATFORM - MASTER ROADMAP 2025
+
+**Data Creazione**: 2025-01-27  
+**Versione**: 2.0.0  
+**Status**: 🚀 IMPLEMENTAZIONE ATTIVA  
+**PHPStan Status**: ✅ 0 ERRORI (Level 9)  
+**Filament Status**: ✅ 4.x COMPATIBILE  
+
+---
+
+title: "MASTER ROADMAP 2025"
+
+>>>>>>> laraxot/dev
 ### `wiki/topics/mcp-servers.md` — Topic mcp-servers
 
 
 # Topic mcp-servers
 
+<<<<<<< HEAD
 Sintesi automatica di 7 documenti (chiave `mcp-servers`).
 
 ## MCP Servers - Master Index
 
 _Fonte: `mcp-servers-2.md`_
+=======
+Sintesi automatica di 4 documenti (chiave `mcp-servers`).
+
+## MCP Servers - Master Index
+
+_Fonte: `mcp-servers.md`_
+>>>>>>> laraxot/dev
 
 # MCP Servers - Master Index
 
@@ -26626,7 +41511,11 @@ _Fonte: `merge-conflicts-list.md`_
 
 # Topic metodi-duplicati
 
+<<<<<<< HEAD
 Sintesi automatica di 11 documenti (chiave `metodi-duplicati`).
+=======
+Sintesi automatica di 8 documenti (chiave `metodi-duplicati`).
+>>>>>>> laraxot/dev
 
 ## 🐮 ANALISI GLOBALE METODI DUPLICATI
 
@@ -26644,6 +41533,7 @@ _Fonte: `metodi-duplicati-analisi-globale.md`_
 ## 🎯 Executive Summary
 
 
+<<<<<<< HEAD
 ### `wiki/topics/migration-plan.md` — Topic migration-plan
 
 
@@ -26667,6 +41557,8 @@ _Fonte: `migration-plan-2.md`_
 
 title: "migration plan"
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/missing-features.md` — Topic missing-features
 
 
@@ -26695,7 +41587,11 @@ Il modulo **Notify** è il motore di comunicazione dell'applicazione, fornendo:
 
 # Topic missione-super
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `missione-super`).
+=======
+Sintesi automatica di 5 documenti (chiave `missione-super`).
+>>>>>>> laraxot/dev
 
 ## 🐄✨ MISSIONE SUPER MUCCA - COMPLETAMENTO TOTALE ✨🐄
 
@@ -26720,6 +41616,7 @@ _Fonte: `missione-super-mucca-completata.md`_
 
 Sintesi automatica di 3 documenti (chiave `mixed-type`).
 
+<<<<<<< HEAD
 ## Mixed — solo come ultima spiaggia (puntatore Notify)
 
 _Fonte: `mixed-type-ultima-spiaggia.md`_
@@ -26735,13 +41632,34 @@ rate-limit, Filament config). Se contraddice l'ADR, vince l'ADR.
 
 1. Proprietà già tipizzate
 2. Union types (`string|int|null`)
+=======
+## Mixed (tipo di dato) - Solo come Ultima Spiaggia
+
+_Fonte: `mixed-type-ultima-spiaggia.md`_
+
+# Mixed (tipo di dato) - Solo come Ultima Spiaggia
+
+**Regola**: `mixed` solo quando non esiste un tipo più stretto. Non è un shortcut per PHPStan.
+
+## Perché
+
+PHPStan a livello max non ragiona su `mixed`: ogni `(int)` / `->email` a valle è errore o bug silenzioso. In questo host i numeri (job, voti, importi) sono il Job dell'operatore. Dichiarare `mixed` sposta l'incertezza sull'utente.
+
+## Preferenze (in ordine)
+
+1. **Proprietà già tipizzate** — `$this->total_jobs`, non `$this->attributes['total_jobs']`
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/modelli-factory.md` — Topic modelli-factory
 
 
 # Topic modelli-factory
 
+<<<<<<< HEAD
 Sintesi automatica di 5 documenti (chiave `modelli-factory`).
+=======
+Sintesi automatica di 4 documenti (chiave `modelli-factory`).
+>>>>>>> laraxot/dev
 
 ## Analisi Modelli, Factory e Seeder - Modulo Notify
 
@@ -26764,7 +41682,11 @@ Questo documento analizza tutti i modelli del modulo Notify verificando la prese
 
 # Topic module-docs
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `module-docs`).
+=======
+Sintesi automatica di 3 documenti (chiave `module-docs`).
+>>>>>>> laraxot/dev
 
 ## Master Documentation Index - FixCity Fila5
 
@@ -26782,6 +41704,7 @@ _Fonte: `module-docs-index.md`_
 ## 🎯 Purpose
 
 
+<<<<<<< HEAD
 ### `wiki/topics/modules-validation.md` — Topic modules-validation
 
 
@@ -26805,6 +41728,8 @@ _Fonte: `project_docs/roadmaps/modules-validation-report-02.md`_
 title: "modules validation report 2025 10 02"
 type: note
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/multi-agent.md` — Topic multi-agent
 
 
@@ -26856,11 +41781,19 @@ fetch di tutti i remote, quality gates (PHPStan L10, PHPMD), risincronizzazione 
 
 # Topic naming-conventions
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `naming-conventions`).
 
 ## Convenzioni di Naming
 
 _Fonte: `best-practices/naming-conventions.md`_
+=======
+Sintesi automatica di 3 documenti (chiave `naming-conventions`).
+
+## Convenzioni di Naming
+
+_Fonte: `naming-conventions.md`_
+>>>>>>> laraxot/dev
 
 # Convenzioni di Naming
 
@@ -26879,7 +41812,11 @@ _Fonte: `best-practices/naming-conventions.md`_
 
 # Topic netfun-action
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `netfun-action`).
+=======
+Sintesi automatica di 3 documenti (chiave `netfun-action`).
+>>>>>>> laraxot/dev
 
 ## Errori in SendNetfunSMSAction e Correzioni
 
@@ -26897,6 +41834,7 @@ Nella classe `SendNetfunSMSAction` sono stati identificati diversi errori che no
 
 **Errore**:
 
+<<<<<<< HEAD
 ### `wiki/topics/netfun-examples.md` — Topic netfun-examples
 
 
@@ -26920,12 +41858,18 @@ namespace Modules\Notify\Notifications;
 
 use Illuminate\Support\Carbon;
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/notebooklm-installation.md` — Topic notebooklm-installation
 
 
 # Topic notebooklm-installation
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `notebooklm-installation`).
+=======
+Sintesi automatica di 4 documenti (chiave `notebooklm-installation`).
+>>>>>>> laraxot/dev
 
 ## NotebookLM Skill - Installation & Integration Summary
 
@@ -26948,7 +41892,11 @@ _Fonte: `notebooklm-installation-summary.md`_
 
 # Topic notebooklm-integration
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `notebooklm-integration`).
+=======
+Sintesi automatica di 3 documenti (chiave `notebooklm-integration`).
+>>>>>>> laraxot/dev
 
 ## NotebookLM Integration
 
@@ -26966,6 +41914,7 @@ NotebookLM is Google's AI-powered research assistant that lets you:
 - Upload documents (PDF, Markdown, Google Docs, URLs, YouTube)
 - Chat with your sources using Gemini 2.5
 
+<<<<<<< HEAD
 ### `wiki/topics/notification-providers.md` — Topic notification-providers
 
 
@@ -26988,6 +41937,30 @@ I seguenti principi si applicano a **tutti** i provider di notifiche (SMS, Email
 1. **Struttura Directory Standardizzata**:
    - Interfacce: `/app/Contracts/`
    - Implementazioni: `/app/Actions/{Type}/`
+=======
+### `wiki/topics/notifications.md` — Topic notifications
+
+
+# Topic notifications
+
+Sintesi automatica di 3 documenti (chiave `notifications`).
+
+## notifications
+
+_Fonte: `_integration/notifications.md`_
+
+# notifications
+
+<!-- Contenuto migrato da _docs/notifications.txt -->
+
+https://medium.com/@peterhrobar/push-notifications-with-laravel-61049ab9aec6
+
+## Email Notifications
+
+_Fonte: `email/notifications.md`_
+
+# Email Notifications
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/notify-translation.md` — Topic notify-translation
 
@@ -27035,6 +42008,7 @@ All documentation, scripts, and configuration files have been created successful
 
 ### 1. Documentation (3 comprehensive guides)
 
+<<<<<<< HEAD
 ### `wiki/topics/optimization-recommendations.md` — Topic optimization-recommendations
 
 
@@ -27080,13 +42054,41 @@ _Fonte: `pagine-create.md`_
 - **BMAD**: Standard di qualità e documentazione
 - **OpenVikings**: Context database per AI agents
 - **NotebookLM**: Research e pattern recognition
+=======
+### `wiki/topics/overview.md` — Topic overview
+
+
+# Topic overview
+
+Sintesi automatica di 3 documenti (chiave `overview`).
+
+## Overview
+
+_Fonte: `ai-agents/overview.md`_
+
+# Overview
+
+## Project
+
+PTVX is a modular HR & Performance evaluation system built on Laravel + Filament + Laraxot.
+
+## Non-negotiables (Laraxot)
+
+- Do not extend Filament classes directly in application modules: use `XotBase*` wrappers.
+- Translations must not be hardcoded in Filament components.
+- Prefer Actions (e.g. Spatie Queueable Action) over Services.
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/path-and.md` — Topic path-and
 
 
 # Topic path-and
 
+<<<<<<< HEAD
 Sintesi automatica di 7 documenti (chiave `path-and`).
+=======
+Sintesi automatica di 5 documenti (chiave `path-and`).
+>>>>>>> laraxot/dev
 
 ## Regole di Percorso e Interfacce nel Modulo Notify
 
@@ -27127,6 +42129,7 @@ _Fonte: `best-practices/path-conventions.md`_
    - `Modules/Notify/app/` (CORRETTO)
    - `Modules/Notify/App/` (ERRATO)
 
+<<<<<<< HEAD
 ### `wiki/topics/perfect-completion.md` — Topic perfect-completion
 
 
@@ -27150,12 +42153,18 @@ title: "perfect completion report 2025 10 02"
 type: note
 tags: [documentation]
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/perfection-achieved.md` — Topic perfection-achieved
 
 
 # Topic perfection-achieved
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `perfection-achieved`).
+=======
+Sintesi automatica di 3 documenti (chiave `perfection-achieved`).
+>>>>>>> laraxot/dev
 
 ## 🏆 FIXCITY - PERFEZIONE RAGGIUNTA
 
@@ -27173,6 +42182,7 @@ _Fonte: `perfection-achieved.md`_
 
 Implementare OGNI feature mancante con:
 
+<<<<<<< HEAD
 ### `wiki/topics/perfection-plan.md` — Topic perfection-plan
 
 
@@ -27196,6 +42206,8 @@ _Fonte: `perfection-plan.md`_
 
 ### Processo per OGNI Feature
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/phase-1.md` — Topic phase-1
 
 
@@ -27228,7 +42240,11 @@ Sintesi automatica di 3 documenti (chiave `phpstan-fix`).
 
 ## PHPStan Fix Coordination Plan
 
+<<<<<<< HEAD
 _Fonte: `bmad/architecture/phpstan-fix-coordination.md`_
+=======
+_Fonte: `PHPSTAN-FIX-COORDINATION.md`_
+>>>>>>> laraxot/dev
 
 # PHPStan Fix Coordination Plan
 
@@ -27247,17 +42263,26 @@ This document coordinates the PHPStan Level Max fix effort across all Laravel mo
 
 # Topic phpstan-fixes
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `phpstan-fixes`).
 
 ## Correzioni PHPStan Critiche - Modulo Notify
 
 _Fonte: `bmad/architecture/phpstan-fixes-critical.md`_
+=======
+Sintesi automatica di 8 documenti (chiave `phpstan-fixes`).
+
+## Correzioni PHPStan Critiche - Modulo Notify
+
+_Fonte: `phpstan-fixes-critical.md`_
+>>>>>>> laraxot/dev
 
 # Correzioni PHPStan Critiche - Modulo Notify
 
 ## 🚨 Problemi Identificati
 
 ### 1. ConfigHelper.php - Errori di Tipizzazione
+<<<<<<< HEAD
 **File**: `Modules/Notify/app/Helpers/ConfigHelper.php`  
 **Errori**: 11 errori di type mismatch per array
 
@@ -27265,11 +42290,44 @@ _Fonte: `bmad/architecture/phpstan-fixes-critical.md`_
 **File**: `Modules/Notify/database/factories/NotifyThemeableFactory.php`  
 **Errore**: `XotData::getProjectNamespace()` non esiste
 
+=======
+**File**: `Modules/Notify/app/Helpers/ConfigHelper.php`
+**Errori**: 11 errori di type mismatch per array
+
+### 2. NotifyThemeableFactory.php - Metodo Mancante
+**File**: `Modules/Notify/database/factories/NotifyThemeableFactory.php`
+**Errore**: `XotData::getProjectNamespace()` non esiste
+
+### `wiki/topics/phpstan-level10.md` — Topic phpstan-level10
+
+
+# Topic phpstan-level10
+
+Sintesi automatica di 3 documenti (chiave `phpstan-level10`).
+
+## Correzioni PHPStan Livello 10 - Modulo Notify
+
+_Fonte: `phpstan-level10-fixes-1.md`_
+
+# Correzioni PHPStan Livello 10 - Modulo Notify
+
+Questo documento traccia gli errori PHPStan di livello 10 identificati nel modulo Notify e le relative soluzioni implementate.
+
+## Stato Attuale
+
+Abbiamo completato la maggior parte delle correzioni necessarie per portare il modulo Notify a livello 10 di PHPStan. Rimangono solo alcuni errori in pochi file che possono essere facilmente risolti seguendo i pattern già stabiliti.
+
+## Errori Principali e Soluzioni
+
+### 1. Operazioni binarie con mixed
+
+>>>>>>> laraxot/dev
 ### `wiki/topics/ponytail-audit.md` — Topic ponytail-audit
 
 
 # Topic ponytail-audit
 
+<<<<<<< HEAD
 Sintesi automatica di 3 documenti (chiave `ponytail-audit`).
 
 ## Ponytail audit: Notify (over-engineering)
@@ -27287,6 +42345,21 @@ _Fonte: `ponytail-audit-over-engineering.md`_
 |---|--------|-------|
 | N5 | action SMS inattive, Data class, test, pagina Netfun rimossi | ✅ 2026-07-02 |
 | N9 | `storage/app/ai/generate-notify-sms-tests.php` rimosso | ✅ 2026-07-02 |
+=======
+Sintesi automatica di 4 documenti (chiave `ponytail-audit`).
+
+## Ponytail-audit 2026-07-02: Notify module findings
+
+_Fonte: `ponytail-audit-.md`_
+
+# Ponytail-audit 2026-07-02: Notify module findings
+
+Source: repo-wide ponytail-audit, published as GitHub issues [#103](https://github.com/laraxot/base_quaeris_fila5/issues/103) and [#112](https://github.com/laraxot/base_quaeris_fila5/issues/112), summarized in discussion [#114](https://github.com/laraxot/base_quaeris_fila5/discussions/114).
+
+## Finding
+
+`Modules/Notify/app/Services/NotificationManager.php` is a thin wrapper that delegates almost every call to `SendNotificationAction`, and its `send()` method throws a generic `Exception` with a string message instead of using Laravel conventions (`firstOrFail`) or a typ
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/progetto-completato.md` — Topic progetto-completato
 
@@ -27316,11 +42389,19 @@ _Fonte: `progetto-completato-100-percento.md`_
 
 # Topic project-completion
 
+<<<<<<< HEAD
 Sintesi automatica di 10 documenti (chiave `project-completion`).
 
 ## Report di Completamento Progetto Fixcity
 
 _Fonte: `project-completion-report-2.md`_
+=======
+Sintesi automatica di 8 documenti (chiave `project-completion`).
+
+## Report di Completamento Progetto Fixcity
+
+_Fonte: `project-completion-report.md`_
+>>>>>>> laraxot/dev
 
 # Report di Completamento Progetto Fixcity
 
@@ -27339,7 +42420,11 @@ Il progetto Fixcity è stato completato con successo, implementando un sistema c
 
 # Topic project-overview
 
+<<<<<<< HEAD
 Sintesi automatica di 7 documenti (chiave `project-overview`).
+=======
+Sintesi automatica di 4 documenti (chiave `project-overview`).
+>>>>>>> laraxot/dev
 
 ## Project Overview
 
@@ -27357,6 +42442,7 @@ Key technologies:
 - Backend: Laravel 12.x
 - Admin panel: Filament 5.x
 
+<<<<<<< HEAD
 ### `wiki/topics/project-status.md` — Topic project-status
 
 
@@ -27380,11 +42466,14 @@ _Fonte: `project-status-2.md`_
 |--------|--------|---------------|----------|-------|
 | **Fixcity** | 🟡 In Progress | 60% | 🔴 Critical | Business Team |
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/project.md` — Topic project
 
 
 # Topic project
 
+<<<<<<< HEAD
 Sintesi automatica di 3 documenti (chiave `project`).
 
 ## PROJECT: Notify Platform
@@ -27395,6 +42484,18 @@ _Fonte: `project/project.md`_
 
 ## Vision
 Transform Notify from a functional MVP to a national-scale enterprise-ready platform for managing urban disservices.
+=======
+Sintesi automatica di 4 documenti (chiave `project`).
+
+## PROJECT: FixCity Platform
+
+_Fonte: `project/PROJECT.md`_
+
+# PROJECT: FixCity Platform
+
+## Vision
+Transform FixCity from a functional MVP to a national-scale enterprise-ready platform for managing urban disservices.
+>>>>>>> laraxot/dev
 
 ## Objectives
 - Scalable modular architecture (Laraxot).
@@ -27403,6 +42504,7 @@ Transform Notify from a functional MVP to a national-scale enterprise-ready plat
 - Comprehensive feature set for citizens and administrators.
 - AI-powered automation for categorization and duplicate detection.
 
+<<<<<<< HEAD
 ### `wiki/topics/provider-contracts.md` — Topic provider-contracts
 
 
@@ -27426,12 +42528,18 @@ Nel sistema <nome progetto>, tutte le interfacce (interfaces) devono seguire que
 
 2. **Naming Semantico**:
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/quick-reference.md` — Topic quick-reference
 
 
 # Topic quick-reference
 
+<<<<<<< HEAD
 Sintesi automatica di 3 documenti (chiave `quick-reference`).
+=======
+Sintesi automatica di 4 documenti (chiave `quick-reference`).
+>>>>>>> laraxot/dev
 
 ## Quick Reference & Super Mucca
 
@@ -27454,7 +42562,11 @@ class YourModel extends BaseModel
 
 # Topic quick-start
 
+<<<<<<< HEAD
 Sintesi automatica di 5 documenti (chiave `quick-start`).
+=======
+Sintesi automatica di 3 documenti (chiave `quick-start`).
+>>>>>>> laraxot/dev
 
 ## 🚀 FIXCITY - GUIDA RAPIDA SVILUPPATORI
 
@@ -27500,18 +42612,30 @@ Creare componente `header-slim.blade.php` conforme a Bootstrap Italia
 
 # Topic readme-analisi
 
+<<<<<<< HEAD
 Sintesi automatica di 8 documenti (chiave `readme-analisi`).
 
 ## 🐄 Analisi Metodi Duplicati - Guida Rapida
 
 _Fonte: `bmad/architecture/readme-analisi-duplicati.md`_
+=======
+Sintesi automatica di 6 documenti (chiave `readme-analisi`).
+
+## 🐄 Analisi Metodi Duplicati - Guida Rapida
+
+_Fonte: `bmad/README-ANALISI-DUPLICATI.md`_
+>>>>>>> laraxot/dev
 
 # 🐄 Analisi Metodi Duplicati - Guida Rapida
 
 ## 📍 Dove Trovare i Documenti
 
 ### Documento Master
+<<<<<<< HEAD
 **Location**: `/docs/analisi-metodi-duplicati-master.md`
+=======
+**Location**: `/docs/ANALISI_METODI_DUPLICATI_MASTER.md`
+>>>>>>> laraxot/dev
 
 Questo è il documento PRINCIPALE con:
 - ✅ Analisi REALE basata su dati estratti dal codice
@@ -27613,11 +42737,19 @@ _Fonte: `refactoring-basemodel-analisi.md`_
 
 # Topic refactoring-completato
 
+<<<<<<< HEAD
 Sintesi automatica di 5 documenti (chiave `refactoring-completato`).
 
 ## 🐄✨ REFACTORING BASEMODEL - COMPLETATO! ✨🐄
 
 _Fonte: `refactoring-completato-2.md`_
+=======
+Sintesi automatica di 3 documenti (chiave `refactoring-completato`).
+
+## 🐄✨ REFACTORING BASEMODEL - COMPLETATO! ✨🐄
+
+_Fonte: `refactoring-completato.md`_
+>>>>>>> laraxot/dev
 
 # 🐄✨ REFACTORING BASEMODEL - COMPLETATO! ✨🐄
 
@@ -27627,9 +42759,15 @@ _Fonte: `refactoring-completato-2.md`_
 
 ---
 
+<<<<<<< HEAD
 title: "refactoring completato"
 type: note
 tags: [documentation]
+=======
+## 🎯 RISULTATI FINALI
+
+### Statistiche Precise
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/replikate-phase.md` — Topic replikate-phase
 
@@ -27654,6 +42792,7 @@ _Fonte: `replikate-phase-1-complete.md`_
 **Status**: ✅ **PHASE 1 STRUCTURAL ANALYSIS COMPLETE**
 
 
+<<<<<<< HEAD
 ### `wiki/topics/report-finale.md` — Topic report-finale
 
 
@@ -27700,12 +42839,24 @@ _Fonte: `project/visual-comparison/all-pages/results.md`_
 | **Pass Rate** | 93.1% |
 
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/riepilogo-risoluzione.md` — Topic riepilogo-risoluzione
 
 
 # Topic riepilogo-risoluzione
 
+<<<<<<< HEAD
 Sintesi automatica di 3 documenti (chiave `riepilogo-risoluzione`).
+=======
+Sintesi automatica di 5 documenti (chiave `riepilogo-risoluzione`).
+
+## riepilogo-risoluzione-conflitti-
+
+_Fonte: `project_docs/riepilogo-risoluzione-conflitti-.md`_
+
+> Questo file è stato rinominato in [riepilogo-risoluzione-conflitti-.deprecated.md](riepilogo-risoluzione-conflitti-.deprecated.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+>>>>>>> laraxot/dev
 
 ## Riepilogo Risoluzione Conflitti File Backup
 
@@ -27716,19 +42867,26 @@ _Fonte: `project_docs/riepilogo-risoluzione-conflitti-backup.md`_
 ## Data Risoluzione
 **Data**: 8 Gennaio 2025  
 **Responsabile**: AI Assistant  
+<<<<<<< HEAD
 **Tipo**: Risoluzione conflitti Git manuale
 
 ## File Risolti
 
 ### 1. Modulo AI - README.md
 **File**: `/laravel/Modules/AI/docs/README.md.backup.2025-09-08-19-35-15`
+=======
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/roadmap.md` — Topic roadmap
 
 
 # Topic roadmap
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `roadmap`).
+=======
+Sintesi automatica di 5 documenti (chiave `roadmap`).
+>>>>>>> laraxot/dev
 
 ## Notify Module Roadmap
 
@@ -27791,6 +42949,7 @@ _Fonte: `seasonal-email-system-implementation-report.md`_
 
 Questo documento riassume la revisione del sistema di email stagionali con particolare enfasi sulla logica, filosofia, religione, politica e zen del codice, seguendo i principi DRY (Don't Repeat Yourself) e KISS (Keep It Simple, Stupid). Dopo ulteriore analisi, è stata riconosciuta l'eccessiva complessità dell'approccio precedente.
 
+<<<<<<< HEAD
 ### `wiki/topics/send-agiletelecom.md` — Topic send-agiletelecom
 
 
@@ -27814,11 +42973,14 @@ Punto di ingresso per Agiletelecom: delega interamente a `SendAgiletelecomSMSv2A
 
 - `array`: quello di `SendAgiletelecomSMSv2Action` (oggi sempre `[]`).
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/send-email.md` — Topic send-email
 
 
 # Topic send-email
 
+<<<<<<< HEAD
 Sintesi automatica di 8 documenti (chiave `send-email`).
 
 ## Guida alla Correzione di SendEmail.php
@@ -27881,12 +43043,32 @@ Invio push a tutti i token attivi. Oggi il recupero dei token e' uno stub che re
 
 ## Output
 
+=======
+Sintesi automatica di 6 documenti (chiave `send-email`).
+
+## Fix Traduzioni File send_email.php - Modulo Notify
+
+_Fonte: `send-email-translation-fix-1.md`_
+
+# Fix Traduzioni File send_email.php - Modulo Notify
+
+## Problemi Identificati
+
+### 1. Conflitti di Merge Non Risolti
+- Presenza di marcatori git  nel file
+- Codice duplicato e inconsistente
+
+### 2. Sintassi Obsoleta
+- Uso di `array()` invece di sintassi breve `[]`
+- Mancanza di `declare(strict_types=1);`
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/send-record.md` — Topic send-record
 
 
 # Topic send-record
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `send-record`).
 
 ## SendRecordNotificationAction
@@ -27927,6 +43109,25 @@ _Fonte: `service-provider-xotbase-2.md`_
 ## 2. Proprietà e Metodi Fondamentali
 
 ```php
+=======
+Sintesi automatica di 3 documenti (chiave `send-record`).
+
+## Refactoring Report: SendRecordNotificationAction
+
+_Fonte: `refactoring/send-record-notification-action-refactoring.md`_
+
+# Refactoring Report: SendRecordNotificationAction
+
+**Date**: 2025-12-18  
+**Module**: Notify  
+**Status**: ✅ Refactoring Completed  
+**Compliance**: DRY + KISS + Clean Code
+
+## Overview
+
+This document details the refactoring of `SendRecordNotificationAction.php` to eliminate code duplication and improve maintainability while following DRY (Don't Repeat Yourself) and KISS (Keep It Simple, Stupid) principles.
+
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/session-007.md` — Topic session-007
 
@@ -27956,7 +43157,11 @@ title: "session 007 summary"
 
 # Topic sessione-100
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `sessione-100`).
+=======
+Sintesi automatica di 3 documenti (chiave `sessione-100`).
+>>>>>>> laraxot/dev
 
 ## 🎉 Sessione 100% Completata - Homepage Bootstrap Italia
 
@@ -27979,7 +43184,11 @@ _Fonte: `sessione-100-percent.md`_
 
 # Topic sessione-analisi
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `sessione-analisi`).
+=======
+Sintesi automatica di 3 documenti (chiave `sessione-analisi`).
+>>>>>>> laraxot/dev
 
 ## ✅ Sessione Completata - Homepage Analysis & Documentation
 
@@ -27997,6 +43206,7 @@ _Fonte: `sessione-analisi-homepage.md`_
 - ✅ **NotebookLM MCP**: Organizzazione conoscenza
 
 
+<<<<<<< HEAD
 ### `wiki/topics/sessione-completa.md` — Topic sessione-completa
 
 
@@ -28020,6 +43230,8 @@ _Fonte: `sessione-completa.md`_
 - ✅ **NotebookLM MCP**: Documentazione
 
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/sms-actions.md` — Topic sms-actions
 
 
@@ -28094,7 +43306,11 @@ Il file `config/sms.php` è organizzato in sezioni distinte:
 
 # Topic sms-configuration
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `sms-configuration`).
+=======
+Sintesi automatica di 3 documenti (chiave `sms-configuration`).
+>>>>>>> laraxot/dev
 
 ## Pattern di Accesso alla Configurazione SMS
 
@@ -28112,6 +43328,7 @@ Questo errore viola i principi di modularità e coerenza dell'architettura di <n
 
 ### ❌ Pattern ERRATO
 
+<<<<<<< HEAD
 ### `wiki/topics/sms-driver.md` — Topic sms-driver
 
 
@@ -28135,12 +43352,18 @@ Il `SmsDriverEnum` utilizza il `TransTrait` per gestire automaticamente le tradu
 enum SmsDriverEnum: string implements HasLabel, HasIcon, HasColor
 {
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/sms-implementation.md` — Topic sms-implementation
 
 
 # Topic sms-implementation
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `sms-implementation`).
+=======
+Sintesi automatica di 3 documenti (chiave `sms-implementation`).
+>>>>>>> laraxot/dev
 
 ## Implementazione SMS : Guida Dettagliata
 
@@ -28158,6 +43381,7 @@ Questa documentazione fornisce una guida dettagliata all'implementazione delle n
 - [Implementazione con Provider Italiani](#implementazione-con-provider-italiani)
 - [Gestione dei Numeri di Telefono](#gestione-dei-numeri-di-telefono)
 
+<<<<<<< HEAD
 ### `wiki/topics/sms-netfun.md` — Topic sms-netfun
 
 
@@ -28181,12 +43405,18 @@ Questa guida spiega come integrare il provider Netfun come canale custom per l'i
 title: "sms netfun channel 1"
 type: note
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/sms-provider.md` — Topic sms-provider
 
 
 # Topic sms-provider
 
+<<<<<<< HEAD
 Sintesi automatica di 8 documenti (chiave `sms-provider`).
+=======
+Sintesi automatica di 6 documenti (chiave `sms-provider`).
+>>>>>>> laraxot/dev
 
 ## Configurazione Provider SMS per le Notifiche
 
@@ -28204,6 +43434,7 @@ Questa documentazione descrive le opzioni disponibili per l'integrazione di serv
 - [Vonage (ex Nexmo)](#vonage-ex-nexmo)
 - [Plivo](#plivo)
 
+<<<<<<< HEAD
 ### `wiki/topics/sms-troubleshooting.md` — Topic sms-troubleshooting
 
 
@@ -28250,12 +43481,18 @@ Questo pacchetto permette di memorizzare i template delle email nel database anz
 
 ## Architettura del Package
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/spatie-email.md` — Topic spatie-email
 
 
 # Topic spatie-email
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `spatie-email`).
+=======
+Sintesi automatica di 4 documenti (chiave `spatie-email`).
+>>>>>>> laraxot/dev
 
 ## SpatieEmail Documentation
 
@@ -28296,12 +43533,42 @@ _Fonte: `start-here-replikate-phase2.md`_
 **Your Job**: Execute Phase 2 - HTML Structure Fixes ⏳  
 **Time Estimate**: ~50 minutes
 
+<<<<<<< HEAD
+=======
+### `wiki/topics/status.md` — Topic status
+
+
+# Topic status
+
+Sintesi automatica di 3 documenti (chiave `status`).
+
+## Notify — BMAD Status
+
+_Fonte: `bmad/status.md`_
+
+# Notify — BMAD Status
+- PHPStan: 0 errori
+- Inventario docs/: disordinato (duplicati maiuscole in wiki/, .gitkeep ridondanti, bmad/ molto esteso)
+- Wiki aggiornata: docs/wiki/module-purpose.md aggiunto
+- Non corretto codice; solo organizzazione docs
+
+## Homepage CSS/JS Fix - Status
+
+_Fonte: `theme/sixteen/analysis/status.md`_
+
+# Homepage CSS/JS Fix - Status
+
+>>>>>>> laraxot/dev
 ### `wiki/topics/structure-standards.md` — Topic structure-standards
 
 
 # Topic structure-standards
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `structure-standards`).
+=======
+Sintesi automatica di 4 documenti (chiave `structure-standards`).
+>>>>>>> laraxot/dev
 
 ## Standard di Struttura nel Modulo Notify
 
@@ -28324,11 +43591,19 @@ _Fonte: `architecture/structure-standards.md`_
 
 # Topic super-mucca
 
+<<<<<<< HEAD
 Sintesi automatica di 19 documenti (chiave `super-mucca`).
 
 ## 🐄⚡ SUPER MUCCA MODE - Completion Report
 
 _Fonte: `project_docs/roadmaps/super-mucca-completion-report-01.md`_
+=======
+Sintesi automatica di 11 documenti (chiave `super-mucca`).
+
+## 🐄⚡ SUPER MUCCA MODE - Completion Report
+
+_Fonte: `project_docs/roadmaps/SUPER-MUCCA-COMPLETION-REPORT.md`_
+>>>>>>> laraxot/dev
 
 # 🐄⚡ SUPER MUCCA MODE - Completion Report
 
@@ -28338,6 +43613,7 @@ _Fonte: `project_docs/roadmaps/super-mucca-completion-report-01.md`_
 
 ---
 
+<<<<<<< HEAD
 title: "super mucca completion report 2025 10 01"
 type: note
 tags: [documentation]
@@ -28365,6 +43641,12 @@ _Fonte: `supermemory-quickstart-2.md`_
 **Last Updated**: 2026-04-09  
 **API Key**: Configured (sm_BzH3Cugxk1hMDm5V1EHC2N_...)  
 
+=======
+title: "SUPER MUCCA COMPLETION REPORT 2025 10 01"
+type: note
+tags: [documentation]
+
+>>>>>>> laraxot/dev
 ### `wiki/topics/support-to.md` — Topic support-to
 
 
@@ -28397,7 +43679,11 @@ Sintesi automatica di 7 documenti (chiave `sync-remote`).
 
 ## Sync Remote Repo Documentation - Creation Summary
 
+<<<<<<< HEAD
 _Fonte: `github/sync-remote-repo-docs-summary.md`_
+=======
+_Fonte: `github/SYNC-REMOTE-REPO-DOCS-SUMMARY.md`_
+>>>>>>> laraxot/dev
 
 # Sync Remote Repo Documentation - Creation Summary
 
@@ -28407,16 +43693,26 @@ _Fonte: `github/sync-remote-repo-docs-summary.md`_
 
 ---
 
+<<<<<<< HEAD
 ## 📦 Files Created
 
 ### Core Documentation (bashscripts/docs/git/)
+=======
+title: "SYNC REMOTE REPO DOCS SUMMARY"
+type: note
+tags: [documentation]
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/tailwind-conversion.md` — Topic tailwind-conversion
 
 
 # Topic tailwind-conversion
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `tailwind-conversion`).
+=======
+Sintesi automatica di 3 documenti (chiave `tailwind-conversion`).
+>>>>>>> laraxot/dev
 
 ## 🎨 TAILWIND CONVERSION COMPLETE - Design Comuni
 
@@ -28457,6 +43753,7 @@ _Fonte: `tailwind-css-migration-complete.md`_
 Replicare il design di **Bootstrap Italia / Design Comuni** usando **SOLO Tailwind CSS**, senza dipendenze esterne.
 
 
+<<<<<<< HEAD
 ### `wiki/topics/telegram-provider.md` — Topic telegram-provider
 
 
@@ -28501,17 +43798,49 @@ Questo documento contiene esempi aggiuntivi di contenuto HTML per template email
 - [Template di Notifica](#template-di-notifica)
 - [Template di Newsletter](#template-di-newsletter)
 - [Integrazione nel Database](#integrazione-nel-database)
+=======
+### `wiki/topics/telegram.md` — Topic telegram
+
+
+# Topic telegram
+
+Sintesi automatica di 3 documenti (chiave `telegram`).
+
+## telegram
+
+_Fonte: `_integration/telegram.md`_
+
+# telegram
+
+<!-- Contenuto migrato da _docs/telegram.txt -->
+
+https://dev.to/millykhamroev/laravel-package-to-integrate-telegram-bot-api-3l6e
+
+https://medium.com/modulr/send-telegram-notifications-with-laravel-9-342cc87b406
+
+
+Add telegram service into config/service.php file.
+
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/test-smtp.md` — Topic test-smtp
 
 
 # Topic test-smtp
 
+<<<<<<< HEAD
 Sintesi automatica di 7 documenti (chiave `test-smtp`).
 
 ## test_smtp
 
 _Fonte: `_integration/test-smtp-1.md`_
+=======
+Sintesi automatica di 4 documenti (chiave `test-smtp`).
+
+## test_smtp
+
+_Fonte: `-integration/test-smtp.md`_
+>>>>>>> laraxot/dev
 
 # test_smtp
 
@@ -28548,6 +43877,7 @@ _Fonte: `ai-agents/testing.md`_
 ./vendor/bin/pest --filter="test_name"
 
 
+<<<<<<< HEAD
 ### `wiki/topics/theme-architecture.md` — Topic theme-architecture
 
 
@@ -28594,16 +43924,26 @@ _Fonte: `project/theme-detection-system-2.md`_
 **Date:** 2026-04-01
 **Status:** ✅ **Documented**
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/theme-system.md` — Topic theme-system
 
 
 # Topic theme-system
 
+<<<<<<< HEAD
 Sintesi automatica di 5 documenti (chiave `theme-system`).
 
 ## 🎨 Theme System - Dynamic Theme Registration
 
 _Fonte: `theme-system-dynamic-2.md`_
+=======
+Sintesi automatica di 4 documenti (chiave `theme-system`).
+
+## 🎨 Theme System - Dynamic Theme Registration
+
+_Fonte: `theme-system-dynamic.md`_
+>>>>>>> laraxot/dev
 
 # 🎨 Theme System - Dynamic Theme Registration
 
@@ -28613,16 +43953,26 @@ _Fonte: `theme-system-dynamic-2.md`_
 
 ---
 
+<<<<<<< HEAD
 title: "theme system dynamic"
 type: note
 tags: [documentation]
+=======
+## 🎯 How It Works
+
+### 1. Theme Configuration
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/themes-documentation.md` — Topic themes-documentation
 
 
 # Topic themes-documentation
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `themes-documentation`).
+=======
+Sintesi automatica di 5 documenti (chiave `themes-documentation`).
+>>>>>>> laraxot/dev
 
 ## Theme Documentation Master Index
 
@@ -28640,6 +43990,7 @@ Connects all theme docs with bidirectional links and visual architecture.
 
 ### Sixteen - PRIMARY THEME ⭐
 
+<<<<<<< HEAD
 ### `wiki/topics/title-with.md` — Topic title-with
 
 
@@ -28663,12 +44014,18 @@ Il pacchetto [filament-title-with-slug](https://github.com/camya/filament-title-
 - Validazione real-time
 - Preview URL in tempo reale
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/todo.md` — Topic todo
 
 
 # Topic todo
 
+<<<<<<< HEAD
 Sintesi automatica di 3 documenti (chiave `todo`).
+=======
+Sintesi automatica di 5 documenti (chiave `todo`).
+>>>>>>> laraxot/dev
 
 ## _todo
 
@@ -28757,7 +44114,11 @@ title: "trans choice dry religion"
 
 # Topic translation-conventions
 
+<<<<<<< HEAD
 Sintesi automatica di 6 documenti (chiave `translation-conventions`).
+=======
+Sintesi automatica di 5 documenti (chiave `translation-conventions`).
+>>>>>>> laraxot/dev
 
 ## Chiarimento sulle Convenzioni di Traduzione nel Modulo Notify
 
@@ -28769,7 +44130,11 @@ _Fonte: `best-practices/translation-conventions-clarification.md`_
 
  sono state identificate convenzioni contrastanti per le traduzioni:
 
+<<<<<<< HEAD
 ### Convenzioni Generali (Modules/Lang/docs/translation-keys-rules-2.md)
+=======
+### Convenzioni Generali (Modules/Lang/docs/TRANSLATION_KEYS_RULES.md)
+>>>>>>> laraxot/dev
 
 ```php
 // Struttura gerarchica espansa
@@ -28803,7 +44168,11 @@ declare(strict_types=1);
 
 # Topic translation-keys
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `translation-keys`).
+=======
+Sintesi automatica di 3 documenti (chiave `translation-keys`).
+>>>>>>> laraxot/dev
 
 ## Best Practices per le Chiavi di Traduzione
 
@@ -28825,6 +44194,7 @@ Il sistema di traduzioni è laico e neutrale rispetto a ogni credo. Non sono amm
 
 # Topic translation-standards
 
+<<<<<<< HEAD
 Sintesi automatica di 5 documenti (chiave `translation-standards`).
 
 ## Standard per le Traduzioni
@@ -28842,13 +44212,36 @@ Le traduzioni devono essere organizzate nelle seguenti cartelle:
 ```
 /Modules/[ModuleName]/lang/
   ├── en/                 # Traduzioni inglesi
+=======
+Sintesi automatica di 3 documenti (chiave `translation-standards`).
+
+## Progresso Standardizzazione Traduzioni
+
+_Fonte: `translation-standards-progress-1.md`_
+
+# Progresso Standardizzazione Traduzioni
+
+## Stato Attuale - 12/05/2025
+
+### Problemi Identificati
+
+1. **Convenzioni di Naming Non Rispettate**
+   - File `send_whats_app.php` utilizzava naming errato (WhatsApp separato da underscore)
+   - La convenzione corretta richiede di trattare "WhatsApp" come un'unica parola in snake_case: `send_whatsapp.php`
+
+2. **Elementi Strutturali Mancanti**
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/translations-implementation.md` — Topic translations-implementation
 
 
 # Topic translations-implementation
 
+<<<<<<< HEAD
 Sintesi automatica di 4 documenti (chiave `translations-implementation`).
+=======
+Sintesi automatica di 3 documenti (chiave `translations-implementation`).
+>>>>>>> laraxot/dev
 
 ## Stato dell'Implementazione delle Traduzioni nel Modulo Notify
 
@@ -28884,6 +44277,7 @@ _Fonte: `mail-templates/ui-ux-enhancements.md`_
 Questo documento esplora i componenti Filament che possono migliorare l'esperienza utente per i campi `name` e `slug` nel form di gestione dei template email. I miglioramenti proposti seguono le convenzioni del progetto <nome progetto>, mantenendo la coerenza visiva e migliorando l'usabilità.
 Questo documento esplora i componenti Filament che possono migliorare l'esperienza utente per i campi `name` e `slug` nel form di gestione dei template email. I miglioramenti proposti seguono le convenzioni del progetto Ap
 
+<<<<<<< HEAD
 ### `wiki/topics/verifica-homepage.md` — Topic verifica-homepage
 
 
@@ -28907,6 +44301,8 @@ https://italia.github.io/design-comuni-pagine-statiche/sito/homepage.html
 ## ✅ Elementi Implementati Correttamente
 
 
+=======
+>>>>>>> laraxot/dev
 ### `wiki/topics/vhost-configuration.md` — Topic vhost-configuration
 
 
@@ -28916,7 +44312,11 @@ Sintesi automatica di 5 documenti (chiave `vhost-configuration`).
 
 ## 🌐 VHost Configuration Summary
 
+<<<<<<< HEAD
 _Fonte: `project/vhost-configuration-summary-2.md`_
+=======
+_Fonte: `project/VHOST-CONFIGURATION-SUMMARY.md`_
+>>>>>>> laraxot/dev
 
 # 🌐 VHost Configuration Summary
 
@@ -28976,6 +44376,7 @@ L'integrazione WhatsApp segue la stessa architettura modulare utilizzata per SMS
 
 1. **Interfaccia comune** (`WhatsAppProviderActionInterface`)
 
+<<<<<<< HEAD
 ### `wiki/topics/whatsapp-provider.md` — Topic whatsapp-provider
 
 
@@ -29043,6 +44444,27 @@ _Fonte: `work-completed-01.md`_
 title: "work completed 2025 10 01"
 type: note
 tags: [documentation]
+=======
+### `wiki/topics/whatsapp.md` — Topic whatsapp
+
+
+# Topic whatsapp
+
+Sintesi automatica di 3 documenti (chiave `whatsapp`).
+
+## whatsapp
+
+_Fonte: `_integration/whatsapp.md`_
+
+# whatsapp
+
+<!-- Contenuto migrato da _docs/whatsapp.txt -->
+
+https://levelup.gitconnected.com/how-to-send-whatsapp-messages-with-laravel-ed6426b4be96
+
+tutorial
+https://medium.com/@snomanali1996/whatsapp-integration-with-laravel-using-twilio-api-9bd8ecd06dbf#id_token=eyJhbGciOiJSUzI1NiIsImtpZCI6ImEzYjc2MmY4NzFjZGIzYmFlMDA0NGM2NDk2MjJmYzEzOTZlZGEzZTMiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL2FjY291bnRzLmdvb2dsZS5jb20iLCJhenAiOiIyMTYyOTYwMzU4MzQtazFrNnFlMDYwczJ0cDJhMmphbTRsamRjbXMwMHN0dGcuYXBwcy5nb29nbGV1c2VyY29udGVudC5jb20iLCJhdWQiOiIyMTYyOTYwMzU4MzQtazFrNnFlMDYwczJ0cDJhMmphbTRsamRjbXMwMHN0dGcuYXBwcy5nb29nbGV1c2VyY29udGVudC5jb20iLCJzdWIiOiIxMTU5MDIwMjQzMjQ3MDkwMzIyMDki
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/xot-base.md` — Topic xot-base
 
@@ -29051,6 +44473,7 @@ tags: [documentation]
 
 Sintesi automatica di 3 documenti (chiave `xot-base`).
 
+<<<<<<< HEAD
 ## Analisi: Utilizzo delle Classi Base Xot
 
 _Fonte: `xot-base-classes-analysis.md`_
@@ -29066,13 +44489,34 @@ Nel nostro progetto, abbiamo deciso di non estendere direttamente le classi Fila
 ```php
 // ❌ Non fare questo
 use Filament\Pages\Page;
+=======
+## Checklist: Verifica Classi Base Xot
+
+_Fonte: `xot-base-classes-checklist.md`_
+
+# Checklist: Verifica Classi Base Xot
+
+## 1. Import
+- [ ] Non importare mai direttamente le classi Filament
+- [ ] Usare sempre l'import da `Modules\Xot\Filament\Pages\XotBasePage`
+- [ ] Rimuovere eventuali import non utilizzati
+
+## 2. Estensione
+- [ ] La classe estende `XotBasePage` invece di `Page`
+- [ ] Non ci sono estensioni multiple
+- [ ] L'ordine delle estensioni è corretto
+>>>>>>> laraxot/dev
 
 ### `wiki/topics/zen-of.md` — Topic zen-of
 
 
 # Topic zen-of
 
+<<<<<<< HEAD
 Sintesi automatica di 15 documenti (chiave `zen-of`).
+=======
+Sintesi automatica di 13 documenti (chiave `zen-of`).
+>>>>>>> laraxot/dev
 
 ## 🧘 The Zen of Reuse (Filament Components)
 
@@ -29112,6 +44556,37 @@ this module's history.
 Unlike the `Modules/User` case (see
 [../../../User/docs/wiki/troubleshooting/git-lfs-orphan-pointer-svg-fix.md](../../../User/docs/wiki/troubleshooting/git-lfs-orphan-pointer-svg-fix.md)),
 
+<<<<<<< HEAD
+=======
+### `work-completed-.md` — ✅ LAVORO COMPLETATO - 2025-10-01
+
+
+# ✅ LAVORO COMPLETATO - 2025-10-01
+
+**Data**: 2025-10-01  
+**Tipo**: Aggiornamento Roadmap e Documentazione  
+**Status**: ✅ COMPLETATO  
+
+---
+
+title: "work completed 2025 10 01"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "work completed 2025 10 01"
+issues: []
+discussions: []
+## 🎯 OBIETTIVO
+
+Aggiornare e sincronizzare tutte le roadmap e la documentazione dei moduli e temi del progetto FixCity,
+
+### `work-completed.md` — work-completed
+
+
+> Questo file è stato rinominato in [work-completed.md](work-completed.md). Non aggiungere date nel filename; usare `created/updated` nel front matter.
+
+>>>>>>> laraxot/dev
 ### `xotbasepivot-executive-summary.md` — XotBasePivot - Executive Summary
 
 
@@ -29157,3 +44632,74 @@ discussions: []
 - ✅ `git rebase` invece di `git reset`
 - ✅ `git revert` invece di `git checkout <old-commit>`
 - ✅ Studiare commit history per capire decisioni
+<<<<<<< HEAD
+=======
+
+### `zen_of_app.md` — 🧘 Zen of Notify - Complete Philosophy
+
+
+# 🧘 Zen of Notify - Complete Philosophy
+
+**Version**: 2.0  
+**Created**: 2026-03-30  
+**Status**: ✅ Active  
+**Owner**: Multi-Agent Team
+
+---
+
+## 🎯 The Five Pillars
+
+### 1. **Git Forward-Only** 🚀
+
+> **Non si torna mai indietro. Si studia il passato per migliorare.**
+
+**Principi**:
+- ✅ `git rebase` invece di `git reset`
+- ✅ `git revert` invece di `git checkout <old-commit>`
+- ✅ Studiare commit history per capire decisioni
+
+### `zen_of_documentation.md` — 🧘 Zen of Documentation - Filosofia Unificata
+
+
+# 🧘 Zen of Documentation - Filosofia Unificata
+
+## Premessa Fondamentale
+
+> **"La migliore documentazione è quella che non deve essere mantenuta"**
+
+Questo non significa non documentare. Significa documentare in modo **intelligente, sostenibile e automatico**.
+
+---
+
+title: "zen of documentation"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "zen of documentation"
+issues: []
+discussions: []
+## 🎯 I Cinque Principi dello Zen
+
+### `zen_of_fixcity.md` — 🧘 Zen of FixCity - Complete Philosophy
+
+
+# 🧘 Zen of FixCity - Complete Philosophy
+
+**Version**: 2.0  
+**Created**: 2026-03-30  
+**Status**: ✅ Active  
+**Owner**: Multi-Agent Team
+
+---
+
+title: "ZEN OF FIXCITY"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "ZEN OF FIXCITY"
+issues: []
+discussions: []
+## 🎯 The Five Pillars
+>>>>>>> laraxot/dev

@@ -7,6 +7,7 @@ qmd: "digest ceiling 100 aliases-removed"
 
 # Alias/superseded rimossi
 
+<<<<<<< HEAD
 Rimossi 12 stub alias/superseded:
 
 - `bmad/stories/0001-cleanup-notify.story.md`
@@ -21,3 +22,16 @@ Rimossi 12 stub alias/superseded:
 - `stories/0022-continuation-11.story.md`
 - `stories/06-phpstan-cleanup-notify.dev.md`
 - `wiki/integrations/_da-riconciliare/architecture-analysis-4.md`
+=======
+Rimossi 9 stub alias/superseded:
+
+- `mail-templates/mailpace_templates_analysis.md`
+- `missing-features-analysis.md`
+- `wiki/integrations/_da-riconciliare/QWEN.md`
+- `wiki/integrations/_da-riconciliare/ai_skills_master_index.md`
+- `wiki/integrations/_da-riconciliare/documentation_index.md`
+- `wiki/integrations/_da-riconciliare/documentation_system_update_complete.md`
+- `wiki/integrations/_da-riconciliare/missing-features-analysis.md`
+- `wiki/integrations/_da-riconciliare/openviking_bmad_gsd_ralph_complete.md`
+- `wiki/integrations/_da-riconciliare/supermemory_quickstart.md`
+>>>>>>> laraxot/dev

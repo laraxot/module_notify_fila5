@@ -5,12 +5,14 @@ status: accepted
 module: Notify
 tags: [adr, notify, webhook, mailjet, inbound, sicurezza]
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-11-26
+module: Notify
+qmd: "webhooks authenticate with token path webhook"
+decision-makers: [team back office]
 related:
   - ../contracts/handle-mailjet-events-action.md
   - ../contracts/process-inbound-mail-action.md
   - ../email/mailjet.md
-qmd: "webhooks authenticate with token path webhook"
 ---
 
 # ADR: i webhook in ingresso si autenticano con un token segreto nel percorso
@@ -23,6 +25,12 @@ qmd: "webhooks authenticate with token path webhook"
   firma di ciascun fornitore.
 - Mailjet riprova ogni 30 secondi per 24 ore una risposta non 200 e poi sospende l'URL (`docs/email/mailjet.md`).
 - Domanda: come si rifiutano le chiamate false senza perdere quelle vere?
+
+## Driver della decisione
+
+- Un solo URL da configurare nel pannello del fornitore: niente header o firma aggiuntivi.
+- L'installazione deve poter vivere senza segreto configurato senza accettare tutto: fail-closed.
+- Un errore 4xx non deve far sospendere l'URL Mailjet dopo 24 ore di retry.
 
 ## Decisione
 
@@ -45,8 +53,13 @@ qmd: "webhooks authenticate with token path webhook"
 - Contro: il token finisce nei log di accesso del server e del fornitore; ruotarlo vuol dire cambiare l'URL nel pannello.
 - Debito: nessun limite di frequenza sulle due rotte.
 
-## Verifica
+## Conferma
 
-- `vendor/bin/pest Modules/Notify/tests --group=NOTIFY-MAILJET-INV-1` e `--group=NOTIFY-INBOUND-INV-1`: falliscono se un token errato o
-  mancante passa.
+- `cd laravel && vendor/bin/pest Modules/Notify/tests --group=NOTIFY-MAILJET-INV-1` e `--group=NOTIFY-INBOUND-INV-1`: falliscono se un token errato, mancante o non configurato passa (`MailjetEventsWebhookTest.php`, `InboundMailWebhookTest.php`).
 - `--group=NOTIFY-MAILJET-INV-4`: fallisce se un evento sconosciuto non riceve 200.
+- Review ripetibile: `cd laravel && rg -n 'throttle' Modules/Notify/routes Modules/Notify/app/Providers bootstrap/app.php` non trova nulla (2026-11-26).
+- Verifica aggiuntiva: `vendor/bin/pest Modules/Notify/tests --group=NOTIFY-MAILJET-INV-1` e `--group=NOTIFY-INBOUND-INV-1` falliscono se un token errato o mancante passa.
+
+## Stato attuale
+
+Il codice segue la decisione dal 2026-11-26; Nessuna conferma automatica per il 422 dell'inbound (NOTIFY-INBOUND-INV-4, non dimostrato) né per l'assenza di un limite di frequenza.

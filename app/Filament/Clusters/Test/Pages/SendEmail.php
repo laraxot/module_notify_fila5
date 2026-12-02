@@ -79,10 +79,10 @@ class SendEmail extends XotBasePage
             ->send();
     }
 
+    /** @return array<int|string, string|Schema> */
     protected function getForms(): array
     {
-        return [
-            'emailForm'];
+        return ['emailForm'];
     }
 
     /** @return array<string, Action> */

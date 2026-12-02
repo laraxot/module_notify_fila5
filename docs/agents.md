@@ -3,7 +3,11 @@ title: "agents"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+updated: 2026-09-26
+>>>>>>> laraxot/dev
 qmd: "agents"
 issues: []
 discussions: []
@@ -72,7 +76,32 @@ docs/
 - **Query**: Chiedi → consulta wiki → rispondi con citazioni
 - **Lint**: Verifica consistenza e cross-references
 
+<<<<<<< HEAD
 ## Reusable Tasks
+=======
+---
+
+title: "agents"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "agents"
+issues: []
+discussions: []
+## Reusable Tasks
+
+- [Task: validate-next-story](./.agents/docs/main-rules/task-validate-next-story.md)
+- [Task: trace-requirements](./.agents/docs/main-rules/task-trace-requirements.md)
+- [Task: test-design](./.agents/docs/main-rules/task-test-design.md)
+- [Task: shard-doc](./.agents/docs/main-rules/task-shard-doc.md)
+- [Task: risk-profile](./.agents/docs/main-rules/task-risk-profile.md)
+- [Task: review-story](./.agents/docs/main-rules/task-review-story.md)
+- [Task: qa-gate](./.agents/docs/main-rules/task-qa-gate.md)
+- [Task: nfr-assess](./.agents/docs/main-rules/task-nfr-assess.md)
+
+---
+>>>>>>> laraxot/dev
 **See also:**
 - [CLAUDE.md](./claude.md)
 - [qwen.md](./qwen.md)
@@ -80,6 +109,10 @@ docs/
 
 *Ultimo aggiornamento: Aprile 2026*
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> laraxot/dev
 <claude-mem-context>
 # Memory Context
 
@@ -177,10 +210,18 @@ docs/
 
 *Ultimo aggiornamento: Aprile 2026*
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> laraxot/dev
 <claude-mem-context>
 # Memory Context
 
 # [base_ptv_fila5] recent context, 2026-04-15 10:19pm GMT+2
 
 No previous sessions found.
+<<<<<<< HEAD
 </claude-mem-context>
+=======
+</claude-mem-context>
+>>>>>>> laraxot/dev

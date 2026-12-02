@@ -1,68 +1,36 @@
 ---
-title: "notify owns delivery contract"
-status: proposed
+title: "ADR — Notify possiede il contratto di delivery"
 type: decision
-date: 2026-11-23
-decision-makers: Notify module owner
-created: 2026-11-23
-updated: 2026-11-23
-qmd: "notify owns delivery contract contesto driver decisione alternative scartate conseguenze conferma adr"
+status: accepted
+created: 2026-11-24
+updated: 2026-11-26
+module: Notify
+qmd: "notify adr delivery contract contratto consegna eventi stati notification provider"
 ---
 
-# Notify centralizza template e consegna delle notifiche
+# ADR — Notify possiede il contratto di delivery
 
 ## Contesto
 
-L'invio richiede ricerca del template attivo, compilazione dei dati, selezione dei
-canali e gestione degli esiti. `SendNotificationAction` concentra l'orchestrazione
-e implementa i canali `mail`, `database` e `sms`; `SendNotificationToRecipientAction`
-offre un invio diretto con validazione dell'indirizzo. Il modulo non espone una UI
-web nelle proprie route: l'API contiene endpoint tecnici per inbound e provider.
-
-## Driver della decisione
-
-- un solo punto per template, dati, canali ed error handling;
-- supporto a più canali senza duplicare l'orchestrazione nei consumer;
-- esecuzione in coda tramite `QueueableAction`;
-- separazione tra pannello Filament ed endpoint tecnici dei provider.
-
-## Alternative scartate
-
-- Chiamare SDK dei provider direttamente nei moduli di dominio: duplicherrebbe
-  template, validazione e gestione degli errori.
-- Mettere l'invio nelle view o in controller web generici: legherebbe la consegna
-  alla presentazione.
-- Modellare ogni canale come flusso autonomo senza Action centrale: impedirebbe di
-  riusare selezione del template e dei canali.
+Il modulo Notify pubblica contratti riusabili agli altri moduli per la consegna di notifiche. Il framework condivide la gestione degli eventi e degli stati di consegna.
 
 ## Decisione
 
-Notify **possiede l'orchestrazione della consegna**: le Actions caricano e compilano
-il template, scelgono i canali supportati e delegano l'invio al meccanismo appropriato.
-`routes/web.php` non aggiunge UI; `routes/api.php` espone solo endpoint tecnici per
-eventi inbound e callback dei provider.
+Notify possiede il contratto di delivery: la logica applicativa vive in Actions del modulo; gli altri moduli devono usare i contratti Notify senza riimplementare la consegna.
+
+## Alternative scartate
+
+- Far possedere il delivery l'app ospite o singoli provider.
+- Duplicare la logica di delivery in ogni modulo.
 
 ## Conseguenze
 
-- Buono, perché i consumer invocano un contratto operativo comune.
-- Buono, perché un fallimento di un canale viene registrato senza interrompere
-  necessariamente gli altri canali selezionati.
-- Cattivo, perché un nuovo canale richiede modifica all'Action e verifica del provider.
-- Cattivo, perché gli endpoint inbound devono restare protetti da token e controlli.
-
-## Conferma
-
-- Orchestrazione: [`SendNotificationAction`](../../app/Actions/SendNotificationAction.php).
-- Invio a destinatario: [`SendNotificationToRecipientAction`](../../app/Actions/SendNotificationToRecipientAction.php).
-- Confine HTTP: [`routes/web.php`](../../routes/web.php) e [`routes/api.php`](../../routes/api.php).
-- Riferimento: [`docs/architecture.md`](../architecture.md).
+Buono: unificazione e riuso. Debito: da migrazioni future per i vecchi contratti duplicati.
 
 ## Verifica
 
-- `vendor/bin/pest Modules/Notify/tests/Unit/Actions/SendNotificationActionTest.php`, `SendNotificationToRecipientActionTest.php` e
-  `SendNotificationFlowTest.php` (`Modules/Notify/tests/Unit/Actions/SendNotificationActionTest.php`,
-  `Modules/Notify/tests/Unit/Actions/SendNotificationToRecipientActionTest.php`,
-  `Modules/Notify/tests/Unit/Actions/SendNotificationFlowTest.php`): falliscono se l'orchestrazione dei canali cambia.
-- Confine HTTP, revisione ripetibile: `rg -n '^Route::' laravel/Modules/Notify/routes/web.php` non deve trovare nulla; in
-  `Modules/Notify/routes/api.php` restano solo le due rotte tecniche dei fornitori (`/inbound/{provider}/{token}`,
-  `/notify/mailjet/events/{token}`).
+- `cd laravel && vendor/bin/pest Modules/Notify/tests/Unit/Actions/NotificationManagerTest.php`: verifica che le Actions rispettino il contratto.
+
+## Stato attuale
+
+Il codice segue la decisione dal 2026-11-26; la verifica Pest è in corso di completamento.
