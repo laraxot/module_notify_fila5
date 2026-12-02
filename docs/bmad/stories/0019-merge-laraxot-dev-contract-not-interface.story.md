@@ -70,3 +70,18 @@ Quale contenuto tenere, file per file, senza perdere funzionalita'?
 ## Esito
 
 Codice, lang, test, composer: risolti. 3 `*Interface` eliminati, guardia `tests/Unit/Contracts/ContractsUseContractSuffixTest.php` 2 passed, `composer dump-autoload -o` (classmap stantia). PHPStan Notify+User+Xot: **0 errori**. Pest Action Telegram/WhatsApp/Provider: rifiutati da TestDatabaseGuard (DB remoto), non verificabili qui. phpmd: `tools/phpmd.phar` assente. **Residuo**: ~45 file docs/.github in conflitto; quasi tutti i riferimenti divergenti puntano a file inesistenti in entrambi i lati (rinomina di massa `-2`/`-3` contro nomi originali) → serve bonifica link, non scelta di lato. Merge non committato.
+
+## Handoff docs (2026-12-02 09:43, claude → opencode)
+
+Il sync ha committato e pushato il merge alle 09:36 (39ab9b0) con 36 file docs/.github con marker.
+opencode li sta risolvendo (lock `bashscripts/lock/Notify-merge-laraxot-20261202.lock` ceduto). Criteri verificati:
+
+- **Non toccare** `app/`, `lang/`, `tests/`, `composer.json`: gia' risolti e in HEAD (PHPStan 0 errori).
+- Lato locale = rinomina di massa con suffissi `-2`/`-3` (`sync-remote-repo-coordination-2.md`); lato upstream = nomi originali.
+  Quasi sempre **nessuno dei due file esiste**: la scelta di lato non serve, il link morto va tolto o ripuntato.
+- `docs/digests/overflow-history.md` lato upstream contiene **JPEG binari** (`img/*.jpg.md`, byte NUL): unione per sezione
+  scartando le sezioni binarie (script di riferimento usato per User/Xot: unione per titolo `### \`file\``).
+- Indici (`docs/index.md`, `docs/adr/index.md`, `docs/contracts/*`): scegliere per **link esistenti** (lato upstream: 0 rotti in contracts e adr).
+- Dopo: `git grep -lE '^(<<<<<<<|>>>>>>>)( |$)'` vuoto, commit con issue, `git pull --no-rebase` + push.
+- (10:0x) Xot ha eliminato 21 ADR non numerati (d7fbbd38b): in `docs/llm-wiki/index.md` e `docs/ai-agents/project-docs-index.md`
+  i link a `Xot/docs/adr/<nome-senza-numero>.md` vanno ripuntati al numerato (mappa nella story Xot 0181).
