@@ -1,6 +1,6 @@
 ---
 title: "Backlog GitHub di Notify: 10 milestone, ognuna con >=10 issue e >=10 discussion fondate sul codice"
-status: in-progress
+status: review
 date: 2026-12-02
 module: Notify
 epic: governance/backlog
@@ -75,3 +75,11 @@ opzioni, gia' 10 per ognuna delle 10 milestone aperte (link alla milestone nel c
 - Chiuse (reason OUTDATED, reversibile, non cancellate) le 100 `[MSn]` generiche: rumore senza contenuto, coperte dalle domande tematiche.
 - Nessuna nuova discussion creata da `notify_backlog.py` (guardia `ALLOW_DISC` rimossa): sarebbero doppioni.
 - Le discussion precedenti (#37-#85) restano come sono.
+
+## Esito (2026-12-02)
+
+- Milestone aperte: 10 (Q1-Q4 = #1-#4, Q5-Q10 = #17-#22); le 12 vuote o duplicate (#5-#16) sono chiuse.
+- Issue per milestone (aperte+chiuse): Q1 35, Q2 43, Q3 28, Q4 30, Q5 26, Q6 27, Q7 52, Q8 46, Q9 27, Q10 10. Tutte >= 10.
+- `notify_backlog.py`: 134 issue create dagli audit, 25 commenti su issue esistenti, 0 errori (12 attese per il rate limit secondario).
+- Discussion: 100 rinominate `[Qn]` (10 per milestone), 100 `[MSn]` generiche chiuse come OUTDATED, nessuna nuova creata. Totale aperte 110.
+- Problemi gravi dagli audit, ora tracciati come issue: open redirect nel tracking, XSS nelle anteprime, NotificationLog senza policy e tenant, Esendex senza TLS, config `notify.*` letta come `sms.*`/`telegram.*` (Telegram non invia), un test che svuota `notification_templates`.
