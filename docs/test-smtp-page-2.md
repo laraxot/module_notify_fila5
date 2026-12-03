@@ -11,13 +11,16 @@ discussions: []
 
 # Test smtp page
 
-![test smtp page](test-smtp-page.jpg)
+<!--
+  Qui c'erano due schermate della pagina (test-smtp-page.jpg e test-smtp-page-form.jpg).
+  Rimosse e da non rimettere: mostravano il form compilato con la configurazione in uso,
+  password compresa, in un repository pubblico (base_quaeris_fila5#284). Un'eventuale
+  nuova immagine va fatta su una configurazione finta.
+-->
 
 E' possibile testare una qualsiasi configurazione smtp tramite la questa pagina di test.
 
 Il sistema rileverà in automatico la configurazione di default, ma si potrà benissimo cambiarla in modo da provarne altre.
-
-![test smtp form](test-smtp-page-form.jpg)
 
 ### Versione HEAD
 
