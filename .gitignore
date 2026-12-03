@@ -23,6 +23,10 @@ cache/
 # Regole: una sezione per tema, nessun marker di conflitto.
 
 # --- File di sistema ---
+<<<<<<< HEAD
+=======
+._*
+>>>>>>> laraxot/dev
 .DS_Store
 .DS_Store?
 .Spotlight-V100
@@ -40,6 +44,10 @@ ehthumbs.db
 *.stackdump
 
 # --- Agenti / tool locali ---
+<<<<<<< HEAD
+=======
+.agents/
+>>>>>>> laraxot/dev
 .claude/
 .claude-audit/
 .codex/
@@ -60,6 +68,10 @@ config/development.php
 config/local.php
 
 # --- Dipendenze / build ---
+<<<<<<< HEAD
+=======
+/build/
+>>>>>>> laraxot/dev
 /dist/
 /node_modules/
 /vendor/
@@ -69,12 +81,21 @@ composer.lock
 *.phar
 
 # --- Cache / temporanei ---
+<<<<<<< HEAD
+=======
+*.cache
+cache/
+>>>>>>> laraxot/dev
 *.tmp
 v8-compile-cache-*
 lerna-debug.log*
 npm-debug.log*
 yarn-error.log*
 error_log
+<<<<<<< HEAD
+=======
+agentdb.rvf
+>>>>>>> laraxot/dev
 notify_test_data.json
 notification_test_data.json
 
@@ -82,6 +103,30 @@ notification_test_data.json
 *.log
 
 # --- Backup / file morti ---
+<<<<<<< HEAD
+=======
+*.backup
+*.backup.*
+*.bak
+*.bakcup
+*.old
+*.old*
+*.old1
+*.old2
+*.orig
+*.rej
+*.new
+database/Factories_old/
+database/Migrations_old/
+database/Seeders_old/
+database_old/
+resources/views/Components_old/
+
+# --- Archivi / scratch locali ---
+archive/
+audit-coverage/
+legacy/
+>>>>>>> laraxot/dev
 database/Factories_old/
 database/Migrations_old/
 database_old/
@@ -92,6 +137,13 @@ _docs/
 docs/archive/
 docs/cache/
 docs/phpstan/
+<<<<<<< HEAD
+=======
+docs/screenshots/
+docs/graphify
+docs/project/visual-comparison/
+docs/visual-comparison/
+>>>>>>> laraxot/dev
 # --- End of NOTIFY .gitignore ---
 # --- Environment & configuration ---
 *.fila2
@@ -157,6 +209,10 @@ tests/AuditCoverage/
 tests/coverage-*.*
 tests/graphify-out/
 test-results/
+<<<<<<< HEAD
+=======
+test-results/
+>>>>>>> laraxot/dev
 test_notifications.sql
 
 # --- Storage runtime ---
@@ -164,12 +220,99 @@ storage/notifications/
 storage/queue/
 
 # --- Qualita' / tooling (mai al root del modulo) ---
+<<<<<<< HEAD
+=======
+.php-cs-fixer.cache
+.php-cs-fixer.php
+.php-cs-fixer.dist.php
+.phpintel
+.phpstorm.meta.php
+.phpunit.result.cache
+phpinsights.php
+>>>>>>> laraxot/dev
 .phpstorm.meta.php
 .phpunit.result.cache
 phpmd*
 phpmd.ruleset.xml
 phpmd.ruleset.xml.bak
 phpstan*
+<<<<<<< HEAD
+=======
+# BMAD stories/docs named phpstan-* must remain trackable
+!docs/**/phpstan*.md
+!docs/**/phpstan*.story.md
+.phpstorm.meta.php
+.phpunit.result.cache
+# ...ma le story/doc phpstan del modulo restano tracciabili
+!docs/**/phpstan*.md
+!docs/**/phpstan*.story.md
+phpunit.xml
+phpunit.xml.dist
+rector.php
+
+# --- Git ---
+.git-blame-ignore-revs
+.git-rewrite/
+.git.polluted*
+*.lock
+
+# --- GitHub ---
+/.github/agents/
+/.github/ISSUE_CONTENT/
+/.github/issue_content/
+/.github/skills/
+
+# --- Laraxot / guardia repo annidati ---
+/laravel/
+/tests/coverage/
+/tests/coverage.xml/
+/tests/*coverage*.xml
+lang/lang/
+resources/lang
+
+# Tooling/configurazione locale (module-theme-root-hygiene)
+.agents/
+.codex/
+.opencode/
+.qwen/
+.php-cs-fixer.php
+.php-cs-fixer.dist.php
+tests/coverage-*.*
+docs/screenshots/
+.github/ISSUE_CONTENT/
+
+# graphify lanciato su tests/ scrive tests/graphify-out/: output rigenerabile, mai committare
+tests/graphify-out/
+# --- Output generati ---
+graphify-out/
+docs/archivio/
+docs/**/archivio/
+
+# Niente cartelle di backup/archivio in docs: lo storico e' git (ADR Xot 0041)
+docs/**/archive/
+docs/**/_archive/
+docs/**/archived/
+docs/**/*backup*/
+docs/**/wiki-archive/
+docs/**/historical/
+
+# No docs archive folders — restore via Git only (Xot ADR 0041)
+docs/archivio/
+docs/**/archivio/
+docs/archive/
+docs/**/archive/
+docs/_archive/
+docs/**/_archive/
+docs/archived/
+docs/**/archived/
+docs/historical/
+docs/**/historical/
+docs/backup/
+docs/**/backup/
+docs/backups/
+docs/**/backups/
+.docs-archive/
+>>>>>>> laraxot/dev
 phpunit.xml
 phpunit.xml.dist
 # --- Project scratch ---
@@ -202,3 +345,7 @@ docs/visual-comparison/
 ruvector.db
 node_modules/
 vendor/
+<<<<<<< HEAD
+=======
+.github/discussions-queue/
+>>>>>>> laraxot/dev

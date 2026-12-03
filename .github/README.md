@@ -33,4 +33,8 @@ Sviluppo sul branch `dev`; apri una issue riproducibile o una proposta, collega 
 
 Le pagine di lavoro sulla conversione Design Comuni (issue, discussioni, prassi di tracciamento) stanno in [design-comuni-issue-tracking.md](design-comuni-issue-tracking.md) e [DESIGN_COMUNI_CONVERSION.md](DESIGN_COMUNI_CONVERSION.md).
 
+<<<<<<< HEAD
 > Le guide descrivono capacità riusabili; URL, ruoli e flussi effettivi possono essere ridefiniti dall'applicazione che installa il pacchetto.
+=======
+> Le guide descrivono capacità riusabili; URL, ruoli e flussi effettivi possono essere ridefiniti dall'applicazione che installa il pacchetto.
+>>>>>>> laraxot/dev
