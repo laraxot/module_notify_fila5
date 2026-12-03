@@ -62,10 +62,7 @@ class TestSmtpPage extends XotBasePage
                     TextInput::make('port')->numeric()->default(Arr::get($smtpConfig, 'port')),
                     TextInput::make('username')->default(Arr::get($smtpConfig, 'username')),
                     // Il segreto SMTP non viene mai precompilato nel browser: va digitato per il test.
-<<<<<<< HEAD
-=======
                     // Non usare ->default() né fill() sulla password (base_quaeris_fila5#284).
->>>>>>> laraxot/dev
                     TextInput::make('password')->password()->revealable(),
                     // Laravel 11+ usa `scheme`, le config legacy `encryption`.
                     TextInput::make('encryption')->default(Arr::get($smtpConfig, 'scheme', Arr::get($smtpConfig, 'encryption'))),
@@ -97,13 +94,6 @@ class TestSmtpPage extends XotBasePage
         $data = $this->emailForm->getState();
         $smtp = SmtpData::from($data);
         $emailData = EmailData::from($data);
-<<<<<<< HEAD
-        // dddx([
-        //    'a' => $emailData,
-        // 'b' => EmailData::make(),
-        // ]);
-=======
->>>>>>> laraxot/dev
         $smtp->send($emailData);
 
         Notification::make()
@@ -140,14 +130,6 @@ class TestSmtpPage extends XotBasePage
 
     protected function fillForms(): void
     {
-<<<<<<< HEAD
-        Assert::isArray($mail_config = config('mail'));
-        Assert::isArray($smtpConfig = Arr::get($mail_config, 'mailers.smtp'));
-
-        // Convertiamo l'array generico in un array<string, mixed>
-        $typedConfig = [];
-        foreach ($smtpConfig as $key => $value) {
-=======
         $this->emailForm->fill($this->smtpFormState());
     }
 
@@ -186,16 +168,11 @@ class TestSmtpPage extends XotBasePage
 
         $typedConfig = [];
         foreach ($safeConfig as $key => $value) {
->>>>>>> laraxot/dev
             if (is_string($key)) {
                 $typedConfig[$key] = $value;
             }
         }
 
-<<<<<<< HEAD
-        $this->emailForm->fill($typedConfig);
-=======
         return $typedConfig;
->>>>>>> laraxot/dev
     }
 }

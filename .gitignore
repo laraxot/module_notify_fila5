@@ -23,10 +23,7 @@ cache/
 # Regole: una sezione per tema, nessun marker di conflitto.
 
 # --- File di sistema ---
-<<<<<<< HEAD
-=======
 ._*
->>>>>>> laraxot/dev
 .DS_Store
 .DS_Store?
 .Spotlight-V100
@@ -44,10 +41,7 @@ ehthumbs.db
 *.stackdump
 
 # --- Agenti / tool locali ---
-<<<<<<< HEAD
-=======
 .agents/
->>>>>>> laraxot/dev
 .claude/
 .claude-audit/
 .codex/
@@ -68,10 +62,7 @@ config/development.php
 config/local.php
 
 # --- Dipendenze / build ---
-<<<<<<< HEAD
-=======
 /build/
->>>>>>> laraxot/dev
 /dist/
 /node_modules/
 /vendor/
@@ -81,21 +72,15 @@ composer.lock
 *.phar
 
 # --- Cache / temporanei ---
-<<<<<<< HEAD
-=======
 *.cache
 cache/
->>>>>>> laraxot/dev
 *.tmp
 v8-compile-cache-*
 lerna-debug.log*
 npm-debug.log*
 yarn-error.log*
 error_log
-<<<<<<< HEAD
-=======
 agentdb.rvf
->>>>>>> laraxot/dev
 notify_test_data.json
 notification_test_data.json
 
@@ -103,8 +88,6 @@ notification_test_data.json
 *.log
 
 # --- Backup / file morti ---
-<<<<<<< HEAD
-=======
 *.backup
 *.backup.*
 *.bak
@@ -126,7 +109,6 @@ resources/views/Components_old/
 archive/
 audit-coverage/
 legacy/
->>>>>>> laraxot/dev
 database/Factories_old/
 database/Migrations_old/
 database_old/
@@ -137,13 +119,10 @@ _docs/
 docs/archive/
 docs/cache/
 docs/phpstan/
-<<<<<<< HEAD
-=======
 docs/screenshots/
 docs/graphify
 docs/project/visual-comparison/
 docs/visual-comparison/
->>>>>>> laraxot/dev
 # --- End of NOTIFY .gitignore ---
 # --- Environment & configuration ---
 *.fila2
@@ -209,10 +188,7 @@ tests/AuditCoverage/
 tests/coverage-*.*
 tests/graphify-out/
 test-results/
-<<<<<<< HEAD
-=======
 test-results/
->>>>>>> laraxot/dev
 test_notifications.sql
 
 # --- Storage runtime ---
@@ -220,8 +196,6 @@ storage/notifications/
 storage/queue/
 
 # --- Qualita' / tooling (mai al root del modulo) ---
-<<<<<<< HEAD
-=======
 .php-cs-fixer.cache
 .php-cs-fixer.php
 .php-cs-fixer.dist.php
@@ -229,15 +203,12 @@ storage/queue/
 .phpstorm.meta.php
 .phpunit.result.cache
 phpinsights.php
->>>>>>> laraxot/dev
 .phpstorm.meta.php
 .phpunit.result.cache
 phpmd*
 phpmd.ruleset.xml
 phpmd.ruleset.xml.bak
 phpstan*
-<<<<<<< HEAD
-=======
 # BMAD stories/docs named phpstan-* must remain trackable
 !docs/**/phpstan*.md
 !docs/**/phpstan*.story.md
@@ -312,7 +283,6 @@ docs/**/backup/
 docs/backups/
 docs/**/backups/
 .docs-archive/
->>>>>>> laraxot/dev
 phpunit.xml
 phpunit.xml.dist
 # --- Project scratch ---
@@ -345,7 +315,4 @@ docs/visual-comparison/
 ruvector.db
 node_modules/
 vendor/
-<<<<<<< HEAD
-=======
 .github/discussions-queue/
->>>>>>> laraxot/dev

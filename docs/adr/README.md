@@ -7,21 +7,12 @@ tags: [adr, decisioni, notify]
 created: 2026-11-18
 updated: 2026-11-26
 qmd: "Notify adr architecture decision records madr formato"
-<<<<<<< HEAD
-=======
 decision-makers: [team back office]
->>>>>>> laraxot/dev
 ---
 
 # ADR del modulo Notify
 
-<<<<<<< HEAD
-Il **perche'** delle scelte di Notify: una decisione per file, con le alternative scartate. Il nome del file e' `NNNN-argomento` in
-kebab-case (prefisso numerico del formato harness MADR), senza date (la data sta nella frontmatter). Formato e regole:
-[ADR 0012 di Xot](../../../Xot/docs/adr/0012-behavioral-contract-governance.md) e
-=======
 Il **perche'** delle scelte di Notify: una decisione per file, con le alternative scartate. Il nome del file e' `NNNN-argomento` in kebab-case (prefisso numerico del formato harness MADR), senza date (la data sta nella frontmatter). Formato e regole:
->>>>>>> laraxot/dev
 [ADR di Xot](../../../Xot/docs/adr/README.md). Elenco con stato: [index.md](index.md).
 
 Quando leggerli: prima di aggiungere un webhook o un fornitore (email, SMS), di far scrivere al modulo dati che appartengono al
@@ -40,12 +31,8 @@ Le decisioni si verificano contro codice e test correnti. Una modifica sostanzia
 
 Frontmatter: `title`, `type: decision`, `status` (`proposed` | `accepted` | `superseded` | `deprecated`), `created`, `updated`,
 `decision-makers` (facoltativo), `module`, `qmd`, `issues`. Template: [0000-template.md](0000-template.md) (copia locale di
-<<<<<<< HEAD
-`Modules/Xot/docs/adr/0000-template.md`); guard: `Modules/Xot/tests/Unit/Docs/PackagesHaveContractsAndAdrTest.php`.
-=======
 `Modules/Xot/docs/adr/0000-template.md`); guard:
 `Modules/Xot/tests/Unit/Docs/PackagesHaveContractsAndAdrTest.php`.
->>>>>>> laraxot/dev
 
 ```markdown
 ---
@@ -108,11 +95,7 @@ ADR: 4. Con conferma automatica (test o comando eseguibile da `laravel/`): 3. AD
 
 ## Decisioni precedenti (formato libero, non ancora ADR)
 
-<<<<<<< HEAD
-- [Consolidamento migrazioni notification_logs](../wiki/decisions/notification-logs-migration-consolidation.md) — lo schema del modello `NotificationLog` vince sulle due migrazioni duplicate.
-=======
 - [Consolidamento migrazioni notification_logs](../wiki/decisions/notification-logs-migration-consolidation.md) — lo schema del modello `NotificationLog` vince sulle due migrazioni duplicate
->>>>>>> laraxot/dev
 - [Consolidamento delle Action SMS](../wiki/index.md) — nota deprecata.
 - [Consolidamento delle Action SMS (copia con trattino finale)](../wiki/index.md) — nota deprecata.
 ## Harness minimo: ownership, evidenza e recupero (2026-11-27)
