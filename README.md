@@ -27,7 +27,21 @@ lo installa e decide quali canali abilitare, quali template usare e come
 personalizzare testi e layout. Il branding, i ruoli e la configurazione restano
 nell'app ospite.
 
-# Cosa fa
+<!--
+  Qui c'era lo screenshot della pagina Test SMTP, incorporato da
+  raw.githubusercontent.com. Rimosso, e non va rimesso: mostrava il form compilato con
+  la configurazione in uso, password compresa, e questo README e' la vetrina di un
+  repository pubblico. Ha esposto le credenziali di un account Mailtrap
+  (base_quaeris_fila5#284). Se serve un'immagine in vetrina, va fatta su una
+  configurazione finta, non su quella di un server reale.
+-->
+
+[![PHP](https://img.shields.io/badge/PHP-%5E8.4-777BB4.svg)](composer.json)
+[![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20.svg)](https://laravel.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contribuire)
+
+## Cosa fa
 
 - **Notifiche multi-canale** — email, SMS, WhatsApp, Telegram e push FCM
   (Firebase Cloud Messaging), attivabili singolarmente.
