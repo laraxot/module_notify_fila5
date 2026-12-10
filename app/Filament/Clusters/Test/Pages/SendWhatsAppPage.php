@@ -35,8 +35,6 @@ class SendWhatsAppPage extends XotBasePage
 
     protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-chat-bubble-left-right';
 
-    protected string $view = 'notify::filament.pages.send-whatsapp';
-
     protected static ?string $cluster = Test::class;
 
     /**

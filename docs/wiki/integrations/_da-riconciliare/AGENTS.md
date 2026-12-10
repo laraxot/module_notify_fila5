@@ -2,12 +2,12 @@
 qmd: "Agents"
 issues: []
 discussions: []
-title: "Agents"
+title: "Project Agents (Modular)"
 module: notify
 type: integration
 tags: [integrations, modules, notify]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-12-03
 ---
 
 # Project Agents (Modular)
@@ -89,8 +89,13 @@ docs/
 ---
 **See also:**
 - [CLAUDE.md](./CLAUDE.md)
-- [qwen.md](./qwen.md)
-- [gemini.md](./gemini.md)
+- [qwen.md](./qwen.md) e [qwen-2.md](./qwen-2.md)
+- [gemini.md](./gemini.md) e [gemini-2.md](./gemini-2.md)
+
+Le varianti `-2` esistono tutte e quattro sul disco (138/108 righe per qwen,
+79/59 per gemini): questo file le elenca entrambe perche' nessuno dei due
+elenchi era sbagliato, non perche' servano entrambe. Sono duplicati parcheggiati
+in questa cartella, ed e' quello che `_da-riconciliare` vuol dire.
 
 *Ultimo aggiornamento: Aprile 2026*
 

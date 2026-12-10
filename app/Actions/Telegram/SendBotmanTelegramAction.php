@@ -20,12 +20,12 @@ use function Safe\json_encode;
  * @see docs/contracts/send-botman-telegram-action.md
  *
  * @contract docs/contracts/send-botman-telegram-action.md
+ *
+ * @see Modules/Xot/docs/adr/0046-contracts-suffix-contract-not-interface.md
  */
 final class SendBotmanTelegramAction implements TelegramProviderActionContract
 {
     use QueueableAction;
-
-    protected bool $debug;
 
     protected int $timeout;
 
@@ -58,7 +58,6 @@ final class SendBotmanTelegramAction implements TelegramProviderActionContract
         /** @var string|null $parseMode */
         $parseMode = config('telegram.parse_mode');
         $this->parseMode = $parseMode;
-        $this->debug = (bool) config('telegram.debug', false);
         $this->timeout = app(SafeIntCastAction::class)
             ->execute(config('telegram.timeout'), 30);
     }

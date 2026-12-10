@@ -11,6 +11,8 @@ updated: 2026-11-26
 qmd: "notify notifications mail push sms templates queue module documentation"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/84"
+discussions:
+  - "https://github.com/laraxot/module_notify_fila5/discussions/69"
 related:
   - "./docs/"
 sources: []
@@ -25,7 +27,6 @@ lo installa e decide quali canali abilitare, quali template usare e come
 personalizzare testi e layout. Il branding, i ruoli e la configurazione restano
 nell'app ospite.
 
-<<<<<<< .merge_file_2vHd59
 <!--
   Qui c'era lo screenshot della pagina Test SMTP, incorporato da
   raw.githubusercontent.com. Rimosso, e non va rimesso: mostrava il form compilato con
@@ -35,8 +36,6 @@ nell'app ospite.
   configurazione finta, non su quella di un server reale.
 -->
 
-=======
->>>>>>> .merge_file_rCuENq
 [![PHP](https://img.shields.io/badge/PHP-%5E8.4-777BB4.svg)](composer.json)
 [![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20.svg)](https://laravel.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)

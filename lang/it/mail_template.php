@@ -228,6 +228,8 @@ return [
         ],
         'create' => [
             'icon' => 'create',
+            'label' => 'Nuovo template',
+            'tooltip' => 'Nuovo template',
         ],
         'createAnother' => [
             'icon' => 'createAnother',
@@ -284,6 +286,6 @@ return [
     'model' => [
         'label' => 'mail template.model',
     ],
-    'label' => 'Mail Template',
-    'plural_label' => 'Mail Template (Plurale)',
+    'label' => 'Template email',
+    'plural_label' => 'Template email',
 ];

@@ -58,8 +58,8 @@ return [
         'success' => 'SMS inviato con successo',
         'error' => 'Si è verificato un errore durante l\'invio dell\'SMS',
     ],
-    'label' => 'Sms',
-    'plural_label' => 'Sms (Plurale)',
+    'label' => 'SMS',
+    'plural_label' => 'SMS',
     'form' => [
         'to' => [
             'label' => 'Destinatario',

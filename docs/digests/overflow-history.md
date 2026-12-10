@@ -26386,23 +26386,14 @@ https://medium.com/@azishapidin/test-laravel-smtp-mail-via-tinker-cec59999214
 
 # Test smtp page
 
-<<<<<<< .merge_file_xZgWBb
-> Screenshot rimossi (base_quaeris_fila5#284): mostravano la configurazione SMTP in
-> uso, password compresa.
+> Screenshot rimossi (base_quaeris_fila5#284): mostravano la configurazione SMTP in uso,
+> password compresa. Non vanno rifatti.
 
-=======
->>>>>>> .merge_file_IaNGMW
 E' possibile testare una qualsiasi configurazione smtp tramite la questa pagina di test.
 
 Il sistema rileverà in automatico la configurazione di default — tranne la password, che
 va digitata — ma si potrà benissimo cambiarla in modo da provarne altre.
 
-<<<<<<< .merge_file_xZgWBb
-=======
-> Screenshot rimossi (base_quaeris_fila5#284): mostravano la configurazione SMTP in uso,
-> password compresa. Non vanno rifatti.
-
->>>>>>> .merge_file_IaNGMW
 ### Versione HEAD
 
 Inseriti le varie impostazioni, si potrà verificare il funzionamento di una determinata configurazione email.

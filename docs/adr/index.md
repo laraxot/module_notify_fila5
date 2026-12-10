@@ -4,9 +4,12 @@ type: index
 module: Notify
 status: active
 updated: 2026-11-26
+qmd: "Notify adr index stato decisioni"
 ---
 
 # Indice degli ADR — Notify
+
+Stato letto dalla frontmatter di ciascun file. Formato e regole: [README.md](README.md).
 
 | ADR | Stato | Perché | Conferma |
 |---|---|---|---|

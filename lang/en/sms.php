@@ -16,7 +16,7 @@ return [
         ],
         'label' => 'Send SMS',
         'icon' => 'heroicon-o-device-phone-mobile',
-        'sort' => '10',
+        'sort' => 10,
     ],
     'fields' => [
         'to' => [
@@ -48,6 +48,7 @@ return [
         'plivo' => 'Plivo',
         'gammu' => 'Gammu',
         'netfun' => 'Netfun',
+        'agiletelecom' => 'Agile Telecom',
     ],
     'actions' => [
         'send' => 'Send SMS',
@@ -57,8 +58,8 @@ return [
         'success' => 'SMS sent successfully',
         'error' => 'An error occurred while sending the SMS',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'SMS',
+    'plural_label' => 'SMS',
     'form' => [
         'to' => [
             'label' => 'Recipient',

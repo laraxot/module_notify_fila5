@@ -163,12 +163,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'New Template',
+            'label' => 'New template',
             'modal' => [
                 'heading' => 'Create Email Template',
                 'description' => 'Enter the details for the new email template',
                 'submit' => 'Create',
             ],
+            'tooltip' => 'New template',
         ],
         'edit' => [
             'label' => 'Edit',
@@ -285,6 +286,6 @@ return [
     'model' => [
         'label' => 'mail template.model',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Mail template',
+    'plural_label' => 'Mail templates',
 ];

@@ -35,8 +35,6 @@ class SendNetfunSmsPage extends XotBasePage
 
     protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-device-phone-mobile';
 
-    protected string $view = 'notify::filament.pages.send-sms';
-
     protected static ?string $cluster = Test::class;
 
     /**

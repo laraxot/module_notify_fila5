@@ -37,8 +37,6 @@ class SendTelegramPage extends XotBasePage
 
     protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-paper-airplane';
 
-    protected string $view = 'notify::filament.pages.send-telegram';
-
     protected static ?string $cluster = Test::class;
 
     public function mount(): void

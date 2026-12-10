@@ -12,8 +12,6 @@ use Modules\Xot\Filament\Schemas\Components\XotBaseSection;
 
 class ContactSection extends XotBaseSection
 {
-    // protected string $view = 'filament-forms::components.group';
-
     protected bool $disableLiveUpdates = false;
 
     protected function setUp(): void

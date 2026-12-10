@@ -36,7 +36,6 @@ class SendEmail extends XotBasePage
 
     protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-paper-airplane';
 
-    protected string $view = 'notify::filament.pages.send-email';
 
     protected static ?string $cluster = Test::class;
 

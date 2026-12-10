@@ -14,6 +14,8 @@ use Webmozart\Assert\Assert;
  *
  * Questa factory centralizza la logica di selezione del driver Telegram
  * e la creazione dell'azione corrispondente, seguendo il pattern Factory.
+ *
+ * @see Modules/Xot/docs/adr/0046-contracts-suffix-contract-not-interface.md
  */
 final class TelegramActionFactory
 {

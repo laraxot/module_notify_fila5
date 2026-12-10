@@ -19,12 +19,12 @@ use function Safe\json_decode;
  * @see docs/contracts/send-360dialog-whatsapp-action.md
  *
  * @contract docs/contracts/send-360dialog-whatsapp-action.md
+ *
+ * @see Modules/Xot/docs/adr/0046-contracts-suffix-contract-not-interface.md
  */
 final class Send360dialogWhatsAppAction implements WhatsAppProviderActionContract
 {
     use QueueableAction;
-
-    protected bool $debug;
 
     protected int $timeout;
 
@@ -51,7 +51,6 @@ final class Send360dialogWhatsAppAction implements WhatsAppProviderActionContrac
         $this->apiKey = $apiKey;
 
         // Parametri a livello di root
-        $this->debug = (bool) config('whatsapp.debug', false);
         $this->timeout = app(SafeIntCastAction::class)
             ->execute(config('whatsapp.timeout'), 30);
     }

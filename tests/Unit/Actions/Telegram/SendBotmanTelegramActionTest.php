@@ -70,13 +70,6 @@ describe('SendBotmanTelegramAction', function () {
         Assert::assertArrayHasKey('Spatie\QueueableAction\QueueableAction', $traits);
     });
 
-    it('has protected debug property', function () {
-        $reflection = new \ReflectionClass(SendBotmanTelegramAction::class);
-        $property = $reflection->getProperty('debug');
-
-        Assert::assertTrue($property->isProtected());
-    });
-
     it('has protected timeout property', function () {
         $reflection = new \ReflectionClass(SendBotmanTelegramAction::class);
         $property = $reflection->getProperty('timeout');
