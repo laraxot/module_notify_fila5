@@ -16,6 +16,13 @@ use Modules\Xot\Contracts\ProfileContract;
 use Spatie\MediaLibrary\MediaCollections\Models\Collections\MediaCollection;
 
 /**
+<<<<<<< HEAD
+=======
+ * Persisted delivery record for a Notify channel.
+ *
+ * @see Modules/Notify/docs/contracts/notification-manager.md
+ *
+>>>>>>> laraxot/dev
  * @property-read ProfileContract|null $creator
  * @property-read ProfileContract|null $deleter
  * @property-read MediaCollection<int, Media> $media
@@ -29,6 +36,11 @@ use Spatie\MediaLibrary\MediaCollections\Models\Collections\MediaCollection;
  * @method static Builder<static>|NotificationLog newModelQuery()
  * @method static Builder<static>|NotificationLog newQuery()
  * @method static Builder<static>|NotificationLog query()
+<<<<<<< HEAD
+=======
+ * @method static Builder<static>|NotificationLog where(string $column, mixed $operator = null, mixed $value = null, string $boolean = 'and')
+ * @method static NotificationLog|null find(mixed $id, array<int, string>|string $columns = ['*'])
+>>>>>>> laraxot/dev
  * @method static Builder<static>|NotificationLog withStatus(NotificationLogStatusEnum $status)
  *
  * @property string $id

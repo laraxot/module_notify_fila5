@@ -40,7 +40,10 @@ class BuildMailMessageAction
 
         /** @var NotifyThemeData $theme */
         $theme = app(Get::class)->execute($name, $type, $view_params);
+<<<<<<< HEAD
         /** @var view-string $view_html */
+=======
+>>>>>>> laraxot/dev
         $view_html = 'notify::email';
         // Senza questo fallback il mittente puo' essere null (NotifyThemeData::$from_email e'
         // ?string e view_params puo' non avere la chiave), e MailMessage::from() vuole una string:

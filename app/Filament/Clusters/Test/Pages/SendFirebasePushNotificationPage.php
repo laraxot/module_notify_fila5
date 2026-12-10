@@ -25,6 +25,10 @@ use Modules\Xot\Filament\Traits\SuperAdminOnlyTrait;
 
 /**
  * @property Schema $pushForm
+<<<<<<< HEAD
+=======
+ * @see ../../../../../docs/contracts/send-firebase-push-notification-page.md
+>>>>>>> laraxot/dev
  */
 class SendFirebasePushNotificationPage extends XotBasePage
 {
@@ -33,7 +37,10 @@ class SendFirebasePushNotificationPage extends XotBasePage
     /** @var array<string, mixed>|null */
     public ?array $pushData = [];
 
+<<<<<<< HEAD
     protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-bell-alert';
+=======
+>>>>>>> laraxot/dev
 
     protected static ?string $cluster = Test::class;
 

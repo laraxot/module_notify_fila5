@@ -6,6 +6,10 @@ return [
     'navigation' => [
         'label' => 'Invio Push Notification',
         'group' => 'Notifiche',
+<<<<<<< HEAD
+=======
+        'icon' => 'heroicon-o-bell-alert',
+>>>>>>> laraxot/dev
     ],
     'label' => 'Send Firebase Push Notification',
     'plural_label' => 'Send Firebase Push Notification (Plurale)',

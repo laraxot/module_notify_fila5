@@ -25,6 +25,10 @@ use Modules\Xot\Filament\Traits\SuperAdminOnlyTrait;
 
 /**
  * @property Schema $smsForm
+<<<<<<< HEAD
+=======
+ * @see ../../../../../docs/contracts/send-netfun-sms-page.md
+>>>>>>> laraxot/dev
  */
 class SendNetfunSmsPage extends XotBasePage
 {
@@ -33,7 +37,10 @@ class SendNetfunSmsPage extends XotBasePage
     /** @var array<string, mixed>|null */
     public ?array $smsData = [];
 
+<<<<<<< HEAD
     protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-device-phone-mobile';
+=======
+>>>>>>> laraxot/dev
 
     protected static ?string $cluster = Test::class;
 

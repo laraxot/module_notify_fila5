@@ -25,6 +25,19 @@ decision-makers: [team back office]
 
 ## Driver della decisione
 
+<<<<<<< HEAD
+=======
+- Notify non conosce i modelli di dominio dei progetti che lo usano: una tabella di esiti
+  dentro il modulo sarebbe un dato orfano.
+- Il webhook deve restare leggero e non bloccare il fornitore: nessuna scrittura DB.
+
+## Alternative scartate
+
+- Tabella degli esiti nel modulo: dati personali conservati senza che il modulo sappia per quanto e perché; e il progetto dovrebbe
+  comunque ricollegarli al suo dominio.
+- Aggiornare direttamente i modelli del progetto: Notify dipenderebbe dai moduli di dominio.
+
+>>>>>>> laraxot/dev
 - Notify non conosce i modelli di dominio dei progetti che lo usano: una tabella di esiti dentro il modulo sarebbe un dato orfano.
 - Il webhook deve restare leggero e non bloccare il fornitore: nessuna scrittura DB.
 

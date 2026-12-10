@@ -29,6 +29,10 @@ use function Safe\json_encode;
 
 /**
  * @property Schema $notificationForm
+<<<<<<< HEAD
+=======
+ * @see ../../../../../docs/contracts/send-push-notification-page.md
+>>>>>>> laraxot/dev
  */
 class SendPushNotification extends XotBasePage
 {
@@ -40,7 +44,10 @@ class SendPushNotification extends XotBasePage
     public ?array $notificationData = [];
 
     // protected static ?string $navigationIcon = 'heroicon-o-envelope';
+<<<<<<< HEAD
     protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-paper-airplane';
+=======
+>>>>>>> laraxot/dev
 
 
     protected static ?string $cluster = Test::class;

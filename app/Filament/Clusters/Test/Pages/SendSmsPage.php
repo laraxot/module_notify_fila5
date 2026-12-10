@@ -27,6 +27,10 @@ use Webmozart\Assert\Assert;
 
 /**
  * @property Schema $smsForm
+<<<<<<< HEAD
+=======
+ * @see ../../../../../docs/contracts/send-sms-page.md
+>>>>>>> laraxot/dev
  */
 class SendSmsPage extends XotBasePage
 {
@@ -35,7 +39,10 @@ class SendSmsPage extends XotBasePage
     /** @var array<string, mixed>|null */
     public ?array $smsData = [];
 
+<<<<<<< HEAD
     protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-device-phone-mobile';
+=======
+>>>>>>> laraxot/dev
 
     protected static ?string $cluster = Test::class;
 

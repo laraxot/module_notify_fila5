@@ -40,7 +40,15 @@ jobs:
     outputs:
       changed: ${{ steps.changes.outputs.changed }}
       modules: ${{ steps.changes.outputs.modules }}
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+    
+=======
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
@@ -79,7 +87,15 @@ jobs:
       matrix:
         module: ${{ fromJson(format('[{0}]', needs.detect-changes.outputs.modules)) }}
       fail-fast: false
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+    
+=======
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
@@ -107,12 +123,32 @@ jobs:
         run: |
           MODULE_PATH="${{ inputs.module-path }}/${{ matrix.module }}"
           LAST_TAG=$(git describe --tags --abbrev=0 --match "${{ inputs.tag-prefix }}${{ matrix.module }}-*" HEAD~1 2>/dev/null || echo "")
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+          
+=======
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
           if [ -z "$LAST_TAG" ]; then
             COMMIT_RANGE="HEAD"
           else
             COMMIT_RANGE="${LAST_TAG}..HEAD"
           fi
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+          
+          cat > MODULE_CHANGELOG.md << EOF
+          ## 🚀 ${{ matrix.module }} v${{ steps.calculate-version.outputs.version-string }}
+          
+          ### 📋 Changes in this release
+          EOF
+          
+=======
+>>>>>>> laraxot/dev
 
           cat > MODULE_CHANGELOG.md << EOF
           ## 🚀 ${{ matrix.module }} v${{ steps.calculate-version.outputs.version-string }}
@@ -120,11 +156,23 @@ jobs:
           ### 📋 Changes in this release
           EOF
 
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
           # Get changes specific to this module
           git log $COMMIT_RANGE --pretty=format:"%h %s" -- "$MODULE_PATH" | while read -r commit; do
             commit_hash=$(echo "$commit" | cut -d' ' -f1)
             commit_msg=$(echo "$commit" | cut -d' ' -f2-)
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+            
+=======
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
             if echo "$commit_msg" | grep -q "^feat"; then
               echo "✨ **$commit_msg**" >> MODULE_CHANGELOG.md
             elif echo "$commit_msg" | grep -q "^fix"; then
@@ -135,25 +183,59 @@ jobs:
               echo "🔧 **$commit_msg**" >> MODULE_CHANGELOG.md
             fi
           done
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+          
+          # Add module information
+          cat >> MODULE_CHANGELOG.md << EOF
+          
+=======
+>>>>>>> laraxot/dev
 
           # Add module information
           cat >> MODULE_CHANGELOG.md << EOF
 
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
           ### 📦 Module Information
           - **Module**: ${{ matrix.module }}
           - **Path**: $MODULE_PATH
           - **Version Tag**: ${{ inputs.tag-prefix }}${{ matrix.module }}-${{ steps.calculate-version.outputs.version-string }}
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+          
+          ### 🔗 Dependencies
+          EOF
+          
+=======
+>>>>>>> laraxot/dev
 
           ### 🔗 Dependencies
           EOF
 
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
           # Check for dependencies if composer.json exists
           if [ -f "$MODULE_PATH/composer.json" ]; then
             echo "```json" >> MODULE_CHANGELOG.md
             cat "$MODULE_PATH/composer.json" | jq '.require // {}' >> MODULE_CHANGELOG.md 2>/dev/null || echo "{}" >> MODULE_CHANGELOG.md
             echo "```" >> MODULE_CHANGELOG.md
           fi
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+          
+=======
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
           echo "changelog<<EOF" >> $GITHUB_OUTPUT
           cat MODULE_CHANGELOG.md >> $GITHUB_OUTPUT
           echo "EOF" >> $GITHUB_OUTPUT
@@ -178,7 +260,15 @@ jobs:
         run: |
           MODULE_PATH="${{ inputs.module-path }}/${{ matrix.module }}"
           VERSION="${{ steps.calculate-version.outputs.version-string }}"
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+          
+=======
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
           # Update module version in composer.json if it exists
           if [ -f "$MODULE_PATH/composer.json" ]; then
             # Update version field or add it
@@ -189,10 +279,23 @@ jobs:
               sed -i "1a\    \"version\": \"$VERSION\"," "$MODULE_PATH/composer.json"
             fi
           fi
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+          
+          # Create module VERSION file
+          echo "$VERSION" > "$MODULE_PATH/VERSION"
+          
+=======
+>>>>>>> laraxot/dev
 
           # Create module VERSION file
           echo "$VERSION" > "$MODULE_PATH/VERSION"
 
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
           # Commit changes
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
@@ -204,6 +307,18 @@ jobs:
         if: ${{ github.event_name == 'push' }}
         run: |
           MODULE_PATH="${{ inputs.module-path }}/${{ matrix.module }}"
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+          
+          # Create roadmap from issues and TODOs
+          cat > "$MODULE_PATH/ROADMAP.md" << EOF
+          # 🗺️ ${{ matrix.module }} Roadmap
+          
+          This roadmap outlines the planned development and improvements for the ${{ matrix.module }} module.
+          
+=======
+>>>>>>> laraxot/dev
 
           # Create roadmap from issues and TODOs
           cat > "$MODULE_PATH/ROADMAP.md" << EOF
@@ -211,32 +326,84 @@ jobs:
 
           This roadmap outlines the planned development and improvements for the ${{ matrix.module }} module.
 
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
           ## 📊 Current Status
           - **Current Version**: ${{ steps.calculate-version.outputs.version-string }}
           - **Last Updated**: $(date +%Y-%m-%d)
           - **Maintainer**: ${{ github.repository_owner }}
+<<<<<<< HEAD
 
           ## 🎯 Upcoming Features
 
+=======
+<<<<<<< HEAD
+          
+          ## 🎯 Upcoming Features
+          
+=======
+
+          ## 🎯 Upcoming Features
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
           ### Priority: High
           - Feature improvements based on user feedback
           - Performance optimizations
           - Security enhancements
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+          
+=======
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
           ### Priority: Medium
           - Documentation improvements
           - Test coverage expansion
           - Code quality enhancements
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+          
+          ### Priority: Low
+          - Dependency updates
+          - Code refactoring
+          
+=======
+>>>>>>> laraxot/dev
 
           ### Priority: Low
           - Dependency updates
           - Code refactoring
 
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
           ## 📝 Development Notes
           - This module follows semantic versioning
           - Breaking changes will increment major version
           - New features will increment minor version
           - Bug fixes will increment patch version
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+          
+          ## 🤝 Contributing
+          Please see [CONTRIBUTING.md](../../CONTRIBUTING.md) for guidelines on contributing to this module.
+          Please see [CONTRIBUTING.md](../../docs/contributing-2.md) for guidelines on contributing to this module.
+          
+          ---
+          *This roadmap is automatically updated on each release.*
+          EOF
+          
+=======
+>>>>>>> laraxot/dev
 
           ## 🤝 Contributing
           Please see [CONTRIBUTING.md](../../CONTRIBUTING.md) for guidelines on contributing to this module.
@@ -246,6 +413,10 @@ jobs:
           *This roadmap is automatically updated on each release.*
           EOF
 
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add "$MODULE_PATH/ROADMAP.md"
@@ -256,7 +427,15 @@ jobs:
     needs: [detect-changes, release-module]
     if: needs.detect-changes.outputs.changed == 'true' && github.event_name == 'push'
     runs-on: ubuntu-latest
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+    
+=======
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
@@ -268,6 +447,20 @@ jobs:
       - name: Update global changelog
         run: |
           echo "Updating global changelog with module releases..."
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+          
+          # Add to global CHANGELOG.md
+          cat >> CHANGELOG.md << EOF
+          
+          ## 📦 Module Releases - $(date +%Y-%m-%d)
+          
+          The following modules were updated in this release:
+          EOF
+          
+=======
+>>>>>>> laraxot/dev
 
           # Add to global CHANGELOG.md
           cat >> CHANGELOG.md << EOF
@@ -277,14 +470,34 @@ jobs:
           The following modules were updated in this release:
           EOF
 
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
           # List all released modules
           IFS=' ' read -ra MODULE_ARRAY <<< "${{ needs.detect-changes.outputs.modules }}"
           for module in "${MODULE_ARRAY[@]}"; do
             echo " - **$module**: Latest version released" >> CHANGELOG.md
           done
+<<<<<<< HEAD
 
+=======
+<<<<<<< HEAD
+          
+=======
+
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add CHANGELOG.md
           git commit -m "docs: update global changelog with module releases [skip ci]" || true
+<<<<<<< HEAD
           git push
+=======
+<<<<<<< HEAD
+          git push
+=======
+          git push
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev

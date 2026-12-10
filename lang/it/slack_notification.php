@@ -6,6 +6,10 @@ return [
     'navigation' => [
         'label' => 'Slack Notification',
         'group' => 'Notifiche',
+<<<<<<< HEAD
+=======
+        'icon' => 'heroicon-o-paper-airplane',
+>>>>>>> laraxot/dev
     ],
     'label' => 'Slack Notification',
     'plural_label' => 'Slack Notification (Plurale)',

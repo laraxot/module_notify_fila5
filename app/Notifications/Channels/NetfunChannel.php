@@ -8,6 +8,15 @@ use Modules\Notify\Actions\SMS\SendNetfunSMSAction;
 use Modules\Notify\Contracts\CanThemeNotificationContract;
 use Modules\Notify\Notifications\ThemeNotification;
 
+<<<<<<< HEAD
+=======
+/**
+ * Sends themed notifications through Netfun.
+ *
+ * @see ../../../../docs/contracts/send-netfun-sms-action.md
+ */
+
+>>>>>>> laraxot/dev
 class NetfunChannel
 {
     /**

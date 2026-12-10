@@ -4,11 +4,24 @@ type: analysis
 status: active
 module: Notify
 created: 2026-11-18
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+updated: 2026-11-18
+related:
+  - ./email-setup.md
+  - ./DELIVERABILITY-INDEX.md
+=======
+>>>>>>> laraxot/dev
 updated: 2026-11-23
 updated: 2026-11-18
 related:
   - ./email-setup.md
   - ./deliverability-index.md
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - ./best-practices.md
 qmd: "mailjet sinch email transazionali send api v3.1 webhook event api sandbox spf dkim dmarc gdpr ue laravel mailer symfony mailjet-mailer"
 ---

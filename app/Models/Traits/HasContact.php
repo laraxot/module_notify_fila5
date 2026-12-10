@@ -21,6 +21,12 @@ use Modules\Notify\Enums\ContactTypeEnum;
  * essere documentata. Via anche la soppressione phpstan di trait.unused che stava qui: il trait e'
  * usato da tests/Fixtures/HasContactDummyModel ed e' coperto da
  * tests/Unit/Models/Traits/HasContactTest.
+<<<<<<< HEAD
+=======
+ *
+ * @see Modules\Notify\Enums\ContactTypeEnum
+ * @see Modules\Notify\tests\Unit\Models\Traits\HasContactTest.php
+>>>>>>> laraxot/dev
  */
 trait HasContact
 {

@@ -9,6 +9,15 @@ use Illuminate\Notifications\Notification;
 use Modules\Notify\Actions\SMS\SendNetfunSMSAction;
 use Modules\Notify\Datas\SmsData;
 
+<<<<<<< HEAD
+=======
+/**
+ * Delivers notifications through the Netfun SMS provider.
+ *
+ * @see ../docs/contracts/send-netfun-sms-action.md
+ */
+
+>>>>>>> laraxot/dev
 class NetfunChannel
 {
     /**
