@@ -14,12 +14,15 @@ use Illuminate\Database\Eloquent\Model;
 use Modules\Notify\Filament\Forms\Components\HtmlLayoutPathSelect;
 use Modules\Xot\Filament\Resources\Schemas\XotBaseResourceForm;
 
+<<<<<<< HEAD
+=======
 /**
  * Form schema for database-backed mail templates.
  *
  * @see ../../../../../../docs/factory.md
  */
 
+>>>>>>> laraxot/dev
 class MailTemplateForm extends XotBaseResourceForm
 {
     /**
@@ -27,6 +30,10 @@ class MailTemplateForm extends XotBaseResourceForm
      */
     public function getFormSchema(): array
     {
+<<<<<<< HEAD
+        /** @var view-string $paramsBadgesView */
+=======
+>>>>>>> laraxot/dev
         $paramsBadgesView = 'notify::filament.components.params-badges';
 
         return [

@@ -1,4 +1,8 @@
 <<<<<<< HEAD
+# Notify
+
+=======
+<<<<<<< HEAD
 ---
 title: "README"
 type: note
@@ -349,10 +353,13 @@ Maintain professional communication at all times.
 # Notify
 
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
 <p align="center">
   <strong>Laravel module</strong><br>
   <a href="https://github.com/laraxot/module_notify_fila5"><code>laraxot/module_notify_fila5</code></a>
 </p>
+<<<<<<< HEAD
+=======
 <<<<<<< HEAD
 [![PHP](https://img.shields.io/badge/PHP-%3E%3D8.4-777BB4?logo=php&logoColor=white)](https://www.php.net/)<br>
 [![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white)](https://laravel.com/)<br>
@@ -374,6 +381,7 @@ Sviluppo sul branch `dev`; apri una issue riproducibile o una proposta, collega 
 - [Wiki](https://github.com/laraxot/module_notify_fila5/wiki)
 > Le guide descrivono capacità riusabili; URL, ruoli e flussi effettivi possono essere ridefiniti dall'applicazione che installa il pacchetto.
 =======
+>>>>>>> laraxot/dev
 
 [![PHP](https://img.shields.io/badge/PHP-%5E8.4-777BB4?logo=php&logoColor=white)](https://www.php.net/)
 [![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white)](https://laravel.com/)
@@ -403,5 +411,9 @@ Sviluppo sul branch `dev`; apri una issue riproducibile o una proposta, collega 
 
 Le pagine di lavoro sulla conversione Design Comuni (issue, discussioni, prassi di tracciamento) stanno in [design-comuni-issue-tracking.md](design-comuni-issue-tracking.md) e [DESIGN_COMUNI_CONVERSION.md](DESIGN_COMUNI_CONVERSION.md).
 
+<<<<<<< HEAD
 > Le guide descrivono capacità riusabili; URL, ruoli e flussi effettivi possono essere ridefiniti dall'applicazione che installa il pacchetto.
+=======
+> Le guide descrivono capacità riusabili; URL, ruoli e flussi effettivi possono essere ridefiniti dall'applicazione che installa il pacchetto.
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev

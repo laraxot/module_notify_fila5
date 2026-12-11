@@ -19,10 +19,13 @@ use Spatie\Sluggable\SlugOptions;
 use Spatie\Translatable\HasTranslations;
 
 /**
+<<<<<<< HEAD
+=======
  * Database-backed template consumed by Spatie's mail-template mailable.
  *
  * @see Modules/Notify/docs/contracts/get-mail-layout-action.md
  *
+>>>>>>> laraxot/dev
  * @property-read list<string> $translatable_columns_from
  * @property-read array<string, mixed> $variables
  * @property-read array<string, array<string, mixed>> $translations
@@ -31,9 +34,12 @@ use Spatie\Translatable\HasTranslations;
  * @method static Builder<static>|MailTemplate newModelQuery()
  * @method static Builder<static>|MailTemplate newQuery()
  * @method static Builder<static>|MailTemplate query()
+<<<<<<< HEAD
+=======
  * @method static Builder<static>|MailTemplate where(string $column, mixed $operator = null, mixed $value = null, string $boolean = 'and')
  * @method static MailTemplate firstOrCreate(array<string, mixed> $attributes = [], array<string, mixed> $values = [])
  * @method static MailTemplate updateOrCreate(array<string, mixed> $attributes = [], array<string, mixed> $values = [])
+>>>>>>> laraxot/dev
  * @method static Builder<static>|MailTemplate whereJsonContainsLocale(string $column, string $locale, ?mixed $value, string $operand = '=')
  * @method static Builder<static>|MailTemplate whereJsonContainsLocales(string $column, array<int, string> $locales, ?mixed $value, string $operand = '=')
  * @method static Builder<static>|MailTemplate whereLocale(string $column, string $locale)

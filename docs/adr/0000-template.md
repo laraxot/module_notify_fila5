@@ -37,5 +37,9 @@ Scelta: **<!-- opzione -->**, perché <!-- driver che la giustifica -->.
 
 ### Confirmation
 
+<<<<<<< HEAD
+<!-- Come si controlla che il codice rispetti la decisione: un test, un controllo automatico, una voce di revisione. -->
+=======
 <!-- Come si controlla che il codice rispetti la decisione: un test, un controllo automatico, una voce di revisione. -->
 <!-- Come si controlla che il codice rispetti la decisione: un test, un controllo automatico, una voce di revisione. -->
+>>>>>>> laraxot/dev

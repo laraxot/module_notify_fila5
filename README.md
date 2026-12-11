@@ -8,15 +8,21 @@ status: active
 tags: [notify, notifications, channels, templates]
 created: 2026-09-14
 <<<<<<< HEAD
+=======
+<<<<<<< HEAD
 updated: 2026-09-14
 qmd: "notify notifications mail push sms templates queue module documentation"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/68"
 =======
+>>>>>>> laraxot/dev
 updated: 2026-11-26
 qmd: "notify notifications mail push sms templates queue module documentation"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/84"
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 discussions:
   - "https://github.com/laraxot/module_notify_fila5/discussions/69"
@@ -25,6 +31,8 @@ related:
 sources: []
 ---
 
+<<<<<<< HEAD
+=======
 <<<<<<< HEAD
 # 📬 Notify
 
@@ -71,6 +79,7 @@ Le modifiche devono mantenere `declare(strict_types=1);` nel codice PHP, rispett
 
 **Modulo** `notify` · **Laraxot ecosystem** · **Project-agnostic**
 =======
+>>>>>>> laraxot/dev
 # Notify
 
 > **Notifiche multi-canale per applicazioni Laravel.**
@@ -135,4 +144,7 @@ l'issue di riferimento.
 ---
 
 **Modulo** `notify` · **Laraxot ecosystem** · package standalone per applicazioni Laravel
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev

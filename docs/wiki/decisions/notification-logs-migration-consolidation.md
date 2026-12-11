@@ -4,18 +4,26 @@ type: decision
 tags: [notify, migration, notification_logs, xotbasemigration, schema]
 created: 2026-07-22
 <<<<<<< HEAD
+updated: 2026-11-23
+=======
+<<<<<<< HEAD
 updated: 2026-07-22
 =======
 updated: 2026-11-23
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 qmd: "NotificationLog notification_logs migration consolidation XotBaseMigration duplicate"
 issues: []
 discussions: []
 related:
 <<<<<<< HEAD
+  - ../migrations/notifications-table-2.md
+=======
+<<<<<<< HEAD
   - ../migrations/notifications_table.md
 =======
   - ../migrations/notifications-table-2.md
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 ---
 

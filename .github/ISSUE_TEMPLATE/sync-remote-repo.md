@@ -122,9 +122,13 @@ ls -la bashscripts/git/subtrees/sync_remote_repo.sh
 
 - [ ] I've read `bashscripts/docs/git/sync-remote-repo-guide.md`
 <<<<<<< HEAD
+- [ ] I've checked `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
+=======
+<<<<<<< HEAD
 - [ ] I've checked `bashscripts/docs/git/sync_remote_repo_coordination.md`
 =======
 - [ ] I've checked `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [ ] I've searched existing issues
 

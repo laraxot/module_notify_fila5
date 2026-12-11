@@ -24,7 +24,10 @@ use Modules\Xot\Filament\Traits\SuperAdminOnlyTrait;
 
 /**
  * @property Schema $emailForm
+<<<<<<< HEAD
+=======
  * @see ../../../../../docs/contracts/send-email-page.md
+>>>>>>> laraxot/dev
  */
 class SendEmail extends XotBasePage
 {
@@ -35,6 +38,10 @@ class SendEmail extends XotBasePage
     /** @var array<string, mixed>|null */
     public ?array $emailData = [];
 
+<<<<<<< HEAD
+    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-paper-airplane';
+=======
+>>>>>>> laraxot/dev
 
 
     protected static ?string $cluster = Test::class;

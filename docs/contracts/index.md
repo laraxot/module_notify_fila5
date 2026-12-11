@@ -1,5 +1,7 @@
 ---
 <<<<<<< HEAD
+=======
+<<<<<<< HEAD
 title: "Indice contratti — Notify"
 type: index
 status: active
@@ -94,6 +96,7 @@ invarianti). Formato: [README.md](README.md); template: [_template.md](_template
 
 - [modelwithstatuscontract.md](modelwithstatuscontract.md) — rinvio a `Modules\Xot\Contracts\ModelWithStatusContract` (`type: note`).
 =======
+>>>>>>> laraxot/dev
 title: "INDEX — Notify"
 type: index
 status: active
@@ -114,4 +117,7 @@ Elenco operativo dei contract comportamentali del modulo Notify.
 | Gestione stati modello | [modelwithstatuscontract](modelwithstatuscontract.md) | `Modules\Xot\Contracts\ModelWithStatusContract` | NOTIFY-INV-1 |
 
 (End of file - total 16 lines)
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev

@@ -23,8 +23,11 @@ use Modules\Xot\Filament\Tables\Columns\XotBaseViewColumn;
  * @version 2.0 - REFACTOR COMPLETO
  *
  * @since 2025-01-06
+<<<<<<< HEAD
+=======
  *
  * @see ../../../../../docs/notification_channels_implementation.md
+>>>>>>> laraxot/dev
  */
 class ContactColumn extends XotBaseViewColumn
 {

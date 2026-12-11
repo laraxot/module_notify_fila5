@@ -380,6 +380,10 @@ GSD directories:
 
 ### Framework & Standards
 <<<<<<< HEAD
+- **Framework Rules**: `laravel/Modules/Geo/docs/root-md-files/claude.md` (comprehensive Laraxot guidelines, 38.7 KB)
+- **Code Quality**: `docs/CODE_QUALITY_STANDARDS.md` (standards & best practices)
+=======
+<<<<<<< HEAD
 - **Framework Rules**: `laravel/CLAUDE.md` (comprehensive Laraxot guidelines, 38.7 KB)
 - **Code Quality**: `docs/CODE_QUALITY_STANDARDS.md` (standards & best practices)
 - **Issue Tracking**: `.github/README.md` (Design Comuni project tracking)
@@ -387,6 +391,7 @@ GSD directories:
 =======
 - **Framework Rules**: `laravel/Modules/Geo/docs/root-md-files/claude.md` (comprehensive Laraxot guidelines, 38.7 KB)
 - **Code Quality**: `docs/CODE_QUALITY_STANDARDS.md` (standards & best practices)
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - **Issue Tracking**: `.github/design-comuni-issue-tracking.md` (Design Comuni project tracking)
 
@@ -435,9 +440,12 @@ This project supports **simultaneous work by multiple AI agents**. When working:
 ## 📞 When Stuck
 
 <<<<<<< HEAD
+=======
+<<<<<<< HEAD
 1. Check `.github/README.md` for issue tracking guidelines
 2. Review `laravel/CLAUDE.md` for detailed framework rules
 =======
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 1. Check `.github/design-comuni-issue-tracking.md` for issue tracking guidelines
 2. Review `laravel/Modules/Geo/docs/root-md-files/claude.md` for detailed framework rules

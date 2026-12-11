@@ -28,7 +28,10 @@ use Webmozart\Assert\Assert;
 
 /**
  * @property Schema $emailForm
+<<<<<<< HEAD
+=======
  * @see ../../../../../docs/contracts/send-spatie-email-page.md
+>>>>>>> laraxot/dev
  */
 class SendSpatieEmailPage extends XotBasePage
 {
@@ -37,6 +40,10 @@ class SendSpatieEmailPage extends XotBasePage
     /** @var array<string, mixed>|null */
     public ?array $emailData = [];
 
+<<<<<<< HEAD
+    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-paper-airplane';
+=======
+>>>>>>> laraxot/dev
 
     protected static ?string $cluster = Test::class;
 

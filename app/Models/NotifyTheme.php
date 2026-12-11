@@ -18,8 +18,11 @@ use Spatie\MediaLibrary\MediaCollections\Models\Collections\MediaCollection;
 /**
  * Modules\Notify\Models\NotifyTheme.
  *
+<<<<<<< HEAD
+=======
  * @see Modules/Notify/docs/contracts/notify-theme-get.md
  *
+>>>>>>> laraxot/dev
  * @method static NotifyThemeFactory factory($count = null, $state = [])
  *
  * @property-read ProfileContract|null $creator
@@ -32,8 +35,11 @@ use Spatie\MediaLibrary\MediaCollections\Models\Collections\MediaCollection;
  * @method static Builder<static>|NotifyTheme newModelQuery()
  * @method static Builder<static>|NotifyTheme newQuery()
  * @method static Builder<static>|NotifyTheme query()
+<<<<<<< HEAD
+=======
  * @method static Builder<static>|NotifyTheme where(string $column, mixed $operator = null, mixed $value = null, string $boolean = 'and')
  * @method static NotifyTheme firstOrCreate(array<string, mixed> $attributes = [], array<string, mixed> $values = [])
+>>>>>>> laraxot/dev
  *
  * @property string $id
  * @property string|null $lang

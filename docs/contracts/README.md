@@ -6,9 +6,13 @@ status: active
 tags: [contracts, actions, interfaces, notify]
 created: 2026-11-18
 <<<<<<< HEAD
+updated: 2026-12-08
+=======
+<<<<<<< HEAD
 updated: 2026-11-26
 =======
 updated: 2026-12-08
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 qmd: "notify contracts readme azioni invarianti pest group notifiche invio"
 ---
@@ -16,6 +20,8 @@ qmd: "notify contracts readme azioni invarianti pest group notifiche invio"
 # Contratti del modulo Notify
 
 Cosa promette la superficie pubblica di Notify: le Action che scrivono dati, chiamano servizi esterni o hanno effetti collaterali,
+<<<<<<< HEAD
+=======
 <<<<<<< HEAD
 e le interfacce (`app/Contracts`). Un contratto descrive il comportamento promesso da una Action che invia comunicazioni ai
 destinatari (dati personali: email, telefono) o scrive lo stato delle notifiche.
@@ -33,6 +39,7 @@ implementatrice deve contenere `@contract docs/contracts/<file>.md`; contratto, 
 Cosa promettono le Action di Notify che parlano con l'esterno o scrivono dati: orchestrazione da template, webhook dei
 provider email (esiti Mailjet, posta in arrivo), invio mail/SMS/push/Telegram/WhatsApp verso i gateway configurati.
 =======
+>>>>>>> laraxot/dev
 e le interfacce (`app/Contracts`). In concreto: orchestrazione da template, webhook dei provider email (esiti Mailjet, posta
 in arrivo), invio mail/SMS/push/Telegram/WhatsApp verso i gateway configurati, con dati personali dei destinatari (email,
 telefono) e scrittura dello stato delle notifiche. Un contratto descrive una singola operazione pubblica e il suo comportamento
@@ -42,6 +49,9 @@ Regola e governance: `Modules/Xot/docs/adr/0012-behavioral-contract-governance.m
 
 Ogni invariante ha un ID stabile; il test Pest corrispondente usa lo stesso ID come group. Le Action usano
 `NOTIFY-<OPERAZIONE>-INV-<N>`; il formato breve `NOTIFY-INV-N` resta nella tabella di [index](index.md).
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 Con un group Pest si lancia `vendor/bin/pest Modules/Notify/tests --group=<ID>`; una cella «— (non dimostrato)» nella colonna
 Group Pest del contratto è debito dichiarato.
@@ -77,9 +87,13 @@ e' in [INDEX.md](INDEX.md); l'elenco file in [index.md](index.md). Riepilogo per
   `RenderNotificationTemplateStringAction`, `BuildMailMessageAction`, `DetermineSeasonalContentViewPathAction`,
   `NotifyTheme\Get`, `NotifyTheme\Attachment\Pdf`.
 <<<<<<< HEAD
+- **Mail** (11): [`HandleMailjetEventsAction`](handle-mailjet-events-action.md), `ProcessInboundMailAction`, `SendMailAction`, `TryMailAction`,
+=======
+<<<<<<< HEAD
 - **Mail** (11): `HandleMailjetEventsAction`, `ProcessInboundMailAction`, `SendMailAction`, `TryMailAction`,
 =======
 - **Mail** (11): [`HandleMailjetEventsAction`](handle-mailjet-events-action.md), `ProcessInboundMailAction`, `SendMailAction`, `TryMailAction`,
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
   `SendMailtrapMailAction`, `GetMailLayoutAction`, `CheckMailDnsAction`, `CreateMailjetTransportAction`,
   `SendDuocircleMailAction` (WIP), `TryDuocircleMailAction` (IMAP), `SmtpMailSendAction` (tombstone).
@@ -93,10 +107,16 @@ e' in [INDEX.md](INDEX.md); l'elenco file in [index.md](index.md). Riepilogo per
 - **Note**: [modelwithstatuscontract.md](modelwithstatuscontract.md) — rinvio all'interfaccia di Xot
   `Modules\Xot\Contracts\ModelWithStatusContract`; `type: note`, non un contratto di comportamento.
 <<<<<<< HEAD
+- **Note sui trait** (non sono contratti di Action): [generic-notification-traits](generic-notification-traits.md),
+  [has-notification-rate-limiting](has-notification-rate-limiting.md), [has-notification-tracking](has-notification-tracking.md),
+  [has-tenant-notifications](has-tenant-notifications.md).
+=======
+<<<<<<< HEAD
 =======
 - **Note sui trait** (non sono contratti di Action): [generic-notification-traits](generic-notification-traits.md),
   [has-notification-rate-limiting](has-notification-rate-limiting.md), [has-notification-tracking](has-notification-tracking.md),
   [has-tenant-notifications](has-tenant-notifications.md).
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 
 ## Stato di copertura
@@ -178,6 +198,8 @@ Invarianti senza test con group (da scrivere, o da annotare con `->group('<ID>')
 - [Template di contratto](_template.md) — scheletro con le sei sezioni e la tabella degli invarianti, da copiare per una nuova Action.
 
 <<<<<<< HEAD
+=======
+<<<<<<< HEAD
 ## Harness minimo: ownership, evidenza e recupero (2026-11-27)
 
 I contratti di **module_notify_fila5** restano accanto alle Action, interfacce o superfici di questo package; root e Xot definiscono lo standard, non copiano le promesse. Un contratto comportamentale esplicita **Input, Output, Invarianti, Effetti collaterali, Errori, Non fa**; ogni ID di invariante punta a un group Pest effettivo oppure segnala `non dimostrata`. Se esiste la classe, il docblock deve rimandare al file con `@contract` e `@see`; per temi senza classi PHP non inventare Action/contratti.
@@ -192,6 +214,7 @@ I seguenti file **esistono nel repository su `dev`** e non erano tutti collegati
 
 - [HandleMailjetEventsAction](./handle-mailjet-events-action.md)
 =======
+>>>>>>> laraxot/dev
 <!-- harness:owner-map:v1 -->
 
 ## Harness: ownership, evidenza e recupero (2026-11-27)
@@ -204,4 +227,7 @@ Riferimenti: [decisione harness del progetto](https://github.com/festionali/base
 - **Verifica**: `php .harness/bin/verify` dalla root controlla solo la struttura; la prova funzionale (Pest dell'owner, browser E2E) è separata. Senza group Pest o con suite non eseguita lo stato è **NON DIMOSTRATO**, mai PASS presunto.
 - **ECC**: un indice con marker di merge è invalido; citare una suite non significa averla eseguita (`pass`, `fail`, `non eseguito`).
 - **Second Brain**: QMD/Graphify e `.harness/memory/{facts,lessons}.md` sono puntatori a evidenza datata, non copie dei contratti.
+<<<<<<< HEAD
+=======
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev

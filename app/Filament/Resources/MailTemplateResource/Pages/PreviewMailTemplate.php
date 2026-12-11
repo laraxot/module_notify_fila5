@@ -11,7 +11,10 @@ use Modules\Xot\Filament\Resources\Pages\XotBaseResourcePage;
 
 /**
  * @property MailTemplate $record
+<<<<<<< HEAD
+=======
  * @see ../../../../../../docs/factory.md
+>>>>>>> laraxot/dev
  */
 class PreviewMailTemplate extends XotBaseResourcePage
 {
