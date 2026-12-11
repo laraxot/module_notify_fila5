@@ -14,15 +14,12 @@ use Symfony\Component\Mailer\Bridge\Mailjet\Transport\MailjetTransportFactory;
 use Symfony\Component\Mailer\Transport\TransportInterface;
 use Webmozart\Assert\Assert;
 
-<<<<<<< HEAD
-=======
 /**
  * Registers Notify configuration and mail transports.
  *
  * @see ../docs/architectural-patterns.md
  */
 
->>>>>>> laraxot/dev
 class NotifyServiceProvider extends XotBaseServiceProvider
 {
     use MergesNotifyConfigFromEnv;

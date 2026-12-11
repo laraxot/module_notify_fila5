@@ -85,13 +85,7 @@ body:
 
         A test file was created to verify sync:
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
         **File**: `laravel/Modules/Seo/SYNC_TEST_FILE.md`
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
         **File**: `laravel/Modules/Seo/sync-test-file-2.md`
 
         **Content**:
@@ -110,13 +104,7 @@ body:
 
         ## Next Steps
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
         1. **Verify on GitHub**: Check if SYNC_TEST_FILE.md appears in https://github.com/laraxot/module_seo_fila5
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
         1. **Verify on GitHub**: Check if sync-test-file-2.md appears in https://github.com/laraxot/module_seo_fila5
         2. **Test GitHub Actions**: Trigger workflow to automate sync
         3. **Test Reverse Sync**: Create file in remote repo, sync back to main

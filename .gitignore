@@ -17,14 +17,11 @@ cache/
 # --- Cache & temporary ---
 # Deduplicated .gitignore - generated from original
 
-<<<<<<< HEAD
-=======
 ._*
 agentdb.rvf
 .agents/
 archive/
 audit-coverage/
->>>>>>> laraxot/dev
 .agents/
 # LARAXOT MODULE: NOTIFY — .gitignore
 # Unione bonificata dei due lati del merge (HEAD + laraxot/dev), dedup e gruppi.
@@ -100,8 +97,6 @@ notification_test_data.json
 *.backup.*
 *.bak
 *.bakcup
-<<<<<<< HEAD
-=======
 /build/
 *.cache
 cache/
@@ -211,13 +206,10 @@ notification_test_data.json
 notify.code-workspace
 notify_test_data.json
 npm-debug.log*
->>>>>>> laraxot/dev
 *.old
 *.old*
 *.old1
 *.old2
-<<<<<<< HEAD
-=======
 # --- Old directories (legacy cleanup) ---
 .opencode/
 *.orig
@@ -228,7 +220,6 @@ package-lock.json
 .php-cs-fixer.php
 phpinsights.php
 .phpintel
->>>>>>> laraxot/dev
 *.orig
 *.rej
 *.new
@@ -342,8 +333,6 @@ phpmd*
 phpmd.ruleset.xml
 phpmd.ruleset.xml.bak
 phpstan*
-<<<<<<< HEAD
-=======
 .phpstorm.meta.php
 .phpunit.result.cache
 phpunit.xml
@@ -400,7 +389,6 @@ notify.code-workspace
 docs/graphify
 resources/lang
 .github/issue_content/
->>>>>>> laraxot/dev
 # BMAD stories/docs named phpstan-* must remain trackable
 !docs/**/phpstan*.md
 !docs/**/phpstan*.story.md
@@ -440,8 +428,6 @@ resources/lang
 .qwen/
 .php-cs-fixer.php
 .php-cs-fixer.dist.php
-<<<<<<< HEAD
-=======
 .github/ISSUE_CONTENT/
 .github/agents/
 
@@ -455,7 +441,6 @@ docs/screenshots/
 graphify-out/
 
 # Niente cartelle di backup/archivio in docs: lo storico e' git (ADR Xot 0041)
->>>>>>> laraxot/dev
 tests/coverage-*.*
 docs/screenshots/
 .github/ISSUE_CONTENT/
@@ -490,15 +475,12 @@ docs/backup/
 docs/**/backup/
 docs/backups/
 docs/**/backups/
-<<<<<<< HEAD
-=======
 docs/**/*backup*/
 docs/**/wiki-archive/
 .docs-archive/
 
 # Indice vettoriale locale (non versionare)
 ruvector.db
->>>>>>> laraxot/dev
 .docs-archive/
 phpunit.xml
 phpunit.xml.dist

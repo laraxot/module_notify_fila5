@@ -20,10 +20,6 @@ use Modules\Xot\Filament\Widgets\EnvWidget;
  */
 class SettingPage extends BaseSettingPage
 {
-<<<<<<< HEAD
-    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-document-text';
-=======
->>>>>>> laraxot/dev
 
     /**
      * Pulizia dei log ed endpoint FCM. Il segreto `fcm.server_key` non

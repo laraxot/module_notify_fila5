@@ -7,15 +7,12 @@ namespace Modules\Notify\Filament\Resources\NotificationTemplateResource\Pages;
 use Modules\Notify\Filament\Resources\NotificationTemplateResource;
 use Modules\Xot\Filament\Resources\Pages\XotBaseResourcePage;
 
-<<<<<<< HEAD
-=======
 /**
  * Preview page for a Notify notification template.
  *
  * @see ../../../../../../docs/notification_channels_implementation.md
  */
 
->>>>>>> laraxot/dev
 class PreviewNotificationTemplate extends XotBaseResourcePage
 {
     protected static string $resource = NotificationTemplateResource::class;
