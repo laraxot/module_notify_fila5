@@ -6,10 +6,7 @@ return [
     'navigation' => [
         'label' => 'Invio Email (Spatie)',
         'group' => 'Notifiche',
-<<<<<<< HEAD
-=======
         'icon' => 'heroicon-o-paper-airplane',
->>>>>>> laraxot/dev
     ],
     'fields' => [
         'body_html' => [

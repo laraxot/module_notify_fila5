@@ -30,10 +30,7 @@ use Webmozart\Assert\Assert;
 
 /**
  * @property Schema $emailForm
-<<<<<<< HEAD
-=======
  * @see ../../../../../docs/telegram-integration.md
->>>>>>> laraxot/dev
  */
 class SendTelegram extends XotBasePage
 {
@@ -44,10 +41,6 @@ class SendTelegram extends XotBasePage
     /** @var array<string, mixed>|null */
     public ?array $emailData = [];
 
-<<<<<<< HEAD
-    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-paper-airplane';
-=======
->>>>>>> laraxot/dev
 
     protected static ?string $cluster = Test::class;
 

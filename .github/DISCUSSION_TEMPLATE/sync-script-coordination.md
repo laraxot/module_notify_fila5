@@ -82,28 +82,12 @@ assignees: ''
 
 ### Lock File Status
 
-<<<<<<< HEAD
-- [ ] Lock file created: `bashscripts/docs/git/sync-remote-repo-coordination-2.md.lock`
-=======
-<<<<<<< HEAD
 - [ ] Lock file created: `bashscripts/docs/git/sync_remote_repo_coordination.md.lock`
-=======
-- [ ] Lock file created: `bashscripts/docs/git/sync-remote-repo-coordination-2.md.lock`
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 - [ ] Lock file removed after completion
 
 ### Coordination Log Updated
 
-<<<<<<< HEAD
-- [ ] Entry added to `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
-=======
-<<<<<<< HEAD
 - [ ] Entry added to `bashscripts/docs/git/sync_remote_repo_coordination.md`
-=======
-- [ ] Entry added to `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 - [ ] Status updated from "In Progress" to "Completed"
 
 ## 📊 Impact Assessment
@@ -143,15 +127,7 @@ assignees: ''
 
 **Documentation**:
 - [ ] `bashscripts/docs/git/sync-remote-repo-guide.md`
-<<<<<<< HEAD
-- [ ] `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
-=======
-<<<<<<< HEAD
 - [ ] `bashscripts/docs/git/sync_remote_repo_coordination.md`
-=======
-- [ ] `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 - [ ] `AGENTS.md`
 
 **Related Issues/PRs**:

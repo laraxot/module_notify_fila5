@@ -25,10 +25,7 @@ use Webmozart\Assert\Assert;
 
 /**
  * @property Schema $emailForm
-<<<<<<< HEAD
-=======
  * @see ../../../../../docs/smtp.md
->>>>>>> laraxot/dev
  */
 class TestSmtpPage extends XotBasePage
 {
@@ -39,10 +36,6 @@ class TestSmtpPage extends XotBasePage
 
     public ?string $error_message = null;
 
-<<<<<<< HEAD
-    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-paper-airplane';
-=======
->>>>>>> laraxot/dev
 
     protected static ?string $cluster = Test::class;
 
