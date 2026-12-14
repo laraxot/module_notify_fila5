@@ -15,7 +15,7 @@ updated: 2026-11-23
 repository: "https://github.com/laraxot/module_notify_fila5.git"
 related:
   - "docs/stories/4.23.phpstan-regression-remediation.story.md"
-  - "docs/stories/4.28.mixed-type-reduction.story.md"
+  - "docs/stories/0046-mixed-type-reduction.story.md"
   - "docs/stories/phpstan-notify-fix.md"
   - "../../../../../docs/chat/2026-09-06-pest-v5-done-plus-phpstan-parallel-wave.md"
 ---
@@ -38,7 +38,7 @@ Story correlate gia' esistenti (lette prima di iniziare, non duplicate):
 - `4.23.phpstan-regression-remediation.story.md` — status `ready-for-dev`,
   scope: findings PHPStan lato test (121, batch G60/B22/H10/...), non ancora
   eseguita.
-- `4.28.mixed-type-reduction.story.md` — status `review`, 2026-09-04: baseline
+- `0046-mixed-type-reduction.story.md` — status `review`, 2026-09-04: baseline
   gia' 0 errori PHPStan, ridotti 6 file `mixed` su un sottoinsieme di 26 puliti
   (99 erano dirty per sessione concorrente).
 - `phpstan-notify-fix.md` — stub Pending, stima "~30 errori" mai verificata.
@@ -104,7 +104,7 @@ con verifica PHPStan ad ogni modifica (nessuna regressione ammessa):
    realmente presente e usato dalla classe
    (`Modules\Notify\Datas\NotifyThemeData`).
 4. Non toccati gli altri 103 file con `mixed` in `app/`: la maggior parte e'
-   gia' stata analizzata e motivata in `4.28.mixed-type-reduction.story.md`
+   gia' stata analizzata e motivata in `0046-mixed-type-reduction.story.md`
    (contratti multi-provider SMS/WhatsApp/Telegram con shape di ritorno
    eterogenee, bag di config da env, DTO Spatie-Data con `definition()`
    idiomatico) — riaprire quell'analisi file-per-file senza un nuovo errore
@@ -202,7 +202,7 @@ documentato dal 27 agosto 2026, non introdotto da questa story).
 
 - **Non blocca** `4.23.phpstan-regression-remediation.story.md` (scope
   diverso: quella lavora sui test, questa sul codice applicativo + baseline).
-- **Non blocca** `4.28.mixed-type-reduction.story.md` (nessuna sovrapposizione
+- **Non blocca** `0046-mixed-type-reduction.story.md` (nessuna sovrapposizione
   di file).
 
 ## Owned File/Module Scope
@@ -213,7 +213,7 @@ documentato dal 27 agosto 2026, non introdotto da questa story).
 - `laravel/Modules/Notify/tests/Unit/Actions/BuildMailMessageActionTest.php`
   (fix assert stale trovato durante la verifica Pest)
 - `laravel/Modules/Notify/docs/coverage.md`
-- `laravel/Modules/Notify/docs/stories/01.Notify-phpstan-fix.story.md` (questo
+- `laravel/Modules/Notify/docs/stories/0043-notify-phpstan-fix.story.md` (questo
   file)
 
 ## Dev Agent Record
@@ -228,7 +228,7 @@ Claude Sonnet 5
 - `laravel/Modules/Notify/app/Models/NotificationType.php`
 - `laravel/Modules/Notify/tests/Unit/Actions/BuildMailMessageActionTest.php`
 - `laravel/Modules/Notify/docs/coverage.md`
-- `laravel/Modules/Notify/docs/stories/01.Notify-phpstan-fix.story.md`
+- `laravel/Modules/Notify/docs/stories/0043-notify-phpstan-fix.story.md`
 
 ## Aggiornamento 2026-09-07 — 14 → 0 errori reali (regressione da swarm concorrente)
 
@@ -392,7 +392,7 @@ pronti su `dev`, in attesa che il remote venga riparato lato proprietario:
 - `laravel/Modules/Notify/tests/Fixtures/ViewNotificationTestProxy.php`
 - `laravel/Modules/Notify/tests/Unit/NotifyHighestMissCoverageTest.php`
 - `laravel/Modules/Notify/docs/coverage.md`
-- `laravel/Modules/Notify/docs/stories/01.Notify-phpstan-fix.story.md` (questo file)
+- `laravel/Modules/Notify/docs/stories/0043-notify-phpstan-fix.story.md` (questo file)
 
 ## Aggiornamento 2026-09-10 — variante enum, `ContactSection.php` + `ContactTypeEnumTest.php` (sigla: subagent-geo-notify-lang)
 

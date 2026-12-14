@@ -41,7 +41,7 @@ Ingresso documentazione: [../index.md](../index.md).
   `wiki/_integration/` e `-integration/` (cartella con nome errato, ora vuota e rimossa), varianti `-1.md`,
   `INDEX.md`/`index.md` nella stessa cartella. Tenuta la copia con nome migliore e più linkata.
 - **Link**: ~430 riferimenti in 160 file riscritti verso il file tenuto (link markdown, `related:` nel frontmatter).
-  Corretti i link alle docs Xot rinominate (`redundancy-audit`, `README.md`) e a `bmad/stories/module-bmad-audit.story.md`.
+  Corretti i link alle docs Xot rinominate (`redundancy-audit`, `README.md`) e a `bmad/stories/0031-module-bmad-audit.story.md`.
 - **Indice**: `docs/index.md` riscritto come mappa delle aree. Il precedente puntava a ~50 file inesistenti.
 
 ### Codice

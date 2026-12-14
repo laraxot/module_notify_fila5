@@ -14,7 +14,7 @@ bmad_version: v3.30.1
 updated_at: '2026-09-22'
 status: in-progress
 related:
-  - ./netfun-conflict-markers.story.md
+  - ./0115-netfun-conflict-markers.story.md
   - ./cleanup-notify-2026-09-22.story.md
   - ../../../Xot/docs/bmad/stories/cleanup-all-modules.story.md
 ---
@@ -31,7 +31,7 @@ related:
   multiriga una-chiave-per-riga). Verificato ora: `SendNetfunSMSAction.php`
   in HEAD ha davvero `isSuccessfulResponse`, `Safe\json_decode`, token
   gestito senza log in chiaro — coerente con quanto dichiarato nei commit e
-  in `netfun-conflict-markers.story.md` (che ha ancora `status: review` ma
+  in `0115-netfun-conflict-markers.story.md` (che ha ancora `status: review` ma
   il lavoro descritto è verificato applicato).
 
 ## Bug reale trovato: marker di conflitto ANCORA committati in HEAD
@@ -90,7 +90,7 @@ esistente copre `docs/wiki/`.
    (serve `BotTelegramAction` + `TelegramMessageData`, citati nel TODO ma
    mai creati) o rimuovere il canale finché non è pronto — oggi logga soltanto
    senza inviare nulla, rischio di falso positivo silenzioso in produzione.
-3. **`netfun-conflict-markers.story.md`** — chi la possiede la marchi `done`
+3. **`0115-netfun-conflict-markers.story.md`** — chi la possiede la marchi `done`
    (lavoro già verificato sopra), non riaprire l'analisi.
 4. **`HasContact.php:19`** — aggiungere la motivazione inline mancante
    all'`@phpstan-ignore trait.unused` (uniformare alle altre 3), solo dopo

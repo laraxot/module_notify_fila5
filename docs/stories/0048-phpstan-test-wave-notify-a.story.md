@@ -13,7 +13,7 @@ discussions: []
 related:
   - ../../../Xot/docs/stories/phpstan-test-wave-regression.story.md
   - ./phpstan-test-wave-notify-b.story.md
-  - ./4.29.notify-services-to-actions.story.md
+  - ./0047-notify-services-to-actions.story.md
 qmd: "phpstan test wave notify story lane"
 ---
 

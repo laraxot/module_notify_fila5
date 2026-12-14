@@ -11,7 +11,7 @@ related:
   - ../bmad/email-infrastructure-audit-and-runbook.md
   - ../email-infrastructure.md
   - ../email/email-setup.md
-  - mailtrap-sdk-bridge-study.story.md
+  - 0050-mailtrap-sdk-bridge-study.story.md
   - send-test-mail-wrong-location.story.md
   - ../../../../../bashscripts/docs/mail/mail-server.md
 tags: [mail, postfix, dovecot, opendkim, dns, deliverability, spam, production]

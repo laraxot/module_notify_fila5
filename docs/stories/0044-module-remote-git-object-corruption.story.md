@@ -15,7 +15,7 @@ updated: 2026-11-23
 repository: "git@github.com:laraxot/module_notify_fila5.git"
 github_issue: ""
 github_discussion: ""
-related: ["4.25.git-conflict-marker-remediation.story.md (different, older issue — unrelated-history merge, not object loss)", "8.1.module-remote-git-object-corruption.story.md (User, same root cause class)"]
+related: ["0041-git-conflict-marker-remediation.story.md (different, older issue — unrelated-history merge, not object loss)", "8.1.module-remote-git-object-corruption.story.md (User, same root cause class)"]
 ---
 
 # 4.30: module_notify_fila5 remote git object corruption
@@ -40,7 +40,7 @@ finally push to `laraxot/dev`.
 - Same failure shape independently hit `module_user_fila5` the same day (missing object
   `c7892391...`) — see `8.1.module-remote-git-object-corruption.story.md`. Two independent modules
   hitting the exact same symptom is a pattern worth escalating together.
-- Note: this is a DIFFERENT issue from `4.25.git-conflict-marker-remediation.story.md` (an older,
+- Note: this is a DIFFERENT issue from `0041-git-conflict-marker-remediation.story.md` (an older,
   2026-09-03 unrelated-history merge with literal conflict markers) — don't conflate the two.
 
 ## What NOT to do

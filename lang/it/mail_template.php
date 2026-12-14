@@ -237,9 +237,11 @@ return [
         ],
         'delete' => [
             'icon' => 'delete',
+            'label' => 'delete',
         ],
         'save' => [
             'icon' => 'save',
+            'label' => 'save',
         ],
         'view' => [
             'icon' => 'view',
@@ -264,6 +266,18 @@ return [
         ],
         'cancel' => [
             'label' => 'cancel',
+        ],
+        'applyFilters' => [
+            'label' => 'applyFilters',
+        ],
+        'resetFilters' => [
+            'label' => 'resetFilters',
+        ],
+        'openFilters' => [
+            'label' => 'openFilters',
+        ],
+        'reorderRecords' => [
+            'label' => 'reorderRecords',
         ],
     ],
     'messages' => [
