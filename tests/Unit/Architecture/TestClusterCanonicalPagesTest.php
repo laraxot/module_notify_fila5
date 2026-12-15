@@ -35,14 +35,10 @@ uses(TestCase::class);
 function notifyTestClusterPageClasses(): array
 {
     $classes = [];
-<<<<<<< HEAD
-    foreach (glob(dirname(__DIR__, 3).'/app/Filament/Clusters/Test/Pages/*.php') as $file) {
-=======
     foreach ((glob(dirname(__DIR__, 3).'/app/Filament/Clusters/Test/Pages/*.php') ?: []) as $file) {
         if (! \is_string($file)) {
             continue;
         }
->>>>>>> laraxot/dev
         $class = 'Modules\\Notify\\Filament\\Clusters\\Test\\Pages\\'.basename($file, '.php');
         if (class_exists($class)) {
             $classes[] = $class;

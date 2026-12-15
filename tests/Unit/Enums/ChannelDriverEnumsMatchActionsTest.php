@@ -51,14 +51,10 @@ test('every enum case maps to a provider action of the channel contract', functi
 test('every provider action is reachable from the enum', function (string $enum, string $contract, string $glob, array $notProviders): void {
     $mapped = array_map(static fn ($case): string => class_basename($case->actionClass()), notifyChannelDriverCases($enum));
 
-<<<<<<< HEAD
-    foreach (glob(dirname(__DIR__, 3).'/app/Actions/'.$glob) as $file) {
-=======
     foreach ((glob(dirname(__DIR__, 3).'/app/Actions/'.$glob) ?: []) as $file) {
         if (! \is_string($file)) {
             continue;
         }
->>>>>>> laraxot/dev
         $name = basename($file, '.php');
         if (in_array($name, $notProviders, true)) {
             continue;

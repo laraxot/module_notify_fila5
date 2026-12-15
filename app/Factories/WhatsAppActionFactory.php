@@ -15,14 +15,10 @@ use Webmozart\Assert\Assert;
  * Prima il nome classe era costruito per convenzione da `config('whatsapp.default')`: chiave
  * sbagliata (il default sta in `notify.whatsapp.default`) e driver dell'enum senza Action.
  *
-<<<<<<< HEAD
- * @see ../../docs/adr/0006-test-cluster-sends-synchronously-from-enums.md
-=======
- * Questa factory centralizza la logica di selezione del driver WhatsApp
- * e la creazione dell'azione corrispondente, seguendo il pattern Factory.
+ * Prima il nome classe era costruito per convenzione da `config('whatsapp.default')`: chiave
+ * sbagliata (il default sta in `notify.whatsapp.default`) e driver dell'enum senza Action.
  *
- * @see Modules/Xot/docs/adr/0046-contracts-suffix-contract-not-interface.md
->>>>>>> laraxot/dev
+ * @see ../../docs/adr/0006-test-cluster-sends-synchronously-from-enums.md
  */
 final class WhatsAppActionFactory
 {

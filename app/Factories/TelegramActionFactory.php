@@ -12,17 +12,10 @@ use Webmozart\Assert\Assert;
 /**
  * Risolve l'Action del driver Telegram da `TelegramDriverEnum::actionClass()` (unica mappa).
  *
-<<<<<<< HEAD
  * Prima il nome classe era costruito per convenzione da `config('telegram.default')`: chiave
  * sbagliata (il default sta in `notify.telegram.default`) e driver dell'enum senza Action.
  *
  * @see ../../docs/adr/0006-test-cluster-sends-synchronously-from-enums.md
-=======
- * Questa factory centralizza la logica di selezione del driver Telegram
- * e la creazione dell'azione corrispondente, seguendo il pattern Factory.
- *
- * @see Modules/Xot/docs/adr/0046-contracts-suffix-contract-not-interface.md
->>>>>>> laraxot/dev
  */
 final class TelegramActionFactory
 {
