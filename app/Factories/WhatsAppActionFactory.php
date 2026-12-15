@@ -15,6 +15,9 @@ use Webmozart\Assert\Assert;
  * Prima il nome classe era costruito per convenzione da `config('whatsapp.default')`: chiave
  * sbagliata (il default sta in `notify.whatsapp.default`) e driver dell'enum senza Action.
  *
+ * Prima il nome classe era costruito per convenzione da `config('whatsapp.default')`: chiave
+ * sbagliata (il default sta in `notify.whatsapp.default`) e driver dell'enum senza Action.
+ *
  * @see ../../docs/adr/0006-test-cluster-sends-synchronously-from-enums.md
  */
 final class WhatsAppActionFactory

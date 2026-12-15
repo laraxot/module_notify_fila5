@@ -75,3 +75,36 @@ test('send record notification ignores non enum channels', function () {
 
     Notification::assertNothingSent();
 })->group('NOTIFY-RECORD-INV-3');
+
+test('la notifica in coda porta il locale attivo al momento dell invio', function () {
+    // module_quaeris_fila5#40: RecordNotification e' ShouldQueue; senza locale il worker la
+    // rendeva nella lingua di default e gli inviti de/en uscivano in italiano.
+    app()->instance(SafeEloquentCastAction::class, new class
+    {
+        public function getStringAttribute(Model $record, string $attribute, string $default = ''): string
+        {
+            $value = $record->getAttribute($attribute);
+
+            return is_string($value) ? $value : $default;
+        }
+    });
+
+    Notification::fake();
+    $previous = app()->getLocale();
+    app()->setLocale('de');
+
+    try {
+        app(SendRecordNotificationAction::class)->execute(
+            record: makeDummyRecordForNotify(['email' => 'kontakt@example.test']),
+            mailTemplateSlug: 'template-slug',
+            channels: [ChannelEnum::Mail],
+        );
+    } finally {
+        app()->setLocale($previous);
+    }
+
+    Notification::assertSentOnDemand(
+        RecordNotification::class,
+        static fn (RecordNotification $notification): bool => $notification->locale === 'de',
+    );
+});

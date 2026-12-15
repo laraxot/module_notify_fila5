@@ -54,7 +54,10 @@ enum ChannelEnum: string implements HasColor, HasIcon, HasLabel
     {
         $field = app(SafeEloquentCastAction::class)->getStringAttribute($record, 'email', '');
         foreach (preg_split('/[\s;,]+/', $field) as $email) {
-            if ($email !== '' && filter_var($email, FILTER_VALIDATE_EMAIL) !== false) {
+            if (! \is_string($email) || $email === '') {
+                continue;
+            }
+            if (filter_var($email, FILTER_VALIDATE_EMAIL) !== false) {
                 return $email;
             }
         }
