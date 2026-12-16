@@ -7,10 +7,27 @@ scope: documentation
 bmad_version: 1.0
 updated: 2026-11-23
 created: 2026-11-23
-qmd: "consolidation orphan 06 story notify document"
+qmd: "consolidation orphan story notify document"
 ---
-
 # BMAD Story: Consolidate Orphan .md Files in Notify Docs
+
+## Context and Problem Statement
+
+Audit showed 443+ orphan .md files in `/laravel/Modules/Notify/docs/` (root level), mostly analysis, design, brainstorming, and implementation documentation. Directory structure was chaotic with multiple index files, readme files, versioned duplicates, and empty stub files.
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 **Epic**: 9.1 (Module documentation cleanup)
 **Story ID**: 9.1
@@ -44,7 +61,7 @@ Audit showed 443+ orphan .md files in `/laravel/Modules/Notify/docs/` (root leve
 
 ### Phase 1: Duplicate & Stub Removal
 - Removed 19 files (304 → 285)
-  - Exact duplicates: DIAMOND_COVERAGE_REPORT.md, readme-phase-1-execution-2.md, README_ANALISI_DUPLICATI.md
+  - Exact duplicates: DIAMOND_COVERAGE_REPORT.md, README-PHASE-1-EXECUTION.md, README_ANALISI_DUPLICATI.md
   - Stub files: .md, -repos.md, -todo.md
   - Versioned duplicates: analisi-completa-1/2, phpstan-analysis variants
   - Backups: INDEX.md.bak
@@ -134,6 +151,16 @@ Audit showed 443+ orphan .md files in `/laravel/Modules/Notify/docs/` (root leve
 
 ## References
 
-- [Notify Module README](../README.md) - Main documentation index
+- [Notify Module README](../bmad/README.md) - Main documentation index
 - [BMAD Method](https://github.com/Laraxot/app_ptvx_fila5/blob/dev/laravel/Modules/Xot/docs/wiki/bmad-method.md)
 - [BMAD Story Policy](../../../bashscripts/ai/wiki/rules/modular-bmad-story-policy.md)
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

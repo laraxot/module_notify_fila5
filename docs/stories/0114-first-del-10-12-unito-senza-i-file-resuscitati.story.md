@@ -5,7 +5,7 @@ date: 2026-12-10
 module: Notify
 related:
   - 0112-marcatori-del-merge-first-su-laraxot-dev.story.md
-  - ../../../../Xot/docs/adr/0050-view-per-convenzione-mai-dichiarata.md
+  - ../../../Xot/docs/adr/0050-view-per-convenzione-mai-dichiarata.md
 qmd: "notify first force push unrelated histories merge resuscitati test-smtp-page-form screenshot 284 pull 2026-12-10"
 ---
 

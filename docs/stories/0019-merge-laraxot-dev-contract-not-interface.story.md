@@ -5,9 +5,9 @@ date: 2026-12-02
 module: Notify
 epic: quality/git-merge
 related:
-  - ../../../../Xot/docs/adr/0046-contracts-suffix-contract-not-interface.md
-  - ../../../../Xot/docs/adr/0016-action-names-get-not-resolve.md
-  - ../../../../User/docs/bmad/stories/0001-merge-laraxot-dev-tenant-scope-policy.story.md
+  - ../../../Xot/docs/adr/0046-contracts-suffix-contract-not-interface.md
+  - ../../../Xot/docs/adr/0016-action-names-get-not-resolve.md
+  - ../../../User/docs/stories/0001-merge-laraxot-dev-tenant-scope-policy.story.md
 qmd: "merge laraxot dev notify conflitti TelegramProviderActionContract WhatsAppProviderActionContract interface duplicato GetTenantConfigValueAction ResolveTenantConfigValueAction lang group invarianti"
 ---
 
@@ -24,8 +24,8 @@ Quale contenuto tenere, file per file, senza perdere funzionalita'?
 
 ## Decision Drivers
 
-- ADR Xot [0046](../../../../Xot/docs/adr/0046-contracts-suffix-contract-not-interface.md): suffisso `Contract`.
-- ADR Xot [0016](../../../../Xot/docs/adr/0016-action-names-get-not-resolve.md): Action `Get*`, mai `Resolve*`.
+- ADR Xot [0046](../../../Xot/docs/adr/0046-contracts-suffix-contract-not-interface.md): suffisso `Contract`.
+- ADR Xot [0016](../../../Xot/docs/adr/0016-action-names-get-not-resolve.md): Action `Get*`, mai `Resolve*`.
 - Il codice deve fare boot: classi referenziate devono esistere (`rg`/`ls`, non la doc).
 - Standing order: array PHP una chiave per riga; `->group('<ID>-INV-n')` tracciano gli invarianti dei `docs/contracts/`.
 

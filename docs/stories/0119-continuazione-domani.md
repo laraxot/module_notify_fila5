@@ -14,7 +14,7 @@ bmad_version: v3.30.1
 updated_at: '2026-09-22'
 status: in-progress
 related:
-  - ./0115-netfun-conflict-markers.story.md
+  - ./0116-netfun-conflict-markers.story.md
   - ./cleanup-notify-2026-09-22.story.md
   - ../../../Xot/docs/bmad/stories/cleanup-all-modules.story.md
 ---

@@ -18,7 +18,7 @@ related:
   - ./0016-phpstan-conflict-markers-bootstrap.story.md
   - ./0019-phpstan-modules-zero.story.md
   - ../../mail-provider-dependencies.md
-  - ../../email/mailjet.md
+  - ../email/mailjet.md
   - ../../stories/inbound-mail-pipeline.story.md
 ---
 # phpstan-mail-deps-remediation (Notify)

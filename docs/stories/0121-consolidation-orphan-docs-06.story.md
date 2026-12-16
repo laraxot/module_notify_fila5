@@ -134,6 +134,6 @@ Audit showed 443+ orphan .md files in `/laravel/Modules/Notify/docs/` (root leve
 
 ## References
 
-- [Notify Module README](../README.md) - Main documentation index
+- [Notify Module README](../bmad/README.md) - Main documentation index
 - [BMAD Method](https://github.com/Laraxot/app_ptvx_fila5/blob/dev/laravel/Modules/Xot/docs/wiki/bmad-method.md)
 - [BMAD Story Policy](../../../bashscripts/ai/wiki/rules/modular-bmad-story-policy.md)

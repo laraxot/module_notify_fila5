@@ -9,8 +9,25 @@ updated: 2026-11-23
 created: 2026-11-23
 qmd: "consolidation orphan story notify document"
 ---
-
 # BMAD Story: Consolidate Orphan .md Files in Notify Docs
+
+## Context and Problem Statement
+
+Audit showed 443+ orphan .md files in `/laravel/Modules/Notify/docs/` (root level), mostly analysis, design, brainstorming, and implementation documentation. Directory structure was chaotic with multiple index files, readme files, versioned duplicates, and empty stub files.
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 **Epic**: 9.1 (Module documentation cleanup)
 **Story ID**: 9.1
@@ -134,7 +151,7 @@ Audit showed 443+ orphan .md files in `/laravel/Modules/Notify/docs/` (root leve
 
 ## References
 
-- [Notify Module README](../README.md) - Main documentation index
+- [Notify Module README](../bmad/README.md) - Main documentation index
 - [BMAD Method](https://github.com/Laraxot/app_ptvx_fila5/blob/dev/laravel/Modules/Xot/docs/wiki/bmad-method.md)
 - [BMAD Story Policy](../../../bashscripts/ai/wiki/rules/modular-bmad-story-policy.md)
 
@@ -144,10 +161,6 @@ Audit showed 443+ orphan .md files in `/laravel/Modules/Notify/docs/` (root leve
 - Stub questa wave: **6** (cleanup-notify- + story `06-`/`08-` prefix + consolidation-orphan-docs-06); near-dup merge ref INDEX in canone cleanup-notify.
 - Counts: total md **2897→2498** (Δ −399 race esterna); non-stub **2871→2468**; stubs **26→30**.
 - theme/sixteen wiki vs theme: 5 near, 0 exact; xot-base* / PERFECT* non exact tra loro.
-
-## Tetto 500
-
-Le note non citate dallo sprint né dal PHP, fuori da ADR, contratti e `raw/`, sono in [archivio](../../archivio/index.md): 2171 file assorbiti, `docs/` da 2346 a 231 markdown. Testo integrale: `git show HEAD:<path>`.
 
 ## Diario body-identical `*-N` 2026-11-25 (Notify-neardup wave)
 
@@ -166,3 +179,13 @@ Le note non citate dallo sprint né dal PHP, fuori da ADR, contratti e `raw/`, s
 - Esempi near (sim≈1.0 sul prefisso, body ≠): `email-cache-2` (canone + footer link),
   `email-logs-2`, `super-mucca-login-completed-2` (self-ref `-2` nel body),
   `dry-kiss-analysis-master-2` (tree listing nome file).
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

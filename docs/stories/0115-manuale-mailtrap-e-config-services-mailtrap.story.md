@@ -8,9 +8,9 @@ decision-makers: [owner]
 consulted: []
 informed: []
 related:
-  - ../../manuals/manuale-mailtrap.md
-  - ../../contracts/check-mail-dns-action.md
-  - ../../stories/0027-mailtrap-sdk-bridge-study.story.md
+  - ../manuals/manuale-mailtrap.md
+  - ../contracts/check-mail-dns-action.md
+  - 0027-mailtrap-sdk-bridge-study.story.md
 qmd: "bmad story MADR notify mailtrap manuale screenshot sandbox live sending services.mailtrap api_key notify:test-mail notify:check-dns cloudflare"
 ---
 
