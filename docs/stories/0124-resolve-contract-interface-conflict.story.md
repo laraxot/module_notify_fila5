@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-16
 type: story
 module: Notify
 title: "Risolto conflitto merge *Interface vs *Contract su contratti provider Notify"

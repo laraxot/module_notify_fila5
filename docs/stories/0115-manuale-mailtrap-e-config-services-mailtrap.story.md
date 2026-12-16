@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 title: "Manuale Mailtrap con screenshot pubblici e voce services.mailtrap mancante nei comandi di prova"
 status: review
 date: 2026-12-11

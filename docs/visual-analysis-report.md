@@ -1,4 +1,5 @@
 ---
+status: active
 title: "Documentation Visual Analysis Report"
 type: concept
 tags: [visual, analysis, report]

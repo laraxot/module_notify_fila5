@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 title: "Backlog GitHub di Notify: 10 milestone, ognuna con >=10 issue e >=10 discussion fondate sul codice"
 status: review
 date: 2026-12-02

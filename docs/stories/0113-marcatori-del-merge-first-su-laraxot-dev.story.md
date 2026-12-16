@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 title: "Marcatori di conflitto del merge 'first' su laraxot/dev: ripristino dal lato remoto"
 status: done
 date: 2026-12-03

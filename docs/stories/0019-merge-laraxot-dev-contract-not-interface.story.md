@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 title: "Merge laraxot/dev in Notify: Contract al posto di Interface, Get al posto di Resolve, unione semantica dei 119 file"
 status: in-progress
 date: 2026-12-02

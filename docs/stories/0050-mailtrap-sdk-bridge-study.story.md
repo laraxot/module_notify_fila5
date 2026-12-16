@@ -3,6 +3,7 @@ title: "Mailtrap SDK Laravel bridge — studio e integrazione"
 type: story
 tags: [notify, mail, mailtrap, email, integration]
 created: 2026-11-13
+updated: 2026-12-16
 status: review
 issues: []
 discussions: []

@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 title: "Il 'first' del 10/12 unito alla storia locale senza i 33 file che l'unione aveva resuscitato"
 status: review
 date: 2026-12-10
