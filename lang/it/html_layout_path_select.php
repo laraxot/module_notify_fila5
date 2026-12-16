@@ -8,9 +8,12 @@ return [
             'tooltip' => '',
             'label' => 'Layout HTML',
         ],
+<<<<<<< HEAD
         'x' => [
             'label' => 'x',
         ],
+=======
+>>>>>>> laraxot/dev
     ],
     'label' => 'Html Layout Path Select',
     'plural_label' => 'Html Layout Path Select (Plurale)',

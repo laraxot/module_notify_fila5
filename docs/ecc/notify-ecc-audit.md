@@ -42,4 +42,8 @@ Finding completi: [audit approfondito](../bmad/audits/notify-audit.md).
 
 ## Riferimenti
 
+<<<<<<< HEAD
 - [00-index](./00-index.md) · [BMAD audit](../bmad/audit.md) · [story](../bmad/stories/0122-module-bmad-audit.story.md)
+=======
+- [00-index](./00-index.md) · [BMAD audit](../bmad/audit.md) · [story](../stories/0123-module-bmad-audit.story.md)
+>>>>>>> laraxot/dev

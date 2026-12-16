@@ -35,7 +35,11 @@ function smtpPageFormState(): array
     $method = new ReflectionMethod(SendEmail::class, 'smtpFormState');
 
     /** @var array<string, mixed> $state */
+<<<<<<< HEAD
     $state = $method->invoke(new SendEmail());
+=======
+    $state = $method->invoke(new SendEmail);
+>>>>>>> laraxot/dev
 
     return $state;
 }

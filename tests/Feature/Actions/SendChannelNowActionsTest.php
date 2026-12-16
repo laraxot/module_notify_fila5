@@ -44,7 +44,11 @@ beforeEach(function (): void {
 
 it('sends a telegram message synchronously with the chosen driver', function (): void {
     Queue::fake();
+<<<<<<< HEAD
     $fake = new SendChannelNowFakeProvider();
+=======
+    $fake = new SendChannelNowFakeProvider;
+>>>>>>> laraxot/dev
     app()->instance(TelegramDriverEnum::NUTGRAM->actionClass(), $fake);
 
     $result = app(SendTelegramNowAction::class)->execute('42', 'ciao', TelegramDriverEnum::NUTGRAM, 'HTML');
@@ -62,14 +66,22 @@ it('rejects an empty telegram chat id or text', function (): void {
 
 it('uses notify.telegram.default when no telegram driver is chosen', function (): void {
     config(['notify.telegram.default' => 'botman']);
+<<<<<<< HEAD
     app()->instance(TelegramDriverEnum::BOTMAN->actionClass(), new SendChannelNowFakeProvider());
+=======
+    app()->instance(TelegramDriverEnum::BOTMAN->actionClass(), new SendChannelNowFakeProvider);
+>>>>>>> laraxot/dev
 
     Assert::assertSame('botman', app(SendTelegramNowAction::class)->execute('42', 'ciao')['driver']);
 })->group('NOTIFY-TELEGRAMNOW-INV-3');
 
 it('sends a whatsapp message synchronously with the chosen driver', function (): void {
     Queue::fake();
+<<<<<<< HEAD
     $fake = new SendChannelNowFakeProvider();
+=======
+    $fake = new SendChannelNowFakeProvider;
+>>>>>>> laraxot/dev
     app()->instance(WhatsAppDriverEnum::DIALOG360->actionClass(), $fake);
 
     $result = app(SendWhatsAppNowAction::class)->execute('+390000', 'ciao', WhatsAppDriverEnum::DIALOG360, 'Studio');
@@ -87,7 +99,11 @@ it('rejects an empty whatsapp recipient or body', function (): void {
 
 it('uses notify.whatsapp.default when no whatsapp driver is chosen', function (): void {
     config(['notify.whatsapp.default' => 'facebook']);
+<<<<<<< HEAD
     app()->instance(WhatsAppDriverEnum::FACEBOOK->actionClass(), new SendChannelNowFakeProvider());
+=======
+    app()->instance(WhatsAppDriverEnum::FACEBOOK->actionClass(), new SendChannelNowFakeProvider);
+>>>>>>> laraxot/dev
 
     Assert::assertSame('facebook', app(SendWhatsAppNowAction::class)->execute('+390000', 'ciao')['driver']);
 })->group('NOTIFY-WHATSAPPNOW-INV-3');

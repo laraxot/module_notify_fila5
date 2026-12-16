@@ -26,7 +26,11 @@ uses(TestCase::class);
  */
 function sendMailTemplateNowRecord(): Model
 {
+<<<<<<< HEAD
     return new class() extends Model
+=======
+    return new class extends Model
+>>>>>>> laraxot/dev
     {
         protected $guarded = [];
 
@@ -145,7 +149,11 @@ it('registers the custom SMTP mailer from the typed parameters', function (): vo
 })->group('NOTIFY-MAILNOW-INV-6');
 
 it('lets a transport failure reach the caller instead of swallowing it', function (): void {
+<<<<<<< HEAD
     Mail::extend('pest-failing', static fn (): AbstractTransport => new class() extends AbstractTransport
+=======
+    Mail::extend('pest-failing', static fn (): AbstractTransport => new class extends AbstractTransport
+>>>>>>> laraxot/dev
     {
         protected function doSend(SentMessage $message): void
         {

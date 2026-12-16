@@ -19,7 +19,10 @@ use Webmozart\Assert\Assert;
  *
  * @see ../docs/architectural-patterns.md
  */
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 class NotifyServiceProvider extends XotBaseServiceProvider
 {
     use MergesNotifyConfigFromEnv;

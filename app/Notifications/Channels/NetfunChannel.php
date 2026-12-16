@@ -13,7 +13,10 @@ use Modules\Notify\Notifications\ThemeNotification;
  *
  * @see ../../../../docs/contracts/send-netfun-sms-action.md
  */
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 class NetfunChannel
 {
     /**

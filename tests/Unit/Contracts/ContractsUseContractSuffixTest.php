@@ -15,7 +15,11 @@ use function Safe\preg_match;
  * l'implementazione dell'altra): e' quello che il merge del 2026-11-25 aveva reintrodotto.
  *
  * @see Modules/Xot/docs/adr/0046-contracts-suffix-contract-not-interface.md
+<<<<<<< HEAD
  * @see Modules/Notify/docs/bmad/stories/0019-merge-laraxot-dev-contract-not-interface.story.md
+=======
+ * @see Modules/Notify/docs/stories/0019-merge-laraxot-dev-contract-not-interface.story.md
+>>>>>>> laraxot/dev
  */
 
 /**
@@ -78,7 +82,10 @@ function notifyContractsWithoutContractSuffix(): array
 
     return $offenders;
 }
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 test('Notify contracts use the Contract suffix, never Interface', function (): void {
     expect(notifyInterfaceSuffixedDeclarations())->toBe([]);
 })->group('NOTIFY-CONTRACT-NAMING-INV-1');
@@ -96,7 +103,10 @@ test('the pending-rename allowlist stays an exact list of real offenders', funct
         expect(preg_match('/^\s*interface\s+(?!\w+Contract\b)\w+/m', file_get_contents($contracts.$pending)))->toBe(1);
     }
 })->group('NOTIFY-CONTRACT-NAMING-INV-1');
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 test('provider contracts exist only with the Contract suffix', function (): void {
     $contracts = dirname(__DIR__, 3).'/app/Contracts/';
 

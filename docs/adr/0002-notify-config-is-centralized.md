@@ -45,6 +45,7 @@ Domanda: da dove legge un segreto o un parametro un'Action di Notify, e dove si 
 
 - La configurazione è cacheabile e `env()` non compare fuori da `config/`.
 - Il prefisso doppio `notify.notify.` è facile da sbagliare: la chiave sbagliata dà `null` e il webhook risponde 401 per tutti (fail-closed, ADR 0004).
+<<<<<<< HEAD
 - Debito: provider e Action leggono da più chiavi (`services.*`, `esendex.*`, `sms.drivers.*`, `notify.*`); l'adapter `NotifyConfigData` copre solo pulizia dei log e `fcm_url`.
 Notify carica la configurazione tramite il suo adapter centralizzato e lascia ai provider solo il comportamento di consegna. Le configurazioni sensibili e variabili per ambiente devono essere gestite centralmente per evitare `env()` sparsi e configurazioni divergenti.
 
@@ -66,11 +67,19 @@ Notify carica la configurazione tramite il suo adapter centralizzato e lascia ai
 ## Conseguenze
 
 La configurazione è cacheabile e verificabile; ogni nuovo canale deve passare dal contratto Notify. Il codice segue la decisione dal 2026-11-26.
+=======
+- Ogni nuovo canale passa dal contratto Notify e dall'adapter centralizzato: i provider gestiscono solo il comportamento di consegna.
+- Debito: provider e Action leggono da più chiavi (`services.*`, `esendex.*`, `sms.drivers.*`, `notify.*`); l'adapter `NotifyConfigData` copre solo pulizia dei log e `fcm_url`.
+>>>>>>> laraxot/dev
 
 ## Conferma
 
 - `cd laravel && vendor/bin/pest Modules/Notify/tests/Unit/Datas/NotifyConfigDataTest.php`: fallisce se i default di `NotifyConfigData` cambiano, se il file tenant `notify` non li sovrascrive o se un segreto diventa una proprietà.
 - Review ripetibile: `cd laravel && rg -n 'env\(' Modules/Notify/app Modules/Notify/config --glob '*.php'` deve trovare solo commenti (il 2026-11-26: `config/notify.php:10` e `Providers/Concerns/MergesNotifyConfigFromEnv.php:12`).
+<<<<<<< HEAD
+=======
+- Nessuna conferma automatica che le Action leggano dalle stesse chiavi di configurazione; proposta: riattivare `larastan.noEnvCallsOutsideOfConfig` in `laravel/phpstan.neon` e un test che scandisce i `config('…')` di `app/Actions`.
+>>>>>>> laraxot/dev
 
 ## Verifica
 
@@ -85,11 +94,14 @@ Il codice segue la decisione solo in parte (lettura del 2026-11-26, Pest non ese
 - Il default dell'indirizzo mittente è contraddetto: `Modules/Notify/config/notify.php:52` ha `noreply@localhost` (il commento dice che il vecchio `noreply@fixcity.eu` è stato tolto), ma `laravel/config/notify-env.php:18` lo ripropone e `mergeNotifyCompanyConfig` lo scrive sempre su `notify.notify.email.default_from_address`: in pratica vince `noreply@fixcity.eu`.
 - La regola `larastan.noEnvCallsOutsideOfConfig` è commentata in `laravel/phpstan.neon:27` e non compare in `laravel/phpstan-strict.neon`: la versione precedente di questo ADR la dava per attiva.
 
+<<<<<<< HEAD
 ## Conferma
 
 - `cd laravel && vendor/bin/pest Modules/Notify/tests/Unit/Datas/NotifyConfigDataTest.php`: fallisce se i default di `NotifyConfigData` cambiano, se il file tenant `notify` non li sovrascrive o se un segreto diventa una proprietà.
 - Review ripetibile: `cd laravel && rg -n 'env\(' Modules/Notify/app Modules/Notify/config --glob '*.php'` deve trovare solo commenti (il 2026-11-26: `config/notify.php:10` e `Providers/Concerns/MergesNotifyConfigFromEnv.php:12`).
 - Nessuna conferma automatica che le Action leggano dalle stesse chiavi di configurazione; proposta: riattivare `larastan.noEnvCallsOutsideOfConfig` in `laravel/phpstan.neon` e un test che scandisce i `config('…')` di `app/Actions`.
+=======
+>>>>>>> laraxot/dev
 ## Conclusione
 
 La configurazione centralizzata è la base solida per la scalabilità del modulo Notify. Il debito residuo (letture multiple di chiavi di configurazione) deve essere risolto con refactoring mirato nei prossimi sprint.

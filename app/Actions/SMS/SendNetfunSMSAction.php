@@ -10,8 +10,13 @@ use GuzzleHttp\Exception\ClientException;
 use Illuminate\Support\Facades\Log;
 use Modules\Notify\Datas\SmsData;
 use Modules\Notify\Models\Contracts\SmsActionContract;
+<<<<<<< HEAD
 use Safe\Exceptions\JsonException;
 use Modules\Xot\Actions\Cast\SafeIntCastAction;
+=======
+use Modules\Xot\Actions\Cast\SafeIntCastAction;
+use Safe\Exceptions\JsonException;
+>>>>>>> laraxot/dev
 use Spatie\QueueableAction\QueueableAction;
 
 use function Safe\json_decode;

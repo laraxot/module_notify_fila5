@@ -1,13 +1,24 @@
 ---
+<<<<<<< HEAD
 title: "ADR — Notify possiede l'orchestrazione della consegna"
 status: proposed
 type: decision
+=======
+title: "ADR — Notify possiede il contratto di delivery"
+type: decision
+status: accepted
+>>>>>>> laraxot/dev
 date: 2026-11-23
 decision-makers: [Notify module owner]
 created: 2026-11-23
 updated: 2026-11-26
+<<<<<<< HEAD
 qmd: "notify owns delivery contract contesto driver decisione alternative scartate conseguenze conferma adr"
 module: Notify
+=======
+module: Notify
+qmd: "notify adr owns delivery contract contratto consegna orchestrazione eventi stati notification provider driver alternative scartate conseguenze conferma"
+>>>>>>> laraxot/dev
 ---
 
 # Notify centralizza template e consegna delle notifiche
@@ -20,6 +31,11 @@ e implementa i canali `mail`, `database` e `sms`; `SendNotificationToRecipientAc
 offre un invio diretto con validazione dell'indirizzo. Il modulo non espone una UI
 web nelle proprie route: l'API contiene endpoint tecnici per inbound e provider.
 
+<<<<<<< HEAD
+=======
+Gli altri moduli usano i contratti Notify senza riimplementare la consegna.
+
+>>>>>>> laraxot/dev
 ## Driver della decisione
 
 - un solo punto per template, dati, canali ed error handling;
@@ -29,6 +45,11 @@ web nelle proprie route: l'API contiene endpoint tecnici per inbound e provider.
 
 ## Alternative scartate
 
+<<<<<<< HEAD
+=======
+- Far possedere la consegna all'app ospite o ai singoli provider.
+- Duplicare la logica di consegna in ogni modulo.
+>>>>>>> laraxot/dev
 - Chiamare SDK dei provider direttamente nei moduli di dominio: duplicherrebbe
   template, validazione e gestione degli errori.
 - Mettere l'invio nelle view o in controller web generici: legherebbe la consegna
@@ -49,7 +70,11 @@ eventi inbound e callback dei provider.
 - Buono, perché un fallimento di un canale viene registrato (`Log::error`) senza interrompere gli altri canali selezionati (`SendNotificationAction::handle`, `try/catch` per canale).
 - Cattivo, perché un nuovo canale richiede modifica all'Action e verifica del provider.
 - Cattivo, perché gli endpoint inbound devono restare protetti da token e controlli (ADR 0004).
+<<<<<<< HEAD
 - Debito: l'ADR è ancora `proposed` pur descrivendo codice in uso; l'isolamento dei canali non ha un test (NOTIFY-SEND-INV-3).
+=======
+- Debito: l'isolamento dei canali non ha un test (NOTIFY-SEND-INV-3); i vecchi contratti duplicati vanno migrati.
+>>>>>>> laraxot/dev
 
 ## Stato attuale
 
@@ -65,6 +90,7 @@ Il codice segue la decisione; due test citati dalla versione precedente non prov
 - `cd laravel && vendor/bin/pest Modules/Notify/tests --group=NOTIFY-RECIPIENT-INV-1` (e `-2`, `-3`): invio a destinatario con validazione dell'indirizzo (`SendNotificationToRecipientActionTest.php`).
 - Confine HTTP, review ripetibile: `cd laravel && rg -n '^Route::' Modules/Notify/routes/web.php` non deve trovare nulla; `Modules/Notify/routes/api.php` ha solo `/inbound/{provider}/{token}` e `/notify/mailjet/events/{token}`.
 - Nessuna conferma automatica per l'isolamento dei canali (NOTIFY-SEND-INV-3, non dimostrato); proposta: un test con tre canali di cui uno fallisce.
+<<<<<<< HEAD
 title: "ADR — Notify possiede il contratto di delivery"
 type: decision
 status: accepted
@@ -100,3 +126,5 @@ Buono: unificazione e riuso. Debito: da migrazioni future per i vecchi contratti
 ## Stato attuale
 
 Il codice segue la decisione dal 2026-11-26; la verifica Pest è in corso di completamento.
+=======
+>>>>>>> laraxot/dev
