@@ -5,10 +5,7 @@ declare(strict_types=1);
 namespace Modules\Notify\Actions;
 
 use Illuminate\Database\Eloquent\Model;
-<<<<<<< HEAD
 use Illuminate\Support\Facades\App;
-=======
->>>>>>> laraxot/dev
 use Illuminate\Support\Facades\Notification;
 use Modules\Notify\Enums\ChannelEnum;
 use Modules\Notify\Notifications\RecordNotification;
@@ -37,17 +34,12 @@ class SendRecordNotificationAction
         array $channels,
     ): array {
         $queued = [];
-<<<<<<< HEAD
         // La notifica porta con se' il locale attivo adesso. RecordNotification e' ShouldQueue:
         // senza, il worker la rende nel suo locale (quello di default dell'applicazione) e un
         // invito per un contatto `de` usciva in italiano anche se chi chiama aveva impostato
         // il locale giusto (module_quaeris_fila5#40). Il locale e' una proprieta' serializzata
         // con la notifica, e NotificationSender la manda dentro withLocale().
         $notification = (new RecordNotification($record, $mailTemplateSlug))->locale(App::getLocale());
-=======
-        // Prepare the Laravel Notification instance
-        $notification = new RecordNotification($record, $mailTemplateSlug);
->>>>>>> laraxot/dev
 
         foreach ($channels as $channelEnum) {
             if (! $channelEnum instanceof ChannelEnum) {

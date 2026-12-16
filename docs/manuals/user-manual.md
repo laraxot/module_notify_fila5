@@ -3,23 +3,15 @@ title: "Manuale utente Notify"
 type: user-manual
 status: active
 module: Notify
-<<<<<<< HEAD
 updated: 2026-12-11
-=======
-updated: 2026-12-06
->>>>>>> laraxot/dev
 ---
 
 # Manuale utente Notify
 
 Sintesi rapida. Il dettaglio con le fonti verificabili è nel
 [manuale utente](manuale-utente.md) e nel [manuale actor-oriented](../manuale-uso-attori.md).
-<<<<<<< HEAD
 Notify centralizza template, canali e provider. Per impostare Mailtrap (Sandbox, dominio di invio, DNS, token)
 vedi il [manuale Mailtrap](manuale-mailtrap.md).
-=======
-Notify centralizza template, canali e provider.
->>>>>>> laraxot/dev
 
 ## Attori e uso
 
@@ -32,15 +24,12 @@ Notify centralizza template, canali e provider.
 
 Prima dell'invio verificare destinatario, consenso, canale e idempotenza.
 
-<<<<<<< HEAD
 ## Configurare i provider email
 
 Guida passo passo con i nomi `.env` ufficiali e gli screenshot delle pagine dei provider:
 [configurazione-provider-email.md](configurazione-provider-email.md). Il nome di una variabile si
 copia dalla documentazione del provider: per Resend è `RESEND_API_KEY`, non `RESEND_KEY` (ADR 0007).
 
-=======
->>>>>>> laraxot/dev
 ## Evidenza visuale
 
 Lo screenshot della pagina di test SMTP è stato rimosso e non va rimesso:

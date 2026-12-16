@@ -75,7 +75,6 @@ test('send record notification ignores non enum channels', function () {
 
     Notification::assertNothingSent();
 })->group('NOTIFY-RECORD-INV-3');
-<<<<<<< HEAD
 
 test('la notifica in coda porta il locale attivo al momento dell invio', function () {
     // module_quaeris_fila5#40: RecordNotification e' ShouldQueue; senza locale il worker la
@@ -109,5 +108,3 @@ test('la notifica in coda porta il locale attivo al momento dell invio', functio
         static fn (RecordNotification $notification): bool => $notification->locale === 'de',
     );
 });
-=======
->>>>>>> laraxot/dev

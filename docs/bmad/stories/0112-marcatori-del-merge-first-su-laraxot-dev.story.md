@@ -5,10 +5,7 @@ date: 2026-12-03
 module: Notify
 related:
   - 0110-resolve-contract-interface-conflict.story.md
-<<<<<<< HEAD
   - 0123-resolve-contract-interface-conflict.story.md
-=======
->>>>>>> laraxot/dev
 qmd: "notify merge first conflict markers unrelated histories NotifyServiceProvider syntax error Interface Contract"
 ---
 

@@ -21,10 +21,7 @@ Regola e governance: `Modules/Xot/docs/adr/0012-behavioral-contract-governance.m
 
 Ogni invariante ha un ID stabile; il test Pest corrispondente usa lo stesso ID come group. Le Action usano
 `NOTIFY-<OPERAZIONE>-INV-<N>`; il formato breve `NOTIFY-INV-N` resta nella tabella di [index](index.md).
-<<<<<<< HEAD
 La classe implementatrice contiene `@contract docs/contracts/<file>.md` (e `@see`); contratto, codice e test cambiano nello stesso commit.
-=======
->>>>>>> laraxot/dev
 Con un group Pest si lancia `vendor/bin/pest Modules/Notify/tests --group=<ID>`; una cella «— (non dimostrato)» nella colonna
 Group Pest del contratto è debito dichiarato.
 
@@ -119,15 +116,12 @@ Invarianti senza test con group (da scrivere, o da annotare con `->group('<ID>')
 - [send-gammu-sms-action](send-gammu-sms-action.md): `NOTIFY-GAMMU-INV-1` †, `NOTIFY-GAMMU-INV-2` †, `NOTIFY-GAMMU-INV-3` †, `NOTIFY-GAMMU-INV-4`, `NOTIFY-GAMMU-INV-5`
 - [send-mail-action](send-mail-action.md): `NOTIFY-MAIL-INV-1`, `NOTIFY-MAIL-INV-2`, `NOTIFY-MAIL-INV-3`
 - [send-mailtrap-mail-action](send-mailtrap-mail-action.md): `NOTIFY-MAILTRAP-INV-1`, `NOTIFY-MAILTRAP-INV-2`, `NOTIFY-MAILTRAP-INV-3`
-<<<<<<< HEAD
 - [send-mail-template-now-action](send-mail-template-now-action.md): `NOTIFY-MAILNOW-INV-1`…`NOTIFY-MAILNOW-INV-7`
 - [send-sms-now-action](send-sms-now-action.md): `NOTIFY-SMSNOW-INV-1`…`NOTIFY-SMSNOW-INV-4`
 - [send-telegram-now-action](send-telegram-now-action.md): `SendTelegramNowAction`, invio sincrono dal cluster Test
 - [send-whats-app-now-action](send-whats-app-now-action.md): `SendWhatsAppNowAction`, invio sincrono dal cluster Test
 - [send-slack-now-action](send-slack-now-action.md): `SendSlackNowAction`, invio sincrono dal cluster Test
 - [send-firebase-push-now-action](send-firebase-push-now-action.md): `SendFirebasePushNowAction`, invio sincrono dal cluster Test
-=======
->>>>>>> laraxot/dev
 - [send-netfun-sms-action](send-netfun-sms-action.md): `NOTIFY-NETFUNSMS-INV-1` †, `NOTIFY-NETFUNSMS-INV-2` †, `NOTIFY-NETFUNSMS-INV-3` †, `NOTIFY-NETFUNSMS-INV-5`
 - [send-nexmo-sms-action](send-nexmo-sms-action.md): `NOTIFY-NEXMO-INV-1` †, `NOTIFY-NEXMO-INV-2` †, `NOTIFY-NEXMO-INV-3` †, `NOTIFY-NEXMO-INV-4`
 - [send-notification-action](send-notification-action.md): `NOTIFY-SEND-INV-2`, `NOTIFY-SEND-INV-3`, `NOTIFY-SEND-INV-4`, `NOTIFY-SEND-INV-5`
@@ -165,15 +159,9 @@ Invarianti senza test con group (da scrivere, o da annotare con `->group('<ID>')
 
 ## Harness: ownership, evidenza e recupero (2026-11-27)
 
-<<<<<<< HEAD
 Owner: **Modules/Notify** (repository Git `module_notify_fila5`, potenzialmente indipendente). I contratti restano accanto alle Action, interfacce o superfici di questo package: root e Xot definiscono lo standard, non copiano le promesse. Il formato dei contratti è quello descritto sopra. Ogni ID di invariante è stabile e punta a un `->group('<ID>')` Pest effettivo, oppure è segnato `non dimostrata`; senza classe PHP non si inventano Action o contratti. Ogni promessa nuova richiede riscontro nel codice owner e prova Pest o browser. Un contratto comportamentale esplicita **Input, Output, Invarianti, Effetti collaterali, Errori, Non fa**.
 
 Riferimenti: [decisione harness del progetto](https://github.com/festionali/base_restaurant_fila5/blob/dev/docs/adr/harness-adoption.md) · [esecuzione dell'harness](https://github.com/festionali/base_restaurant_fila5/blob/dev/.harness/README.md) · [Xot ADR 0018, harness](https://github.com/festionali/base_restaurant_fila5/blob/dev/laravel/Modules/Xot/docs/adr/0018-agent-harness.md) · [Xot ADR 0012, governance dei contratti](https://github.com/festionali/base_restaurant_fila5/blob/dev/laravel/Modules/Xot/docs/adr/0012-behavioral-contract-governance.md) · [standard di authoring Xot](https://github.com/laraxot/module_xot_fila5/blob/dev/docs/contracts/contract-authoring-standard.md) · [issue #95](https://github.com/festionali/base_restaurant_fila5/issues/95) · [ADR del package](../adr/README.md) · [ownership root](https://github.com/laraxot/base_ptvx_fila5/blob/dev/docs/adr/0001-harness-minimo-e-ownership.md) · [runbook ECC/Second Brain](https://github.com/laraxot/base_ptvx_fila5/blob/dev/docs/harness/README.md) · [rollout #15](https://github.com/laraxot/base_ptvx_fila5/issues/15).
-=======
-Owner: **Modules/Notify** (repository Git `module_notify_fila5`, potenzialmente indipendente). I contratti restano accanto alle Action, interfacce o superfici di questo package: root e Xot definiscono lo standard, non copiano le promesse. Il formato dei contratti è quello descritto sopra. Ogni ID di invariante è stabile e punta a un `->group('<ID>')` Pest effettivo, oppure è segnato `non dimostrata`; senza classe PHP non si inventano Action o contratti. Ogni promessa nuova richiede riscontro nel codice owner e prova Pest o browser.
-
-Riferimenti: [decisione harness del progetto](https://github.com/festionali/base_restaurant_fila5/blob/dev/docs/adr/harness-adoption.md) · [esecuzione dell'harness](https://github.com/festionali/base_restaurant_fila5/blob/dev/.harness/README.md) · [Xot ADR 0018, harness](https://github.com/festionali/base_restaurant_fila5/blob/dev/laravel/Modules/Xot/docs/adr/0018-agent-harness.md) · [Xot ADR 0012, governance dei contratti](https://github.com/festionali/base_restaurant_fila5/blob/dev/laravel/Modules/Xot/docs/adr/0012-behavioral-contract-governance.md) · [standard di authoring Xot](https://github.com/laraxot/module_xot_fila5/blob/dev/docs/contracts/contract-authoring-standard.md) · [issue #95](https://github.com/festionali/base_restaurant_fila5/issues/95) · [ADR del package](../adr/README.md).
->>>>>>> laraxot/dev
 
 - **BMAD**: la Story dell'owner è il Task Contract; prima di cambiare una decisione o una promessa fissa `scope`, `must_not_change`, `evidence`, `approval_required` nei task rischiosi.
 - **Verifica**: `php .harness/bin/verify` dalla root controlla solo la struttura; la prova funzionale (Pest dell'owner, browser E2E) è separata. Senza group Pest o con suite non eseguita lo stato è **NON DIMOSTRATO**, mai PASS presunto.

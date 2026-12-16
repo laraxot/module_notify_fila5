@@ -19,7 +19,6 @@ use function Safe\preg_match;
  */
 
 /**
-<<<<<<< HEAD
  * Interfacce ancora senza suffisso `Contract` in app/Contracts/, da rinominare nella #987.
  *
  * Non sono una deroga alla regola: sono l'elenco chiuso di cio' che esisteva quando il controllo
@@ -35,8 +34,6 @@ const NOTIFY_CONTRACTS_RENAME_PENDING = [
 ];
 
 /**
-=======
->>>>>>> laraxot/dev
  * @return list<string> file che dichiarano un'interfaccia con suffisso Interface
  */
 function notifyInterfaceSuffixedDeclarations(): array
@@ -55,7 +52,6 @@ function notifyInterfaceSuffixedDeclarations(): array
     return $offenders;
 }
 
-<<<<<<< HEAD
 /**
  * La regola vera non e' «niente suffisso Interface», e' «ogni patto si chiama <Nome>Contract»:
  * la vecchia regex cercava solo `interface \w+Interface` e lasciava passare le interfacce senza
@@ -82,14 +78,10 @@ function notifyContractsWithoutContractSuffix(): array
 
     return $offenders;
 }
-
-=======
->>>>>>> laraxot/dev
 test('Notify contracts use the Contract suffix, never Interface', function (): void {
     expect(notifyInterfaceSuffixedDeclarations())->toBe([]);
 })->group('NOTIFY-CONTRACT-NAMING-INV-1');
 
-<<<<<<< HEAD
 test('every interface in app/Contracts ends with Contract', function (): void {
     expect(notifyContractsWithoutContractSuffix())->toBe([]);
 })->group('NOTIFY-CONTRACT-NAMING-INV-1');
@@ -103,9 +95,6 @@ test('the pending-rename allowlist stays an exact list of real offenders', funct
         expect(preg_match('/^\s*interface\s+(?!\w+Contract\b)\w+/m', file_get_contents($contracts.$pending)))->toBe(1);
     }
 })->group('NOTIFY-CONTRACT-NAMING-INV-1');
-
-=======
->>>>>>> laraxot/dev
 test('provider contracts exist only with the Contract suffix', function (): void {
     $contracts = dirname(__DIR__, 3).'/app/Contracts/';
 

@@ -6,10 +6,7 @@ module: Notify
 tags: [adr, notify, webhook, mailjet, inbound, sicurezza]
 created: 2026-11-24
 updated: 2026-11-26
-<<<<<<< HEAD
-=======
 module: Notify
->>>>>>> laraxot/dev
 qmd: "webhooks authenticate with token path webhook"
 decision-makers: [team back office]
 related:
@@ -65,8 +62,4 @@ related:
 
 ## Stato attuale
 
-<<<<<<< HEAD
 Il codice segue la decisione dal 2026-11-26; Nessuna conferma automatica per il 422 dell'inbound (NOTIFY-INBOUND-INV-4, non dimostrato) né per l'assenza di un limite di frequenza.
-=======
-Il codice segue la decisione dal 2026-11-26; Nessuna conferma automatica per il 422 dell'inbound (NOTIFY-INBOUND-INV-4, non dimostrato) né per l'assenza di un limite di frequenza.
->>>>>>> laraxot/dev
