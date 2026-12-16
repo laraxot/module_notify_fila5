@@ -82,36 +82,12 @@ assignees: ''
 
 ### Lock File Status
 
-<<<<<<< .merge_file_Kj5s2Q
-<<<<<<< .merge_file_yrsvV0
-<<<<<<< HEAD
-- [ ] Lock file created: `bashscripts/docs/git/sync_remote_repo_coordination.md.lock`
-=======
 - [ ] Lock file created: `bashscripts/docs/git/sync-remote-repo-coordination-2.md.lock`
->>>>>>> laraxot/dev
-=======
-- [ ] Lock file created: `bashscripts/docs/git/sync-remote-repo-coordination-2.md.lock`
->>>>>>> .merge_file_8Zy9mG
-=======
-- [ ] Lock file created: `bashscripts/docs/git/sync-remote-repo-coordination-2.md.lock`
->>>>>>> .merge_file_sLI2AI
 - [ ] Lock file removed after completion
 
 ### Coordination Log Updated
 
-<<<<<<< .merge_file_Kj5s2Q
-<<<<<<< .merge_file_yrsvV0
-<<<<<<< HEAD
-- [ ] Entry added to `bashscripts/docs/git/sync_remote_repo_coordination.md`
-=======
 - [ ] Entry added to `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> laraxot/dev
-=======
-- [ ] Entry added to `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> .merge_file_8Zy9mG
-=======
-- [ ] Entry added to `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> .merge_file_sLI2AI
 - [ ] Status updated from "In Progress" to "Completed"
 
 ## 📊 Impact Assessment
@@ -151,19 +127,7 @@ assignees: ''
 
 **Documentation**:
 - [ ] `bashscripts/docs/git/sync-remote-repo-guide.md`
-<<<<<<< .merge_file_Kj5s2Q
-<<<<<<< .merge_file_yrsvV0
-<<<<<<< HEAD
-- [ ] `bashscripts/docs/git/sync_remote_repo_coordination.md`
-=======
 - [ ] `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> laraxot/dev
-=======
-- [ ] `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> .merge_file_8Zy9mG
-=======
-- [ ] `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> .merge_file_sLI2AI
 - [ ] `AGENTS.md`
 
 **Related Issues/PRs**:

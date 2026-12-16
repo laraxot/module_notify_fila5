@@ -14,10 +14,7 @@ use Modules\Notify\Datas\SmsData;
  *
  * @see ../docs/contracts/send-netfun-sms-action.md
  */
-<<<<<<< HEAD
 
-=======
->>>>>>> laraxot/dev
 class NetfunChannel
 {
     /**

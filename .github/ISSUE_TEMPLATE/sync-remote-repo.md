@@ -121,19 +121,7 @@ ls -la bashscripts/git/subtrees/sync_remote_repo.sh
 ## 📚 Related Documentation
 
 - [ ] I've read `bashscripts/docs/git/sync-remote-repo-guide.md`
-<<<<<<< .merge_file_XDGfnS
-<<<<<<< .merge_file_PWki41
-<<<<<<< HEAD
-- [ ] I've checked `bashscripts/docs/git/sync_remote_repo_coordination.md`
-=======
 - [ ] I've checked `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> laraxot/dev
-=======
-- [ ] I've checked `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> .merge_file_tljco8
-=======
-- [ ] I've checked `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
->>>>>>> .merge_file_xjJ6v7
 - [ ] I've searched existing issues
 
 ## 🔗 Related Issues/PRs

@@ -63,11 +63,7 @@ test('send records notification bulk action exposes expected schema components',
 });
 
 test('send records notification bulk action delegates to send records action', function (): void {
-<<<<<<< HEAD
     $spy = new SendRecordsNotificationBulkActionSpy();
-=======
-    $spy = new SendRecordsNotificationBulkActionSpy;
->>>>>>> laraxot/dev
     app()->instance(SendRecordsNotificationAction::class, $spy);
 
     $action = SendRecordsNotificationBulkAction::make();

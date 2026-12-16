@@ -16,10 +16,6 @@ use Webmozart\Assert\Assert;
  * sbagliata (il default sta in `notify.telegram.default`) e driver dell'enum senza Action.
  *
  * @see ../../docs/adr/0006-test-cluster-sends-synchronously-from-enums.md
-<<<<<<< HEAD
-=======
- * @see Modules/Xot/docs/adr/0046-contracts-suffix-contract-not-interface.md
->>>>>>> laraxot/dev
  */
 final class TelegramActionFactory
 {

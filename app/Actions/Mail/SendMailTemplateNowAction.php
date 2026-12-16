@@ -64,11 +64,7 @@ class SendMailTemplateNowAction
             $this->registerCustomSmtp($smtp);
         }
 
-<<<<<<< HEAD
         $notifiable = (new AnonymousNotifiable())->route('mail', $recipient);
-=======
-        $notifiable = (new AnonymousNotifiable)->route('mail', $recipient);
->>>>>>> laraxot/dev
         $mailable = (new RecordNotification($record, $slug))->mergeData($data)->toMail($notifiable);
         if ($from !== null && trim($from) !== '') {
             $mailable->from($from);

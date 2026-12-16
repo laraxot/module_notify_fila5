@@ -17,8 +17,5 @@ use Modules\Xot\Filament\Traits\SuperAdminOnlyTrait;
 class Test extends XotBaseCluster
 {
     use SuperAdminOnlyTrait;
-<<<<<<< HEAD
 
-=======
->>>>>>> laraxot/dev
 }

@@ -35,26 +35,10 @@ uses(TestCase::class);
 function notifyTestClusterPageClasses(): array
 {
     $classes = [];
-<<<<<<< .merge_file_AnETUV
-<<<<<<< .merge_file_wcUuZp
-<<<<<<< HEAD
-    foreach (glob(dirname(__DIR__, 3).'/app/Filament/Clusters/Test/Pages/*.php') as $file) {
-=======
-=======
->>>>>>> .merge_file_DCAMYE
-=======
->>>>>>> .merge_file_PKa0AB
     foreach ((glob(dirname(__DIR__, 3).'/app/Filament/Clusters/Test/Pages/*.php') ?: []) as $file) {
         if (! \is_string($file)) {
             continue;
         }
-<<<<<<< .merge_file_AnETUV
-<<<<<<< .merge_file_wcUuZp
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_DCAMYE
-=======
->>>>>>> .merge_file_PKa0AB
         $class = 'Modules\\Notify\\Filament\\Clusters\\Test\\Pages\\'.basename($file, '.php');
         if (class_exists($class)) {
             $classes[] = $class;

@@ -3,36 +3,12 @@ title: "Consolidamento migrazioni notification_logs (2 file duplicati → 1 XotB
 type: decision
 tags: [notify, migration, notification_logs, xotbasemigration, schema]
 created: 2026-07-22
-<<<<<<< .merge_file_1VxxrW
-<<<<<<< .merge_file_exo7c5
-<<<<<<< HEAD
-updated: 2026-07-22
-=======
 updated: 2026-11-23
->>>>>>> laraxot/dev
-=======
-updated: 2026-11-23
->>>>>>> .merge_file_OBXXbF
-=======
-updated: 2026-11-23
->>>>>>> .merge_file_Q2AkPo
 qmd: "NotificationLog notification_logs migration consolidation XotBaseMigration duplicate"
 issues: []
 discussions: []
 related:
-<<<<<<< .merge_file_1VxxrW
-<<<<<<< .merge_file_exo7c5
-<<<<<<< HEAD
-  - ../migrations/notifications_table.md
-=======
   - ../migrations/notifications-table-2.md
->>>>>>> laraxot/dev
-=======
-  - ../migrations/notifications-table-2.md
->>>>>>> .merge_file_OBXXbF
-=======
-  - ../migrations/notifications-table-2.md
->>>>>>> .merge_file_Q2AkPo
 ---
 
 # Consolidamento migrazioni `notification_logs`

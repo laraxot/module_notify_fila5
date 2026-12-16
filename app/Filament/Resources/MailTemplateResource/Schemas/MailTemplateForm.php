@@ -19,10 +19,7 @@ use Modules\Xot\Filament\Resources\Schemas\XotBaseResourceForm;
  *
  * @see ../../../../../../docs/factory.md
  */
-<<<<<<< HEAD
 
-=======
->>>>>>> laraxot/dev
 class MailTemplateForm extends XotBaseResourceForm
 {
     /**

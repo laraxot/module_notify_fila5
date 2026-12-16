@@ -47,11 +47,7 @@ final class SendSmsNowFakeFactory extends SmsActionFactory
  */
 function sendSmsNowAction(): array
 {
-<<<<<<< HEAD
     $factory = new SendSmsNowFakeFactory();
-=======
-    $factory = new SendSmsNowFakeFactory;
->>>>>>> laraxot/dev
 
     return [new SendSmsNowAction($factory), $factory];
 }
@@ -90,11 +86,7 @@ it('rejects an empty recipient and an empty body', function (): void {
 it('builds the body from the template sms_template', function (): void {
     [$action, $factory] = sendSmsNowAction();
     $slug = 'pest-sms-now-'.uniqid();
-<<<<<<< HEAD
     $record = new class() extends Model
-=======
-    $record = new class extends Model
->>>>>>> laraxot/dev
     {
         protected $guarded = [];
 
@@ -114,11 +106,7 @@ it('builds the body from the template sms_template', function (): void {
 it('explains when the template has no sms_template', function (): void {
     [$action] = sendSmsNowAction();
     $slug = 'pest-sms-empty-'.uniqid();
-<<<<<<< HEAD
     $record = new class() extends Model
-=======
-    $record = new class extends Model
->>>>>>> laraxot/dev
     {
         protected $guarded = [];
     };

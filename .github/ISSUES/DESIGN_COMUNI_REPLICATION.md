@@ -121,19 +121,7 @@ projects: ["Design Comuni Replication"]
 - [ ] `laravel/Themes/Sixteen/docs/design-comuni/HTML_REPLICATION_GUIDE.md`
 - [ ] `laravel/Themes/Sixteen/docs/design-comuni/BLOCKS_CATALOG.md`
 - [ ] `laravel/Themes/Sixteen/docs/design-comuni/SCREENSHOTS/` (analisi)
-<<<<<<< .merge_file_ocGh4w
-<<<<<<< .merge_file_UQq6SI
-<<<<<<< HEAD
-- [ ] `laravel/Modules/Cms/docs/page_component_architecture.md`
-=======
 - [ ] `laravel/Modules/Cms/docs/page-component-architecture-3.md`
->>>>>>> laraxot/dev
-=======
-- [ ] `laravel/Modules/Cms/docs/page-component-architecture-3.md`
->>>>>>> .merge_file_hG6QBh
-=======
-- [ ] `laravel/Modules/Cms/docs/page-component-architecture-3.md`
->>>>>>> .merge_file_F0Pg9u
 - [ ] `laravel/Modules/Cms/docs/JSON_CONTENT_BLOCKS.md`
 - [ ] `docs/project/DESIGN_COMUNI_REPLICATION_STATUS.md`
 
