@@ -21,6 +21,7 @@ use Modules\Xot\Filament\Widgets\EnvWidget;
 class SettingPage extends BaseSettingPage
 {
     protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-document-text';
+
     /**
      * Pulizia dei log ed endpoint FCM. Il segreto `fcm.server_key` non
      * e' un campo: EnvWidget (header) gestisce solo le chiavi `.env` selezionate.

@@ -19,7 +19,6 @@ use Modules\Xot\Filament\Resources\Schemas\XotBaseResourceForm;
  *
  * @see ../../../../../../docs/factory.md
  */
-
 class MailTemplateForm extends XotBaseResourceForm
 {
     /**

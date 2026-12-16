@@ -170,6 +170,7 @@ class MigrateNotifyThemesToMailTemplateCommand extends Command
 
         return $byLang;
     }
+
     private function convertPlaceholders(string $content): string
     {
         $converted = preg_replace('/##(\w+)##/', '{{$1}}', $content);

@@ -15,7 +15,6 @@ use Modules\Xot\Filament\Schemas\Components\XotBaseSection;
  *
  * @see ../../../../../docs/notification_channels_implementation.md
  */
-
 class ContactSection extends XotBaseSection
 {
     protected bool $disableLiveUpdates = false;

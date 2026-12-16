@@ -13,7 +13,6 @@ use Modules\Notify\Notifications\ThemeNotification;
  *
  * @see ../../../../docs/contracts/send-netfun-sms-action.md
  */
-
 class NetfunChannel
 {
     /**

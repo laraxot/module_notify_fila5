@@ -19,7 +19,6 @@ use Webmozart\Assert\Assert;
  *
  * @see ../docs/architectural-patterns.md
  */
-
 class NotifyServiceProvider extends XotBaseServiceProvider
 {
     use MergesNotifyConfigFromEnv;

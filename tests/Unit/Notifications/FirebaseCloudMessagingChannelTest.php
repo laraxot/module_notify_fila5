@@ -32,7 +32,7 @@ it('uses the configured logger without requiring a firebase channel', function (
                 'emergency' => ['path' => 'php://memory'],
             ],
         ]));
-        $handler = new TestHandler();
+        $handler = new TestHandler;
         $logs = new LogManager($app);
         $logs->extend('memory', fn (): Logger => new Logger('testing', [$handler]));
         $app->instance('log', $logs);

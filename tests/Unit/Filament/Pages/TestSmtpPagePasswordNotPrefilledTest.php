@@ -35,7 +35,7 @@ function smtpPageFormState(): array
     $method = new ReflectionMethod(SendEmail::class, 'smtpFormState');
 
     /** @var array<string, mixed> $state */
-    $state = $method->invoke(new SendEmail());
+    $state = $method->invoke(new SendEmail);
 
     return $state;
 }

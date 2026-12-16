@@ -64,7 +64,7 @@ test('every provider action is reachable from the enum', function (string $enum,
 })->with('channel driver enums');
 
 test('telegram and whatsapp factories resolve enum drivers and reject the rest', function (): void {
-    foreach ([[TelegramDriverEnum::class, new TelegramActionFactory()], [WhatsAppDriverEnum::class, new WhatsAppActionFactory()]] as [$enum, $factory]) {
+    foreach ([[TelegramDriverEnum::class, new TelegramActionFactory], [WhatsAppDriverEnum::class, new WhatsAppActionFactory]] as [$enum, $factory]) {
         foreach ($enum::cases() as $case) {
             app()->instance($case->actionClass(), (new ReflectionClass($case->actionClass()))->newInstanceWithoutConstructor());
             Assert::assertInstanceOf($case->actionClass(), $factory->create($case->value));

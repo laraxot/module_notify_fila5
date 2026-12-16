@@ -14,7 +14,6 @@ use Modules\Notify\Datas\SmsData;
  *
  * @see ../docs/contracts/send-netfun-sms-action.md
  */
-
 class NetfunChannel
 {
     /**

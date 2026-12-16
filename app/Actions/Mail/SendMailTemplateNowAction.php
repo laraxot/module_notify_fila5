@@ -64,7 +64,7 @@ class SendMailTemplateNowAction
             $this->registerCustomSmtp($smtp);
         }
 
-        $notifiable = (new AnonymousNotifiable())->route('mail', $recipient);
+        $notifiable = (new AnonymousNotifiable)->route('mail', $recipient);
         $mailable = (new RecordNotification($record, $slug))->mergeData($data)->toMail($notifiable);
         if ($from !== null && trim($from) !== '') {
             $mailable->from($from);

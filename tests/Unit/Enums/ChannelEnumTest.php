@@ -23,7 +23,7 @@ test('notification channel mapping is correct', function () {
 });
 
 test('mail recipient is resolved only for valid email', function () {
-    app()->instance(SafeEloquentCastAction::class, new class()
+    app()->instance(SafeEloquentCastAction::class, new class
     {
         public function getStringAttribute(Model $record, string $attribute, string $default = ''): string
         {
@@ -33,13 +33,13 @@ test('mail recipient is resolved only for valid email', function () {
         }
     });
 
-    $valid = new class() extends Model
+    $valid = new class extends Model
     {
         protected $guarded = [];
     };
     $valid->setAttribute('email', 'notify@example.test');
 
-    $invalid = new class() extends Model
+    $invalid = new class extends Model
     {
         protected $guarded = [];
     };
@@ -50,7 +50,7 @@ test('mail recipient is resolved only for valid email', function () {
 });
 
 test('sms and whatsapp recipients are normalized', function () {
-    app()->instance(SafeEloquentCastAction::class, new class()
+    app()->instance(SafeEloquentCastAction::class, new class
     {
         public function getStringAttribute(Model $record, string $attribute, string $default = ''): string
         {
@@ -60,7 +60,7 @@ test('sms and whatsapp recipients are normalized', function () {
         }
     });
 
-    app()->instance(NormalizePhoneNumberAction::class, new class()
+    app()->instance(NormalizePhoneNumberAction::class, new class
     {
         public function execute(string $phone): string
         {
@@ -68,7 +68,7 @@ test('sms and whatsapp recipients are normalized', function () {
         }
     });
 
-    $record = new class() extends Model
+    $record = new class extends Model
     {
         protected $guarded = [];
     };
@@ -84,7 +84,7 @@ test('sms and whatsapp recipients are normalized', function () {
  * («a@x.it b@y.it») non ricevevano nulla, e con fisso e cellulare l'SMS andava al fisso (266 clienti).
  */
 test('mail recipient is the first valid address when the field holds more than one', function (string $field, ?string $expected) {
-    $record = new class() extends Model
+    $record = new class extends Model
     {
         protected $guarded = [];
     };
@@ -100,7 +100,7 @@ test('mail recipient is the first valid address when the field holds more than o
 ]);
 
 test('sms goes to the mobile before the landline', function () {
-    app()->instance(NormalizePhoneNumberAction::class, new class()
+    app()->instance(NormalizePhoneNumberAction::class, new class
     {
         public function execute(string $phone): string
         {
@@ -108,7 +108,7 @@ test('sms goes to the mobile before the landline', function () {
         }
     });
 
-    $record = new class() extends Model
+    $record = new class extends Model
     {
         protected $guarded = [];
     };

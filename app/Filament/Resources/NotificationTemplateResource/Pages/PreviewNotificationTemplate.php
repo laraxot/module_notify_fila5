@@ -12,7 +12,6 @@ use Modules\Xot\Filament\Resources\Pages\XotBaseResourcePage;
  *
  * @see ../../../../../../docs/notification_channels_implementation.md
  */
-
 class PreviewNotificationTemplate extends XotBaseResourcePage
 {
     protected static string $resource = NotificationTemplateResource::class;

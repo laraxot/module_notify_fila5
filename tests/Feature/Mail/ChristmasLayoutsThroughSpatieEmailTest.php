@@ -44,7 +44,7 @@ test('SpatieEmail renders the template inside the layout', function (string $lay
         'text_template' => ['it' => 'Gentile cliente, grazie per quest’anno.'],
         'html_layout_path' => $layout,
     ]);
-    $record = new class() extends Model
+    $record = new class extends Model
     {
         protected $guarded = [];
     };
