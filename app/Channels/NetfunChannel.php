@@ -1,0 +1,60 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Modules\Notify\Channels;
+
+use Exception;
+use Illuminate\Notifications\Notification;
+use Modules\Notify\Actions\SMS\SendNetfunSMSAction;
+use Modules\Notify\Datas\SmsData;
+
+/**
+ * Delivers notifications through the Netfun SMS provider.
+ *
+ * @see ../docs/contracts/send-netfun-sms-action.md
+ */
+
+class NetfunChannel
+{
+    /**
+     * Netfun, non SmsFactor: il canale prende il nome dal fornitore e deve usarne il token
+     * (sms.drivers.netfun.token). Prima iniettava SendSmsFactorSMSAction, quindi gli SMS
+     * indirizzati a Netfun partivano da SMSFactor, che richiede un token diverso.
+     */
+    public function __construct(
+        private readonly SendNetfunSMSAction $action,
+    ) {}
+
+    /**
+     * Il ritorno è quello di SendNetfunSMSAction::execute(), già tipizzato alla fonte.
+     *
+     * @return array{status_code: int, status_txt: string}|null
+     */
+    public function send(object $notifiable, Notification $notification): ?array
+    {
+        if (! method_exists($notifiable, 'routeNotificationForNetfun')) {
+            return null;
+        }
+
+        $recipient = $notifiable->routeNotificationForNetfun($notification);
+        if (! $recipient) {
+            return null;
+        }
+
+        if (! method_exists($notification, 'toNetfun')) {
+            throw new Exception('Il metodo toNetfun() non è implementato nella notifica');
+        }
+
+        $message = $notification->toNetfun($notifiable);
+
+        $smsData = SmsData::from([
+            'recipient' => $recipient,
+            'body' => is_string($message)
+                ? $message
+                : (is_object($message) && method_exists($message, 'getContent') ? $message->getContent() : ''),
+            'from' => '']);
+
+        return $this->action->execute($smsData);
+    }
+}
