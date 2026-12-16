@@ -196,10 +196,30 @@ All tests are successful if:
 
 ## 📞 Related Resources
 
+<<<<<<< .merge_file_X4lGlO
+<<<<<<< .merge_file_kJGcPO
+<<<<<<< HEAD
+- **Test Plan**: `docs/github/sync_remote_repo_test_plan.md`
+- **Script**: `bashscripts/git/subtrees/sync_remote_repo.sh`
+- **Workflow**: `.github/workflows/sync-remote-repo.yml`
+- **Coordination Log**: `bashscripts/docs/git/sync_remote_repo_coordination.md`
+=======
+=======
+>>>>>>> .merge_file_LZy3u1
 - **Test Plan**: `docs/github/sync-remote-repo-test-plan-3.md`
 - **Script**: `bashscripts/git/subtrees/sync_remote_repo.sh`
 - **Workflow**: `.github/workflows/sync-remote-repo.yml`
 - **Coordination Log**: `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
+<<<<<<< .merge_file_X4lGlO
+>>>>>>> laraxot/dev
+=======
+- **Test Plan**: `docs/github/sync-remote-repo-test-plan-3.md`
+- **Script**: `bashscripts/git/subtrees/sync_remote_repo.sh`
+- **Workflow**: `.github/workflows/sync-remote-repo.yml`
+- **Coordination Log**: `bashscripts/docs/git/sync-remote-repo-coordination-2.md`
+>>>>>>> .merge_file_YPCMKZ
+=======
+>>>>>>> .merge_file_LZy3u1
 - **Troubleshooting**: `bashscripts/docs/git/TROUBLESHOOTING.md`
 
 ---

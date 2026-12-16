@@ -240,7 +240,19 @@ Priority: P1
 
 ### GSD Workflow
 - Issues link to `.planning/roadmap.md` phases
+<<<<<<< .merge_file_s7My9W
+<<<<<<< .merge_file_cxR6oP
+<<<<<<< HEAD
+- State tracked in `.planning/STATE.md`
+=======
 - State tracked in `.planning/state-2.md`
+>>>>>>> laraxot/dev
+=======
+- State tracked in `.planning/state-2.md`
+>>>>>>> .merge_file_2Q8pat
+=======
+- State tracked in `.planning/state-2.md`
+>>>>>>> .merge_file_RO5XLP
 - Progress tracked in `.planning/PROJECT.md`
 
 ### BMad Documentation

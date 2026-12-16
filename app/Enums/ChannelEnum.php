@@ -54,10 +54,26 @@ enum ChannelEnum: string implements HasColor, HasIcon, HasLabel
     {
         $field = app(SafeEloquentCastAction::class)->getStringAttribute($record, 'email', '');
         foreach (preg_split('/[\s;,]+/', $field) as $email) {
+<<<<<<< .merge_file_hrb72N
+<<<<<<< .merge_file_MW7jYw
+<<<<<<< HEAD
+            if ($email !== '' && filter_var($email, FILTER_VALIDATE_EMAIL) !== false) {
+=======
+=======
+>>>>>>> .merge_file_oiKKeD
+=======
+>>>>>>> .merge_file_C1uCpO
             if (! \is_string($email) || $email === '') {
                 continue;
             }
             if (filter_var($email, FILTER_VALIDATE_EMAIL) !== false) {
+<<<<<<< .merge_file_hrb72N
+<<<<<<< .merge_file_MW7jYw
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_oiKKeD
+=======
+>>>>>>> .merge_file_C1uCpO
                 return $email;
             }
         }
