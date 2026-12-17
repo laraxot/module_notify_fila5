@@ -15,7 +15,7 @@ use function Safe\preg_match;
  * l'implementazione dell'altra): e' quello che il merge del 2026-11-25 aveva reintrodotto.
  *
  * @see Modules/Xot/docs/adr/0046-contracts-suffix-contract-not-interface.md
- * @see Modules/Notify/docs/bmad/stories/0019-merge-laraxot-dev-contract-not-interface.story.md
+ * @see Modules/Notify/docs/stories/0019-merge-laraxot-dev-contract-not-interface.story.md
  */
 
 /**

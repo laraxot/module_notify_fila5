@@ -27,7 +27,7 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 ---
 **See also:**
 - [CLAUDE.md](./CLAUDE.md)
-- [agents.md](./agents.md)
+- [agents.md](./AGENTS.md)
 - [qwen-2.md](./qwen-2.md)
 
 *Ultimo aggiornamento: Aprile 2026*
@@ -53,7 +53,7 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 ---
 **See also:**
 - [claude.md](../../../../../Geo/docs/root-md-files/claude.md)
-- [agents.md](./agents.md)
+- [agents.md](./AGENTS.md)
 - [qwen.md](./qwen.md)
 
 *Ultimo aggiornamento: Aprile 2026*

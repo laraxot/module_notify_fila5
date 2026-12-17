@@ -10,8 +10,8 @@ use GuzzleHttp\Exception\ClientException;
 use Illuminate\Support\Facades\Log;
 use Modules\Notify\Datas\SmsData;
 use Modules\Notify\Models\Contracts\SmsActionContract;
-use Safe\Exceptions\JsonException;
 use Modules\Xot\Actions\Cast\SafeIntCastAction;
+use Safe\Exceptions\JsonException;
 use Spatie\QueueableAction\QueueableAction;
 
 use function Safe\json_decode;
@@ -114,6 +114,9 @@ final class SendNetfunSMSAction implements SmsActionContract
         if (! $this->isSuccessfulResponse($this->vars['status_code'], $this->vars['status_txt'])) {
             $redactedRequest = $body;
             $redactedRequest['api_token'] = '***redacted***';
+            // Nel log non vanno ne' il numero ne' il testo: il testo porta il link col token.
+            $redactedRequest['text_template'] = '***redacted***';
+            $redactedRequest['destinations'] = '***redacted***';
 
             Log::channel('daily')->error('Netfun SMS response', [
                 'request' => $redactedRequest,
