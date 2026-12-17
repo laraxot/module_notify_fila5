@@ -60,7 +60,7 @@ Action.
 - [Contratti delle Action](./contracts/index.md)
 - [Indice dei contratti](./contracts/INDEX.md)
 - [Decisioni architetturali](./adr/index.md)
-- [Story BMAD](./bmad/stories/)
+- [Story BMAD](./stories/)
 - [Funzionalità mancanti](./missing-features.md)
 - [Roadmap dei miglioramenti](./roadmap-miglioramenti.md)
 - [Changelog](./CHANGELOG.md)

@@ -1,4 +1,5 @@
 ---
+created: 2026-12-10
 document_type: story
 updated: 2026-12-16
 title: "Il 'first' del 10/12 unito alla storia locale senza i 33 file che l'unione aveva resuscitato"
@@ -6,7 +7,7 @@ status: review
 date: 2026-12-10
 module: Notify
 related:
-  - 0112-marcatori-del-merge-first-su-laraxot-dev.story.md
+  - 0113-marcatori-del-merge-first-su-laraxot-dev.story.md
   - ../../../Xot/docs/adr/0050-view-per-convenzione-mai-dichiarata.md
 qmd: "notify first force push unrelated histories merge resuscitati test-smtp-page-form screenshot 284 pull 2026-12-10"
 ---

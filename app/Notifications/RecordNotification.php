@@ -58,6 +58,16 @@ class RecordNotification extends Notification implements ShouldQueue
     }
 
     /**
+     * Slug del MailTemplate con cui e' stata costruita la notifica.
+     * Serve ai listener che devono verificare che la notifica in coda
+     * sia quella attesa (es. guard solleciti Quaeris, #19).
+     */
+    public function getSlug(): string
+    {
+        return $this->slug;
+    }
+
+    /**
      * Get the notification's delivery channels.
      *
      * Determines channels based on the notifiable's routing capabilities.

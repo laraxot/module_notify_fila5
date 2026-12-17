@@ -39,7 +39,7 @@ storiche sotto `docs/` restano consultabili ma non si estendono (vedi
 - [PHPStan — uso](./architecture/phpstan-usage.md)
 - [Coverage report](./diamond-coverage-report.md)
 - [Analisi duplicati](./readme-analisi-duplicati.md)
-- [Stories](./stories/)
+- [Stories](../stories/)
 - [Raw / import](./raw/) — sorgenti curate, sola lettura
 - [Screenshot](./screenshots/)
 - [ECC](../ecc/00-index.md)
