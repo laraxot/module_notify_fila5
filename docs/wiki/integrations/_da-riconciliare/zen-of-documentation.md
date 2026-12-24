@@ -381,9 +381,9 @@ python scripts/run.py ask_question.py \
 ## 📚 Risorse Correlate
 
 - [Documentation Governance](../../docs/documentation-governance.md)
-- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
+- [Multi-Agent Collaboration](../../reference/raccolta-strumenti.md#multi-agent-collaboration-272b38cb0c)
 - [Documentation Governance](../../../documentation-governance.md)
-- [Multi-Agent Collaboration](../../../multi-agent-collaboration.md)
+- [Multi-Agent Collaboration](../../reference/raccolta-strumenti.md#multi-agent-collaboration-272b38cb0c)
 - [Filament Blocks System](../blocks/content-blocks-system.md)
 - [OpenViking Global Context](../../bashscripts/ai/openviking.md)
 

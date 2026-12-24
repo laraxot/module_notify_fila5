@@ -307,7 +307,7 @@ Tema configurabile
 
 ### Project Documentation
 - [THEME_ARCHITECTURE.md](theme-architecture.md) - Questo file
-- [COMPOSER_STRATEGY.md](composer-strategy.md) - Strategia composer
+- [COMPOSER_STRATEGY.md](../../reference/raccolta-conoscenza.md#composer-strategy-80ae12f276) - Strategia composer
 - [filament-5-official-policy-2.md](../../../filament-5-official-policy-2.md) - Politica Filament
 
 ### Laravel Documentation

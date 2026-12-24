@@ -252,7 +252,7 @@ We use GitHub Projects to track progress:
 **A**: Create a Discussion in the "Component Design" category. Propose the component, explain use cases, and get feedback.
 
 ### Q: Where do I document my work?
-**A**: Update the component catalog (`Themes/Sixteen/docs/COMPONENT_CATALOG.md`) and add bidirectional links to the [Master Index](../docs/MODULE_DOCS_INDEX.md).
+**A**: Update the component catalog (`Themes/Sixteen/docs/COMPONENT_CATALOG.md`) and add bidirectional links to the [Master Index](../docs/wiki/reference/raccolta-funzionalita.md#module-docs-index-75693fab83).
 
 ### Q: How do I run tests?
 **A**: See the [Team Guide](../laravel/Themes/Sixteen/docs/design-comuni-team-guide.md#testing) for test commands and examples.

@@ -14,7 +14,7 @@ discussions: []
 > Stato: adottato
 > Aggiornato: 2026-04-15
 > Fonte originale: [gist Karpathy](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
-> Schema globale: [../../docs/.schema/wiki-schema.md](../../docs/.schema/wiki-schema.md)
+> Schema globale: [../../docs/.schema/wiki-schema.md](../wiki/reference/raccolta-funzionalita.md#wiki-schema-46d2c6f9e9)
 
 ## Mapping Notify
 

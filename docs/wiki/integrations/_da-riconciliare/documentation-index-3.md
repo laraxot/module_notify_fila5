@@ -46,7 +46,7 @@ superseded_by: documentation-index.md
 ## 🏗️ Architettura
 
 ### Documentazione Architetturale
-- [Design Patterns](./architecture.md) - Pattern architetturali
+- [Design Patterns](../../reference/raccolta-architettura.md#architecture-88816d0667) - Pattern architetturali
 - [Database Schema](../../schema.md) - Schema database
 - [API Documentation](./api/README.md) - Documentazione API
 - [Security](./security/README.md) - Sicurezza e conformità
@@ -204,16 +204,16 @@ superseded_by: documentation-index.md
 ## 🛠️ Guide Sviluppo
 
 ### Development Setup
-- [Environment Setup](../../../ai-agents/setup.md) - Configurazione ambiente
+- [Environment Setup](../../reference/raccolta-strumenti.md#setup-b814c7cafb) - Configurazione ambiente
 - [Docker Setup](./development/docker.md) - Configurazione Docker
-- [Database Setup](../../../ai-agents/setup.md) - Setup database
+- [Database Setup](../../reference/raccolta-strumenti.md#setup-b814c7cafb) - Setup database
 
 ### Coding Guidelines
 - [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
-- [Laravel Best Practices](../../../html2pdf/laravel.md) - Best practices Laravel
-- [Environment Setup](../../../ai-agents/setup.md) - Configurazione ambiente
+- [Laravel Best Practices](../../reference/raccolta-funzionalita.md#laravel-fcf9868e36) - Best practices Laravel
+- [Environment Setup](../../reference/raccolta-strumenti.md#setup-b814c7cafb) - Configurazione ambiente
 - [Docker Setup](./development/docker.md) - Configurazione Docker
-- [Database Setup](../../../ai-agents/setup.md) - Setup database
+- [Database Setup](../../reference/raccolta-strumenti.md#setup-b814c7cafb) - Setup database
 
 ### Coding Guidelines
 - [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
@@ -222,7 +222,7 @@ superseded_by: documentation-index.md
 
 ### Quality Assurance
 - [PHPStan Configuration](./phpstan/README.md) - Analisi statica
-- [Testing Strategy](../../../strategy.md) - Strategia testing
+- [Testing Strategy](../../reference/raccolta-funzionalita.md#strategy-1c10ef2578) - Strategia testing
 - [CI/CD Pipeline](./ci-cd/README.md) - Continuous integration
 
 ---
@@ -263,7 +263,7 @@ superseded_by: documentation-index.md
 - [Error Tracking](./monitoring/errors.md) - Tracking errori
 
 ### Analytics
-- [Usage Analytics](../../../html2pdf/usage.md) - Analisi utilizzo
+- [Usage Analytics](../../reference/raccolta-funzionalita.md#usage-d586d31a41) - Analisi utilizzo
 - [Business Metrics](./analytics/business.md) - Metriche business
 
 ---
@@ -271,7 +271,7 @@ superseded_by: documentation-index.md
 ## 🔒 Security
 
 ### Security Documentation
-- [Security Guidelines](../../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
+- [Security Guidelines](../../reference/raccolta-interfaccia.md#guidelines-9aba64c5b9) - Linee guida sicurezza
 - [GDPR Compliance](./security/gdpr.md) - Conformità GDPR
 - [Authentication](./security/authentication.md) - Sistema autenticazione
 - [Authorization](./security/authorization.md) - Sistema autorizzazioni

@@ -452,10 +452,10 @@ Questa è la **terza implementazione** della giornata:
    - Creati badge.status e badge.priority
    
 2. **Pomeriggio**: [Transaction Model Removal](./transaction-removal-fix.md)
-1. **Mattina**: [View Cache Components](../../view-cache-components-fix.md)
+1. **Mattina**: [View Cache Components](../reference/raccolta-interfaccia.md#view-cache-components-fix-8acc79813c)
    - Creati badge.status e badge.priority
    
-2. **Pomeriggio**: [Transaction Model Removal](../../transaction-removal-fix.md)
+2. **Pomeriggio**: [Transaction Model Removal](../reference/raccolta-architettura.md#transaction-removal-fix-32499df2aa)
    - Disabilitate TransactionFactory
    
 3. **Sera**: Super Admin Setup ✅ (questa documentazione)
@@ -471,9 +471,9 @@ Questa è la **terza implementazione** della giornata:
 ### Root Progetto
 - [View Cache Fix](./view-cache-components-fix.md)
 - [Transaction Fix](./transaction-removal-fix.md)
-- [Setup Guide](../../bmad/setup-guide.md)
-- [View Cache Fix](../../view-cache-components-fix.md)
-- [Transaction Fix](../../transaction-removal-fix.md)
+- [Setup Guide](../reference/raccolta-storie-e-requisiti.md#setup-guide-44acebc671)
+- [View Cache Fix](../reference/raccolta-interfaccia.md#view-cache-components-fix-8acc79813c)
+- [Transaction Fix](../reference/raccolta-architettura.md#transaction-removal-fix-32499df2aa)
 
 ### Package Documentation
 - [Spatie Laravel Permission](https://spatie.be/docs/laravel-permission)
@@ -1983,7 +1983,7 @@ related:
 
 SuperMemory is the long-term and short-term memory and context infrastructure for AI agents. It provides persistent memory across conversations, semantic search, and knowledge graph capabilities.
 
-**Master MCP Docs**: [Project MCP Servers](../../../docs/mcp-servers.md)
+**Master MCP Docs**: [Project MCP Servers](../reference/raccolta-strumenti.md#mcp-servers-5ab0d9ac5c)
 
 ## Quick Start
 
@@ -2211,7 +2211,7 @@ supermemory init --api-key YOUR_KEY --container-tag <nome progetto> --scope proj
 
 ## Related Documentation
 
-- **Master MCP Docs**: [Project MCP Servers](../../../docs/mcp-servers.md)
+- **Master MCP Docs**: [Project MCP Servers](../reference/raccolta-strumenti.md#mcp-servers-5ab0d9ac5c)
 - **Xot Module MCP**: [Xot MCP Guide](../../Modules/Xot/docs/mcp-servers.md)
 - **Theme MCP**: [Sixteen Theme MCP](../../Themes/Sixteen/docs/mcp-servers.md)
 - **SuperMemory Skill**: [.qwen/skills/supermemory/](.qwen/skills/supermemory/)

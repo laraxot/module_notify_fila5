@@ -8710,7 +8710,7 @@ composer remove filament/upgrade --dev
 
 - [Indice AGENTS](raccolta-strumenti.md#agents-split-index-06427fb7f5)
 - [filament-patterns.md](raccolta-interfaccia.md#filament-patterns-85b3c9e0c9) - Pattern Filament
-- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md originale](../../agents.md)
 - [AGENTS.md originale](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md originale](raccolta-strumenti.md#agents-b951327c37)
@@ -10676,7 +10676,7 @@ Best practices per l'ottimizzazione delle performance.
 
 - [Indice AGENTS](raccolta-strumenti.md#agents-split-index-06427fb7f5)
 - [website-checklist.md](./website-checklist.md) - Checklist completa
-- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md originale](../../agents.md)
 - [AGENTS.md originale](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md originale](raccolta-strumenti.md#agents-b951327c37)
@@ -10748,7 +10748,7 @@ Linee guida per la sicurezza.
 
 - [Indice AGENTS](raccolta-strumenti.md#agents-split-index-06427fb7f5)
 - [laravel-security-audit skill available](../../.opencode/skills/laravel-security-audit/SKILL.md)
-- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md originale](../../agents.md)
 - [AGENTS.md originale](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md originale](raccolta-strumenti.md#agents-b951327c37)
@@ -10858,7 +10858,7 @@ Prima di ogni commit:
 - [Indice AGENTS](raccolta-strumenti.md#agents-split-index-06427fb7f5)
 - [testing.md](raccolta-interfaccia.md#testing-d823aac52d) - Più dettagliato
 - [pest-testing.md](./pest-testing.md) - Guida Pest
-- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md originale](../../agents.md)
 - [AGENTS.md originale](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md originale](raccolta-strumenti.md#agents-b951327c37)
@@ -11428,7 +11428,7 @@ Modules/{ModuleName}/
 ## 🔗 Link
 
 - [Indice CLAUDE](raccolta-strumenti.md#claude-split-index-96b44215cb)
-- [CLAUDE.md originale](../../CLAUDE.md)
+- [CLAUDE.md originale](raccolta-funzionalita.md#claude-6ebdb617a8)
 - [CLAUDE.md originale](raccolta-funzionalita.md#claude-6ebdb617a8)
 - [Index principale](./index.md)
 
@@ -11537,7 +11537,7 @@ ForecastController@index   ← FORBIDDEN!
 ## 🔗 Link
 
 - [Indice CLAUDE](raccolta-strumenti.md#claude-split-index-96b44215cb)
-- [CLAUDE.md originale](../../CLAUDE.md)
+- [CLAUDE.md originale](raccolta-funzionalita.md#claude-6ebdb617a8)
 - [CLAUDE.md originale](raccolta-funzionalita.md#claude-6ebdb617a8)
 - [Index principale](./index.md)
 
@@ -11662,8 +11662,8 @@ bash laravel/tools/phpmd.sh laravel text phpmd.xml --exclude vendor,node_modules
 ## 🔗 Link
 
 **Di ritorno:**
-- → [CLAUDE.md - Code Quality](../../CLAUDE.md)
-- → [AGENTS.md - Quality Checks](../../AGENTS.md#quality-checks-obbligatori-dopo-ogni-modifica)
+- → [CLAUDE.md - Code Quality](raccolta-funzionalita.md#claude-6ebdb617a8)
+- → [AGENTS.md - Quality Checks](raccolta-strumenti.md#agents-a54ff182c7)
 - → [agents.md - Quality Checks](../../agents.md#quality-checks-obbligatori-dopo-ogni-modifica)
 - → [CLAUDE.md - Code Quality](raccolta-funzionalita.md#claude-6ebdb617a8)
 - → [AGENTS.md - Quality Checks](raccolta-strumenti.md#agents-a54ff182c7)
@@ -14475,7 +14475,7 @@ When working with protected Filament files:
 
 - [Claude docs index](raccolta-strumenti.md#context-3fabadd7db)
 - [Filament rules prompt](../../../../../../bashscripts/tools/prompts/filament-rules.md)
-- [General docs](../../README.md)
+- [General docs](../../../README.md)
 
 
 <a id="semantic-css-6bf1036998"></a>
@@ -14749,7 +14749,7 @@ composer run test
 ## 🔗 Link
 
 - [Indice GEMINI](raccolta-strumenti.md#gemini-split-index-4e3b8621c4)
-- [GEMINI.md originale](../../GEMINI.md)
+- [GEMINI.md originale](raccolta-funzionalita.md#gemini-399080f41c)
 - [GEMINI.md originale](raccolta-funzionalita.md#gemini-399080f41c)
 - [Index principale](./index.md)
 
@@ -15671,7 +15671,7 @@ PTVX is a modular HR & Performance evaluation system built on Laravel + Filament
 
 ## Links
 
-- [General docs index](../../README.md)
+- [General docs index](../../../README.md)
 - [Claude docs index](raccolta-strumenti.md#context-3fabadd7db)
 - [Workflow](raccolta-strumenti.md#workflow-b7053a40ab)
 - [PHPStan](./phpstan.md)
@@ -16478,7 +16478,7 @@ Never: git revert (only forward!)
 ## 🔗 Link
 
 - [Indice QWEN](raccolta-strumenti.md#qwen-split-index-c2b6174322)
-- [QWEN.md originale](../../QWEN.md)
+- [QWEN.md originale](raccolta-funzionalita.md#qwen-fc63b01cd2)
 - [QWEN.md originale](raccolta-funzionalita.md#qwen-fc63b01cd2)
 - [Index principale](./index.md)
 
@@ -16619,7 +16619,7 @@ Studio web design basato su 31 fonti italiane.
 
 - [Indice QWEN](raccolta-strumenti.md#qwen-split-index-c2b6174322)
 - [website-checklist.md](./website-checklist.md) - Checklist completa
-- [QWEN.md originale](../../QWEN.md)
+- [QWEN.md originale](raccolta-funzionalita.md#qwen-fc63b01cd2)
 - [QWEN.md originale](raccolta-funzionalita.md#qwen-fc63b01cd2)
 - [Index principale](./index.md)
 
@@ -16954,7 +16954,7 @@ Forms\Components\Select::make('user_id')
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -17002,7 +17002,7 @@ status: draft
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -17084,7 +17084,7 @@ status: draft
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -17151,7 +17151,7 @@ document.addEventListener('livewire:init', function () {
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -17238,7 +17238,7 @@ it('has emails', function (string $email) {
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -17278,7 +17278,7 @@ status: draft
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -17351,7 +17351,7 @@ This is a fundamental rule that must NEVER be forgotten when working with themes
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -17535,7 +17535,7 @@ livewire(ListUsers::class)
 ## Cross-References
 
 - ← [GEMINI Index](INDEX.md): All Gemini guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [GEMINI Index](raccolta-strumenti.md#index-0a8fd3775c): All Gemini guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../laravel/GEMINI.md](../../../../../GEMINI.md): Original source
@@ -17578,7 +17578,7 @@ status: draft
 ## Cross-References
 
 - ← [GEMINI Index](INDEX.md): All Gemini guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [GEMINI Index](raccolta-strumenti.md#index-0a8fd3775c): All Gemini guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../laravel/GEMINI.md](../../../../../GEMINI.md): Original source
@@ -17718,7 +17718,7 @@ it('creates user successfully', function () {
 ## 🔗 Link
 
 **Di ritorno:**
-- → [AGENTS.md - Testing Patterns](../../AGENTS.md#testing-patterns)
+- → [AGENTS.md - Testing Patterns](raccolta-strumenti.md#agents-a54ff182c7)
 - → [agents.md - Testing Patterns](../../agents.md#testing-patterns)
 - → [AGENTS.md - Testing Patterns](raccolta-strumenti.md#agents-a54ff182c7)
 - → [agents.md - Testing Patterns](raccolta-strumenti.md#agents-b951327c37)
@@ -56097,7 +56097,7 @@ Tutti i file risolti rispettano:
 ## Collegamenti
 
 - [Documentazione Root Notify](../../../../docs/modules/notify.md)
-- [Architecture Documentation](./architecture.md)
+- [Architecture Documentation](../../architecture.md)
 - [Email Templates](raccolta-funzionalita.md#email-templates-fcf473487b)
 - [Notification Channels](raccolta-funzionalita.md#notification-channels-implementation-526f948192)
 
@@ -66482,7 +66482,7 @@ new class extends Component {
 ### Internal Documents
 
 - → [Layout Architecture](Themes/Sixteen/docs/layout-architecture-and-namespace.md) - Layout hierarchy
-- → [Page Component Architecture](Modules/Cms/docs/PAGE_COMPONENT_ARCHITECTURE.md) - Page component
+- → [Page Component Architecture](Modules/Cms/docs/page_component_architecture.md) - Page component
 - → [Vite Build System](Themes/Sixteen/docs/VITE_MANIFEST_FIX_COMPLETE.md) - Build process
 - → [Master Index](docs/MODULE_DOCS_INDEX.md) - Central navigation
 - → [Master Index](raccolta-funzionalita.md#module-docs-index-75693fab83) - Central navigation
@@ -67515,7 +67515,7 @@ npm run build
 
 ## 🔗 Related Documentation
 
-- [Master Index](../../README.md)
+- [Master Index](../../../README.md)
 - [MCP Servers Full Documentation](../../.qwen/mcp-servers/README.md)
 - [Sixteen Theme SuperMemory](../../laravel/Themes/Sixteen/docs/supermemory.md)
 - [Sixteen Theme SuperMemory](../../../../Themes/Sixteen/docs/supermemory.md)
@@ -87662,7 +87662,7 @@ return view((string) $view);
 
 - [phpstan_critical_rules](../.cursor/rules/phpstan_critical_rules.md)
 - [AGENTS.md](../AGENTS.md)
-- [agents.md](../agents.md)
+- [agents.md](../AGENTS.md)
 - [AGENTS.md](../../../../../AGENTS.md)
 - [agents.md](../../../../../AGENTS.md)
 

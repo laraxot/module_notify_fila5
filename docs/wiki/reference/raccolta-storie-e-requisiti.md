@@ -3024,7 +3024,7 @@ cat agents.md
 - [BMAD-GSD-Ralph Integration](raccolta-storie-e-requisiti.md#bmad-gsd-ralph-integration-cdb2adebfc)
 - [Unified Workflow](raccolta-funzionalita.md#unified-ai-workflow-c48169f252)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
-- [agents.md](../agents.md)
+- [agents.md](../AGENTS.md)
 - [agents.md](../../../../../AGENTS.md)
 
 ### Scripts
@@ -3389,7 +3389,7 @@ Creare una piattaforma digitale che connetta cittadini, amministrazioni pubblich
 ## Risorse e Documentazione
 
 ### Documentazione Tecnica
-- [Architecture Guide](./architecture.md)
+- [Architecture Guide](../../architecture.md)
 - [API Documentation](./api-docs.md)
 - [Database Schema](raccolta-architettura.md#database-schema-707d2e3331)
 - [Deployment Guide](./deployment.md)
@@ -4472,7 +4472,7 @@ Each of the 18 modules has its own documentation:
 - **[Xot Module](../../../../Xot/docs)** - Framework base & utilities
 - **[User Module](../../../../User/docs/wiki/reference/raccolta-storie-e-requisiti.md#product-roadmap-9f2205f37a)** - Auth, profiles, roles
 - **[UI Module](../../../../UI/docs)** - Components, themes
-- **[Geo Module](../../Geo/docs/PROJECT.md)** - Geolocation, maps
+- **[Geo Module](../../../../Geo/docs/PROJECT.md)** - Geolocation, maps
 - **[Lang Module](../../../../Lang/docs)** - Internationalization
 - **[Media Module](../../../../Media/docs)** - File management
 - **[Notify Module](../..)** - Notifications
@@ -5688,7 +5688,7 @@ bmad-verify-work [N]         # Verifica
 
 - [Indice AGENTS](raccolta-strumenti.md#agents-split-index-06427fb7f5)
 - [gsd-bmad-comprehensive-guide.md](raccolta-storie-e-requisiti.md#gsd-bmad-comprehensive-guide-26e625c7f7)
-- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md originale](../../agents.md)
 - [AGENTS.md originale](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md originale](raccolta-strumenti.md#agents-b951327c37)
@@ -8565,11 +8565,11 @@ Ogni modulo ha una copia in `Modules/{ModuleName}/docs/METODI_DUPLICATI_ANALISI.
 - `Modules/AI/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/Activity/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/Blog/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Cms/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Cms/docs/metodi_duplicati_analisi.md`
 - `Modules/Comment/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/Fixcity/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/Gdpr/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Geo/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Geo/docs/metodi_duplicati_analisi.md`
 - `Modules/Job/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/Lang/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/Media/docs/METODI_DUPLICATI_ANALISI.md`
@@ -9079,7 +9079,7 @@ qmd: "**indice documentazione modulo notify** notify"
 - 🔄 **[Queue Management](raccolta-funzionalita.md#monitoring-5ca05a10f7)** - Monitoraggio delle code e dei fallback.
 
 ## 🧪 **Qualità e Sviluppo**
-- ✅ **[PHPStan Analysis](./phpstan-fixes.md)** - Report di conformità Level 10.
+- ✅ **[PHPStan Analysis](../../bmad/architecture/phpstan-fixes.md)** - Report di conformità Level 10.
 - 🚨 **[PHPStan Cluster 2026-03-10](../../phpstan-cluster.md)** - Modelli canonici mancanti per log/canali e impatto su factory/controller.
 - 🧭 **[No Orphan Http Controllers](./no-orphan-http-controllers.md)** - I controller web senza route o boundary chiaro non devono restare nel modulo.
 - 🚫 **[No NotificationTrackingController](./no-notification-tracking-controller.md)** - Il tracking notifiche non deve vivere in un controller HTTP legacy.
@@ -71834,7 +71834,7 @@ php artisan notify:mail-template:test
    - Monitorare tempi
 
 ## Collegamenti
-- [Notify Module](../../README.md)
+- [Notify Module](../../../README.md)
 - [Notify Module](../readme.md)
 - [Email Templates](email-templates.md)
 - [Mail Queue](mail-queue.md)
@@ -75228,7 +75228,7 @@ Frontoffice stack: **Tailwind · Alpine · Lit · DaisyUI · Flowbite · Filamen
 
 | Language | Link |
 |----------|------|
-| 🇮🇹 Presentation | [../README.md](../../README.md) |
+| 🇮🇹 Presentation | [../README.md](../../../README.md) |
 | 🇬🇧 Business card | This file |
 | 📚 Technical wiki | [./](../../bmad) |
 
@@ -85113,7 +85113,7 @@ cat agents.md
 - [Unified Workflow](raccolta-funzionalita.md#unified-ai-workflow-c48169f252)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
 - [AGENTS.md](../AGENTS.md)
-- [agents.md](../agents.md)
+- [agents.md](../AGENTS.md)
 - [AGENTS.md](../../../../../AGENTS.md)
 - [agents.md](../../../../../AGENTS.md)
 
@@ -85550,7 +85550,7 @@ cat agents.md
 - [Unified Workflow](raccolta-funzionalita.md#unified-ai-workflow-c48169f252)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
 - [AGENTS.md](../AGENTS.md)
-- [agents.md](../agents.md)
+- [agents.md](../AGENTS.md)
 - [AGENTS.md](../../../../../AGENTS.md)
 - [agents.md](../../../../../AGENTS.md)
 
@@ -86399,7 +86399,7 @@ pages/tests/argomenti.blade.php     # NO
 - [Theme Detection](docs/project/THEME_DETECTION_SYSTEM.md)
 - [Theme Detection](raccolta-interfaccia.md#theme-detection-system-c26d450244)
 - [Layout Architecture](Themes/Sixteen/docs/layout-architecture-and-namespace.md)
-- [Page Component](Modules/Cms/docs/PAGE_COMPONENT_ARCHITECTURE.md)
+- [Page Component](Modules/Cms/docs/page_component_architecture.md)
 
 ### External Resources
 
@@ -111137,7 +111137,7 @@ Each of the 18 modules has its own documentation:
 - **[Xot Module](../../../../Xot/docs)** - Framework base & utilities
 - **[User Module](../../../../User/docs/wiki/reference/raccolta-storie-e-requisiti.md#product-roadmap-9f2205f37a)** - Auth, profiles, roles
 - **[UI Module](../../../../UI/docs)** - Components, themes
-- **[Geo Module](../../Geo/docs/PROJECT.md)** - Geolocation, maps
+- **[Geo Module](../../../../Geo/docs/PROJECT.md)** - Geolocation, maps
 - **[Lang Module](../../../../Lang/docs)** - Internationalization
 - **[Media Module](../../../../Media/docs)** - File management
 - **[Notify Module](../..)** - Notifications
@@ -112558,7 +112558,7 @@ Quale contenuto tenere, file per file, senza perdere funzionalita'?
 | `HasTenantNotifications` | locale | docblock piu' ricco (consumer `Notification`, colonna `tenant_id`) |
 | `ProcessInboundMailAction` | upstream | aggiunge `@see docs/contracts/process-inbound-mail-action.md`, che esiste |
 | Pagine Filament `Clusters/Test` | upstream | `@return array<int\|string, string\|Schema>` e `array<string, Component>`: tipi piu' precisi |
-| Test con `->group('NOTIFY-*-INV-n')` | upstream | gli ID sono mappati in `docs/contracts/INDEX.md` |
+| Test con `->group('NOTIFY-*-INV-n')` | upstream | gli ID sono mappati in `docs/contracts/index.md` |
 | `tests/Support/FakeTenantNotifyConfig.php` | da PHPStan | tipo piu' stretto se il gate passa |
 | `lang/**` | unione: valori reali del locale, struttura una-chiave-per-riga e chiavi aggiunte dell'upstream | `lang/en/sms.php`, `it/sms.php`, `it/template.php`: locale (upstream ha placeholder "Missing Label", "(Plurale)", refuso `]`) |
 | docs/.github/README | unione per contenuto, link verificati | dopo il codice |
@@ -118062,7 +118062,7 @@ Fase BMAD: Dev, wave W0 (solo documentazione). Prepara la wave W2 del modulo Not
 
 ## Richiesta
 
-Ordine dell'utente (2026-10-20): "i services vanno tutti convertiti in spatie queable actions, capisci il perche' capisci il senso". Stato finale chiesto: la cartella `laravel/Modules/Notify/app/Services/` non esiste. Epic: [epic-services-to-queueable-actions](../../../../../bmad-output/epic-services-to-queueable-actions.md).
+Ordine dell'utente (2026-10-20): "i services vanno tutti convertiti in spatie queable actions, capisci il perche' capisci il senso". Stato finale chiesto: la cartella `laravel/Modules/Notify/app/Services/` non esiste. Epic: [epic-services-to-queueable-actions](../../../../../../bmad-output/epic-services-to-queueable-actions.md).
 
 ## Stato misurato il 2026-10-20 alle 12:48 UTC (volatile)
 
@@ -119520,7 +119520,7 @@ cat agents.md
 - [BMAD-GSD-Ralph Integration](raccolta-storie-e-requisiti.md#bmad-gsd-ralph-integration-d3853ed8b7)
 - [Unified Workflow](./unified-ai-workflow.md)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
-- [agents.md](../agents.md)
+- [agents.md](../AGENTS.md)
 - [Unified Workflow](raccolta-funzionalita.md#unified-ai-workflow-c48169f252)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
 - [agents.md](raccolta-strumenti.md#agents-34947056f5)
@@ -120615,7 +120615,7 @@ cat agents.md
 - [BMAD-GSD-Ralph Integration](raccolta-storie-e-requisiti.md#bmad-gsd-ralph-integration-d3853ed8b7)
 - [Unified Workflow](./unified-ai-workflow.md)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
-- [agents.md](../agents.md)
+- [agents.md](../AGENTS.md)
 - [Unified Workflow](raccolta-funzionalita.md#unified-ai-workflow-c48169f252)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
 - [agents.md](raccolta-strumenti.md#agents-34947056f5)
@@ -121087,7 +121087,7 @@ cat agents.md
 - [BMAD-GSD-Ralph Integration](raccolta-storie-e-requisiti.md#bmad-gsd-ralph-integration-d3853ed8b7)
 - [Unified Workflow](./unified-ai-workflow.md)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
-- [agents.md](../agents.md)
+- [agents.md](../AGENTS.md)
 - [Unified Workflow](raccolta-funzionalita.md#unified-ai-workflow-c48169f252)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
 - [agents.md](raccolta-strumenti.md#agents-34947056f5)

@@ -46,8 +46,8 @@ e
    - Alternative considerate e scartate
    - Raccomandazione finale: ✅ IMPLEMENTARE
 
-2. **[Strategia di Implementazione](../../architecture/xotbasepivot-strategy.md)** 📋
-2. **[Strategia di Implementazione](../../architecture/xotbasepivot-strategy.md)** 📋
+2. **[Strategia di Implementazione](../reference/raccolta-architettura.md#xotbasepivot-strategy-2381247c41)** 📋
+2. **[Strategia di Implementazione](../reference/raccolta-architettura.md#xotbasepivot-strategy-2381247c41)** 📋
    - Piano step-by-step (3-4 ore)
    - Moduli impattati (13 moduli, 26 file)
    - Script di migration automatici
@@ -115,9 +115,9 @@ e
 
 Leggere in ordine:
 1. [xotbasepivot-analysis.md](./xotbasepivot-analysis.md) - Capire il WHY
-2. [xotbasepivot-strategy.md](../../architecture/xotbasepivot-strategy.md) - Capire il HOW
+2. [xotbasepivot-strategy.md](../reference/raccolta-architettura.md#xotbasepivot-strategy-2381247c41) - Capire il HOW
 3. User/xotbasepivot-migration.md - Vedere esempio pratico
-2. [xotbasepivot-strategy.md](../../architecture/xotbasepivot-strategy.md) - Capire il HOW
+2. [xotbasepivot-strategy.md](../reference/raccolta-architettura.md#xotbasepivot-strategy-2381247c41) - Capire il HOW
 3. User/xotbasepivot-migration.md - Vedere esempio pratico
 
 ### 2. Team Alignment (30 min)
@@ -129,8 +129,8 @@ Leggere in ordine:
 
 ### 3. Implementation (3-4 ore)
 
-Seguire [xotbasepivot-strategy.md](../../architecture/xotbasepivot-strategy.md) step-by-step:
-Seguire [xotbasepivot-strategy.md](../../architecture/xotbasepivot-strategy.md) step-by-step:
+Seguire [xotbasepivot-strategy.md](../reference/raccolta-architettura.md#xotbasepivot-strategy-2381247c41) step-by-step:
+Seguire [xotbasepivot-strategy.md](../reference/raccolta-architettura.md#xotbasepivot-strategy-2381247c41) step-by-step:
 
 1. ✅ Creare XotBasePivot (30 min)
 2. ✅ Migrare User module (45 min)

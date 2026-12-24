@@ -5819,8 +5819,8 @@ status: draft
 - [Predict docs index](../../../laravel/Modules/Predict/docs/00-INDEX.md)
 - [TwentyOne docs index](../../../laravel/Themes/TwentyOne/docs/00-INDEX.md)
 - [AGENTS.md](../../../../../AGENTS.md)
-- [CLAUDE.md](../../../../../CLAUDE.md)
-- [GEMINI.md](../../../../../GEMINI.md)
+- [CLAUDE.md](../../../../../../CLAUDE.md)
+- [GEMINI.md](../../../../../../GEMINI.md)
 - [QWEN.md](../../../QWEN.md)
 - [Predict docs index](../../../laravel/Modules/Predict/docs/00-INDEX.md)
 - [TwentyOne docs index](../../../../../Themes/TwentyOne/docs/00-INDEX.md)
@@ -8250,7 +8250,7 @@ status: draft
 
 # Agent teams (Experimental - Opus 4.6)
 
-> Source: [CLAUDE.md](../../CLAUDE.md)
+> Source: [CLAUDE.md](raccolta-funzionalita.md#claude-6ebdb617a8)
 > Source: [CLAUDE.md](raccolta-funzionalita.md#claude-6ebdb617a8)
 > Back: [index](index.md)
 
@@ -8520,7 +8520,7 @@ enum Status: string implements HasLabel, HasColor {
 - [Indice AGENTS](raccolta-strumenti.md#agents-split-index-06427fb7f5)
 - [code-style.md](raccolta-interfaccia.md#code-style-dfc18b886f) - Più dettagliato
 - [critical-rules.md](raccolta-strumenti.md#critical-rules-3f09418459) - Regole critiche
-- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](#agents-a54ff182c7)
 - [agents.md originale](../../agents.md)
 - [AGENTS.md originale](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md originale](raccolta-strumenti.md#agents-b951327c37)
@@ -8637,7 +8637,7 @@ try {
 
 - [Indice AGENTS](raccolta-strumenti.md#agents-split-index-06427fb7f5)
 - [phpstan.md](./phpstan.md) - Analisi statica
-- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](#agents-a54ff182c7)
 - [agents.md originale](../../agents.md)
 - [AGENTS.md originale](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md originale](raccolta-strumenti.md#agents-b951327c37)
@@ -8668,7 +8668,7 @@ status: draft
 
 # Agents first rule: Read → Reason → Study → Update → Improve
 
-> Source: [AGENTS.md](../../AGENTS.md)
+> Source: [AGENTS.md](#agents-a54ff182c7)
 > Source: [agents.md](../../agents.md)
 > Source: [AGENTS.md](raccolta-strumenti.md#agents-a54ff182c7)
 > Source: [agents.md](raccolta-strumenti.md#agents-b951327c37)
@@ -10007,7 +10007,7 @@ done
 
 - [Indice AGENTS](raccolta-strumenti.md#agents-split-index-06427fb7f5)
 - [regole-critiche.md](raccolta-strumenti.md#regole-critiche-94c1e6acdb) - Regole critiche
-- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](#agents-a54ff182c7)
 - [agents.md originale](../../agents.md)
 - [AGENTS.md originale](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md originale](raccolta-strumenti.md#agents-b951327c37)
@@ -10057,7 +10057,7 @@ status: draft
 
 ## 🔗 Collegamento all'Originale
 
-- [AGENTS.md originale](../../AGENTS.md) - File completo (deprecato)
+- [AGENTS.md originale](#agents-a54ff182c7) - File completo (deprecato)
 - [agents.md originale](../../agents.md) - File completo (deprecato)
 - [AGENTS.md originale](raccolta-strumenti.md#agents-a54ff182c7) - File completo (deprecato)
 - [agents.md originale](raccolta-strumenti.md#agents-b951327c37) - File completo (deprecato)
@@ -10289,7 +10289,7 @@ Errori comuni da evitare.
 
 - [Indice CLAUDE](raccolta-strumenti.md#claude-split-index-96b44215cb)
 - [critical-rules.md](raccolta-strumenti.md#critical-rules-3f09418459)
-- [CLAUDE.md originale](../../CLAUDE.md)
+- [CLAUDE.md originale](raccolta-funzionalita.md#claude-6ebdb617a8)
 - [CLAUDE.md originale](raccolta-funzionalita.md#claude-6ebdb617a8)
 - [Index principale](./index.md)
 
@@ -10412,7 +10412,7 @@ status: draft
 
 ## 🔗 Collegamento all'Originale
 
-- [CLAUDE.md originale](../../CLAUDE.md) - File completo (deprecated)
+- [CLAUDE.md originale](raccolta-funzionalita.md#claude-6ebdb617a8) - File completo (deprecated)
 - [CLAUDE.md originale](raccolta-funzionalita.md#claude-6ebdb617a8) - File completo (deprecated)
 - [Index principale](./index.md)
 
@@ -11261,7 +11261,7 @@ status: draft
 
 # Documentation standards
 
-> Source: [IFLOW.md](../../bashscripts/ai/IFLOW.md) | [CLAUDE.md](../../CLAUDE.md)
+> Source: [IFLOW.md](../../bashscripts/ai/IFLOW.md) | [CLAUDE.md](raccolta-funzionalita.md#claude-6ebdb617a8)
 > Source: [IFLOW.md](../../../../../../bashscripts/ai/IFLOW.md) | [CLAUDE.md](raccolta-funzionalita.md#claude-6ebdb617a8)
 > Back: [index](index.md)
 
@@ -11628,7 +11628,7 @@ composer run go
 
 - [Indice GEMINI](raccolta-strumenti.md#gemini-split-index-4e3b8621c4)
 - [packages-spatie.md](raccolta-strumenti.md#packages-spatie-7ce479cf60)
-- [GEMINI.md originale](../../GEMINI.md)
+- [GEMINI.md originale](raccolta-funzionalita.md#gemini-399080f41c)
 - [GEMINI.md originale](raccolta-funzionalita.md#gemini-399080f41c)
 - [Index principale](./index.md)
 
@@ -11758,7 +11758,7 @@ status: draft
 
 ## 🔗 Collegamento
 
-- [GEMINI.md originale](../../GEMINI.md)
+- [GEMINI.md originale](raccolta-funzionalita.md#gemini-399080f41c)
 - [GEMINI.md originale](raccolta-funzionalita.md#gemini-399080f41c)
 - [Index principale](./index.md)
 
@@ -11889,7 +11889,7 @@ Prima di toccare **qualsiasi** codice, devi comprendere:
 
 - [Indice GEMINI](raccolta-strumenti.md#gemini-split-index-4e3b8621c4)
 - [memories.md](raccolta-strumenti.md#memories-38e54627de)
-- [GEMINI.md originale](../../GEMINI.md)
+- [GEMINI.md originale](raccolta-funzionalita.md#gemini-399080f41c)
 - [GEMINI.md originale](raccolta-funzionalita.md#gemini-399080f41c)
 - [Index principale](./index.md)
 
@@ -11992,7 +11992,7 @@ namespace::context.collection.element.type
 
 - [Indice GEMINI](raccolta-strumenti.md#gemini-split-index-4e3b8621c4)
 - [translation-management skill available](../../.opencode/skills/translation-management/SKILL.md)
-- [GEMINI.md originale](../../GEMINI.md)
+- [GEMINI.md originale](raccolta-funzionalita.md#gemini-399080f41c)
 - [GEMINI.md originale](raccolta-funzionalita.md#gemini-399080f41c)
 - [Index principale](./index.md)
 
@@ -14115,7 +14115,7 @@ La configurazione MCP si trova in:
 ## 🔗 Link
 
 **Di ritorno:**
-- → [CLAUDE.md - MCP Tools Section](../../CLAUDE.md)
+- → [CLAUDE.md - MCP Tools Section](raccolta-funzionalita.md#claude-6ebdb617a8)
 - → [CLAUDE.md - MCP Tools Section](raccolta-funzionalita.md#claude-6ebdb617a8)
 - → [mcp.md](raccolta-strumenti.md#mcp-e1188370e4)
 - → [INDEX](index.md)
@@ -14191,8 +14191,8 @@ MCP provides safe versions of potentially unsafe operations:
 ## Links
 
 - [Claude docs index](raccolta-strumenti.md#context-3fabadd7db)
-- [General docs index](../../README.md)
-- [Claude config](../../README.md)
+- [General docs index](../../../README.md)
+- [Claude config](../../../README.md)
 - [MCP config](../mcp.json)
 
 
@@ -17837,8 +17837,8 @@ status: draft
 **Precedente:** [INDEX](INDEX.md) | **Successivo:** [Module Architecture](raccolta-architettura.md#module-architecture-f200d77b37)
 
 **Di ritorno:**
-- [CLAUDE.md](../../CLAUDE.md)
-- [AGENTS.md](../../AGENTS.md)
+- [CLAUDE.md](raccolta-funzionalita.md#claude-6ebdb617a8)
+- [AGENTS.md](#agents-a54ff182c7)
 - [CLAUDE.md](raccolta-funzionalita.md#claude-6ebdb617a8)
 - [AGENTS.md](raccolta-strumenti.md#agents-a54ff182c7)
 
@@ -18443,7 +18443,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Activity/docs/00-index-documentation.md`: Documentation Index
 - `laravel/Modules/Activity/docs/00-index.md`: 📚 **Indice Documentazione Modulo Activity**
 - `laravel/Modules/Activity/docs/CHANGELOG.md`: Changelog
-- `laravel/Modules/Activity/docs/changelog.md`: Changelog
+- `laravel/Modules/Activity/docs/CHANGELOG.md`: Changelog
 - `laravel/Modules/Activity/docs/README.md`: Activity Module - Spatie Laravel Activity Log Integration
 - `laravel/Modules/Activity/docs/_integration/filament.md`: filament
 - `laravel/Modules/Activity/docs/actions/list-log-activities-action.md`: ListLogActivitiesAction - Documentazione Completa
@@ -18470,7 +18470,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Activity/docs/business-logic-overview.md`: Activity Module - Business Logic Overview
 - `laravel/Modules/Activity/docs/business-logic.md`: Activity Module - Business Logic Analysis
 - `laravel/Modules/Activity/docs/business_logic_analysis.md`: Activity Module - Business Logic Analysis
-- `laravel/Modules/Activity/docs/changelog.md`: Changelog
+- `laravel/Modules/Activity/docs/CHANGELOG.md`: Changelog
 - `laravel/Modules/Activity/docs/charts/README.md`: 📊 Activity Charts - Filament Widget Integration
 - `laravel/Modules/Activity/docs/code-quality-analysis.md`: Code Quality Analysis - Activity Module
 - `laravel/Modules/Activity/docs/code-quality.md`: Code Quality Analysis - Activity Module
@@ -19530,7 +19530,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/CloudStorage/docs/tasks/tasks-index.md`: Indice task - Modulo CloudStorage
 - `laravel/Modules/Cms/README.md`: CMS Module
 - `laravel/Modules/Cms/docs/00-index.md`: Cms Module Documentation
-- `laravel/Modules/Cms/docs/METODI_DUPLICATI_ANALISI.md`: 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
+- `laravel/Modules/Cms/docs/metodi_duplicati_analisi.md`: 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
 - `laravel/Modules/Cms/docs/README.md`: Modulo CMS - Content Management System
 - `laravel/Modules/Cms/docs/_integration/links.md`: links
 - `laravel/Modules/Cms/docs/actions/view/get-cms-view-action.md`: GetCmsViewAction Action
@@ -20331,12 +20331,12 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Geo/docs/COMPREHENSIVE_GUIDE.md`: Comprehensive Guide for Geo Module
 - `laravel/Modules/Geo/docs/CORREZIONI_PHPSTAN_MULTIPLE_COMPLETATE.md`: ✅ CORREZIONI PHPStan MULTIPLE COMPLETATE
 - `laravel/Modules/Geo/docs/MCP_SERVER_RECOMMENDED.md`: MCP Server Consigliati per il Modulo Geo
-- `laravel/Modules/Geo/docs/METODI_DUPLICATI_ANALISI.md`: 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
+- `laravel/Modules/Geo/docs/metodi_duplicati_analisi.md`: 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
 - `laravel/Modules/Geo/docs/PHPSTAN_FIXES.md`: PHPStan Fixes for Geo Module
-- `laravel/Modules/Geo/docs/PROJECT.md`: PROJECT
+- `laravel/Modules/Geo/docs/project.md`: PROJECT
 - `laravel/Modules/Geo/docs/README.md`: Geo Module Documentation\n\nHandles geographic data and maps.\n\n## Contents\n- [Static Map Implementation](static-map-clickable-implementation.md)\n- [Italian Address Structure](models/address-italian-structure.md)
-- `laravel/Modules/Geo/docs/ROADMAP.md`: ROADMAP - Modulo Geo
-- `laravel/Modules/Geo/docs/TECHNICAL.md`: Documentazione Tecnica Modulo Geo
+- `laravel/Modules/Geo/docs/roadmap.md`: ROADMAP - Modulo Geo
+- `laravel/Modules/Geo/docs/technical.md`: Documentazione Tecnica Modulo Geo
 - `laravel/Modules/Geo/docs/__eloquent.md`: __eloquent
 - `laravel/Modules/Geo/docs/_integration/--eloquent.md`: __eloquent
 - `laravel/Modules/Geo/docs/_integration/__eloquent.md`: __eloquent
@@ -20984,7 +20984,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Lang/docs/.github/links.md`: links
 - `laravel/Modules/Lang/docs/00-index.md`: 📚 **Indice Documentazione Modulo Lang**
 - `laravel/Modules/Lang/docs/CHANGELOG.md`: Changelog
-- `laravel/Modules/Lang/docs/changelog.md`: Changelog
+- `laravel/Modules/Lang/docs/CHANGELOG.md`: Changelog
 - `laravel/Modules/Lang/docs/README.md`: Module Documentation
 - `laravel/Modules/Lang/docs/_integration/README.md`: readme
 - `laravel/Modules/Lang/docs/_integration/filament.md`: filament
@@ -21014,7 +21014,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Lang/docs/case-sensitivity-rules.md`: Case Sensitivity Rules - Lang Module
 - `laravel/Modules/Lang/docs/case-sensitivity.md`: Case Sensitivity Rules - Lang Module
 - `laravel/Modules/Lang/docs/cases.md`: Case-Insensitive File Conflicts
-- `laravel/Modules/Lang/docs/changelog.md`: Changelog
+- `laravel/Modules/Lang/docs/CHANGELOG.md`: Changelog
 - `laravel/Modules/Lang/docs/cms-link.md`: Collegamento al Modulo Cms
 - `laravel/Modules/Lang/docs/cms-link.md`: Collegamento al Modulo Cms
 - `laravel/Modules/Lang/docs/common-translation-errors.md`: Errori comuni nei file di traduzione
@@ -21368,8 +21368,8 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Lang/docs/translationes.md`: Riepilogo Correzioni Traduzioni - Gennaio 2025
 - `laravel/Modules/Lang/docs/translationness.md`: Translation Completeness Audit
 - `laravel/Modules/Lang/docs/translations/readme.es-1.md`: readme.es-1
-- `laravel/Modules/Lang/docs/translations/readme.es.md`: readme.es
-- `laravel/Modules/Lang/docs/translations/readme.it.md`: 🚀 Benvenuto in Laraxot PTVX
+- `laravel/Modules/Lang/docs/translations/README.es.md`: readme.es
+- `laravel/Modules/Lang/docs/translations/README.it.md`: 🚀 Benvenuto in Laraxot PTVX
 - `laravel/Modules/Lang/docs/translations-correction.md`: Correzione Errori Traduzioni - 2025
 - `laravel/Modules/Lang/docs/translations-corrections-summary.md`: Riepilogo Correzioni Traduzioni - Gennaio 2025
 - `laravel/Modules/Lang/docs/translations-corrections-sumy.md`: Riepilogo Correzioni Traduzioni - Gennaio 2025
@@ -21796,7 +21796,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/-todo.md`: -todo
 - `laravel/Modules/Notify/docs/00-index-1.md`: Documentation Index
 - `laravel/Modules/Notify/docs/00-index.md`: 📚 **Indice Documentazione Modulo Notify**
-- `laravel/Modules/Notify/docs/CHANGELOG.MD`: Changelog - Modulo Notify
+- `laravel/Modules/Notify/docs/CHANGELOG.md`: Changelog - Modulo Notify
 - `laravel/Modules/Notify/docs/CHANGELOG.md`: Changelog - Modulo Notify
 - `laravel/Modules/Notify/docs/README.md`: 🔔 **Notify Module** - Sistema Avanzato di Comunicazione
 - `laravel/Modules/Notify/docs/_integration/-repos.md`: _repos
@@ -23950,10 +23950,10 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/00-index.md`: 📚 **Indice Documentazione Modulo User**
 - `laravel/Modules/User/docs/2fa-guide.md`: 🔐 TWO-FACTOR AUTHENTICATION (2FA) - GUIDA IMPLEMENTAZIONE
 - `laravel/Modules/User/docs/2fa.md`: 🔐 TWO-FACTOR AUTHENTICATION (2FA) - GUIDA IMPLEMENTAZIONE
-- `laravel/Modules/User/docs/BUSINESS_LOGIC_ANALYSIS.md`: User Module - Business Logic Analysis
+- `laravel/Modules/User/docs/business_logic_analysis.md`: User Module - Business Logic Analysis
 - `laravel/Modules/User/docs/BUSINESS_LOGIC_DEEP_DIVE.md`: User Module - Business Logic Deep Dive
 - `laravel/Modules/User/docs/CODE_QUALITY_ANALYSIS.md`: Code Quality Analysis - User Module
-- `laravel/Modules/User/docs/INDEX.md`: User Module Documentation
+- `laravel/Modules/User/docs/index.md`: User Module Documentation
 - `laravel/Modules/User/docs/index.md`: User Module Documentation
 - `laravel/Modules/User/docs/QUERY_OPTIMIZATION_ANALYSIS.md`: User Module - Query Optimization Analysis
 - `laravel/Modules/User/docs/README.md`: Module Documentation
@@ -24142,7 +24142,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/console-commands/change-password-command.md`: ChangePasswordCommand
 - `laravel/Modules/User/docs/console-commands/console-commands-philosophy.md`: Filosofia dei Comandi Console - Modulo User
 - `laravel/Modules/User/docs/console-commands/console-commands.md`: Filosofia dei Comandi Console - Modulo User
-- `laravel/Modules/User/docs/console-commands/readme.md`: Comandi Console - Modulo User
+- `laravel/Modules/User/docs/console-commands/README.md`: Comandi Console - Modulo User
 - `laravel/Modules/User/docs/console-commands-philosophy.md`: Filosofia dei Console Commands in Laraxot (Standard Supremo)
 - `laravel/Modules/User/docs/console-commands.md`: Filosofia dei Console Commands in Laraxot (Standard Supremo)
 - `laravel/Modules/User/docs/console_commands/README.md`: Comandi Console - Modulo User
@@ -24152,7 +24152,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/console_commands/console-commands-philosophy.md`: Filosofia dei Comandi Console - Modulo User
 - `laravel/Modules/User/docs/console_commands/console-commands.md`: Filosofia dei Comandi Console - Modulo User
 - `laravel/Modules/User/docs/console_commands/console_commands_philosophy.md`: Filosofia dei Comandi Console - Modulo User
-- `laravel/Modules/User/docs/console_commands/readme.md`: Comandi Console - Modulo User
+- `laravel/Modules/User/docs/console_commands/README.md`: Comandi Console - Modulo User
 - `laravel/Modules/User/docs/console_commands_philosophy.md`: Filosofia dei Console Commands in Laraxot (Standard Supremo)
 - `laravel/Modules/User/docs/contracts/hasteamsandusercontract.md`: HasTeamsAndUserContract
 - `laravel/Modules/User/docs/contracts/teamcontract.md`: TeamContract
@@ -25244,7 +25244,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/01-filament-5-migration-guide.md`: 🛠️ Filament 5.x Core Migration Guide
 - `laravel/Modules/Xot/docs/01-index-details.md`: Xot Module Documentation Index
 - `laravel/Modules/Xot/docs/01-indexetails.md`: Xot Module Documentation Index
-- `laravel/Modules/Xot/docs/CHANGELOG.MD`: Changelog - Modulo Xot
+- `laravel/Modules/Xot/docs/CHANGELOG.md`: Changelog - Modulo Xot
 - `laravel/Modules/Xot/docs/CHANGELOG.md`: Changelog - Modulo Xot
 - `laravel/Modules/Xot/docs/changelog.md`: Changelog - Modulo Xot
 - `laravel/Modules/Xot/docs/CODE_QUALITY_STANDARDS.md`: Code Quality Standards - Xot Module
@@ -28427,7 +28427,7 @@ Analisi dei competitor di forecast market.
 ## 🔗 Link
 
 - [Indice QWEN](raccolta-strumenti.md#qwen-split-index-c2b6174322)
-- [QWEN.md originale](../../QWEN.md)
+- [QWEN.md originale](raccolta-funzionalita.md#qwen-fc63b01cd2)
 - [QWEN.md originale](raccolta-funzionalita.md#qwen-fc63b01cd2)
 - [Index principale](./index.md)
 
@@ -28611,7 +28611,7 @@ namespace::context.collection.element.type
 
 - [Indice QWEN](raccolta-strumenti.md#qwen-split-index-c2b6174322)
 - [critical-rules.md](raccolta-strumenti.md#critical-rules-3f09418459)
-- [QWEN.md originale](../../QWEN.md)
+- [QWEN.md originale](raccolta-funzionalita.md#qwen-fc63b01cd2)
 - [QWEN.md originale](raccolta-funzionalita.md#qwen-fc63b01cd2)
 - [Index principale](./index.md)
 
@@ -28864,7 +28864,7 @@ Usare `cinematic-particles` per background hero:
 
 - [Indice QWEN](raccolta-strumenti.md#qwen-split-index-c2b6174322)
 - [memories.md](raccolta-strumenti.md#memories-38e54627de) - Più memorie
-- [QWEN.md originale](../../QWEN.md)
+- [QWEN.md originale](raccolta-funzionalita.md#qwen-fc63b01cd2)
 - [QWEN.md originale](raccolta-funzionalita.md#qwen-fc63b01cd2)
 - [Index principale](./index.md)
 
@@ -28907,7 +28907,7 @@ status: draft
 
 ## 🔗 Collegamento
 
-- [QWEN.md originale](../../QWEN.md)
+- [QWEN.md originale](raccolta-funzionalita.md#qwen-fc63b01cd2)
 - [QWEN.md originale](raccolta-funzionalita.md#qwen-fc63b01cd2)
 - [Index principale](./index.md)
 
@@ -32183,7 +32183,7 @@ status: draft
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -32240,7 +32240,7 @@ avatar, badge, brand, breadcrumbs, button, callout, checkbox, dropdown, field, h
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -32320,7 +32320,7 @@ middleware(['auth', 'verified', 'can:manage-products']);
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -32406,7 +32406,7 @@ This application is a Laravel application and its main Laravel ecosystems packag
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -32617,7 +32617,7 @@ status: draft
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -32678,7 +32678,7 @@ status: draft
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -32719,7 +32719,7 @@ status: draft
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -32784,7 +32784,7 @@ protected function isAccessible(User $user, ?string $path = null): bool
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -32825,7 +32825,7 @@ status: draft
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -32883,7 +32883,7 @@ status: draft
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -32923,7 +32923,7 @@ status: draft
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -33070,7 +33070,7 @@ $delete = fn(Product $product) => $product->delete();
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -33242,7 +33242,7 @@ Laravel Boost is currently in beta and receives frequent updates. Always leverag
 ## Cross-References
 
 - ← [GEMINI Index](INDEX.md): All Gemini guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [GEMINI Index](raccolta-strumenti.md#index-0a8fd3775c): All Gemini guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../laravel/GEMINI.md](../../../../../GEMINI.md): Original source
@@ -33315,7 +33315,7 @@ status: draft
 ## Cross-References
 
 - ← [GEMINI Index](INDEX.md): All Gemini guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [GEMINI Index](raccolta-strumenti.md#index-0a8fd3775c): All Gemini guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../laravel/GEMINI.md](../../../../../GEMINI.md): Original source
@@ -33356,7 +33356,7 @@ status: draft
 ## Cross-References
 
 - ← [GEMINI Index](INDEX.md): All Gemini guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [GEMINI Index](raccolta-strumenti.md#index-0a8fd3775c): All Gemini guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../laravel/GEMINI.md](../../../../../GEMINI.md): Original source
@@ -33397,7 +33397,7 @@ status: draft
 ## Cross-References
 
 - ← [GEMINI Index](INDEX.md): All Gemini guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [GEMINI Index](raccolta-strumenti.md#index-0a8fd3775c): All Gemini guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../laravel/GEMINI.md](../../../../../GEMINI.md): Original source
@@ -33515,7 +33515,7 @@ applications.
 ## Cross-References
 
 - ← [GEMINI Index](INDEX.md): All Gemini guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [GEMINI Index](raccolta-strumenti.md#index-0a8fd3775c): All Gemini guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../laravel/GEMINI.md](../../../../../GEMINI.md): Original source
@@ -33717,7 +33717,7 @@ status: draft
 ## Cross-References
 
 - ← [GEMINI Index](INDEX.md): All Gemini guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [GEMINI Index](raccolta-strumenti.md#index-0a8fd3775c): All Gemini guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../laravel/GEMINI.md](../../../../../GEMINI.md): Original source
@@ -33775,7 +33775,7 @@ status: draft
 ## Cross-References
 
 - ← [GEMINI Index](INDEX.md): All Gemini guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [GEMINI Index](raccolta-strumenti.md#index-0a8fd3775c): All Gemini guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../laravel/GEMINI.md](../../../../../GEMINI.md): Original source
@@ -33816,7 +33816,7 @@ status: draft
 ## Cross-References
 
 - ← [GEMINI Index](INDEX.md): All Gemini guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [GEMINI Index](raccolta-strumenti.md#index-0a8fd3775c): All Gemini guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../laravel/GEMINI.md](../../../../../GEMINI.md): Original source
@@ -33886,7 +33886,7 @@ protected function isAccessible(User $user, ?string $path = null): bool
 ## Cross-References
 
 - ← [GEMINI Index](INDEX.md): All Gemini guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [GEMINI Index](raccolta-strumenti.md#index-0a8fd3775c): All Gemini guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../laravel/GEMINI.md](../../../../../GEMINI.md): Original source
@@ -33926,7 +33926,7 @@ status: draft
 ## Cross-References
 
 - ← [GEMINI Index](INDEX.md): All Gemini guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [GEMINI Index](raccolta-strumenti.md#index-0a8fd3775c): All Gemini guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../laravel/GEMINI.md](../../../../../GEMINI.md): Original source
@@ -33968,7 +33968,7 @@ status: draft
 ## Cross-References
 
 - ← [GEMINI Index](INDEX.md): All Gemini guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [GEMINI Index](raccolta-strumenti.md#index-0a8fd3775c): All Gemini guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../laravel/GEMINI.md](../../../../../GEMINI.md): Original source
@@ -40940,7 +40940,7 @@ Tutti i file risolti rispettano:
 ## Collegamenti
 
 - [Documentazione Root Notify](../../../docs/modules/notify.md)
-- [Architecture Documentation](./architecture.md)
+- [Architecture Documentation](../../architecture.md)
 - [Email Templates](raccolta-funzionalita.md#email-templates-fcf473487b)
 - [Notification Channels](raccolta-funzionalita.md#notification-channels-implementation-526f948192)
 
@@ -42313,7 +42313,7 @@ Alcuni file di documentazione facevano riferimento a directory del database con 
 
 #### References
 - [Database Naming Convention](conventions/database-naming.md)
-- [AGENTS.md](../../AGENTS.md)
+- [AGENTS.md](#agents-a54ff182c7)
 - [agents.md](../../agents.md)
 - [Database Naming Convention](raccolta-architettura.md#database-naming-3312f4ba94)
 - [AGENTS.md](raccolta-strumenti.md#agents-a54ff182c7)
@@ -48098,7 +48098,7 @@ Related:
 
 - [Project Wiki Integration](../README.md)
 - [Project Wiki Agent Instructions](raccolta-strumenti.md#agents-254792b8f5)
-- [Module Documentation](../../README.md)
+- [Module Documentation](../../../README.md)
 
 
 <a id="agents-06e19313a1"></a>
@@ -48265,7 +48265,7 @@ Related:
 
 - [Project Wiki Integration](../README.md)
 - [Project Wiki Agent Instructions](raccolta-strumenti.md#agents-254792b8f5)
-- [Module Documentation](../../README.md)
+- [Module Documentation](../../../README.md)
 
 
 <a id="readme-bbc432cf1e"></a>
@@ -48704,7 +48704,7 @@ status: draft
 
 ## 🔗 Related Documentation
 
-- [Main Docs Index](../../README.md)
+- [Main Docs Index](../../../README.md)
 - [Project Configuration](raccolta-strumenti.md#configuration-f42403b296)
 - [AI Workflow](../project/ai-workflow/)
 

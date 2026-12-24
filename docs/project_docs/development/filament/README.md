@@ -107,8 +107,8 @@ Widget personalizzati in Filament.
 
 ## Collegamenti
 
-- [Resource Rules](./resource-rules.md)
-- [Form Schema Conventions](./form-schema-conventions.md)
+- [Resource Rules](../../../wiki/reference/raccolta-interfaccia.md#resource-rules-18587cad66)
+- [Form Schema Conventions](../../../wiki/reference/raccolta-interfaccia.md#form-schema-conventions-65bdb8b5cb)
 - [Best Practices](./best-practices.md)
 - [Form Components](./form-components.md)
 - [Form Validation](./form-validation.md)

@@ -10,10 +10,10 @@ qmd: "riepilogo-risoluzione-conflitti-2025-09-30 deprecated"
 status: deprecated
 related:
   - "./excellence-achievement.md"
-  - "./agid-implementation-guide.md"
+  - "../wiki/reference/raccolta-conoscenza.md#agid-implementation-guide-fefc5e874a"
   - "./ARCHITECTURE.md"
-  - "./complete-refactoring-analysis.md"
-  - "./documentation-status.md"
+  - "../wiki/reference/raccolta-funzionalita.md#complete-refactoring-analysis-5a7ca1baf6"
+  - "../wiki/reference/raccolta-funzionalita.md#documentation-status-1eb4469891"
   - "./final-implementation-report-.md"
   - "./final-implementation-report-1.md"
   - "./final-implementation-report.md"

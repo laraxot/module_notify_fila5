@@ -13,10 +13,10 @@ related:
   - "./dto-structure-conventions.md"
   - "./dto-structure-rules.md"
   - "./interface-structure-clarification.md"
-  - "./mail-templates-structure.md"
+  - "../wiki/reference/raccolta-architettura.md#mail-templates-structure-5d7573cf36"
   - "./queueable-action-pattern.md"
-  - "./sms-config-structure.md"
-  - "./standardized-sms-config-structure.md"
+  - "../wiki/reference/raccolta-architettura.md#sms-config-structure-bc01dca024"
+  - "../wiki/reference/raccolta-architettura.md#standardized-sms-config-structure-ab50588d93"
 ---
 
 # Document Root Architecture

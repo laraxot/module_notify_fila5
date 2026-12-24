@@ -28,7 +28,7 @@ Questa sezione contiene guide per la risoluzione di problemi comuni nel sistema 
 Risoluzione conflitti Git e merge.
 
 **Contenuti:**
-- [Risoluzione Conflitti Git](./git-conflicts-resolution.md) - Documentazione completa della risoluzione sistematica
+- [Risoluzione Conflitti Git](../../wiki/reference/raccolta-strumenti.md#git-conflicts-resolution-7baa32abcf) - Documentazione completa della risoluzione sistematica
 - Strategie risoluzione conflitti
 - Best practices Git
 - Merge conflicts
@@ -95,7 +95,7 @@ Fix e correzioni specifiche.
 
 ### Collegamenti Correlati
 - [Risoluzione Conflitti Backup](../riepilogo-risoluzione-conflitti-backup.md)
-- [Risoluzione Conflitti Git](./git-conflicts-resolution.md)
+- [Risoluzione Conflitti Git](../../wiki/reference/raccolta-strumenti.md#git-conflicts-resolution-7baa32abcf)
 
 ---
 

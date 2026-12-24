@@ -62,7 +62,7 @@ discussions: []
 
 2. **Guide Specifiche per Notify**
    - [Convenzioni di Traduzione nel Modulo Notify](./translation-conventions-2.md)
-   - [Regole di Naming per i File di Traduzione](./translation-file-naming-rules.md)
+   - [Regole di Naming per i File di Traduzione](wiki/reference/raccolta-funzionalita.md#translation-file-naming-rules-58402d1433)
    - [Guida alla Struttura dei File di Traduzione](./translation-file-structure-guide-2.md)
 
 ## Appendice: Elenco Completo dei File Non Conformi

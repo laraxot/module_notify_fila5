@@ -303,15 +303,15 @@ Nonostante i potenziali svantaggi, i benefici superano i costi di implementazion
 
 - [Documentazione Spatie Mail Templates](https://github.com/spatie/laravel-database-mail-templates)
 - [Sistema di Template Email](./email-templates.md)
-- [Email per i Dottori](../../doctor-emails.md)
+- [Email per i Dottori](../reference/raccolta-funzionalita.md#doctor-emails-dded0035e7)
 - [Sistema di Template Email](./email-templates.md)
-- [Email per i Dottori](../../doctor-emails.md)
+- [Email per i Dottori](../reference/raccolta-funzionalita.md#doctor-emails-dded0035e7)
 - [Filament Resources](./filament-resources.md)
-- [Sistema di Template Email](../../email-templates.md)
-- [Email per i Dottori](../../doctor-emails.md)
-- [Sistema di Template Email](../../email-templates.md)
+- [Sistema di Template Email](../reference/raccolta-funzionalita.md#email-templates-a56a7312f2)
+- [Email per i Dottori](../reference/raccolta-funzionalita.md#doctor-emails-dded0035e7)
+- [Sistema di Template Email](../reference/raccolta-funzionalita.md#email-templates-a56a7312f2)
 - [Email per i Dottori](../../doctor-emails-2.md)
-- [Filament Resources](../../filament-resources.md)
+- [Filament Resources](../reference/raccolta-interfaccia.md#filament-resources-6175c283df)
 
 ## Implementazione Migrazione
 
@@ -601,7 +601,7 @@ Nonostante i potenziali svantaggi, i benefici superano i costi di implementazion
 - [Filament Resources](./filament-resources.md)
 - [Sistema di Template Email](../../email-templates-2.md)
 - [Email per i Dottori](../../doctor-emails-2.md)
-- [Filament Resources](../../filament-resources.md)
+- [Filament Resources](../reference/raccolta-interfaccia.md#filament-resources-6175c283df)
 
 ## Implementazione Migrazione
 
@@ -680,9 +680,9 @@ Questa guida illustra come utilizzare la classe `SpatieEmail` per inviare email 
 - [Implementazione Database Mail](../../database-mail-2.md)
 - [Documentazione Centrale](../../../../docs/collegamenti-documentazione.md)
 - [Modulo Xot](../../../Xot/docs/README.md)
-- [Documentazione Email Templates](../../email-templates.md)
-- [Email Specifiche per Dottori](../../doctor-emails.md)
-- [Implementazione Database Mail](../../database-mail.md)
+- [Documentazione Email Templates](../reference/raccolta-funzionalita.md#email-templates-a56a7312f2)
+- [Email Specifiche per Dottori](../reference/raccolta-funzionalita.md#doctor-emails-dded0035e7)
+- [Implementazione Database Mail](../reference/raccolta-architettura.md#database-mail-666a799161)
 - [Documentazione Centrale](../../../../docs/collegamenti-documentazione.md)
 - [Modulo Xot](../../../../Xot/docs/README.md)
 
@@ -960,7 +960,7 @@ Questa guida illustra come utilizzare la classe `SpatieEmail` per inviare email 
 - [Modulo Xot](../../../Xot/docs/README.md)
 - [Documentazione Email Templates](../../email-templates-2.md)
 - [Email Specifiche per Dottori](../../doctor-emails-2.md)
-- [Implementazione Database Mail](../../database-mail.md)
+- [Implementazione Database Mail](../reference/raccolta-architettura.md#database-mail-666a799161)
 - [Documentazione Centrale](../../../../docs/collegamenti-documentazione.md)
 - [Modulo Xot](../../../../Xot/docs/README.md)
 
@@ -1238,8 +1238,8 @@ Questa guida illustra come utilizzare la classe `SpatieEmail` per inviare email 
 - [Documentazione Centrale](../../../../../docs/collegamenti-documentazione.md)
 - [Modulo Xot](../../../xot/docs/README.md)
 - [Documentazione Email Templates](../../email-templates-2.md)
-- [Email Specifiche per Dottori](../../doctor-emails.md)
-- [Implementazione Database Mail](../../database-mail.md)
+- [Email Specifiche per Dottori](../reference/raccolta-funzionalita.md#doctor-emails-dded0035e7)
+- [Implementazione Database Mail](../reference/raccolta-architettura.md#database-mail-666a799161)
 - [Documentazione Centrale](../../../../../docs/collegamenti-documentazione.md)
 - [Modulo Xot](../../../../Xot/docs/README.md)
 
@@ -1639,8 +1639,8 @@ Nel form di edit/create:
 ### Errore: Plugin Not Registered
 
 **Causa**: Plugin non registrato nel panel  
-**Soluzione**: Vedere [plugin-spatie-translatable-not-registered.md](../../errori/plugin-spatie-translatable-not-registered.md)
-**Soluzione**: Vedere [plugin-spatie-translatable-not-registered.md](../../errori/plugin-spatie-translatable-not-registered.md)
+**Soluzione**: Vedere [plugin-spatie-translatable-not-registered.md](../reference/raccolta-interfaccia.md#plugin-spatie-translatable-not-registered-61a4efecd1)
+**Soluzione**: Vedere [plugin-spatie-translatable-not-registered.md](../reference/raccolta-interfaccia.md#plugin-spatie-translatable-not-registered-61a4efecd1)
 
 ### Errore: Undefined Method `getTranslation()`
 
@@ -1764,9 +1764,9 @@ Schema::table('mail_templates', function (Blueprint $table) {
 - [Spatie Laravel Translatable Docs](https://spatie.be/docs/laravel-translatable/v6/introduction)
 
 ### Documentazione Interna
-- [Errore Plugin Not Registered](../../errori/plugin-spatie-translatable-not-registered.md)
+- [Errore Plugin Not Registered](../reference/raccolta-interfaccia.md#plugin-spatie-translatable-not-registered-61a4efecd1)
 - [Lang Module README](../../lang/docs/README.md)
-- [Errore Plugin Not Registered](../../errori/plugin-spatie-translatable-not-registered.md)
+- [Errore Plugin Not Registered](../reference/raccolta-interfaccia.md#plugin-spatie-translatable-not-registered-61a4efecd1)
 - [Lang Module README](../../../../Lang/docs/README.md)
 - [Filament Panels Configuration](../../xot/docs/filament/panel-configuration.md)
 
@@ -2034,7 +2034,7 @@ Nonostante i potenziali svantaggi, i benefici superano i costi di implementazion
 - [Filament Resources](./filament-resources.md)
 - [Sistema di Template Email](../../email-templates-2.md)
 - [Email per i Dottori](../../doctor-emails-2.md)
-- [Filament Resources](../../filament-resources.md)
+- [Filament Resources](../reference/raccolta-interfaccia.md#filament-resources-6175c283df)
 
 ## Implementazione Migrazione
 
@@ -2090,7 +2090,7 @@ Questa guida illustra come utilizzare la classe `SpatieEmail` per inviare email 
 - [Modulo Xot](../../../Xot/docs/README.md)
 - [Documentazione Email Templates](../../email-templates-2.md)
 - [Email Specifiche per Dottori](../../doctor-emails-2.md)
-- [Implementazione Database Mail](../../database-mail.md)
+- [Implementazione Database Mail](../reference/raccolta-architettura.md#database-mail-666a799161)
 - [Documentazione Centrale](../../../../docs/collegamenti-documentazione.md)
 - [Modulo Xot](../../../../Xot/docs/README.md)
 

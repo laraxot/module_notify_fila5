@@ -212,7 +212,7 @@ Each module has specific MCP usage guidelines. See module-specific docs:
 
 ## Related Documentation
 
-- [Project Configuration](configuration.md)
+- [Project Configuration](wiki/reference/raccolta-strumenti.md#configuration-ab78ec9b49)
 - [AI Workflow](ai-workflow/)
 - [Coding Conventions](conventions/)
 - [Module Index](modules/index.md)

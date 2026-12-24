@@ -53,8 +53,8 @@ Nove file `*.php.up`: backup pre-migrazione Filament 3/5, **duplicano** classi e
 
 ## Audit precedente
 
-- [redundancy-audit.md](../../redundancy-audit.md): fragment email case, config annidate.
-- [redundancy-audit.md](../../redundancy-audit-notify.md): fragment email case, config annidate.
+- [redundancy-audit.md](../reference/raccolta-interfaccia.md#redundancy-audit-f3b78cc8fc): fragment email case, config annidate.
+- [redundancy-audit.md](../reference/raccolta-interfaccia.md#redundancy-audit-notify-25e74478b1): fragment email case, config annidate.
 
 ## Collegamenti
 

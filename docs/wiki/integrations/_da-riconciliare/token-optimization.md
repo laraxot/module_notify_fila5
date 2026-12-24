@@ -13,11 +13,11 @@ updated: 2026-11-23
 # Token Optimization — <nome repository>
 # Token Optimization — <nome repitory>
 
-## 🔴 Documento Aggiornato: [token-efficiency-religion.md](./token-efficiency-religion.md)
+## 🔴 Documento Aggiornato: [token-efficiency-religion.md](../../reference/raccolta-conoscenza.md#token-efficiency-religion-6641f15baf)
 
 **Questo documento e mantenuto per reference storico.**
 
-**Per regole attive e complete**: Leggi [docs/token-efficiency-religion.md](./token-efficiency-religion.md)
+**Per regole attive e complete**: Leggi [docs/token-efficiency-religion.md](../../reference/raccolta-conoscenza.md#token-efficiency-religion-6641f15baf)
 
 ---
 

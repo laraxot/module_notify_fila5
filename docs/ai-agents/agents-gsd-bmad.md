@@ -87,7 +87,7 @@ $gsd-quick "task"
 
 ## 🔗 Link
 
-- [Indice AGENTS](./agents-split-index.md)
+- [Indice AGENTS](../wiki/reference/raccolta-strumenti.md#agents-split-index-06427fb7f5)
 - [gsd-bmad-comprehensive-guide.md](./gsd-bmad-comprehensive-guide.md)
 - [AGENTS.md originale](../../agents.md)
 - [agents.md originale](../../agents.md)

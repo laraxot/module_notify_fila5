@@ -436,7 +436,7 @@ jobs:
 
 ## 📚 Related Documents
 
-- [agents.md](../../../agents-2.md) - Agent guidelines
+- [AGENTS.md](../../../agents-2.md) - Agent guidelines
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
 - [documentation-index.md](../../../docs/documentation-index.md) - Master index
 

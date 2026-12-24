@@ -436,9 +436,9 @@ class TemplateValidator
    - Ottimizza storage
 
 ## Collegamenti
-- [Database Mail System](database-mail-system.md)
-- [Email Plugins Analysis](email-plugins-analysis.md)
-- [Mail Queue](database-mail-queue.md)
+- [Database Mail System](wiki/reference/raccolta-architettura.md#database-mail-system-3365cd9b5f)
+- [Email Plugins Analysis](wiki/reference/raccolta-funzionalita.md#email-plugins-analysis-384773c9e3)
+- [Mail Queue](wiki/reference/raccolta-architettura.md#database-mail-queue-a1036394ee)
 
 ## Vedi Anche
 - [TinyMCE Documentation](https://www.tiny.cloud/docs)

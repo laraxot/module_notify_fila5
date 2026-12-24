@@ -11,11 +11,11 @@ discussions: []
 
 # Token Optimization — base_ptv_fila5
 
-## 🔴 Documento Aggiornato: [token-efficiency-religion.md](./token-efficiency-religion.md)
+## 🔴 Documento Aggiornato: [token-efficiency-religion.md](wiki/reference/raccolta-funzionalita.md#token-efficiency-religion-bfa36a4e90)
 
 **Questo documento e mantenuto per reference storico.**
 
-**Per regole attive e complete**: Leggi [docs/token-efficiency-religion.md](./token-efficiency-religion.md)
+**Per regole attive e complete**: Leggi [docs/token-efficiency-religion.md](wiki/reference/raccolta-funzionalita.md#token-efficiency-religion-bfa36a4e90)
 
 ---
 

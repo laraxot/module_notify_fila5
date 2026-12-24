@@ -384,7 +384,7 @@ php artisan test --coverage --filter=MailTemplate
    - Isola test problematici
 
 ## Collegamenti
-- [Database Mail System](database-mail-system.md)
+- [Database Mail System](wiki/reference/raccolta-architettura.md#database-mail-system-3365cd9b5f)
 - [Testing Guide](../../../docs/testing-guide.md)
 - [CI/CD Pipeline](../../../docs/ci-cd.md)
 

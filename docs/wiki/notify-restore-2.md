@@ -15,7 +15,7 @@ related:
   - "./log.md"
   - "./notify-conflict-check-2.md"
   - "./notify-conflict-check-1.md"
-  - "./notify-conflict-check.md"
+  - "reference/raccolta-conoscenza.md#notify-conflict-check-ddad6f1993"
   - "./notify-restore-1.md"
 ---
 

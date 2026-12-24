@@ -57,7 +57,7 @@ This document serves as the central index for the Notify module, providing guida
 - Update this index if new features or significant changes are introduced to the Notify module.
 
 ## Links to Related Documentation
-- [Architecture Overview](./ARCHITECTURE.md)
+- [Architecture Overview](wiki/reference/raccolta-architettura.md#architecture-8f6366fd8e)
 - [Notification Channels Implementation](notification-channels-implementation-2.md)
 - [Email Templates](email-templates-2.md)
 - [SMS Implementation](sms-implementation-2.md)
@@ -89,12 +89,12 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 ### Architettura e Struttura
 - [README](./README.md) - Panoramica generale del modulo
 - [Architettura](./architecture-2.md) - Architettura generale del modulo
-- [Struttura](./structure.md) - Struttura delle directory e dei componenti
-- [Modelli](./models.md) - Documentazione dei modelli Eloquent
-- [Eventi](./events.md) - Eventi e listeners
+- [Struttura](wiki/reference/raccolta-funzionalita.md#structure-762facfb81) - Struttura delle directory e dei componenti
+- [Modelli](wiki/reference/raccolta-architettura.md#models-cb88311801) - Documentazione dei modelli Eloquent
+- [Eventi](wiki/reference/raccolta-funzionalita.md#events-1f704ad534) - Eventi e listeners
 
 ### Sistema Email
-- [Sistema Email Database](./database-mail-system.md) - Sistema di gestione delle email basato su database
+- [Sistema Email Database](wiki/reference/raccolta-architettura.md#database-mail-system-3365cd9b5f) - Sistema di gestione delle email basato su database
 - [Code Email](./database-mail-queue-2.md) - Sistema di code per l'invio di email
 - [Template Email](email-templates-2.md) - Struttura e utilizzo dei template email
 - [Best Practices Email](email-best-practices-2.md) - Linee guida per le email
@@ -107,8 +107,8 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 - [Telegram](telegram-channel-2.md) - Implementazione del canale Telegram
 
 ### Filament UI
-- [Risorse Filament](./filament-resources.md) - Componenti Filament Resources
-- [Pagine Filament](./filament-pages.md) - Componenti Filament Pages
+- [Risorse Filament](wiki/reference/raccolta-interfaccia.md#filament-resources-6175c283df) - Componenti Filament Resources
+- [Pagine Filament](wiki/reference/raccolta-interfaccia.md#filament-pages-d4ad0cff48) - Componenti Filament Pages
 - [Convenzioni Filament](filament-extension-pattern-2.md) - Pattern di estensione per Filament
 
 ### Configurazione
@@ -119,19 +119,19 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 ### Pattern e Architettura
 - [Pattern Factory](factory-pattern-analysis-2.md) - Analisi del pattern Factory
 - [Risoluzione Dinamica delle Classi](dynamic-class-resolution-2.md) - Pattern di risoluzione dinamica delle classi
-- [Queueable Actions](./queueable-action.md) - Utilizzo di Spatie Queueable Actions
+- [Queueable Actions](wiki/reference/raccolta-architettura.md#queueable-action-d94ec82963) - Utilizzo di Spatie Queueable Actions
 
 ### Standard e Traduzioni
 - [Convenzioni di Naming](naming-conventions-2.md) - Standard per i nomi di file e classi
-- [Traduzioni](./translations.md) - Sistema di traduzioni
+- [Traduzioni](wiki/reference/raccolta-funzionalita.md#translations-103e91a802) - Sistema di traduzioni
 - [Standard Traduzioni](translation-standards-2.md) - Standard per le chiavi di traduzione
 
 ### Testing e Qualità
 - [PHPStan Level 10](./phpstan-level10-analysis.md) - Analisi e correzioni per PHPStan Level 10
 - [Quality Improvements](./quality-improvements-2025-01-06.md) - Riepilogo miglioramenti qualità codice
 - [Migration Fixes Summary](./migration-fixes-summary.md) - Correzioni migrazioni e server
-- [Troubleshooting](./troubleshooting.md) - Risoluzione problemi comuni (ParseError, PHPStan, etc.)
-- [Testing](./TESTING.md) - Strategie e approcci per il testing
+- [Troubleshooting](wiki/reference/raccolta-interfaccia.md#troubleshooting-4fdfa57f3f) - Risoluzione problemi comuni (ParseError, PHPStan, etc.)
+- [Testing](wiki/reference/raccolta-interfaccia.md#testing-4da5f2fd7b) - Strategie e approcci per il testing
 
 ## Linee Guida per l'Implementazione
 

@@ -61,7 +61,7 @@ database/Seeders/
 - PSR-4: Namespaces can be PascalCase, paths must be lowercase
 - Linux is case-sensitive
 
-**Reference**: [Database Naming Convention](database-naming.md)
+**Reference**: [Database Naming Convention](../wiki/reference/raccolta-architettura.md#database-naming-3312f4ba94)
 
 ---
 

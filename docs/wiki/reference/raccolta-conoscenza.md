@@ -17685,9 +17685,9 @@ declare(strict_types=1);
 - [Regole di Naming per i File di Traduzione](./TRANSLATION_FILE_NAMING_RULES.md)
 - [Guida alla Struttura dei File di Traduzione](./TRANSLATION_FILE_STRUCTURE_GUIDE.md)
 - [Progresso della Standardizzazione](./TRANSLATION_STANDARDS_PROGRESS.md)
-- [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
-- [Guida alla Struttura dei File di Traduzione](./translation_file_structure_guide.md)
-- [Progresso della Standardizzazione](./translation_standards_progress.md)
+- [Regole di Naming per i File di Traduzione](raccolta-funzionalita.md#translation-file-naming-rules-3c0cb155a9)
+- [Guida alla Struttura dei File di Traduzione](#translation-file-structure-guide-1e2c3e373c)
+- [Progresso della Standardizzazione](raccolta-funzionalita.md#translation-standards-progress-303262c87d)
 
 ```
 
@@ -27561,7 +27561,7 @@ jobs:
 
 - [agents.md](raccolta-strumenti.md#agents-a54ff182c7) - Agent guidelines
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
-- [DOCUMENTATION_INDEX.md](../../../docs/DOCUMENTATION_INDEX.md) - Master index
+- [DOCUMENTATION_INDEX.md](raccolta-funzionalita.md#documentation-index-62c7596e72) - Master index
 - [DOCUMENTATION_INDEX.md](raccolta-funzionalita.md#documentation-index-62c7596e72) - Master index
 
 ---
@@ -32031,7 +32031,7 @@ trans('<nome progetto>::segnalazione.heading.title.label')
 
 - [Translation Conventions](./translation-conventions.md)
 - [Blade Architecture](../laravel/CLAUDE.md#blade-components)
-- [Agnostic Scripts](./AGNOSTIC_DOCUMENTATION_RULE.md)
+- [Agnostic Scripts](#agnostic-documentation-rule-6076df3d6a)
 - [Multi-Agent Coordination](./MULTI_AGENT_COORDINATION_RULES.md)
 
 ---
@@ -33352,12 +33352,12 @@ I documenti `METODI_DUPLICATI_ANALISI.md` contenevano 4 proposte principali:
 ✅ Modules/Activity/docs/METODI_DUPLICATI_ANALISI.md
 ✅ Modules/AI/docs/METODI_DUPLICATI_ANALISI.md
 ✅ Modules/Blog/docs/METODI_DUPLICATI_ANALISI.md
-✅ Modules/Cms/docs/METODI_DUPLICATI_ANALISI.md
+✅ Modules/Cms/docs/metodi_duplicati_analisi.md
 ✅ Modules/Comment/docs/METODI_DUPLICATI_ANALISI.md
 ✅ Modules/App/docs/METODI_DUPLICATI_ANALISI.md
 ✅ Modules/<nome progetto>/docs/METODI_DUPLICATI_ANALISI.md
 ✅ Modules/Gdpr/docs/METODI_DUPLICATI_ANALISI.md
-✅ Modules/Geo/docs/METODI_DUPLICATI_ANALISI.md
+✅ Modules/Geo/docs/metodi_duplicati_analisi.md
 ✅ Modules/Job/docs/METODI_DUPLICATI_ANALISI.md
 ✅ Modules/Lang/docs/METODI_DUPLICATI_ANALISI.md
 ✅ Modules/Media/docs/METODI_DUPLICATI_ANALISI.md
@@ -33671,8 +33671,8 @@ superseded_by: index.divergenza.md
 
 Questo file veniva da `docs/wiki/integrations/modules/notify/INDEX.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
 
-- versione del modulo: `laravel/Modules/Notify/docs/INDEX.md`
-- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/INDEX.md`
+- versione del modulo: `laravel/Modules/Notify/docs/index.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/index.md`
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
@@ -35085,7 +35085,7 @@ superseded_by: metodi_duplicati_analisi_globale.md
 | Gdpr | 3 | 517275.0% | 126 | 0h | [📄 Vedi](Modules/Gdpr/docs/METODI_DUPLICATI_ANALISI.md) |
 | Job | 30 | 244452.3% | 708 | 31h | [📄 Vedi](Modules/Job/docs/METODI_DUPLICATI_ANALISI.md) |
 | Notify | 32 | 206375.1% | 914 | 38h | [📄 Vedi](Modules/Notify/docs/METODI_DUPLICATI_ANALISI.md) |
-| Cms | 27 | 200851.8% | 914 | 25h | [📄 Vedi](Modules/Cms/docs/METODI_DUPLICATI_ANALISI.md) |
+| Cms | 27 | 200851.8% | 914 | 25h | [📄 Vedi](Modules/Cms/docs/metodi_duplicati_analisi.md) |
 | Rating | 8 | 194434.5% | 151 | 12h | [📄 Vedi](Modules/Rating/docs/METODI_DUPLICATI_ANALISI.md) |
 | Lang | 20 | 180360.0% | 636 | 16h | [📄 Vedi](Modules/Lang/docs/METODI_DUPLICATI_ANALISI.md) |
 | Tenant | 10 | 175068.1% | 299 | 14h | [📄 Vedi](Modules/Tenant/docs/METODI_DUPLICATI_ANALISI.md) |
@@ -35094,7 +35094,7 @@ superseded_by: metodi_duplicati_analisi_globale.md
 | Xot | 28 | 143763.5% | 899 | 33h | [📄 Vedi](Modules/Xot/docs/METODI_DUPLICATI_ANALISI.md) |
 | Activity | 10 | 142835.9% | 261 | 9h | [📄 Vedi](Modules/Activity/docs/METODI_DUPLICATI_ANALISI.md) |
 | Media | 11 | 121938.0% | 278 | 20h | [📄 Vedi](Modules/Media/docs/METODI_DUPLICATI_ANALISI.md) |
-| Geo | 38 | 95132.2% | 873 | 55h | [📄 Vedi](Modules/Geo/docs/METODI_DUPLICATI_ANALISI.md) |
+| Geo | 38 | 95132.2% | 873 | 55h | [📄 Vedi](Modules/Geo/docs/metodi_duplicati_analisi.md) |
 | UI | 2 | 75641.9% | 31 | 4h | [📄 Vedi](Modules/UI/docs/METODI_DUPLICATI_ANALISI.md) |
 | AI | 4 | 75640.0% | 62 | 4h | [📄 Vedi](Modules/AI/docs/METODI_DUPLICATI_ANALISI.md) |
 | App | 72 | 69279.0% | 773 | 148h | [📄 Vedi](Modules/App/docs/METODI_DUPLICATI_ANALISI.md) |
@@ -38853,7 +38853,7 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - Design Comuni Wizard Parity: Widget uses Section->aside()->compact() for Design Comuni card-like sections. Blade view has .cmp-wizard-widget wrapper. CSS parity file at Themes/Sixteen/resources/css/components/wizard-parity.css. Translation keys use laraxot::segnalazione.sections.* for section labels. Rebuild: cd Themes/Sixteen && npm run build. Docs: docs/design-comuni-wizard-parity.md
 - Design Comuni Wizard Parity: Widget uses Section->aside()->compact() for Design Comuni card-like sections. Blade view has .cmp-wizard-widget wrapper. CSS parity file at Themes/Sixteen/resources/css/components/wizard-parity.css. Translation keys use <nome progetto>::segnalazione.sections.* for section labels. Rebuild: cd Themes/Sixteen && npm run build. Docs: docs/design-comuni-wizard-parity.md
 - WORKFLOW POST-MODIFICA OBBLIGATORIO: Dopo OGNI modifica file: 1) Aggiornare docs moduli/temi (prima del codice), 2) Aggiornare indici docs, 3) Aggiornare rules/memories/skills (prevenire duplicati), 4) phpstan analyse sul file/modulo, 5) phpmd analyse, 6) phpinsights analyse, 7) pest tests, 8) Commit atomico. SEMPRE in questo ordine. DRY + KISS + anti-ridondanze. Task paralleli: coordinare con altri agenti AI, unire forze, non duplicare lavoro.
-- LLM WIKI RELIGION: Karpathy-style persistent knowledge base. raw/ = IMMUTABLE (never modify), wiki/ = WRITE-ALLOWED (LLM-generated), agents.md = schema file. Workflows: ingest (source→wiki pages), query (synthesize with citations), lint (resolve contradictions/orphans/stale). All pages MUST use frontmatter schema. DRY knowledge (one concept = one page). Link heavily (3+ incoming, 3+ outgoing). Atomic commits (one ingestion = one commit). Module wikis in Modules/{Name}/docs/llm-wiki/. Project wiki in ./docs/wiki/. Docs: docs/wiki/README.md, docs/wiki/agents.md, docs/wiki/QUICK-REFERENCE.md
+- LLM WIKI RELIGION: Karpathy-style persistent knowledge base. raw/ = IMMUTABLE (never modify), wiki/ = WRITE-ALLOWED (LLM-generated), agents.md = schema file. Workflows: ingest (source→wiki pages), query (synthesize with citations), lint (resolve contradictions/orphans/stale). All pages MUST use frontmatter schema. DRY knowledge (one concept = one page). Link heavily (3+ incoming, 3+ outgoing). Atomic commits (one ingestion = one commit). Module wikis in Modules/{Name}/docs/llm-wiki/. Project wiki in ./docs/wiki/. Docs: docs/wiki/README.md, docs/wiki/AGENTS.md, docs/wiki/QUICK-REFERENCE.md
 
 ---
 
@@ -38927,7 +38927,7 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - CONTAINER LOOP PREVENTION: Corrupted compiled view cache (null bytes). Fix: `php artisan view:clear && php artisan optimize:clear`. Doc: laravel/Modules/Xot/docs/filament/widgets/container-loop-prevention.md
 - Design Comuni Wizard Parity: Widget uses Section->aside()->compact() for Design Comuni card-like sections. Blade view has .cmp-wizard-widget wrapper. CSS parity file at Themes/Sixteen/resources/css/components/wizard-parity.css. Translation keys use <nome progetto>::segnalazione.sections.* for section labels. Rebuild: cd Themes/Sixteen && npm run build. Docs: docs/design-comuni-wizard-parity.md
 - WORKFLOW POST-MODIFICA OBBLIGATORIO: Dopo OGNI modifica file: 1) Aggiornare docs moduli/temi (prima del codice), 2) Aggiornare indici docs, 3) Aggiornare rules/memories/skills (prevenire duplicati), 4) phpstan analyse sul file/modulo, 5) phpmd analyse, 6) phpinsights analyse, 7) pest tests, 8) Commit atomico. SEMPRE in questo ordine. DRY + KISS + anti-ridondanze. Task paralleli: coordinare con altri agenti AI, unire forze, non duplicare lavoro.
-- LLM WIKI RELIGION: Karpathy-style persistent knowledge base. raw/ = IMMUTABLE (never modify), wiki/ = WRITE-ALLOWED (LLM-generated), agents.md = schema file. Workflows: ingest (source→wiki pages), query (synthesize with citations), lint (resolve contradictions/orphans/stale). All pages MUST use frontmatter schema. DRY knowledge (one concept = one page). Link heavily (3+ incoming, 3+ outgoing). Atomic commits (one ingestion = one commit). Module wikis in Modules/{Name}/docs/llm-wiki/. Project wiki in ./docs/wiki/. Docs: docs/wiki/README.md, docs/wiki/agents.md, docs/wiki/quick-reference.md
+- LLM WIKI RELIGION: Karpathy-style persistent knowledge base. raw/ = IMMUTABLE (never modify), wiki/ = WRITE-ALLOWED (LLM-generated), agents.md = schema file. Workflows: ingest (source→wiki pages), query (synthesize with citations), lint (resolve contradictions/orphans/stale). All pages MUST use frontmatter schema. DRY knowledge (one concept = one page). Link heavily (3+ incoming, 3+ outgoing). Atomic commits (one ingestion = one commit). Module wikis in Modules/{Name}/docs/llm-wiki/. Project wiki in ./docs/wiki/. Docs: docs/wiki/README.md, docs/wiki/AGENTS.md, docs/wiki/quick-reference.md
 
 
 <a id="ralph-loop-execution-divergenza-b531b4d413"></a>
@@ -39413,12 +39413,12 @@ Ogni modulo ha una copia in `Modules/{ModuleName}/docs/METODI_DUPLICATI_ANALISI.
 - `Modules/AI/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/Activity/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/Blog/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Cms/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Cms/docs/metodi_duplicati_analisi.md`
 - `Modules/Comment/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/App/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/<nome progetto>/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/Gdpr/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Geo/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Geo/docs/metodi_duplicati_analisi.md`
 - `Modules/Job/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/Lang/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/Media/docs/METODI_DUPLICATI_ANALISI.md`
@@ -40916,7 +40916,7 @@ superseded_by: supermemory-quickstart.md
 
 SuperMemory is the long-term and short-term memory and context infrastructure for AI agents. It provides persistent memory across conversations, semantic search, and knowledge graph capabilities.
 
-**Master MCP Docs**: [Project MCP Servers](../../../docs/MCP_SERVERS.md)
+**Master MCP Docs**: [Project MCP Servers](raccolta-strumenti.md#mcp-servers-d21a5cb748)
 **Master MCP Docs**: [Project MCP Servers](raccolta-strumenti.md#mcp-servers-d21a5cb748)
 
 ## Quick Start
@@ -41139,7 +41139,7 @@ supermemory init --api-key YOUR_KEY --container-tag <nome progetto> --scope proj
 
 ## Related Documentation
 
-- **Master MCP Docs**: [Project MCP Servers](../../../docs/MCP_SERVERS.md)
+- **Master MCP Docs**: [Project MCP Servers](raccolta-strumenti.md#mcp-servers-d21a5cb748)
 - **Master MCP Docs**: [Project MCP Servers](raccolta-strumenti.md#mcp-servers-d21a5cb748)
 - **Xot Module MCP**: [Xot MCP Guide](../../Modules/Xot/docs/MCP_SERVERS.md)
 - **Theme MCP**: [Sixteen Theme MCP](../../Themes/Sixteen/docs/mcp-servers.md)
@@ -53934,7 +53934,7 @@ jobs:
 
 - [agents.md](raccolta-strumenti.md#agents-a54ff182c7) - Agent guidelines
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
-- [DOCUMENTATION_INDEX.md](../../../docs/DOCUMENTATION_INDEX.md) - Master index
+- [DOCUMENTATION_INDEX.md](raccolta-funzionalita.md#documentation-index-62c7596e72) - Master index
 - [DOCUMENTATION_INDEX.md](raccolta-funzionalita.md#documentation-index-62c7596e72) - Master index
 
 ---
@@ -56423,7 +56423,7 @@ jobs:
 
 - [agents.md](raccolta-strumenti.md#agents-a54ff182c7) - Agent guidelines
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
-- [DOCUMENTATION_INDEX.md](../../../docs/DOCUMENTATION_INDEX.md) - Master index
+- [DOCUMENTATION_INDEX.md](raccolta-funzionalita.md#documentation-index-62c7596e72) - Master index
 - [DOCUMENTATION_INDEX.md](raccolta-funzionalita.md#documentation-index-62c7596e72) - Master index
 
 ---
@@ -63250,9 +63250,9 @@ trans('<nome progetto>::segnalazione.heading.title.label')
 
 - [Translation Conventions](./translation-conventions.md)
 - [Blade Architecture](../laravel/claude.md#blade-components)
-- [Agnostic Scripts](./agnostic-documentation-rule.md)
+- [Agnostic Scripts](../integrations/_da-riconciliare/agnostic-documentation-rule.md)
 - [Multi-Agent Coordination](./multi-agent-coordination-rules.md)
-- [Multi-Agent Coordination](../../../multi-agent-coordination-rules.md)
+- [Multi-Agent Coordination](raccolta-strumenti.md#multi-agent-coordination-rules-3383780b96)
 
 ---
 
@@ -63851,7 +63851,7 @@ trans('<nome progetto>::segnalazione.heading.title.label')
 
 - [Translation Conventions](./translation-conventions.md)
 - [Blade Architecture](../laravel/CLAUDE.md#blade-components)
-- [Agnostic Scripts](./AGNOSTIC_DOCUMENTATION_RULE.md)
+- [Agnostic Scripts](#agnostic-documentation-rule-6076df3d6a)
 - [Multi-Agent Coordination](./MULTI_AGENT_COORDINATION_RULES.md)
 
 ---
@@ -66813,12 +66813,12 @@ I documenti `METODI_DUPLICATI_ANALISI.md` contenevano 4 proposte principali:
 ✅ Modules/Activity/docs/METODI_DUPLICATI_ANALISI.md
 ✅ Modules/AI/docs/METODI_DUPLICATI_ANALISI.md
 ✅ Modules/Blog/docs/METODI_DUPLICATI_ANALISI.md
-✅ Modules/Cms/docs/METODI_DUPLICATI_ANALISI.md
+✅ Modules/Cms/docs/metodi_duplicati_analisi.md
 ✅ Modules/Comment/docs/METODI_DUPLICATI_ANALISI.md
 ✅ Modules/App/docs/METODI_DUPLICATI_ANALISI.md
 ✅ Modules/<nome progetto>/docs/METODI_DUPLICATI_ANALISI.md
 ✅ Modules/Gdpr/docs/METODI_DUPLICATI_ANALISI.md
-✅ Modules/Geo/docs/METODI_DUPLICATI_ANALISI.md
+✅ Modules/Geo/docs/metodi_duplicati_analisi.md
 ✅ Modules/Job/docs/METODI_DUPLICATI_ANALISI.md
 ✅ Modules/Lang/docs/METODI_DUPLICATI_ANALISI.md
 ✅ Modules/Media/docs/METODI_DUPLICATI_ANALISI.md
@@ -67282,12 +67282,12 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 - [Modulo Xot](../../Xot/docs/README.md)
 - [Modulo Lang](../../Lang/docs/README.md)
 - [Modulo UI](../../UI/docs/README.md)
-- [Documentazione Generale <nome progetto>](../../README.md)
-- [Documentazione Generale PTV](../../README.md)
-- [Documentazione Generale <nome progetto>](../../README.md)
-- [Documentazione Generale <nome progetto>](../../README.md)
-- [Documentazione Generale <nome progetto>](../../README.md)
-- [Documentazione Generale <nome progetto>](../../README.md)
+- [Documentazione Generale <nome progetto>](../README.md)
+- [Documentazione Generale PTV](../README.md)
+- [Documentazione Generale <nome progetto>](../README.md)
+- [Documentazione Generale <nome progetto>](../README.md)
+- [Documentazione Generale <nome progetto>](../README.md)
+- [Documentazione Generale <nome progetto>](../README.md)
 - [Collegamenti Documentazione](../../../../../docs/collegamenti-documentazione.md)
 - [Standard di Documentazione](../../../../../docs/DOCUMENTATION_STANDARDS.md)
 - [Modulo Xot](../../../../Xot/docs/README.md)
@@ -67454,7 +67454,7 @@ Ultimo aggiornamento: 14 Maggio 2025
 - Il file `NOTIFICATION_CHANNELS_IMPLEMENTATION.md` è stato risolto manualmente mantenendo la versione più aggiornata e coerente con le best practice architetturali del modulo Notify.
 - Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
 - Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Vedi anche: [../../../../../docs/project/README.md](raccolta-funzionalita.md#readme-ca5f6b0e91)
 
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
@@ -67481,7 +67481,7 @@ Questa documentazione viene aggiornata regolarmente. Prima di apportare modifich
 - Il file `NOTIFICATION_CHANNELS_IMPLEMENTATION.md` è stato risolto manualmente mantenendo la versione più aggiornata e coerente con le best practice architetturali del modulo Notify
 - **Filosofia di risoluzione**: Approccio olistico con analisi manuale approfondita, mantenimento integrità architetturale, documentazione bidirezionale aggiornata
 - Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 Ultimo aggiornamento: 14 Maggio 2025
 
 ## Risoluzione conflitti e standard
@@ -67490,7 +67490,7 @@ Ultimo aggiornamento: 14 Maggio 2025
 
 - Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
 - Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Vedi anche: [../../../../../docs/project/README.md](raccolta-funzionalita.md#readme-ca5f6b0e91)
 
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
@@ -67514,7 +67514,7 @@ Ultimo aggiornamento: 14 Maggio 2025
 
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 - Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Vedi anche: [../../../../../docs/project/README.md](raccolta-funzionalita.md#readme-ca5f6b0e91)
 
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
@@ -67525,7 +67525,7 @@ Ultimo aggiornamento: 14 Maggio 2025
 
 - Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
 - Vedi anche: [../../../../../docs/project/README.md](../../../../../docs/project/README.md)
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Vedi anche: [../../../../../docs/project/README.md](raccolta-funzionalita.md#readme-ca5f6b0e91)
 
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
@@ -67605,77 +67605,77 @@ Ultimo aggiornamento: 14 Maggio 2025
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
 - Vedi anche: [../../../../../docs/README.md](../../../../../docs/README.md)
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Vedi anche: [../../../../../docs/project/README.md](raccolta-funzionalita.md#readme-ca5f6b0e91)
 
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Vedi anche: [../../../../../docs/project/README.md](raccolta-funzionalita.md#readme-ca5f6b0e91)
 
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Vedi anche: [../../../../../docs/project/README.md](raccolta-funzionalita.md#readme-ca5f6b0e91)
 
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Vedi anche: [../../../../../docs/project/README.md](raccolta-funzionalita.md#readme-ca5f6b0e91)
 
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Vedi anche: [../../../../../docs/project/README.md](raccolta-funzionalita.md#readme-ca5f6b0e91)
 
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Vedi anche: [../../../../../docs/project/README.md](raccolta-funzionalita.md#readme-ca5f6b0e91)
 
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Vedi anche: [../../../../../docs/project/README.md](raccolta-funzionalita.md#readme-ca5f6b0e91)
 
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Vedi anche: [../../../../../docs/project/README.md](raccolta-funzionalita.md#readme-ca5f6b0e91)
 
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Vedi anche: [../../../../../docs/project/README.md](raccolta-funzionalita.md#readme-ca5f6b0e91)
 
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Vedi anche: [../../../../../docs/project/README.md](raccolta-funzionalita.md#readme-ca5f6b0e91)
 
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Vedi anche: [../../../../../docs/project/README.md](raccolta-funzionalita.md#readme-ca5f6b0e91)
 
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
-- Vedi anche: [../../../../../docs/README.md](../../README.md)
+- Vedi anche: [../../../../../docs/README.md](../README.md)
 - Per dettagli sulle scelte architetturali e funzionali, consultare la doc globale e la sezione "Standard e Traduzioni".
 
 
@@ -67706,8 +67706,8 @@ status: draft
 
 Questo file veniva da `docs/wiki/integrations/modules/notify/INDEX.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
 
-- versione del modulo: `laravel/Modules/Notify/docs/INDEX.md`
-- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/INDEX.md`
+- versione del modulo: `laravel/Modules/Notify/docs/index.md`
+- versione recuperata: `laravel/Modules/Notify/docs/wiki/integrations/_da-riconciliare/index.md`
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
@@ -68266,9 +68266,9 @@ Documentation for `notify` module categorized as **integrations**.
 - [`contracts.md`](./contracts.md)
 - [`contributing.md`](raccolta-conoscenza.md#contributing-ba222f3e4c)
 - [`coverage.md`](./coverage.md)
-- [`current-work-status.md`](./current-work-status.md)
-- [`current-work-status.md`](./current-work-status.md)
-- [`current-work-status.md`](./current-work-status.md)
+- [`current-work-status.md`](../integrations/_da-riconciliare/current-work-status.md)
+- [`current-work-status.md`](../integrations/_da-riconciliare/current-work-status.md)
+- [`current-work-status.md`](../integrations/_da-riconciliare/current-work-status.md)
 - [`current-work.md`](./current-work.md)
 - [`current_work_status.md`](raccolta-conoscenza.md#current-work-status-b5b24e61c0)
 - [`cyclomatic-complexity-summary.md`](raccolta-conoscenza.md#cyclomatic-complexity-summary-6aa407e55a)
@@ -68351,7 +68351,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`contributing.md`](raccolta-conoscenza.md#contributing-ba222f3e4c)
 - [`coverage.md`](./coverage.md)
 - [`current-work-status.md`](raccolta-funzionalita.md#current-work-status-e1fc25cca3)
-- [`current-work-status.md`](./current-work-status.md)
+- [`current-work-status.md`](../integrations/_da-riconciliare/current-work-status.md)
 - [`current-work-status.md`](raccolta-funzionalita.md#current-work-status-e1fc25cca3)
 - [`current-work.md`](raccolta-funzionalita.md#current-work-a619df54d1)
 - [`current_work_status.md`](raccolta-conoscenza.md#current-work-status-b5b24e61c0)
@@ -68707,7 +68707,7 @@ Documentation for `notify` module categorized as **integrations**.
 - [`mail_layouts.md`](./mail-layouts.md)
 - [`mail_layouts_guide.md`](./mail_layouts_guide.md)
 - [`maintenance.md`](./maintenance.md)
-- [`markdown-linking-conventions.md`](./markdown-linking-conventions.md)
+- [`markdown-linking-conventions.md`](../integrations/_da-riconciliare/markdown-linking-conventions.md)
 - [`integrazioni.md`](raccolta-funzionalita.md#integrazioni-637eb642cb)
 - [`interface-naming-convention-deprecated.md`](raccolta-funzionalita.md#interface-naming-convention-deprecated-0513079006)
 - [`interface-naming-convention.md`](./interface-naming-convention.md)
@@ -68763,8 +68763,8 @@ Documentation for `notify` module categorized as **integrations**.
 - [`mail_layouts_guide.md`](raccolta-interfaccia.md#mail-layouts-guide-788395919f)
 - [`maintenance.md`](raccolta-funzionalita.md#maintenance-6da0fe2faf)
 - [`markdown-linking-conventions.md`](raccolta-funzionalita.md#markdown-linking-conventions-866defd771)
-- [`markdown-linking-conventions.md`](./markdown-linking-conventions.md)
-- [`markdown-linking-conventions.md`](./markdown-linking-conventions.md)
+- [`markdown-linking-conventions.md`](../integrations/_da-riconciliare/markdown-linking-conventions.md)
+- [`markdown-linking-conventions.md`](../integrations/_da-riconciliare/markdown-linking-conventions.md)
 - [`markdown_linking_conventions.md`](raccolta-conoscenza.md#markdown-linking-conventions-7181b18667)
 - [`master-documentation-index.md`](raccolta-conoscenza.md#master-documentation-index-43a8fbcc92)
 - [`master-implementation-plan.md`](raccolta-conoscenza.md#master-implementation-plan-5e68840e2b)
@@ -68797,9 +68797,9 @@ Documentation for `notify` module categorized as **integrations**.
 - [`model-changes.md`](./model-changes.md)
 - [`model-factory-seeder.md`](./model-factory-seeder.md)
 - [`model_changes.md`](./model_changes.md)
-- [`modelli-factory-seeder-analisi-1.md`](./modelli-factory-seeder-analisi.md)
-- [`modelli-factory-seeder-analisi.md`](./modelli-factory-seeder-analisi.md)
-- [`modelli-factory-seeder-analisi.md`](./modelli-factory-seeder-analisi.md)
+- [`modelli-factory-seeder-analisi-1.md`](../integrations/_da-riconciliare/modelli-factory-seeder-analisi.md)
+- [`modelli-factory-seeder-analisi.md`](../integrations/_da-riconciliare/modelli-factory-seeder-analisi.md)
+- [`modelli-factory-seeder-analisi.md`](../integrations/_da-riconciliare/modelli-factory-seeder-analisi.md)
 - [`modelli_factory_seeder_analisi.md`](raccolta-architettura.md#modelli-factory-seeder-analisi-9b72f8902c)
 - [`models-factory-seeder-analysis.md`](./models-factory-seeder-analysis.md)
 - [`models-factory-seeder.md`](./models-factory-seeder.md)
@@ -76516,7 +76516,7 @@ status: draft
 | Gdpr | 3 | 517275.0% | 126 | 0h | [📄 Vedi](Modules/Gdpr/docs/METODI_DUPLICATI_ANALISI.md) |
 | Job | 30 | 244452.3% | 708 | 31h | [📄 Vedi](Modules/Job/docs/METODI_DUPLICATI_ANALISI.md) |
 | Notify | 32 | 206375.1% | 914 | 38h | [📄 Vedi](Modules/Notify/docs/METODI_DUPLICATI_ANALISI.md) |
-| Cms | 27 | 200851.8% | 914 | 25h | [📄 Vedi](Modules/Cms/docs/METODI_DUPLICATI_ANALISI.md) |
+| Cms | 27 | 200851.8% | 914 | 25h | [📄 Vedi](Modules/Cms/docs/metodi_duplicati_analisi.md) |
 | Rating | 8 | 194434.5% | 151 | 12h | [📄 Vedi](Modules/Rating/docs/METODI_DUPLICATI_ANALISI.md) |
 | Lang | 20 | 180360.0% | 636 | 16h | [📄 Vedi](Modules/Lang/docs/METODI_DUPLICATI_ANALISI.md) |
 | Tenant | 10 | 175068.1% | 299 | 14h | [📄 Vedi](Modules/Tenant/docs/METODI_DUPLICATI_ANALISI.md) |
@@ -76525,7 +76525,7 @@ status: draft
 | Xot | 28 | 143763.5% | 899 | 33h | [📄 Vedi](Modules/Xot/docs/METODI_DUPLICATI_ANALISI.md) |
 | Activity | 10 | 142835.9% | 261 | 9h | [📄 Vedi](Modules/Activity/docs/METODI_DUPLICATI_ANALISI.md) |
 | Media | 11 | 121938.0% | 278 | 20h | [📄 Vedi](Modules/Media/docs/METODI_DUPLICATI_ANALISI.md) |
-| Geo | 38 | 95132.2% | 873 | 55h | [📄 Vedi](Modules/Geo/docs/METODI_DUPLICATI_ANALISI.md) |
+| Geo | 38 | 95132.2% | 873 | 55h | [📄 Vedi](Modules/Geo/docs/metodi_duplicati_analisi.md) |
 | UI | 2 | 75641.9% | 31 | 4h | [📄 Vedi](Modules/UI/docs/METODI_DUPLICATI_ANALISI.md) |
 | AI | 4 | 75640.0% | 62 | 4h | [📄 Vedi](Modules/AI/docs/METODI_DUPLICATI_ANALISI.md) |
 | App | 72 | 69279.0% | 773 | 148h | [📄 Vedi](Modules/App/docs/METODI_DUPLICATI_ANALISI.md) |
@@ -79311,7 +79311,7 @@ status: draft
 - [array-keys-mixed-property-exists.mdc](../.cursor/rules/array-keys-mixed-property-exists.mdc)
 - [filament-array-typing.mdc](../.cursor/rules/filament-array-typing.mdc)
 - [critical-rules-and-memories](../laravel/Modules/Xot/docs/critical-rules-and-memories.md)
-- [agents.md](../agents.md)
+- [agents.md](../AGENTS.md)
 - [agents.md](raccolta-strumenti.md#agents-34947056f5)
 
 
@@ -90489,7 +90489,7 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - Design Comuni Wizard Parity: Widget uses Section->aside()->compact() for Design Comuni card-like sections. Blade view has .cmp-wizard-widget wrapper. CSS parity file at Themes/Sixteen/resources/css/components/wizard-parity.css. Translation keys use laraxot::segnalazione.sections.* for section labels. Rebuild: cd Themes/Sixteen && npm run build. Docs: docs/design-comuni-wizard-parity.md
 - Design Comuni Wizard Parity: Widget uses Section->aside()->compact() for Design Comuni card-like sections. Blade view has .cmp-wizard-widget wrapper. CSS parity file at Themes/Sixteen/resources/css/components/wizard-parity.css. Translation keys use <nome progetto>::segnalazione.sections.* for section labels. Rebuild: cd Themes/Sixteen && npm run build. Docs: docs/design-comuni-wizard-parity.md
 - WORKFLOW POST-MODIFICA OBBLIGATORIO: Dopo OGNI modifica file: 1) Aggiornare docs moduli/temi (prima del codice), 2) Aggiornare indici docs, 3) Aggiornare rules/memories/skills (prevenire duplicati), 4) phpstan analyse sul file/modulo, 5) phpmd analyse, 6) phpinsights analyse, 7) pest tests, 8) Commit atomico. SEMPRE in questo ordine. DRY + KISS + anti-ridondanze. Task paralleli: coordinare con altri agenti AI, unire forze, non duplicare lavoro.
-- LLM WIKI RELIGION: Karpathy-style persistent knowledge base. raw/ = IMMUTABLE (never modify), wiki/ = WRITE-ALLOWED (LLM-generated), agents.md = schema file. Workflows: ingest (source→wiki pages), query (synthesize with citations), lint (resolve contradictions/orphans/stale). All pages MUST use frontmatter schema. DRY knowledge (one concept = one page). Link heavily (3+ incoming, 3+ outgoing). Atomic commits (one ingestion = one commit). Module wikis in Modules/{Name}/docs/llm-wiki/. Project wiki in ./docs/wiki/. Docs: docs/wiki/README.md, docs/wiki/agents.md, docs/wiki/QUICK-REFERENCE.md
+- LLM WIKI RELIGION: Karpathy-style persistent knowledge base. raw/ = IMMUTABLE (never modify), wiki/ = WRITE-ALLOWED (LLM-generated), agents.md = schema file. Workflows: ingest (source→wiki pages), query (synthesize with citations), lint (resolve contradictions/orphans/stale). All pages MUST use frontmatter schema. DRY knowledge (one concept = one page). Link heavily (3+ incoming, 3+ outgoing). Atomic commits (one ingestion = one commit). Module wikis in Modules/{Name}/docs/llm-wiki/. Project wiki in ./docs/wiki/. Docs: docs/wiki/README.md, docs/wiki/AGENTS.md, docs/wiki/QUICK-REFERENCE.md
 
 ---
 
@@ -90563,7 +90563,7 @@ Questa documentazione è stata divisa in moduli per una gestione più efficiente
 - CONTAINER LOOP PREVENTION: Corrupted compiled view cache (null bytes). Fix: `php artisan view:clear && php artisan optimize:clear`. Doc: laravel/Modules/Xot/docs/filament/widgets/container-loop-prevention.md
 - Design Comuni Wizard Parity: Widget uses Section->aside()->compact() for Design Comuni card-like sections. Blade view has .cmp-wizard-widget wrapper. CSS parity file at Themes/Sixteen/resources/css/components/wizard-parity.css. Translation keys use <nome progetto>::segnalazione.sections.* for section labels. Rebuild: cd Themes/Sixteen && npm run build. Docs: docs/design-comuni-wizard-parity.md
 - WORKFLOW POST-MODIFICA OBBLIGATORIO: Dopo OGNI modifica file: 1) Aggiornare docs moduli/temi (prima del codice), 2) Aggiornare indici docs, 3) Aggiornare rules/memories/skills (prevenire duplicati), 4) phpstan analyse sul file/modulo, 5) phpmd analyse, 6) phpinsights analyse, 7) pest tests, 8) Commit atomico. SEMPRE in questo ordine. DRY + KISS + anti-ridondanze. Task paralleli: coordinare con altri agenti AI, unire forze, non duplicare lavoro.
-- LLM WIKI RELIGION: Karpathy-style persistent knowledge base. raw/ = IMMUTABLE (never modify), wiki/ = WRITE-ALLOWED (LLM-generated), agents.md = schema file. Workflows: ingest (source→wiki pages), query (synthesize with citations), lint (resolve contradictions/orphans/stale). All pages MUST use frontmatter schema. DRY knowledge (one concept = one page). Link heavily (3+ incoming, 3+ outgoing). Atomic commits (one ingestion = one commit). Module wikis in Modules/{Name}/docs/llm-wiki/. Project wiki in ./docs/wiki/. Docs: docs/wiki/README.md, docs/wiki/agents.md, docs/wiki/quick-reference.md
+- LLM WIKI RELIGION: Karpathy-style persistent knowledge base. raw/ = IMMUTABLE (never modify), wiki/ = WRITE-ALLOWED (LLM-generated), agents.md = schema file. Workflows: ingest (source→wiki pages), query (synthesize with citations), lint (resolve contradictions/orphans/stale). All pages MUST use frontmatter schema. DRY knowledge (one concept = one page). Link heavily (3+ incoming, 3+ outgoing). Atomic commits (one ingestion = one commit). Module wikis in Modules/{Name}/docs/llm-wiki/. Project wiki in ./docs/wiki/. Docs: docs/wiki/README.md, docs/wiki/AGENTS.md, docs/wiki/quick-reference.md
 
 
 <a id="ralph-loop-execution-divergenza-1b9560f70e"></a>
@@ -92850,12 +92850,12 @@ Ogni modulo ha una copia in `Modules/{ModuleName}/docs/METODI_DUPLICATI_ANALISI.
 - `Modules/AI/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/Activity/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/Blog/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Cms/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Cms/docs/metodi_duplicati_analisi.md`
 - `Modules/Comment/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/App/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/<nome progetto>/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/Gdpr/docs/METODI_DUPLICATI_ANALISI.md`
-- `Modules/Geo/docs/METODI_DUPLICATI_ANALISI.md`
+- `Modules/Geo/docs/metodi_duplicati_analisi.md`
 - `Modules/Job/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/Lang/docs/METODI_DUPLICATI_ANALISI.md`
 - `Modules/Media/docs/METODI_DUPLICATI_ANALISI.md`
@@ -100947,7 +100947,7 @@ status: draft
 
 SuperMemory is the long-term and short-term memory and context infrastructure for AI agents. It provides persistent memory across conversations, semantic search, and knowledge graph capabilities.
 
-**Master MCP Docs**: [Project MCP Servers](../../../docs/MCP_SERVERS.md)
+**Master MCP Docs**: [Project MCP Servers](raccolta-strumenti.md#mcp-servers-d21a5cb748)
 **Master MCP Docs**: [Project MCP Servers](raccolta-strumenti.md#mcp-servers-d21a5cb748)
 
 ## Quick Start
@@ -101170,7 +101170,7 @@ supermemory init --api-key YOUR_KEY --container-tag <nome progetto> --scope proj
 
 ## Related Documentation
 
-- **Master MCP Docs**: [Project MCP Servers](../../../docs/MCP_SERVERS.md)
+- **Master MCP Docs**: [Project MCP Servers](raccolta-strumenti.md#mcp-servers-d21a5cb748)
 - **Master MCP Docs**: [Project MCP Servers](raccolta-strumenti.md#mcp-servers-d21a5cb748)
 - **Xot Module MCP**: [Xot MCP Guide](../../Modules/Xot/docs/MCP_SERVERS.md)
 - **Theme MCP**: [Sixteen Theme MCP](../../Themes/Sixteen/docs/mcp-servers.md)
@@ -101264,7 +101264,7 @@ superseded_by: supermemory-quickstart.md
 
 SuperMemory is the long-term and short-term memory and context infrastructure for AI agents. It provides persistent memory across conversations, semantic search, and knowledge graph capabilities.
 
-**Master MCP Docs**: [Project MCP Servers](../../../docs/MCP_SERVERS.md)
+**Master MCP Docs**: [Project MCP Servers](raccolta-strumenti.md#mcp-servers-d21a5cb748)
 **Master MCP Docs**: [Project MCP Servers](raccolta-strumenti.md#mcp-servers-d21a5cb748)
 
 ## Quick Start
@@ -101487,7 +101487,7 @@ supermemory init --api-key YOUR_KEY --container-tag <nome progetto> --scope proj
 
 ## Related Documentation
 
-- **Master MCP Docs**: [Project MCP Servers](../../../docs/MCP_SERVERS.md)
+- **Master MCP Docs**: [Project MCP Servers](raccolta-strumenti.md#mcp-servers-d21a5cb748)
 - **Master MCP Docs**: [Project MCP Servers](raccolta-strumenti.md#mcp-servers-d21a5cb748)
 - **Xot Module MCP**: [Xot MCP Guide](../../Modules/Xot/docs/MCP_SERVERS.md)
 - **Theme MCP**: [Sixteen Theme MCP](../../Themes/Sixteen/docs/mcp-servers.md)
@@ -189048,7 +189048,7 @@ Aggiungi la seguente sezione nel file `config/sms.php`:
 ## Introduzione
 
 Questo documento descrive i requisiti di configurazione per l'integrazione con il provider SMS Netfun nel modulo Notify, seguendo la [struttura standardizzata della configurazione SMS](./standardized_sms_config_structure.md).
-Questo documento descrive i requisiti di configurazione per l'integrazione con il provider SMS Netfun nel modulo Notify, seguendo la [struttura standardizzata della configurazione SMS](../../standardized_sms_config_structure.md).
+Questo documento descrive i requisiti di configurazione per l'integrazione con il provider SMS Netfun nel modulo Notify, seguendo la [struttura standardizzata della configurazione SMS](raccolta-strumenti.md#standardized-sms-config-structure-0f11b914d8).
 
 ## Struttura di Configurazione
 
@@ -192988,7 +192988,7 @@ Aggiungi la seguente sezione nel file `config/sms.php`:
 ## Introduzione
 
 Questo documento descrive i requisiti di configurazione per l'integrazione con il provider SMS Netfun nel modulo Notify, seguendo la [struttura standardizzata della configurazione SMS](./STANDARDIZED_SMS_CONFIG_STRUCTURE.md).
-Questo documento descrive i requisiti di configurazione per l'integrazione con il provider SMS Netfun nel modulo Notify, seguendo la [struttura standardizzata della configurazione SMS](../../standardized_sms_config_structure.md).
+Questo documento descrive i requisiti di configurazione per l'integrazione con il provider SMS Netfun nel modulo Notify, seguendo la [struttura standardizzata della configurazione SMS](raccolta-strumenti.md#standardized-sms-config-structure-0f11b914d8).
 
 ## Struttura di Configurazione
 
@@ -239485,9 +239485,9 @@ declare(strict_types=1);
 - [Regole di Naming per i File di Traduzione](./TRANSLATION_FILE_NAMING_RULES.md)
 - [Guida alla Struttura dei File di Traduzione](./TRANSLATION_FILE_STRUCTURE_GUIDE.md)
 - [Progresso della Standardizzazione](./TRANSLATION_STANDARDS_PROGRESS.md)
-- [Regole di Naming per i File di Traduzione](../../translation_file_naming_rules.md)
-- [Guida alla Struttura dei File di Traduzione](../../translation_file_structure_guide.md)
-- [Progresso della Standardizzazione](../../translation_standards_progress.md)
+- [Regole di Naming per i File di Traduzione](raccolta-funzionalita.md#translation-file-naming-rules-3c0cb155a9)
+- [Guida alla Struttura dei File di Traduzione](#translation-file-structure-guide-1e2c3e373c)
+- [Progresso della Standardizzazione](raccolta-funzionalita.md#translation-standards-progress-303262c87d)
 
 ---
 
@@ -239800,9 +239800,9 @@ declare(strict_types=1);
 - [Regole di Naming per i File di Traduzione](./translation-file-naming-rules.md)
 - [Guida alla Struttura dei File di Traduzione](./translation-file-structure-guide.md)
 - [Progresso della Standardizzazione](./translation_standards_progress.md)
-- [Regole di Naming per i File di Traduzione](../../translation-file-naming-rules.md)
+- [Regole di Naming per i File di Traduzione](raccolta-funzionalita.md#translation-file-naming-rules-58402d1433)
 - [Guida alla Struttura dei File di Traduzione](./translation-file-structure-guide.md)
-- [Progresso della Standardizzazione](../../translation_standards_progress.md)
+- [Progresso della Standardizzazione](raccolta-funzionalita.md#translation-standards-progress-303262c87d)
 
 ---
 
@@ -239875,11 +239875,11 @@ Se si identifica un file con naming non conforme:
 - [Convenzioni di Traduzione nel Modulo Notify](./translation-conventions.md)
 - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Best Practices per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
-- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation_keys_rules.md)
-- [Best Practices per le Traduzioni](../../../../Lang/docs/translation_keys_best_practices.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-f.md#translation-keys-rules-e159120be0)
+- [Best Practices per le Traduzioni](../../../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-f.md#translation-keys-best-practices-6e9e94307a)
 - [Convenzioni di Traduzione nel Modulo Notify](./translation-conventions.md)
-- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation_keys_rules.md)
-- [Best Practices per le Traduzioni](../../../../Lang/docs/translation_keys_best_practices.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-f.md#translation-keys-rules-e159120be0)
+- [Best Practices per le Traduzioni](../../../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-f.md#translation-keys-best-practices-6e9e94307a)
 - [Convenzioni di Traduzione nel Modulo Notify](./translation-conventions.md)
 ---
 
@@ -239925,9 +239925,9 @@ Se si identifica un file con naming non conforme:
 - [Regole Generali per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_RULES.md)
 - [Best Practices per le Traduzioni](../../Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 - [Convenzioni di Traduzione nel Modulo Notify](./TRANSLATION_CONVENTIONS.md)
-- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation_keys_rules.md)
-- [Best Practices per le Traduzioni](../../../../Lang/docs/translation_keys_best_practices.md)
-- [Convenzioni di Traduzione nel Modulo Notify](../../translation_conventions.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-f.md#translation-keys-rules-e159120be0)
+- [Best Practices per le Traduzioni](../../../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-f.md#translation-keys-best-practices-6e9e94307a)
+- [Convenzioni di Traduzione nel Modulo Notify](raccolta-funzionalita.md#translation-conventions-5c0695c875)
 
 ---
 
@@ -239973,9 +239973,9 @@ Se si identifica un file con naming non conforme:
 - [Regole Generali per le Traduzioni](../../lang/docs/translation_keys_rules.md)
 - [Best Practices per le Traduzioni](../../lang/docs/translation-keys-best-practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](./translation_conventions.md)
-- [Regole Generali per le Traduzioni](../../../../Lang/docs/translation_keys_rules.md)
-- [Best Practices per le Traduzioni](../../../../Lang/docs/translation-keys-best-practices.md)
-- [Convenzioni di Traduzione nel Modulo Notify](../../translation_conventions.md)
+- [Regole Generali per le Traduzioni](../../../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-f.md#translation-keys-rules-e159120be0)
+- [Best Practices per le Traduzioni](../../../../Lang/docs/wiki/reference/raccolta-conoscenza.md#translation-keys-best-practices-beb0767b93)
+- [Convenzioni di Traduzione nel Modulo Notify](raccolta-funzionalita.md#translation-conventions-5c0695c875)
 
 ---
 
@@ -244356,16 +244356,16 @@ Notification::make()
 * [translations.md](../../../Media/docs/translations.md)
 * [translations.md](../../../Tenant/docs/translations.md)
 * [translations.md](../../../Activity/docs/translations.md)
-* [translations.md](../../../../Gdpr/docs/translations.md)
-* [translations.md](../../translations.md)
+* [translations.md](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-c.md#translations-103e91a802)
+* [translations.md](raccolta-funzionalita.md#translations-103e91a802)
 * [translations.md](../../../Xot/docs/roadmap/lang/translations.md)
 * [translations.md](../../../Xot/docs/translations.md)
 * [translations.md](../../../Dental/docs/translations.md)
-* [translations.md](../../../../User/docs/translations.md)
+* [translations.md](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
 * [translations.md](../../../UI/docs/translations.md)
 * [translations.md](../../../../Lang/docs/packages/translations.md)
 * [translations.md](../../../../Lang/docs/translations.md)
-* [translations.md](../../../../Job/docs/translations.md)
+* [translations.md](../../../../Job/docs/wiki/reference/raccolta-funzionalita-parte-c.md#translations-103e91a802)
 * [translations.md](../../../../Media/docs/translations.md)
 * [translations.md](../../../../Tenant/docs/translations.md)
 * [translations.md](../../../../Activity/docs/translations.md)
@@ -253611,7 +253611,7 @@ commit a21032a60: docs: integrate Karpathy LLM Wiki pattern
 |-------|----------|---------|----------|
 | **raw/** | `docs/raw/` | Immutable sources | ❌ NEVER |
 | **wiki/** | `docs/wiki/` | LLM-generated knowledge | ✅ YES |
-| **schema** | `docs/wiki/agents.md` | Agent instructions | ✅ YES |
+| **schema** | `docs/wiki/AGENTS.md` | Agent instructions | ✅ YES |
 
 ### Module Wiki
 
@@ -253619,7 +253619,7 @@ commit a21032a60: docs: integrate Karpathy LLM Wiki pattern
 |-------|----------|---------|
 | **raw/** | `Modules/{Name}/docs/llm-wiki/raw/` | Module sources | ❌ NEVER |
 | **wiki/** | `Modules/{Name}/docs/llm-wiki/` | Module knowledge | ✅ YES |
-| **schema** | `Modules/{Name}/docs/llm-wiki/agents.md` | Module agent rules | ✅ YES |
+| **schema** | `Modules/{Name}/docs/llm-wiki/AGENTS.md` | Module agent rules | ✅ YES |
 
 ## Workflows
 
@@ -253712,7 +253712,7 @@ commit a21032a60: docs: integrate Karpathy LLM Wiki pattern
 ### Project Root (docs/)
 
 - ✅ `docs/wiki/README.md` - Integration guide
-- ✅ `docs/wiki/agents.md` - Agent instructions (16KB)
+- ✅ `docs/wiki/AGENTS.md` - Agent instructions (16KB)
 - ✅ `docs/wiki/quick-reference.md` - Quick reference
 - ✅ `docs/wiki/overview.md` - High-level synthesis
 - ✅ `docs/wiki/index.md` - Content catalog
@@ -253753,7 +253753,7 @@ commit a21032a60: docs: integrate Karpathy LLM Wiki pattern
 
 - [Karpathy's Original Gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
 - [Complete Integration Guide](docs/wiki/README.md)
-- [Agent Instructions](docs/wiki/agents.md)
+- [Agent Instructions](docs/wiki/AGENTS.md)
 - [Quick Reference](docs/wiki/quick-reference.md)
 - [Module Wiki Guide](Modules/Xot/docs/llm-wiki-integration.md)
 - [Obsidian Setup](docs/.obsidian/README.md)

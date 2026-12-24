@@ -333,13 +333,13 @@ php artisan tinker
 - [Documentazione Spatie Mail Templates](https://github.com/spatie/laravel-database-mail-templates)
 - [Gestione Traduzioni](../Lang/project_docs/translation-keys-best-practices-2.md)
 - [Configurazione Email](../../../project_docs/email-configuration.md)
-- [Documentazione Traduzioni](./translations.md)
+- [Documentazione Traduzioni](wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
 - [Proposta Slug Template](./email-template-slug-proposal-2.md)
 - [Notify Module Index](./index.md)
 - [Architecture Overview](./architecture.md)
 - [Notification Channels Implementation](./notification-channels-implementation-2.md)
 - [SMS Implementation](./sms-implementation-2.md)
-- [Troubleshooting](./troubleshooting.md)
+- [Troubleshooting](wiki/reference/raccolta-interfaccia.md#troubleshooting-4fdfa57f3f)
 
 ---
 

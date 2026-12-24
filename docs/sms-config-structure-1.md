@@ -160,10 +160,10 @@ $retryDelay = $config['drivers'][$driver]['retry_delay'] ?? $config['retry']['de
 
 ## Collegamenti
 
-- [Configurazione Netfun](./netfun_config_requirements.md)
-- [Provider SMS Supportati](./notifications/sms_provider_configuration.md)
-- [Configurazione Netfun](./netfun_config_requirements.md)
-- [Provider SMS Supportati](./notifications/sms_provider_configuration.md)
+- [Configurazione Netfun](wiki/reference/raccolta-strumenti.md#netfun-config-requirements-49bda1cd40)
+- [Provider SMS Supportati](wiki/reference/raccolta-strumenti.md#sms-provider-configuration-d799eda7ab)
+- [Configurazione Netfun](wiki/reference/raccolta-strumenti.md#netfun-config-requirements-49bda1cd40)
+- [Provider SMS Supportati](wiki/reference/raccolta-strumenti.md#sms-provider-configuration-d799eda7ab)
 
 ---
 

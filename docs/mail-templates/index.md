@@ -22,7 +22,7 @@ related:
 ## Collegamenti Correlati
 - [Indice Documentazione Notify](../index.md)
 - [README Modulo Notify](../README.md)
-- [Sistema Email](../database-mail-system.md)
+- [Sistema Email](../wiki/reference/raccolta-architettura.md#database-mail-system-3365cd9b5f)
 - [Template Email](../email-templates-2.md)
 - [Documentazione Generale ](../../../../../../docs/README.md)
 - [Documentazione Generale <nome progetto>](../../../../../../docs/README.md)
@@ -49,7 +49,7 @@ related:
 
 ## Migrazione e Manutenzione
 - [Conversione JSON Migration](./migration-json-conversion-2.md) - Conversione dati JSON nelle migrazioni
-- [Conversione JSON Migration](./migration-json-conversion.md) - Conversione dati JSON nelle migrazioni
+- [Conversione JSON Migration](../wiki/reference/raccolta-architettura.md#migration-json-conversion-c53b4fe2c4) - Conversione dati JSON nelle migrazioni
 - [Connessione JSON Migration](./json-migration-connection-2.md) - Connessione tra JSON e migrazioni
 - [Fix Migrazione JSON](./json-migration-fixes-2.md) - Correzioni per le migrazioni JSON
 - [Best Practices XotBaseMigration](./xotbasemigration-best-practices-2.md) - Best practices per l'uso di XotBaseMigration
@@ -58,7 +58,7 @@ related:
 - [Best Practices Email](./email-best-practices-2.md) - Best practices generali per le email
 - [Best Practices Template](./email-templates-best-practices-2.md) - Best practices specifiche per i template
 - [Best Practices Email](./email-best-practices.md) - Best practices generali per le email
-- [Best Practices Template](./email-templates-best-practices.md) - Best practices specifiche per i template
+- [Best Practices Template](../wiki/reference/raccolta-conoscenza.md#email-templates-best-practices-a42033574d) - Best practices specifiche per i template
 - [Compatibilità HTML Email](./html-email-compatibility-2.md) - Garantire la compatibilità HTML nelle email
 - [Guida Template Email](./email-templates-guide-2.md) - Guida completa ai template email
 
@@ -70,12 +70,12 @@ related:
 ## Integrazioni
 - [Analisi Template MailPace](./mailpace-templates-analysis-2.md) - Analisi dei template MailPace
 - [Integrazione MailPace](./mailpace-templates-integration-2.md) - Integrazione con MailPace
-- [Spatie Database Mail Templates](./spatie-database-mail-templates.md) - Documentazione Spatie Database Mail Templates
+- [Spatie Database Mail Templates](../wiki/reference/raccolta-architettura.md#spatie-database-mail-templates-f9a17e5d44) - Documentazione Spatie Database Mail Templates
 
 ## Risorse Aggiuntive
 - [Note di Implementazione](./implementation-notes-2.md) - Note sull'implementazione dei template
-- [Risoluzione Problemi](./troubleshooting.md) - Guida alla risoluzione dei problemi comuni
-- [Allegati](./attachments.md) - Gestione degli allegati nei template email
+- [Risoluzione Problemi](../wiki/reference/raccolta-interfaccia.md#troubleshooting-8ff3a6bee3) - Guida alla risoluzione dei problemi comuni
+- [Allegati](../wiki/reference/raccolta-funzionalita.md#attachments-9ab3880edc) - Gestione degli allegati nei template email
 
 ## Note sulla Manutenzione
 Questa documentazione viene aggiornata regolarmente. Prima di apportare modifiche al codice dei template email, consultare la documentazione pertinente e aggiornare i documenti correlati.

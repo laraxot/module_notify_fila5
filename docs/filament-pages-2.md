@@ -86,7 +86,7 @@ class EditNotificationTemplate extends XotBaseEditRecord
 - [XotBaseListRecords](../../Xot/project_docs/filament-pages.md#XotBaseListRecords)
 - [XotBaseCreateRecord](../../Xot/project_docs/filament-pages.md#XotBaseCreateRecord)
 - [XotBaseEditRecord](../../Xot/project_docs/filament-pages.md#XotBaseEditRecord)
-- [NotificationTemplateResource](./filament-resources.md)
+- [NotificationTemplateResource](wiki/reference/raccolta-interfaccia.md#filament-resources-6175c283df)
 
 ## Note Importanti
 

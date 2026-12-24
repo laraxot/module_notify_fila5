@@ -274,9 +274,9 @@ class MailAnalytics
    - [ ] Integrazioni
 
 ## Collegamenti
-- [Database Mail System](database-mail-system.md)
-- [Mail Queue](database-mail-queue.md)
-- [Testing](database-mail-system-tests.md)
+- [Database Mail System](wiki/reference/raccolta-architettura.md#database-mail-system-3365cd9b5f)
+- [Mail Queue](wiki/reference/raccolta-architettura.md#database-mail-queue-a1036394ee)
+- [Testing](wiki/reference/raccolta-interfaccia.md#database-mail-system-tests-916d6f6322)
 
 ## Vedi Anche
 - [Filament Documentation](https://filamentphp.com/docs)

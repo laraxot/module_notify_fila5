@@ -336,11 +336,11 @@ Result: {"totals":{"errors":0,"file_errors":0}}
 ## 📚 GUIDA RAPIDA ALLA DOCUMENTAZIONE
 
 ### 🌟 START HERE
-**[→ ANALISI COMPLETA](./analisi-completa.md)** - Executive Summary del progetto
-**[→ ANALISI COMPLETA](./analisi-completa-ottobre-data.md)** - Executive Summary del progetto
+**[→ ANALISI COMPLETA](wiki/reference/raccolta-funzionalita.md#analisi-completa-796c670009)** - Executive Summary del progetto
+**[→ ANALISI COMPLETA](wiki/reference/raccolta-funzionalita.md#analisi-completa-ottobre-data-b6e401e384)** - Executive Summary del progetto
 
 ### 🗺️ ROADMAP
-**[→ Master Roadmap Index](./roadmap-master-index.md)** - Indice completo roadmap moduli
+**[→ Master Roadmap Index](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-master-index-acad5f2878)** - Indice completo roadmap moduli
 
 ### 📊 TECHNICAL
 **[→ Session Summary](wiki/session-summary-2.md)** - Dettagli tecnici sessione
@@ -364,16 +364,16 @@ Result: {"totals":{"errors":0,"file_errors":0}}
 
 ### 🎨 THEMES
 - [Sixteen](../Themes/Sixteen/docs/roadmap-and-issues.md) - Frontend cittadini
-- [User](../../User/docs/roadmap-and-issues.md) - Authentication
+- [User](../../User/docs/wiki/reference/raccolta-storie-e-requisiti.md#roadmap-and-issues-94626972c0) - Authentication
 
 **Features**:
 - [AI](../../AI/docs/roadmap-and-issues.md) - Auto-categorization roadmap
-- [Notify](roadmap-and-issues.md) - Real-time roadmap
-- [Geo](../../Geo/docs/roadmap-and-issues.md) - Maps integration
+- [Notify](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-and-issues-94626972c0) - Real-time roadmap
+- [Geo](../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-i.md#roadmap-and-issues-94626972c0) - Maps integration
 
 **Supporto**:
 - [UI](../Modules/UI/docs/roadmap-and-issues.md) - Components
-- [Cms](../../Cms/docs/roadmap-and-issues.md) - Content
+- [Cms](../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti-parte-b.md#roadmap-and-issues-94626972c0) - Content
 - [Activity](../../Activity/docs/roadmap-and-issues.md) - Audit
 
 ### 🎨 THEMES
@@ -558,9 +558,9 @@ php artisan queue:work --queue=high,notifications,default
 ## 🔗 LINK FINALI
 
 - [← Torna all'Indice](./index.md)
-- [← Master Roadmap](./roadmap-master-index.md)
-- [← Analisi Completa](./analisi-completa.md)
-- [← Analisi Completa](./analisi-completa-ottobre-data.md)
+- [← Master Roadmap](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-master-index-acad5f2878)
+- [← Analisi Completa](wiki/reference/raccolta-funzionalita.md#analisi-completa-796c670009)
+- [← Analisi Completa](wiki/reference/raccolta-funzionalita.md#analisi-completa-ottobre-data-b6e401e384)
 
 ---
 

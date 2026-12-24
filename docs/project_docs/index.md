@@ -30,18 +30,18 @@ related:
 ### 🏆 Main Documents
 
 1. [**README.md**](../README.md) - Project overview and quick start
-2. [**CONTRIBUTING.md**](../contributing.md) - How to contribute
+2. [**CONTRIBUTING.md**](../wiki/reference/raccolta-funzionalita.md#contributing-0b82d9a8fc) - How to contribute
 3. [**architecture.md**](./architecture.md) - System architecture
 3. [**architecture.md**](./architecture.md) - System architecture
-4. [**QUALITY_DASHBOARD.md**](./quality-dashboard.md) - Real-time metrics
+4. [**QUALITY_DASHBOARD.md**](../wiki/reference/raccolta-interfaccia.md#quality-dashboard-575aa9e9cc) - Real-time metrics
 
 ### 📊 Reports & Analysis
 
 5. [**MISSION_ACCOMPLISHED.md**](./mission-accomplished.md) - ⭐ Mission completion
-6. [**PROJECT_COMPLETION_CERTIFICATE.md**](./project-completion-certificate.md) - Official certificate
+6. [**PROJECT_COMPLETION_CERTIFICATE.md**](../wiki/reference/raccolta-funzionalita.md#project-completion-certificate-c3768e1130) - Official certificate
 7. [**excellence-achievement-caps.md**](excellence-achievement.md) - Achievement report
 8. [**FINAL_REFACTORING_REPORT.md**](./final-refactoring-report.md) - Refactoring summary
-9. [**COMPLETE_REFACTORING_ANALYSIS.md**](./complete-refactoring-analysis.md) - Detailed analysis
+9. [**COMPLETE_REFACTORING_ANALYSIS.md**](../wiki/reference/raccolta-funzionalita.md#complete-refactoring-analysis-5a7ca1baf6) - Detailed analysis
 
 ---
 

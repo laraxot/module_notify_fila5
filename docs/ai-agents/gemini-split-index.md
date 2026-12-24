@@ -18,11 +18,11 @@ discussions: []
 
 | File | Contenuto |
 |------|-----------|
-| [gemini-overview.md](./gemini-overview.md) | Panoramica progetto |
-| [gemini-super-mucca.md](./gemini-super-mucca.md) | Metodologia "Super Mucca" |
-| [gemini-translation-rules.md](./gemini-translation-rules.md) | Gestione traduzioni |
-| [gemini-dependencies.md](./gemini-dependencies.md) | Gestione dipendenze |
-| [gemini-action-patterns.md](./gemini-action-patterns.md) | Action execution rules |
+| [gemini-overview.md](../wiki/reference/raccolta-interfaccia.md#gemini-overview-739ba283da) | Panoramica progetto |
+| [gemini-super-mucca.md](../wiki/reference/raccolta-strumenti.md#gemini-super-mucca-c0951a811e) | Metodologia "Super Mucca" |
+| [gemini-translation-rules.md](../wiki/reference/raccolta-strumenti.md#gemini-translation-rules-c1002a796a) | Gestione traduzioni |
+| [gemini-dependencies.md](../wiki/reference/raccolta-strumenti.md#gemini-dependencies-7671555d3a) | Gestione dipendenze |
+| [gemini-action-patterns.md](../wiki/reference/raccolta-architettura.md#gemini-action-patterns-772fd72c14) | Action execution rules |
 
 ## 🔗 Collegamento
 

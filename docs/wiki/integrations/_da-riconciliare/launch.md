@@ -51,6 +51,6 @@ Ogni rilascio di modulo o feature core deve seguire questa checklist non negozia
 - **External**: Aggiornamento delle "Product Notes" nel pannello admin.
 
 ## 4. References
-- [prd.md](prd.md)
+- [prd.md](../../reference/raccolta-conoscenza.md#prd-4a46e47e31)
 - [roadmap.md](roadmap.md)
 - [contributing-2.md](contributing-2.md)

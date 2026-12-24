@@ -1582,7 +1582,7 @@ public function via($notifiable)
 - [Laravel Notification Channels](https://laravel.com/docs/notifications#specifying-delivery-channels)
 - [Laravel Notification Routing](https://laravel.com/docs/notifications#routing-notifications)
 - [Notification Best Practices](best-practices.md)
-- [Notification Best Practices](../../best-practices.md)
+- [Notification Best Practices](../reference/raccolta-conoscenza.md#best-practices-85c42c903f)
 
 ---
 
@@ -1671,7 +1671,7 @@ public function via($notifiable)
 - [Laravel Notification Channels](https://laravel.com/docs/notifications#specifying-delivery-channels)
 - [Laravel Notification Routing](https://laravel.com/docs/notifications#routing-notifications)
 - [Notification Best Practices](best-practices.md)
-- [Notification Best Practices](../../best-practices.md)
+- [Notification Best Practices](../reference/raccolta-conoscenza.md#best-practices-85c42c903f)
 
 ---
 
@@ -2164,15 +2164,15 @@ L'implementazione dei canali di notifica  segue un'architettura coerente e ben s
 - [Modulo di Notifica](./index.md)
 - [Panoramica dell'Architettura](./architecture.md)
 - [Modelli di Email](../../email-templates-2.md)
-- [Modelli di Email](../../email-templates.md)
+- [Modelli di Email](../reference/raccolta-funzionalita.md#email-templates-a56a7312f2)
 - [Implementazione SMS](../../sms-implementation-2.md)
 - [Risoluzione dei Problemi](./troubleshooting.md)
 - [Modulo di Notifica](./index.md)
 - [Panoramica dell'Architettura](./architecture.md)
 - [Modelli di Email](../../email-templates-2.md)
 - [Implementazione SMS](../../sms-implementation-2.md)
-- [Modelli di Email](../../email-templates.md)
-- [Implementazione SMS](../../sms-implementation.md)
+- [Modelli di Email](../reference/raccolta-funzionalita.md#email-templates-a56a7312f2)
+- [Implementazione SMS](../reference/raccolta-funzionalita.md#sms-implementation-49c7779505)
 - [Risoluzione dei Problemi](./troubleshooting.md)
 ---
 
@@ -2747,7 +2747,7 @@ Customer List -> Bulk Action -> Modal (Select Template + Channels) -> Submit -> 
     - **Reasoning**: Applies DRY and KISS. The logic to send to *one* record exists in `SendRecordNotificationAction`. The Bulk action should only care about iteration and result aggregation, not the sending implementation details.
 
 Vedi: [DRY Composition Pattern](./dry-composition-pattern.md)
-Vedi: [DRY Composition Pattern](../../dry-composition-pattern.md)
+Vedi: [DRY Composition Pattern](../reference/raccolta-architettura.md#dry-composition-pattern-8985288dba)
 
 ### Estrazione Attributi Contatti (DRY Pattern)
 
@@ -2759,7 +2759,7 @@ Vedi: [DRY Composition Pattern](../../dry-composition-pattern.md)
     - **Reasoning**: DRY + KISS. Logica di estrazione centralizzata in un metodo, wrapper mantengono semantica chiara.
 
 Vedi: [Contact Extraction Pattern](./contact-extraction-pattern.md)
-Vedi: [Contact Extraction Pattern](../../contact-extraction-pattern.md)
+Vedi: [Contact Extraction Pattern](../reference/raccolta-architettura.md#contact-extraction-pattern-d8207a4bd3)
 
 ### Dependency Resolution (Runtime Service Resolution)
 
@@ -2768,7 +2768,7 @@ Vedi: [Contact Extraction Pattern](../../contact-extraction-pattern.md)
     - **Philosophy**: Keep Actions simple, stateless, and serialization-friendly.
 
 Vedi: [Actions Calling Actions Pattern](./actions-calling-actions-pattern.md)
-Vedi: [Actions Calling Actions Pattern](../../actions-calling-actions-pattern.md)
+Vedi: [Actions Calling Actions Pattern](../reference/raccolta-architettura.md#actions-calling-actions-pattern-a3bb435a29)
 
 
 ---
@@ -3085,12 +3085,12 @@ Per implementazioni specifiche, vedere i documenti:
 - [PROVIDER_ACTIONS_architecture.md](./provider-actions-architecture.md)
 - [SMS_ACTIONS_PATTERN.md](./sms-actions-pattern.md)
 - [WHATSAPP_PROVIDER_architecture.md](./whatsapp-provider-architecture.md)
-- [PROVIDER_ACTIONS_architecture.md](../../provider-actions-architecture.md)
-- [SMS_ACTIONS_PATTERN.md](../../sms-actions-pattern.md)
-- [WHATSAPP_PROVIDER_architecture.md](../../whatsapp-provider-architecture.md)
-- [PROVIDER_ACTIONS_architecture.md](../../provider-actions-architecture.md)
-- [SMS_ACTIONS_PATTERN.md](../../sms-actions-pattern.md)
-- [WHATSAPP_PROVIDER_architecture.md](../../whatsapp-provider-architecture.md)
+- [PROVIDER_ACTIONS_architecture.md](../reference/raccolta-architettura.md#provider-actions-architecture-df4db26ef7)
+- [SMS_ACTIONS_PATTERN.md](../reference/raccolta-architettura.md#sms-actions-pattern-ffc962f0a0)
+- [WHATSAPP_PROVIDER_architecture.md](../reference/raccolta-architettura.md#whatsapp-provider-architecture-cd96bce89a)
+- [PROVIDER_ACTIONS_architecture.md](../reference/raccolta-architettura.md#provider-actions-architecture-df4db26ef7)
+- [SMS_ACTIONS_PATTERN.md](../reference/raccolta-architettura.md#sms-actions-pattern-ffc962f0a0)
+- [WHATSAPP_PROVIDER_architecture.md](../reference/raccolta-architettura.md#whatsapp-provider-architecture-cd96bce89a)
 
 ---
 
@@ -3478,7 +3478,7 @@ public function via($notifiable)
 - [Laravel Notification Channels](https://laravel.com/docs/notifications#specifying-delivery-channels)
 - [Laravel Notification Routing](https://laravel.com/docs/notifications#routing-notifications)
 - [Notification Best Practices](best-practices.md)
-- [Notification Best Practices](../../best-practices.md)
+- [Notification Best Practices](../reference/raccolta-conoscenza.md#best-practices-85c42c903f)
 
 ---
 
@@ -4115,7 +4115,7 @@ return [
 ## Collegamenti
 - [Documentazione API](../../../../User/docs/api-2.md)
 - [Template Email](./templates.md)
-- [Template Email](../../templates.md)
+- [Template Email](../reference/raccolta-funzionalita.md#templates-1be6c5b917)
 - [Guida Contribuzione](./CONTRIBUTING.md)
 
 ## Note
@@ -4791,7 +4791,7 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 - [Standard per le Traduzioni ](../../../../Lang/docs/translation-standards-2.md)
 - [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules.md)
 - [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices-2.md)
-- [Standard per le Traduzioni ](../../translation-standards.md)
+- [Standard per le Traduzioni ](../reference/raccolta-funzionalita.md#translation-standards-dce886a952)
 ---
 
 ## notify-translation-guide
@@ -5167,7 +5167,7 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 - [Convenzioni di Traduzione nel Modulo Notify](../../translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](../../translation-conventions-clarification-2.md)
 - [Regole Generali per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-rules.md)
-- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/translation-keys-best-practices.md)
+- [Best Practices per le Chiavi di Traduzione](../../../../Lang/docs/wiki/reference/raccolta-conoscenza.md#translation-keys-best-practices-beb0767b93)
 - [Standard per le Traduzioni ](../../translation-standards-2.md)
 
 ---

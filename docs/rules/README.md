@@ -37,7 +37,7 @@ This directory contains **mandatory rules** and governance documents for the Not
 
 | Rule | Description | Enforcement |
 |------|-------------|-------------|
-| [`vhost-governance.md`](vhost-governance.md) | Apache vhost configuration rules | ✅ Mandatory |
+| [`vhost-governance.md`](../wiki/reference/raccolta-funzionalita.md#vhost-governance-7563bcc225) | Apache vhost configuration rules | ✅ Mandatory |
 
 **Key Rules**:
 1. Document root MUST be `public_html/`

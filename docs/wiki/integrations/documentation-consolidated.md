@@ -1543,7 +1543,7 @@ jobs:
 - [AGENTS.md](../../../AGENTS.md) - Agent guidelines
 - [AGENTS.md](../../agents.md) - Agent guidelines
 - [.windsurfrules](../../../.windsurfrules) - IDE rules
-- [documentation-index.md](../../../docs/documentation-index.md) - Master index
+- [documentation-index.md](../reference/raccolta-funzionalita.md#documentation-index-aa7192c054) - Master index
 
 ---
 
@@ -2627,8 +2627,8 @@ related:
 - [README Principale](./README.md) - Panoramica progetto completa
 - [Analisi Super Mucca](_da-riconciliare/super-mucca-docs-analysis.md) - Report qualità documentazione
 - [Architecture](./architecture-analysis.md) - Analisi architetturale
-- [Roadmap](../../master-roadmap-2025.md) - Piano sviluppo 2025
-- [Roadmap](../../master-roadmap-2025.md) - Piano sviluppo 2025
+- [Roadmap](../reference/raccolta-storie-e-requisiti.md#master-roadmap-2025-24d762238f) - Piano sviluppo 2025
+- [Roadmap](../reference/raccolta-storie-e-requisiti.md#master-roadmap-2025-24d762238f) - Piano sviluppo 2025
 
 ### Guide Rapide
 - [Quick Start](./quick-start.md) - Guida avvio rapido
@@ -2799,9 +2799,9 @@ related:
 ## 🛠️ Guide Sviluppo
 
 ### Development Setup
-- [Environment Setup](../../ai-agents/setup.md) - Configurazione ambiente
+- [Environment Setup](../reference/raccolta-strumenti.md#setup-b814c7cafb) - Configurazione ambiente
 - [Docker Setup](./development/docker.md) - Configurazione Docker
-- [Database Setup](../../ai-agents/setup.md) - Setup database
+- [Database Setup](../reference/raccolta-strumenti.md#setup-b814c7cafb) - Setup database
 
 ### Coding Guidelines
 - [PHP Standards](./standards/php.md) - Standard PHP (PSR-12)
@@ -2811,8 +2811,8 @@ related:
 
 ### Quality Assurance
 - [PHPStan Configuration](./phpstan/README.md) - Analisi statica
-- [Testing Strategy](../../strategy.md) - Strategia testing
-- [Testing Strategy](../../strategy.md) - Strategia testing
+- [Testing Strategy](../reference/raccolta-funzionalita.md#strategy-1c10ef2578) - Strategia testing
+- [Testing Strategy](../reference/raccolta-funzionalita.md#strategy-1c10ef2578) - Strategia testing
 - [CI/CD Pipeline](./ci-cd/README.md) - Continuous integration
 
 ---
@@ -2853,8 +2853,8 @@ related:
 - [Error Tracking](./monitoring/errors.md) - Tracking errori
 
 ### Analytics
-- [Usage Analytics](../../html2pdf/usage.md) - Analisi utilizzo
-- [Usage Analytics](../../html2pdf/usage.md) - Analisi utilizzo
+- [Usage Analytics](../reference/raccolta-funzionalita.md#usage-d586d31a41) - Analisi utilizzo
+- [Usage Analytics](../reference/raccolta-funzionalita.md#usage-d586d31a41) - Analisi utilizzo
 - [Business Metrics](./analytics/business.md) - Metriche business
 
 ---
@@ -2862,8 +2862,8 @@ related:
 ## 🔒 Security
 
 ### Security Documentation
-- [Security Guidelines](../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
-- [Security Guidelines](../../ai-agents/agents-guide/01-project-overview/guidelines.md) - Linee guida sicurezza
+- [Security Guidelines](../reference/raccolta-interfaccia.md#guidelines-9aba64c5b9) - Linee guida sicurezza
+- [Security Guidelines](../reference/raccolta-interfaccia.md#guidelines-9aba64c5b9) - Linee guida sicurezza
 - [GDPR Compliance](./security/gdpr.md) - Conformità GDPR
 - [Authentication](./security/authentication.md) - Sistema autenticazione
 - [Authorization](./security/authorization.md) - Sistema autorizzazioni

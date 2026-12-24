@@ -30,16 +30,16 @@ related:
 
 | # | Agent | ID | File | Lines | When To Use |
 |---|-------|----|----|----|----|
-| 1 | UX Expert | ux-expert | [ux-expert.md](ux-expert.md) | 66 | UI/UX design, wireframes, prototypes |
-| 2 | Scrum Master | sm | [scrum-master.md](scrum-master.md) | 62 | Story creation, epic management, agile |
-| 3 | Test Architect & QA Advisor | qa | [test-architect.md](test-architect.md) | 84 | Test architecture, quality gates |
-| 4 | Product Owner | po | [product-owner.md](product-owner.md) | 76 | Backlog, acceptance criteria, sprint planning |
-| 5 | Product Manager | pm | [product-manager.md](product-manager.md) | 81 | PRDs, product strategy, roadmap |
-| 6 | Full Stack Developer | dev | [full-stack-developer.md](full-stack-developer.md) | 78 | Code implementation, debugging |
-| 7 | BMad Master Orchestrator | bmad-orchestrator | [bmad-orchestrator.md](bmad-orchestrator.md) | 144 | Workflow coordination, multi-agent tasks |
-| 8 | BMad Master Task Executor | bmad-master | [bmad-master.md](bmad-master.md) | 107 | Universal executor, all domains |
-| 9 | Architect | architect | [architect.md](architect.md) | 82 | System design, architecture docs |
-| 10 | Business Analyst | analyst | [business-analyst.md](business-analyst.md) | 85 | Market research, competitive analysis |
+| 1 | UX Expert | ux-expert | [ux-expert.md](../../../wiki/reference/raccolta-interfaccia.md#ux-expert-4d0473ea35) | 66 | UI/UX design, wireframes, prototypes |
+| 2 | Scrum Master | sm | [scrum-master.md](../../../wiki/reference/raccolta-strumenti.md#scrum-master-42094271a7) | 62 | Story creation, epic management, agile |
+| 3 | Test Architect & QA Advisor | qa | [test-architect.md](../../../wiki/reference/raccolta-interfaccia.md#test-architect-ab490aafdd) | 84 | Test architecture, quality gates |
+| 4 | Product Owner | po | [product-owner.md](../../../wiki/reference/raccolta-strumenti.md#product-owner-d933eb0433) | 76 | Backlog, acceptance criteria, sprint planning |
+| 5 | Product Manager | pm | [product-manager.md](../../../wiki/reference/raccolta-strumenti.md#product-manager-9790862cc1) | 81 | PRDs, product strategy, roadmap |
+| 6 | Full Stack Developer | dev | [full-stack-developer.md](../../../wiki/reference/raccolta-strumenti.md#full-stack-developer-c8a4863147) | 78 | Code implementation, debugging |
+| 7 | BMad Master Orchestrator | bmad-orchestrator | [bmad-orchestrator.md](../../../wiki/reference/raccolta-storie-e-requisiti.md#bmad-orchestrator-60d57080c2) | 144 | Workflow coordination, multi-agent tasks |
+| 8 | BMad Master Task Executor | bmad-master | [bmad-master.md](../../../wiki/reference/raccolta-storie-e-requisiti.md#bmad-master-d775ec11eb) | 107 | Universal executor, all domains |
+| 9 | Architect | architect | [architect.md](../../../wiki/reference/raccolta-architettura.md#architect-a1958c9961) | 82 | System design, architecture docs |
+| 10 | Business Analyst | analyst | [business-analyst.md](../../../wiki/reference/raccolta-strumenti.md#business-analyst-3267091ae0) | 85 | Market research, competitive analysis |
 
 **Total Lines**: ~865 (split from ../../../../AGENTS.md lines 40-904)
 **Total Lines**: ~865 (split from ../../../../AGENTS.md lines 40-904)

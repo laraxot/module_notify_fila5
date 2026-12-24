@@ -76,9 +76,9 @@ Alcuni file di documentazione facevano riferimento a directory del database con 
 - [ ] Xot
 
 #### References
-- [Database Naming Convention](../conventions/database-naming.md)
+- [Database Naming Convention](../wiki/reference/raccolta-architettura.md#database-naming-3312f4ba94)
 - [AGENTS.md](../../agents.md)
-- [Database Naming Convention](../conventions/database-naming.md)
+- [Database Naming Convention](../wiki/reference/raccolta-architettura.md#database-naming-3312f4ba94)
 - [AGENTS.md](../agents.md)
 
 ---

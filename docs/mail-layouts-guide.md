@@ -142,15 +142,15 @@ I CSS sono definiti inline all'interno di ciascun layout per massimizzare la com
 
 ## Integrazione con MailPace
 
-I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](mail-templates/mailpace_templates_integration.md) per dettagli sull'integrazione.
-I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](./mail-templates/mailpace_templates_integration.md) per dettagli sull'integrazione.
+I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](wiki/reference/raccolta-funzionalita.md#mailpace-templates-integration-0fd66a1410) per dettagli sull'integrazione.
+I layout attuali sono compatibili con l'approccio utilizzato da [mailpace/templates](https://github.com/mailpace/templates). Vedere [MAILPACE_TEMPLATES_INTEGRATION.md](wiki/reference/raccolta-funzionalita.md#mailpace-templates-integration-0fd66a1410) per dettagli sull'integrazione.
 
 ## Riferimenti
 
 - [Laravel Mail Documentation](https://laravel.com/docs/mail)
-- [Spatie Email Documentation](./spatie_email_usage_guide.md)
-- [Email Best Practices](./mail-templates/email_best_practices.md)
-- [HTML Email Compatibility Guide](mail-templates/html_email_compatibility.md)
-- [Spatie Email Documentation](./spatie_email_usage_guide.md)
-- [Email Best Practices](./mail-templates/email_best_practices.md)
-- [HTML Email Compatibility Guide](./mail-templates/html_email_compatibility.md)
+- [Spatie Email Documentation](wiki/reference/raccolta-conoscenza.md#spatie-email-usage-guide-e7c508a1ae)
+- [Email Best Practices](wiki/reference/raccolta-funzionalita.md#email-best-practices-297f559c98)
+- [HTML Email Compatibility Guide](wiki/reference/raccolta-funzionalita.md#html-email-compatibility-1f2147326a)
+- [Spatie Email Documentation](wiki/reference/raccolta-conoscenza.md#spatie-email-usage-guide-e7c508a1ae)
+- [Email Best Practices](wiki/reference/raccolta-funzionalita.md#email-best-practices-297f559c98)
+- [HTML Email Compatibility Guide](wiki/reference/raccolta-funzionalita.md#html-email-compatibility-1f2147326a)

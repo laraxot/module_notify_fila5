@@ -413,7 +413,7 @@ php artisan queue:restart
 ```
 
 ## Collegamenti
-- [Database Mail System](database-mail-system.md)
+- [Database Mail System](wiki/reference/raccolta-architettura.md#database-mail-system-3365cd9b5f)
 - [Mail Templates](database-mail-templates.md)
 - [Queue Configuration](../../../docs/queue-configuration.md)
 

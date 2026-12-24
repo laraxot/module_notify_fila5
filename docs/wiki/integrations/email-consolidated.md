@@ -4594,9 +4594,9 @@ Questo documento definisce le best practices per la creazione di template HTML p
 
 - [Documentazione MailPace](https://github.com/mailpace/templates)
 - [Struttura Template](../../mail-templates-structure-2.md)
-- [Template Base](../../base-templates.md)
+- [Template Base](../reference/raccolta-funzionalita.md#base-templates-82b0cc55ae)
 - [Struttura Template](./mail-templates-structure-1.md)
-- [Template Base](../../base-templates.md)
+- [Template Base](../reference/raccolta-funzionalita.md#base-templates-82b0cc55ae)
 
 ## Supporto
 
@@ -4829,7 +4829,7 @@ Questo documento definisce le best practices per la creazione di template HTML p
 
 - [Documentazione MailPace](https://github.com/mailpace/templates)
 - [Struttura Template](../../mail-templates-structure-2.md)
-- [Template Base](../../base-templates.md)
+- [Template Base](../reference/raccolta-funzionalita.md#base-templates-82b0cc55ae)
 
 ## Supporto
 
@@ -14399,7 +14399,7 @@ Questo documento definisce le best practices per la creazione di template HTML p
 
 - [Documentazione MailPace](https://github.com/mailpace/templates)
 - [Struttura Template](../../mail-templates-structure-2.md)
-- [Template Base](../../base-templates.md)
+- [Template Base](../reference/raccolta-funzionalita.md#base-templates-82b0cc55ae)
 
 ## Supporto
 

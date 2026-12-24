@@ -304,7 +304,7 @@ foreach ($records as $record) {
 - [Xot - PDF Generation Technical](../../../xot/docs/actions/pdf-content-generation-technical.md)
 - [email-layouts-best-practices-2.md](../mail-templates/email-layouts-best-practices-2.md)
 - [spatie-mail-templates-structure-2.md](../mail-templates/spatie-mail-templates-structure-2.md)
-- [spatie-mail-templates-structure-2.md](../mail-templates/spatie-mail-templates-structure.md)
+- [spatie-mail-templates-structure-2.md](../wiki/reference/raccolta-funzionalita.md#spatie-mail-templates-structure-ba0e80fdda)
 - [email-troubleshooting-2.md](./email-troubleshooting-2.md)
 
 ### File Correlati

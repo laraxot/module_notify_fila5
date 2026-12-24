@@ -369,10 +369,10 @@ cat agents-2.md
 ### Documentation
 - [OpenViking Integration](./openviking-integration.md)
 - [BMAD-GSD-Ralph Integration](./bmad-gsd-ralph-integration.md)
-- [Unified Workflow](../../../unified-ai-workflow.md)
+- [Unified Workflow](../../reference/raccolta-funzionalita.md#unified-ai-workflow-c48169f252)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
 - [agents-2.md](../agents-2.md)
-- [Unified Workflow](../../../unified-ai-workflow.md)
+- [Unified Workflow](../../reference/raccolta-funzionalita.md#unified-ai-workflow-c48169f252)
 - [BMAD Workflow](laravel/Modules/Xot/docs/bmad-workflow-guide.md)
 - [agents-2.md](../../agents-2.md)
 

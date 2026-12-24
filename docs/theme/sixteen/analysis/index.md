@@ -23,12 +23,12 @@ related:
 
 | Document | Description |
 |---|---|
-| [homepage-comparison.md](./homepage-comparison.md) | Detailed HTML structure comparison between reference and local |
+| [homepage-comparison.md](../../../wiki/reference/raccolta-interfaccia.md#homepage-comparison-4d98b803a8) | Detailed HTML structure comparison between reference and local |
 
 ## Analysis Files
 
-- [homepage-comparison.md](./homepage-comparison.md) - Structure mapping and action items
-- [body-structure-parity.md](./body-structure-parity.md) - Neutral bridge between agnostic bashscripts tooling and Sixteen parity artifacts
+- [homepage-comparison.md](../../../wiki/reference/raccolta-interfaccia.md#homepage-comparison-4d98b803a8) - Structure mapping and action items
+- [body-structure-parity.md](../../../wiki/reference/raccolta-interfaccia.md#body-structure-parity-b78ca3ea84) - Neutral bridge between agnostic bashscripts tooling and Sixteen parity artifacts
 
 ## Related Documentation
 

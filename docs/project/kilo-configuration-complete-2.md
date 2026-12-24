@@ -69,9 +69,9 @@ discussions: []
   
   // Documentazione per contesto AI
   "instructions": [
-    "agents.md",
+    "AGENTS.md",
     "laravel/agents.md"
-    "agents.md",
+    "AGENTS.md",
     "laravel/agents.md"
     "agents-2.md",
     "laravel/agents-2.md"
@@ -116,7 +116,7 @@ discussions: []
 | `autoupdate` | boolean | Auto-update | `true` |
 | `snapshot` | boolean | Snapshot | `true` |
 | `mcp` | object | MCP servers | `{}` |
-| `instructions` | array | Docs contesto | `["agents.md", ...]` |
+| `instructions` | array | Docs contesto | `["AGENTS.md", ...]` |
 | `instructions` | array | Docs contesto | `["agents-2.md", ...]` |
 | `tools` | object | Tool abilitati | `{write, edit, bash...}` |
 | `permission` | object | Permessi | `{bash: "ask", ...}` |
@@ -211,9 +211,9 @@ Modifica `.kilo/kilo.jsonc`:
 ```jsonc
 {
   "instructions": [
-    "agents.md",
+    "AGENTS.md",
     "laravel/agents.md",
-    "agents.md",
+    "AGENTS.md",
     "laravel/agents.md",
     "agents-2.md",
     "laravel/agents-2.md",

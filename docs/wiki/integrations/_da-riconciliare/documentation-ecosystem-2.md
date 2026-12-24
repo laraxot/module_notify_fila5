@@ -260,8 +260,8 @@ Xot (Core) ◄──────────────────────
 | I Need... | Start Here | Then Go To | Then Go To |
 |-----------|-----------|-----------|-----------|
 | Quick start | [Copilot Inst.](../../../../.github/copilot-instructions.md) | [Architecture](architecture-diagrams-2.md) | Your task |
-| Module overview | [Module Index](MODULE_DOCS_INDEX.md) | `Modules/{Name}/docs/00-index.md` | Details |
-| Theme overview | [Theme Index](THEMES_DOCUMENTATION_INDEX.md) | `Themes/{Name}/docs/00-index.md` | Details |
+| Module overview | [Module Index](../../reference/raccolta-conoscenza.md#module-docs-index-a3f3adccad) | `Modules/{Name}/docs/00-index.md` | Details |
+| Theme overview | [Theme Index](../../reference/raccolta-interfaccia.md#themes-documentation-index-5bdfd9f398) | `Themes/{Name}/docs/00-index.md` | Details |
 | Create content | [Cms Docs](../laravel/Modules/Cms/docs/) | [Block Catalog](../laravel/Themes/Sixteen/docs/COMPONENT_CATALOG.md) | Examples |
 | Add component | [Component Guide](../laravel/Themes/Sixteen/docs/guides/adding-components.md) | [Layout Hierarchy](../laravel/Themes/Sixteen/docs/layout-hierarchy.md) | Code |
 | Authentication | [User Docs](../laravel/Modules/User/docs/) | [Auth Guide](../laravel/Modules/User/docs/guides/) | Examples |
@@ -380,7 +380,7 @@ docs/
 
 laravel/
 ├── CLAUDE.md                       ← Framework rules (38.7 KB)
-├── agents.md
+├── AGENTS.md
 └── .windsurfrules                 ← Windsurf rules
 ```
 
@@ -430,8 +430,8 @@ laravel/Themes/
 **I want to learn about:**
 
 - **System Architecture** → [architecture-diagrams-2.md](architecture-diagrams-2.md)
-- **Module Development** → [MODULE_DOCS_INDEX.md](MODULE_DOCS_INDEX.md)
-- **Theme Development** → [THEMES_DOCUMENTATION_INDEX.md](THEMES_DOCUMENTATION_INDEX.md)
+- **Module Development** → [MODULE_DOCS_INDEX.md](../../reference/raccolta-conoscenza.md#module-docs-index-a3f3adccad)
+- **Theme Development** → [THEMES_DOCUMENTATION_INDEX.md](../../reference/raccolta-interfaccia.md#themes-documentation-index-5bdfd9f398)
 - **Code Quality** → [CODE_QUALITY_STANDARDS.md](CODE_QUALITY_STANDARDS.md)
 - **Framework Rules** → [laravel/Modules/Geo/docs/root-md-files/claude.md](../../../../../Geo/docs/root-md-files/claude.md)
 - **Copilot Usage** → [.github/copilot-instructions.md](../../../../.github/copilot-instructions.md)
@@ -536,7 +536,7 @@ Connected Via:
 
 1. Start: [Copilot Instructions](../../../../.github/copilot-instructions.md)
 2. Understand: [Architecture Diagrams](architecture-diagrams-2.md)
-3. Explore: [Module Index](MODULE_DOCS_INDEX.md) or [Theme Index](THEMES_DOCUMENTATION_INDEX.md)
+3. Explore: [Module Index](../../reference/raccolta-conoscenza.md#module-docs-index-a3f3adccad) or [Theme Index](../../reference/raccolta-interfaccia.md#themes-documentation-index-5bdfd9f398)
 4. Deep Dive: Relevant module/theme 00-index.md
 5. Implement: Using guides and examples
 6. Validate: Against CLAUDE.md standards
@@ -544,7 +544,7 @@ Connected Via:
 ### For Architects
 
 1. Start: [Architecture Diagrams](architecture-diagrams-2.md)
-2. Understand: [Module Relationships](MODULE_DOCS_INDEX.md#cross-module-communication)
+2. Understand: [Module Relationships](../../reference/raccolta-conoscenza.md#module-docs-index-a3f3adccad)
 3. Design: Using module/theme structure
 4. Review: [Code Quality Standards](CODE_QUALITY_STANDARDS.md)
 5. Validate: Against framework rules in CLAUDE.md

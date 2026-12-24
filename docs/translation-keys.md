@@ -61,4 +61,4 @@ return [
 - [translation-keys-best-practices-2.md](../../Lang/docs/translation-keys-best-practices-2.md) 
 - [translation-keys-rules.md](../../Lang/docs/translation-keys-rules.md)
 - [translation-keys-best-practices-2.md](../../Lang/docs/translation-keys-best-practices-2.md) 
-- [translation-keys-best-practices-2.md](../../Lang/docs/translation-keys-best-practices.md) 
+- [translation-keys-best-practices-2.md](../../Lang/docs/wiki/reference/raccolta-conoscenza.md#translation-keys-best-practices-beb0767b93) 

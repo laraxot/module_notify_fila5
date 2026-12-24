@@ -259,7 +259,7 @@ Xot (Core) ◄──────────────────────
 
 | I Need... | Start Here | Then Go To | Then Go To |
 |-----------|-----------|-----------|-----------|
-| Quick start | [Copilot Inst.](../../../../.github/copilot-instructions.md) | [Architecture](architecture-diagrams.md) | Your task |
+| Quick start | [Copilot Inst.](../../../../.github/copilot-instructions.md) | [Architecture](../../reference/raccolta-architettura.md#architecture-diagrams-fc530d2d72) | Your task |
 | Module overview | [Module Index](module-docs-index.md) | `Modules/{Name}/docs/00-index.md` | Details |
 | Theme overview | [Theme Index](themes-documentation-index-3.md) | `Themes/{Name}/docs/00-index.md` | Details |
 | Add component | [Component Guide](../laravel/Themes/Sixteen/docs/guides/adding-components.md) | [Layout Hierarchy](../laravel/Themes/Sixteen/docs/layout-hierarchy.md) | Code |
@@ -268,7 +268,7 @@ Xot (Core) ◄──────────────────────
 | Send notifications | [Notify Docs](../laravel/Modules/Notify/docs/) | [Channels](../laravel/Modules/Notify/docs/guides/) | Examples |
 | Track changes | [Activity Docs](../laravel/Modules/Activity/docs/) | [Audit Trail](../laravel/Modules/Activity/docs/guides/) | Examples |
 | Code standards | [CLAUDE.md](../../../../../Geo/docs/root-md-files/claude.md) | [Copilot Inst.](../../../../.github/copilot-instructions.md) | Review |
-| Architecture | [Architecture](architecture-diagrams.md) | [Design Comuni](../laravel/Themes/Sixteen/docs/design-comuni/) | Deep dive |
+| Architecture | [Architecture](../../reference/raccolta-architettura.md#architecture-diagrams-fc530d2d72) | [Design Comuni](../laravel/Themes/Sixteen/docs/design-comuni/) | Deep dive |
 
 ---
 
@@ -428,7 +428,7 @@ laravel/Themes/
 
 **I want to learn about:**
 
-- **System Architecture** → [architecture-diagrams.md](architecture-diagrams.md)
+- **System Architecture** → [architecture-diagrams.md](../../reference/raccolta-architettura.md#architecture-diagrams-fc530d2d72)
 - **Module Development** → [MODULE_DOCS_INDEX.md](module-docs-index.md)
 - **Theme Development** → [THEMES_DOCUMENTATION_INDEX.md](themes-documentation-index-3.md)
 - **Code Quality** → [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
@@ -534,9 +534,9 @@ Connected Via:
 ### For Developers
 
 1. Start: [Copilot Instructions](../../../../.github/copilot-instructions.md)
-2. Understand: [Architecture Diagrams](architecture-diagrams.md)
+2. Understand: [Architecture Diagrams](../../reference/raccolta-architettura.md#architecture-diagrams-fc530d2d72)
 3. Explore: [Module Index](module-docs-index.md) or [Theme Index](themes-documentation-index-3.md)
-2. Understand: [Architecture Diagrams](architecture-diagrams.md)
+2. Understand: [Architecture Diagrams](../../reference/raccolta-architettura.md#architecture-diagrams-fc530d2d72)
 3. Explore: [Module Index](module-docs-index.md) or [Theme Index](themes-documentation-index-3.md)
 4. Deep Dive: Relevant module/theme 00-index.md
 5. Implement: Using guides and examples
@@ -544,7 +544,7 @@ Connected Via:
 
 ### For Architects
 
-1. Start: [Architecture Diagrams](architecture-diagrams.md)
+1. Start: [Architecture Diagrams](../../reference/raccolta-architettura.md#architecture-diagrams-fc530d2d72)
 2. Understand: [Module Relationships](module-docs-index.md#cross-module-communication)
 3. Design: Using module/theme structure
 4. Review: [Code Quality Standards](code_quality_standards.md)

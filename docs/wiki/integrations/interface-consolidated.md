@@ -43,7 +43,7 @@ This file is deprecated.
 Use:
 
 - [interface-naming-convention](../../interface-naming-convention-2.md)
-- [interface-naming-convention](../../interface-naming-convention.md)
+- [interface-naming-convention](../reference/raccolta-funzionalita.md#interface-naming-convention-ddafe7671d)
 
 ---
 
@@ -933,9 +933,9 @@ Se si verifica l'errore `Interface "Modules\Notify\Contracts\SMS\SmsActionContra
 - [Convenzioni di Naming per le Interfacce](./interface-naming-convention.md)
 - [Chiarimento sulla Struttura delle Interfacce](./interface-structure-clarification.md)
 - [Architettura dei Contratti](./contracts-architecture.md)
-- [Convenzioni di Naming per le Interfacce](../../interface-naming-convention.md)
+- [Convenzioni di Naming per le Interfacce](../reference/raccolta-funzionalita.md#interface-naming-convention-ddafe7671d)
 - [Chiarimento sulla Struttura delle Interfacce](../../interface-structure-clarification-2.md)
-- [Architettura dei Contratti](../../contracts-architecture.md)
+- [Architettura dei Contratti](../reference/raccolta-architettura.md#contracts-architecture-b2107ee0ba)
 ---
 
 ## interfaces-implementation-guide

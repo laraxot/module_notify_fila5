@@ -30,7 +30,7 @@ Connects all theme docs with bidirectional links and visual architecture.
 
 **Core Documentation:**
 - [00-index-1.md](../laravel/Themes/Sixteen/docs/00-index-1.md) - Start here
-- [00-index-1.md](../../../00-index-documentation.md) - Start here
+- [00-index-1.md](../../reference/raccolta-funzionalita.md#00-index-documentation-a3b048e6f4) - Start here
 - [Design Comuni Integration](../laravel/Themes/Sixteen/docs/design-comuni-integration.md)
 - [Component Catalog](../laravel/Themes/Sixteen/docs/component_catalog.md)
 - [Layout Architecture](../laravel/Themes/Sixteen/docs/layout-hierarchy.md)
@@ -349,7 +349,7 @@ Typography:
 
 | File | Purpose | View |
 |------|---------|------|
-| `guides/getting-started.md` | Theme setup | [View](../../../getting-started.md) |
+| `guides/getting-started.md` | Theme setup | [View](../../reference/raccolta-funzionalita.md#getting-started-f007f6cb65) |
 | `guides/adding-components.md` | Create new component | [View](../laravel/Themes/Sixteen/docs/guides/adding-components.md) |
 | `guides/styling-guide.md` | Styling best practices | [View](../laravel/Themes/Sixteen/docs/guides/styling-guide.md) |
 | `guides/responsive-design.md` | Mobile-first approach | [View](../laravel/Themes/Sixteen/docs/guides/responsive-design.md) |
@@ -460,10 +460,10 @@ public_html/assets/
 
 ## See Also
 
-- **Architecture Diagrams:** [architecture-diagrams.md](architecture-diagrams.md)
+- **Architecture Diagrams:** [architecture-diagrams.md](../../reference/raccolta-architettura.md#architecture-diagrams-fc530d2d72)
 - **Module Docs Index:** [module-docs-index.md](module-docs-index.md)
 - **Master Index:** [00-index-1.md](../laravel/Themes/Sixteen/docs/00-index-1.md)
-- **Master Index:** [00-index-1.md](../../../00-index-documentation.md)
+- **Master Index:** [00-index-1.md](../../reference/raccolta-funzionalita.md#00-index-documentation-a3b048e6f4)
 - **Code Quality:** [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
 - **Framework Rules:** [../laravel/CLAUDE.md](../laravel/claude.md)
 

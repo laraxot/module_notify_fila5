@@ -8,12 +8,12 @@ qmd: "vite-fix-and-execution-plan 🚀 laraxot improvement + vite fix - executio
 issues: ["https://github.com/provtv/<repo progetto>/issues/124"]
 discussions: ["https://github.com/provtv/<repo progetto>/discussions/1"]
 related:
-  - "./2-1-1-plan.md"
-  - "./2-1-context.md"
+  - "../wiki/reference/raccolta-funzionalita.md#2-1-1-plan-329ae1a49a"
+  - "../wiki/reference/raccolta-funzionalita.md#2-1-context-bffb7f4435"
   - "./AGENTS.md"
   - "./ai-agent-lessons-learned.md"
   - "./ai-skills-and-plugins-complete.md"
-  - "./commit-message.md"
+  - "../wiki/reference/raccolta-funzionalita.md#commit-message-efed4e9bba"
   - "./configuration.md"
   - "./design-comuni-bmad-master-plan.md"
 ---
@@ -218,7 +218,7 @@ EOF
 # 2. Create notebook
 # Go to notebooklm.google.com
 # Create: "Notify Documentation"
-# Upload: agents.md, docs/**/*.md, .planning/**/*.md
+# Upload: AGENTS.md, docs/**/*.md, .planning/**/*.md
 # Share → Copy link
 
 # 3. Add to library

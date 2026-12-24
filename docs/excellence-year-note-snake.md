@@ -394,9 +394,9 @@ FixCity è orgogliosamente open source:
 ## 📚 RISORSE
 
 ### Documentazione
-- **[DOCUMENTATION_INDEX.md](./documentation_index.md)** - Indice completo
+- **[DOCUMENTATION_INDEX.md](wiki/reference/raccolta-funzionalita.md#documentation-index-60751009fd)** - Indice completo
 - **[QUICK_START.md](./quick-start.md)** - Guida rapida
-- **[PROJECT_COMPLETION_STATUS.md](./project_completion_status.md)** - Status
+- **[PROJECT_COMPLETION_STATUS.md](wiki/reference/raccolta-funzionalita.md#project-completion-status-27b99e6c4e)** - Status
 
 ### Moduli Principali
 - **[Fixcity Docs](./laravel/Modules/Fixcity/docs/)** - Core business

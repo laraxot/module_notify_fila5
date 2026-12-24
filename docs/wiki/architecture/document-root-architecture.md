@@ -15,7 +15,7 @@ related:
   - "../../mail-templates-structure-2.md"
   - "./queueable-action-pattern.md"
   - "../../sms-config-structure-2.md"
-  - "./standardized-sms-config-structure.md"
+  - "../reference/raccolta-architettura.md#standardized-sms-config-structure-d8b1d04273"
 ---
 
 # Document Root Architecture

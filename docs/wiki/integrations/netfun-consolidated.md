@@ -3875,9 +3875,9 @@ NETFUN_API_URL=https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
 ## Documentazione Correlata
 
 - [Struttura Standardizzata della Configurazione SMS](./standardized-sms-config-structure.md)
-- [Canale SMS Netfun](../../sms-netfun-channel.md)
+- [Canale SMS Netfun](../reference/raccolta-funzionalita.md#sms-netfun-channel-5bd61fff7d)
 - [Struttura Standardizzata della Configurazione SMS](./standardized-sms-config-structure.md)
-- [Canale SMS Netfun](../../sms-netfun-channel.md)
+- [Canale SMS Netfun](../reference/raccolta-funzionalita.md#sms-netfun-channel-5bd61fff7d)
 
 ## Supporto
 
@@ -3932,9 +3932,9 @@ NETFUN_ENDPOINT=https://v2.smsviainternet.it/api/rest/v1/sms-batch.json
 
 ## Collegamenti
 
-- [Documentazione Completa Netfun Channel](../../sms-netfun-channel.md)
+- [Documentazione Completa Netfun Channel](../reference/raccolta-funzionalita.md#sms-netfun-channel-5bd61fff7d)
 - [Esempi di Utilizzo Netfun](./netfun-examples.md)
-- [Documentazione Completa Netfun Channel](../../sms-netfun-channel.md)
+- [Documentazione Completa Netfun Channel](../reference/raccolta-funzionalita.md#sms-netfun-channel-5bd61fff7d)
 - [Esempi di Utilizzo Netfun](./netfun-examples.md)
 - [Risoluzione Conflitti Netfun](../../netfunchannel-conflict-resolution.md)
 

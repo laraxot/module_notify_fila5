@@ -1346,7 +1346,7 @@ php -l Modules/Notify/lang/it/send_email.php
 
 ### Documentazione Correlata
 - [Regole Traduzioni Laraxot](../../../../docs/translation-standards.md)
-- [Regole Traduzioni Laraxot](../../translation-standards.md)
+- [Regole Traduzioni Laraxot](../reference/raccolta-funzionalita.md#translation-standards-dce886a952)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
 - [Regole Traduzioni Laraxot](../../../../docs/project/translation-standards.md)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)- [Regole Traduzioni Laraxot](../../../../docs/project/translation-standards.md)
@@ -1355,24 +1355,24 @@ php -l Modules/Notify/lang/it/send_email.php
 - [Regole Traduzioni Laraxot](../../../../docs/translation-standards.md)
 - [Best Practice Filament](../../../../docs/FILAMENT-BEST-PRACTICES.md)
 - [Regole Traduzioni Laraxot](../../../../docs/translation-standards.md)
-- [Regole Traduzioni Laraxot](../../translation-standards.md)
+- [Regole Traduzioni Laraxot](../reference/raccolta-funzionalita.md#translation-standards-dce886a952)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
 - [Regole Traduzioni Laraxot](../../../../docs/project/translation-standards.md)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
-- [Regole Traduzioni Laraxot](../../translation-standards.md)
+- [Regole Traduzioni Laraxot](../reference/raccolta-funzionalita.md#translation-standards-dce886a952)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
 - [Regole Traduzioni Laraxot](../../../../docs/project/translation-standards.md)
 - [Best Practice Filament](../../../../docs/project/FILAMENT-BEST-PRACTICES.md)
 - [Regole Traduzioni Laraxot](../../../../docs/project/translation-standards.md)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
 - [Regole Traduzioni Laraxot](../../../../docs/translation-standards.md)
-- [Regole Traduzioni Laraxot](../../translation-standards.md)
+- [Regole Traduzioni Laraxot](../reference/raccolta-funzionalita.md#translation-standards-dce886a952)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
 - [Regole Traduzioni Laraxot](../../../../docs/project/translation-standards.md)
 - [Best Practice Filament](../../../../docs/FILAMENT-BEST-PRACTICES.md)- [Regole Traduzioni Laraxot](../../../../docs/project/translation-standards.md)
 - [Best Practice Filament](../../../../docs/project/FILAMENT-BEST-PRACTICES.md)
 - [Regole Traduzioni Laraxot](../../../../docs/translation-standards.md)
-- [Regole Traduzioni Laraxot](../../translation-standards.md)
+- [Regole Traduzioni Laraxot](../reference/raccolta-funzionalita.md#translation-standards-dce886a952)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
 - [Regole Traduzioni Laraxot](../../../../docs/project/translation-standards.md)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)- [Regole Traduzioni Laraxot](../../../../docs/project/translation-standards.md)
@@ -2005,7 +2005,7 @@ php -l Modules/Notify/lang/it/send_email.php
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
 - [Struttura Modulo Notify](./README.md)
 - [Regole Traduzioni Laraxot](../../../../docs/translation-standards.md)
-- [Regole Traduzioni Laraxot](../../translation-standards.md)
+- [Regole Traduzioni Laraxot](../reference/raccolta-funzionalita.md#translation-standards-dce886a952)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
 - [Regole Traduzioni Laraxot](../../../../docs/project/translation-standards.md)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)- [Regole Traduzioni Laraxot](../../../../docs/project/translation-standards.md)
@@ -2322,7 +2322,7 @@ php -l Modules/Notify/lang/it/send_email.php
 
 ### Documentazione Correlata
 - [Regole Traduzioni Laraxot](../../../../docs/translation-standards.md)
-- [Regole Traduzioni Laraxot](../../translation-standards.md)
+- [Regole Traduzioni Laraxot](../reference/raccolta-funzionalita.md#translation-standards-dce886a952)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)- [Regole Traduzioni Laraxot](../../../../docs/project/translation-standards.md)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
@@ -2605,7 +2605,7 @@ php -l Modules/Notify/lang/it/send_email.php
 
 ### Documentazione Correlata
 - [Regole Traduzioni Laraxot](../../../../docs/translation-standards.md)
-- [Regole Traduzioni Laraxot](../../translation-standards.md)
+- [Regole Traduzioni Laraxot](../reference/raccolta-funzionalita.md#translation-standards-dce886a952)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
 - [Regole Traduzioni Laraxot](../../../../docs/project/translation-standards.md)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
@@ -3146,14 +3146,14 @@ public function execute(
 - Phone: Cerca attributi `mobile`, `phone`, `telephone`, `contact_phone`
 - WhatsApp: Cerca attributo `whatsapp`, con fallback su phone
 - Vedi: [Contact Extraction Pattern](./contact-extraction-pattern.md) per dettagli implementazione DRY
-- Vedi: [Contact Extraction Pattern](../../contact-extraction-pattern.md) per dettagli implementazione DRY
+- Vedi: [Contact Extraction Pattern](../reference/raccolta-architettura.md#contact-extraction-pattern-d8207a4bd3) per dettagli implementazione DRY
 
 **Pattern DRY - Composizione**:
 - **Questa bulk action compone** `SendRecordNotificationAction` per ogni record
 - **Zero duplicazione**: La logica di estrazione contatti e invio è solo in `SendRecordNotificationAction`
 - Pattern `app()`: Usa `app(SendRecordNotificationAction::class)->execute()` dentro `execute()`
 - Vedi: [DRY Composition Pattern](./dry-composition-pattern.md)
-- Vedi: [DRY Composition Pattern](../../dry-composition-pattern.md)
+- Vedi: [DRY Composition Pattern](../reference/raccolta-architettura.md#dry-composition-pattern-8985288dba)
 
 ### 2. SendNotificationBulkAction (Filament BulkAction)
 
@@ -3370,18 +3370,18 @@ Vedi: [Actions Calling Actions Pattern](./actions-calling-actions-pattern.md)
 - [RecordNotification Class](../../app/Notifications/RecordNotification.php)
 - [App Client Management](../App/docs/README.md#client-management)
 - [TechPlanner Client Management](../TechPlanner/docs/README.md#client-management)
-- [Geo Module Reusable Components Philosophy](../../ai-agents/guidelines/reusable-components-philosophy.md)
-Vedi: [Actions Calling Actions Pattern](../../actions-calling-actions-pattern.md)
+- [Geo Module Reusable Components Philosophy](../reference/raccolta-interfaccia.md#reusable-components-philosophy-52e14c5b8a)
+Vedi: [Actions Calling Actions Pattern](../reference/raccolta-architettura.md#actions-calling-actions-pattern-a3bb435a29)
 
 ## Backlink e Collegamenti
 
-- [Actions Calling Actions Pattern](../../actions-calling-actions-pattern.md) - Pattern per Actions che chiamano altre Actions
-- [Notification System Architecture](../../notification-implementation.md)
+- [Actions Calling Actions Pattern](../reference/raccolta-architettura.md#actions-calling-actions-pattern-a3bb435a29) - Pattern per Actions che chiamano altre Actions
+- [Notification System Architecture](../reference/raccolta-funzionalita.md#notification-implementation-f51410b54a)
 - [MailTemplate Model](./models.md#mailtemplate)
 - [RecordNotification Class](../../../app/Notifications/RecordNotification.php)
 - [App Client Management](../App/docs/README.md#client-management)
 - [TechPlanner Client Management](../TechPlanner/docs/README.md#client-management)
-- [Geo Module Reusable Components Philosophy](../../../../Geo/docs/reusable-components-philosophy.md)
+- [Geo Module Reusable Components Philosophy](../../../../Geo/docs/wiki/reference/raccolta-interfaccia.md#reusable-components-philosophy-248147cc20)
 - [Xot Filament Class Extension Rules](../xot/docs/filament-class-extension-rules.md)
 
 ---
@@ -4186,7 +4186,7 @@ php -l Modules/Notify/lang/it/send_email.php
 ## 🔗 Collegamenti
 
 ### Documentazione Correlata
-- [Regole Traduzioni Laraxot](../../../docs/translation-standards.md)
+- [Regole Traduzioni Laraxot](../reference/raccolta-funzionalita.md#translation-standards-dce886a952)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
 - [Regole Traduzioni Laraxot](../../../project_docs/translation-standards.md)
 - [Best Practice Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)- [Regole Traduzioni Laraxot](../../../project_docs/translation-standards.md)

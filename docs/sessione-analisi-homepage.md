@@ -193,16 +193,16 @@ Themes/Sixteen/resources/views/
 ## 📚 Risorse
 
 ### Documentazione
-- [Analisi Visiva](screenshots/homepage/analisi-visiva.md)
+- [Analisi Visiva](wiki/reference/raccolta-funzionalita.md#analisi-visiva-29031959b0)
 - [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
-- [Fix Plan](screenshots/homepage/fix-plan.md)
-- [Analisi Visiva](screenshots/homepage/analisi-visiva.md)
-- [Analisi Visiva](screenshots/homepage/analisi-visiva.md)
+- [Fix Plan](wiki/reference/raccolta-interfaccia.md#fix-plan-165d91e0db)
+- [Analisi Visiva](wiki/reference/raccolta-funzionalita.md#analisi-visiva-29031959b0)
+- [Analisi Visiva](wiki/reference/raccolta-funzionalita.md#analisi-visiva-29031959b0)
 - [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
-- [Fix Plan](screenshots/homepage/fix-plan.md)
-- [Analisi Visiva](screenshots/homepage/analisi-visiva.md)
+- [Fix Plan](wiki/reference/raccolta-interfaccia.md#fix-plan-165d91e0db)
+- [Analisi Visiva](wiki/reference/raccolta-funzionalita.md#analisi-visiva-29031959b0)
 - [Screenshot Analysis](docs/screenshots/homepage/screenshot_analysis.md)
-- [Fix Plan](screenshots/homepage/fix-plan.md)
+- [Fix Plan](wiki/reference/raccolta-interfaccia.md#fix-plan-165d91e0db)
 - [OpenViking Context](.openvikings/homepage_alignment_context.md)
 
 ### Link Esterni

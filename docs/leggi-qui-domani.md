@@ -91,7 +91,7 @@ cd /var/www/_bases/base_fixcity_fila5/laravel
 - Relations return types
 
 **Guida**: [User Roadmap](../Modules/User/docs/roadmap-and-issues.md)
-**Guida**: [User Roadmap](../../User/docs/roadmap-and-issues.md)
+**Guida**: [User Roadmap](../../User/docs/wiki/reference/raccolta-storie-e-requisiti.md#roadmap-and-issues-94626972c0)
 
 ---
 
@@ -146,13 +146,13 @@ cd /var/www/_bases/base_fixcity_fila5/laravel
 3. **[User Roadmap](../Modules/User/docs/roadmap-and-issues.md)** - Errori dettagliati User
 
 ### Fine Giornata (update)
-4. **[Master Roadmap](./roadmap-master-index.md)** - Aggiornare status
-5. **[Analisi Completa](./analisi-completa.md)** - Executive summary
-3. **[User Roadmap](../../User/docs/roadmap-and-issues.md)** - Errori dettagliati User
+4. **[Master Roadmap](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-master-index-acad5f2878)** - Aggiornare status
+5. **[Analisi Completa](wiki/reference/raccolta-funzionalita.md#analisi-completa-796c670009)** - Executive summary
+3. **[User Roadmap](../../User/docs/wiki/reference/raccolta-storie-e-requisiti.md#roadmap-and-issues-94626972c0)** - Errori dettagliati User
 
 ### Fine Giornata (update)
-4. **[Master Roadmap](./roadmap-master-index.md)** - Aggiornare status
-5. **[Analisi Completa](./analisi-completa-ottobre-data.md)** - Executive summary
+4. **[Master Roadmap](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-master-index-acad5f2878)** - Aggiornare status
+5. **[Analisi Completa](wiki/reference/raccolta-funzionalita.md#analisi-completa-ottobre-data-b6e401e384)** - Executive summary
 
 ---
 

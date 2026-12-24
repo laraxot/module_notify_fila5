@@ -9,7 +9,7 @@ qmd: "github-issues-recommendations-2026-03 alias superseded"
 
 # Alias (superseded)
 
-Canonico: [`./github-issues-recommendations.md`](./github-issues-recommendations.md).
+Canonico: [`./github-issues-recommendations.md`](wiki/reference/raccolta-strumenti.md#github-issues-recommendations-16f8f668e5).
 
 Questo path resta solo per link storici; non aggiungere contenuto qui.
 title: "github issues recommendations 2026 03 02"

@@ -49,7 +49,7 @@ contratto nello stesso commit.
 ## Contratti
 
 54 contratti, uno per Action referenziata da un docblock `@contract`. L'inventario completo con classe e invarianti
-e' in INDEX.md; l'elenco file in [index.md](index.md). Riepilogo per area:
+e' in [index.md](index.md). Riepilogo per area:
 
 - **Orchestrazione e template** (11): `SendNotificationAction`, `SendNotificationToRecipientAction`, `NotificationManager`,
   `SendRecordNotificationAction`, `SendRecordsNotificationAction`, `SendAppointmentNotificationAction` (stub),
@@ -151,7 +151,7 @@ Invarianti senza test con group (da scrivere, o da annotare con `->group('<ID>')
 
 ## Indice e template
 
-- INDEX.md — tabella operativa operazione, contratto, classe, invarianti; copertura e backlog.
+- index.md — tabella operativa operazione, contratto, classe, invarianti; copertura e backlog.
 - [index.md](index.md) — inventario machine-readable dei file di contratto.
 - [Template di contratto](_template.md) — scheletro con le sei sezioni e la tabella degli invarianti, da copiare per una nuova Action.
 

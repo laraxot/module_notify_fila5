@@ -29,8 +29,8 @@ Scelta: **implementare**, perché i driver sopra.
 
 - Ground truth: `.cursor-scratch/phpstan-wave/Notify.tsv`.
 - Nessun `analyse Modules` dalla lane; non toccare file di test lockati.
-- Scopo: [../scopo.md](../scopo.md). Indice: [../00-INDEX.md](../00-INDEX.md).
-- Peer: [4.32.notify-phpstan-swarm-internal-errors.story.md](./4.32.notify-phpstan-swarm-internal-errors.story.md).
+- Scopo: [../scopo.md](../wiki/reference/raccolta-funzionalita.md#scopo-5d013d0bdc). Indice: [../00-INDEX.md](../00-INDEX.md).
+- Peer: [4.32.notify-phpstan-swarm-internal-errors.story.md](../wiki/reference/raccolta-storie-e-requisiti.md#4-32-notify-phpstan-swarm-internal-errors-story-9e78ab2912).
 
 
 ### Consequences

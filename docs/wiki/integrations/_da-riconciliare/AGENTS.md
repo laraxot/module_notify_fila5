@@ -2,7 +2,7 @@
 title: "Agenti: Notify (da riconciliare)"
 type: reference
 created: 2026-08-24
-updated: 2026-12-16
+updated: 2026-12-24
 ---
 
 # AGENTS.md — Notify (da riconciliare)

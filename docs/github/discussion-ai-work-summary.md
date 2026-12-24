@@ -186,11 +186,11 @@ ssh-keygen -t ed25519 -C "actions@github.com"
 ## 📚 Resources
 
 ### Documentation
-- [GitHub Action Setup Guide](github-action-setup-required.md)
+- [GitHub Action Setup Guide](../wiki/reference/raccolta-architettura.md#github-action-setup-required-53af93daf0)
 - [AI Lessons Learned](../project/ai-agent-lessons-learned.md)
 - [Critical AI Rules](docs/ai-rules-critical.md)
 - [AI Lessons Learned](../project/ai-agent-lessons-learned.md)
-- [Critical AI Rules](../ai-rules-critical.md)
+- [Critical AI Rules](../wiki/reference/raccolta-funzionalita.md#ai-rules-critical-664c174eb7)
 - [Sync Subtrees Docs](bashscripts/docs/github/actions/sync-subtrees.md)
 
 ### GitHub Links

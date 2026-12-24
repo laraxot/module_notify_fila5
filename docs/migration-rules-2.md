@@ -192,7 +192,7 @@ return new class () extends XotBaseMigration {
 
 ## Collegamenti Correlati
 
-- [Documentazione XotBaseMigration](../../Xot/docs/rules/laraxot-rules.md)
+- [Documentazione XotBaseMigration](../../Xot/docs/wiki/reference/raccolta-funzionalita.md#laraxot-rules-6737f4afd2)
 - [Standard Migrazioni](../../../docs/regole/standard_migrazioni.md)
 - [Best Practices Database](../../../docs/best-practices/database.md)
 - [Gestione Errori](../../User/docs/error-handling-2.md)

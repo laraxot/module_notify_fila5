@@ -69,8 +69,8 @@ This document outlines the architectural design of the Notify module, focusing o
 - [Notification Channels Implementation](./notification-channels-implementation-2.md)
 - [Email Templates](./email-templates-2.md)
 - [SMS Implementation](./sms-implementation-2.md)
-- [Troubleshooting](./troubleshooting.md)
-- [Troubleshooting](./troubleshooting.md)
+- [Troubleshooting](wiki/reference/raccolta-interfaccia.md#troubleshooting-4fdfa57f3f)
+- [Troubleshooting](wiki/reference/raccolta-interfaccia.md#troubleshooting-4fdfa57f3f)
 
 ---
 

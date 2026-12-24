@@ -219,11 +219,11 @@ discussions: []
 ### Roadmap
 - **[roadmap-status-summary-2.md](roadmap-status-summary-2.md)** - Status generale
 - **[master-roadmap-2.md](master-roadmap-2.md)** - Roadmap strategica 18 mesi
-- **[roadmap-master.md](./project_docs/roadmaps/roadmap-master.md)** - Consolidamento moduli
+- **[roadmap-master.md](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-master-f83e3cc5ab)** - Consolidamento moduli
 
 ### Documentazione
-- **[documentation-index.md](./documentation-index.md)** - Indice completo
-- **[DOCUMENTATION_STATUS.md](./project_docs/DOCUMENTATION_STATUS.md)** - Stato documentazione
+- **[documentation-index.md](wiki/reference/raccolta-funzionalita.md#documentation-index-aa7192c054)** - Indice completo
+- **[DOCUMENTATION_STATUS.md](wiki/reference/raccolta-funzionalita.md#documentation-status-5aeaabed59)** - Stato documentazione
 - **[quick-start-2.md](wiki/integrations/_da-riconciliare/quick-start-2.md)** - Guida rapida sviluppatori
 
 ### Moduli Principali

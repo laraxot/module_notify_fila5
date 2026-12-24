@@ -438,7 +438,7 @@ Notify è orgogliosamente open source:
 ## 📚 RISORSE
 
 ### Documentazione
-- **[documentation-index.md](./documentation-index.md)** - Indice completo
+- **[documentation-index.md](../../reference/raccolta-conoscenza.md#documentation-index-3222a641c2)** - Indice completo
 - **[quick-start.md](./quick-start.md)** - Guida rapida
 - **[project-completion-status.md](./project-completion-status.md)** - Status
 

@@ -219,7 +219,7 @@ discussions: []
 ### Roadmap
 - **[roadmap-status-summary-2.md](./roadmap-status-summary-2.md)** - Status generale
 - **[master-roadmap-2.md](./laravel/master-roadmap-2.md)** - Roadmap strategica 18 mesi
-- **[roadmap-master.md](./project_docs/roadmaps/roadmap-master.md)** - Consolidamento moduli
+- **[roadmap-master.md](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-master-f83e3cc5ab)** - Consolidamento moduli
 
 ### Documentazione
 - **[documentation-index.md](wiki/integrations/_da-riconciliare/documentation-index-2.md)** - Indice completo

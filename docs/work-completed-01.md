@@ -232,9 +232,9 @@ portandole allo stato attuale (Q4 2025) e allineandole con i progressi effettivi
 ## 🔗 DOCUMENTI PRINCIPALI
 
 ### Roadmap
-- **[ROADMAP_STATUS_SUMMARY.md](./roadmap_status_summary.md)** - Status generale
+- **[ROADMAP_STATUS_SUMMARY.md](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-status-summary-d922d02b36)** - Status generale
 - **[MASTER_ROADMAP.md](./laravel/master_roadmap.md)** - Roadmap strategica 18 mesi
-- **[roadmap-master.md](./project_docs/roadmaps/roadmap-master.md)** - Consolidamento moduli
+- **[roadmap-master.md](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-master-f83e3cc5ab)** - Consolidamento moduli
 
 ### Documentazione
 - **[documentation-index.md](wiki/integrations/_da-riconciliare/documentation-index-2.md)** - Indice completo

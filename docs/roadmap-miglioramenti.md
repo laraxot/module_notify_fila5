@@ -11,7 +11,7 @@ discussions: []
 
 # Roadmap — Notify, il modulo che parla con sei canali e con sé stesso 4533 volte
 
-> Numeri misurati: [`docs/cosa-migliorare.md`](cosa-migliorare.md) (80,
+> Numeri misurati: [`docs/cosa-migliorare.md`](wiki/reference/raccolta-funzionalita.md#cosa-migliorare-ba0501b14d) (80,
 > 2026-09-01) — PHPStan 0, PHPMD app/ 191, Code 91.8, Arch 85.7, **823 casi
 > test, coverage 6,3% ⚠**. Questo è il dato che conta più di ogni altro in
 > questo documento: 823 test e quasi nessuna riga toccata. Non è "manca

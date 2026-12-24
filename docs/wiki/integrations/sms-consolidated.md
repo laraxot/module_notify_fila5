@@ -2005,7 +2005,7 @@ $retryDelay = $config['drivers'][$driver]['retry_delay'] ?? $config['retry']['de
 ---
 
 - [Configurazione Netfun](../../netfun-config-requirements-2.md)
-- [Configurazione Netfun](../../netfun-config-requirements.md)
+- [Configurazione Netfun](../reference/raccolta-strumenti.md#netfun-config-requirements-9b7db08962)
 - [Provider SMS Supportati](./notifications/SMS_PROVIDER_CONFIGURATION.md)
 
 ---
@@ -2244,7 +2244,7 @@ Per ogni azione SMS, verificare che:
 - [Pattern Factory per SMS](../../sms-action-factory-analysis-2.md)
 - [Struttura della Configurazione SMS](../../sms-config-structure-2.md)
 - [Requisiti di Configurazione Netfun](../../netfun-config-requirements-2.md)
-- [Pattern Factory per SMS](../../sms-action-factory-analysis.md)
+- [Pattern Factory per SMS](../reference/raccolta-architettura.md#sms-action-factory-analysis-ad7a3976e3)
 
 ---
 
@@ -4907,7 +4907,7 @@ Prima di modificare la configurazione SMS, verificare che:
 
 - [Struttura Standardizzata della Configurazione SMS](../../standardized-sms-config-structure-2.md)
 - [Configurazione Netfun](../../netfun-config-requirements-2.md)
-- [Configurazione Netfun](../../netfun-config-requirements.md)
+- [Configurazione Netfun](../reference/raccolta-strumenti.md#netfun-config-requirements-9b7db08962)
 - [Struttura Standardizzata della Configurazione SMS](../../standardized-sms-config-structure-2.md)
 - [Configurazione Netfun](../../netfun-config-requirements-2.md)
 - [Laravel Configuration Best Practices](https://laravel.com/docs/configuration)
@@ -6461,7 +6461,7 @@ related:
 Questa guida spiega come integrare il provider Netfun come canale custom per l'invio di SMS in Laravel, seguendo le best practice del framework e sfruttando il pacchetto [`spatie/laravel-queueable-action`](https://github.com/spatie/laravel-queueable-action) per la gestione asincrona.
 
 > **IMPORTANTE**: Prima di procedere, assicurati che la [configurazione richiesta per Netfun](../../netfun-config-requirements-2.md) sia stata completata correttamente nel file `config/sms.php` del modulo Notify.
-> **IMPORTANTE**: Prima di procedere, assicurati che la [configurazione richiesta per Netfun](../../netfun-config-requirements.md) sia stata completata correttamente nel file `config/sms.php` del modulo Notify.
+> **IMPORTANTE**: Prima di procedere, assicurati che la [configurazione richiesta per Netfun](../reference/raccolta-strumenti.md#netfun-config-requirements-9b7db08962) sia stata completata correttamente nel file `config/sms.php` del modulo Notify.
 > **IMPORTANTE**: Prima di procedere, assicurati che la [configurazione richiesta per Netfun](../../netfun-config-requirements-2.md) sia stata completata correttamente nel file `config/sms.php` del modulo Notify.
 
 ---
@@ -6557,7 +6557,7 @@ $response = Http::post($endpoint, $payload);
 ### 1.2. Configurazione
 
 **IMPORTANTE**: Il modulo Notify attualmente utilizza l'autenticazione username/password per Netfun, non l'autenticazione API key descritta qui. Per dettagli sui metodi di autenticazione supportati, consultare la [documentazione sui metodi di autenticazione Netfun](../../netfun-authentication-methods-2.md).
-**IMPORTANTE**: Il modulo Notify attualmente utilizza l'autenticazione username/password per Netfun, non l'autenticazione API key descritta qui. Per dettagli sui metodi di autenticazione supportati, consultare la [documentazione sui metodi di autenticazione Netfun](../../netfun-authentication-methods.md).
+**IMPORTANTE**: Il modulo Notify attualmente utilizza l'autenticazione username/password per Netfun, non l'autenticazione API key descritta qui. Per dettagli sui metodi di autenticazione supportati, consultare la [documentazione sui metodi di autenticazione Netfun](../reference/raccolta-interfaccia.md#netfun-authentication-methods-011345b303).
 **IMPORTANTE**: Il modulo Notify attualmente utilizza l'autenticazione username/password per Netfun, non l'autenticazione API key descritta qui. Per dettagli sui metodi di autenticazione supportati, consultare la [documentazione sui metodi di autenticazione Netfun](../../netfun-authentication-methods-2.md).
 
 Configurazione con API key in `config/sms.php` (documentata ma non implementata nel modulo):
@@ -7962,15 +7962,15 @@ $token = config('services.netfun.token');
 - [SMS Provider Architecture](./sms-provider-architecture.md)
 - [SMS Implementation](./sms-implementation.md)
 - [SMS Best Practices](./sms-best-practices.md)
-- [Netfun Authentication Methods](../../netfun-authentication-methods.md)
+- [Netfun Authentication Methods](../reference/raccolta-interfaccia.md#netfun-authentication-methods-011345b303)
 - [SMS Provider Architecture](./sms-provider-architecture.md)
 - [SMS Implementation](./sms-implementation.md)
 - [SMS Best Practices](./sms-best-practices.md)
-- [Netfun Authentication Methods](../../netfun-authentication-methods.md)
-- [SMS Provider Architecture](../../sms-provider-architecture.md)
-- [SMS Implementation](../../sms-implementation.md)
-- [SMS Best Practices](../../sms-best-practices.md)
-- [Netfun Authentication Methods](../../netfun-authentication-methods.md)
+- [Netfun Authentication Methods](../reference/raccolta-interfaccia.md#netfun-authentication-methods-011345b303)
+- [SMS Provider Architecture](../reference/raccolta-architettura.md#sms-provider-architecture-cde8f205df)
+- [SMS Implementation](../reference/raccolta-funzionalita.md#sms-implementation-49c7779505)
+- [SMS Best Practices](../reference/raccolta-conoscenza.md#sms-best-practices-30c57f8676)
+- [Netfun Authentication Methods](../reference/raccolta-interfaccia.md#netfun-authentication-methods-011345b303)
 ---
 
 ## sms-provider-configuration-best-practices

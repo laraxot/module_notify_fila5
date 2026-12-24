@@ -15,7 +15,7 @@ Tutte le modifiche significative al modulo Notify saranno documentate in questo 
 - **SendScheduledPushNotification.php**: Corretto import con namespace errato
   - Prima: `use Modules\Notify\App\Services\PushNotificationService;`
   - Dopo: `use Modules\Notify\Services\PushNotificationService;`
-  - Dettagli: [psr4-namespace-fix.md](psr4-namespace.md)
+  - Dettagli: [psr4-namespace-fix.md](wiki/reference/raccolta-funzionalita.md#psr4-namespace-f996ed5341)
 
 ### Documentation
 - Aggiunta guida PSR-4 compliance per il modulo
@@ -28,4 +28,3 @@ Tutte le modifiche significative al modulo Notify saranno documentate in questo 
 - Namespace modulo: `Modules\Notify\{Subdirectory}`
 - NO: `Modules\Notify\App\{Subdirectory}`
 - Cartella `app/` è organizzativa, non parte del namespace
-

@@ -35,13 +35,13 @@ status: draft
 ### Telegram
 
 ## Architettura e Pattern
-- [Factory Pattern per Provider](../factory-pattern-analysis.md) - Analisi del pattern Factory per i provider
-- [Provider vs DTO](../channel-vs-dto-provider-selection.md) - Selezione tra provider e DTO
+- [Factory Pattern per Provider](../wiki/reference/raccolta-architettura.md#factory-pattern-analysis-80d3131a2c) - Analisi del pattern Factory per i provider
+- [Provider vs DTO](../wiki/reference/raccolta-funzionalita.md#channel-vs-dto-provider-selection-57e1d1fd3a) - Selezione tra provider e DTO
 
 ## Documentazione Correlata
 - [Implementazione SMS](../sms-implementation-2.md) - Panoramica dell'implementazione SMS
-- [Canale WhatsApp](../whatsapp-channel.md) - Documentazione del canale WhatsApp
-- [Canale Telegram](../telegram-channel.md) - Documentazione del canale Telegram
+- [Canale WhatsApp](../wiki/reference/raccolta-funzionalita.md#whatsapp-channel-2d8873e12e) - Documentazione del canale WhatsApp
+- [Canale Telegram](../wiki/reference/raccolta-funzionalita.md#telegram-channel-7ed6fdef9d) - Documentazione del canale Telegram
 
 ## Note Importanti
 - <nome progetto> utilizza il pattern Factory per la creazione delle azioni di invio messaggi

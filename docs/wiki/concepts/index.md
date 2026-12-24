@@ -25,7 +25,7 @@ le connessioni del pannello Notify e delle notifiche utente.
 [SmsActionFactory](../../../app/Factories/SmsActionFactory.php) la scelta
 del driver. In assenza di una preferenza esplicita, la factory legge
 `sms.default` da `SMS_DRIVER`. Per la storia dei provider vedere la
-[decisione sulle azioni SMS](../decisions/sms-actions-consolidation.md).
+[decisione sulle azioni SMS](../reference/raccolta-architettura.md#sms-actions-consolidation-ec083325ef).
 
 ## Modelli email
 

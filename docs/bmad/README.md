@@ -5,7 +5,7 @@ tags: [module, documentation, notify, docs, bmad]
 module: Notify
 status: draft
 created: 2026-06-05
-updated: 2026-12-03
+updated: 2026-12-24
 qmd: "notify documentazione readme bmad modulo notify panoramica index email sms notifiche template"
 issues:
   - "https://github.com/laraxot/module_notify_fila5/issues/56"
@@ -37,7 +37,7 @@ storiche sotto `docs/` restano consultabili ma non si estendono (vedi
 - [Architettura BMAD](./architecture/) — analisi PHPStan e stato del codice
 - [PHPStan — situazione reale](./phpstan-real-situation.md)
 - [PHPStan — uso](./architecture/phpstan-usage.md)
-- [Coverage report](./diamond-coverage-report.md)
+- [Coverage report](../wiki/reference/raccolta-storie-e-requisiti.md#diamond-coverage-report-adc9f17024)
 - [Analisi duplicati](./readme-analisi-duplicati.md)
 - [Stories](../stories/)
 - [Raw / import](./raw/) — sorgenti curate, sola lettura
@@ -540,7 +540,7 @@ copertura sulla business logic. Le due dichiarazioni non concordano e nessuna
 delle due e' stata ri-verificata: lo stato attuale di PHPStan va letto in
 [phpstan-real-situation.md](./phpstan-real-situation.md) e in
 [architecture/](./architecture/), la copertura in
-[diamond-coverage-report.md](./diamond-coverage-report.md).
+[diamond-coverage-report.md](../wiki/reference/raccolta-storie-e-requisiti.md#diamond-coverage-report-adc9f17024).
 
 ## Linee guida per questa documentazione
 

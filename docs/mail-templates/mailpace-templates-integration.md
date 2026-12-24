@@ -111,5 +111,5 @@ $mailTemplate->send($user->email, [
 - [Documentazione Maizzle](https://maizzle.com/docs/)
 - [Repository MailPace Templates](https://github.com/mailpace/templates)
 - [Guida Spatie Email](../spatie-email-usage-guide-2.md)
-- [Guida Spatie Email](../spatie-email-usage-guide.md)
+- [Guida Spatie Email](../wiki/reference/raccolta-conoscenza.md#spatie-email-usage-guide-01f7d8d548)
 - [Implementazione Slug Field](./slug-field-implementation-2.md)

@@ -10912,7 +10912,7 @@ git rm path/to/submodule
 - [Indice AGENTS](raccolta-strumenti.md#agents-split-index-06427fb7f5)
 - [module-dependencies.md](./module-dependencies.md) - Più dettagliato
 - [git-submodules.md](./git-submodules.md) - Dettagli git
-- [AGENTS.md originale](../../AGENTS.md)
+- [AGENTS.md originale](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md originale](../../agents.md)
 - [AGENTS.md originale](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md originale](raccolta-strumenti.md#agents-b951327c37)
@@ -11299,7 +11299,7 @@ Themes are decoupled from business logic.
 - Documentation: `docs/` (global) and `laravel/Modules/{Name}/docs/` (local).
 
 ---
-[Return to Documentation Index](../../AGENTS.md)
+[Return to Documentation Index](raccolta-strumenti.md#agents-a54ff182c7)
 [Return to Documentation Index](../../agents.md)
 [Return to Documentation Index](raccolta-strumenti.md#agents-a54ff182c7)
 [Return to Documentation Index](raccolta-strumenti.md#agents-b951327c37)
@@ -11533,7 +11533,7 @@ class MeetupServiceProvider extends XotBaseServiceProvider
 
 - [Indice CLAUDE](raccolta-strumenti.md#claude-split-index-96b44215cb)
 - [critical-rules.md](raccolta-strumenti.md#critical-rules-3f09418459)
-- [CLAUDE.md originale](../../CLAUDE.md)
+- [CLAUDE.md originale](raccolta-funzionalita.md#claude-6ebdb617a8)
 - [CLAUDE.md originale](raccolta-funzionalita.md#claude-6ebdb617a8)
 - [Index principale](./index.md)
 
@@ -11687,7 +11687,7 @@ trans('meetup::events.title')
 
 - [Indice CLAUDE](raccolta-strumenti.md#claude-split-index-96b44215cb)
 - [queueable-actions.md](raccolta-architettura.md#queueable-actions-db05a91c35)
-- [CLAUDE.md originale](../../CLAUDE.md)
+- [CLAUDE.md originale](raccolta-funzionalita.md#claude-6ebdb617a8)
 - [CLAUDE.md originale](raccolta-funzionalita.md#claude-6ebdb617a8)
 - [Index principale](./index.md)
 
@@ -11973,7 +11973,7 @@ Alcune eccezioni sono pragmaticamente accettabili:
 
 - [Indice GEMINI](raccolta-strumenti.md#gemini-split-index-4e3b8621c4)
 - [queueable-actions.md](raccolta-architettura.md#queueable-actions-db05a91c35)
-- [GEMINI.md originale](../../GEMINI.md)
+- [GEMINI.md originale](raccolta-funzionalita.md#gemini-399080f41c)
 - [GEMINI.md originale](raccolta-funzionalita.md#gemini-399080f41c)
 - [Index principale](./index.md)
 
@@ -12403,8 +12403,8 @@ class User extends Illuminate\Database\Eloquent\Model
 **Precedente:** [Project Context](raccolta-strumenti.md#project-context-5a70e72620) | **Successivo:** [Code Style](raccolta-interfaccia.md#code-style-dfc18b886f)
 
 **Di ritorno:**
-- [CLAUDE.md - Architecture Section](../../CLAUDE.md)
-- [AGENTS.md - Module Architecture Section](../../AGENTS.md)
+- [CLAUDE.md - Architecture Section](raccolta-funzionalita.md#claude-6ebdb617a8)
+- [AGENTS.md - Module Architecture Section](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md - Module Architecture Section](../../agents.md)
 - [CLAUDE.md - Architecture Section](raccolta-funzionalita.md#claude-6ebdb617a8)
 - [AGENTS.md - Module Architecture Section](raccolta-strumenti.md#agents-a54ff182c7)
@@ -13481,7 +13481,7 @@ NEVER proactively create documentation files (*.md) or README files. Only create
 ## Cross-References
 
 - ← [CLAUDE Index](INDEX.md): All Laravel Boost guidelines
-- ← [Main AI Docs Index](../INDEX.md): Master index
+- ← [Main AI Docs Index](../index.md): Master index
 - ← [CLAUDE Index](raccolta-strumenti.md#index-c0aa643084): All Laravel Boost guidelines
 - ← [Main AI Docs Index](raccolta-strumenti.md#index-cf0ca589bd): Master index
 - ← [../../../../docs/CLAUDE.md](../../../../docs/../../../../docs/CLAUDE.md): Original source
@@ -31954,7 +31954,7 @@ find laravel/Modules -type d -name "Seeders"
 - [Laravel Migrations](https://laravel.com/docs/migrations)
 - [Laravel Seeders](https://laravel.com/docs/seeding)
 - [PSR-4 Autoloading](https://www.php-fig.org/psr/psr-4/)
-- [AGENTS.md - Database Naming](../../AGENTS.md)
+- [AGENTS.md - Database Naming](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md - Database Naming](../../agents.md)
 - [AGENTS.md - Database Naming](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md - Database Naming](raccolta-strumenti.md#agents-b951327c37)
@@ -41143,7 +41143,7 @@ grep -A 5 "autoload" laravel/Modules/*/composer.json | grep -i "database"
 ## 📚 Related Documentation
 
 - [Database Naming Convention](conventions/database-naming.md)
-- [AGENTS.md](../../AGENTS.md)
+- [AGENTS.md](raccolta-strumenti.md#agents-a54ff182c7)
 - [agents.md](../../agents.md)
 - [Database Naming Convention](raccolta-architettura.md#database-naming-3312f4ba94)
 - [AGENTS.md](raccolta-strumenti.md#agents-a54ff182c7)
@@ -41455,7 +41455,7 @@ find docs/ laravel/Modules/*/docs/ -type f -name "*.md" -exec sed -i \
 ## 📚 Related Documents
 
 - [Database Naming Convention](conventions/database-naming.md)
-- [AGENTS.md](../../AGENTS.md)
+- [AGENTS.md](raccolta-strumenti.md#agents-a54ff182c7)
 - [Fix Summary](fixes/database-naming-fix-summary.md)
 - [Database Naming Convention](raccolta-architettura.md#database-naming-3312f4ba94)
 - [AGENTS.md](raccolta-strumenti.md#agents-a54ff182c7)

@@ -442,9 +442,9 @@ Modules/<nome progetto>/
 ## 📞 SUPPORT & RESOURCES
 
 ### Documentation
-- **[GAP_ANALYSIS_IMPLEMENTATION.md](./GAP_ANALYSIS_IMPLEMENTATION.md)** - Piano completo
-- **[documentation-index.md](./documentation-index.md)** - Indice generale
-- **[QUICK_START.md](./QUICK_START.md)** - Guida sviluppatori
+- **[GAP_ANALYSIS_IMPLEMENTATION.md](../../reference/raccolta-conoscenza.md#gap-analysis-implementation-c970ae81f1)** - Piano completo
+- **[documentation-index.md](../../reference/raccolta-conoscenza.md#documentation-index-3222a641c2)** - Indice generale
+- **[QUICK_START.md](../../reference/raccolta-conoscenza.md#quick-start-9e1e2ed1b8)** - Guida sviluppatori
 
 ### Implementation
 - **[GeocodeTicketAddressJob.php](./laravel/Modules/App/Jobs/GeocodeTicketAddressJob.php)**

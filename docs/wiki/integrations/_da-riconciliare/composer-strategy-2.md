@@ -275,7 +275,7 @@ Composer vede:
 - [Composer Documentation](https://getcomposer.org/doc/)
 
 ### Project Documentation
-- [COMPOSER_STRATEGY.md](COMPOSER_STRATEGY.md) - Questo file
+- [COMPOSER_STRATEGY.md](../../reference/raccolta-conoscenza.md#composer-strategy-40c23d3429) - Questo file
 - [MODULES_ARCHITECTURE.md](MODULES_ARCHITECTURE.md) - Architettura moduli
 
 ---

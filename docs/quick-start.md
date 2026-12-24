@@ -505,9 +505,9 @@ Ogni modulo ha la sua documentazione in `Modules/ModuleName/docs/`:
 ## 🔗 LINK UTILI
 
 ### Documentazione
-- **[Indice Documentazione](./documentation-index.md)**
-- **[Roadmap Status](./roadmap-status-summary.md)**
-- **[Documentation Status](./project_docs/documentation-status.md)**
+- **[Indice Documentazione](wiki/reference/raccolta-funzionalita.md#documentation-index-aa7192c054)**
+- **[Roadmap Status](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-status-summary-2afc651fda)**
+- **[Documentation Status](wiki/reference/raccolta-funzionalita.md#documentation-status-1eb4469891)**
 
 ### Framework
 - **[Laravel Docs](https://laravel.com/docs/11.x)**

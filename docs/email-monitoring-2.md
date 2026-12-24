@@ -821,9 +821,9 @@ class MailMonitoringDebugger
 ```
 
 ## Collegamenti
-- [Editor WYSIWYG](email-wysiwyg-editor.md)
-- [Database Mail System](database-mail-system.md)
-- [Email Plugins Analysis](email-plugins-analysis.md)
+- [Editor WYSIWYG](wiki/reference/raccolta-funzionalita.md#email-wysiwyg-editor-db0a875f8b)
+- [Database Mail System](wiki/reference/raccolta-architettura.md#database-mail-system-3365cd9b5f)
+- [Email Plugins Analysis](wiki/reference/raccolta-funzionalita.md#email-plugins-analysis-384773c9e3)
 
 ## Vedi Anche
 - [Laravel Cache](https://laravel.com/project_docs/cache)

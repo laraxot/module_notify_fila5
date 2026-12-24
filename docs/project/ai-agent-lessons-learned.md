@@ -8,11 +8,11 @@ qmd: "ai-agent-lessons-learned 🤖 ai agent lessons learned - 2026-03-13"
 issues: ["https://github.com/provtv/base_ptv_fila5/issues/124"]
 discussions: ["https://github.com/provtv/base_ptv_fila5/discussions/1"]
 related:
-  - "./2-1-1-plan.md"
-  - "./2-1-context.md"
+  - "../wiki/reference/raccolta-funzionalita.md#2-1-1-plan-329ae1a49a"
+  - "../wiki/reference/raccolta-funzionalita.md#2-1-context-bffb7f4435"
   - "./agents-2.md"
   - "./ai-skills-and-plugins-complete.md"
-  - "./commit-message.md"
+  - "../wiki/reference/raccolta-funzionalita.md#commit-message-efed4e9bba"
   - "./configuration.md"
   - "./design-comuni-bmad-master-plan.md"
   - "./docs-governance.md"

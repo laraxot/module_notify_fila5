@@ -40,7 +40,7 @@ status: draft
 
 ## 🔗 Link
 
-**Precedente:** [INDEX](index.md) | **Successivo:** [Module Architecture](module-architecture.md)
+**Precedente:** [INDEX](index.md) | **Successivo:** [Module Architecture](../wiki/reference/raccolta-architettura.md#module-architecture-f200d77b37)
 
 **Di ritorno:**
 - [CLAUDE.md](../../../Geo/docs/root-md-files/claude.md)

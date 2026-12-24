@@ -46,9 +46,9 @@ related:
 | File | Description | Purpose |
 |------|-------------|---------|
 | [`README.md`](README.md) | Main documentation | Overview, installation, usage |
-| [`installation.md`](installation.md) | Installation guide | Step-by-step setup |
-| [`workflow.md`](workflow.md) | Workflow guide | Complete development process |
-| [`skills-reference.md`](skills-reference.md) | Skills reference | All available skills |
+| [`installation.md`](../wiki/reference/raccolta-strumenti.md#installation-15aa25416b) | Installation guide | Step-by-step setup |
+| [`workflow.md`](../wiki/reference/raccolta-funzionalita.md#workflow-4d4acd0b44) | Workflow guide | Complete development process |
+| [`skills-reference.md`](../wiki/reference/raccolta-conoscenza.md#skills-reference-7c75095e32) | Skills reference | All available skills |
 | [`laravel-modules.md`](../../laravel/Modules/docs/superpowers.md) | Laravel integration | Module-specific patterns |
 
 ---
@@ -181,7 +181,7 @@ git worktree add -b feature/my-feature ../worktrees/my-feature
 ### New Users
 
 1. ✅ Read [README](README.md)
-2. ✅ Follow [Installation](installation.md)
+2. ✅ Follow [Installation](../wiki/reference/raccolta-strumenti.md#installation-15aa25416b)
 3. ✅ Practice brainstorming
 4. ✅ Try TDD on small feature
 5. ✅ Complete full workflow

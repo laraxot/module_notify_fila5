@@ -313,7 +313,7 @@ php artisan notify:mail-template:test
 
 ## Collegamenti
 - [Notify Module](../README.md)
-- [Email Templates](email-templates.md)
+- [Email Templates](wiki/reference/raccolta-funzionalita.md#email-templates-a56a7312f2)
 - [Mail Queue](mail-queue.md)
 
 ## Vedi Anche

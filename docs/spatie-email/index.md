@@ -23,7 +23,7 @@ Questa directory contiene la documentazione relativa all'implementazione delle e
 
 ## Indice dei Documenti
 
-1. [Stato Implementazione](../project_docs/implementation-status.md) - Stato attuale dell'implementazione e prossimi passi
+1. [Stato Implementazione](../wiki/reference/raccolta-funzionalita.md#implementation-status-53ca5cea25) - Stato attuale dell'implementazione e prossimi passi
 2. [Utilizzo Base](usage-basics.md) - Guida all'utilizzo base delle email multilingua *(da completare)*
 3. [Risoluzione Problemi](troubleshooting.md) - Guida alla risoluzione dei problemi comuni *(da completare)*
 

@@ -129,8 +129,8 @@ Questa documentazione elenca tutte le skill AI installate e configurate per il p
 
 **Usage**: Skills auto-attivano quando l'agente rileva task rilevanti
 
-**File**: [superpowers/installazione.md](../../../superpowers/installazione.md)
-**File**: [superpowers/installazione.md](../../../superpowers/installazione.md)
+**File**: [superpowers/installazione.md](../../reference/raccolta-strumenti.md#installazione-6e37b356a1)
+**File**: [superpowers/installazione.md](../../reference/raccolta-strumenti.md#installazione-6e37b356a1)
 
 ---
 

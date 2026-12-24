@@ -394,7 +394,7 @@ trans('ptv::segnalazione.heading.title.label')
 
 ## 🔗 Related Documentation
 
-- [Translation Conventions](./translation-conventions.md)
+- [Translation Conventions](wiki/reference/raccolta-funzionalita.md#translation-conventions-525c131c60)
 - [Blade Architecture](../../Geo/docs/root-md-files/claude.md#blade-components)
 - [Agnostic Scripts](./agnostic-documentation-rule.md)
 - [Multi-Agent Coordination](./multi-agent-coordination-rules-2.md)

@@ -45,7 +45,7 @@ Quale contenuto tenere, file per file, senza perdere funzionalita'?
 | `HasTenantNotifications` | locale | docblock piu' ricco (consumer `Notification`, colonna `tenant_id`) |
 | `ProcessInboundMailAction` | upstream | aggiunge `@see docs/contracts/process-inbound-mail-action.md`, che esiste |
 | Pagine Filament `Clusters/Test` | upstream | `@return array<int\|string, string\|Schema>` e `array<string, Component>`: tipi piu' precisi |
-| Test con `->group('NOTIFY-*-INV-n')` | upstream | gli ID sono mappati in `docs/contracts/INDEX.md` |
+| Test con `->group('NOTIFY-*-INV-n')` | upstream | gli ID sono mappati in `docs/contracts/index.md` |
 | `tests/Support/FakeTenantNotifyConfig.php` | da PHPStan | tipo piu' stretto se il gate passa |
 | `lang/**` | unione: valori reali del locale, struttura una-chiave-per-riga e chiavi aggiunte dell'upstream | `lang/en/sms.php`, `it/sms.php`, `it/template.php`: locale (upstream ha placeholder "Missing Label", "(Plurale)", refuso `]`) |
 | docs/.github/README | unione per contenuto, link verificati | dopo il codice |

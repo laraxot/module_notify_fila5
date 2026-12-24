@@ -243,7 +243,7 @@ composer update "filament/*" -W
 - [GitHub Releases](https://github.com/filamentphp/filament/releases)
 
 ### Project Documentation
-- [COMPOSER_STRATEGY.md](composer-strategy.md)
+- [COMPOSER_STRATEGY.md](../../reference/raccolta-conoscenza.md#composer-strategy-80ae12f276)
 - [composer-update-report-2.md](../../../composer-update-report-2.md)
 
 ## ✅ Checklist

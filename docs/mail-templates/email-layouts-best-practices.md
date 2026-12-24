@@ -220,5 +220,5 @@ Il supporto per la Dark Mode migliora l'esperienza utente e riduce l'affaticamen
 - [Email Templates Guide](./email-templates-guide-2.md)
 - [Spatie Mail Templates Structure](./spatie-mail-templates-structure-2.md)
 - [Template Content Examples](./template-content-examples-2.md)
-- [Spatie Mail Templates Structure](./spatie-mail-templates-structure.md)
-- [Template Content Examples](./template-content-examples.md)
+- [Spatie Mail Templates Structure](../wiki/reference/raccolta-funzionalita.md#spatie-mail-templates-structure-ba0e80fdda)
+- [Template Content Examples](../wiki/reference/raccolta-funzionalita.md#template-content-examples-656f19bda2)

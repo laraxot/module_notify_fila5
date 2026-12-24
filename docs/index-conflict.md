@@ -61,7 +61,7 @@ This document serves as the central index for the Notify module, providing guida
 - [Notification Channels Implementation](./notification-channels-implementation-2.md)
 - [Email Templates](./email-templates-2.md)
 - [SMS Implementation](./sms-implementation-2.md)
-- [Troubleshooting](./troubleshooting.md)
+- [Troubleshooting](wiki/reference/raccolta-interfaccia.md#troubleshooting-4fdfa57f3f)
 
 # Indice della Documentazione - Modulo Notify
 
@@ -93,12 +93,12 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 ### Architettura e Struttura
 - [README](./README.md) - Panoramica generale del modulo
 - [Architettura](./architecture.md) - Architettura generale del modulo
-- [Struttura](./structure.md) - Struttura delle directory e dei componenti
-- [Modelli](./models.md) - Documentazione dei modelli Eloquent
-- [Eventi](./events.md) - Eventi e listeners
+- [Struttura](wiki/reference/raccolta-funzionalita.md#structure-762facfb81) - Struttura delle directory e dei componenti
+- [Modelli](wiki/reference/raccolta-architettura.md#models-cb88311801) - Documentazione dei modelli Eloquent
+- [Eventi](wiki/reference/raccolta-funzionalita.md#events-1f704ad534) - Eventi e listeners
 
 ### Sistema Email
-- [Sistema Email Database](./database-mail-system.md) - Sistema di gestione delle email basato su database
+- [Sistema Email Database](wiki/reference/raccolta-architettura.md#database-mail-system-3365cd9b5f) - Sistema di gestione delle email basato su database
 - [Code Email](./database-mail-queue-2.md) - Sistema di code per l'invio di email
 - [Template Email](./email-templates-2.md) - Struttura e utilizzo dei template email
 - [Best Practices Email](./email-best-practices-2.md) - Linee guida per le email
@@ -111,8 +111,8 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 - [Telegram](./telegram-channel-2.md) - Implementazione del canale Telegram
 
 ### Filament UI
-- [Risorse Filament](./filament-resources.md) - Componenti Filament Resources
-- [Pagine Filament](./filament-pages.md) - Componenti Filament Pages
+- [Risorse Filament](wiki/reference/raccolta-interfaccia.md#filament-resources-6175c283df) - Componenti Filament Resources
+- [Pagine Filament](wiki/reference/raccolta-interfaccia.md#filament-pages-d4ad0cff48) - Componenti Filament Pages
 - [Convenzioni Filament](./filament-extension-pattern-2.md) - Pattern di estensione per Filament
 
 ### Configurazione
@@ -123,16 +123,16 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 ### Pattern e Architettura
 - [Pattern Factory](./factory-pattern-analysis-2.md) - Analisi del pattern Factory
 - [Risoluzione Dinamica delle Classi](./dynamic-class-resolution-2.md) - Pattern di risoluzione dinamica delle classi
-- [Queueable Actions](./queueable-action.md) - Utilizzo di Spatie Queueable Actions
+- [Queueable Actions](wiki/reference/raccolta-architettura.md#queueable-action-d94ec82963) - Utilizzo di Spatie Queueable Actions
 
 ### Standard e Traduzioni
 - [Convenzioni di Naming](./naming-conventions-2.md) - Standard per i nomi di file e classi
-- [Traduzioni](./translations.md) - Sistema di traduzioni
+- [Traduzioni](wiki/reference/raccolta-funzionalita.md#translations-103e91a802) - Sistema di traduzioni
 - [Standard Traduzioni](./translation-standards-2.md) - Standard per le chiavi di traduzione
 
 ### Testing e Qualità
 - [PHPStan Level 10](./phpstan_level10_fixes.md) - Correzioni per PHPStan Level 10
-- [Testing](./testing.md) - Strategie e approcci per il testing
+- [Testing](wiki/reference/raccolta-interfaccia.md#testing-c7f6993de0) - Strategie e approcci per il testing
 
 ## Linee Guida per l'Implementazione
 
@@ -180,7 +180,7 @@ Implementare una gestione robusta degli errori per gestire i fallimenti nella co
 - [Implementazione Canali Notifica](./notification-channels-implementation-2.md)
 - [Template Email](./email-templates-2.md)
 - [Implementazione SMS](./sms-implementation-2.md)
-- [Troubleshooting](./troubleshooting.md)
+- [Troubleshooting](wiki/reference/raccolta-interfaccia.md#troubleshooting-4fdfa57f3f)
 
 ## Note sulla Manutenzione
 Questa documentazione viene aggiornata regolarmente. Prima di apportare modifiche al codice, consultare la documentazione pertinente e aggiornare i documenti correlati.

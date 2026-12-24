@@ -436,8 +436,8 @@ Modules/Fixcity/
 ## 📞 SUPPORT & RESOURCES
 
 ### Documentation
-- **[gap-analysis-implementation.md](./gap-analysis-implementation.md)** - Piano completo
-- **[documentation-index.md](./documentation-index.md)** - Indice generale
+- **[gap-analysis-implementation.md](wiki/reference/raccolta-funzionalita.md#gap-analysis-implementation-7993864ab4)** - Piano completo
+- **[documentation-index.md](wiki/reference/raccolta-funzionalita.md#documentation-index-aa7192c054)** - Indice generale
 - **[quick-start.md](./quick-start.md)** - Guida sviluppatori
 
 ### Implementation

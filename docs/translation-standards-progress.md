@@ -86,13 +86,13 @@ discussions: []
 ## Documentazione di Riferimento
 
 1. **Standard di Traduzione**
-   - [Regole Generali per le Traduzioni](../../Lang/docs/translation_keys_rules.md)
-   - [Best Practices per le Traduzioni](../../Lang/docs/translation_keys_best_practices.md)
+   - [Regole Generali per le Traduzioni](../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-f.md#translation-keys-rules-e159120be0)
+   - [Best Practices per le Traduzioni](../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-f.md#translation-keys-best-practices-6e9e94307a)
 
 2. **Guide Specifiche per Notify**
-   - [Convenzioni di Traduzione nel Modulo Notify](./translation_conventions.md)
-   - [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
-   - [Guida alla Struttura dei File di Traduzione](./translation_file_structure_guide.md)
+   - [Convenzioni di Traduzione nel Modulo Notify](wiki/reference/raccolta-funzionalita.md#translation-conventions-5c0695c875)
+   - [Regole di Naming per i File di Traduzione](wiki/reference/raccolta-funzionalita.md#translation-file-naming-rules-3c0cb155a9)
+   - [Guida alla Struttura dei File di Traduzione](wiki/reference/raccolta-conoscenza.md#translation-file-structure-guide-1e2c3e373c)
 
 ## Appendice: Elenco Completo dei File Non Conformi
 
@@ -186,13 +186,13 @@ Modules/Notify/lang/it/create_mail_template.php
 ## Documentazione di Riferimento
 
 1. **Standard di Traduzione**
-   - [Regole Generali per le Traduzioni](../../Lang/docs/translation_keys_rules.md)
-   - [Best Practices per le Traduzioni](../../Lang/docs/translation_keys_best_practices.md)
+   - [Regole Generali per le Traduzioni](../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-f.md#translation-keys-rules-e159120be0)
+   - [Best Practices per le Traduzioni](../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-f.md#translation-keys-best-practices-6e9e94307a)
 
 2. **Guide Specifiche per Notify**
-   - [Convenzioni di Traduzione nel Modulo Notify](./translation_conventions.md)
-   - [Regole di Naming per i File di Traduzione](./translation_file_naming_rules.md)
-   - [Guida alla Struttura dei File di Traduzione](./translation_file_structure_guide.md)
+   - [Convenzioni di Traduzione nel Modulo Notify](wiki/reference/raccolta-funzionalita.md#translation-conventions-5c0695c875)
+   - [Regole di Naming per i File di Traduzione](wiki/reference/raccolta-funzionalita.md#translation-file-naming-rules-3c0cb155a9)
+   - [Guida alla Struttura dei File di Traduzione](wiki/reference/raccolta-conoscenza.md#translation-file-structure-guide-1e2c3e373c)
 
 ## Appendice: Elenco Completo dei File Non Conformi
 

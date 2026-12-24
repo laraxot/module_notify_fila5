@@ -276,8 +276,8 @@ docs/
 ## 🔗 Collegamenti Principali
 
 - [Analisi PHPStan](../phpstan.md)
-- [Contratti del Sistema](../contracts.md)
-- [Modelli di Dominio](../models.md)
+- [Contratti del Sistema](../wiki/reference/raccolta-architettura.md#contracts-6a37823011)
+- [Modelli di Dominio](../wiki/reference/raccolta-architettura.md#models-cb88311801)
 - [Temi e Frontend](../themes/index.md)
 
 ---

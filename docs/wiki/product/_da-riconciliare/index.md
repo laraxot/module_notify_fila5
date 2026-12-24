@@ -18,9 +18,9 @@ Documentation for `notify` module categorized as **product**.
 ## Files
 
 - [`index.md`](./index.md)
-- [`composer-strategy.md`](./composer-strategy.md)
-- [`inbound-keting-strategy.md`](./inbound-keting-strategy.md)
-- [`inbound-marketing-strategy.md`](./inbound-marketing-strategy.md)
+- [`composer-strategy.md`](../../reference/raccolta-conoscenza.md#composer-strategy-a77ecfb347)
+- [`inbound-keting-strategy.md`](../../reference/raccolta-conoscenza.md#inbound-keting-strategy-796a6209f7)
+- [`inbound-marketing-strategy.md`](../../reference/raccolta-conoscenza.md#inbound-marketing-strategy-fa7ec452d7)
 - [`product-strategy.md`](./product-strategy.md)
 - [`strategy.md`](../../../index.md)
 - [`product-strategy-documentation-themes.md`](./product-strategy-documentation-themes.md)

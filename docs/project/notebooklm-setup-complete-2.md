@@ -130,7 +130,7 @@ notebooklm/
 ```
 Notebook Name: "Notify Documentation"
 Sources:
-  - agents.md
+  - AGENTS.md
   - laravel/agents.md
   - agents-2.md
   - laravel/agents-2.md
@@ -209,7 +209,7 @@ Result: Gemini connects info from multiple docs
 **Notebook 1: Notify Core**
 ```
 Sources:
-  - agents.md
+  - AGENTS.md
   - laravel/agents.md
   - .planning/project.md
   - .planning/config.json
@@ -433,7 +433,7 @@ claude
 "Set up NotebookLM authentication"
 
 # 4. Crea notebook su notebooklm.google.com
-#    - Upload agents.md, docs/**/*.md
+#    - Upload AGENTS.md, docs/**/*.md
 #    - Upload agents-2.md, docs/**/*.md
 #    - Share → Copy link
 
@@ -472,7 +472,7 @@ claude
 - [x] Skill installato (`~/.claude/skills/notebooklm/`)
 - [ ] Autenticazione completata
 - [ ] Notebook creato su notebooklm.google.com
-- [ ] Documenti uploadati (agents.md, docs/, etc.)
+- [ ] Documenti uploadati (AGENTS.md, docs/, etc.)
 - [ ] Documenti uploadati (agents-2.md, docs/, etc.)
 - [ ] Notebook condiviso pubblicamente
 - [ ] Link aggiunto a Claude library

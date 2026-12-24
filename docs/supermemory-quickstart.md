@@ -31,7 +31,7 @@ status: draft
 SuperMemory is the long-term and short-term memory and context infrastructure for AI agents. It provides persistent memory across conversations, semantic search, and knowledge graph capabilities.
 
 **Master MCP Docs**: [Project MCP Servers](../../../docs/mcp-servers.md)
-**Master MCP Docs**: [Project MCP Servers](mcp-servers.md)
+**Master MCP Docs**: [Project MCP Servers](wiki/reference/raccolta-strumenti.md#mcp-servers-5ab0d9ac5c)
 
 ## Quick Start
 
@@ -225,7 +225,7 @@ supermemory init --api-key YOUR_KEY --container-tag ptv --scope project
 ## Related Documentation
 
 - **Master MCP Docs**: [Project MCP Servers](../../../docs/mcp-servers.md)
-- **Master MCP Docs**: [Project MCP Servers](mcp-servers.md)
+- **Master MCP Docs**: [Project MCP Servers](wiki/reference/raccolta-strumenti.md#mcp-servers-5ab0d9ac5c)
 - **Xot Module MCP**: [Xot MCP Guide](../../Modules/Xot/docs/mcp-servers.md)
 - **Theme MCP**: [Sixteen Theme MCP](../../Themes/Sixteen/docs/mcp-servers.md)
 - **SuperMemory Skill**: [.qwen/skills/supermemory/](.qwen/skills/supermemory/)

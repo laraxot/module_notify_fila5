@@ -133,4 +133,4 @@ $mailTemplate->send($user->email, [
 - [Integrazione MailPace](./mailpace-templates-integration-2.md)
 - [HTML Email Compatibility](./html-email-compatibility-2.md)
 - [Spatie Email Usage Guide](../spatie-email-usage-guide-2.md)
-- [Spatie Email Usage Guide](../spatie-email-usage-guide.md)
+- [Spatie Email Usage Guide](../wiki/reference/raccolta-conoscenza.md#spatie-email-usage-guide-01f7d8d548)

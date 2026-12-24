@@ -12,7 +12,7 @@ Overflow force-cap: 1 file oltre target 100.
 ### `contracts/INDEX.md` — Indice dei contratti — Notify
 
 
-<!-- File: docs/contracts/INDEX.md · inventario dei contratti comportamentali di Notify. -->
+<!-- File: docs/contracts/index.md · inventario dei contratti comportamentali di Notify. -->
 
 # Indice dei contratti — Notify
 

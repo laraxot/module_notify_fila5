@@ -67,8 +67,8 @@ status: draft
 
 ### 📊 Reports
 - [Status Reports](./reports/README.md)
-- [Quality Reports](../../../roadmap/quality.md)
-- [Quality Reports](../../../roadmap/quality.md)
+- [Quality Reports](../../reference/raccolta-storie-e-requisiti.md#quality-15f87b2da9)
+- [Quality Reports](../../reference/raccolta-storie-e-requisiti.md#quality-15f87b2da9)
 - [Performance Reports](./reports/performance.md)
 
 ---

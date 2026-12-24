@@ -58,7 +58,7 @@ This document serves as the central index for the Notify module, providing guida
 - Update this index if new features or significant changes are introduced to the Notify module.
 
 ## Links to Related Documentation
-- [Architecture Overview](./architecture.md)
+- [Architecture Overview](../../reference/raccolta-architettura.md#architecture-88816d0667)
 - [Notification Channels Implementation](./notification_channels_implementation.md)
 - [Email Templates](./email_templates.md)
 - [SMS Implementation](./sms_implementation.md)
@@ -91,7 +91,7 @@ Questo documento serve come indice centrale per il modulo Notify, fornendo una g
 
 ### Architettura e Struttura
 - [README](./README.md) - Panoramica generale del modulo
-- [Architettura](./architecture.md) - Architettura generale del modulo
+- [Architettura](../../reference/raccolta-architettura.md#architecture-88816d0667) - Architettura generale del modulo
 - [Struttura](./structure.md) - Struttura delle directory e dei componenti
 - [Modelli](./models.md) - Documentazione dei modelli Eloquent
 - [Eventi](./events.md) - Eventi e listeners
@@ -156,7 +156,7 @@ Implementare una gestione robusta degli errori per gestire i fallimenti nella co
 - [Index](./notifications/index.md) - Indice della documentazione sulle notifiche
 
 ## Collegamenti alla Documentazione Correlata
-- [Panoramica Architettura](./architecture.md)
+- [Panoramica Architettura](../../reference/raccolta-architettura.md#architecture-88816d0667)
 - [Implementazione Canali Notifica](./notification_channels_implementation.md)
 - [Template Email](./email_templates.md)
 - [Implementazione SMS](./sms_implementation.md)

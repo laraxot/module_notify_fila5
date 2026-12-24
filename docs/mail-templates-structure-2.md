@@ -131,7 +131,7 @@ $attachments = [
 ## Collegamenti Correlati
 
 - [Documentazione MailPace](https://github.com/mailpace/templates)
-- [Best Practices Email HTML](./email-html-best-practices.md)
+- [Best Practices Email HTML](wiki/reference/raccolta-conoscenza.md#email-html-best-practices-a804f9531a)
 - [Guida Testing](./email_testing.md)
 
 ## Supporto

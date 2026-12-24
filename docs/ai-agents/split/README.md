@@ -115,11 +115,11 @@ Every split file contains links back to:
 - The original source file
 
 ### Related Documentation
-- [BMad Method Setup](../../bmad/setup-guide.md)
+- [BMad Method Setup](../../wiki/reference/raccolta-storie-e-requisiti.md#setup-guide-44acebc671)
 - [Project Configuration](../../docs/project/configuration.md)
 - [Module Docs Index](../../docs/modules/index.md)
-- [BMad Method Setup](../../bmad/setup-guide.md)
-- [Project Configuration](../../project/configuration.md)
+- [BMad Method Setup](../../wiki/reference/raccolta-storie-e-requisiti.md#setup-guide-44acebc671)
+- [Project Configuration](../../wiki/reference/raccolta-strumenti.md#configuration-f42403b296)
 - [Module Docs Index](../../modules/index.md)
 - [AI Workflow](../../docs/project/ai-workflow/)
 

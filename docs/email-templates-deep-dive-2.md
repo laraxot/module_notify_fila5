@@ -131,7 +131,7 @@ Ogni risorsa include snippet di codice, guida alla configurazione `.env` e note 
 ---
 ## 6. Integrazione via Queueable Actions
 Tutte le operazioni asincrone (invio email, anteprima, azioni Filament) utilizzano il package [spatie/laravel-queueable-action](https://github.com/spatie/laravel-queueable-action) anziché ServiceProvider.
-Vedi [Queueable Actions con Spatie](queueable-actions.md) per definizione delle azioni, dispatch sincrono/asincrono e testing.
+Vedi [Queueable Actions con Spatie](wiki/reference/raccolta-architettura.md#queueable-actions-c2ff2aa791) per definizione delle azioni, dispatch sincrono/asincrono e testing.
 
 ---
 *Documento generato il 2025-05-05T21:45:20+02:00*

@@ -522,7 +522,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Activity/docs/00-index-1.md` — Documentation Index
 - `laravel/Modules/Activity/docs/00-index.md` — 📚 **Indice Documentazione Modulo Activity**
 - `laravel/Modules/Activity/docs/CHANGELOG.md` — Changelog
-- `laravel/Modules/Activity/docs/changelog.md` — Changelog
+- `laravel/Modules/Activity/docs/CHANGELOG.md` — Changelog
 - `laravel/Modules/Activity/docs/README.md` — Activity Module - Spatie Laravel Activity Log Integration
 - `laravel/Modules/Activity/docs/_integration/filament.md` — filament
 - `laravel/Modules/Activity/docs/actions/list-log-activities-action.md` — ListLogActivitiesAction - Documentazione Completa
@@ -1590,7 +1590,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/CloudStorage/docs/tasks/tasks-index.md` — Indice task - Modulo CloudStorage
 - `laravel/Modules/Cms/README.md` — CMS Module
 - `laravel/Modules/Cms/docs/00-index.md` — Cms Module Documentation
-- `laravel/Modules/Cms/docs/METODI_DUPLICATI_ANALISI.md` — 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
+- `laravel/Modules/Cms/docs/metodi_duplicati_analisi.md` — 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
 - `laravel/Modules/Cms/docs/README.md` — Modulo CMS - Content Management System
 - `laravel/Modules/Cms/docs/_integration/links.md` — links
 - `laravel/Modules/Cms/docs/actions/view/get-cms-view-action.md` — GetCmsViewAction Action
@@ -2384,12 +2384,12 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Geo/docs/comprehensive_guide.md` — Comprehensive Guide for Geo Module
 - `laravel/Modules/Geo/docs/correzioni_phpstan_multiple_completate.md` — ✅ CORREZIONI PHPStan MULTIPLE COMPLETATE
 - `laravel/Modules/Geo/docs/mcp_server_recommended.md` — MCP Server Consigliati per il Modulo Geo
-- `laravel/Modules/Geo/docs/METODI_DUPLICATI_ANALISI.md` — 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
+- `laravel/Modules/Geo/docs/metodi_duplicati_analisi.md` — 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
 - `laravel/Modules/Geo/docs/phpstanes.md` — PHPStan Fixes for Geo Module
-- `laravel/Modules/Geo/docs/PROJECT.md` — PROJECT
+- `laravel/Modules/Geo/docs/project.md` — PROJECT
 - `laravel/Modules/Geo/docs/README.md` — Geo Module Documentation\n\nHandles geographic data and maps.\n\n## Contents\n- [Static Map Implementation](static-map-clickable-implementation.md)\n- [Italian Address Structure](models/address-italian-structure.md)
-- `laravel/Modules/Geo/docs/ROADMAP.md` — ROADMAP - Modulo Geo
-- `laravel/Modules/Geo/docs/TECHNICAL.md` — Documentazione Tecnica Modulo Geo
+- `laravel/Modules/Geo/docs/roadmap.md` — ROADMAP - Modulo Geo
+- `laravel/Modules/Geo/docs/technical.md` — Documentazione Tecnica Modulo Geo
 - `laravel/Modules/Geo/docs/__eloquent.md` — __eloquent
 - `laravel/Modules/Geo/docs/_integration/--eloquent.md` — __eloquent
 - `laravel/Modules/Geo/docs/_integration/__eloquent.md` — __eloquent
@@ -2774,7 +2774,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Geo/docs/principi-migrazioni-laraxot-uuid-polimorfismo.md` — Principi Migrazioni Laraxot: UUID e Polimorfismo Context-Aware
 - `laravel/Modules/Geo/docs/project-backup.md` — project-backup
 - `laravel/Modules/Geo/docs/project.md` — project
-- `laravel/Modules/Geo/docs/PROJECT.md` — project_backup
+- `laravel/Modules/Geo/docs/project.md` — project_backup
 - `laravel/Modules/Geo/docs/quality-improvements.md` — Quality Improvements - Geo Module
 - `laravel/Modules/Geo/docs/refactoring/update-coordinates-extraction.md` — Update Coordinates Action - DRY Refactoring
 - `laravel/Modules/Geo/docs/refactoring-bashscriptsatabase-seeding.md` — Refactoring Bashscripts Database Seeding - Rimozione Riferimenti Specifici Progetto
@@ -3032,7 +3032,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Lang/docs/github/links.md` — links
 - `laravel/Modules/Lang/docs/00-index.md` — 📚 **Indice Documentazione Modulo Lang**
 - `laravel/Modules/Lang/docs/CHANGELOG.md` — Changelog
-- `laravel/Modules/Lang/docs/changelog.md` — Changelog
+- `laravel/Modules/Lang/docs/CHANGELOG.md` — Changelog
 - `laravel/Modules/Lang/docs/README.md` — Module Documentation
 - `laravel/Modules/Lang/docs/_integration/README.md` — readme
 - `laravel/Modules/Lang/docs/_integration/filament.md` — filament
@@ -3416,8 +3416,8 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Lang/docs/translationes.md` — Riepilogo Correzioni Traduzioni - Gennaio 2025
 - `laravel/Modules/Lang/docs/translationness.md` — Translation Completeness Audit
 - `laravel/Modules/Lang/docs/translations/readme.es-1.md` — readme.es-1
-- `laravel/Modules/Lang/docs/translations/readme.es.md` — readme.es
-- `laravel/Modules/Lang/docs/translations/readme.it.md` — 🚀 Benvenuto in Laraxot PTVX
+- `laravel/Modules/Lang/docs/translations/README.es.md` — readme.es
+- `laravel/Modules/Lang/docs/translations/README.it.md` — 🚀 Benvenuto in Laraxot PTVX
 - `laravel/Modules/Lang/docs/translations-correction.md` — Correzione Errori Traduzioni - 2025
 - `laravel/Modules/Lang/docs/translation-fixes-summary.md` — Riepilogo Correzioni Traduzioni - Gennaio 2025
 - `laravel/Modules/Lang/docs/translationes.md` — Riepilogo Correzioni Traduzioni - Gennaio 2025
@@ -3806,7 +3806,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Notify/docs/-todo.md` — -todo
 - `laravel/Modules/Notify/docs/00-index-1.md` — Documentation Index
 - `laravel/Modules/Notify/docs/00-index.md` — 📚 **Indice Documentazione Modulo Notify**
-- `laravel/Modules/Notify/docs/CHANGELOG.MD` — Changelog - Modulo Notify
+- `laravel/Modules/Notify/docs/CHANGELOG.md` — Changelog - Modulo Notify
 - `laravel/Modules/Notify/docs/CHANGELOG.md` — Changelog - Modulo Notify
 - `laravel/Modules/Notify/docs/README.md` — 🔔 **Notify Module** - Sistema Avanzato di Comunicazione
 - `laravel/Modules/Notify/docs/_integration/-repos.md` — _repos
@@ -5850,10 +5850,10 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/00-index.md` — 📚 **Indice Documentazione Modulo User**
 - `laravel/Modules/User/docs/2fa-guide.md` — 🔐 TWO-FACTOR AUTHENTICATION (2FA) - GUIDA IMPLEMENTAZIONE
 - `laravel/Modules/User/docs/2fa.md` — 🔐 TWO-FACTOR AUTHENTICATION (2FA) - GUIDA IMPLEMENTAZIONE
-- `laravel/Modules/User/docs/BUSINESS_LOGIC_ANALYSIS.md` — User Module - Business Logic Analysis
+- `laravel/Modules/User/docs/business_logic_analysis.md` — User Module - Business Logic Analysis
 - `laravel/Modules/User/docs/BUSINESS_LOGIC_DEEP_DIVE.md` — User Module - Business Logic Deep Dive
 - `laravel/Modules/User/docs/CODE_QUALITY_ANALYSIS.md` — Code Quality Analysis - User Module
-- `laravel/Modules/User/docs/INDEX.md` — User Module Documentation
+- `laravel/Modules/User/docs/index.md` — User Module Documentation
 - `laravel/Modules/User/docs/index.md` — User Module Documentation
 - `laravel/Modules/User/docs/QUERY_OPTIMIZATION_ANALYSIS.md` — User Module - Query Optimization Analysis
 - `laravel/Modules/User/docs/README.md` — Module Documentation
@@ -6042,7 +6042,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/console-commands/change-password-command.md` — ChangePasswordCommand
 - `laravel/Modules/User/docs/console-commands/console-commands-philosophy.md` — Filosofia dei Comandi Console - Modulo User
 - `laravel/Modules/User/docs/console-commands/console-commands.md` — Filosofia dei Comandi Console - Modulo User
-- `laravel/Modules/User/docs/console-commands/readme.md` — Comandi Console - Modulo User
+- `laravel/Modules/User/docs/console-commands/README.md` — Comandi Console - Modulo User
 - `laravel/Modules/User/docs/console-commands-philosophy.md` — Filosofia dei Console Commands in Laraxot (Standard Supremo)
 - `laravel/Modules/User/docs/console-commands.md` — Filosofia dei Console Commands in Laraxot (Standard Supremo)
 - `laravel/Modules/User/docs/console_commands/README.md` — Comandi Console - Modulo User
@@ -6052,7 +6052,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/User/docs/console_commands/console-commands-philosophy.md` — Filosofia dei Comandi Console - Modulo User
 - `laravel/Modules/User/docs/console_commands/console-commands.md` — Filosofia dei Comandi Console - Modulo User
 - `laravel/Modules/User/docs/console_commands/console_commands_philosophy.md` — Filosofia dei Comandi Console - Modulo User
-- `laravel/Modules/User/docs/console_commands/readme.md` — Comandi Console - Modulo User
+- `laravel/Modules/User/docs/console_commands/README.md` — Comandi Console - Modulo User
 - `laravel/Modules/User/docs/console_commands_philosophy.md` — Filosofia dei Console Commands in Laraxot (Standard Supremo)
 - `laravel/Modules/User/docs/contracts/hasteamsandusercontract.md` — HasTeamsAndUserContract
 - `laravel/Modules/User/docs/contracts/teamcontract.md` — TeamContract
@@ -7117,7 +7117,7 @@ Indice generato automaticamente da file markdown in cartelle docs (esclusi vendo
 - `laravel/Modules/Xot/docs/01-filament-5-migration-guide.md` — 🛠️ Filament 5.x Core Migration Guide
 - `laravel/Modules/Xot/docs/01-index-details.md` — Xot Module Documentation Index
 - `laravel/Modules/Xot/docs/01-indexetails.md` — Xot Module Documentation Index
-- `laravel/Modules/Xot/docs/CHANGELOG.MD` — Changelog - Modulo Xot
+- `laravel/Modules/Xot/docs/CHANGELOG.md` — Changelog - Modulo Xot
 - `laravel/Modules/Xot/docs/CHANGELOG.md` — Changelog - Modulo Xot
 - `laravel/Modules/Xot/docs/changelog.md` — Changelog - Modulo Xot
 - `laravel/Modules/Xot/docs/CODE_QUALITY_STANDARDS.md` — Code Quality Standards - Xot Module

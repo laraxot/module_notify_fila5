@@ -347,7 +347,7 @@ Typography:
 
 | File | Purpose | View |
 |------|---------|------|
-| `guides/getting-started.md` | Theme setup | [View](../../../getting-started.md) |
+| `guides/getting-started.md` | Theme setup | [View](../../reference/raccolta-funzionalita.md#getting-started-f007f6cb65) |
 | `guides/adding-components.md` | Create new component | [View](../laravel/Themes/Sixteen/docs/guides/adding-components.md) |
 | `guides/styling-guide.md` | Styling best practices | [View](../laravel/Themes/Sixteen/docs/guides/styling-guide.md) |
 | `guides/responsive-design.md` | Mobile-first approach | [View](../laravel/Themes/Sixteen/docs/guides/responsive-design.md) |
@@ -459,7 +459,7 @@ public_html/assets/
 ## See Also
 
 - **Module Docs Index:** [MODULE_DOCS_INDEX.md](module-docs-index.md)
-- **Architecture Diagrams:** [architecture-diagrams.md](architecture-diagrams.md)
+- **Architecture Diagrams:** [architecture-diagrams.md](../../reference/raccolta-architettura.md#architecture-diagrams-fc530d2d72)
 - **Master Index:** [00-index.md](../laravel/Themes/Sixteen/docs/00-index.md)
 - **Code Quality:** [CODE_QUALITY_STANDARDS.md](code_quality_standards.md)
 - **Framework Rules:** [../../../../../Geo/docs/root-md-files/claude.md](../../../../../Geo/docs/root-md-files/claude.md)

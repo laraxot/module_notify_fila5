@@ -39,7 +39,7 @@ updated: 2026-11-23
 ## 🏗️ Architettura
 
 ### Documentazione Architetturale
-- [Design Patterns](./architecture.md) - Pattern architetturali
+- [Design Patterns](../../reference/raccolta-architettura.md#architecture-88816d0667) - Pattern architetturali
 - [Database Schema](./database/schema.md) - Schema database
 - [API Documentation](./api/README.md) - Documentazione API
 - [Security](./security/README.md) - Sicurezza e conformità
