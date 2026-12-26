@@ -16,15 +16,23 @@ altrove.
 
 - Accesso al pannello Filament dell'applicazione ospite con un
   account a cui l'ospite/modulo User ha concesso la gestione di
-  Notify. In `app/` non esiste `app/Policies`: Notify non definisce
-  permessi propri, quindi voci visibili e azioni consentite
-  dipendono dall'ospite. Se una sezione manca, non è un errore di
+  Notify. Le policy esistono in `app/Models/Policies/` (12 file:
+  `ContactPolicy`, `MailTemplatePolicy`, `MailTemplateLogPolicy`,
+  `MailTemplateVersionPolicy`, `NotificationPolicy`,
+  `NotificationLogPolicy`, `NotificationTemplatePolicy`,
+  `NotificationTemplateVersionPolicy`, `NotificationTypePolicy`,
+  `NotifyThemePolicy`, `NotifyThemeablePolicy`,
+  `NotifyBasePolicy`); ruoli e permessi sono assegnati dal modulo
+  User, quindi voci visibili e azioni consentite dipendono dai
+  permessi concessi all'account. Se una sezione manca, non è un errore di
   Notify: chiedere al superadmin.
-- I nomi esatti di Resource/Page/Widget ed etichette italiane
-  (`lang/it`) non sono stati verificati in questa passata (GitHub
-  `429` dopo root e `app/`): qui si usano i nomi reali dei modelli;
-  aggiornare le etichette dopo la verifica di `app/Filament` e
-  `lang/it`, senza inventarle.
+- Resource reali (`app/Filament/Resources/`, verificato
+  2026-12-25): `ContactResource`, `MailTemplateResource`,
+  `NotificationResource`, `NotificationLogResource`,
+  `NotificationTemplateResource`, `NotifyThemeResource`. Non
+  esistono Resource per `NotificationType`, `NotificationChannel`,
+  `InboundEmail`: non cercarle nel menu. Etichette italiane esatte
+  (`lang/it`) non riverificate: qui si usano i nomi dei modelli.
 
 ## Operazioni passo passo
 
@@ -60,13 +68,13 @@ altrove.
 
 ### Tipi e canali di notifica
 
-1. In `NotificationType` verificare che il tipo di comunicazione
-   esista e sia associato ai canali previsti.
-2. In `NotificationChannel` verificare che il canale (email, SMS,
-   WhatsApp, Telegram, push FCM) risulti attivo; l'attivazione
-   tecnica dei provider è però configurazione superadmin
-   (`config/notify.php`, `config/whatsapp.php`, `config/sms.php`,
-   `config/telegram.php`).
+`NotificationType` e `NotificationChannel` sono modelli, ma **non**
+hanno una Resource Filament dimostrata: l'admin non li gestisce da
+pannello finché non viene esposta. L'attivazione tecnica dei canali
+(email, SMS, WhatsApp, Telegram, push FCM) è configurazione
+superadmin (`config/notify.php`, `config/whatsapp.php`,
+`config/sms.php`, `config/telegram.php`); dal pannello l'admin
+verifica l'esito in `NotificationResource`/`NotificationLogResource`.
 
 ### Test di invio
 
@@ -83,7 +91,9 @@ altrove.
 
 1. Aprire `NotificationLog` e cercare per destinatario/canale/data
    per rispondere a «la notifica è partita?».
-2. Aprire `InboundEmail` per le email in entrata tracciate.
+2. `InboundEmail` è un modello senza Resource dimostrata: le email
+   in entrata non si consultano da pannello finché non viene
+   esposta; chiedere al superadmin.
 3. Distinguere «inviato da Notify» da «ricevuto/letto»: il log prova
    l'invio e gli errori registrati, non la lettura dell'utente.
 
@@ -107,12 +117,13 @@ altrove.
   `NotificationTemplate`/`MailTemplate` in uso e ritestare.
 - **Consegna fallita su un solo canale**: contatto incompleto per
   quel canale (es. manca numero WhatsApp) o canale non attivo;
-  controllare `Contact`, `NotificationChannel`, `NotificationLog`.
+  controllare `Contact`, configurazione canale (superadmin),
+  `NotificationLog`.
 - **Email in spam / non ricevuta**: verificare log, indirizzo
   contatto e tema/template; se l'invio risulta partito, il problema
   è provider/recapito: superadmin.
 - **Sezione del pannello mancante**: permesso non concesso
-  dall'ospite/modulo User (Notify non ha `app/Policies` proprie).
+  dall'ospite/modulo User (le policy sono in `app/Models/Policies/`).
 - **Link documentazione rotto**: `docs/index.md` non esiste;
   l'indice vero è `docs/00-index.md` (correzione in README manuali).
 
@@ -129,4 +140,5 @@ l'applicazione gira, ruolo admin con dati di esempio non personali:
    canali email/SMS/WhatsApp/Telegram/FCM.
 5. Test di invio: schermata di invio a contatto di test e esito.
 6. Log invii (`NotificationLog`) filtrato su un invio di test.
-7. Email in entrata (`InboundEmail`) con un messaggio di esempio.
+7. Solo se esposta in futuro: email in entrata (`InboundEmail`),
+   oggi senza Resource.

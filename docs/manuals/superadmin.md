@@ -16,10 +16,11 @@ Email separati.
   configurazione (file di config, ambiente, coda). Le credenziali
   dei provider stanno nella configurazione dell'ospite, **mai nel
   repository** e mai in questi manuali.
-- Notify richiede i moduli User, Media e Tenant (dichiarati in
-  `module.json`): non li sostituisce. In `app/` non esiste
-  `app/Policies`, quindi i permessi sulle sezioni Filament di Notify
-  vanno concessi dall'ospite/modulo User.
+- Notify richiede Xot, UI, User, Media, Lang e Tenant (dichiarati
+  in `module.json`, verificato 2026-12-25): non li sostituisce. Le
+  policy stanno in `app/Models/Policies/` (12 file); i permessi
+  sulle sezioni Filament vanno concessi ai ruoli del modulo User
+  (`super-admin`, `admin`, `moderator`, `editor`, `user`, `guest`).
 
 ## Operazioni passo passo
 
@@ -50,8 +51,9 @@ Email separati.
    committarle.
 3. Attivare singolarmente solo i canali realmente configurati;
    lasciare spenti quelli senza provider.
-4. Allineare `NotificationChannel`/`NotificationType` nel pannello
-   con i canali tecnici attivi, così l'admin non testa canali morti.
+4. `NotificationChannel`/`NotificationType` non hanno Resource:
+   allineare i dati (seed/config) con i canali tecnici attivi,
+   così l'admin non testa canali morti.
 
 ### Concedere i permessi
 
@@ -59,9 +61,8 @@ Email separati.
    admin designati (template, contatti, log, test).
 2. Verificare con un account admin di test cosa è visibile e cosa
    no; l'utente normale non deve vedere il pannello Notify.
-3. Documentare la mappatura ruoli→sezioni in `docs/`: oggi Notify
-   non ha Policy proprie, quindi senza questa nota i permessi non
-   sono ricostruibili dal modulo.
+3. Documentare la mappatura ruoli→sezioni in `docs/`: oggi le policy in `app/Models/Policies/` vanno lette insieme ai
+   permessi assegnati in User per ricostruire chi può fare cosa.
 
 ### Verificare gli invii end-to-end
 
@@ -86,10 +87,11 @@ Email separati.
    valore).
 2. Tenere allineati `module.json`, `composer.json` e README
    (versioni PHP/Laravel/Filament, link `docs/00-index.md`).
-3. Aggiornare questi manuali dopo la verifica di `app/Filament`,
-   `lang/it`, `routes`, `config`, `docs` (bloccata da GitHub `429`
-   in questa passata) con nomi reali di Resource/Page/Widget,
-   etichette e rotte.
+3. Tenere allineati manuali e codice: Resource reali
+   `ContactResource`, `MailTemplateResource`,
+   `NotificationResource`, `NotificationLogResource`,
+   `NotificationTemplateResource`, `NotifyThemeResource`;
+   etichette `lang/it` e rotte da riverificare a app accesa.
 
 ## Cosa non può fare
 
@@ -108,7 +110,7 @@ Email separati.
   credenziali mancanti o errati nella config dell'ospite; controllare
   `config/notify.php` e il config del canale, poi `NotificationLog`.
 - **Admin non vede le sezioni Notify**: permessi non concessi
-  dall'ospite/modulo User (nessuna `app/Policies` in Notify).
+  dall'ospite/modulo User (policy in `app/Models/Policies/`, permessi assegnati da User).
 - **Invii fermi**: coda/worker dell'ospite non attivo; la gestione
   in coda è dichiarata ma da verificare end-to-end.
 - **Documentazione irraggiungibile**: link `docs/index.md`
@@ -124,7 +126,8 @@ l'applicazione gira, ruolo superadmin, dati di esempio, **nessun
 segreto visibile** (mascherare chiavi/token):
 
 1. Sezione Notify del pannello Filament vista da superadmin.
-2. `NotificationChannel`/`NotificationType` con canali attivi.
+2. Elenco canali attivi da configurazione (nessuna Resource
+   `NotificationChannel`/`NotificationType` da fotografare).
 3. Test di invio per canale (email, SMS, WhatsApp, Telegram, FCM)
    a contatto di test, con esito.
 4. `NotificationLog` di un invio riuscito e di uno fallito.

@@ -11,8 +11,10 @@ non applicazioni separate.
 
 Nel repository non risulta un'interfaccia dedicata all'utente finale
 per Notify (le superfici reali sono il pannello Filament di gestione
-e i canali di consegna; in `app/` non esiste `app/Policies` e i
-permessi sono dell'applicazione ospite/modulo User). Questo manuale
+e i canali di consegna; le policy stanno in `app/Models/Policies/`
+(12 file, es. `ContactPolicy`, `MailTemplatePolicy`,
+`NotificationLogPolicy`, `NotifyBasePolicy`) e ruoli/permessi
+sono assegnati dal modulo User). Questo manuale
 dice quindi esplicitamente cosa l'utente normale vede e cosa no,
 senza inventare funzioni.
 

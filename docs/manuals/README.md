@@ -36,25 +36,37 @@ del repository (`app/Channels`, `app/Emails`, `app/Mail`,
 | Admin | **Sì, nel pannello Filament** | Gestisce template (`NotificationTemplate`, `MailTemplate`), temi (`NotifyTheme`), contatti (`Contact`), tipi/canali (`NotificationType`, `NotificationChannel`), consulta log (`NotificationLog`, `InboundEmail`) e fa test di invio. Vedi [admin.md](admin.md). |
 | Superadmin | **Sì, a livello di applicazione ospite** | Attiva il modulo, configura provider e canali (`config/notify.php`, `config/whatsapp.php`, `config/sms.php`, `config/telegram.php`), credenziali nella configurazione dell'ospite (mai nel repository), permessi tramite modulo User. Vedi [superadmin.md](superadmin.md). |
 
-### Limite di verifica sui ruoli (niente invenzioni)
+### Ruoli e permessi (verificato 2026-12-25, branch `dev`)
 
-Nella directory `app/` del repository **non esiste `app/Policies`**
-(verificato dall'elenco reale: Actions, Channels, Console, Contracts,
-Datas, Emails, Enums, Events, Exceptions, Factories, Filament,
-Helpers, Http, Mail, Models, Notifications, Providers, Traits, View).
-Quindi Notify, da solo, non definisce ruoli/permessi propri: chi vede
-cosa nel pannello dipende dall'applicazione ospite e dal modulo User.
-I manuali descrivono le operazioni per responsabilità, non permessi
-inventati: se un'operazione non è visibile, è l'ospite a non averla
-concessa.
+Le policy esistono, ma in `app/Models/Policies/` (12 file:
+`ContactPolicy`, `MailTemplatePolicy`, `MailTemplateLogPolicy`,
+`MailTemplateVersionPolicy`, `NotificationPolicy`,
+`NotificationLogPolicy`, `NotificationTemplatePolicy`,
+`NotificationTemplateVersionPolicy`, `NotificationTypePolicy`,
+`NotifyThemePolicy`, `NotifyThemeablePolicy`, `NotifyBasePolicy`),
+non in `app/Policies`. Ruoli e assegnazione permessi stanno nel
+modulo User (ruoli seminati: `super-admin`, `admin`, `moderator`,
+`editor`, `user`, `guest`, guard `web`): Notify non semina ruoli
+propri. Se un'operazione non è visibile, il permesso non è stato
+concesso a quel ruolo in User.
 
-Durante questa verifica GitHub ha risposto `429 too many requests`
-dopo la lettura della root e di `app/`; l'elenco dettagliato di
-`app/Filament` (Resources/Pages/Widgets), `lang/it`, `routes`,
-`config`, `docs` non è stato completato. Perciò i manuali usano solo
-nomi reali già verificati (modelli, canali, config sopra) e **non**
-inventano nomi di Resource, Page, Widget, rotte o etichette di menu.
-La verifica va completata quando il limite si libera (vedi errori).
+Resource Filament reali in `app/Filament/Resources/`:
+`ContactResource`, `MailTemplateResource`, `NotificationResource`,
+`NotificationLogResource`, `NotificationTemplateResource`,
+`NotifyThemeResource`. **Non** esistono Resource per
+`NotificationType`, `NotificationChannel` e `InboundEmail`: tipi,
+canali ed email in entrata non sono operazioni di pannello
+dimostrate (modelli presenti in `app/Models/`, insieme a
+`ChannelConversation`, `ChannelMessage`, `ChannelContactIdentity`,
+`EmailTemplate`, `MailTemplateLog`, `Notification`,
+`TenantNotifiable`, `Theme`: conversazioni/canali social e doppioni
+template/tema da documentare o consolidare, vedi errori).
+`app/Filament/` contiene Actions, Clusters, Forms, Pages, Resources,
+Tables: nessun Widgets dimostrato.
+`module.json` richiede Xot, UI, User, Media, Lang, Tenant,
+`phpVersion: ^8.3`, provider `NotifyServiceProvider` e
+`Modules\Notify\Providers\Filament\AdminPanelProvider`;
+`composer.json` non dichiara alcun vincolo `php`.
 
 ## Manuali
 
@@ -64,12 +76,12 @@ La verifica va completata quando il limite si libera (vedi errori).
 
 ## Screenshot
 
-Nessuno screenshot riutilizzabile è stato verificato nella root del
-repository (è presente uno script `screenshot-group-b.js`, ma nessuna
-cartella screenshot in root; `public/` e `resources/` non verificati
-per il limite 429). Non si inventano immagini: ogni manuale contiene
-la sezione «Screenshot da catturare» con schermata, ruolo e dati
-esatti da usare quando l'applicazione gira.
+In `docs/manuals/assets/` esistono solo screenshot della
+documentazione Mailtrap (`mailtrap-docs-*.png`) e cartelle
+`natale-2026/`, `provider-email/`: **non** sono screenshot del
+pannello Notify e non vanno presentati come tali. Nessuno screenshot
+reale del pannello è verificato: ogni manuale contiene la sezione
+«Screenshot da catturare» con schermata, ruolo e dati esatti.
 
 ## Errori noti (file, evidenza, correzione esatta proposta)
 
@@ -82,30 +94,46 @@ esatti da usare quando l'applicazione gira.
    `module.json`. Evidenza: badge README `^8.4`, `module.json`
    dichiara PHP `^8.3`. Correzione: allineare il badge a `^8.3`
    oppure aggiornare `module.json`/`composer.json` se il minimo reale
-   è 8.4, verificando `composer.json` (non letto per limite 429).
+   è 8.4, verificato 2026-12-25: `composer.json` non dichiara vincolo `php`
+   e `module.json` dichiara `phpVersion: ^8.3`, quindi il badge
+   `^8.4` è quello da correggere (o da giustificare).
 3. **Invii in coda non verificati end-to-end** — File: `README.md`
    attuale. Evidenza: dichiara invii in coda con gestione errori;
    la README preparata lo marca «da verificare» nell'applicazione
    ospite. Correzione: verificare con un invio reale in coda
    (worker attivo, log in `NotificationLog`) e poi confermare o
    correggere la frase.
-4. **Nessuna Policy propria** — File: `app/` (assenza di
-   `app/Policies`). Evidenza: elenco reale di `app/` sopra.
-   Correzione: documentare in `docs/` quali permessi dell'ospite/
-   modulo User governano le Resource Filament di Notify, oppure
-   aggiungere Policy esplicite; finché manca, i manuali non possono
-   mappare ruoli→permessi.
-5. **Screenshot assenti/non verificati** — File: root del repository.
-   Evidenza: presente `screenshot-group-b.js`, nessuna cartella
-   screenshot in root. Correzione: catturare le schermate elencate
-   nei manuali, salvarle in `docs/manuals/screenshots/` con nomi
-   semantici e referenziarle; verificare prima `public/` e
-   `resources/` per eventuali immagini già presenti.
-6. **Verifica incompleta per rate limit** — Evidenza: GitHub MCP
-   `HTTP 429` dopo root e `app/`. Correzione: rieseguire la lettura
-   di `app/Filament`, `lang/it`, `routes`, `config`, `module.json`,
-   `composer.json`, `docs` e aggiornare questi manuali con nomi
-   reali di Resource/Page/Widget, etichette italiane e rotte.
+4. **Policy fuori posto** — Le policy esistono in
+   `app/Models/Policies/` invece che in `app/Policies/` (convenzione
+   Laravel/Filament). Correzione: spostarle in `app/Policies/` o
+   documentare perché stanno lì e come sono registrate; mappare
+   ruoli User → permessi → Resource in `docs/`.
+5. **Screenshot pannello assenti** — In `docs/manuals/assets/` solo
+   immagini Mailtrap/natale/provider-email. Correzione: catturare le
+   schermate elencate nei manuali in `docs/manuals/assets/` con nomi
+   semantici e referenziarle.
+6. **File manuali obsoleti/duplicati — segnalati, NON cancellati**:
+   `docs/manuals/manuale-utente.md`, `docs/manuals/user-manual.md`,
+   `docs/manuals/manuale-utente.pdf` duplicano `user.md` con nomi
+   vecchi. Da assorbire in `user.md` e poi rimuovere con decisione
+   esplicita; restano invece i topicali
+   `configurazione-provider-email.md`, `manuale-mailtrap.md`,
+   `natale-2026-layout-email.md`, da indicizzare qui.
+7. **`app/Http/Controllers/` presente** — Confine Laraxot: niente
+   controller nei moduli (back office Filament, front office
+   Folio+Volt, webhook = Queueable Action invokabile instradata,
+   prototipo `routes/api.php` di questo stesso modulo).
+   Correzione: censire i controller, migrarli ad Action/Filament e
+   rimuovere la cartella.
+8. **Doppioni semantici nei modelli** — `EmailTemplate` accanto a
+   `MailTemplate`, `Theme` accanto a `NotifyTheme`,
+   `ChannelConversation`/`ChannelMessage`/`ChannelContactIdentity`
+   non documentati. Correzione: audit modelli, un solo canonico per
+   concetto, gli altri assorbiti; documentare le conversazioni
+   canale se sono funzione reale (WhatsApp/Telegram in entrata).
+9. **`composer.json` senza vincolo `php`** e `module.json` con
+   `keywords: []`. Correzione: dichiarare `php: ^8.3` coerente con
+   `module.json` e popolare le keywords.
 
 Documentazione esistente da cui partire: indice `docs/00-index.md`,
 canali `docs/notification-channels-implementation.md` e `docs/email/`,
