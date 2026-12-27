@@ -62023,7 +62023,7 @@ status: draft
 - **User**: marco.sottana@gmail.com
 - **Org**: Xot
 - **Plan**: free
-- **API Key**: `<SUPERMEMORY_API_KEY>Jr9NfJdUqxlnPe21yb9q7FtbYMevTsoPtKZJEfBqdP4i81z6aJA34SF32Gx3PUa9`
+- **API Key**: `<SUPERMEMORY_API_KEY>`
 
 ### Active Container Tags
 | Tag | Docs | Memories | Last Activity |
@@ -62079,7 +62079,7 @@ supermemory tags
 
 ### Environment Variable
 ```bash
-export SUPERMEMORY_API_KEY="<SUPERMEMORY_API_KEY>Jr9NfJdUqxlnPe21yb9q7FtbYMevTsoPtKZJEfBqdP4i81z6aJA34SF32Gx3PUa9"
+export SUPERMEMORY_API_KEY="<SUPERMEMORY_API_KEY>"
 ```
 
 ## Links
