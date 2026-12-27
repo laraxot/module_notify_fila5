@@ -40913,11 +40913,11 @@ superseded_by: supermemory-quickstart.md
 
 **Project**: Notify Platform
 **Last Updated**: 2026-04-09
-**API Key**: Configured (sm_BzH3Cugxk1hMDm5V1EHC2N_...)
+**API Key**: Configured (<SUPERMEMORY_API_KEY>)
 **Container Tag**: `laraxot`
 **Project**: <nome progetto> Platform
 **Last Updated**: 2026-04-09
-**API Key**: Configured (sm_BzH3Cugxk1hMDm5V1EHC2N_...)
+**API Key**: Configured (<SUPERMEMORY_API_KEY>)
 **Container Tag**: `<nome progetto>`
 **User**: marco.sottana@gmail.com (Xot org)
 
@@ -40940,7 +40940,7 @@ Expected output:
 User:  marco.sottana@gmail.com
 Org:   Xot (BzH3Cugxk1hMDm5V1EHC2N)
 Plan:  free
-Auth:  api-key (sm_BzH3Cugxk1hMDm5V1EHC2N_Jr9N****)
+Auth:  api-key (<SUPERMEMORY_API_KEY>Jr9N****)
 ```
 
 ### Add Project Context
@@ -41101,7 +41101,7 @@ Located in `laravel/.mcp.json`:
     "command": "supermemory",
     "args": [],
     "env": {
-      "SUPERMEMORY_API_KEY": "sm_BzH3Cugxk1hMDm5V1EHC2N_..."
+      "SUPERMEMORY_API_KEY": "<SUPERMEMORY_API_KEY>"
     }
   }
 }
@@ -41111,14 +41111,14 @@ Located in `laravel/.mcp.json`:
 Located in `~/.supermemory/projects/-var-www-_bases-<nome repository>/config.json`:
 ```json
 {
-  "apiKey": "sm_BzH3Cugxk1hMDm5V1EHC2N_...",
+  "apiKey": "<SUPERMEMORY_API_KEY>",
   "containerTag": "laraxot"
 Located in `~/.supermemory/projects/-var-www-_bases-<nome repitory>/config.json`:
 ```
 
 ```json
 {
-  "apiKey": "sm_BzH3Cugxk1hMDm5V1EHC2N_...",
+  "apiKey": "<SUPERMEMORY_API_KEY>",
   "containerTag": "<nome progetto>"
 }
 ```
@@ -100944,11 +100944,11 @@ status: draft
 
 **Project**: Notify Platform
 **Last Updated**: 2026-04-09
-**API Key**: Configured (sm_BzH3Cugxk1hMDm5V1EHC2N_...)
+**API Key**: Configured (<SUPERMEMORY_API_KEY>)
 **Container Tag**: `laraxot`
 **Project**: <nome progetto> Platform
 **Last Updated**: 2026-04-09
-**API Key**: Configured (sm_BzH3Cugxk1hMDm5V1EHC2N_...)
+**API Key**: Configured (<SUPERMEMORY_API_KEY>)
 **Container Tag**: `<nome progetto>`
 **User**: marco.sottana@gmail.com (Xot org)
 
@@ -100971,7 +100971,7 @@ Expected output:
 User:  marco.sottana@gmail.com
 Org:   Xot (BzH3Cugxk1hMDm5V1EHC2N)
 Plan:  free
-Auth:  api-key (sm_BzH3Cugxk1hMDm5V1EHC2N_Jr9N****)
+Auth:  api-key (<SUPERMEMORY_API_KEY>Jr9N****)
 ```
 
 ### Add Project Context
@@ -101132,7 +101132,7 @@ Located in `laravel/.mcp.json`:
     "command": "supermemory",
     "args": [],
     "env": {
-      "SUPERMEMORY_API_KEY": "sm_BzH3Cugxk1hMDm5V1EHC2N_..."
+      "SUPERMEMORY_API_KEY": "<SUPERMEMORY_API_KEY>"
     }
   }
 }
@@ -101142,14 +101142,14 @@ Located in `laravel/.mcp.json`:
 Located in `~/.supermemory/projects/-var-www-_bases-<nome repository>/config.json`:
 ```json
 {
-  "apiKey": "sm_BzH3Cugxk1hMDm5V1EHC2N_...",
+  "apiKey": "<SUPERMEMORY_API_KEY>",
   "containerTag": "laraxot"
 Located in `~/.supermemory/projects/-var-www-_bases-<nome repitory>/config.json`:
 ```
 
 ```json
 {
-  "apiKey": "sm_BzH3Cugxk1hMDm5V1EHC2N_...",
+  "apiKey": "<SUPERMEMORY_API_KEY>",
   "containerTag": "<nome progetto>"
 }
 ```
@@ -101261,11 +101261,11 @@ superseded_by: supermemory-quickstart.md
 
 **Project**: Notify Platform
 **Last Updated**: 2026-04-09
-**API Key**: Configured (sm_BzH3Cugxk1hMDm5V1EHC2N_...)
+**API Key**: Configured (<SUPERMEMORY_API_KEY>)
 **Container Tag**: `laraxot`
 **Project**: <nome progetto> Platform
 **Last Updated**: 2026-04-09
-**API Key**: Configured (sm_BzH3Cugxk1hMDm5V1EHC2N_...)
+**API Key**: Configured (<SUPERMEMORY_API_KEY>)
 **Container Tag**: `<nome progetto>`
 **User**: marco.sottana@gmail.com (Xot org)
 
@@ -101288,7 +101288,7 @@ Expected output:
 User:  marco.sottana@gmail.com
 Org:   Xot (BzH3Cugxk1hMDm5V1EHC2N)
 Plan:  free
-Auth:  api-key (sm_BzH3Cugxk1hMDm5V1EHC2N_Jr9N****)
+Auth:  api-key (<SUPERMEMORY_API_KEY>Jr9N****)
 ```
 
 ### Add Project Context
@@ -101449,7 +101449,7 @@ Located in `laravel/.mcp.json`:
     "command": "supermemory",
     "args": [],
     "env": {
-      "SUPERMEMORY_API_KEY": "sm_BzH3Cugxk1hMDm5V1EHC2N_..."
+      "SUPERMEMORY_API_KEY": "<SUPERMEMORY_API_KEY>"
     }
   }
 }
@@ -101459,14 +101459,14 @@ Located in `laravel/.mcp.json`:
 Located in `~/.supermemory/projects/-var-www-_bases-<nome repository>/config.json`:
 ```json
 {
-  "apiKey": "sm_BzH3Cugxk1hMDm5V1EHC2N_...",
+  "apiKey": "<SUPERMEMORY_API_KEY>",
   "containerTag": "laraxot"
 Located in `~/.supermemory/projects/-var-www-_bases-<nome repitory>/config.json`:
 ```
 
 ```json
 {
-  "apiKey": "sm_BzH3Cugxk1hMDm5V1EHC2N_...",
+  "apiKey": "<SUPERMEMORY_API_KEY>",
   "containerTag": "<nome progetto>"
 }
 ```
@@ -227253,11 +227253,11 @@ related:
 
 **Project**: Notify Platform
 **Last Updated**: 2026-04-09
-**API Key**: Configured (sm_BzH3Cugxk1hMDm5V1EHC2N_...)
+**API Key**: Configured (<SUPERMEMORY_API_KEY>)
 **Container Tag**: `laraxot`
 **Project**: <nome progetto> Platform
 **Last Updated**: 2026-04-09
-**API Key**: Configured (sm_BzH3Cugxk1hMDm5V1EHC2N_...)
+**API Key**: Configured (<SUPERMEMORY_API_KEY>)
 **Container Tag**: `<nome progetto>`
 **User**: marco.sottana@gmail.com (Xot org)
 
@@ -227279,7 +227279,7 @@ Expected output:
 User:  marco.sottana@gmail.com
 Org:   Xot (BzH3Cugxk1hMDm5V1EHC2N)
 Plan:  free
-Auth:  api-key (sm_BzH3Cugxk1hMDm5V1EHC2N_Jr9N****)
+Auth:  api-key (<SUPERMEMORY_API_KEY>Jr9N****)
 ```
 
 ### Add Project Context
@@ -227440,7 +227440,7 @@ Located in `laravel/.mcp.json`:
     "command": "supermemory",
     "args": [],
     "env": {
-      "SUPERMEMORY_API_KEY": "sm_BzH3Cugxk1hMDm5V1EHC2N_..."
+      "SUPERMEMORY_API_KEY": "<SUPERMEMORY_API_KEY>"
     }
   }
 }
@@ -227450,14 +227450,14 @@ Located in `laravel/.mcp.json`:
 Located in `~/.supermemory/projects/-var-www-_bases-<nome repository>/config.json`:
 ```json
 {
-  "apiKey": "sm_BzH3Cugxk1hMDm5V1EHC2N_...",
+  "apiKey": "<SUPERMEMORY_API_KEY>",
   "containerTag": "laraxot"
 Located in `~/.supermemory/projects/-var-www-_bases-<nome repitory>/config.json`:
 ```
 
 ```json
 {
-  "apiKey": "sm_BzH3Cugxk1hMDm5V1EHC2N_...",
+  "apiKey": "<SUPERMEMORY_API_KEY>",
   "containerTag": "<nome progetto>"
 }
 ```
@@ -248083,7 +248083,7 @@ $action->onQueue('whatsapp')->execute($data);
 
 
 tutorial
-https://medium.com/@snomanali1996/whatsapp-integration-with-laravel-using-twilio-api-9bd8ecd06dbf#id_token=eyJhbGciOiJSUzI1NiIsImtpZCI6ImEzYjc2MmY4NzFjZGIzYmFlMDA0NGM2NDk2MjJmYzEzOTZlZGEzZTMiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL2FjY291bnRzLmdvb2dsZS5jb20iLCJhenAiOiIyMTYyOTYwMzU4MzQtazFrNnFlMDYwczJ0cDJhMmphbTRsamRjbXMwMHN0dGcuYXBwcy5nb29nbGV1c2VyY29udGVudC5jb20iLCJhdWQiOiIyMTYyOTYwMzU4MzQtazFrNnFlMDYwczJ0cDJhMmphbTRsamRjbXMwMHN0dGcuYXBwcy5nb29nbGV1c2VyY29udGVudC5jb20iLCJzdWIiOiIxMTU5MDIwMjQzMjQ3MDkwMzIyMDkiLCJlbWFpbCI6Im1hcmNvLnNvdHRhbmFAZ21haWwuY29tIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsIm5iZiI6MTcxNTg0MzUyMSwibmFtZSI6Ik1hcmNvIFNvdHRhbmEiLCJwaWN0dXJlIjoiaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUYxbWNZSmp0S0lfazl5TUlfMFlTVlprMmxlWTdJMlBwV3ljNk1MR0I5N2h2MHA1dzI9czk2LWMiLCJnaXZlbl9uYW1lIjoiTWFyY28iLCJmYW1pbHlfbmFtZSI6IlNvdHRhbmEiLCJpYXQiOjE3MTU4NDM4MjEsImV4cCI6MTcxNTg0NzQyMSwianRpIjoiZjdiYjEwNDhhNTkwMWYzMWIwY2E4NDhmY2Q2Zjk1ZjhhY2FmZmUxMiJ9.KKOALFgLe1bPDydIwVMMKxm13eUptiYbadyytOc0bV2bdahDDsc-LUROZR3mIYvbheUcYChJNWkgK7ulHWnp4H36-FdNhKMrLuGIqU79jwEUwgJITYW9s7HJ6OxrTY5ieFJ3b8ituoAOHz8cSxmLOJt_XnnHpTSan_JUXe61In7nz72fX6dMBBv90KzNSZuTge2NqN3kply8qAFO7cDgxcMd11uy0-fVPBXNXIZGdj9wJhL2E0DOv9VjYcj1NHZov906NpyOB4c7siz0SaQHyD2IFUEi5Z5RGoEcsAqU7uhxylKv82rELgr7LHCSuuubtp-7a7eMMIfgJQDNrYoO9A
+https://medium.com/@snomanali1996/whatsapp-integration-with-laravel-using-twilio-api-9bd8ecd06dbf
 
 
 twilio - vonage

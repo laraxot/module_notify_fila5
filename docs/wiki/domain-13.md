@@ -3228,7 +3228,7 @@ Main config: `laravel/.mcp.json`
 # Required
 GITHUB_TOKEN=your_github_token
 CONTEXT7_API_KEY=your_context7_key
-SUPERMEMORY_API_KEY=sm_BzH3Cugxk1hMDm5V1EHC2N_...
+SUPERMEMORY_API_KEY=<SUPERMEMORY_API_KEY>
 
 # Optional
 DATABASE_URL=postgresql://...
@@ -49104,7 +49104,7 @@ Main config: `laravel/.mcp.json`
 # Required
 GITHUB_TOKEN=your_github_token
 CONTEXT7_API_KEY=your_context7_key
-SUPERMEMORY_API_KEY=sm_BzH3Cugxk1hMDm5V1EHC2N_...
+SUPERMEMORY_API_KEY=<SUPERMEMORY_API_KEY>
 
 # Optional
 DATABASE_URL=postgresql://...
@@ -49390,7 +49390,7 @@ Main config: `laravel/.mcp.json`
 # Required
 GITHUB_TOKEN=your_github_token
 CONTEXT7_API_KEY=your_context7_key
-SUPERMEMORY_API_KEY=sm_BzH3Cugxk1hMDm5V1EHC2N_...
+SUPERMEMORY_API_KEY=<SUPERMEMORY_API_KEY>
 
 # Optional
 DATABASE_URL=postgresql://...
@@ -62023,7 +62023,7 @@ status: draft
 - **User**: marco.sottana@gmail.com
 - **Org**: Xot
 - **Plan**: free
-- **API Key**: `sm_BzH3Cugxk1hMDm5V1EHC2N_Jr9NfJdUqxlnPe21yb9q7FtbYMevTsoPtKZJEfBqdP4i81z6aJA34SF32Gx3PUa9`
+- **API Key**: `<SUPERMEMORY_API_KEY>Jr9NfJdUqxlnPe21yb9q7FtbYMevTsoPtKZJEfBqdP4i81z6aJA34SF32Gx3PUa9`
 
 ### Active Container Tags
 | Tag | Docs | Memories | Last Activity |
@@ -62079,7 +62079,7 @@ supermemory tags
 
 ### Environment Variable
 ```bash
-export SUPERMEMORY_API_KEY="sm_BzH3Cugxk1hMDm5V1EHC2N_Jr9NfJdUqxlnPe21yb9q7FtbYMevTsoPtKZJEfBqdP4i81z6aJA34SF32Gx3PUa9"
+export SUPERMEMORY_API_KEY="<SUPERMEMORY_API_KEY>Jr9NfJdUqxlnPe21yb9q7FtbYMevTsoPtKZJEfBqdP4i81z6aJA34SF32Gx3PUa9"
 ```
 
 ## Links
@@ -70973,7 +70973,7 @@ Main config: `laravel/.mcp.json`
 # Required
 GITHUB_TOKEN=your_github_token
 CONTEXT7_API_KEY=your_context7_key
-SUPERMEMORY_API_KEY=sm_BzH3Cugxk1hMDm5V1EHC2N_...
+SUPERMEMORY_API_KEY=<SUPERMEMORY_API_KEY>
 
 # Optional
 DATABASE_URL=postgresql://...
@@ -75492,7 +75492,7 @@ Main config: `laravel/.mcp.json`
 # Required
 GITHUB_TOKEN=your_github_token
 CONTEXT7_API_KEY=your_context7_key
-SUPERMEMORY_API_KEY=sm_BzH3Cugxk1hMDm5V1EHC2N_...
+SUPERMEMORY_API_KEY=<SUPERMEMORY_API_KEY>
 
 # Optional
 DATABASE_URL=postgresql://...
@@ -75772,7 +75772,7 @@ Main config: `laravel/.mcp.json`
 # Required
 GITHUB_TOKEN=your_github_token
 CONTEXT7_API_KEY=your_context7_key
-SUPERMEMORY_API_KEY=sm_BzH3Cugxk1hMDm5V1EHC2N_...
+SUPERMEMORY_API_KEY=<SUPERMEMORY_API_KEY>
 
 # Optional
 DATABASE_URL=postgresql://...
