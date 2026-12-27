@@ -135,6 +135,33 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
+        'contact_type' => [
+            'label' => 'Contact type',
+        ],
+        'created_at' => [
+            'label' => 'Created at',
+        ],
+        'first_name' => [
+            'label' => 'First name',
+        ],
+        'id' => [
+            'label' => 'ID',
+        ],
+        'last_name' => [
+            'label' => 'Last name',
+        ],
+        'updated_at' => [
+            'label' => 'Updated at',
+        ],
+        'user_id' => [
+            'label' => 'User',
+        ],
+        'value' => [
+            'label' => 'Contact',
+        ],
+        'verified_at' => [
+            'label' => 'Verified at',
+        ],
     ],
     'actions' => [
         'test_notification' => [

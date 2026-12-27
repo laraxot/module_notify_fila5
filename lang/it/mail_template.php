@@ -292,7 +292,9 @@ return [
         'spam' => 'Segnalata come spam',
     ],
     'model' => [
-        'label' => 'mail template.model',
+        'label' => 'template email',
+        'plural' => 'Template email',
+        'create' => 'Nuovo template email',
     ],
     'label' => 'Template email',
     'plural_label' => 'Template email',

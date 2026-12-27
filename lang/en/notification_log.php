@@ -9,4 +9,9 @@ return [
         'icon' => 'heroicon-o-bell',
         'sort' => 73,
     ],
+    'model' => [
+        'label' => 'notification log',
+        'plural' => 'Notification logs',
+        'create' => 'New log',
+    ],
 ];

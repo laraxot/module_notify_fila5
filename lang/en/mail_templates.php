@@ -28,7 +28,7 @@ return [
             'label' => 'Name',
         ],
         'mailable' => [
-            'label' => 'Mail class',
+            'label' => 'Mailable',
         ],
         'slug' => [
             'label' => 'Slug',

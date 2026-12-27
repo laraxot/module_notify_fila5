@@ -196,7 +196,9 @@ return [
         ],
     ],
     'model' => [
-        'label' => 'Notification Theme',
+        'label' => 'notification theme',
+        'plural' => 'Notification themes',
+        'create' => 'New theme',
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',

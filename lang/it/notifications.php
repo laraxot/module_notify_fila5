@@ -28,33 +28,36 @@ return [
             'label' => 'Tipo',
         ],
         'notifiable_type' => [
-            'label' => 'notifiable_type',
+            'label' => 'Tipo destinatario',
         ],
         'notifiable_id' => [
-            'label' => 'notifiable_id',
+            'label' => 'ID destinatario',
         ],
         'notifiable' => [
             'name' => [
-                'label' => 'notifiable.name',
+                'label' => 'Destinatario',
             ],
         ],
         'data' => [
-            'label' => 'data',
+            'label' => 'Dati',
         ],
         'read_at' => [
             'label' => 'Letta il',
         ],
         'created_at' => [
-            'label' => 'created_at',
+            'label' => 'Creato il',
         ],
         'updated_at' => [
-            'label' => 'updated_at',
+            'label' => 'Modificato il',
         ],
         'is_read' => [
-            'label' => 'is_read',
+            'label' => 'Lette',
         ],
         'is_unread' => [
-            'label' => 'is_unread',
+            'label' => 'Da leggere',
+        ],
+        'id' => [
+            'label' => 'ID',
         ],
     ],
 ];
