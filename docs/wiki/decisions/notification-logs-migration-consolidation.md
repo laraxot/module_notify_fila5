@@ -77,3 +77,10 @@ factory, chiaramente non aggiornata dopo l'ultima evoluzione del model).
 
 1. Allineare `NotificationLogFactory::definition()` al `$fillable` reale del model.
 2. Verificare se `NotificationLogSeeder`/eventuali test usano la factory con lo schema vecchio.
+
+## Aggiornamento 2026-12-29 (#1321)
+
+Restano due migrazioni, una per tabella: `2026_12_16_140100` per `notification_logs` e `2026_12_24_150000` per
+`notification_types`. Le sei che avevano assorbito erano tornate con la sincronizzazione (#1311) e sono state tolte.
+Un database creato da zero ha le stesse colonne e gli stessi indici con e senza le sei. Nei database esistenti non
+cambia nulla: le righe già registrate nella tabella `migrations` restano.
