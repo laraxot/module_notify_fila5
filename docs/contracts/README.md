@@ -58,10 +58,10 @@ contratto nello stesso commit.
 
 ## Contratti
 
-54 contratti, uno per Action referenziata da un docblock `@contract`. L'inventario completo con classe e invarianti
+53 contratti, uno per Action referenziata da un docblock `@contract`. L'inventario completo con classe e invarianti
 e' in [index.md](index.md). Riepilogo per area:
 
-- **Orchestrazione e template** (11): `SendNotificationAction`, `SendNotificationToRecipientAction`, `NotificationManager`,
+- **Orchestrazione e template** (10): `SendNotificationAction`, `SendNotificationToRecipientAction`,
   `SendRecordNotificationAction`, `SendRecordsNotificationAction`, `SendAppointmentNotificationAction` (stub),
   `RenderNotificationTemplateStringAction`, `BuildMailMessageAction`, `DetermineSeasonalContentViewPathAction`,
   `NotifyTheme\Get`, `NotifyTheme\Attachment\Pdf`.
@@ -83,7 +83,7 @@ e' in [index.md](index.md). Riepilogo per area:
 
 ## Stato di copertura
 
-Contratti: 54 (uno per Action di `app/Actions` referenziata da un docblock `@contract`). Invarianti: 215, dimostrate da un test `->group('<ID>')`: 45 (alcune solo in parte, con «Limite noto» nella regola). Le altre 170 portano «— (non dimostrato)» nella colonna Group Pest.
+Contratti: 53 (uno per Action di `app/Actions` referenziata da un docblock `@contract`). Invarianti: 211, dimostrate da un test `->group('<ID>')`: 45 (alcune solo in parte, con «Limite noto» nella regola). Le altre 166 portano «— (non dimostrato)» nella colonna Group Pest.
 
 Prima del 2026-11-26 la colonna si chiamava «Verifica» e citava un file di test anche quando quel test controllava solo la struttura della classe (reflection: trait, namespace, firma); quei test non provano le regole, perciò le righe sono tornate «non dimostrato» e sono segnate con † nel Backlog test.
 

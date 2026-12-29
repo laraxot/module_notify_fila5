@@ -12,6 +12,7 @@ use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Str;
 use Modules\Notify\Actions\SendNotificationAction;
 use Modules\Notify\Database\Factories\NotificationTemplateFactory;
+use Modules\Notify\Exceptions\NotificationTemplateNotFoundException;
 use Modules\Notify\Models\Notification as NotificationModel;
 use Modules\Notify\Models\NotificationTemplate;
 use Modules\Notify\Notifications\GenericNotification;
@@ -167,3 +168,13 @@ test('send notification action stores the database notification for a real user 
     Assert::assertIsArray($payload);
     Assert::assertSame('welcome-template', $payload['template_code'] ?? null);
 });
+
+// NOTIFY-SEND-INV-1: template assente o inattivo -> eccezione di dominio, nessun invio.
+// Prova migrata da NotificationManagerTest alla rimozione del wrapper senza chiamanti:
+// l'eccezione nasce qui, nell'unico punto che risolve il template (#103, #112).
+test('send notification action throws domain exception when template not found', function (): void {
+    $recipient = makeDummySendNotificationRecipient();
+
+    expect(fn () => app(SendNotificationAction::class)->handle($recipient, 'invalid_template'))
+        ->toThrow(NotificationTemplateNotFoundException::class, 'Template invalid_template non trovato o non attivo');
+})->group('NOTIFY-SEND-INV-1');

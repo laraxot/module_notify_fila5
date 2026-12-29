@@ -19,7 +19,6 @@ Contratti di comportamento delle operazioni di questo dominio, uno per sezione, 
 - [EsendexSendAction](#esendex-send-action-f4ebdc8b26) · `contracts/esendex-send-action.md` · stato accepted
 - [NetfunSendAction](#netfun-send-action-ac627fd5c6) · `contracts/netfun-send-action.md` · stato accepted
 - [NormalizePhoneNumberAction](#normalize-phone-number-action-588653f429) · `contracts/normalize-phone-number-action.md` · stato accepted
-- [NotificationManager](#notification-manager-3fc72d1c2a) · `contracts/notification-manager.md` · stato accepted
 - [RenderNotificationTemplateStringAction](#render-notification-template-string-action-9f85d2dbbd) · `contracts/render-notification-template-string-action.md` · stato accepted
 - [SendAppointmentNotificationAction](#send-appointment-notification-action-359cd1b1bd) · `contracts/send-appointment-notification-action.md` · stato accepted
 - [SendNotificationAction](#send-notification-action-e9fe2738ed) · `contracts/send-notification-action.md` · stato accepted
@@ -330,72 +329,6 @@ in formato E.164 grezzo, con prefisso `+39` di default per i numeri locali.
   (rimuove zeri iniziali, prefisso 39 se non internazionale).
 
 
-<a id="notification-manager-3fc72d1c2a"></a>
-
-## NotificationManager
-
-Fonte `contracts/notification-manager.md` · stato accepted
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Contratto — NotificationManager"
-action: "Modules\\Notify\\Actions\\NotificationManager"
-module: Notify
-status: accepted
-tags: [contract, action, notify, orchestrazione, template]
-created: 2026-11-26
-updated: 2026-11-26
-~~~
-
-</details>
-
-Contratto di comportamento (regola: `Modules/Xot/docs/adr/rules/action-behavioral-contract.md`).
-Sorgente: `app/Actions/NotificationManager.php`. Facade di convenienza sopra
-`SendNotificationAction`: non risolve piu' il template da se' (una sola query, nell'Action).
-
-### Input
-
-- `Model $recipient`: destinatario Eloquent.
-- `string $templateCode`: `code` di un `NotificationTemplate` attivo.
-- `array $data`: dati per il template.
-- `list<string> $channels`: canali; vuoto = quelli del template.
-- `array $options`: opzioni di invio.
-
-`sendMultiple()` accetta `array<int, Model> $recipients` oltre agli stessi parametri.
-
-### Output
-
-- `send()`/`execute()`: il `Notification` persistito dal canale `database` o `null`
-  (template soppresso da `shouldSend` o nessun record).
-- `sendMultiple()`: `list<Notification>` coi soli invii che hanno prodotto un record;
-  i non-`Model` in input sono ignorati in silenzio.
-
-### Invarianti
-
-| ID | Regola | Group Pest |
-|---|---|---|
-| NOTIFY-MANAGER-INV-1 | La risoluzione del template avviene una volta sola, dentro `SendNotificationAction`: `NotificationManager` non esegue query sul template. | — (non dimostrato) |
-| NOTIFY-MANAGER-INV-2 | `execute()` e' delega esatta di `send()` con gli stessi argomenti (entry point QueueableAction). | — (non dimostrato) |
-| NOTIFY-MANAGER-INV-3 | `sendMultiple()` non si ferma su un destinatario fallito: continua con i restanti e raccoglie solo i `Notification` prodotti. | — (non dimostrato) |
-| NOTIFY-MANAGER-INV-4 | I metodi di sola lettura (`getTemplate`, `getTemplatesByCategory`, `getTemplatesByChannel`) filtrano sempre `is_active = true`. | — (non dimostrato) |
-
-### Effetti collaterali
-
-- Quelli di `SendNotificationAction` per ogni destinatario (invii, insert `notifications`, log).
-
-### Errori
-
-- `NotificationTemplateNotFoundException` (da `SendNotificationAction`) se il template manca o e' inattivo.
-- Le eccezioni per-canale restano dentro `SendNotificationAction` (loggate, non rilanciate).
-
-### Non fa
-
-- Non invia da solo: orchestra `SendNotificationAction`.
-- Non aggrega statistiche: `getTemplateStats()`/`getRecipientStats()` sono stati rimossi.
-- Non valida i destinatari di `sendMultiple()` oltre al check `instanceof Model`.
-
-
 <a id="render-notification-template-string-action-9f85d2dbbd"></a>
 
 ## RenderNotificationTemplateStringAction
@@ -538,7 +471,7 @@ updated: 2026-11-26
 
 Contratto di comportamento (regola: `Modules/Xot/docs/adr/rules/action-behavioral-contract.md`).
 Sorgente: `app/Actions/SendNotificationAction.php`. Unico orchestratore di invio da template su piu'
-canali (`mail`, `database`, `sms`); `NotificationManager` e i consumer lo delegano a lui.
+canali (`mail`, `database`, `sms`); i consumer lo delegano a lui.
 
 ### Input
 
@@ -558,7 +491,7 @@ canali (`mail`, `database`, `sms`); `NotificationManager` e i consumer lo delega
 
 | ID | Regola | Group Pest |
 |---|---|---|
-| NOTIFY-SEND-INV-1 | Il template si risolve per `code` + `is_active = true`; se assente o inattivo parte `NotificationTemplateNotFoundException` e non si invia nulla. Limite noto: provato il template assente (`NotificationManagerTest`, classe e messaggio); il caso `is_active = false` non è coperto. | NOTIFY-SEND-INV-1 |
+| NOTIFY-SEND-INV-1 | Il template si risolve per `code` + `is_active = true`; se assente o inattivo parte `NotificationTemplateNotFoundException` e non si invia nulla. Limite noto: provato il template assente (`SendNotificationActionTest`, classe e messaggio); il caso `is_active = false` non è coperto. | NOTIFY-SEND-INV-1 |
 | NOTIFY-SEND-INV-2 | Se `NotificationTemplate::shouldSend($data)` e' falso l'Action ritorna `null` senza toccare nessun canale. Limite noto: `SendNotificationActionTest` («returns false when template should not send») si aspetta `false` ma l'Action ritorna `null`: il test è obsoleto e non prova la regola. | — (non dimostrato) |
 | NOTIFY-SEND-INV-3 | Un canale che fallisce non interrompe gli altri: l'eccezione e' loggata (`Log::error`) e il ciclo continua. | — (non dimostrato) |
 | NOTIFY-SEND-INV-4 | Canale sconosciuto: `sendViaChannel` lancia `Exception("Canale X non supportato")`, catturata e loggata come INV-3. | — (non dimostrato) |

@@ -23,7 +23,6 @@ ID `NOTIFY-<AREA>-INV-N`; i gruppi Pest esistono per 45 invarianti su 215
 |---|---|---|---|
 | Invio da template multi-canale | [send-notification-action](operazioni-generali.md#send-notification-action-e9fe2738ed) | `Actions\SendNotificationAction` | NOTIFY-SEND-INV-1..5 |
 | Invio a email arbitraria | [send-notification-to-recipient-action](operazioni-generali.md#send-notification-to-recipient-action-ec2fe8628d) | `Actions\SendNotificationToRecipientAction` | NOTIFY-RECIPIENT-INV-1..4 |
-| Facade orchestrazione | [notification-manager](operazioni-generali.md#notification-manager-3fc72d1c2a) | `Actions\NotificationManager` | NOTIFY-MANAGER-INV-1..4 |
 | Notifica a un record | [send-record-notification-action](operazioni-generali.md#send-record-notification-action-51561ec436) | `Actions\SendRecordNotificationAction` | NOTIFY-RECORD-INV-1..4 |
 | Notifica bulk a record | [send-records-notification-action](operazioni-generali.md#send-records-notification-action-8d420014f6) | `Actions\SendRecordsNotificationAction` | NOTIFY-BULK-INV-1..5 |
 | Notifica appuntamento (stub) | [send-appointment-notification-action](operazioni-generali.md#send-appointment-notification-action-359cd1b1bd) | `Actions\SendAppointmentNotificationAction` | NOTIFY-APPT-INV-1..3 |

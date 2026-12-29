@@ -9,7 +9,7 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Process;
 use Mockery;
-use Modules\Notify\Actions\NotificationManager;
+use Modules\Notify\Actions\SendNotificationAction;
 use Modules\Notify\Exceptions\NotificationTemplateNotFoundException;
 use Modules\Notify\Filament\Clusters\Test\Pages\SendEmail;
 use Modules\Notify\Filament\Clusters\Test\Pages\SendPushNotification;
@@ -96,21 +96,22 @@ describe('Notify coverage 100 — final sweep', function (): void {
         }
     });
 
-    test('NotificationManager send paths con Http fake', function (): void {
+    test('SendNotificationAction send paths con Http fake', function (): void {
         Http::fake(['*' => Http::response(['ok' => true], 200)]);
         config([
             'notify.default_channel' => 'mail',
             'notify.channels.mail.driver' => 'log']);
 
-        $manager = new NotificationManager;
+        $action = new SendNotificationAction;
         $recipient = new class extends Model
         {
             protected $guarded = [];
         };
 
-        // Messaggio e tipo vengono ora dall'unico punto che risolve il template,
-        // cioe' SendNotificationAction (base_quaeris_fila5#103, #112).
-        expect(fn () => $manager->send($recipient, 'missing-template-code'))
+        // Messaggio e tipo vengono dall'unico punto che risolve il template,
+        // cioe' SendNotificationAction (base_quaeris_fila5#103, #112); il wrapper
+        // NotificationManager, senza chiamanti, e' stato rimosso.
+        expect(fn () => $action->handle($recipient, 'missing-template-code'))
             ->toThrow(NotificationTemplateNotFoundException::class, 'Template missing-template-code non trovato o non attivo');
     });
 });

@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Notifications\Notifiable;
 use Illuminate\Support\Facades\Http;
 use Mockery;
-use Modules\Notify\Actions\NotificationManager as NotificationManagerAction;
+use Modules\Notify\Actions\SendNotificationAction;
 use Modules\Notify\Actions\SMS\SendAgiletelecomSMSAction;
 use Modules\Notify\Actions\SMS\SendAgiletelecomSMSv1Action;
 use Modules\Notify\Actions\SMS\SendAgiletelecomSMSv2Action;
@@ -51,7 +51,7 @@ describe('Notify zero-coverage actions boost', function (): void {
         }
     });
 
-    test('notification manager action throws when template missing', function (): void {
+    test('send notification action throws when template missing', function (): void {
         $recipient = new class extends Model
         {
             use Notifiable;
@@ -60,7 +60,7 @@ describe('Notify zero-coverage actions boost', function (): void {
         };
 
         try {
-            app(NotificationManagerAction::class)->send($recipient, 'missing-template-code');
+            app(SendNotificationAction::class)->handle($recipient, 'missing-template-code');
             Assert::fail('Expected exception for missing template');
         } catch (\Throwable $e) {
             Assert::assertStringContainsString('Template', $e->getMessage());
