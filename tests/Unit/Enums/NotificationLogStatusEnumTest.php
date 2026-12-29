@@ -30,7 +30,7 @@ test('it returns expected label color and icon', function () {
         Assert::assertNotSame('', $case->getLabel());
         Assert::assertStringNotContainsString('fix:', $case->getLabel());
         Assert::assertContains($case->getColor(), ['gray', 'warning', 'info', 'success', 'danger']);
-        Assert::assertStringStartsWith('heroicon-', $case->getIcon());
+        Assert::assertStringStartsWith('heroicon-', (string) $case->getIcon());
     }
 });
 

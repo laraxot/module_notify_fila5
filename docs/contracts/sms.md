@@ -230,7 +230,7 @@ JSON (`/services/sms/send`) — variante corrente, usata da `SendAgiletelecomSMS
 
 | ID | Regola | Group Pest |
 |---|---|---|
-| NOTIFY-AGILEV2-INV-1 | Endpoint da `sms.drivers.agiletelecom.endpoint` (`AGILETELECOM_API_URL`), POST JSON via `Http` facade. | `tests/Feature/ProviderSendDetailsTest.php` |
+| NOTIFY-AGILEV2-INV-1 | Endpoint da `sms.drivers.agiletelecom.endpoint` (`AGILETELECOM_API_URL`), POST JSON via `Http` facade. | NOTIFY-AGILEV2-INV-1 |
 | NOTIFY-AGILEV2-INV-2 | Payload: `messages[0].destinations=[normalized]`, `sender` da config, `body` = `SmsData->body`. | — (non dimostrato) |
 | NOTIFY-AGILEV2-INV-3 | `smsNUMBER` normalizzato da `SMS\NormalizePhoneNumberAction` prima dell'invio. | — (non dimostrato) |
 | NOTIFY-AGILEV2-INV-4 | Header auth e timeout vengono da `AgiletelecomData` (`getAuthHeaders()`, `timeout`). | — (non dimostrato) |
@@ -289,9 +289,9 @@ Sorgente: `app/Actions/SMS/SendGammuSMSAction.php`. Invio SMS via Gammu CLI
 |---|---|---|
 | NOTIFY-GAMMU-INV-1 | `path` o `config` Gammu mancanti → `Exception` nel costruttore (l'Action non si costruisce). | — (non dimostrato) |
 | NOTIFY-GAMMU-INV-2 | Il numero e' normalizzato a `+39...`/`+...` (stessa regola di NetfunSendAction: `00`→`+39`, senza `+`→`+39`). | — (non dimostrato) |
-| NOTIFY-GAMMU-INV-3 | Il body passa dallo standard input, mai sulla riga di comando: `-text` vuole il testo e con un file inviava il suo percorso. | `tests/Feature/ProviderSendDetailsTest.php` |
-| NOTIFY-GAMMU-INV-4 | `-autolen <byte del testo>` divide i testi lunghi in piu' SMS e sceglie la codifica; `LC_ALL=C.UTF-8` conserva gli accenti. | `tests/Feature/ProviderSendDetailsTest.php` |
-| NOTIFY-GAMMU-INV-5 | `Process::isSuccessful()` falso → `Exception('Gammu error: ...')` con stderr. | `tests/Feature/ProviderSendDetailsTest.php` |
+| NOTIFY-GAMMU-INV-3 | Il body passa dallo standard input, mai sulla riga di comando: `-text` vuole il testo e con un file inviava il suo percorso. | NOTIFY-GAMMU-INV-3 |
+| NOTIFY-GAMMU-INV-4 | `-autolen <byte del testo>` divide i testi lunghi in piu' SMS e sceglie la codifica; `LC_ALL=C.UTF-8` conserva gli accenti. | NOTIFY-GAMMU-INV-4 |
+| NOTIFY-GAMMU-INV-5 | `Process::isSuccessful()` falso → `Exception('Gammu error: ...')` con stderr. | NOTIFY-GAMMU-INV-5 |
 
 ### Effetti collaterali
 

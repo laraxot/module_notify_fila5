@@ -14,7 +14,7 @@ uses(TestCase::class);
 it('crea una notifica con la factory e la rilegge dal database', function (): void {
     $notification = Notification::factory()->create();
 
-    $stored = Notification::query()->find($notification->getKey());
+    $stored = Notification::query()->whereKey($notification->getKey())->first();
 
     expect($stored)->toBeInstanceOf(Notification::class)
         ->and($stored?->id)->toBe($notification->id)

@@ -57,7 +57,7 @@ test('Gammu riceve il testo, non il percorso di un file, e fuori dalla riga di c
         resetSmsData(GammuData::class);
         array_map(static fn (string $file) => unlink($file), [$script, $script.'.args', $script.'.text']);
     }
-});
+})->group('NOTIFY-GAMMU-INV-3', 'NOTIFY-GAMMU-INV-4', 'NOTIFY-GAMMU-INV-5');
 
 test('Agile Telecom usa l\'indirizzo della configurazione', function (): void {
     config(['sms.drivers.agiletelecom' => [
@@ -70,7 +70,7 @@ test('Agile Telecom usa l\'indirizzo della configurazione', function (): void {
     resetSmsData(AgiletelecomData::class);
 
     Http::assertSentCount(1);
-});
+})->group('NOTIFY-AGILEV2-INV-1');
 
 test('il token di Telegram non compare negli errori', function (TelegramDriverEnum $driver): void {
     // Porta 9 locale: connessione rifiutata, l'errore di Guzzle contiene l'indirizzo.
