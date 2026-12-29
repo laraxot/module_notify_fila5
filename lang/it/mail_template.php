@@ -293,6 +293,8 @@ return [
     ],
     'model' => [
         'label' => 'Modello email',
+        'plural' => 'Template email',
+        'create' => 'Nuovo template email',
     ],
     'label' => 'Modello email',
     'plural_label' => 'Modelli email',

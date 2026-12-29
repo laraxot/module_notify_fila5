@@ -203,6 +203,8 @@ return [
     ],
     'model' => [
         'label' => 'E-Mail-Vorlage',
+        'plural' => 'E-Mail-Vorlagen',
+        'create' => 'Neue E-Mail-Vorlage',
     ],
     'label' => 'E-Mail-Vorlage',
     'plural_label' => 'E-Mail-Vorlagen',

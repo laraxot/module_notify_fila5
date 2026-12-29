@@ -16,4 +16,9 @@ return [
             'label' => 'Create logged send',
         ],
     ],
+    'model' => [
+        'label' => 'notification log',
+        'plural' => 'Notification logs',
+        'create' => 'New log',
+    ],
 ];

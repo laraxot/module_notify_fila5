@@ -101,4 +101,9 @@ return [
     ],
     'label' => 'Notification template',
     'plural_label' => 'Notification templates',
+    'model' => [
+        'label' => 'notification template',
+        'plural' => 'Notification templates',
+        'create' => 'New notification template',
+    ],
 ];

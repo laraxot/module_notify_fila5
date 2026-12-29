@@ -59,6 +59,9 @@ return [
         'is_unread' => [
             'label' => 'Non letto',
         ],
+        'id' => [
+            'label' => 'ID',
+        ],
     ],
     'table' => [
         'empty_heading' => 'Nessuna notifica',

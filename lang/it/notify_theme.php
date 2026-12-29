@@ -216,6 +216,8 @@ return [
     ],
     'model' => [
         'label' => 'Tema di notifica',
+        'plural' => 'Temi delle notifiche',
+        'create' => 'Nuovo tema',
     ],
     'label' => 'Tema di notifica',
     'plural_label' => 'Temi di notifica',

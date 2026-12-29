@@ -159,6 +159,39 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
+        'created_at' => [
+            'label' => 'Created at',
+        ],
+        'from_email' => [
+            'label' => 'Sender',
+        ],
+        'id' => [
+            'label' => 'ID',
+        ],
+        'lang' => [
+            'label' => 'Language',
+        ],
+        'logo_src' => [
+            'label' => 'Logo',
+        ],
+        'post_id' => [
+            'label' => 'Content ID',
+        ],
+        'post_type' => [
+            'label' => 'Content type',
+        ],
+        'subject' => [
+            'label' => 'Subject',
+        ],
+        'theme' => [
+            'label' => 'Theme',
+        ],
+        'type' => [
+            'label' => 'Type',
+        ],
+        'updated_at' => [
+            'label' => 'Updated at',
+        ],
     ],
     'actions' => [
         'preview' => [

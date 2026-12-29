@@ -225,4 +225,9 @@ return [
     ],
     'label' => 'Benachrichtigung',
     'plural_label' => 'Benachrichtigungen',
+    'model' => [
+        'label' => 'Benachrichtigung',
+        'plural' => 'Benachrichtigungen',
+        'create' => 'Neue Benachrichtigung',
+    ],
 ];

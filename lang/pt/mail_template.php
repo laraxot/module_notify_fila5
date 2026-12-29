@@ -276,6 +276,8 @@ return [
     ],
     'model' => [
         'label' => 'modelo de e-mail',
+        'plural' => 'Modelos de e-mail',
+        'create' => 'Novo modelo de e-mail',
     ],
     'label' => 'Modelo de e-mail',
     'plural_label' => 'Modelos de e-mail',

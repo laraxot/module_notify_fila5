@@ -165,6 +165,9 @@ return [
         'inactive' => [
             'label' => 'Non attivo',
         ],
+        'id' => [
+            'label' => 'ID',
+        ],
     ],
     'actions' => [
         'test_notification' => [

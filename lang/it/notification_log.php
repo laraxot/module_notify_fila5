@@ -25,4 +25,9 @@ return [
     ],
     'label' => 'Invio registrato',
     'plural_label' => 'Registro invii',
+    'model' => [
+        'label' => 'log notifica',
+        'plural' => 'Log delle notifiche',
+        'create' => 'Nuovo log',
+    ],
 ];

@@ -276,6 +276,8 @@ return [
     ],
     'model' => [
         'label' => 'plantilla de correo',
+        'plural' => 'Plantillas de correo',
+        'create' => 'Nueva plantilla de correo',
     ],
     'label' => 'Plantilla de correo',
     'plural_label' => 'Plantillas de correo',

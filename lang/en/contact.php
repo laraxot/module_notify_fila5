@@ -249,4 +249,9 @@ return [
     ],
     'label' => 'Contact',
     'plural_label' => 'Contacts',
+    'model' => [
+        'label' => 'contact',
+        'plural' => 'Contacts',
+        'create' => 'New contact',
+    ],
 ];

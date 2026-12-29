@@ -342,6 +342,8 @@ return [
     ],
     'model' => [
         'label' => 'Email template',
+        'plural' => 'Email templates',
+        'create' => 'New email template',
     ],
     'label' => 'Email template',
     'plural_label' => 'Email templates',

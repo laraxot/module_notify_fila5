@@ -198,6 +198,8 @@ return [
     ],
     'model' => [
         'label' => 'Notification theme',
+        'plural' => 'Notification themes',
+        'create' => 'New theme',
     ],
     'label' => 'Notification theme',
     'plural_label' => 'Notification themes',

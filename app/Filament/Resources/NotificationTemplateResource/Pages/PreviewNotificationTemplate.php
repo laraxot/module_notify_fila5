@@ -13,6 +13,8 @@ use Webmozart\Assert\Assert;
  * Preview page for a Notify notification template.
  *
  * @see docs/wiki/reference/raccolta-funzionalita.md#notification-channels-implementation-b940b0b8cc
+ *
+ * @see Modules/Notify/docs/admin-panel-pages.md
  */
 class PreviewNotificationTemplate extends XotBaseResourcePage
 {
@@ -20,6 +22,8 @@ class PreviewNotificationTemplate extends XotBaseResourcePage
 
     /**
      * Le pagine su misura devono risolvere il record da sole: senza, Filament risponde 404 a ogni anteprima.
+     *
+     * @see Modules/Notify/docs/admin-panel-pages.md
      */
     public function mount(int|string $record): void
     {

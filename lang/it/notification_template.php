@@ -114,4 +114,9 @@ return [
     ],
     'label' => 'Modello di notifica',
     'plural_label' => 'Modelli di notifica',
+    'model' => [
+        'label' => 'template notifica',
+        'plural' => 'Template delle notifiche',
+        'create' => 'Nuovo template notifica',
+    ],
 ];

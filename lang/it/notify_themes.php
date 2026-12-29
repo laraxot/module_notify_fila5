@@ -189,6 +189,9 @@ return [
         'updated_at' => [
             'label' => 'Aggiornato il',
         ],
+        'id' => [
+            'label' => 'ID',
+        ],
     ],
     'actions' => [
         'preview' => [
