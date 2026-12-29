@@ -12,10 +12,6 @@ use Modules\Notify\Models\Contracts\SmsActionContract;
 use Spatie\QueueableAction\QueueableAction;
 use Symfony\Component\Process\Process;
 
-use function Safe\file_put_contents;
-use function Safe\tempnam;
-use function Safe\unlink;
-
 /**
  * @see docs/contracts/sms.md
  *
@@ -74,11 +70,10 @@ final class SendGammuSMSAction implements SmsActionContract
             $to = '+39'.$to;
         }
 
-        // Prepara il messaggio per Gammu
-        $tempFile = tempnam(sys_get_temp_dir(), 'sms_');
-        file_put_contents($tempFile, $smsData->body);
-
-        // Esegue il comando Gammu per inviare l'SMS
+        // Il testo passa dallo standard input: `-text` vuole il testo, non un file, e ogni SMS arrivava con scritto
+        // `/tmp/sms_...`. Sulla riga di comando lo leggerebbe chiunque veda i processi della macchina.
+        // `-autolen` divide i testi lunghi in piu' SMS e sceglie da solo la codifica. Il numero e' un tetto in unita'
+        // UTF-16, dove un'emoji vale due: i byte non sono mai meno, i caratteri si' e il testo perdeva la fine.
         $process = new Process([
             $this->gammuData->getPath(),
             '-c',
@@ -86,16 +81,14 @@ final class SendGammuSMSAction implements SmsActionContract
             'sendsms',
             'TEXT',
             $to,
-            '-text',
-            $tempFile]);
+            '-autolen',
+            (string) max(1, strlen($smsData->body)),
+        ], null, ['LC_ALL' => 'C.UTF-8'], $smsData->body);
 
         $process->setTimeout($this->gammuData->getTimeout());
 
         try {
             $process->run();
-
-            // Rimuove il file temporaneo
-            unlink($tempFile);
 
             if (! $process->isSuccessful()) {
                 throw new Exception('Gammu error: '.$process->getErrorOutput());
@@ -108,9 +101,6 @@ final class SendGammuSMSAction implements SmsActionContract
 
             return $this->vars;
         } catch (Exception $exception) {
-            // Rimuove il file temporaneo in caso di errore
-            unlink($tempFile);
-
             throw new Exception(
                 $exception->getMessage().'['.__LINE__.']['.class_basename($this).']',
                 $exception->getCode(),

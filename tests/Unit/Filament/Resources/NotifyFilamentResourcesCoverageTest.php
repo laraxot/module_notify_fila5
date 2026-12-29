@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Modules\Notify\Tests\Unit\Filament\Resources;
 
 use Filament\Actions\Action;
+use Filament\Actions\ActionGroup;
 use Filament\Actions\DeleteAction;
 use Filament\Forms\Components\DateTimePicker;
 use Filament\Forms\Components\RichEditor;
@@ -68,8 +69,10 @@ test('edit contact page exposes delete header action', function (): void {
     $page = makeEditContactTestProxy();
     $actions = XotBasePest::assertArray($page->exposedHeaderActions());
 
-    Assert::assertArrayHasKey('delete', $actions);
-    Assert::assertInstanceOf(DeleteAction::class, $actions['delete']);
+    // "Elimina" sta nel menu "⋮" (XotBaseEditRecord).
+    $menu = $actions['more'] ?? null;
+    Assert::assertInstanceOf(ActionGroup::class, $menu);
+    Assert::assertNotEmpty(array_filter($menu->getActions(), static fn (mixed $action): bool => $action instanceof DeleteAction));
 });
 
 test('list contacts page exposes expected table columns', function (): void {

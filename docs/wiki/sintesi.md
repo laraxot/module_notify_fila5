@@ -116,7 +116,8 @@ L'enum è l'unico elenco dei driver: un driver nuovo è un `case` con la sua Act
   sbagliata il valore è nullo e il webhook risponde 401 a tutti.
 - `laravel/config/notify-env.php`, citato dall'ADR 0002, in Quaeris non esiste. Restano perciò vuoti i segreti dei webhook
   WhatsApp ed email, che rispondono sempre 403, e la chiave YCloud. Gli altri fornitori WhatsApp e Telegram leggono
-  `services.*`.
+  `services.*`: le voci stanno in `laravel/config/services.php`, le variabili `.env` sono quelle nominate dall'errore.
+- Telegram e Slack portano il segreto nell'indirizzo, e Guzzle scrive l'indirizzo negli errori: va tolto prima di mostrarli.
 - I due modi di scrivere un segnaposto non sono intercambiabili: `##chiave##` nei temi, `{{ chiave }}` nei modelli di email.
 
 Molte invarianti dei contratti portano la dicitura «non dimostrato»: descrivono il codice, ma nessun test le prova.

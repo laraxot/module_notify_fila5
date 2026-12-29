@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Notify\Tests\Unit\Filament\Resources;
 
+use Filament\Actions\ActionGroup;
 use Filament\Actions\DeleteAction;
 use Filament\Forms\Components\RichEditor;
 use Filament\Forms\Components\Select;
@@ -56,8 +57,10 @@ test('edit notify theme page exposes delete header action', function (): void {
     $page = makeEditNotifyThemeTestProxy();
     $actions = $page->exposedHeaderActions();
 
-    Assert::assertArrayHasKey('delete', $actions);
-    Assert::assertInstanceOf(DeleteAction::class, $actions['delete']);
+    // "Elimina" sta nel menu "⋮" (XotBaseEditRecord).
+    $menu = $actions['more'] ?? null;
+    Assert::assertInstanceOf(ActionGroup::class, $menu);
+    Assert::assertNotEmpty(array_filter($menu->getActions(), static fn (mixed $action): bool => $action instanceof DeleteAction));
 });
 
 test('list notify themes columns are configured', function (): void {

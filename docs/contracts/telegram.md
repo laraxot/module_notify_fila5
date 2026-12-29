@@ -70,7 +70,8 @@ diretto alla Bot API — **non** usa la libreria BotMan, nonostante il nome.
 ### Errori
 
 - `Exception`: token mancante.
-- HTTP errors → `success=false` (non rilanciati).
+- Errori 4xx → `success=false` (non rilanciati).
+- Rete assente o 5xx → `RuntimeException` senza il token (`HidesTelegramToken`, `tests/Feature/ProviderSendDetailsTest.php`).
 
 ### Non fa
 
@@ -129,7 +130,8 @@ diretto alla Bot API — **non** usa la libreria Nutgram, nonostante il nome.
 ### Errori
 
 - `Exception`: token mancante.
-- HTTP errors → `success=false`.
+- Errori 4xx → `success=false` (non rilanciati).
+- Rete assente o 5xx → `RuntimeException` senza il token (`HidesTelegramToken`, `tests/Feature/ProviderSendDetailsTest.php`).
 
 ### Non fa
 

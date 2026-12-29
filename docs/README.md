@@ -1,55 +1,64 @@
-# Documentazione — indice canonico
+---
+title: "Documentazione Notify"
+type: index
+module: Notify
+updated: 2026-12-29
+qmd: "notify documentazione indice manuali adr contratti raccolte"
+---
 
-Regola: `docs/` ha al massimo 100 file `.md` ricorsivi e 10 sottocartelle ricorsive; `docs/manuals/` ha un manuale per ogni tipo di utente reale piu' l'ospite non loggato (`guest.md`). Guard in `scripts/` (check-docs-cap / guard-docs-count). Mappa sorgente->destinazione e cancellazioni: `consolidation-manifest.json`.
+# Documentazione Notify
 
-## Manuali per utente reale e guest
+Modulo per email, SMS, messaggi e notifiche. Limite: 100 file `.md` in tutta la cartella.
 
-- [manuals/README.md](manuals/README.md)
-- [manuals/admin.md](manuals/admin.md)
-- [manuals/configurazione-provider-email.md](manuals/configurazione-provider-email.md)
-- [manuals/guest.md](manuals/guest.md)
-- [manuals/manuale-mailtrap.md](manuals/manuale-mailtrap.md)
-- [manuals/natale-2026-layout-email.md](manuals/natale-2026-layout-email.md)
-- [manuals/superadmin.md](manuals/superadmin.md)
-- [manuals/user.md](manuals/user.md)
+## Da dove partire
 
-## Wiki consolidata (lossless, con provenienza)
+- [Manuale: pannello, ruoli, problemi](manuals/index.md)
+- [Manuale completo con schermate](manuals/manuale-utente.md)
+- [Il modulo in breve: decisioni, regole, trappole](wiki/sintesi.md)
+- [Indice storico](00-index.md)
+- [Indice per argomento](index.md)
+- [Pagine interne del pannello](admin-panel-pages.md)
+- [Factory dei modelli](factories.md)
+- [Decisioni (ADR)](adr/README.md)
+- [Contratti](contracts/README.md)
 
-- [wiki/architecture-01.md](wiki/architecture-01.md) (64 fonti)
-- [wiki/architecture-02.md](wiki/architecture-02.md) (24 fonti)
-- [wiki/contracts-01.md](wiki/contracts-01.md) (68 fonti)
-- [wiki/decisions-01.md](wiki/decisions-01.md) (13 fonti)
-- [wiki/domain-01.md](wiki/domain-01.md) (35 fonti)
-- [wiki/domain-02.md](wiki/domain-02.md) (1 fonti)
-- [wiki/domain-03.md](wiki/domain-03.md) (82 fonti)
-- [wiki/domain-04.md](wiki/domain-04.md) (62 fonti)
-- [wiki/domain-05.md](wiki/domain-05.md) (66 fonti)
-- [wiki/domain-06.md](wiki/domain-06.md) (42 fonti)
-- [wiki/domain-07.md](wiki/domain-07.md) (66 fonti)
-- [wiki/domain-08.md](wiki/domain-08.md) (1 fonti)
-- [wiki/domain-09.md](wiki/domain-09.md) (1 fonti)
-- [wiki/domain-10.md](wiki/domain-10.md) (1 fonti)
-- [wiki/domain-11.md](wiki/domain-11.md) (1 fonti)
-- [wiki/domain-12.md](wiki/domain-12.md) (1 fonti)
-- [wiki/domain-13.md](wiki/domain-13.md) (1 fonti)
-- [wiki/domain-14.md](wiki/domain-14.md) (15 fonti)
-- [wiki/integrations-01.md](wiki/integrations-01.md) (64 fonti)
-- [wiki/integrations-02.md](wiki/integrations-02.md) (64 fonti)
-- [wiki/integrations-03.md](wiki/integrations-03.md) (96 fonti)
-- [wiki/integrations-04.md](wiki/integrations-04.md) (95 fonti)
-- [wiki/integrations-05.md](wiki/integrations-05.md) (92 fonti)
-- [wiki/integrations-06.md](wiki/integrations-06.md) (1 fonti)
-- [wiki/integrations-07.md](wiki/integrations-07.md) (5 fonti)
-- [wiki/integrations-08.md](wiki/integrations-08.md) (4 fonti)
-- [wiki/integrations-09.md](wiki/integrations-09.md) (1 fonti)
-- [wiki/integrations-10.md](wiki/integrations-10.md) (6 fonti)
-- [wiki/integrations-11.md](wiki/integrations-11.md) (3 fonti)
-- [wiki/integrations-12.md](wiki/integrations-12.md) (2 fonti)
-- [wiki/integrations-13.md](wiki/integrations-13.md) (2 fonti)
-- [wiki/integrations-14.md](wiki/integrations-14.md) (3 fonti)
-- [wiki/integrations-15.md](wiki/integrations-15.md) (3 fonti)
-- [wiki/manuals-extended-01.md](wiki/manuals-extended-01.md) (2 fonti)
-- [wiki/operations-01.md](wiki/operations-01.md) (27 fonti)
-- [wiki/product-stories-01.md](wiki/product-stories-01.md) (89 fonti)
-- [wiki/product-stories-02.md](wiki/product-stories-02.md) (4 fonti)
-- [wiki/testing-quality-01.md](wiki/testing-quality-01.md) (15 fonti)
+## Altri manuali
+
+- [Manuale — Configurare i provider email (Resend, Mailtrap, Mailgun, Postmark, Amazon SES, Mailjet, SMTP)](manuals/configurazione-provider-email.md)
+- [Manuale Mailtrap — come impostarlo in Notify](manuals/manuale-mailtrap.md)
+- [Manuale — Auguri di Natale 2026: scegliere il layout e provarlo](manuals/natale-2026-layout-email.md)
+
+## Raccolte
+
+- [Agenti AI](wiki/argomenti/agenti-ai.md)
+- [Altri argomenti](wiki/argomenti/altri-argomenti.md)
+- [Architettura e principi](wiki/argomenti/architettura.md)
+- [Dati, modelli e migrazioni](wiki/argomenti/dati.md)
+- [Documentazione, wiki e strumenti per agenti, parte 1](wiki/argomenti/documentazione-e-agenti-1.md)
+- [Documentazione, wiki e strumenti per agenti, parte 2](wiki/argomenti/documentazione-e-agenti-2.md)
+- [Documentazione, wiki e strumenti per agenti, parte 3](wiki/argomenti/documentazione-e-agenti-3.md)
+- [Email e modelli di messaggio](wiki/argomenti/email.md)
+- [Errori risolti](wiki/argomenti/errori-risolti.md)
+- [Filament](wiki/argomenti/filament.md)
+- [Git, sincronizzazione e conflitti](wiki/argomenti/git-e-conflitti.md)
+- [Integrazioni e API](wiki/argomenti/integrazioni.md)
+- [Interfaccia, componenti e temi](wiki/argomenti/interfaccia.md)
+- [Materiale di altri progetti](wiki/argomenti/materiale-altri-progetti.md)
+- [Notifiche](wiki/argomenti/notifiche.md)
+- [Prestazioni](wiki/argomenti/prestazioni.md)
+- [Prodotto e roadmap](wiki/argomenti/prodotto-e-roadmap.md)
+- [Progetto](wiki/argomenti/progetto.md)
+- [Qualità del codice](wiki/argomenti/qualita-del-codice.md)
+- [Sicurezza e privacy](wiki/argomenti/sicurezza-e-privacy.md)
+- [SMS](wiki/argomenti/sms.md)
+- [Story aperte](wiki/argomenti/storie-aperte.md)
+- [Story concluse](wiki/argomenti/storie-concluse.md)
+- [Test](wiki/argomenti/test.md)
+- [Traduzioni e lingue](wiki/argomenti/traduzioni.md)
+- [WhatsApp, Telegram e push](wiki/argomenti/whatsapp-telegram-push.md)
+- [Architettura](wiki/reference/raccolta-architettura.md)
+- [Conoscenza](wiki/reference/raccolta-conoscenza.md)
+- [Funzionalita](wiki/reference/raccolta-funzionalita.md)
+- [Interfaccia](wiki/reference/raccolta-interfaccia.md)
+- [Storie e requisiti](wiki/reference/raccolta-storie-e-requisiti.md)
+- [Strumenti](wiki/reference/raccolta-strumenti.md)

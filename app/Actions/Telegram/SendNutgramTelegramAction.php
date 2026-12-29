@@ -7,10 +7,13 @@ namespace Modules\Notify\Actions\Telegram;
 use Exception;
 use GuzzleHttp\Client;
 use GuzzleHttp\Exception\ClientException;
+use GuzzleHttp\Exception\GuzzleException;
 use Illuminate\Support\Facades\Log;
+use Modules\Notify\Actions\Telegram\Concerns\HidesTelegramToken;
 use Modules\Notify\Contracts\TelegramProviderActionContract;
 use Modules\Notify\Datas\TelegramData;
 use Modules\Xot\Actions\Cast\SafeIntCastAction;
+use RuntimeException;
 use Spatie\QueueableAction\QueueableAction;
 
 use function Safe\json_decode;
@@ -25,6 +28,7 @@ use function Safe\json_encode;
  */
 final class SendNutgramTelegramAction implements TelegramProviderActionContract
 {
+    use HidesTelegramToken;
     use QueueableAction;
 
     protected int $timeout;
@@ -46,7 +50,7 @@ final class SendNutgramTelegramAction implements TelegramProviderActionContract
     public function __construct()
     {
         $token = config('services.telegram.token');
-        if (! is_string($token)) {
+        if (! is_string($token) || $token === '') {
             throw new Exception('put [TELEGRAM_BOT_TOKEN] variable to your .env and config [services.telegram.token]');
         }
         $this->token = $token;
@@ -150,7 +154,7 @@ final class SendNutgramTelegramAction implements TelegramProviderActionContract
 
             // Salva i dati dell'errore nelle variabili dell'azione
             $this->vars['error_code'] = $statusCode;
-            $this->vars['error_message'] = $e->getMessage();
+            $this->vars['error_message'] = $this->withoutToken($e->getMessage());
             $this->vars['error_response'] = $responseBody;
 
             Log::warning('Errore invio Telegram Nutgram', [
@@ -164,6 +168,9 @@ final class SendNutgramTelegramAction implements TelegramProviderActionContract
                 'error_code' => $responseBody['error_code'] ?? null,
                 'status_code' => $statusCode,
                 'vars' => $this->vars];
+        } catch (GuzzleException $e) {
+            // Rete assente o errore 5xx: senza `previous`, altrimenti nel log torna l'indirizzo col token.
+            throw new RuntimeException($this->withoutToken($e->getMessage()));
         }
     }
 }

@@ -8,6 +8,7 @@ use Illuminate\Support\Facades\Http;
 use InvalidArgumentException;
 use RuntimeException;
 use Spatie\QueueableAction\QueueableAction;
+use Throwable;
 
 /**
  * Invia subito un messaggio Slack: Incoming Webhook se c'e' un URL, altrimenti `chat.postMessage`
@@ -32,7 +33,12 @@ class SendSlackNowAction
         }
 
         if ($webhookUrl !== null && trim($webhookUrl) !== '') {
-            $response = Http::timeout(15)->post($webhookUrl, ['text' => $text]);
+            try {
+                $response = Http::timeout(15)->post($webhookUrl, ['text' => $text]);
+            } catch (Throwable) {
+                // L'indirizzo del webhook e' un segreto e il messaggio originale lo contiene.
+                throw new RuntimeException('Slack webhook non raggiungibile o indirizzo non valido.');
+            }
             if (! $response->successful()) {
                 throw new RuntimeException(sprintf('Slack webhook HTTP %d: %s', $response->status(), $response->body()));
             }
