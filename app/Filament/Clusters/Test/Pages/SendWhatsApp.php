@@ -91,6 +91,9 @@ class SendWhatsApp extends XotBasePage
             return;
         }
 
-        $this->notifySent($result['driver'].' → '.$result['recipient'].' · '.$this->describeProviderResponse($result['response']));
+        $this->notifyProviderOutcome(
+            $result['response'],
+            $result['driver'].' → '.$result['recipient'].' · '.$this->describeProviderResponse($result['response']),
+        );
     }
 }

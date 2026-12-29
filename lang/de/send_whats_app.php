@@ -4,9 +4,10 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'label' => 'Navigation Label',
-        'group' => 'Notify',
+        'label' => 'WhatsApp',
+        'group' => 'Kanäle',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'WhatsApp-Versand testen',
+    'plural_label' => 'WhatsApp-Versand testen',
+    'title' => 'WhatsApp-Versand testen',
 ];

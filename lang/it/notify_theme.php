@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'group' => 'Sistema',
-        'label' => 'Tema Notifica',
+        'group' => 'Notifiche',
+        'label' => 'Temi di notifica',
         'icon' => 'notify-theme-animated',
         'sort' => 50,
         'description' => 'Gestione del tema per le notifiche',
@@ -119,7 +119,7 @@ return [
             'description' => '',
         ],
         'value' => [
-            'label' => 'value',
+            'label' => 'Valore',
         ],
     ],
     'actions' => [
@@ -158,7 +158,7 @@ return [
         ],
         'create' => [
             'icon' => 'create',
-            'label' => 'create',
+            'label' => 'Crea tema di notifica',
         ],
         'createAnother' => [
             'icon' => 'createAnother',
@@ -173,19 +173,19 @@ return [
             'icon' => 'edit',
         ],
         'applyFilters' => [
-            'label' => 'applyFilters',
+            'label' => 'Applica filtri',
         ],
         'resetFilters' => [
-            'label' => 'resetFilters',
+            'label' => 'Azzera filtri',
         ],
         'applyTableColumnManager' => [
-            'label' => 'applyTableColumnManager',
+            'label' => 'Applica colonne',
         ],
         'openColumnManager' => [
-            'label' => 'openColumnManager',
+            'label' => 'Colonne',
         ],
         'resetColumnManager' => [
-            'label' => 'resetColumnManager',
+            'label' => 'Ripristina colonne',
         ],
     ],
     'messages' => [
@@ -215,8 +215,24 @@ return [
         ],
     ],
     'model' => [
-        'label' => 'Tema Notifica',
+        'label' => 'Tema di notifica',
     ],
-    'label' => 'Notify Theme',
-    'plural_label' => 'Notify Theme (Plurale)',
+    'label' => 'Tema di notifica',
+    'plural_label' => 'Temi di notifica',
+    'options' => [
+        'type' => [
+            'email' => 'Email',
+            'sms' => 'SMS',
+            'push' => 'Notifica push',
+        ],
+        'post_type' => [
+            'survey_pdf' => 'Rilevazione',
+            'page' => 'Pagina',
+            'post' => 'Articolo',
+            'product' => 'Prodotto',
+        ],
+        'theme' => [
+            'empty' => 'Nessuno',
+        ],
+    ],
 ];

@@ -11,28 +11,28 @@ return [
     ],
     'fields' => [
         'id' => [
-            'label' => 'id',
+            'label' => 'ID',
         ],
         'type' => [
-            'label' => 'type',
+            'label' => 'Tipo',
         ],
         'notifiable_type' => [
-            'label' => 'notifiable_type',
+            'label' => 'Tipo di destinatario',
         ],
         'notifiable_id' => [
-            'label' => 'notifiable_id',
+            'label' => 'ID del destinatario',
         ],
         'data' => [
-            'label' => 'data',
+            'label' => 'Dati',
         ],
         'read_at' => [
-            'label' => 'read_at',
+            'label' => 'Letto il',
         ],
         'created_at' => [
-            'label' => 'created_at',
+            'label' => 'Creato il',
         ],
         'updated_at' => [
-            'label' => 'updated_at',
+            'label' => 'Aggiornato il',
         ],
     ],
 ];

@@ -21,9 +21,9 @@ use Modules\Notify\Events\MailDeliveryEventReceived;
  * Risposta 200 anche per eventi sconosciuti: con un errore Mailjet riprova ogni 30 secondi per 24 ore
  * e poi sospende l'URL. 401 solo se il token non coincide con `notify.notify.mailjet_webhook_token`.
  *
- * @see docs/contracts/handle-mailjet-events-action.md
+ * @see docs/contracts/mail.md
  *
- * @contract docs/contracts/handle-mailjet-events-action.md
+ * @contract docs/contracts/mail.md
  */
 final class HandleMailjetEventsAction
 {
@@ -53,7 +53,9 @@ final class HandleMailjetEventsAction
             if ($event->permanent) {
                 Log::warning('notify.mailjet.permanent_failure', [
                     'type' => $event->type,
-                    'email' => $event->email,
+                    // Solo il dominio (minimizzazione, GDPR art. 5.1.c, audit 26/12 #1315): il contatto
+                    // si ritrova da custom_id, il dominio basta a vedere un provider che respinge in blocco.
+                    'email_domain' => \strtolower(\substr((string) \strrchr($event->email, '@'), 1)),
                     'reason' => $event->reason,
                     'custom_id' => $event->customId,
                 ]);

@@ -14,7 +14,7 @@ it('translates the template lists and form', function (string $key, string $ital
     expect(trans('notify::'.$key, [], 'it'))->toBe($italian)
         ->and(trans('notify::'.$key, [], 'en'))->not->toBe('notify::'.$key);
 })->with([
-    ['mail_template.actions.create.label', 'Nuovo template'],
+    ['mail_template.actions.create.label', 'Crea modello email'],
     ['mail_templates.fields.mailable.label', 'Classe email'],
     ['mail_template_form.fields.subject.label', 'Oggetto'],
     ['html_layout_path_select.fields.html_layout_path.label', 'Layout HTML'],

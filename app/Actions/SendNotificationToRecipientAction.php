@@ -21,9 +21,9 @@ use Webmozart\Assert\Assert;
  * - Exception handling chiaro
  * - Queueable per bulk operations
  *
- * @see docs/contracts/send-notification-to-recipient-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/send-notification-to-recipient-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class SendNotificationToRecipientAction
 {

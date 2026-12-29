@@ -13,9 +13,9 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * -- buildmailmessage ha troppi pezzi simili ..
  *
- * @see docs/contracts/notify-theme-get.md
+ * @see docs/contracts/notify-theme.md
  *
- * @contract docs/contracts/notify-theme-get.md
+ * @contract docs/contracts/notify-theme.md
  */
 class Get
 {

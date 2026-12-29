@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'label' => 'Invio Email',
+        'label' => 'Email',
         'group' => [
-            'label' => 'Sistema',
+            'label' => 'Canali',
             'description' => 'Funzionalità per l\'invio di email attraverso il sistema di notifiche',
         ],
         'icon' => 'heroicon-o-envelope',
@@ -14,7 +14,7 @@ return [
     ],
     'sections' => [
         'email_details' => [
-            'label' => 'Dettagli Email',
+            'label' => 'Dettagli email',
             'description' => 'Informazioni principali dell\'email',
         ],
         'recipients' => [
@@ -42,8 +42,8 @@ return [
             'label' => 'empty12',
         ],
         'page' => [
-            'title' => 'Test Invio Email',
-            'description' => 'Utilizza questo form per testare l\'invio di email tramite diversi provider e configurazioni.',
+            'title' => 'Messaggio di prova',
+            'description' => "Manda una sola email all'indirizzo indicato, per controllare che il servizio di invio funzioni.",
         ],
         'custom_smtp' => [
             'label' => 'SMTP personalizzato',
@@ -76,7 +76,7 @@ return [
             'helper_text' => '',
         ],
         'cc' => [
-            'label' => 'Copia Conoscenza (CC]',
+            'label' => 'Copia conoscenza (CC]',
             'placeholder' => 'cc@esempio.com (opzionale]',
             'help' => 'Indirizzi email in copia conoscenza, separati da virgola',
             'description' => 'Indirizzi email in copia conoscenza',
@@ -84,7 +84,7 @@ return [
             'helper_text' => '',
         ],
         'bcc' => [
-            'label' => 'Copia Nascosta (BCC]',
+            'label' => 'Copia nascosta (BCC]',
             'placeholder' => 'bcc@esempio.com (opzionale]',
             'help' => 'Indirizzi email in copia nascosta, separati da virgola',
             'description' => 'Indirizzi email in copia nascosta',
@@ -92,7 +92,7 @@ return [
             'helper_text' => '',
         ],
         'from_email' => [
-            'label' => 'Email Mittente',
+            'label' => 'Email mittente',
             'placeholder' => 'mittente@dominio.com',
             'help' => 'Indirizzo email del mittente (se diverso dal default]',
             'description' => 'Indirizzo email del mittente personalizzato',
@@ -100,7 +100,7 @@ return [
             'helper_text' => '',
         ],
         'from_name' => [
-            'label' => 'Nome Mittente',
+            'label' => 'Nome mittente',
             'placeholder' => 'Nome del mittente',
             'help' => 'Nome visualizzato del mittente (se diverso dal default]',
             'description' => 'Nome visualizzato del mittente personalizzato',
@@ -153,7 +153,7 @@ return [
             ],
         ],
         'scheduled_at' => [
-            'label' => 'Data e Ora Programmate',
+            'label' => 'Data e ora programmate',
             'placeholder' => 'Seleziona data e ora per l\'invio programmato',
             'help' => 'Programma l\'invio dell\'email per una data e ora specifiche',
             'description' => 'Data e ora per l\'invio programmato dell\'email',
@@ -176,7 +176,7 @@ return [
             ],
         ],
         'tracking_enabled' => [
-            'label' => 'Abilita Tracking',
+            'label' => 'Abilita tracking',
             'placeholder' => 'Abilita il tracking dell\'email',
             'help' => 'Traccia apertura e click dell\'email',
             'description' => 'Abilita il tracking per monitorare l\'engagement',
@@ -190,16 +190,16 @@ return [
             'description' => 'Indirizzo email a cui inviare il messaggio di prova',
         ],
         'mailer' => [
-            'label' => 'Mailer',
-            'helper_text' => 'Trasporto usato per questo invio. «SMTP personalizzato» usa i parametri digitati qui sotto.',
+            'label' => 'Servizio di invio',
+            'helper_text' => 'Servizio usato per questo invio. «SMTP personalizzato» usa i parametri digitati qui sotto.',
         ],
         'from_address' => [
             'label' => 'Mittente (facoltativo)',
             'helper_text' => 'Vuoto = mittente di config/mail.php. Con Mailtrap deve appartenere a un dominio verificato.',
         ],
         'mail_template_slug' => [
-            'label' => 'Template',
-            'helper_text' => 'Template spatie/laravel-database-mail-templates (Notify → Mail templates).',
+            'label' => 'Modello email',
+            'helper_text' => "Uno dei modelli dell'elenco «Modelli email».",
         ],
         'host' => [
             'label' => 'Host SMTP',
@@ -224,15 +224,15 @@ return [
     ],
     'actions' => [
         'send' => [
-            'label' => 'Invia Email',
+            'label' => 'Invia email',
             'success' => 'Email inviata con successo al destinatario',
             'error' => 'Errore nell\'invio dell\'email. Verifica la configurazione.',
             'confirmation' => 'Sei sicuro di voler inviare questa email?',
             'tooltip' => 'Invia l\'email al destinatario specificato',
             'modal' => [
-                'heading' => 'Conferma Invio Email',
+                'heading' => 'Conferma invio email',
                 'description' => 'Stai per inviare un\'email. Questa azione non può essere annullata.',
-                'confirm' => 'Invia Email',
+                'confirm' => 'Invia email',
                 'cancel' => 'Annulla',
             ],
         ],
@@ -248,14 +248,14 @@ return [
             ],
         ],
         'save_draft' => [
-            'label' => 'Salva Bozza',
+            'label' => 'Salva bozza',
             'success' => 'Bozza salvata correttamente',
             'error' => 'Errore nel salvataggio della bozza',
             'tooltip' => 'Salva l\'email come bozza per inviarla successivamente',
             'modal' => [
-                'heading' => 'Salva Bozza',
+                'heading' => 'Salva bozza',
                 'description' => 'Salva l\'email come bozza per inviarla successivamente',
-                'confirm' => 'Salva Bozza',
+                'confirm' => 'Salva bozza',
                 'cancel' => 'Annulla',
             ],
         ],
@@ -286,12 +286,12 @@ return [
             ],
         ],
         'emailFormActions' => [
-            'label' => 'emailFormActions',
+            'label' => 'Invia email di prova',
             'icon' => 'emailFormActions',
             'tooltip' => 'emailFormActions',
         ],
         'save' => [
-            'label' => 'save',
+            'label' => 'Salva',
             'icon' => 'save',
             'tooltip' => 'save',
         ],
@@ -401,8 +401,8 @@ return [
         'html_content' => '<h1>Titolo</h1><p>Contenuto dell\'email in formato HTML</p>',
         'text_content' => 'Contenuto testuale dell\'email in formato plain text',
     ],
-    'label' => 'Send Email',
-    'plural_label' => 'Send Email (Plurale)',
+    'label' => 'Prova invio email',
+    'plural_label' => 'Prova invio email',
     'diagnostics' => [
         'title' => 'Configurazione email',
         'default_mailer' => 'Mailer predefinito: :mailer',
@@ -422,4 +422,5 @@ return [
             'title' => 'Invio non riuscito',
         ],
     ],
+    'title' => 'Prova invio email',
 ];

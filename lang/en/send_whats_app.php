@@ -4,13 +4,13 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'label' => 'Navigation Label',
-        'group' => 'Notify',
+        'label' => 'WhatsApp',
+        'group' => 'Channels',
         'icon' => 'heroicon-o-chat-bubble-oval-left-ellipsis',
         'sort' => 10,
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'WhatsApp send test',
+    'plural_label' => 'WhatsApp send test',
     'fields' => [
         'phone_number' => [
             'label' => 'Phone number',
@@ -57,11 +57,6 @@ return [
         'reorder' => [
             'icon' => 'reorder',
         ],
-        'profile' => [
-            'icon' => 'profile',
-        ],
-        'logout' => [
-            'icon' => 'logout',
-        ],
     ],
+    'title' => 'WhatsApp send test',
 ];

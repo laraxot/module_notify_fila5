@@ -63,4 +63,22 @@ return [
             'label' => 'Clicked on',
         ],
     ],
+    'sections' => [
+        'recipient' => [
+            'heading' => 'Recipient',
+            'description' => 'Who the message was sent to and with which template.',
+        ],
+        'delivery' => [
+            'heading' => 'Delivery',
+            'description' => 'Channel used, send status and provider response.',
+        ],
+        'timeline' => [
+            'heading' => 'Dates',
+            'description' => 'When the message was sent, delivered, failed, opened or clicked.',
+        ],
+        'technical' => [
+            'heading' => 'Technical data',
+            'description' => 'Sent content and metadata, for checks.',
+        ],
+    ],
 ];

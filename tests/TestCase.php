@@ -4,10 +4,13 @@ declare(strict_types=1);
 
 namespace Modules\Notify\Tests;
 
+use Filament\Forms\Components\Field;
+use Filament\Schemas\Components\Section;
 use Illuminate\Database\DatabaseManager;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Http;
 use Mockery;
 use Mockery\Expectation;
 use Mockery\MockInterface;
@@ -43,6 +46,9 @@ abstract class TestCase extends XotBaseTestCase
         $this->prepareSharedSqliteForTesting();
 
         parent::setUp();
+
+        // Una richiesta non finta lancia e dice quale URL. I client creati fuori da `Http` li ferma `phpunit.xml`.
+        Http::preventStrayRequests();
     }
 
     /**
@@ -239,5 +245,25 @@ abstract class TestCase extends XotBaseTestCase
         return [
             NotifyServiceProvider::class,
         ];
+    }
+
+    /**
+     * Campi di un form, per nome, anche quando stanno dentro una Section.
+     *
+     * @param  array<int|string, mixed>  $schema
+     * @return array<string, Field>
+     */
+    public static function flattenSections(array $schema): array
+    {
+        $fields = [];
+        foreach ($schema as $component) {
+            if ($component instanceof Field) {
+                $fields[$component->getName()] = $component;
+            } elseif ($component instanceof Section) {
+                $fields += self::flattenSections((array) $component->getDefaultChildComponents());
+            }
+        }
+
+        return $fields;
     }
 }

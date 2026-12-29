@@ -96,6 +96,9 @@ class SendTelegram extends XotBasePage
             return;
         }
 
-        $this->notifySent($result['driver'].' → '.$result['chat_id'].' · '.$this->describeProviderResponse($result['response']));
+        $this->notifyProviderOutcome(
+            $result['response'],
+            $result['driver'].' → '.$result['chat_id'].' · '.$this->describeProviderResponse($result['response']),
+        );
     }
 }

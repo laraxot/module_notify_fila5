@@ -5,12 +5,9 @@ declare(strict_types=1);
 namespace Modules\Notify\Models;
 
 use Illuminate\Database\Eloquent\Builder;
-use Illuminate\Database\Eloquent\Factories\HasFactory;
-use Illuminate\Database\Eloquent\Model;
-use Modules\Notify\Database\Factories\NotificationTypeFactory;
 
 /**
- * @property int $id
+ * @property string $id
  * @property string|null $name
  * @property string|null $slug
  * @property string|null $description
@@ -24,13 +21,10 @@ use Modules\Notify\Database\Factories\NotificationTypeFactory;
  * @method static Builder<static>|NotificationType newQuery()
  * @method static Builder<static>|NotificationType query()
  *
- * @mixin Model
+ * @mixin \Eloquent
  */
-class NotificationType extends Model
+class NotificationType extends BaseModel
 {
-    /** @use HasFactory<NotificationTypeFactory> */
-    use HasFactory;
-
     /** @var list<string> */
     protected $fillable = [
         'name',
@@ -45,9 +39,10 @@ class NotificationType extends Model
     /** @return array<string, string> */
     protected function casts(): array
     {
-        return [
+        return array_merge(parent::casts(), [
             'is_active' => 'boolean',
             'channels' => 'array',
-            'settings' => 'array'];
+            'settings' => 'array',
+        ]);
     }
 }

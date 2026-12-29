@@ -12,9 +12,9 @@ use Modules\Notify\Notifications\RecordNotification;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/send-record-notification-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/send-record-notification-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class SendRecordNotificationAction
 {

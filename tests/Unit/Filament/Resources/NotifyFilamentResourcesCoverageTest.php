@@ -59,9 +59,9 @@ function makePreviewNotificationTemplateTestProxy(): PreviewNotificationTemplate
 test('contact resource form schema exposes expected fields', function (): void {
     $schema = TestCase::assertNotifyArray(app(ContactForm::class)->getFormSchema());
 
-    Assert::assertArrayHasKey('name', $schema);
-    Assert::assertArrayHasKey('email', $schema);
-    Assert::assertArrayHasKey('phone', $schema);
+    Assert::assertArrayHasKey('contact_type', $schema);
+    Assert::assertArrayHasKey('value', $schema);
+    Assert::assertArrayHasKey('first_name', $schema);
 });
 
 test('edit contact page exposes delete header action', function (): void {
@@ -156,7 +156,7 @@ test('notification resource form schema exposes expected components', function (
 });
 
 test('notification template resource form schema and pages are configured', function (): void {
-    $schema = TestCase::assertNotifyArray(app(NotificationTemplateForm::class)->getFormSchema());
+    $schema = TestCase::flattenSections(app(NotificationTemplateForm::class)->getFormSchema());
     $pages = TestCase::assertNotifyArray(NotificationTemplateResource::getPages());
 
     Assert::assertArrayHasKey('name', $schema);
@@ -186,7 +186,7 @@ test('notification log resource pages resolve index create edit and view', funct
 });
 
 test('notification log form schema exposes channel and status as enum backed selects', function (): void {
-    $schema = TestCase::assertNotifyArray(app(NotificationLogForm::class)->getFormSchema());
+    $schema = TestCase::flattenSections(app(NotificationLogForm::class)->getFormSchema());
 
     Assert::assertArrayHasKey('channel', $schema);
     Assert::assertInstanceOf(Select::class, $schema['channel']);

@@ -11,10 +11,10 @@ return [
         'name' => 'Notification Management',
         'plural' => 'Notification Management',
         'group' => [
-            'name' => 'Sistema',
+            'name' => 'Notifications',
             'description' => 'Gestione centralizzata delle notifiche di sistema',
         ],
-        'label' => 'Gestione Notifiche',
+        'label' => 'Notifications',
         'icon' => 'notify-notification-animated',
         'sort' => '46',
     ],
@@ -259,12 +259,6 @@ return [
         'reorderRecords' => [
             'icon' => 'reorderRecords',
         ],
-        'profile' => [
-            'icon' => 'profile',
-        ],
-        'logout' => [
-            'icon' => 'logout',
-        ],
     ],
     'messages' => [
         'no_notifications' => 'Non hai notifiche',
@@ -277,6 +271,6 @@ return [
         'success' => 'Operazione completata con successo',
         'error' => 'Si è verificato un errore durante l\'operazione',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Notification',
+    'plural_label' => 'Notifications',
 ];

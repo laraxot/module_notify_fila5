@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'group' => 'Sistema',
-        'label' => 'Notification Themes',
+        'group' => 'Notifications',
+        'label' => 'Notification themes',
         'icon' => 'notify-theme-animated',
         'sort' => '50',
         'description' => 'Manage notification themes',
@@ -250,7 +250,17 @@ return [
             'label' => 'Tipo',
             'tooltip' => 'Filter by theme type',
         ],
+        'lang' => [
+            'label' => 'Language',
+        ],
+        'post_type' => [
+            'label' => 'Content type',
+        ],
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Notification theme',
+    'plural_label' => 'Notification themes',
+    'table' => [
+        'empty_heading' => 'No notification themes',
+        'empty_description' => 'There is nothing to show: clear the active filters.',
+    ],
 ];

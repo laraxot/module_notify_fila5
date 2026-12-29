@@ -6,7 +6,7 @@ return [
     'fields' => [
         'channels' => [
             'tooltip' => '',
-            'label' => 'channels',
+            'label' => 'Canali',
         ],
         'x' => [
             'label' => 'x',
@@ -27,13 +27,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Channel Checkbox List',
+            'label' => 'Crea channel checkbox list',
         ],
         'edit' => [
-            'label' => 'Modifica Channel Checkbox List',
+            'label' => 'Modifica channel checkbox list',
         ],
         'delete' => [
-            'label' => 'Elimina Channel Checkbox List',
+            'label' => 'Elimina channel checkbox list',
         ],
     ],
 ];

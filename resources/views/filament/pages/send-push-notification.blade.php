@@ -15,13 +15,9 @@ declare(strict_types=1);
         {{ $this->notificationForm }}
 
         <x-slot name="footer">
-            <div class="flex items-center justify-between gap-x-3">
-                <div>
-                    <x-filament::loading-indicator class="h-5 w-5" wire:loading wire:target="sendNotification" />
-                </div>
-                <div>
-                    <x-filament::actions :actions="$this->getNotificationFormActions()" />
-                </div>
+            <div class="flex items-center justify-end gap-x-3">
+                <x-filament::loading-indicator class="h-5 w-5" wire:loading wire:target="sendNotification" />
+                <x-filament::actions :actions="$this->getNotificationFormActions()" />
             </div>
         </x-slot>
     </x-filament::section>

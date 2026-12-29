@@ -30,9 +30,9 @@ use function Safe\preg_match;
  * - Mailgun form: sender, recipient, subject, body-plain, body-html, body-mime
  * - Raw MIME: request content-type message/rfc822 o body che inizia con "From:"
  *
- * @see docs/contracts/process-inbound-mail-action.md
+ * @see docs/contracts/mail.md
  *
- * @contract docs/contracts/process-inbound-mail-action.md
+ * @contract docs/contracts/mail.md
  *
  * @phpstan-type InboundMailData array{
  *     message_id: string|null,
@@ -46,9 +46,9 @@ use function Safe\preg_match;
  *     payload: array<array-key, mixed>|null
  * }
  *
- * @see docs/contracts/process-inbound-mail-action.md
+ * @see docs/contracts/mail.md
  *
- * @contract docs/contracts/process-inbound-mail-action.md
+ * @contract docs/contracts/mail.md
  */
 class ProcessInboundMailAction
 {

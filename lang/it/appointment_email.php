@@ -26,7 +26,7 @@ return [
             'label' => 'Tutti i diritti riservati',
         ],
         'view_button' => [
-            'label' => 'Visualizza Appuntamento',
+            'label' => 'Visualizza appuntamento',
         ],
     ],
     'fields' => [
@@ -61,14 +61,14 @@ return [
             'description' => 'Le ricordiamo che il Suo appuntamento presso la nostra struttura è previsto per :when.',
         ],
         'confirmed' => [
-            'title' => 'Conferma Appuntamento',
+            'title' => 'Conferma appuntamento',
             'description' => 'Con la presente confermiamo il Suo appuntamento presso la nostra struttura.',
         ],
         'cancelled' => [
             'title' => 'Cancellazione Appuntamento',
         ],
         'rescheduled' => [
-            'title' => 'Modifica Appuntamento',
+            'title' => 'Modifica appuntamento',
         ],
         'generic' => [
             'title' => 'Notifica Appuntamento',
@@ -94,7 +94,7 @@ return [
             'description' => 'Se non dovesse essere in grado di partecipare all\'appuntamento, La preghiamo di contattarci il prima possibile per riprogrammarlo.',
         ],
         'manage_button' => [
-            'label' => 'Gestisci Appuntamento',
+            'label' => 'Gestisci appuntamento',
         ],
     ],
     'confirmed' => [

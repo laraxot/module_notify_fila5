@@ -11,7 +11,7 @@ use Illuminate\Support\Carbon;
 /**
  * Email ricevuta dai webhook inbound (Postmark, Mailgun, SES).
  *
- * @see Modules/Notify/docs/contracts/process-inbound-mail-action.md
+ * @see Modules/Notify/docs/contracts/mail.md
  *
  * @property string $id
  * @property string $provider

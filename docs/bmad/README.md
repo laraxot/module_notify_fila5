@@ -13,12 +13,12 @@ discussions:
   - "https://github.com/laraxot/module_notify_fila5/discussions/57"
 related:
   - index.md
-  - 00-index.md
-  - purpose.md
+  - ../wiki/argomenti/documentazione-e-agenti-1.md
+  - ../wiki/reference/raccolta-storie-e-requisiti.md
   - ../index.md
-  - ../architecture.md
+  - ../wiki/argomenti/architettura.md
   - ../wiki/index.md
-  - ../llm-wiki/AGENTS.md
+  - ../wiki/llm-wiki/AGENTS.md
 ---
 
 # Notify — README BMAD e panoramica del modulo
@@ -32,26 +32,26 @@ storiche sotto `docs/` restano consultabili ma non si estendono (vedi
 ## Kit BMAD (canonico)
 
 - [Indice BMAD](./index.md) — navigazione canonica e legacy
-- [Indice BMAD esteso](./00-index.md) — purpose, audit, piano, story
-- [Purpose del modulo](./purpose.md) — perche' Notify esiste, lo scopo in una frase
-- [Architettura BMAD](./architecture/) — analisi PHPStan e stato del codice
-- [PHPStan — situazione reale](./phpstan-real-situation.md)
-- [PHPStan — uso](./architecture/phpstan-usage.md)
+- [Indice BMAD esteso](../wiki/argomenti/documentazione-e-agenti-1.md#00-index-de1deac14f) — purpose, audit, piano, story
+- [Purpose del modulo](../wiki/reference/raccolta-storie-e-requisiti.md#purpose-700e645eb4) — perche' Notify esiste, lo scopo in una frase
+- [Architettura BMAD](../wiki/argomenti/qualita-del-codice.md) — analisi PHPStan e stato del codice
+- [PHPStan — situazione reale](../wiki/argomenti/qualita-del-codice.md#phpstan-real-situation-63a5ba68fa)
+- [PHPStan — uso](../wiki/argomenti/qualita-del-codice.md#phpstan-usage-7dd86b9936)
 - [Coverage report](../wiki/reference/raccolta-storie-e-requisiti.md#diamond-coverage-report-adc9f17024)
-- [Analisi duplicati](./readme-analisi-duplicati.md)
+- [Analisi duplicati](../wiki/reference/raccolta-storie-e-requisiti.md#readme-analisi-duplicati-33f319c5e1)
 - [Stories](../stories/)
 - [Raw / import](./raw/) — sorgenti curate, sola lettura
 - [Screenshot](./screenshots/)
-- [ECC](../ecc/00-index.md)
-- [Wiki del modulo](../wiki/) · [LLM wiki e istruzioni agenti](../llm-wiki/AGENTS.md)
+- [ECC](../wiki/argomenti/documentazione-e-agenti-1.md#00-index-f2ea291f2e)
+- [Wiki del modulo](../wiki/) · [LLM wiki e istruzioni agenti](../wiki/llm-wiki/AGENTS.md)
 
 > I link a `bmad-planning.md`, `bmad-brainstorming.md`, `filament-blueprint.md`,
 > `project-context.md` e `decision-log.md` sono stati rimossi il 2026-12-03:
 > nessuno di quei file esiste nel repository (controprova: `ls docs/bmad/`). Il
 > loro posto nel kit e' preso da `purpose.md`, `architecture/` e `stories/`.
 > `docs/bmad/phpstan/` non esiste: la configurazione e lo stato di PHPStan sono
-> in [phpstan-real-situation.md](./phpstan-real-situation.md) e in
-> [architecture/](./architecture/).
+> in [phpstan-real-situation.md](../wiki/argomenti/qualita-del-codice.md#phpstan-real-situation-63a5ba68fa) e in
+> [architecture/](../wiki/argomenti/qualita-del-codice.md).
 
 ## Panoramica
 
@@ -60,7 +60,7 @@ comunicazioni** nel framework Laraxot. Supporta template dinamici, allegati
 binari, multi-canale e integrazione con Spatie Laravel Mail Templates.
 
 Documentazione generale del modulo: [docs/index.md](../index.md) ·
-[architecture.md](../architecture.md) · [README del modulo](../../README.md).
+[architecture.md](../wiki/argomenti/architettura.md#architecture-b82bfe7e81) · [README del modulo](../../README.md).
 
 ## Funzionalita' principali
 
@@ -411,7 +411,7 @@ vendor/bin/pest --test-directory=Modules/Notify/tests Modules/Notify/tests --fil
 
 I due argomenti servono entrambi: `--test-directory=` dice a Pest dove fare il
 bootstrap, il percorso come argomento limita la raccolta al modulo. La regola
-completa e' in `docs/rules/eseguire-i-test-rule.md`.
+completa e' in `docs/agenti-e-operazioni/rules/eseguire-i-test-rule.md`.
 
 ## Troubleshooting
 
@@ -455,7 +455,7 @@ $attachments = [
 ];
 ```
 
-Approfondimento: [Email troubleshooting](../email-sending/email-troubleshooting.md).
+Approfondimento: [Email troubleshooting](../wiki/reference/raccolta-interfaccia.md#email-troubleshooting-99901f6a81).
 
 ## Performance
 
@@ -493,22 +493,22 @@ Controlli implementati:
 
 ### Email
 
-- [Email attachments usage](../email-sending/attachments-usage.md) — guida completa
+- [Email attachments usage](../wiki/reference/raccolta-funzionalita.md#attachments-usage-d6bd4a3277) — guida completa
   agli allegati (path e binary data)
-- [Email troubleshooting](../email-sending/email-troubleshooting.md)
-- [Spatie database mail templates](../spatie-database-mail-templates-2.md) —
+- [Email troubleshooting](../wiki/reference/raccolta-interfaccia.md#email-troubleshooting-99901f6a81)
+- [Spatie database mail templates](../wiki/argomenti/email.md#spatie-database-mail-templates-2-29cf6f43e5) —
   sistema template email su database
-- [Email layouts best practices](../mail-templates/email-layouts-best-practices.md)
-- [Indice mail templates](../mail-templates/index.md)
+- [Email layouts best practices](../wiki/reference/raccolta-interfaccia.md#email-layouts-best-practices-203840170e)
+- [Indice mail templates](../wiki/reference/raccolta-funzionalita.md#index-4cb6a6b4c7)
 
 ### Notifiche
 
 - [Notification channels implementation](../notification-channels-implementation.md)
-- [SendRecordNotificationAction (contratto)](../contracts/send-record-notification-action.md)
+- [SendRecordNotificationAction (contratto)](../contracts/operazioni-generali.md#send-record-notification-action-51561ec436)
 
 ### SMS e WhatsApp
 
-- [WhatsApp provider architecture](../whatsapp-provider-architecture-2.md)
+- [WhatsApp provider architecture](../wiki/argomenti/whatsapp-telegram-push.md#whatsapp-provider-architecture-2-a983ff1654)
 
 ### Moduli correlati
 
@@ -538,8 +538,8 @@ Lo stato dichiarato al 2025-01-22 era «Production Ready, PHPStan level 10»; un
 nota successiva (novembre 2025, fix PSR-4) parlava di versione 1.1 e del 95% di
 copertura sulla business logic. Le due dichiarazioni non concordano e nessuna
 delle due e' stata ri-verificata: lo stato attuale di PHPStan va letto in
-[phpstan-real-situation.md](./phpstan-real-situation.md) e in
-[architecture/](./architecture/), la copertura in
+[phpstan-real-situation.md](../wiki/argomenti/qualita-del-codice.md#phpstan-real-situation-63a5ba68fa) e in
+[architecture/](../wiki/argomenti/qualita-del-codice.md), la copertura in
 [diamond-coverage-report.md](../wiki/reference/raccolta-storie-e-requisiti.md#diamond-coverage-report-adc9f17024).
 
 ## Linee guida per questa documentazione
@@ -550,7 +550,7 @@ La documentazione del modulo deve essere:
 - guidata da esempi;
 - aggiornata insieme al codice;
 - in Markdown (`.md`), con frontmatter YAML e nomi file senza date, secondo
-  `docs/rules/convenzione-file-md-rule.md`.
+  `docs/agenti-e-operazioni/rules/convenzione-file-md-rule.md`.
 
 ## Contributors
 

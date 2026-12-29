@@ -8,9 +8,9 @@ use Illuminate\Console\Command;
 use Mailtrap\Helper\ResponseHelper;
 use Mailtrap\MailtrapClient;
 use Mailtrap\Mime\MailtrapEmail;
+use Modules\Notify\Actions\Mail\GetDefaultSenderAction;
 use Symfony\Component\Mime\Address;
 use Throwable;
-use Webmozart\Assert\Assert;
 
 use function Safe\json_encode;
 
@@ -46,13 +46,8 @@ class TestMailtrap extends Command
             return self::FAILURE;
         }
 
-        $fromAddress = config('mail.from.address', 'noreply@fixcity.eu');
-        $fromName = config('mail.from.name', 'FixCity');
-        Assert::string($fromAddress);
-        Assert::string($fromName);
-
         $email = new MailtrapEmail;
-        $email->from(new Address($fromAddress, $fromName));
+        $email->from(app(GetDefaultSenderAction::class)->execute());
         $email->to(new Address($recipient));
         $email->subject('You are awesome!');
         $email->category('Integration Test');

@@ -54,6 +54,8 @@ class NotifyThemeResource extends XotBaseResource
     }
 
     /**
+     * Voci di lingua, canale e tipo di contenuto: una sola fonte per form, colonne e filtri.
+     *
      * @return array<string, string>
      */
     public static function fieldOptions(string $field): array
@@ -63,13 +65,14 @@ class NotifyThemeResource extends XotBaseResource
                 'it' => 'Italiano',
                 'en' => 'English'],
             'type' => [
-                'email' => 'Email',
-                'sms' => 'SMS',
-                'push' => 'Push Notification'],
+                'email' => __('notify::notify_theme.options.type.email'),
+                'sms' => __('notify::notify_theme.options.type.sms'),
+                'push' => __('notify::notify_theme.options.type.push')],
             'post_type' => [
-                'page' => 'Page',
-                'post' => 'Post',
-                'product' => 'Product'],
+                'survey_pdf' => __('notify::notify_theme.options.post_type.survey_pdf'),
+                'page' => __('notify::notify_theme.options.post_type.page'),
+                'post' => __('notify::notify_theme.options.post_type.post'),
+                'product' => __('notify::notify_theme.options.post_type.product')],
             default => [],
         };
     }

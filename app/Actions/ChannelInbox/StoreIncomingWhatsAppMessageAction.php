@@ -30,7 +30,9 @@ class StoreIncomingWhatsAppMessageAction
 {
     use QueueableAction;
 
-    public function __construct(private readonly NormalizeChannelIdentifierAction $normalizer) {}
+    public function __construct(private readonly NormalizeChannelIdentifierAction $normalizer)
+    {
+    }
 
     /**
      * @param  array<string, mixed>  $payload

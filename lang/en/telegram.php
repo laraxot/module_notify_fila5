@@ -62,7 +62,7 @@ return [
         'botman' => 'BotMan',
     ],
     'actions' => [
-        'send' => 'Send Telegram',
+        'send' => 'Send test message',
         'cancel' => 'Cancel',
     ],
     'messages' => [

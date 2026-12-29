@@ -10,7 +10,7 @@ return [
         ],
         'cancel' => [
             'icon' => 'cancel',
-            'label' => 'cancel',
+            'label' => 'Annulla',
         ],
     ],
     'label' => 'Send Records Notification Bulk',
@@ -34,13 +34,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',

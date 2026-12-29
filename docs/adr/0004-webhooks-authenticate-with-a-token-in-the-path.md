@@ -10,9 +10,9 @@ module: Notify
 qmd: "webhooks authenticate with token path webhook"
 decision-makers: [team back office]
 related:
-  - ../contracts/handle-mailjet-events-action.md
-  - ../contracts/process-inbound-mail-action.md
-  - ../email/mailjet.md
+  - ../contracts/mail.md
+  - ../contracts/mail.md
+  - ../dominio/email/mailjet.md
 qmd: "webhooks authenticate with token path webhook"
 decision-makers: [team back office]
 ---
@@ -25,7 +25,7 @@ decision-makers: [team back office]
   Mailgun o MIME grezzo (`POST /api/inbound/{provider}/{token}`), rotte in `routes/api.php`, senza sessione né utente.
 - I fornitori si configurano con un solo URL nel loro pannello; il modulo gira in più progetti e non può dipendere dal meccanismo di
   firma di ciascun fornitore.
-- Mailjet riprova ogni 30 secondi per 24 ore una risposta non 200 e poi sospende l'URL (`docs/email/mailjet.md`).
+- Mailjet riprova ogni 30 secondi per 24 ore una risposta non 200 e poi sospende l'URL (`docs/dominio/email/mailjet.md`).
 - Domanda: come si rifiutano le chiamate false senza perdere quelle vere?
 
 ## Driver della decisione

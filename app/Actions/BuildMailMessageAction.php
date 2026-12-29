@@ -15,9 +15,9 @@ use Spatie\QueueableAction\QueueableAction;
 use function Safe\mb_convert_encoding;
 
 /**
- * @see docs/contracts/build-mail-message-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/build-mail-message-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class BuildMailMessageAction
 {

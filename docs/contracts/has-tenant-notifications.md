@@ -1,3 +1,10 @@
+---
+title: "HasTenantNotifications contract"
+type: note
+created: 2026-12-03
+updated: 2026-12-28
+---
+
 # HasTenantNotifications contract
 
 `HasTenantNotifications` adds tenant-aware notification-log relationships and
@@ -32,5 +39,5 @@ I test usano dummy (`NotifyTenantDummyModel`): non bastano per PHPStan perche'
 Do not combine this trait with `Notifiable` on the same class (method name collision
 on `notifications()` / `unreadNotifications()`).
 
-Vedi anche [generic-notification-traits.md](./generic-notification-traits.md) per
+Vedi anche [generic-notification-traits.md](generic-notification-traits.md) per
 rate-limit/tracking su `GenericNotification`.

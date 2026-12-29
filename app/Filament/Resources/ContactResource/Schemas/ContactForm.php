@@ -4,8 +4,10 @@ declare(strict_types=1);
 
 namespace Modules\Notify\Filament\Resources\ContactResource\Schemas;
 
+use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Schemas\Components\Component as SchemaComponent;
+use Modules\Notify\Enums\ContactTypeEnum;
 use Modules\Xot\Filament\Resources\Schemas\XotBaseResourceForm;
 
 class ContactForm extends XotBaseResourceForm
@@ -16,15 +18,22 @@ class ContactForm extends XotBaseResourceForm
     public function getFormSchema(): array
     {
         return [
-            'name' => TextInput::make('name')
+            'contact_type' => Select::make('contact_type')
+                ->options(
+                    collect(ContactTypeEnum::cases())
+                        ->mapWithKeys(static fn (ContactTypeEnum $type): array => [
+                            $type->value => $type->getLabel(),
+                        ])
+                        ->all(),
+                )
+                ->required(),
+            'value' => TextInput::make('value')
                 ->required()
                 ->maxLength(255),
-            'email' => TextInput::make('email')
-                ->email()
-                ->required()
+            'first_name' => TextInput::make('first_name')
                 ->maxLength(255),
-            'phone' => TextInput::make('phone')
-                ->tel()
-                ->maxLength(255)];
+            'last_name' => TextInput::make('last_name')
+                ->maxLength(255),
+        ];
     }
 }

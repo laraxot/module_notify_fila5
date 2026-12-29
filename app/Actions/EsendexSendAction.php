@@ -19,9 +19,9 @@ use function Safe\json_encode;
 /**
  * @property string $base_endpoint
  *
- * @see docs/contracts/esendex-send-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/esendex-send-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class EsendexSendAction
 {

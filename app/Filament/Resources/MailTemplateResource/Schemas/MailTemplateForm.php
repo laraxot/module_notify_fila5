@@ -43,13 +43,13 @@ class MailTemplateForm extends XotBaseResourceForm
             'name_slug_group' => Group::make()
                 ->schema([
                     TextInput::make('name')
-                        ->label('Nome Template')
+                        ->label(__('notify::hardcoded_ui.template_name'))
                         ->required()
                         ->afterStateUpdated(function (string $state, Set $set): void {
                             $set('slug', Str::slug($state));
                         }),
                     TextInput::make('slug')
-                        ->label('Slug')
+                        ->label(__('notify::hardcoded_ui.slug'))
                         ->required()
                         ->unique(ignoreRecord: true)])
                 ->columns(2),

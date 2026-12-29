@@ -36,7 +36,7 @@ describe('Mail Template Log Business Logic', function () {
 
         $log = MailTemplateLog::create($logData);
 
-        $this->assertDatabaseHas('mail_template_logs', [
+        $this->assertDatabaseHas(MailTemplateLog::class, [
             'id' => $log->id,
             'template_id' => $template->id,
             'mailable_type' => 'App\Mail\AppointmentConfirmation',

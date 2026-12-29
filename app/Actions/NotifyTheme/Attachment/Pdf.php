@@ -15,9 +15,9 @@ use Webmozart\Assert\Assert;
 /**
  * -- buildmailmessage ha troppi pezzi simili ..
  *
- * @see docs/contracts/notify-theme-attachment-pdf.md
+ * @see docs/contracts/notify-theme.md
  *
- * @contract docs/contracts/notify-theme-attachment-pdf.md
+ * @contract docs/contracts/notify-theme.md
  */
 class Pdf
 {

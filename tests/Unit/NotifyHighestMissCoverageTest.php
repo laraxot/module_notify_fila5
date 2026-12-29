@@ -19,6 +19,7 @@ use Illuminate\Support\Facades\Queue;
 use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Str;
 use Illuminate\Testing\PendingCommand;
+use Modules\Notify\Actions\Config\GetNotifyConfigAction;
 use Modules\Notify\Actions\EsendexSendAction;
 use Modules\Notify\Actions\Mail\Engines\Duocircle\TryDuocircleMailAction;
 use Modules\Notify\Actions\NetfunSendAction;
@@ -66,7 +67,6 @@ use Modules\Notify\Filament\Resources\NotificationTemplateResource;
 use Modules\Notify\Filament\Resources\NotificationTemplateResource\Schemas\NotificationTemplateForm;
 use Modules\Notify\Filament\Resources\NotifyThemeResource;
 use Modules\Notify\Filament\Resources\NotifyThemeResource\Schemas\NotifyThemeForm;
-use Modules\Notify\Helpers\ConfigHelper;
 use Modules\Notify\Models\Contact;
 use Modules\Notify\Models\MailTemplate;
 use Modules\Notify\Models\NotificationTemplate;
@@ -198,11 +198,11 @@ describe('Notify highest-miss coverage', function (): void {
 
     test('resources expose model pages and form class schema', function (): void {
         Assert::assertSame(NotificationTemplate::class, NotificationTemplateResource::getModel());
-        Assert::assertArrayHasKey('name', (new (NotificationTemplateResource::getFormClass()))->getFormSchema());
+        Assert::assertArrayHasKey('name', TestCase::flattenSections((new (NotificationTemplateResource::getFormClass()))->getFormSchema()));
         Assert::assertNotEmpty(NotificationTemplateResource::getPages());
 
         Assert::assertSame(NotifyTheme::class, NotifyThemeResource::getModel());
-        Assert::assertArrayHasKey('subject', (new (NotifyThemeResource::getFormClass()))->getFormSchema());
+        Assert::assertArrayHasKey('subject', TestCase::flattenSections((new (NotifyThemeResource::getFormClass()))->getFormSchema()));
         Assert::assertNotEmpty(NotifyThemeResource::getPages());
 
         Assert::assertSame(MailTemplate::class, MailTemplateResource::getModel());
@@ -284,7 +284,7 @@ describe('Notify highest-miss coverage', function (): void {
         (new SendPushWithTargetingAction)->execute(PushCriteriaData::from(['platform' => 'fcm']), $notification);
     })->group('NOTIFY-PUSHTGT-INV-2');
 
-    test('ConfigHelper replaces template variables from notify config', function (): void {
+    test('GetNotifyConfigAction replaces template variables from notify config', function (): void {
         config([
             'notify.company' => ['name' => 'Comune Test', 'city' => '{{name}}'],
             'notify.template_variables' => ['year' => '2026'],
@@ -292,14 +292,14 @@ describe('Notify highest-miss coverage', function (): void {
             'notify.webhooks' => ['url' => 'https://example.test'],
             'notify.email' => ['from' => 'noreply@example.test']]);
 
-        $replaced = ConfigHelper::replaceTemplateVariables(['msg' => 'Anno {{year}}']);
+        $replaced = (new GetNotifyConfigAction)->execute(['msg' => 'Anno {{year}}']);
         Assert::assertSame('Anno 2026', $replaced['msg']);
 
-        Assert::assertSame('Comune Test', ConfigHelper::get('notify.company.name'));
-        Assert::assertSame('Hi Comune Test', ConfigHelper::getTestData()['hello']);
-        Assert::assertArrayHasKey('name', ConfigHelper::getCompanyConfig());
-        Assert::assertArrayHasKey('url', ConfigHelper::getWebhookConfig());
-        Assert::assertArrayHasKey('from', ConfigHelper::getEmailConfig());
+        Assert::assertSame('Comune Test', (new GetNotifyConfigAction)->get('notify.company.name'));
+        Assert::assertSame('Hi Comune Test', (new GetNotifyConfigAction)->getTestData()['hello']);
+        Assert::assertArrayHasKey('name', (new GetNotifyConfigAction)->getCompanyConfig());
+        Assert::assertArrayHasKey('url', (new GetNotifyConfigAction)->getWebhookConfig());
+        Assert::assertArrayHasKey('from', (new GetNotifyConfigAction)->getEmailConfig());
     });
 
     test('analyze translations artisan command runs against module lang', function (): void {
@@ -420,11 +420,11 @@ describe('Notify highest-miss coverage', function (): void {
     test('notification template and theme forms expose keyed schema', function (): void {
         Assert::assertArrayHasKey(
             'name',
-            app(NotificationTemplateForm::class)->getFormSchema(),
+            TestCase::flattenSections(app(NotificationTemplateForm::class)->getFormSchema()),
         );
         Assert::assertArrayHasKey(
             'subject',
-            app(NotifyThemeForm::class)->getFormSchema(),
+            TestCase::flattenSections(app(NotifyThemeForm::class)->getFormSchema()),
         );
     });
 

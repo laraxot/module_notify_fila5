@@ -28,10 +28,16 @@ class ProcessChannelMessageAction
 {
     use QueueableAction;
 
+    /** Un solo tentativo: gli errori della classificazione li intercetta `execute()` (messaggio `Failed`), un nuovo giro richiamerebbe il classificatore. */
+    public int $tries = 1;
+
+    public int $timeout = 60;
+
     public function __construct(
-        private readonly ResolveChannelConversationContextAction $resolveContext,
+        private readonly GetChannelConversationContextAction $resolveContext,
         private readonly ChannelMessageClassifierContract $classifier,
-    ) {}
+    ) {
+    }
 
     public function execute(string $messageId): ChannelMessage
     {

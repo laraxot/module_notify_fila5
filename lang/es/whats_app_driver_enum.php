@@ -20,7 +20,7 @@ return [
             'icon' => 'heroicon-o-globe-alt',
             'description' => 'API oficial de Meta WhatsApp'],
         '360dialog' => [
-            'label' => '360dialog',
+            'label' => '360dialog (WhatsApp Business API)',
             'color' => 'success',
             'icon' => 'heroicon-o-chat-bubble-left-right',
             'description' => 'Gateway 360dialog'],

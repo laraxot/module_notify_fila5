@@ -5,8 +5,8 @@ declare(strict_types=1);
 return [
     'navigation' => [
         'icon' => 'heroicon-o-document-text',
-        'label' => 'Template Notifiche',
-        'group' => 'Sistema',
+        'label' => 'Modelli di notifica',
+        'group' => 'Notifiche',
         'sort' => 52,
     ],
     'fields' => [
@@ -32,7 +32,7 @@ return [
             'description' => '',
         ],
         'body_text' => [
-            'label' => 'Testo Semplice',
+            'label' => 'Testo semplice',
             'helper' => 'Versione testo semplice della notifica',
             'tooltip' => '',
             'helper_text' => '',
@@ -74,11 +74,11 @@ return [
         'preview' => 'Anteprima',
         'create' => [
             'icon' => 'create',
-            'label' => 'create',
+            'label' => 'Crea modello di notifica',
         ],
         'createAnother' => [
             'icon' => 'createAnother',
-            'label' => 'createAnother',
+            'label' => 'Crea e aggiungi un altro',
         ],
         'delete' => [
             'icon' => 'delete',
@@ -93,16 +93,16 @@ return [
             'icon' => 'edit',
         ],
         'applyTableColumnManager' => [
-            'label' => 'applyTableColumnManager',
+            'label' => 'Applica colonne',
         ],
         'openColumnManager' => [
-            'label' => 'openColumnManager',
+            'label' => 'Colonne',
         ],
         'resetColumnManager' => [
-            'label' => 'resetColumnManager',
+            'label' => 'Ripristina colonne',
         ],
         'cancel' => [
-            'label' => 'cancel',
+            'label' => 'Annulla',
         ],
     ],
     'enums' => [
@@ -112,6 +112,6 @@ return [
             'push' => 'Notifica Push',
         ],
     ],
-    'label' => 'Notification Template',
-    'plural_label' => 'Notification Template (Plurale)',
+    'label' => 'Modello di notifica',
+    'plural_label' => 'Modelli di notifica',
 ];

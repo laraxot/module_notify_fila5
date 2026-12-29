@@ -49,4 +49,16 @@ return [
             'label' => 'Updated at',
         ],
     ],
+    'table' => [
+        'empty_heading' => 'No mail templates',
+        'empty_description' => 'There are no mail templates to show: create the first template or clear the active filters.',
+    ],
+    'filters' => [
+        'mailable' => [
+            'label' => 'Mailable',
+        ],
+    ],
+    'navigation' => [
+        'icon' => 'heroicon-o-envelope-open',
+    ],
 ];

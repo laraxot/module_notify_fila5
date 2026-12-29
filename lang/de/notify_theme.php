@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'group' => 'Sistema',
-        'label' => 'Tema Notifica',
+        'group' => 'Benachrichtigungen',
+        'label' => 'Benachrichtigungsdesigns',
         'icon' => 'notify-theme-animated',
         'sort' => '50',
         'description' => 'Gestione del tema per le notifiche'],
@@ -121,7 +121,11 @@ return [
                 'title' => 'Conferma impostazione predefinito',
                 'message' => 'Vuoi impostare questo tema come predefinito?',
                 'confirm' => 'Sì, imposta',
-                'cancel' => 'No, annulla']]],
+                'cancel' => 'No, annulla']],
+        'create' => [
+            'label' => 'Benachrichtigungsdesign erstellen',
+        ],
+    ],
     'messages' => [
         'created' => [
             'title' => 'Tema Creato',
@@ -142,6 +146,7 @@ return [
             'title' => 'Tema Predefinito',
             'message' => 'Il tema è stato impostato come predefinito']],
     'model' => [
-        'label' => 'Tema Notifica'],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label'];
+        'label' => 'Benachrichtigungsdesign'],
+    'label' => 'Benachrichtigungsdesign',
+    'plural_label' => 'Benachrichtigungsdesigns',
+    'options' => ['type' => ['email' => 'E-Mail', 'sms' => 'SMS', 'push' => 'Push-Benachrichtigung'], 'post_type' => ['survey_pdf' => 'Umfrage', 'page' => 'Seite', 'post' => 'Beitrag', 'product' => 'Produkt'], 'theme' => ['empty' => 'Keines']]];

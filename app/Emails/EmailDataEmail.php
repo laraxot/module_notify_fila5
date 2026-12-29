@@ -11,8 +11,8 @@ use Illuminate\Mail\Mailables\Attachment;
 use Illuminate\Mail\Mailables\Content;
 use Illuminate\Mail\Mailables\Envelope;
 use Illuminate\Queue\SerializesModels;
+use Modules\Notify\Actions\Mail\GetDefaultSenderAction;
 use Modules\Notify\Datas\EmailData;
-use Webmozart\Assert\Assert;
 
 class EmailDataEmail extends Mailable
 {
@@ -30,12 +30,10 @@ class EmailDataEmail extends Mailable
     public function envelope(): Envelope
     {
         if ($this->email_data->from === null) {
-            Assert::string($from = config('mail.from.name', 'Default Sender'));
-            $this->email_data->from = $from;
+            $this->email_data->from = app(GetDefaultSenderAction::class)->execute()->getName();
         }
         if ($this->email_data->from_email === null) {
-            Assert::string($from_email = config('mail.from.address', 'noreply@fixcity.eu'));
-            $this->email_data->from_email = $from_email;
+            $this->email_data->from_email = app(GetDefaultSenderAction::class)->execute()->getAddress();
         }
 
         return new Envelope(

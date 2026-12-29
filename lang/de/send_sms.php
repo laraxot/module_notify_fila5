@@ -11,10 +11,10 @@ return [
         'name' => 'Invio SMS',
         'plural' => 'Invio SMS',
         'group' => [
-            'name' => 'Notifiche',
+            'name' => 'Kanäle',
             'description' => 'Gestione dell\'invio di notifiche SMS',
         ],
-        'label' => 'Invio SMS',
+        'label' => 'SMS',
         'icon' => 'heroicon-o-chat-bubble-left-right',
         'sort' => '15',
     ],
@@ -67,12 +67,13 @@ return [
         'error' => 'Si è verificato un errore durante l\'invio dell\'SMS',
         'confirmation' => 'Sei sicuro di voler inviare questo SMS?',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'SMS-Versand testen',
+    'plural_label' => 'SMS-Versand testen',
     'sections' => [
         'page' => [
-            'title' => 'SMS-Versand testen',
+            'title' => 'Testnachricht',
             'description' => 'Verwenden Sie dieses Formular, um den SMS-Versand über verschiedene Anbieter zu testen.',
         ],
     ],
+    'title' => 'SMS-Versand testen',
 ];

@@ -4,9 +4,16 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'label' => 'Notification log',
-        'group' => 'System',
+        'label' => 'Send log',
+        'group' => 'Notifications',
         'icon' => 'heroicon-o-bell',
         'sort' => 73,
+    ],
+    'label' => 'Logged send',
+    'plural_label' => 'Send log',
+    'actions' => [
+        'create' => [
+            'label' => 'Create logged send',
+        ],
     ],
 ];

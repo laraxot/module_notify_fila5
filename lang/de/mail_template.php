@@ -11,10 +11,10 @@ return [
         'name' => 'Template Email',
         'plural' => 'Template Email',
         'group' => [
-            'name' => 'Notifiche',
+            'name' => 'Benachrichtigungen',
             'description' => 'Gestione delle notifiche email e dei relativi template',
         ],
-        'label' => 'Template Email',
+        'label' => 'E-Mail-Vorlagen',
         'icon' => 'heroicon-o-envelope',
         'sort' => '1',
     ],
@@ -180,6 +180,9 @@ return [
             'success_message' => 'Template importato con successo',
             'error_message' => 'Errore nell\'importazione del template',
         ],
+        'create' => [
+            'label' => 'E-Mail-Vorlage erstellen',
+        ],
     ],
     'messages' => [
         'success' => 'Operazione completata con successo',
@@ -199,8 +202,8 @@ return [
         'spam' => 'Segnalata come spam',
     ],
     'model' => [
-        'label' => 'mail template.model',
+        'label' => 'E-Mail-Vorlage',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'E-Mail-Vorlage',
+    'plural_label' => 'E-Mail-Vorlagen',
 ];

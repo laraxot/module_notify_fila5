@@ -16,7 +16,7 @@ use Spatie\QueueableAction\QueueableAction;
  * Invia subito (senza coda) un SMS con il driver scelto: testo libero oppure `sms_template` di un
  * MailTemplate (spatie/laravel-database-mail-templates), come fa `RecordNotification::toSms()`.
  *
- * @contract docs/contracts/send-sms-now-action.md
+ * @contract docs/contracts/sms.md
  */
 class SendSmsNowAction
 {

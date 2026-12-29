@@ -1,4 +1,6 @@
 ---
+created: 2026-12-11
+updated: 2026-12-28
 title: "Overflow history (ceiling 100)"
 type: digest
 status: active
@@ -1338,7 +1340,7 @@ La proposta va bene per tutti gli host che usano Notify? Ci sono vincoli, altern
 
 ## Contesto
 
-grep `<<<<<<<`/`>>>>>>>` trova 36 file, soprattutto docs/wiki, docs/digests, docs/bmad, docs/project, docs/contracts.
+grep `<<<<<<<`/`>>>>>>>` trova 36 file, soprattutto docs/wiki, docs/wiki/digests, docs/bmad, docs/bmad/project, docs/contracts.
 
 ## Proposta di partenza
 
@@ -2154,7 +2156,7 @@ La proposta va bene per tutti gli host che usano Notify? Ci sono vincoli, altern
 
 ## Contesto
 
-docs/digests e docs/bmad contenevano marcatori di conflitto.
+docs/wiki/digests e docs/bmad contenevano marcatori di conflitto.
 
 ## Proposta di partenza
 

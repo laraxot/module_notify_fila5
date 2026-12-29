@@ -6,6 +6,7 @@ namespace Modules\Notify\Models;
 
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Collection as EloquentCollection;
+use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
 use Modules\Media\Models\Media;
 use Modules\Notify\Actions\RenderNotificationTemplateStringAction;
@@ -17,12 +18,14 @@ use Spatie\MediaLibrary\HasMedia;
 use Spatie\MediaLibrary\MediaCollections\Models\Collections\MediaCollection;
 use Spatie\Translatable\HasTranslations;
 
+use function Safe\json_decode;
+
 /**
  * Class NotificationTemplate.
  *
  * Gli scope comuni (active/inactive/...) arrivano da HasCommonScopes: niente copia inline.
  *
- * @see Modules/Notify/docs/contracts/render-notification-template-string-action.md
+ * @see Modules/Notify/docs/contracts/operazioni-generali.md
  * @see Modules/Notify/docs/wiki/reference/raccolta-funzionalita.md#analisi-metodi-duplicati-master-c93ed05d6f
  *
  * @property string|null $name
@@ -71,10 +74,21 @@ class NotificationTemplate extends BaseModel implements HasMedia
     use HasCommonScopes;
 
     use HasTranslations;
+
+    // Senza, nessuno generava l'id e la creazione dal pannello falliva sempre.
+    use HasUuids;
     use NotificationTemplateMutators;
 
     /** La chiave e' un UUID char(36): niente auto-increment, altrimenti dopo l'insert l'id diventa '0'. */
     public $incrementing = false;
+
+    /**
+     * La colonna e' obbligatoria e non ha un valore di partenza nel database.
+     *
+     * @var array<string, mixed>
+     */
+    protected $attributes = [
+        'variables' => '[]'];
 
     /** @var list<string> */
     public array $translatable = [
@@ -190,8 +204,13 @@ class NotificationTemplate extends BaseModel implements HasMedia
      */
     public function preview(array $data = []): array
     {
+        // Le righe codificate due volte (vecchi import, factory) tornano dal cast come testo.
+        $stored = $this->getAttribute('preview_data');
+        if (is_string($stored) && json_validate($stored)) {
+            $stored = json_decode($stored, true);
+        }
         /** @var array<string, mixed> $previewData */
-        $previewData = $this->preview_data ?? [];
+        $previewData = is_array($stored) ? $stored : [];
         /** @var array<string, mixed> $mergedData */
         $mergedData = array_merge($previewData, $data);
 

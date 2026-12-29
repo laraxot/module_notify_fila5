@@ -12,6 +12,7 @@ use Illuminate\Mail\Mailables\Content;
 use Illuminate\Mail\Mailables\Envelope;
 use Illuminate\Queue\SerializesModels;
 use Modules\Notify\Actions\DetermineSeasonalContentViewPathAction;
+use Modules\Notify\Actions\Mail\GetDefaultSenderAction;
 
 class ChristmasGreetingMailable extends Mailable
 {
@@ -32,11 +33,8 @@ class ChristmasGreetingMailable extends Mailable
      */
     public function envelope(): Envelope
     {
-        $fromAddress = config('mail.from.address', 'noreply@fixcity.eu');
-        $fromAddress = is_string($fromAddress) ? $fromAddress : 'noreply@fixcity.eu';
-
         return new Envelope(
-            from: new Address($fromAddress, $this->senderName),
+            from: new Address(app(GetDefaultSenderAction::class)->execute()->getAddress(), $this->senderName),
             subject: 'Auguri di Buone Feste e Informazioni Importanti!',
         );
     }

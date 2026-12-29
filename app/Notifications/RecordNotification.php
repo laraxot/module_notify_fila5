@@ -8,10 +8,12 @@ use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Notifications\Notification;
+use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Str;
 use Modules\Notify\Channels\SmsChannel;
 use Modules\Notify\Datas\SmsData;
 use Modules\Notify\Emails\SpatieEmail;
+use Modules\Notify\Events\RecordNotificationFailed;
 
 use function Safe\preg_match;
 
@@ -43,6 +45,19 @@ class RecordNotification extends Notification implements ShouldQueue
     }
 
     /**
+     * Tentativi in coda: uno piu' le tre attese di backoff(). Prima non era dichiarato e valeva il parametro del worker,
+     * che il repository non documenta: con un solo tentativo un errore temporaneo del provider perdeva l'invito
+     * (audit del 26/12, #1315).
+     */
+    public int $tries = 4;
+
+    /**
+     * Secondi per un singolo tentativo, sotto il `retry_after` (90) della connessione `database`: senza, valeva il
+     * parametro del worker e un provider bloccato teneva occupato il processo (#1343). Vale anche per i solleciti.
+     */
+    public int $timeout = 60;
+
+    /**
      * Attese in secondi fra i tentativi in coda. Senza attesa il worker riprova subito: con l'invio in blocco il provider
      * (Resend: 10 richieste al secondo) respinge di nuovo e il messaggio si perde dopo 3 tentativi (14/12/2026, 6 email).
      *
@@ -51,6 +66,19 @@ class RecordNotification extends Notification implements ShouldQueue
     public function backoff(): array
     {
         return [10, 60, 300];
+    }
+
+    /**
+     * Tentativi esauriti: la notifica non partira' piu' (#1343).
+     *
+     * Laravel la chiama una volta sola, da `SendQueuedNotifications::failed()`, quando il job in coda finisce fra i
+     * falliti (tentativi esauriti o timeout). Non si ascolta `NotificationFailed`: quello scatta a ogni tentativo,
+     * anche al primo errore passeggero che il tentativo dopo recupera. Notify non sa chi sia il destinatario: lo
+     * annuncia con `RecordNotificationFailed` e decide il modulo che ascolta.
+     */
+    public function failed(\Throwable $exception): void
+    {
+        RecordNotificationFailed::dispatch($this, $exception);
     }
 
     /**
@@ -153,7 +181,11 @@ class RecordNotification extends Notification implements ShouldQueue
         }
         $fallbackTo = config('sms.fallback_to');
         if (is_string($fallbackTo)) {
-            $to = $fallbackTo;
+            if (app()->isProduction()) {
+                Log::critical('sms.fallback_to ignorato: in produzione gli SMS vanno ai destinatari');
+            } else {
+                $to = $fallbackTo;
+            }
         }
         if ($to === null) {
             return null;

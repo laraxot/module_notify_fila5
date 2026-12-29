@@ -5,7 +5,9 @@ declare(strict_types=1);
 namespace Modules\Notify\Filament\Resources\NotificationTemplateResource\Pages;
 
 use Modules\Notify\Filament\Resources\NotificationTemplateResource;
+use Modules\Notify\Models\NotificationTemplate;
 use Modules\Xot\Filament\Resources\Pages\XotBaseResourcePage;
+use Webmozart\Assert\Assert;
 
 /**
  * Preview page for a Notify notification template.
@@ -16,7 +18,26 @@ class PreviewNotificationTemplate extends XotBaseResourcePage
 {
     protected static string $resource = NotificationTemplateResource::class;
 
-    protected string $view = 'notify::filament.resources.notification-template-resource.pages.preview-notification-template';
+    /**
+     * Le pagine su misura devono risolvere il record da sole: senza, Filament risponde 404 a ogni anteprima.
+     */
+    public function mount(int|string $record): void
+    {
+        $this->record = $this->resolveRecord($record);
+    }
+
+    /**
+     * Testi con i segnaposto sostituiti dai «dati di anteprima» del modello.
+     *
+     * @return array{subject: string, body_html: string|null, body_text: string|null}
+     */
+    public function preview(): array
+    {
+        $template = $this->getRecord();
+        Assert::isInstanceOf($template, NotificationTemplate::class);
+
+        return $template->preview();
+    }
 
     public function getTitle(): string
     {

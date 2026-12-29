@@ -69,7 +69,7 @@ return [
         'document' => 'Documento',
         'audio' => 'Audio'],
     'actions' => [
-        'send' => 'WhatsApp senden',
+        'send' => 'Testnachricht senden',
         'cancel' => 'Annulla'],
     'messages' => [
         'success' => 'WhatsApp inviato con successo',

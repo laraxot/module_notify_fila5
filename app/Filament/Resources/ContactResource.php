@@ -9,9 +9,12 @@ use Illuminate\Database\Eloquent\Model;
 use Modules\Notify\Models\Contact;
 use Modules\Xot\Actions\User\ScopeRecordsToViewerAction;
 use Modules\Xot\Filament\Resources\XotBaseResource;
+use Modules\Xot\Filament\Traits\NotCreatableResourceTrait;
 
 class ContactResource extends XotBaseResource
 {
+    use NotCreatableResourceTrait;
+
     protected static ?string $model = Contact::class;
 
     /**

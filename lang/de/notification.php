@@ -11,10 +11,10 @@ return [
         'name' => 'Gestione Notifiche',
         'plural' => 'Gestione Notifiche',
         'group' => [
-            'name' => 'Sistema',
+            'name' => 'Benachrichtigungen',
             'description' => 'Gestione centralizzata delle notifiche di sistema',
         ],
-        'label' => 'Gestione Notifiche',
+        'label' => 'Benachrichtigungen',
         'icon' => 'notify-notification-animated',
         'sort' => '46',
     ],
@@ -223,6 +223,6 @@ return [
         'success' => 'Operazione completata con successo',
         'error' => 'Si è verificato un errore durante l\'operazione',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Benachrichtigung',
+    'plural_label' => 'Benachrichtigungen',
 ];

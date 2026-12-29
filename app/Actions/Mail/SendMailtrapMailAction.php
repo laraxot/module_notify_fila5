@@ -13,9 +13,9 @@ use Webmozart\Assert\Assert;
 /**
  * Invia email raw via Mailtrap / driver SMTP configurato.
  *
- * @see docs/contracts/send-mailtrap-mail-action.md
+ * @see docs/contracts/mail.md
  *
- * @contract docs/contracts/send-mailtrap-mail-action.md
+ * @contract docs/contracts/mail.md
  */
 class SendMailtrapMailAction
 {

@@ -10,9 +10,9 @@ use Spatie\QueueableAction\QueueableAction;
 use function Safe\preg_replace;
 
 /**
- * @see docs/contracts/normalize-phone-number-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/normalize-phone-number-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class NormalizePhoneNumberAction
 {

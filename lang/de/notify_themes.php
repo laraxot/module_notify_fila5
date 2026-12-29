@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'group' => 'Sistema',
-        'label' => 'Temi Notifiche',
+        'group' => 'Benachrichtigungen',
+        'label' => 'Benachrichtigungsdesigns',
         'icon' => 'notify-theme-animated',
         'sort' => '50',
         'description' => 'Gestione dei temi per le notifiche'],
@@ -186,5 +186,5 @@ return [
         'type' => [
             'label' => 'Tipo',
             'tooltip' => 'Filtra per tipo di tema']],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label'];
+    'label' => 'Benachrichtigungsdesign',
+    'plural_label' => 'Benachrichtigungsdesigns'];

@@ -8,13 +8,13 @@ return [
         'plural' => 'Notifiche',
     ],
     'navigation' => [
-        'name' => 'Gestione Notifiche',
-        'plural' => 'Gestione Notifiche',
+        'name' => 'Gestione notifiche',
+        'plural' => 'Gestione notifiche',
         'group' => [
-            'name' => 'Sistema',
+            'name' => 'Notifiche',
             'description' => 'Gestione centralizzata delle notifiche di sistema',
         ],
-        'label' => 'Gestione Notifiche',
+        'label' => 'Notifiche',
         'icon' => 'notify-notification-animated',
         'sort' => 46,
     ],
@@ -111,7 +111,7 @@ return [
             'description' => '',
         ],
         'template' => [
-            'label' => 'Template',
+            'label' => 'Modello',
             'tooltip' => 'Template da utilizzare per la notifica',
             'helper_text' => 'Scegli il modello predefinito per questa notifica',
             'placeholder' => 'Seleziona un template',
@@ -168,15 +168,15 @@ return [
         ],
         'notifiable' => [
             'name' => [
-                'label' => 'notifiable.name',
+                'label' => 'Destinatario',
             ],
         ],
         'values' => [
             'helper_text' => '',
-            'label' => 'values',
+            'label' => 'Valori',
         ],
         'isActive' => [
-            'label' => 'isActive',
+            'label' => 'Attivo',
         ],
     ],
     'actions' => [
@@ -245,26 +245,26 @@ return [
         ],
         'applyFilters' => [
             'icon' => 'applyFilters',
-            'label' => 'applyFilters',
+            'label' => 'Applica filtri',
         ],
         'openFilters' => [
             'icon' => 'openFilters',
         ],
         'resetFilters' => [
             'icon' => 'resetFilters',
-            'label' => 'resetFilters',
+            'label' => 'Azzera filtri',
         ],
         'applyTableColumnManager' => [
             'icon' => 'applyTableColumnManager',
-            'label' => 'applyTableColumnManager',
+            'label' => 'Applica colonne',
         ],
         'openColumnManager' => [
             'icon' => 'openColumnManager',
-            'label' => 'openColumnManager',
+            'label' => 'Colonne',
         ],
         'resetColumnManager' => [
             'icon' => 'resetColumnManager',
-            'label' => 'resetColumnManager',
+            'label' => 'Ripristina colonne',
         ],
         'reorderRecords' => [
             'icon' => 'reorderRecords',
@@ -281,6 +281,6 @@ return [
         'success' => 'Operazione completata con successo',
         'error' => 'Si è verificato un errore durante l\'operazione',
     ],
-    'label' => 'Notification',
-    'plural_label' => 'Notification (Plurale)',
+    'label' => 'Notifica',
+    'plural_label' => 'Notifiche',
 ];

@@ -10,16 +10,16 @@ return [
         'name' => 'Invio Notifica Push',
         'plural' => 'Invio Notifiche Push',
         'group' => [
-            'name' => 'Sistema',
+            'name' => 'Canali',
             'description' => 'Funzionalità per l\'invio di notifiche push tramite Firebase',
         ],
-        'label' => 'Invio Notifiche Push',
+        'label' => 'Notifiche push',
         'icon' => 'heroicon-o-bell-alert',
         'sort' => 51,
     ],
     'fields' => [
         'device_token' => [
-            'label' => 'Token Dispositivo',
+            'label' => 'Dispositivo registrato',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -42,7 +42,7 @@ return [
             'description' => '',
         ],
         'body' => [
-            'label' => 'Contenuto',
+            'label' => 'Testo',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -57,24 +57,24 @@ return [
             'helper_text' => '',
         ],
         'token' => [
-            'label' => 'token',
+            'label' => 'Codice del dispositivo',
         ],
         'notification_type' => [
-            'label' => 'notification_type',
+            'label' => 'Tipo di notifica',
         ],
         'image_url' => [
-            'label' => 'image_url',
+            'label' => 'Indirizzo dell\'immagine',
         ],
         'high_priority' => [
-            'label' => 'high_priority',
+            'label' => 'Alta priorità',
         ],
         'custom_data' => [
-            'label' => 'custom_data',
+            'label' => 'Dati personalizzati',
         ],
     ],
     'actions' => [
         'send' => [
-            'label' => 'Invia Notifica',
+            'label' => 'Invia notifica',
             'success' => 'Notifica push inviata con successo',
             'error' => 'Errore durante l\'invio della notifica push',
         ],
@@ -89,7 +89,7 @@ return [
         ],
         'add' => [
             'icon' => 'add',
-            'label' => 'add',
+            'label' => 'Aggiungi',
         ],
         'addBetween' => [
             'icon' => 'addBetween',
@@ -105,7 +105,7 @@ return [
         ],
         'delete' => [
             'icon' => 'delete',
-            'label' => 'delete',
+            'label' => 'Elimina',
         ],
         'expand' => [
             'icon' => 'expand',
@@ -121,18 +121,27 @@ return [
         ],
         'reorder' => [
             'icon' => 'reorder',
-            'label' => 'reorder',
+            'label' => 'Riordina',
         ],
         'sendNotification' => [
-            'label' => 'sendNotification',
+            'label' => 'Invia notifica di prova',
         ],
     ],
-    'label' => 'Send Push Notification',
-    'plural_label' => 'Send Push Notification (Plurale)',
+    'label' => 'Prova invio notifica push',
+    'plural_label' => 'Prova invio notifica push',
     'sections' => [
         'page' => [
-            'title' => 'Test Invio Notifiche Push',
-            'description' => 'Utilizza questo form per testare l\'invio di notifiche push ai dispositivi mobili tramite diversi servizi.',
+            'title' => 'Messaggio di prova',
+            'description' => 'Manda una sola notifica al dispositivo scelto, per controllare che Firebase funzioni.',
+        ],
+    ],
+    'title' => 'Prova invio notifica push',
+    'options' => [
+        'notification_type' => [
+            'message' => 'Messaggio',
+            'alert' => 'Avviso',
+            'reminder' => 'Promemoria',
+            'update' => 'Aggiornamento',
         ],
     ],
 ];

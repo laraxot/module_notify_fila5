@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Modules\Notify\Providers;
 
 use Illuminate\Support\Arr;
+use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
 use Modules\Notify\Actions\ChannelInbox\NullChannelMessageClassifierAction;
 use Modules\Notify\Actions\Mail\Mailjet\CreateMailjetTransportAction;
@@ -18,8 +19,6 @@ use Webmozart\Assert\Assert;
 
 /**
  * Registers Notify configuration and mail transports.
- *
- * @see docs/wiki/guidelines/modules/notify/architectural-patterns.md
  */
 class NotifyServiceProvider extends XotBaseServiceProvider
 {
@@ -52,9 +51,13 @@ class NotifyServiceProvider extends XotBaseServiceProvider
         Assert::isArray($mail);
         $fallback_to = Arr::get($mail, 'fallback_to', null);
         if (is_string($fallback_to)) {
-            Mail::alwaysTo($fallback_to);
+            if ($this->app->isProduction()) {
+                // Un .env di prova copiato in produzione manderebbe ogni invito al recapito di prova, segnandolo come inviato.
+                Log::critical('mail.fallback_to ignorato: in produzione le email vanno ai destinatari');
+            } else {
+                Mail::alwaysTo($fallback_to);
+            }
         }
-
     }
 
     /**

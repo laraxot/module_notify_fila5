@@ -33,7 +33,8 @@ class SendWhatsAppChannelTextMessageAction
     public function __construct(
         private readonly WhatsAppActionFactory $factory,
         private readonly NormalizeChannelIdentifierAction $normalizer,
-    ) {}
+    ) {
+    }
 
     public function execute(string $toPhone, string $body, ?string $driver = null): ChannelMessage
     {

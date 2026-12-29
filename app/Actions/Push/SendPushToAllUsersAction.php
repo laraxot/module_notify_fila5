@@ -10,9 +10,9 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Invia una notifica push a tutti i token attivi registrati.
  *
- * @see docs/contracts/send-push-to-all-users-action.md
+ * @see docs/contracts/push.md
  *
- * @contract docs/contracts/send-push-to-all-users-action.md
+ * @contract docs/contracts/push.md
  */
 class SendPushToAllUsersAction
 {

@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'group' => 'Sistema',
-        'label' => 'Contatti Notifiche',
+        'group' => 'Benachrichtigungen',
+        'label' => 'Kontakte',
         'icon' => 'notify-contacts-animated',
         'sort' => '49',
         'description' => 'Gestione dei contatti per l\'invio delle notifiche'],
@@ -167,5 +167,5 @@ return [
         'last_notified' => [
             'label' => 'Ultima notifica',
             'tooltip' => 'Filtra per data ultima notifica']],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label'];
+    'label' => 'Kontakt',
+    'plural_label' => 'Kontakte'];

@@ -25,7 +25,7 @@ return [
             'description' => '',
         ],
         'subject' => [
-            'label' => 'Oggetto Email',
+            'label' => 'Oggetto email',
             'placeholder' => 'Inserisci l\'oggetto del messaggio',
             'help' => 'Testo che apparirà come oggetto dell\'email ricevuta',
             'tooltip' => '',
@@ -57,12 +57,12 @@ return [
             'description' => '',
         ],
         'recipient' => [
-            'label' => 'recipient',
+            'label' => 'Destinatario',
         ],
     ],
     'actions' => [
         'send_email' => [
-            'label' => 'Invia Email',
+            'label' => 'Invia email',
             'icon' => 'heroicon-o-paper-airplane',
             'color' => 'success',
             'modal_heading' => 'Conferma invio email',
@@ -73,7 +73,7 @@ return [
         ],
         'sendEmail' => [
             'icon' => 'sendEmail',
-            'label' => 'sendEmail',
+            'label' => 'Invia email',
         ],
         'save' => [
             'icon' => 'save',

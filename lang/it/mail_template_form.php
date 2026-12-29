@@ -8,16 +8,16 @@ return [
             'label' => 'Classe email',
         ],
         'slug' => [
-            'label' => 'Slug',
+            'label' => "Codice nell'indirizzo",
         ],
         'subject' => [
             'label' => 'Oggetto',
         ],
         'html_template' => [
-            'label' => 'Template HTML',
+            'label' => 'Modello HTML',
         ],
         'text_template' => [
-            'label' => 'Template testo',
+            'label' => 'Modello di solo testo',
         ],
         'sms_from' => [
             'label' => 'Mittente SMS',
@@ -29,7 +29,7 @@ return [
             'label' => 'Nome',
         ],
         'html_layout_path' => [
-            'label' => 'Layout HTML',
+            'label' => 'Impaginazione HTML',
         ],
     ],
 ];

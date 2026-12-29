@@ -277,6 +277,6 @@ return [
     'model' => [
         'label' => 'plantilla de correo',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Plantilla de correo',
+    'plural_label' => 'Plantillas de correo',
 ];

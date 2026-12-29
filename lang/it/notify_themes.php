@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'group' => 'Sistema',
-        'label' => 'Temi Notifiche',
+        'group' => 'Notifiche',
+        'label' => 'Temi di notifica',
         'icon' => 'notify-theme-animated',
         'sort' => 50,
         'description' => 'Gestione dei temi per le notifiche',
@@ -160,34 +160,34 @@ return [
             'description' => '',
         ],
         'lang' => [
-            'label' => 'lang',
+            'label' => 'Lingua',
         ],
         'type' => [
-            'label' => 'type',
+            'label' => 'Canale',
         ],
         'post_type' => [
-            'label' => 'post_type',
+            'label' => 'Tipo di contenuto',
         ],
         'post_id' => [
-            'label' => 'post_id',
+            'label' => 'Numero del contenuto',
         ],
         'logo_src' => [
-            'label' => 'logo_src',
+            'label' => 'Percorso del logo',
         ],
         'subject' => [
-            'label' => 'subject',
+            'label' => 'Oggetto',
         ],
         'theme' => [
-            'label' => 'theme',
+            'label' => 'Tema',
         ],
         'from_email' => [
-            'label' => 'from_email',
+            'label' => 'Email del mittente',
         ],
         'created_at' => [
-            'label' => 'created_at',
+            'label' => 'Creato il',
         ],
         'updated_at' => [
-            'label' => 'updated_at',
+            'label' => 'Aggiornato il',
         ],
     ],
     'actions' => [
@@ -243,15 +243,15 @@ return [
         ],
         'delete' => [
             'icon' => 'delete',
-            'label' => 'delete',
+            'label' => 'Elimina',
         ],
         'view' => [
             'icon' => 'view',
-            'label' => 'view',
+            'label' => 'Visualizza',
         ],
         'edit' => [
             'icon' => 'edit',
-            'label' => 'edit',
+            'label' => 'Modifica',
         ],
     ],
     'messages' => [
@@ -282,10 +282,20 @@ return [
             'tooltip' => 'Filtra per stato di attivazione',
         ],
         'type' => [
-            'label' => 'Tipo',
+            'label' => 'Canale',
             'tooltip' => 'Filtra per tipo di tema',
         ],
+        'lang' => [
+            'label' => 'Lingua',
+        ],
+        'post_type' => [
+            'label' => 'Tipo di contenuto',
+        ],
     ],
-    'label' => 'Notify Themes',
-    'plural_label' => 'Notify Themes (Plurale)',
+    'label' => 'Tema di notifica',
+    'plural_label' => 'Temi di notifica',
+    'table' => [
+        'empty_heading' => 'Nessun tema di notifica',
+        'empty_description' => 'Non ci sono elementi da mostrare: rimuovi i filtri attivi.',
+    ],
 ];

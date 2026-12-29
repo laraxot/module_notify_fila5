@@ -12,6 +12,6 @@ return [
         ],
     ],
     'actions' => [
-        'send' => 'Send',
+        'send' => 'Send test message',
     ],
 ];

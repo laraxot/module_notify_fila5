@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Notify\Filament\Resources;
 
+use Illuminate\Auth\Access\Response;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Modules\Notify\Models\NotificationLog;
@@ -29,5 +30,39 @@ class NotificationLogResource extends XotBaseResource
     public static function getEloquentQuery(): Builder
     {
         return app(ScopeRecordsToViewerAction::class)->execute(parent::getEloquentQuery(), tenantIdColumns: ['tenant_id']);
+    }
+
+    /**
+     * Registro di sola lettura, anche per super-admin e `notify::admin` che saltano la policy: un log che chi lo legge
+     * puo' riscrivere non prova niente. Le righe vecchie le toglie `notify:cleanup-logs`.
+     */
+    #[\Override]
+    public static function getCreateAuthorizationResponse(): Response
+    {
+        return Response::deny();
+    }
+
+    #[\Override]
+    public static function getEditAuthorizationResponse(Model $record): Response
+    {
+        return Response::deny();
+    }
+
+    #[\Override]
+    public static function getDeleteAuthorizationResponse(Model $record): Response
+    {
+        return Response::deny();
+    }
+
+    #[\Override]
+    public static function getDeleteAnyAuthorizationResponse(): Response
+    {
+        return Response::deny();
+    }
+
+    #[\Override]
+    public static function getReplicateAuthorizationResponse(Model $record): Response
+    {
+        return Response::deny();
     }
 }

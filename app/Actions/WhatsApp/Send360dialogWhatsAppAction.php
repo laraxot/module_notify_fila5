@@ -16,9 +16,9 @@ use Spatie\QueueableAction\QueueableAction;
 use function Safe\json_decode;
 
 /**
- * @see docs/contracts/send-360dialog-whatsapp-action.md
+ * @see docs/contracts/whats-app.md
  *
- * @contract docs/contracts/send-360dialog-whatsapp-action.md
+ * @contract docs/contracts/whats-app.md
  *
  * @see Modules/Xot/docs/adr/0046-contracts-suffix-contract-not-interface.md
  */

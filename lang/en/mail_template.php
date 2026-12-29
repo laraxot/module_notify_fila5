@@ -5,10 +5,10 @@ declare(strict_types=1);
 return [
     'navigation' => [
         'group' => [
-            'name' => 'Notifiche',
+            'name' => 'Notifications',
             'description' => 'Gestione delle notifiche email e dei relativi template',
         ],
-        'label' => 'Email Templates',
+        'label' => 'Email templates',
         'plural' => 'Email Templates',
         'singular' => 'Email Template',
         'icon' => 'heroicon-o-envelope',
@@ -205,7 +205,7 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'New template',
+            'label' => 'Create email template',
             'modal' => [
                 'heading' => 'Create Email Template',
                 'description' => 'Enter the details for the new email template',
@@ -341,8 +341,8 @@ return [
         'spam' => 'Segnalata come spam',
     ],
     'model' => [
-        'label' => 'mail template.model',
+        'label' => 'Email template',
     ],
-    'label' => 'Mail template',
-    'plural_label' => 'Mail templates',
+    'label' => 'Email template',
+    'plural_label' => 'Email templates',
 ];

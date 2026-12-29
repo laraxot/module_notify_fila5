@@ -8,7 +8,7 @@ qmd: "NotificationLog notification_logs migration consolidation XotBaseMigration
 issues: []
 discussions: []
 related:
-  - ../migrations/notifications-table-2.md
+  - ../argomenti/notifiche.md
 ---
 
 # Consolidamento migrazioni `notification_logs`

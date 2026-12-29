@@ -1,4 +1,5 @@
 ---
+created: 2026-11-24
 title: "Notify notification traits — purpose and consumers"
 status: active
 module: Notify
@@ -14,9 +15,9 @@ I dummy sotto `tests/Unit/Traits/` **non** soddisfano PHPStan `trait.unused`
 
 | Trait | Scopo (business why) | Consumer in `app/` | Dettaglio |
 |-------|----------------------|--------------------|-----------|
-| `HasNotificationRateLimiting` | Cap tentativi di invio per chiave (`notify.rate_limiting`) | `Notifications\GenericNotification` | [has-notification-rate-limiting.md](./has-notification-rate-limiting.md) |
-| `HasNotificationTracking` | Pixel open + rewrite link HTML senza controller HTTP legacy (`notify.tracking`) | `Notifications\GenericNotification` | [has-notification-tracking.md](./has-notification-tracking.md) |
-| `HasTenantNotifications` | Morph `NotificationLog` + scope `forTenant` (tenant Filament, non `Notifiable` Laravel) | `Models\Notification`, `Models\TenantNotifiable` | [has-tenant-notifications.md](./has-tenant-notifications.md) |
+| `HasNotificationRateLimiting` | Cap tentativi di invio per chiave (`notify.rate_limiting`) | `Notifications\GenericNotification` | [has-notification-rate-limiting.md](has-notification-rate-limiting.md) |
+| `HasNotificationTracking` | Pixel open + rewrite link HTML senza controller HTTP legacy (`notify.tracking`) | `Notifications\GenericNotification` | [has-notification-tracking.md](has-notification-tracking.md) |
+| `HasTenantNotifications` | Morph `NotificationLog` + scope `forTenant` (tenant Filament, non `Notifiable` Laravel) | `Models\Notification`, `Models\TenantNotifiable` | [has-tenant-notifications.md](has-tenant-notifications.md) |
 
 ## Rate limit + tracking (sendable)
 
@@ -42,6 +43,6 @@ se nessun consumer nel fleet. Mai probe; ignore solo con ADR. Canone:
 
 ## Related
 
-- [has-tenant-notifications.md](./has-tenant-notifications.md)
+- [has-tenant-notifications.md](has-tenant-notifications.md)
 - [../no-notification-tracking-controller.md](../wiki/reference/raccolta-funzionalita.md#no-notification-tracking-controller-7ab09dbf7d)
-- [phpstan-modules-zero-handoff.md](../../../Xot/docs/bmad/stories/phpstan-modules-zero-handoff.md)
+- [phpstan-modules-zero-handoff.md](../../../../Xot/docs/bmad/stories/phpstan-modules-zero-handoff.md)

@@ -9,9 +9,9 @@ use Spatie\QueueableAction\QueueableAction;
 use Webmozart\Assert\Assert;
 
 /**
- * @see docs/contracts/determine-seasonal-content-view-path-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/determine-seasonal-content-view-path-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class DetermineSeasonalContentViewPathAction
 {

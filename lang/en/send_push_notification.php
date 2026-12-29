@@ -10,10 +10,10 @@ return [
         'name' => 'Send Push Notification',
         'plural' => 'Send Push Notifications',
         'group' => [
-            'name' => 'Sistema',
+            'name' => 'Channels',
             'description' => 'Send push notifications via Firebase',
         ],
-        'label' => 'Send Push Notifications',
+        'label' => 'Push notifications',
         'icon' => 'heroicon-o-bell-alert',
         'sort' => '51',
     ],
@@ -105,19 +105,25 @@ return [
         'reorder' => [
             'icon' => 'reorder',
         ],
-        'profile' => [
-            'icon' => 'profile',
-        ],
-        'logout' => [
-            'icon' => 'logout',
+        'sendNotification' => [
+            'label' => 'Send test notification',
         ],
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Push notifications send test',
+    'plural_label' => 'Push notifications send test',
     'sections' => [
         'page' => [
-            'title' => 'Push Notification Sending Test',
+            'title' => 'Test message',
             'description' => 'Use this form to test sending push notifications to mobile devices through different services.',
+        ],
+    ],
+    'title' => 'Push notifications send test',
+    'options' => [
+        'notification_type' => [
+            'message' => 'Message',
+            'alert' => 'Alert',
+            'reminder' => 'Reminder',
+            'update' => 'Update',
         ],
     ],
 ];

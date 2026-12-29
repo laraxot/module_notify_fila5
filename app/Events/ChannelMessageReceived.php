@@ -14,5 +14,7 @@ use Modules\Notify\Models\ChannelMessage;
  */
 class ChannelMessageReceived
 {
-    public function __construct(public readonly ChannelMessage $message) {}
+    public function __construct(public readonly ChannelMessage $message)
+    {
+    }
 }

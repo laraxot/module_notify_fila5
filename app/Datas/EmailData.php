@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Notify\Datas;
 
+use Modules\Notify\Actions\Mail\GetDefaultSenderAction;
 use Spatie\LaravelData\Data;
 use Symfony\Component\Mime\Address;
 use Symfony\Component\Mime\Email as MimeEmail;
@@ -42,11 +43,11 @@ class EmailData extends Data
         Assert::email($recipient, 'Invalid "recipient" email format');
         $this->recipient = $recipient;
         if (! is_string($from)) {
-            Assert::string($from = config('mail.from.name', 'Default Sender'));
+            $from = app(GetDefaultSenderAction::class)->execute()->getName();
         }
         $this->from = $from;
         if (! is_string($from_email)) {
-            Assert::string($from_email = config('mail.from.address', 'noreply@fixcity.eu'));
+            $from_email = app(GetDefaultSenderAction::class)->execute()->getAddress();
         }
         $this->from_email = $from_email;
 
@@ -61,12 +62,10 @@ class EmailData extends Data
     public function getFrom(): Address
     {
         if (! isset($this->from)) {
-            Assert::string($from = config('mail.from.name', 'Default Sender'));
-            $this->from = $from;
+            $this->from = app(GetDefaultSenderAction::class)->execute()->getName();
         }
         if (! isset($this->from_email)) {
-            Assert::string($from_email = config('mail.from.address', 'noreply@fixcity.eu'));
-            $this->from_email = $from_email;
+            $this->from_email = app(GetDefaultSenderAction::class)->execute()->getAddress();
         }
 
         return new Address($this->from_email, $this->from);

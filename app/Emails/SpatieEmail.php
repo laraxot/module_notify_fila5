@@ -80,8 +80,10 @@ class SpatieEmail extends TemplateMailable
         $lang = app()->getLocale();
         $data = app(SafeArrayByModelCastAction::class)->execute($record);
         $this->data['lang'] = $lang;
-        $this->data['login_url'] = route('login');
-        $this->data['site_url'] = url('/'.$lang);
+        // Radice da `app.url`, mai dalla richiesta: chi chiede un recupero password sceglie l'header `Host`, e il
+        // collegamento al sito nella posta della vittima porterebbe al suo dominio (SEC-007, #1315).
+        $this->data['login_url'] = $this->siteUrl(route('login', absolute: false));
+        $this->data['site_url'] = $this->siteUrl('/'.$lang);
 
         $sitename = MetatagData::make()->sitename;
         $appName = config('app.name');
@@ -95,6 +97,13 @@ class SpatieEmail extends TemplateMailable
 
         $logoPath = MetatagData::make()->getBrandLogoPath();
         $this->embedLogo($logoPath);
+    }
+
+    private function siteUrl(string $path): string
+    {
+        $root = config('app.url');
+
+        return rtrim(\is_string($root) ? $root : '', '/').'/'.ltrim($path, '/');
     }
 
     /**

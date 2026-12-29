@@ -4,17 +4,17 @@ declare(strict_types=1);
 
 return [
     'resource' => [
-        'name' => 'Template Notifiche',
-        'plural' => 'Template Notifiche',
+        'name' => 'Modello di notifica',
+        'plural' => 'Modelli di notifica',
     ],
     'navigation' => [
-        'name' => 'Template Notifiche',
-        'plural' => 'Template Notifiche',
+        'name' => 'Modello di notifica',
+        'plural' => 'Modelli di notifica',
         'group' => [
             'name' => 'Sistema',
             'description' => 'Gestione dei modelli per le notifiche',
         ],
-        'label' => 'Template Notifiche',
+        'label' => 'Modelli di notifica',
         'icon' => 'notify-template-animated',
         'sort' => 48,
     ],
@@ -115,7 +115,7 @@ return [
     'actions' => [
         'preview' => [
             'label' => 'Anteprima',
-            'tooltip' => 'Visualizza anteprima del template',
+            'tooltip' => "Mostra l'anteprima del modello",
             'icon' => 'heroicon-o-eye',
             'success_message' => 'Anteprima generata con successo',
             'error_message' => 'Errore nella generazione dell\'anteprima',
@@ -147,8 +147,8 @@ return [
             'unauthorized' => 'Non autorizzato',
         ],
     ],
-    'label' => 'Template',
-    'plural_label' => 'Template',
+    'label' => 'Modello',
+    'plural_label' => 'Modelli',
     'form' => [
         'name' => [
             'helper' => 'Nome interno del modello, per ritrovarlo',
@@ -173,7 +173,7 @@ return [
         ],
     ],
     'preview' => [
-        'title' => 'Anteprima template',
-        'subheading' => 'Renderizzato con i dati di anteprima di esempio',
+        'title' => 'Anteprima del modello',
+        'subheading' => 'Testi compilati con i dati di anteprima del modello',
     ],
 ];

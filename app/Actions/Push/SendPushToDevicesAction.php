@@ -13,9 +13,9 @@ use Webmozart\Assert\Assert;
 /**
  * Invia una notifica push a più token, raggruppandoli per piattaforma.
  *
- * @see docs/contracts/send-push-to-devices-action.md
+ * @see docs/contracts/push.md
  *
- * @contract docs/contracts/send-push-to-devices-action.md
+ * @contract docs/contracts/push.md
  */
 class SendPushToDevicesAction
 {

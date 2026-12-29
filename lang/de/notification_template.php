@@ -5,8 +5,8 @@ declare(strict_types=1);
 return [
     'navigation' => [
         'icon' => 'heroicon-o-document-text',
-        'label' => 'Template Notifiche',
-        'group' => 'Sistema',
+        'label' => 'Benachrichtigungsvorlagen',
+        'group' => 'Benachrichtigungen',
         'sort' => '52'],
     'fields' => [
         'name' => [
@@ -52,11 +52,15 @@ return [
         'created_at' => 'Creato il',
         'updated_at' => 'Aggiornato il'],
     'actions' => [
-        'preview' => 'Anteprima'],
+        'preview' => 'Anteprima',
+        'create' => [
+            'label' => 'Benachrichtigungsvorlage erstellen',
+        ],
+    ],
     'enums' => [
         'notification_type' => [
             'email' => 'Email',
             'sms' => 'SMS',
             'push' => 'Notifica Push']],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label'];
+    'label' => 'Benachrichtigungsvorlage',
+    'plural_label' => 'Benachrichtigungsvorlagen'];

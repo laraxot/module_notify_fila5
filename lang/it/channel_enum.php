@@ -44,13 +44,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -58,13 +58,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Channel Enum',
+            'label' => 'Crea channel enum',
         ],
         'edit' => [
-            'label' => 'Modifica Channel Enum',
+            'label' => 'Modifica channel enum',
         ],
         'delete' => [
-            'label' => 'Elimina Channel Enum',
+            'label' => 'Elimina channel enum',
         ],
     ],
 ];

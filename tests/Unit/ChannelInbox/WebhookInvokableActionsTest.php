@@ -48,3 +48,15 @@ test('meta verify action echoes challenge only with the right token', function (
     ]));
     Assert::assertSame(403, $forbidden->getStatusCode());
 });
+
+test('meta verify action refuses repeated parameters instead of failing', function (): void {
+    config(['notify.whatsapp.inbound.verify_token' => 'token-di-test']);
+
+    $response = (new VerifyWhatsAppWebhookAction)(Request::create('/webhooks/whatsapp/meta', 'GET', [
+        'hub_mode' => ['subscribe'],
+        'hub_verify_token' => ['token-di-test'],
+        'hub_challenge' => ['12345'],
+    ]));
+
+    Assert::assertSame(403, $response->getStatusCode());
+});

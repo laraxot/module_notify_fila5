@@ -18,13 +18,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -53,13 +53,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Send Firebase Push Notification',
+            'label' => 'Crea send Firebase push notification',
         ],
         'edit' => [
-            'label' => 'Modifica Send Firebase Push Notification',
+            'label' => 'Modifica send Firebase push notification',
         ],
         'delete' => [
-            'label' => 'Elimina Send Firebase Push Notification',
+            'label' => 'Elimina send Firebase push notification',
         ],
         'sendPushNotification' => [
             'icon' => 'sendPushNotification',

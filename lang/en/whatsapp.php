@@ -84,7 +84,7 @@ return [
         'audio' => 'Audio',
     ],
     'actions' => [
-        'send' => 'Send WhatsApp',
+        'send' => 'Send test message',
         'cancel' => 'Cancel',
     ],
     'messages' => [

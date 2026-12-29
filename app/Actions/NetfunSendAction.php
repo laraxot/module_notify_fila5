@@ -9,12 +9,13 @@ use GuzzleHttp\Client;
 use GuzzleHttp\Exception\ClientException;
 use Illuminate\Support\Str;
 use Modules\Notify\Datas\SmsData;
+use Modules\Xot\Actions\Cast\SafeIntCastAction;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/netfun-send-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/netfun-send-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class NetfunSendAction
 {
@@ -91,7 +92,14 @@ class NetfunSendAction
 
         // dddx($body);
 
-        $client = new Client($headers);
+        // Come SendNetfunSMSAction: intestazioni sotto 'headers' e un timeout, senza il quale Guzzle aspetta
+        // per sempre un provider che non risponde (audit 26/12, #1315).
+        $timeout = app(SafeIntCastAction::class)->execute(config('sms.timeout'), 30);
+        $client = new Client([
+            'headers' => $headers,
+            'timeout' => $timeout,
+            'connect_timeout' => min(10, $timeout),
+        ]);
         try {
             $response = $client->post($endpoint, ['json' => $body]);
         } catch (ClientException $clientException) {

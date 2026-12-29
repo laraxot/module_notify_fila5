@@ -11,10 +11,10 @@ return [
         'name' => 'Invio WhatsApp',
         'plural' => 'Invio WhatsApp',
         'group' => [
-            'name' => 'Notifications',
+            'name' => 'Channels',
             'description' => 'Manage sending WhatsApp notifications',
         ],
-        'label' => 'Invio WhatsApp',
+        'label' => 'WhatsApp',
         'icon' => 'heroicon-o-paper-airplane',
         'sort' => '20',
     ],
@@ -47,12 +47,13 @@ return [
         'error' => 'An error occurred while sending the WhatsApp message',
         'confirmation' => 'Are you sure you want to send this WhatsApp message?',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'WhatsApp send test',
+    'plural_label' => 'WhatsApp send test',
     'sections' => [
         'page' => [
-            'title' => 'WhatsApp Sending Test',
+            'title' => 'Test message',
             'description' => 'Use this form to test sending WhatsApp messages through different providers.',
         ],
     ],
+    'title' => 'WhatsApp send test',
 ];

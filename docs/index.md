@@ -13,11 +13,7 @@ discussions:
   - "https://github.com/laraxot/module_notify_fila5/discussions/57"
 related:
   - ../README.md
-  - notifications/README.md
-  - contracts/index.md
-  - adr/index.md
----
-
+  - wiki/reference/raccolta-funzionalita.md
   - contracts/index.md
   - adr/index.md
 ---
@@ -39,31 +35,30 @@ Action.
 ## Architettura e configurazione
 
 - [Scopo](wiki/reference/raccolta-funzionalita.md#scopo-5d013d0bdc)
-- [Architettura](./architecture.md)
-- [Struttura del progetto](./project-structure.md)
+- [Architettura](wiki/argomenti/architettura.md#architecture-b82bfe7e81)
+- [Struttura del progetto](wiki/reference/raccolta-funzionalita.md#project-structure-a57cabbf6c)
 - [Sistema mail su database](wiki/reference/raccolta-architettura.md#database-mail-system-3365cd9b5f)
-- [Provider di notifica](./notification-providers-guide.md)
-- [Layout mail](./mail-layouts-guide.md)
-- [Migrazione dei template mail](./mail-template-migration-guide.md)
-- [Design moderno delle email](./modern-email-design-patterns.md)
+- [Provider di notifica](wiki/reference/raccolta-conoscenza.md#notification-providers-guide-eef2c5ae82)
+- [Layout mail](wiki/reference/raccolta-interfaccia.md#mail-layouts-guide-5c53bc820f)
+- [Migrazione dei template mail](wiki/reference/raccolta-architettura.md#mail-template-migration-guide-88f9133e83)
+- [Design moderno delle email](wiki/reference/raccolta-interfaccia.md#modern-email-design-patterns-243aaceead)
 - [Configurazione SMS](wiki/reference/raccolta-strumenti.md#sms-config-structure-b742ed8089)
 - [Traduzioni Notify](./notify-translation-guide.md)
 
 ## Canali
 
-- [Panoramica notifiche](./notifications/README.md)
+- [Panoramica notifiche](wiki/reference/raccolta-funzionalita.md#readme-8e486f9c1c)
 - [Notifiche multi-canale](wiki/reference/raccolta-funzionalita.md#multi-channel-notifications-6303ec5d66)
 - [Implementazione SMS](wiki/reference/raccolta-funzionalita.md#sms-implementation-details-29a6d27ffb)
 - [Guida Telegram](wiki/reference/raccolta-conoscenza.md#telegram-notifications-guide-5f0cc74639)
 
 ## Contratti, decisioni e lavoro corrente
 
-- [Contratti delle Action](./contracts/index.md)
-- [Indice dei contratti](./contracts/index.md)
+- [Contratti delle Action](contracts/index.md)
 - [Decisioni architetturali](./adr/index.md)
-- [Story BMAD](./stories/)
+- [Story BMAD](stories/)
 - [Funzionalità mancanti](wiki/reference/raccolta-funzionalita.md#missing-features-6d3ac5c262)
-- [Roadmap dei miglioramenti](./roadmap-miglioramenti.md)
+- [Roadmap dei miglioramenti](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-miglioramenti-0dec695414)
 - [Changelog](./CHANGELOG.md)
 
 ## Regola di manutenzione
@@ -75,14 +70,14 @@ senza duplicare il contenuto nell'indice corrente.
 
 ## Altre voci
 
-- [Purpose](./purpose.md)
-- [BMAD](./bmad/00-index.md)
-- [ECC](./ecc/00-index.md)
+- [Purpose](wiki/reference/raccolta-funzionalita.md#purpose-8379d77865)
+- [BMAD](wiki/argomenti/documentazione-e-agenti-1.md#00-index-de1deac14f)
+- [ECC](wiki/argomenti/documentazione-e-agenti-1.md#00-index-f2ea291f2e)
 - [Troubleshooting](wiki/reference/raccolta-interfaccia.md#troubleshooting-4fdfa57f3f)
-- [Documentazione Generale SaluteOra](../../../../docs/README.md)
+- [Documentazione generale del progetto](../../../../docs/README.md)
 - [Modulo Xot](../../Xot/docs/README.md)
 - [Modulo Lang](../../Lang/docs/README.md)
 - [Modulo UI](../../UI/docs/README.md)
-- [Convenzioni di Naming](testing/naming-conventions.md) - Standard per i nomi di file e classi
-- [Index](./mail-templates/index.md) - Indice della documentazione sui template email
-- [Index](./notifications/index.md) - Indice della documentazione sulle notifiche
+- [Convenzioni di Naming](wiki/reference/raccolta-interfaccia.md#naming-conventions-fe596465ba) - Standard per i nomi di file e classi
+- [Template email](wiki/reference/raccolta-funzionalita.md#index-4cb6a6b4c7) - Indice della documentazione sui template email
+- [Notifiche](wiki/reference/raccolta-funzionalita.md#index-b7c02cf400) - Indice della documentazione sulle notifiche

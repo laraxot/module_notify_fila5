@@ -11,9 +11,9 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Azione per l'invio di SMS tramite Agile Telecom.
  *
- * @see docs/contracts/send-agiletelecom-sms-action.md
+ * @see docs/contracts/sms.md
  *
- * @contract docs/contracts/send-agiletelecom-sms-action.md
+ * @contract docs/contracts/sms.md
  */
 class SendAgiletelecomSMSAction implements SmsActionContract
 {

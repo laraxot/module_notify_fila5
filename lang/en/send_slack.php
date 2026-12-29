@@ -4,14 +4,14 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'label' => 'Send Slack',
-        'group' => 'Test',
+        'label' => 'Slack',
+        'group' => 'Channels',
         'icon' => 'heroicon-o-hashtag',
     ],
-    'label' => 'Send Slack',
+    'label' => 'Slack send test',
     'sections' => [
         'page' => [
-            'title' => 'Slack Send Test',
+            'title' => 'Test message',
             'description' => 'Test message via Incoming Webhook (typed URL) or the services.slack.notifications bot token.',
         ],
     ],
@@ -29,4 +29,6 @@ return [
             'helper_text' => '',
         ],
     ],
+    'title' => 'Slack send test',
+    'plural_label' => 'Slack send test',
 ];

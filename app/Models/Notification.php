@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Modules\Notify\Models;
 
 use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Carbon;
 use Modules\Xot\Contracts\ProfileContract;
@@ -53,6 +54,10 @@ use Modules\Xot\Models\BaseModel;
  */
 class Notification extends BaseModel
 {
+    // Genera l'id quando chi crea non lo passa: una riga con id vuoto mandava in errore tutto l'elenco (la rotta del
+    // dettaglio non si puo' comporre). Dichiara anche la chiave come testo, che serve alle azioni di massa.
+    use HasUuids;
+
     /**
      * La tabella `notifications` e' una sola, sulla connessione `user` (contratto
      * docs/wiki/concepts/notifications-database-contract.md): la stessa di Modules\User\Models\Notification e della

@@ -36,4 +36,19 @@ return [
             'tooltip' => 'Create a new notification log',
         ],
     ],
+    'table' => [
+        'empty_heading' => 'No deliveries logged',
+        'empty_description' => 'There are no sent notifications to show: clear the active filters or wait for the first delivery.',
+    ],
+    'filters' => [
+        'channel' => [
+            'label' => 'Channel',
+        ],
+        'status' => [
+            'label' => 'Status',
+        ],
+    ],
+    'navigation' => [
+        'icon' => 'heroicon-o-clipboard-document-list',
+    ],
 ];

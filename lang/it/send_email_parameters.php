@@ -12,7 +12,7 @@ return [
             'name' => 'Invia']],
     'fields' => [
         'name' => [
-            'label' => 'Nome Area',
+            'label' => 'Nome area',
             'tooltip' => '',
             'helper_text' => '',
             'description' => ''],

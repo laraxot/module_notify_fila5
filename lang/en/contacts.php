@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'group' => 'Sistema',
-        'label' => 'Notification Contacts',
+        'group' => 'Notifications',
+        'label' => 'Contacts',
         'icon' => 'notify-contacts-animated',
         'sort' => '49',
         'description' => 'Manage contacts for sending notifications',
@@ -204,6 +204,12 @@ return [
         ],
     ],
     'filters' => [
+        'contact_type' => [
+            'label' => 'Contact type',
+        ],
+        'verified_at' => [
+            'label' => 'Verified',
+        ],
         'group' => [
             'label' => 'Gruppo',
             'tooltip' => 'Filter by group',
@@ -221,6 +227,10 @@ return [
             'tooltip' => 'Filter by last notification date',
         ],
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Contact',
+    'plural_label' => 'Contacts',
+    'table' => [
+        'empty_heading' => 'No contacts',
+        'empty_description' => 'There are no contacts to show: create the first contact or clear the active filters.',
+    ],
 ];

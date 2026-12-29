@@ -17,7 +17,7 @@ status: draft
 
 ## 🎯 **Lettura Essenziale**
 1. [README.md](./README.md) - Panoramica completa e Quick Start.
-2. [roadmap.md](./roadmap.md) - Evoluzione 2026: Multi-channel API e AI Templates.
+2. [roadmap.md](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-51abe96bc4) - Evoluzione 2026: Multi-channel API e AI Templates.
 3. [philosophy.md](wiki/reference/raccolta-conoscenza.md#philosophy-7b0270b522) - "Essere Connessi": filosofia delle notifiche in tempo reale.
 
 ## 🏗️ **Architettura & Canali**
@@ -29,13 +29,13 @@ status: draft
 ## ⚙️ **Configurazione Avanzata**
 - 📦 **[Composer Dependencies](wiki/reference/raccolta-funzionalita.md#composer-dependencies-315a810885)** - Firebase, FCM, Telegram: package nel modulo Notify, mai nel root.
 - 📬 **[Mail provider dependencies](./mail-provider-dependencies.md)** - Mailjet/Mailtrap/MIME inbound: perché esistono e contratti Action (link richiesto dalla remediation PHPStan mail deps; non supersede composer-dependencies).
-- 📦 **[Riferimento pacchetti](../../../../docs/composer-packages-reference.md)** | [Inventario 312 pacchetti](../../../../docs/architecture/composer-packages-full-inventory.md) - AWS, Telegram, Postmark, Spatie mail templates
+- 📦 **[Riferimento pacchetti](../../../../docs/composer-packages-reference.md)** | [Inventario 312 pacchetti](../../../../docs/architettura/architecture/composer-packages-full-inventory.md) - AWS, Telegram, Postmark, Spatie mail templates
 - 🛠️ **[Channel Provider](wiki/reference/raccolta-architettura.md#provider-actions-architecture-df4db26ef7)** - Come estendere il modulo con nuovi driver.
 - 🏷️ **[Acronym Naming](wiki/reference/raccolta-funzionalita.md#acronym-naming-conventions-e90255b763)** - Standard per la denominazione dei driver e canali.
 - 🔄 **[Queue Management](wiki/reference/raccolta-funzionalita.md#monitoring-5ca05a10f7)** - Monitoraggio delle code e dei fallback.
 
 ## 🧪 **Qualità e Sviluppo**
-- ✅ **[PHPStan Analysis](bmad/architecture/phpstan-fixes.md)** - Report di conformità Level 10.
+- ✅ **[PHPStan Analysis](wiki/argomenti/qualita-del-codice.md#phpstan-fixes-f220f6f5b2)** - Report di conformità Level 10.
 - 🚨 **[PHPStan Cluster 2026-03-10](./phpstan-cluster.md)** - Modelli canonici mancanti per log/canali e impatto su factory/controller.
 - 🧭 **[No Orphan Http Controllers](wiki/reference/raccolta-funzionalita.md#no-orphan-http-controllers-7d7baa3473)** - I controller web senza route o boundary chiaro non devono restare nel modulo.
 - 🚫 **[No NotificationTrackingController](wiki/reference/raccolta-funzionalita.md#no-notification-tracking-controller-7ab09dbf7d)** - Il tracking notifiche non deve vivere in un controller HTTP legacy.
@@ -49,7 +49,7 @@ status: draft
 - 🧾 **[SMS Actions consolidation decision](wiki/reference/raccolta-architettura.md#sms-actions-consolidation-ec083325ef)** - Cosa è stato consolidato in `.bak`, cosa resta attivo (netfun/smsfactor raggiungibili da Filament `SendSmsPage`) e perché.
 
 ## 🧹 **Manutenzione**
-- 🔄 **[Services → Actions debt](wiki/reference/raccolta-architettura.md#notify-services-support-to-actions-ea89eb2b9c)** · [services.md](wiki/reference/raccolta-funzionalita.md#services-46c8f2bef0) · [merge bootstrap story](./stories/0013-phpstan-merge-bootstrap.story.md)
+- 🔄 **[Services → Actions debt](wiki/reference/raccolta-architettura.md#notify-services-support-to-actions-ea89eb2b9c)** · [services.md](wiki/reference/raccolta-funzionalita.md#services-46c8f2bef0) · [merge bootstrap story](bmad/stories/0013-phpstan-merge-bootstrap.story.md)
 - 🗑️ **[Cleanup Plan](wiki/reference/raccolta-funzionalita.md#translation-cleanup-plan-8f3443778d)** - Rimozione dei 500+ file obsoleti accumulati.
 - 🛡️ **[Security Analysis](wiki/reference/raccolta-interfaccia.md#security-analysis-411d019828)** - Protezione dei webhook dei provider (es. WhatsApp).
 

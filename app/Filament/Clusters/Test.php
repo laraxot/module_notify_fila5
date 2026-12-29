@@ -15,4 +15,10 @@ use Modules\Xot\Filament\Traits\SuperAdminOnlyTrait;
 class Test extends XotBaseCluster
 {
     use SuperAdminOnlyTrait;
+
+    /** Il percorso in testata riprende la voce di menu: senza, compariva il nome della classe («Test»). */
+    public static function getClusterBreadcrumb(): string
+    {
+        return static::getNavigationLabel();
+    }
 }

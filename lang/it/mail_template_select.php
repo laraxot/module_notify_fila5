@@ -6,13 +6,13 @@ return [
     'fields' => [
         'mail_template_slug' => [
             'tooltip' => '',
-            'label' => 'mail_template_slug',
+            'label' => 'Modello di email',
         ],
         'x' => [
             'label' => 'x',
         ],
         'template_slug' => [
-            'label' => 'template_slug',
+            'label' => 'Codice del modello',
         ],
     ],
     'label' => 'Mail Template Select',
@@ -30,13 +30,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Mail Template Select',
+            'label' => 'Crea mail template select',
         ],
         'edit' => [
-            'label' => 'Modifica Mail Template Select',
+            'label' => 'Modifica mail template select',
         ],
         'delete' => [
-            'label' => 'Elimina Mail Template Select',
+            'label' => 'Elimina mail template select',
         ],
     ],
 ];

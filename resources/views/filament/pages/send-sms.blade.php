@@ -15,17 +15,14 @@ declare(strict_types=1);
 
             {{ $this->smsForm }}
 
-            <div class="flex items-center justify-between gap-x-3">
-                <div>
+            <x-slot name="footer">
+                <div class="flex items-center justify-end gap-x-3">
                     <x-filament::loading-indicator class="h-5 w-5" wire:loading wire:target="sendSMS"/>
-                </div>
-                <div>
                     @foreach ($this->getSmsFormActions() as $action)
                         {{ $action }}
                     @endforeach
                 </div>
-            </div>
-
+            </x-slot>
         </x-filament::section>
     </form>
 </x-filament-panels::page>

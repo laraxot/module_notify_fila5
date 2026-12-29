@@ -32,9 +32,9 @@ use Spatie\QueueableAction\QueueableAction;
  * $action->onQueue('notifications')->execute($records, 'template-slug', ['mail']);
  * ```
  *
- * @see docs/contracts/send-records-notification-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/send-records-notification-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class SendRecordsNotificationAction
 {

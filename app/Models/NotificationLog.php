@@ -18,7 +18,7 @@ use Spatie\MediaLibrary\MediaCollections\Models\Collections\MediaCollection;
 /**
  * Persisted delivery record for a Notify channel.
  *
- * @see Modules/Notify/docs/contracts/notification-manager.md
+ * @see Modules/Notify/docs/contracts/operazioni-generali.md
  *
  * @property-read ProfileContract|null $creator
  * @property-read ProfileContract|null $deleter

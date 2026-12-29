@@ -12,9 +12,9 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Invia una notifica push renderizzando un template predefinito.
  *
- * @see docs/contracts/send-push-with-template-action.md
+ * @see docs/contracts/push.md
  *
- * @contract docs/contracts/send-push-with-template-action.md
+ * @contract docs/contracts/push.md
  */
 class SendPushWithTemplateAction
 {
@@ -49,17 +49,17 @@ class SendPushWithTemplateAction
         $templates = [
             'ticket_created' => [
                 'title' => 'Nuovo Ticket Creato',
-                'body' => 'È stato creato un nuovo ticket: {ticket_title}',
+                'body' => 'È stato creato un nuovo ticket: {{ticket_title}}',
                 'icon' => '/icons/ticket.png',
                 'data' => ['type' => 'ticket_created']],
             'ticket_updated' => [
                 'title' => 'Ticket Aggiornato',
-                'body' => 'Il ticket {ticket_title} è stato aggiornato',
+                'body' => 'Il ticket {{ticket_title}} è stato aggiornato',
                 'icon' => '/icons/update.png',
                 'data' => ['type' => 'ticket_updated']],
             'ticket_resolved' => [
                 'title' => 'Ticket Risolto',
-                'body' => 'Il ticket {ticket_title} è stato risolto',
+                'body' => 'Il ticket {{ticket_title}} è stato risolto',
                 'icon' => '/icons/check.png',
                 'data' => ['type' => 'ticket_resolved']]];
 

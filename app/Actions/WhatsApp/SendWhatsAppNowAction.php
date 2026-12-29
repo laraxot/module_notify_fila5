@@ -13,7 +13,7 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Invia subito (senza coda) un messaggio WhatsApp con il driver scelto e ritorna la risposta del provider.
  *
- * @contract docs/contracts/send-whats-app-now-action.md
+ * @contract docs/contracts/whats-app.md
  */
 class SendWhatsAppNowAction
 {

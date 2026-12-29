@@ -92,7 +92,7 @@ We use labels to categorize and prioritize issues:
 ## 🚀 How to Contribute
 
 ### Step 1: Find an Issue
-Browse the [Issues tab](../../issues) and look for:
+Browse the [Issues tab](https://github.com/laraxot/module_notify_fila5/issues) and look for:
 - Issues labeled `priority-high`
 - Issues in `status-proposed` or `status-in-progress`
 - Issues matching your skills
@@ -142,7 +142,7 @@ git commit -m "feat(header): create universal header component
 
 ## 💬 GitHub Discussions
 
-Use [Discussions](../../discussions) for:
+Use [Discussions](https://github.com/laraxot/module_notify_fila5/discussions) for:
 
 ### Architecture Decisions
 Propose and discuss major technical decisions before implementation.
@@ -175,7 +175,7 @@ Ask questions and get help from the team.
 We use GitHub Projects to track progress:
 
 ### Board 1: Design Comuni Replication
-**URL**: [View Project Board](../../projects/1)  
+**URL**: [View Project Board](https://github.com/laraxot/module_notify_fila5/projects)  
 **Purpose**: Track all 38 pages and 47 components  
 **Columns**:
 - Backlog
@@ -185,7 +185,7 @@ We use GitHub Projects to track progress:
 - Done
 
 ### Board 2: Sprint Planning
-**URL**: [View Sprint Board](../../projects/2)  
+**URL**: [View Sprint Board](https://github.com/laraxot/module_notify_fila5/projects)  
 **Purpose**: Track current sprint (2-week cycles)  
 **Columns**:
 - Sprint Backlog
@@ -240,7 +240,7 @@ We use GitHub Projects to track progress:
 ## ❓ FAQ
 
 ### Q: How do I know which issue to work on?
-**A**: Look for issues labeled `priority-high` and `status-proposed`. Check the [Roadmap](../.planning/roadmap.md) for current phase.
+**A**: Look for issues labeled `priority-high` and `status-proposed`. Check the Roadmap for current phase.
 
 ### Q: Can I work on multiple issues?
 **A**: Yes, but focus on one at a time. Complete and close issues before starting new ones.
@@ -255,7 +255,7 @@ We use GitHub Projects to track progress:
 **A**: Update the component catalog (`Themes/Sixteen/docs/COMPONENT_CATALOG.md`) and add bidirectional links to the [Master Index](../docs/wiki/reference/raccolta-funzionalita.md#module-docs-index-75693fab83).
 
 ### Q: How do I run tests?
-**A**: See the [Team Guide](../laravel/Themes/Sixteen/docs/design-comuni-team-guide.md#testing) for test commands and examples.
+**A**: See the Team Guide for test commands and examples.
 
 ---
 
@@ -364,7 +364,7 @@ Notify è un pacchetto indipendente e riusabile: non contiene assunzioni su un s
 
 Sviluppo sul branch `dev`; apri una issue riproducibile o una proposta, collega la pull request all'issue e mantieni la documentazione vicino al codice owner. Prima di inviare una modifica esegui i test del progetto ospitante, PHPStan/Pint quando disponibili e il controllo dei link/documenti.
 
-- [Contribuire](CONTRIBUTING.md) · [Sicurezza](SECURITY.md) · [Changelog](../CHANGELOG.md)
+- [Contribuire](CONTRIBUTING.md) · [Sicurezza](SECURITY.md)
 - [Actions](https://github.com/laraxot/module_notify_fila5/actions) · [Milestones](https://github.com/laraxot/module_notify_fila5/milestones) · [Labels](https://github.com/laraxot/module_notify_fila5/labels)
 - [Wiki](https://github.com/laraxot/module_notify_fila5/wiki)
 

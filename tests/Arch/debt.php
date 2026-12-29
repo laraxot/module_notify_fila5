@@ -17,6 +17,8 @@ return [
     ],
     // md5/sha1/uniqid/rand/extract nel codice di produzione: quasi sempre usi non crittografici (chiavi di cache, id), da rivedere uno per uno; factory e seeder sono esclusi a parte
     'security' => [
+        // `tempnam()` crea il file in un colpo solo, leggibile solo dal processo: qui e' l'uso giusto.
+        'Modules\Notify\Actions\SMS\SendGammuSMSAction',
         'Modules\Notify\Actions\Push\SchedulePushNotificationAction',
     ],
 ];

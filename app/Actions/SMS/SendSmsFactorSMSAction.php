@@ -14,9 +14,9 @@ use Modules\Notify\Models\Contracts\SmsActionContract;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/send-sms-factor-sms-action.md
+ * @see docs/contracts/sms.md
  *
- * @contract docs/contracts/send-sms-factor-sms-action.md
+ * @contract docs/contracts/sms.md
  */
 final class SendSmsFactorSMSAction implements SmsActionContract
 {

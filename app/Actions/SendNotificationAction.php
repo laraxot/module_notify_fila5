@@ -19,9 +19,9 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Action per l'invio di notifiche multi-canale.
  *
- * @see docs/contracts/send-notification-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/send-notification-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class SendNotificationAction
 {

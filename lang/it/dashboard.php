@@ -21,7 +21,7 @@ return [
     ],
     'widgets' => [
         'total_notifications' => [
-            'label' => 'Totale Notifiche',
+            'label' => 'Totale notifiche',
             'description' => 'Numero totale di notifiche nel sistema',
         ],
         'unread_notifications' => [
@@ -41,7 +41,7 @@ return [
             'description' => 'Andamento delle notifiche nel tempo',
         ],
         'channel_status' => [
-            'label' => 'Stato Canali',
+            'label' => 'Stato canali',
             'description' => 'Stato operativo dei canali di notifica',
         ],
         'top_recipients' => [
@@ -51,7 +51,7 @@ return [
     ],
     'cards' => [
         'overall_status' => [
-            'label' => 'Stato Generale',
+            'label' => 'Stato generale',
             'description' => 'Panoramica dello stato del sistema di notifiche',
         ],
         'channels' => [
@@ -75,7 +75,7 @@ return [
             'error_message' => 'Errore nell\'aggiornamento della dashboard',
         ],
         'export' => [
-            'label' => 'Esporta Dati',
+            'label' => 'Esporta dati',
             'tooltip' => 'Esporta i dati statistici in formato CSV',
             'success_message' => 'Dati esportati con successo',
             'error_message' => 'Errore nell\'esportazione dei dati',
@@ -97,13 +97,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',

@@ -240,5 +240,5 @@ return [
         'spam' => '标记为垃圾邮件'],
     'model' => [
         'label' => '邮件模板'],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label'];
+    'label' => '邮件模板',
+    'plural_label' => '邮件模板'];

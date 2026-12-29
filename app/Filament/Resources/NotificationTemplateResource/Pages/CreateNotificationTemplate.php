@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 namespace Modules\Notify\Filament\Resources\NotificationTemplateResource\Pages;
 
+use Modules\Lang\Filament\Resources\Pages\LangBaseCreateRecord;
 use Modules\Notify\Filament\Resources\NotificationTemplateResource;
-use Modules\Xot\Filament\Resources\Pages\XotBaseCreateRecord;
 
-class CreateNotificationTemplate extends XotBaseCreateRecord
+class CreateNotificationTemplate extends LangBaseCreateRecord
 {
     protected static string $resource = NotificationTemplateResource::class;
 }

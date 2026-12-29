@@ -25,6 +25,12 @@ enum ChannelEnum: string implements HasColor, HasIcon, HasLabel
     case Sms = 'sms';
     case WhatsApp = 'whatsapp';
 
+    /** Nome leggibile di un canale salvato come testo; uno sconosciuto (dati vecchi) resta com'e' invece di dare errore. */
+    public static function labelFor(string $channel): string
+    {
+        return self::tryFrom($channel)?->getLabel() ?? $channel;
+    }
+
     public function getNotificationChannel(): string
     {
         return match ($this) {

@@ -1,12 +1,13 @@
 ---
+created: 2026-12-14
 title: "Manuale Mailtrap — come impostarlo in Notify"
 type: manual
 status: active
 module: Notify
-updated: 2026-12-11
+updated: 2026-12-25
 related:
-  - ../contracts/check-mail-dns-action.md
-  - ../contracts/send-mailtrap-mail-action.md
+  - ../contracts/mail.md
+  - configurazione-provider-email.md
 qmd: "manuale mailtrap notify sandbox live sending dominio dns cname dmarc token api notify:test-mail notify:check-dns services.mailtrap"
 ---
 
@@ -29,7 +30,7 @@ con le credenziali di produzione in sviluppo si scrive a indirizzi veri e si gen
 | Invio via API (SDK) | `railsware/mailtrap-php ^3.18`, comandi `notify:test-mail` e `notify:test-mailtrap` | usa `MailtrapClient::initSendingEmails(isBulk: false)`, cioe' lo stream transazionale |
 | Credenziali dei comandi | `config('services.mailtrap.api_key')` e `.test_recipient` | da `MAILTRAP_API_KEY` e `MAILTRAP_TEST_RECIPIENT`; la voce in `config/services.php` e' stata aggiunta il 2026-12-11, prima era `NULL` e i comandi uscivano sempre con «not configured» |
 | Controllo DNS | `php artisan notify:check-dns [dominio]` | sola lettura; richiede `MAIL_DNS_DOMAIN` o l'argomento; confronta i 4 CNAME di `config/notify.php` (`mail_dns`) **e** il TXT DMARC |
-| Invio raw | `SendMailtrapMailAction` | `Mail::raw` sul mailer configurato, vedi il [contratto](../contracts/send-mailtrap-mail-action.md) |
+| Invio raw | `SendMailtrapMailAction` | `Mail::raw` sul mailer configurato, vedi il [contratto](../contracts/mail.md#send-mailtrap-mail-action-b500f7349b) |
 
 ## Impostazione consigliata
 
@@ -56,6 +57,8 @@ username e password dell'integrazione SMTP e metterli nel `.env` locale come `MA
 
 ![Mailtrap: Setup & Configuration della Email Sandbox](assets/mailtrap-docs-sandbox-setup.png)
 
+*Figura — Mailtrap: Setup & Configuration della Email Sandbox. Provenienza non registrata: data, rotta e stato non provati in screenshots.json, da ricatturare con dati sintetici (verifica 2026-12-27, base dev 99eb2d4714).*
+
 *Figura 1. Pagina «Setup & Configuration» della Sandbox: opzioni di integrazione e avvio rapido. Fonte: <https://docs.mailtrap.io/email-sandbox/setup>, catturata il 2026-12-11.*
 
 ## Passo 2 — Dominio di invio e DNS (produzione)
@@ -65,6 +68,8 @@ In Mailtrap si aggiunge il dominio di invio; la pagina elenca **4 CNAME** (verif
 24 ore. Se nelle e-mail compaiono link ad altri domini dell'azienda, vanno aggiunti e verificati anche quelli.
 
 ![Mailtrap: pagina Domains](assets/mailtrap-docs-sending-domain.png)
+
+*Figura — Mailtrap: pagina Domains. Provenienza non registrata: data, rotta e stato non provati in screenshots.json, da ricatturare con dati sintetici (verifica 2026-12-27, base dev 99eb2d4714).*
 
 *Figura 2. Pagina «Domains»: guide passo passo per AWS Route 53, Cloudflare, DigitalOcean, GoDaddy, Google Cloud DNS, Namecheap, Squarespace. Fonte: <https://docs.mailtrap.io/general/sending-domain>, catturata il 2026-12-11.*
 
@@ -89,6 +94,8 @@ compaiono host, porta, username, password e TLS. Una volta verificato il dominio
 
 ![Mailtrap: integrazione SMTP di Live Sending](assets/mailtrap-docs-live-sending-smtp.png)
 
+*Figura — Mailtrap: integrazione SMTP di Live Sending. Provenienza non registrata: data, rotta e stato non provati in screenshots.json, da ricatturare con dati sintetici (verifica 2026-12-27, base dev 99eb2d4714).*
+
 *Figura 3. «SMTP integration» di Live Sending; nell'esempio della pagina si vede il pannello «Sending Setup» con dominio, stream e credenziali (dati dimostrativi). Fonte: <https://docs.mailtrap.io/email-live-sending/setup/smtp-integration>, catturata il 2026-12-11.*
 
 ## Passo 4 — Token API (per i comandi Notify)
@@ -97,6 +104,8 @@ I comandi `notify:test-mail` e `notify:test-mailtrap` usano l'API, quindi richie
 nome libero, permessi minimi per il dominio.
 
 ![Mailtrap: pagina API Tokens](assets/mailtrap-docs-api-tokens.png)
+
+*Figura — Mailtrap: pagina API Tokens. Provenienza non registrata: data, rotta e stato non provati in screenshots.json, da ricatturare con dati sintetici (verifica 2026-12-27, base dev 99eb2d4714).*
 
 *Figura 4. Pagina «API Tokens»: creazione, reset, scadenza ed eliminazione. Fonte: <https://docs.mailtrap.io/general/api-tokens>, catturata il 2026-12-11.*
 
@@ -115,7 +124,9 @@ MAILTRAP_TEST_RECIPIENT=
 MAIL_DNS_DOMAIN=notifiche.example.com
 ```
 
-Dopo ogni modifica: `php artisan config:clear`.
+Dopo ogni modifica: in locale `php artisan config:clear`; in produzione
+rigenera la cache con `php artisan config:cache`, altrimenti restano i
+valori vecchi.
 
 ## Passo 5 — Prova
 
@@ -131,7 +142,7 @@ dominio verificato negli Email Logs.
 
 | Messaggio o sintomo | Causa | Azione |
 |---|---|---|
-| `MAILTRAP_API_KEY is not configured (services.mailtrap.api_key)` | variabile assente nel `.env` oppure config in cache | impostare `MAILTRAP_API_KEY`, poi `php artisan config:clear` |
+| `MAILTRAP_API_KEY is not configured (services.mailtrap.api_key)` | variabile assente nel `.env` oppure config in cache vecchia | impostare `MAILTRAP_API_KEY`, poi rigenerare la cache di configurazione |
 | `No recipient: pass the argument or set MAILTRAP_TEST_RECIPIENT.` | nessun destinatario | passare l'indirizzo come argomento o impostare `MAILTRAP_TEST_RECIPIENT` |
 | `MAILTRAP_TEST_RECIPIENT is not configured` (solo `notify:test-mailtrap`, che non accetta argomenti) | destinatario non impostato | impostare `MAILTRAP_TEST_RECIPIENT` oppure usare `notify:test-mail <indirizzo>` |
 | `Error sending test email. Check the application log for details.` | errore dell'API (token errato o scaduto, dominio non verificato) | leggere il log applicativo; verificare token, scadenza e dominio |
@@ -143,8 +154,9 @@ dominio verificato negli Email Logs.
 
 ## Cosa non va mai in un'immagine o nel repository
 
-Il repository e' **pubblico**. Uno screenshot della pagina di test SMTP e' gia' stato rimosso perche' mostrava la password
-(laraxot/base_quaeris_fila5#284). Regole:
+In un repository o in un manuale non deve finire nessun segreto, anche se il
+repository è privato: una vecchia immagine della pagina di test SMTP con la
+configurazione in uso è stata rimossa per questo motivo. Regole:
 
 - niente token API, password SMTP, username, ID di sandbox o di account, indirizzi e-mail veri;
 - niente `.env` e niente output di `config()` con valori;

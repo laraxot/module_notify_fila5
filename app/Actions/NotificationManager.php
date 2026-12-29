@@ -12,9 +12,9 @@ use Modules\Notify\Models\NotificationTemplate;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/notification-manager.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/notification-manager.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class NotificationManager
 {

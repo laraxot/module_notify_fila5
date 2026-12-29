@@ -19,7 +19,7 @@ use Spatie\QueueableAction\QueueableAction;
  * produzione, ma lo spedisce in modo sincrono: un errore di trasporto arriva al chiamante invece
  * di restare in un job che nessun worker elabora.
  *
- * @contract docs/contracts/send-mail-template-now-action.md
+ * @contract docs/contracts/mail.md
  */
 class SendMailTemplateNowAction
 {

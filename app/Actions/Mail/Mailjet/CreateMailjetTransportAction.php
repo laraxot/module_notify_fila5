@@ -24,9 +24,9 @@ use Symfony\Contracts\HttpClient\HttpClientInterface;
  * - `sandbox`: Mailjet valida il messaggio e risponde come per un invio, ma non consegna nulla.
  *
  * @see Modules/Notify/docs/wiki/reference/raccolta-funzionalita.md#mailjet-5fa4c65a6d
- * @see docs/contracts/create-mailjet-transport-action.md
+ * @see docs/contracts/mail.md
  *
- * @contract docs/contracts/create-mailjet-transport-action.md
+ * @contract docs/contracts/mail.md
  */
 final class CreateMailjetTransportAction
 {

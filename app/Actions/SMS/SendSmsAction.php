@@ -28,9 +28,9 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * @SuppressWarnings("PHPMD.ShortVariable") Trade-off: la proprietà pubblica `$to` è parte dell'API SMS esistente.
  *
- * @see docs/contracts/send-sms-action.md
+ * @see docs/contracts/sms.md
  *
- * @contract docs/contracts/send-sms-action.md
+ * @contract docs/contracts/sms.md
  */
 class SendSmsAction
 {

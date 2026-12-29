@@ -6,12 +6,12 @@ declare(strict_types=1);
 // scritte qui: senza, il primo render le crea con valori grezzi.
 return [
     'navigation' => [
-        'label' => 'Impostazioni Notifiche',
+        'label' => 'Impostazioni notifiche',
         'group' => 'Notifiche',
         'icon' => 'heroicon-o-document-text',
         'sort' => 99,
     ],
-    'title' => 'Impostazioni Notifiche',
+    'title' => 'Impostazioni notifiche',
     'actions' => [
         'save' => [
             'label' => 'Salva',
@@ -34,7 +34,7 @@ return [
             'label' => 'Pulizia automatica dei log',
         ],
         'cleanup_older_than_days' => [
-            'label' => 'Elimina i log piu vecchi di (giorni)',
+            'label' => 'Elimina i log più vecchi di (giorni)',
         ],
         'cleanup_batch_size' => [
             'label' => 'Dimensione del batch di eliminazione',

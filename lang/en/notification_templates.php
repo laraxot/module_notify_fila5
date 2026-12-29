@@ -43,4 +43,22 @@ return [
             'label' => 'Updated at',
         ],
     ],
+    'table' => [
+        'empty_heading' => 'No notification templates',
+        'empty_description' => 'There are no notification templates to show: create the first template or clear the active filters.',
+    ],
+    'filters' => [
+        'type' => [
+            'label' => 'Type',
+        ],
+        'category' => [
+            'label' => 'Category',
+        ],
+        'is_active' => [
+            'label' => 'Active',
+        ],
+    ],
+    'navigation' => [
+        'icon' => 'heroicon-o-bell-alert',
+    ],
 ];

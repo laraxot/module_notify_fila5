@@ -30,6 +30,32 @@ trait ReportsSendOutcome
             ->send();
     }
 
+    /**
+     * Esito letto dalla risposta del fornitore: le Action di WhatsApp e Telegram non lanciano quando l'invio e'
+     * rifiutato, restituiscono `success: false`; quelle degli SMS riportano lo status HTTP. Se c'e', `success`
+     * decide da solo: Netfun rifiuta con HTTP 200 e Gammu riesce con `status_code` 0.
+     *
+     * @param  array<string, mixed>  $response
+     */
+    protected function notifyProviderOutcome(array $response, string $body, ?string $sentTitle = null, ?string $errorTitle = null): void
+    {
+        $status = $response['status_code'] ?? null;
+        $sent = $response['success'] ?? (! is_int($status) || ($status >= 200 && $status < 300));
+
+        if ($sent !== false) {
+            $this->notifySent($body, $sentTitle);
+
+            return;
+        }
+
+        FilamentNotification::make()
+            ->danger()
+            ->persistent()
+            ->title($errorTitle ?? __('notify::test_cluster.notifications.error.title'))
+            ->body($body)
+            ->send();
+    }
+
     protected function notifySendFailed(Throwable $e, ?string $title = null): void
     {
         report($e);

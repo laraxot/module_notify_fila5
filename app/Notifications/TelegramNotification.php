@@ -20,6 +20,19 @@ class TelegramNotification extends Notification implements ShouldQueue
 {
     use Queueable;
 
+    /** Tentativi in coda (#1343): un errore passeggero del provider non perde il messaggio. */
+    public int $tries = 3;
+
+    /** Secondi per tentativo: sotto il `retry_after` (90) della connessione `database`. */
+    public int $timeout = 60;
+
+    /**
+     * Attese fra i tentativi: riprovare subito ritrova il provider che ha appena respinto.
+     *
+     * @var array<int, int>
+     */
+    public array $backoff = [10, 60];
+
     protected string $message;
 
     /** @var array<string, mixed> */

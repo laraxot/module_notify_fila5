@@ -9,9 +9,12 @@ use Illuminate\Database\Eloquent\Model;
 use Modules\Notify\Models\Notification;
 use Modules\Xot\Actions\User\ScopeRecordsToViewerAction;
 use Modules\Xot\Filament\Resources\XotBaseResource;
+use Modules\Xot\Filament\Traits\ReadOnlyResourceTrait;
 
 class NotificationResource extends XotBaseResource
 {
+    use ReadOnlyResourceTrait;
+
     protected static ?string $model = Notification::class;
 
     /**

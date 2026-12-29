@@ -35,7 +35,7 @@ return [
             'description' => 'Official Meta WhatsApp API',
         ],
         '360dialog' => [
-            'label' => '360dialog',
+            'label' => '360dialog (WhatsApp Business API)',
             'color' => 'success',
             'icon' => 'heroicon-o-chat-bubble-left-right',
             'description' => '360dialog gateway',

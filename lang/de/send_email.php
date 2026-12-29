@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'label' => 'Invio Email',
+        'label' => 'E-Mail',
         'group' => [
-            'label' => 'Sistema',
+            'label' => 'Kanäle',
             'description' => 'Funzionalità per l\'invio di email attraverso il sistema di notifiche',
         ],
         'icon' => 'heroicon-o-envelope',
@@ -125,6 +125,9 @@ return [
             'error' => 'Errore nella programmazione dell\'invio',
             'tooltip' => 'Programma l\'invio dell\'email per una data e ora specifiche',
         ],
+        'emailFormActions' => [
+            'label' => 'Test-E-Mail senden',
+        ],
     ],
     'messages' => [
         'success' => 'Email inviata con successo! Controlla la casella email del destinatario.',
@@ -148,12 +151,13 @@ return [
         'parameters_json' => 'I parametri devono essere in formato JSON valido',
         'priority_valid' => 'La priorità deve essere una delle opzioni disponibili',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'E-Mail-Versand testen',
+    'plural_label' => 'E-Mail-Versand testen',
     'sections' => [
         'page' => [
-            'title' => 'E-Mail-Versand testen',
+            'title' => 'Testnachricht',
             'description' => 'Verwenden Sie dieses Formular, um den E-Mail-Versand über verschiedene Anbieter und Konfigurationen zu testen.',
         ],
     ],
+    'title' => 'E-Mail-Versand testen',
 ];

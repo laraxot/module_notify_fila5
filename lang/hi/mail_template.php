@@ -240,5 +240,5 @@ return [
         'spam' => 'स्पैम के रूप में चिह्नित'],
     'model' => [
         'label' => 'ईमेल टेम्पलेट'],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label'];
+    'label' => 'ईमेल टेम्पलेट',
+    'plural_label' => 'ईमेल टेम्पलेट्स'];

@@ -7,9 +7,9 @@ namespace Modules\Notify\Actions;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/smtp-mail-send-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/smtp-mail-send-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class SmtpMailSendAction
 {

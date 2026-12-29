@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'label' => 'Send Email',
+        'label' => 'Email',
         'group' => [
-            'label' => 'System',
+            'label' => 'Channels',
             'description' => 'Functionality for sending emails through the notification system',
         ],
         'icon' => 'heroicon-o-envelope',
@@ -249,7 +249,7 @@ return [
         ],
         'emailFormActions' => [
             'icon' => 'emailFormActions',
-            'label' => 'Email Form Actions',
+            'label' => 'Send test email',
             'tooltip' => '',
         ],
         'logout' => [
@@ -318,11 +318,11 @@ return [
         'scheduled_at_after' => 'The scheduling date must be in the future',
         'category_valid' => 'The category must be one of the available options',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Email send test',
+    'plural_label' => 'Email send test',
     'sections' => [
         'page' => [
-            'title' => 'Email Sending Test',
+            'title' => 'Test message',
             'description' => 'Use this form to test sending emails through different providers and configurations.',
         ],
         'email_details' => [
@@ -426,4 +426,5 @@ return [
             'title' => 'Sending failed',
         ],
     ],
+    'title' => 'Email send test',
 ];

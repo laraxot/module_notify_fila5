@@ -19,9 +19,9 @@ use function Safe\preg_replace_callback;
  * Tutto il resto resta testo: altre espressioni, `{!! !!}`, direttive (`@php`, `@if`, `@include`, ...), tre graffe.
  * Stesso approccio di `HasBlocks::compile` (DCP-181): un costrutto in piu' si aggiunge a `PLACEHOLDER` con un test.
  *
- * @see docs/contracts/render-notification-template-string-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/render-notification-template-string-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 final class RenderNotificationTemplateStringAction
 {

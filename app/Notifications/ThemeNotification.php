@@ -16,6 +16,15 @@ class ThemeNotification extends Notification implements ShouldQueue
 {
     use Queueable;
 
+    /**
+     * Un solo tentativo in coda (#1343): `toMail()`/`toSms()` chiamano `sendEmailCallback()`/`sendSmsCallback()`
+     * prima di spedire (es. `Contact`: `mail_count + 1`), e un secondo tentativo conterebbe due volte lo stesso invio.
+     */
+    public int $tries = 1;
+
+    /** Secondi per tentativo: sotto il `retry_after` (90) della connessione `database`. */
+    public int $timeout = 60;
+
     /** @var list<string> */
     public array $attachments;
 

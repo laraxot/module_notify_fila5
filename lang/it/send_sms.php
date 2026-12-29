@@ -11,19 +11,19 @@ return [
         'name' => 'Invio SMS',
         'plural' => 'Invio SMS',
         'group' => [
-            'name' => 'Notifiche',
+            'name' => 'Canali',
             'description' => 'Gestione dell\'invio di notifiche SMS',
         ],
-        'label' => 'Invio SMS',
+        'label' => 'SMS',
         'icon' => 'heroicon-o-device-phone-mobile',
         'sort' => 15,
     ],
     'fields' => [
         'driver' => [
             'description' => 'Driver SMS',
-            'helper_text' => 'Seleziona il provider per l\'invio SMS',
-            'placeholder' => 'Seleziona un driver',
-            'label' => 'Driver',
+            'helper_text' => 'Fornitore usato per questo invio.',
+            'placeholder' => 'Seleziona un fornitore',
+            'label' => 'Fornitore',
             'tooltip' => '',
         ],
         'message' => [
@@ -51,14 +51,14 @@ return [
             'description' => 'to',
             'helper_text' => 'to',
             'placeholder' => 'to',
-            'label' => 'to',
+            'label' => 'Destinatario',
             'tooltip' => '',
         ],
         'template_slug' => [
             'description' => 'template_slug',
-            'helper_text' => 'Usa lo sms_template del MailTemplate; altrimenti scrivi il testo qui sotto.',
-            'placeholder' => 'template_slug',
-            'label' => 'Template (facoltativo)',
+            'helper_text' => 'Usa il testo SMS del modello email; altrimenti scrivi il testo qui sotto.',
+            'placeholder' => 'Seleziona un modello',
+            'label' => 'Modello (facoltativo)',
             'tooltip' => '',
         ],
         'recipient' => [
@@ -67,7 +67,7 @@ return [
         ],
         'from' => [
             'label' => 'Mittente',
-            'helper_text' => 'Max 11 caratteri. Vuoto = mittente del template o di config/sms.php.',
+            'helper_text' => 'Al massimo 11 caratteri. Vuoto = mittente del modello o quello predefinito.',
         ],
         'body' => [
             'label' => 'Testo',
@@ -89,7 +89,7 @@ return [
             'error_message' => 'Errore nella verifica della connessione',
         ],
         'save' => [
-            'label' => 'save',
+            'label' => 'Salva',
             'icon' => 'save',
             'tooltip' => 'save',
         ],
@@ -100,7 +100,7 @@ return [
             'label' => 'Esci',
         ],
         'sendSMS' => [
-            'label' => 'sendSMS',
+            'label' => 'Invia SMS di prova',
         ],
     ],
     'messages' => [
@@ -108,12 +108,12 @@ return [
         'error' => 'Si è verificato un errore durante l\'invio dell\'SMS',
         'confirmation' => 'Sei sicuro di voler inviare questo SMS?',
     ],
-    'label' => 'Send Sms',
-    'plural_label' => 'Send Sms (Plurale)',
+    'label' => 'Prova invio SMS',
+    'plural_label' => 'Prova invio SMS',
     'sections' => [
         'page' => [
-            'title' => 'Test Invio SMS',
-            'description' => 'Utilizza questo form per testare l\'invio di messaggi SMS tramite diversi provider.',
+            'title' => 'Messaggio di prova',
+            'description' => 'Manda un solo SMS al numero indicato, per controllare che il fornitore funzioni.',
         ],
     ],
     'diagnostics' => [
@@ -132,4 +132,5 @@ return [
             'title' => 'Invio SMS non riuscito',
         ],
     ],
+    'title' => 'Prova invio SMS',
 ];

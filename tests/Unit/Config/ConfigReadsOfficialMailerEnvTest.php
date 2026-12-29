@@ -64,7 +64,7 @@ test('the official provider names are the ones the enum asks for', function (Mai
 test('config/services.php keeps reading the legacy names as a fallback', function (): void {
     $services = notifyMailerConfigSources()[dirname(__DIR__, 5).'/config/services.php'];
 
-    Assert::assertStringContainsString("env('RESEND_API_KEY', env('RESEND_KEY'))", $services);
-    Assert::assertStringContainsString("env('POSTMARK_API_KEY', env('POSTMARK_TOKEN'))", $services);
-    Assert::assertStringContainsString("env('MJ_APIKEY_PUBLIC', env('MAILJET_APIKEY_PUBLIC'))", $services);
+    Assert::assertStringContainsString("env('RESEND_API_KEY') ?: env('RESEND_KEY')", $services);
+    Assert::assertStringContainsString("env('POSTMARK_API_KEY') ?: env('POSTMARK_TOKEN')", $services);
+    Assert::assertStringContainsString("env('MJ_APIKEY_PUBLIC') ?: env('MAILJET_APIKEY_PUBLIC')", $services);
 });

@@ -19,9 +19,9 @@ final class VerifyWhatsAppWebhookAction
 
     public function __invoke(Request $request): Response
     {
-        $mode = (string) $request->query('hub_mode', $request->query('hub.mode', ''));
-        $token = (string) $request->query('hub_verify_token', $request->query('hub.verify_token', ''));
-        $challenge = (string) $request->query('hub_challenge', $request->query('hub.challenge', ''));
+        $mode = $this->hubParameter($request, 'mode');
+        $token = $this->hubParameter($request, 'verify_token');
+        $challenge = $this->hubParameter($request, 'challenge');
 
         $expected = config('notify.whatsapp.inbound.verify_token');
         if ($mode === 'subscribe'
@@ -31,5 +31,13 @@ final class VerifyWhatsAppWebhookAction
         }
 
         return response('Forbidden', 403)->header('Content-Type', 'text/plain');
+    }
+
+    /** Un parametro ripetuto come array (`hub_mode[]=1`) non e' una stringa: vale come assente, non come errore 500 (#1310). */
+    private function hubParameter(Request $request, string $name): string
+    {
+        $value = $request->query('hub_'.$name, $request->query('hub.'.$name));
+
+        return is_string($value) ? $value : '';
     }
 }

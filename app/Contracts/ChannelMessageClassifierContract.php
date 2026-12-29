@@ -26,7 +26,7 @@ interface ChannelMessageClassifierContract
 {
     /**
      * @param  array<string, mixed>  $context  Contesto risolto da
-     *                                         ResolveChannelConversationContextAction.
+     *                                         GetChannelConversationContextAction.
      * @return array<string, mixed>
      */
     public function classify(ChannelMessage $message, array $context): array;

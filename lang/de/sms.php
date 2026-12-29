@@ -42,7 +42,7 @@ return [
         'gammu' => 'Gammu',
         'netfun' => 'Netfun'],
     'actions' => [
-        'send' => 'Invia SMS',
+        'send' => 'Test-SMS senden',
         'cancel' => 'Annulla'],
     'messages' => [
         'success' => 'SMS inviato con successo',

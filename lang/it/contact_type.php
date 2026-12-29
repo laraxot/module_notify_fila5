@@ -53,13 +53,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Contact Type',
+            'label' => 'Crea contact type',
         ],
         'edit' => [
-            'label' => 'Modifica Contact Type',
+            'label' => 'Modifica contact type',
         ],
         'delete' => [
-            'label' => 'Elimina Contact Type',
+            'label' => 'Elimina contact type',
         ],
     ],
 ];

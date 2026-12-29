@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'group' => 'Sistema',
-        'label' => 'Notification Theme',
+        'group' => 'Notifications',
+        'label' => 'Notification themes',
         'icon' => 'notify-theme-animated',
         'sort' => '50',
         'description' => 'Manage the notification theme',
@@ -155,6 +155,7 @@ return [
         ],
         'create' => [
             'icon' => 'create',
+            'label' => 'Create notification theme',
         ],
         'createAnother' => [
             'icon' => 'createAnother',
@@ -196,8 +197,24 @@ return [
         ],
     ],
     'model' => [
-        'label' => 'Notification Theme',
+        'label' => 'Notification theme',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Notification theme',
+    'plural_label' => 'Notification themes',
+    'options' => [
+        'type' => [
+            'email' => 'Email',
+            'sms' => 'SMS',
+            'push' => 'Push notification',
+        ],
+        'post_type' => [
+            'survey_pdf' => 'Survey',
+            'page' => 'Page',
+            'post' => 'Post',
+            'product' => 'Product',
+        ],
+        'theme' => [
+            'empty' => 'None',
+        ],
+    ],
 ];

@@ -27,7 +27,7 @@ class NetfunChannel
     /**
      * Il ritorno è quello di SendNetfunSMSAction::execute(), già tipizzato alla fonte.
      *
-     * @return array{status_code: int, status_txt: string}|null
+     * @return array{status_code: int, status_txt: string, success: bool}|null
      */
     public function send(object $notifiable, Notification $notification): ?array
     {

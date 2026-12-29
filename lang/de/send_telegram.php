@@ -11,10 +11,10 @@ return [
         'name' => 'Invio Telegram',
         'plural' => 'Invio Telegram',
         'group' => [
-            'name' => 'Sistema',
+            'name' => 'Kanäle',
             'description' => 'Funzionalità per l\'invio di messaggi attraverso Telegram',
         ],
-        'label' => 'Invio Telegram',
+        'label' => 'Telegram',
         'icon' => 'notify-telegram-animated',
         'sort' => '50',
     ],
@@ -67,12 +67,13 @@ return [
         'error' => 'Si è verificato un errore durante l\'invio del messaggio Telegram',
         'confirmation' => 'Sei sicuro di voler inviare questo messaggio Telegram?',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Telegram-Versand testen',
+    'plural_label' => 'Telegram-Versand testen',
     'sections' => [
         'page' => [
-            'title' => 'Telegram-Versand testen',
+            'title' => 'Testnachricht',
             'description' => 'Verwenden Sie dieses Formular, um den Versand von Telegram-Nachrichten über verschiedene Anbieter zu testen.',
         ],
     ],
+    'title' => 'Telegram-Versand testen',
 ];

@@ -10,10 +10,10 @@ return [
         'name' => 'Invio Notifica Push',
         'plural' => 'Invio Notifiche Push',
         'group' => [
-            'name' => 'Sistema',
+            'name' => 'Kanäle',
             'description' => 'Funzionalità per l\'invio di notifiche push tramite Firebase',
         ],
-        'label' => 'Invio Notifiche Push',
+        'label' => 'Push-Benachrichtigungen',
         'icon' => 'notify-push-animated',
         'sort' => '51',
     ],
@@ -63,13 +63,25 @@ return [
         'preview' => [
             'label' => 'Anteprima',
         ],
+        'sendNotification' => [
+            'label' => 'Testbenachrichtigung senden',
+        ],
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Push-Benachrichtigungen-Versand testen',
+    'plural_label' => 'Push-Benachrichtigungen-Versand testen',
     'sections' => [
         'page' => [
-            'title' => 'Versand von Push-Benachrichtigungen testen',
+            'title' => 'Testnachricht',
             'description' => 'Verwenden Sie dieses Formular, um den Versand von Push-Benachrichtigungen an Mobilgeräte über verschiedene Dienste zu testen.',
+        ],
+    ],
+    'title' => 'Push-Benachrichtigungen-Versand testen',
+    'options' => [
+        'notification_type' => [
+            'message' => 'Nachricht',
+            'alert' => 'Warnung',
+            'reminder' => 'Erinnerung',
+            'update' => 'Aktualisierung',
         ],
     ],
 ];

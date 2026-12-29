@@ -13,9 +13,9 @@ use Illuminate\Support\Facades\Log;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/send-appointment-notification-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/send-appointment-notification-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class SendAppointmentNotificationAction
 {

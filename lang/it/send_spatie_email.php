@@ -20,7 +20,7 @@ return [
     'fields' => [
         'body_html' => [
             'tooltip' => '',
-            'label' => 'body_html',
+            'label' => 'Testo in HTML',
         ],
         'subject' => [
             'tooltip' => '',

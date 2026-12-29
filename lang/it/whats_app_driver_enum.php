@@ -42,7 +42,7 @@ return [
             'description' => 'WhatsApp Meta Cloud API diretta',
         ],
         '360dialog' => [
-            'label' => '360dialog',
+            'label' => '360dialog (WhatsApp Business API)',
             'color' => 'success',
             'icon' => 'heroicon-o-arrows-right-left',
             'description' => 'BSP WhatsApp 360dialog',

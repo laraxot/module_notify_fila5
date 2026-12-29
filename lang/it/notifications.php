@@ -14,13 +14,13 @@ return [
         ],
         'delete' => [
             'icon' => 'delete',
-            'label' => 'delete',
+            'label' => 'Elimina',
         ],
         'view' => [
-            'label' => 'view',
+            'label' => 'Visualizza',
         ],
         'edit' => [
-            'label' => 'edit',
+            'label' => 'Modifica',
         ],
     ],
     'fields' => [
@@ -28,33 +28,54 @@ return [
             'label' => 'Tipo',
         ],
         'notifiable_type' => [
-            'label' => 'notifiable_type',
+            'label' => 'Tipo di destinatario',
         ],
         'notifiable_id' => [
-            'label' => 'notifiable_id',
+            'label' => 'ID del destinatario',
         ],
         'notifiable' => [
             'name' => [
-                'label' => 'notifiable.name',
+                'label' => 'Destinatario',
             ],
         ],
         'data' => [
-            'label' => 'data',
+            'label' => 'Dati',
+            'title' => [
+                'label' => 'Titolo',
+            ],
         ],
         'read_at' => [
             'label' => 'Letta il',
         ],
         'created_at' => [
-            'label' => 'created_at',
+            'label' => 'Creato il',
         ],
         'updated_at' => [
-            'label' => 'updated_at',
+            'label' => 'Aggiornato il',
         ],
         'is_read' => [
-            'label' => 'is_read',
+            'label' => 'Letto',
         ],
         'is_unread' => [
-            'label' => 'is_unread',
+            'label' => 'Non letto',
         ],
+    ],
+    'table' => [
+        'empty_heading' => 'Nessuna notifica',
+        'empty_description' => 'Non ci sono notifiche da mostrare: rimuovi i filtri attivi.',
+    ],
+    'filters' => [
+        'read' => [
+            'label' => 'Lette',
+        ],
+        'unread' => [
+            'label' => 'Non lette',
+        ],
+        'type' => [
+            'label' => 'Tipo',
+        ],
+    ],
+    'navigation' => [
+        'icon' => 'heroicon-o-bell',
     ],
 ];

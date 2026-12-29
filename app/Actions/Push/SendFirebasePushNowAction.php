@@ -18,7 +18,7 @@ use function Safe\json_encode;
  * Al contrario di `SendPushToPlatformAction` (FCM legacy, APNS/WebPush simulati) l'esito e'
  * quello reale di Firebase: token non valido, progetto non configurato ecc. risalgono.
  *
- * @contract docs/contracts/send-firebase-push-now-action.md
+ * @contract docs/contracts/push.md
  */
 class SendFirebasePushNowAction
 {

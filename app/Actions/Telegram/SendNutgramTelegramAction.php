@@ -17,9 +17,9 @@ use function Safe\json_decode;
 use function Safe\json_encode;
 
 /**
- * @see docs/contracts/send-nutgram-telegram-action.md
+ * @see docs/contracts/telegram.md
  *
- * @contract docs/contracts/send-nutgram-telegram-action.md
+ * @contract docs/contracts/telegram.md
  *
  * @see Modules/Xot/docs/adr/0046-contracts-suffix-contract-not-interface.md
  */

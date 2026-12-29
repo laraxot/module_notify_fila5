@@ -10,11 +10,15 @@ use Modules\Notify\Actions\ChannelInbox\VerifyWhatsAppWebhookAction;
 use Modules\Notify\Actions\Mail\Mailjet\HandleMailjetEventsAction;
 use Modules\Notify\Actions\Mail\ProcessInboundMailAction;
 
+// Limite come gli altri webhook (audit del 26/12, OWASP API2/API4, #1315): senza, i
+// tentativi sul token dell'URL erano illimitati.
 Route::post('/inbound/{provider}/{token}', [ProcessInboundMailAction::class, '__invoke'])
+    ->middleware('throttle:120,1')
     ->name('notify.inbound');
 
-// Esiti delle email da Mailjet (consegnata, rimbalzata, spam, ...). Docs: Modules/Notify/docs/email/mailjet.md
+// Esiti delle email da Mailjet (consegnata, rimbalzata, spam, ...). Docs: Modules/Notify/docs/dominio/email/mailjet.md
 Route::post('/notify/mailjet/events/{token}', [HandleMailjetEventsAction::class, '__invoke'])
+    ->middleware('throttle:120,1')
     ->name('notify.mailjet.events');
 
 // Inbox unificata WhatsApp/Email (migrata da iTER7, canali dentro

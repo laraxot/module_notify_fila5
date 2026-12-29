@@ -44,6 +44,15 @@ it('resolves christmas professional layout when context is christmas', function 
 it('falls back to base when not christmas', function (): void {
     Config::set('xra.pub_theme', 'Sixteen');
 
+    // Senza, a dicembre il contesto e' davvero natalizio e il test diventa rosso da solo.
+    app()->instance(GetThemeContextAction::class, new class extends GetThemeContextAction
+    {
+        public function execute(): string
+        {
+            return 'default';
+        }
+    });
+
     $action = app(GetMailLayoutAction::class);
     $html = $action->execute();
 

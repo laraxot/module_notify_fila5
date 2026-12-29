@@ -24,13 +24,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Html Layout Path Select',
+            'label' => 'Crea HTML layout path select',
         ],
         'edit' => [
-            'label' => 'Modifica Html Layout Path Select',
+            'label' => 'Modifica HTML layout path select',
         ],
         'delete' => [
-            'label' => 'Elimina Html Layout Path Select',
+            'label' => 'Elimina HTML layout path select',
         ],
     ],
 ];

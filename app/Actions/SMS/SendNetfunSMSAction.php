@@ -18,9 +18,9 @@ use function Safe\json_decode;
 use function Safe\mb_convert_encoding;
 
 /**
- * @see docs/contracts/send-netfun-sms-action.md
+ * @see docs/contracts/sms.md
  *
- * @contract docs/contracts/send-netfun-sms-action.md
+ * @contract docs/contracts/sms.md
  */
 final class SendNetfunSMSAction implements SmsActionContract
 {
@@ -34,7 +34,7 @@ final class SendNetfunSMSAction implements SmsActionContract
 
     private string $endpoint;
 
-    /** @var array{status_code?: int, status_txt?: string} */
+    /** @var array{status_code?: int, status_txt?: string, success?: bool} */
     private array $vars = [];
 
     /**
@@ -65,7 +65,7 @@ final class SendNetfunSMSAction implements SmsActionContract
      * Execute the action.
      *
      * @param  SmsData  $smsData  I dati del messaggio SMS
-     * @return array{status_code: int, status_txt: string} Risultato dell'operazione
+     * @return array{status_code: int, status_txt: string, success: bool} Risultato dell'operazione
      *
      * @throws Exception In caso di errore durante l'invio
      */
@@ -95,7 +95,13 @@ final class SendNetfunSMSAction implements SmsActionContract
             ],
         ];
 
-        $client = new Client($headers);
+        // Le intestazioni vanno sotto 'headers': passate come configurazione Guzzle le ignorava. Il timeout
+        // letto da sms.timeout non arrivava al client, che di difetto aspetta per sempre (audit 26/12, #1315).
+        $client = new Client([
+            'headers' => $headers,
+            'timeout' => $this->timeout,
+            'connect_timeout' => min(10, $this->timeout),
+        ]);
 
         try {
             $response = $client->post($this->endpoint, [
@@ -112,7 +118,9 @@ final class SendNetfunSMSAction implements SmsActionContract
         $this->vars['status_code'] = $response->getStatusCode();
         $this->vars['status_txt'] = $response->getBody()->getContents();
 
-        if (! $this->isSuccessfulResponse($this->vars['status_code'], $this->vars['status_txt'])) {
+        $this->vars['success'] = $this->isSuccessfulResponse($this->vars['status_code'], $this->vars['status_txt']);
+
+        if (! $this->vars['success']) {
             $redactedRequest = $body;
             $redactedRequest['api_token'] = '***redacted***';
             // Nel log non vanno ne' il numero ne' il testo: il testo porta il link col token.

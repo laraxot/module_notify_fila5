@@ -22,7 +22,9 @@ final class SendSmsNowFakeFactory extends SmsActionFactory
 
         return new class($factory, $driver) implements SmsActionContract
         {
-            public function __construct(private SendSmsNowFakeFactory $factory, private ?string $driver) {}
+            public function __construct(private SendSmsNowFakeFactory $factory, private ?string $driver)
+            {
+            }
 
             public function execute(SmsData $smsData): array
             {

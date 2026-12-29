@@ -13,9 +13,9 @@ use function Safe\preg_replace;
 /**
  * Azione per l'invio di SMS tramite Agile Telecom.
  *
- * @see docs/contracts/sms-normalize-phone-number-action.md
+ * @see docs/contracts/sms.md
  *
- * @contract docs/contracts/sms-normalize-phone-number-action.md
+ * @contract docs/contracts/sms.md
  */
 class NormalizePhoneNumberAction
 {

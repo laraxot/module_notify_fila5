@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Notify\Tests\Unit\Actions\SMS;
 
+use Illuminate\Support\Facades\Http;
 use Modules\Notify\Actions\SMS\SendAgiletelecomSMSv2Action;
 use Modules\Notify\Datas\SmsData;
 use Modules\Notify\Tests\TestCase;
@@ -82,4 +83,16 @@ describe('SendAgiletelecomSMSv2Action', function () {
 
         expect($traits)->toContain('Spatie\\QueueableAction\\QueueableAction');
     });
+
+    it('riporta lo stato e il corpo della risposta', function (int $status) {
+        config(['sms.drivers.agiletelecom' => ['username' => 'u', 'password' => 'p', 'sender' => 'Test']]);
+        Http::fake(['secure.agiletelecom.com/*' => Http::response('{"processedMessages":0}', $status)]);
+
+        $result = app(SendAgiletelecomSMSv2Action::class)->execute(SmsData::from([
+            'recipient' => '+393331234567',
+            'body' => 'prova',
+        ]));
+
+        expect($result)->toBe(['status_code' => $status, 'status_txt' => '{"processedMessages":0}']);
+    })->with([200, 401]);
 });

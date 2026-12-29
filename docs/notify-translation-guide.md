@@ -184,6 +184,6 @@ Questo comando verificherà che tutte le chiavi di traduzione necessarie siano p
 
 - [Convenzioni di Traduzione nel Modulo Notify](./translation-conventions-2.md)
 - [Chiarimento sulle Convenzioni di Traduzione](./translation-conventions-clarification-2.md)
-- [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/translation-keys-rules.md)
+- [Regole Generali per le Chiavi di Traduzione](../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-c.md#translation-keys-rules-21528f35cd)
 - [Best Practices per le Chiavi di Traduzione](../../Lang/docs/translation-keys-best-practices-2.md)
-- [Standard per le Traduzioni ](./translation-standards-2.md)
+- [Standard per le Traduzioni ](wiki/argomenti/traduzioni.md#translation-standards-2-2662956f04)

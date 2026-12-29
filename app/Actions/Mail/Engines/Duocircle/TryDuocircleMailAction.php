@@ -10,9 +10,9 @@ use Spatie\QueueableAction\QueueableAction;
 use UnexpectedValueException;
 
 /**
- * @see docs/contracts/try-duocircle-mail-action.md
+ * @see docs/contracts/mail.md
  *
- * @contract docs/contracts/try-duocircle-mail-action.md
+ * @contract docs/contracts/mail.md
  */
 class TryDuocircleMailAction
 {

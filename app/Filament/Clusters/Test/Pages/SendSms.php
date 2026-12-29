@@ -33,7 +33,7 @@ use Webmozart\Assert\Assert;
  * @property Schema $smsForm
  *
  * @see ../../../../../docs/adr/0006-test-cluster-sends-synchronously-from-enums.md
- * @see ../../../../../docs/contracts/send-sms-now-action.md
+ * @see ../../../../../docs/contracts/sms.md
  */
 class SendSms extends XotBasePage
 {
@@ -124,11 +124,11 @@ class SendSms extends XotBasePage
             return;
         }
 
-        $this->notifySent(__('notify::send_sms.notifications.sent.body', [
+        $this->notifyProviderOutcome($result['response'], __('notify::send_sms.notifications.sent.body', [
             'recipient' => $result['recipient'],
             'driver' => $result['driver'],
             'response' => $this->describeProviderResponse($result['response']),
-        ]), __('notify::send_sms.notifications.sent.title'));
+        ]), __('notify::send_sms.notifications.sent.title'), __('notify::send_sms.notifications.error.title'));
     }
 
     /**

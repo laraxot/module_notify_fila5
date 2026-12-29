@@ -1,4 +1,5 @@
 ---
+title: "<!-- Titolo: il problema risolto e la soluzione scelta -->"
 status: proposed            # proposed | accepted | rejected | deprecated | superseded by NNNN
 date: YYYY-MM-DD
 decision-makers:

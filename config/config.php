@@ -5,7 +5,8 @@ declare(strict_types=1);
 return [
     'name' => 'Notify',
     'description' => 'Modulo per la gestione delle notifiche e comunicazioni',
-    'icon' => 'heroicon-o-bell',
+    'icon' => 'heroicon-o-bell', // registro PanelModuleAdapter (#1315)
+    'navigation_sort' => 30,
     'navigation' => [
         'enabled' => true,
         'sort' => 70],

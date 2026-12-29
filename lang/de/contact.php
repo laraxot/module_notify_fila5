@@ -8,8 +8,8 @@ return [
     'navigation' => [
         'name' => 'contatto',
         'plural' => 'contatti',
-        'group' => 'Sistema',
-        'label' => 'Contatto',
+        'group' => 'Benachrichtigungen',
+        'label' => 'Kontakte',
         'sort' => '49',
         'icon' => 'notify-contact-animated',
         'description' => 'Gestione del singolo contatto per le notifiche'],
@@ -161,5 +161,5 @@ return [
         'verification_failed' => [
             'title' => 'Errore Verifica',
             'message' => 'Impossibile verificare il contatto: :error']],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label'];
+    'label' => 'Kontakt',
+    'plural_label' => 'Kontakte'];

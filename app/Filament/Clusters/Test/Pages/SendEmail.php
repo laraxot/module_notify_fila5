@@ -37,7 +37,7 @@ use Webmozart\Assert\Assert;
  * @property Schema $emailForm
  *
  * @see ../../../../../docs/adr/0006-test-cluster-sends-synchronously-from-enums.md
- * @see ../../../../../docs/contracts/send-mail-template-now-action.md
+ * @see ../../../../../docs/contracts/mail.md
  */
 class SendEmail extends XotBasePage
 {

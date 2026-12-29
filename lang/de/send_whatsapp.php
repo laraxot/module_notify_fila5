@@ -11,10 +11,10 @@ return [
         'name' => 'Invio WhatsApp',
         'plural' => 'Invio WhatsApp',
         'group' => [
-            'name' => 'Notifiche',
+            'name' => 'Kanäle',
             'description' => 'Gestione dell\'invio di notifiche WhatsApp',
         ],
-        'label' => 'Invio WhatsApp',
+        'label' => 'WhatsApp',
         'icon' => 'heroicon-o-paper-airplane',
         'sort' => '20',
     ],
@@ -47,12 +47,13 @@ return [
         'error' => 'Si è verificato un errore durante l\'invio del messaggio WhatsApp',
         'confirmation' => 'Sei sicuro di voler inviare questo messaggio WhatsApp?',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'WhatsApp-Versand testen',
+    'plural_label' => 'WhatsApp-Versand testen',
     'sections' => [
         'page' => [
-            'title' => 'WhatsApp-Versand testen',
+            'title' => 'Testnachricht',
             'description' => 'Verwenden Sie dieses Formular, um den Versand von WhatsApp-Nachrichten über verschiedene Anbieter zu testen.',
         ],
     ],
+    'title' => 'WhatsApp-Versand testen',
 ];

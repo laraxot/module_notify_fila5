@@ -13,9 +13,9 @@ discussions:
 related:
   - ../README.md
   - index.md
-  - ../notifications/README.md
-  - ../integrations/README.md
-  - ../templates/README.md
+  - reference/raccolta-funzionalita.md
+  - reference/raccolta-funzionalita.md
+  - ../risorse/templates/README.md
 ---
 # FixCity LLM Wiki
 # Notify LLM Wiki

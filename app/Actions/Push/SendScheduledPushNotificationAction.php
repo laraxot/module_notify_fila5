@@ -18,13 +18,18 @@ use Webmozart\Assert\Assert;
  * Coppia di `SchedulePushNotificationAction`, che scrive la cache e mette in coda
  * questa action con `Spatie\QueueableAction\ActionJob::dispatch($action, [$jobId])->delay(...)`.
  *
- * @see docs/contracts/send-scheduled-push-notification-action.md
+ * @see docs/contracts/push.md
  *
- * @contract docs/contracts/send-scheduled-push-notification-action.md
+ * @contract docs/contracts/push.md
  */
 class SendScheduledPushNotificationAction
 {
     use QueueableAction;
+
+    /** Un solo tentativo: in caso di errore `execute()` cancella la notifica dalla cache, un secondo giro non la troverebbe. */
+    public int $tries = 1;
+
+    public int $timeout = 60;
 
     public function execute(string $jobId): void
     {

@@ -14,5 +14,7 @@ use Modules\Notify\Models\ChannelActionProposal;
  */
 class ChannelActionProposalRejected
 {
-    public function __construct(public readonly ChannelActionProposal $proposal) {}
+    public function __construct(public readonly ChannelActionProposal $proposal)
+    {
+    }
 }

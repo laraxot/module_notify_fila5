@@ -27,6 +27,11 @@ dataset('christmas 2026 layouts', [
 ]);
 
 beforeEach(function (): void {
+    // Il tema Two e' di un altro progetto che usa lo stesso modulo.
+    if (! is_dir(base_path('Themes/Two/resources/mail-layouts'))) {
+        $this->markTestSkipped('Tema Two assente in questo progetto');
+    }
+
     Config::set('xra.pub_theme', 'Two');
 });
 

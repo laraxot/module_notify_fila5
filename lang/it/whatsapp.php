@@ -62,7 +62,7 @@ return [
             'description' => '',
         ],
         'media_type' => [
-            'label' => 'Tipo Media',
+            'label' => 'Tipo media',
             'placeholder' => 'Seleziona il tipo di media',
             'helper_text' => 'Seleziona il tipo di media',
             'tooltip' => '',
@@ -85,7 +85,7 @@ return [
         'audio' => 'Audio',
     ],
     'actions' => [
-        'send' => 'Invia WhatsApp',
+        'send' => 'Invia messaggio di prova',
         'cancel' => 'Annulla',
     ],
     'messages' => [

@@ -51,7 +51,7 @@ return [
         'agiletelecom' => 'Agile Telecom',
     ],
     'actions' => [
-        'send' => 'Invia SMS',
+        'send' => 'Invia SMS di prova',
         'cancel' => 'Annulla',
     ],
     'messages' => [

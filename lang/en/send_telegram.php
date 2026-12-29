@@ -11,10 +11,10 @@ return [
         'name' => 'Invio Telegram',
         'plural' => 'Invio Telegram',
         'group' => [
-            'name' => 'Sistema',
+            'name' => 'Channels',
             'description' => 'Send messages through Telegram',
         ],
-        'label' => 'Invio Telegram',
+        'label' => 'Telegram',
         'icon' => 'heroicon-o-paper-airplane',
         'sort' => '50',
     ],
@@ -148,11 +148,11 @@ return [
         'error' => 'An error occurred while sending the Telegram message',
         'confirmation' => 'Are you sure you want to send this Telegram message?',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Telegram send test',
+    'plural_label' => 'Telegram send test',
     'sections' => [
         'page' => [
-            'title' => 'Telegram Sending Test',
+            'title' => 'Test message',
             'description' => 'Use this form to test sending Telegram messages through different providers.',
         ],
         'empty' => [
@@ -160,4 +160,5 @@ return [
             'heading' => '',
         ],
     ],
+    'title' => 'Telegram send test',
 ];

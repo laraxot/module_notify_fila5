@@ -19,9 +19,14 @@ declare(strict_types=1);
                     <h4 class="text-sm font-medium text-gray-900 dark:text-gray-100">
                         {{ __('notify::preview_mail_template.sections.html_version.title') }}
                     </h4>
-                    <div class="mt-2 prose dark:prose-invert max-w-none">
-                        {!! $this->record->body_html !!}
-                    </div>
+                    {{-- Corpo scritto da un redattore: isolato in un iframe senza permessi, nessuno script gira nella sessione di chi guarda. --}}
+                    <iframe
+                        sandbox
+                        title="{{ __('notify::preview_mail_template.sections.html_version.title') }}"
+                        srcdoc="{{ $this->record->body_html }}"
+                        class="mt-2 w-full rounded-lg border border-gray-200 bg-white dark:border-gray-700"
+                        style="height: 32rem"
+                    ></iframe>
                 </div>
 
                 <div>

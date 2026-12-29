@@ -4,22 +4,22 @@ declare(strict_types=1);
 
 return [
     'resource' => [
-        'name' => 'Template Email',
-        'plural' => 'Template Email',
+        'name' => 'Modello email',
+        'plural' => 'Modelli email',
     ],
     'navigation' => [
-        'name' => 'Template Email',
-        'plural' => 'Template Email',
+        'name' => 'Modello email',
+        'plural' => 'Modelli email',
         'group' => [
             'name' => 'Notifiche',
             'description' => 'Gestione delle notifiche email e dei relativi template',
         ],
-        'label' => 'Template Email',
+        'label' => 'Modelli email',
         'icon' => 'heroicon-o-envelope',
         'sort' => 1,
     ],
     'sections' => [
-        'main' => 'Informazioni Principali',
+        'main' => 'Informazioni principali',
         'content' => 'Contenuto',
         'styling' => 'Stile',
         'settings' => 'Impostazioni',
@@ -33,7 +33,7 @@ return [
             'description' => '',
         ],
         'mailable' => [
-            'label' => 'Classe Mailable',
+            'label' => 'Classe email',
             'helper_text' => 'Classe PHP che gestisce l\'invio dell\'email',
             'placeholder' => 'es: App\\Mail\\WelcomeEmail',
             'tooltip' => '',
@@ -45,13 +45,13 @@ return [
             'tooltip' => '',
         ],
         'html_template' => [
-            'label' => 'Template HTML',
+            'label' => 'Modello HTML',
             'helper_text' => 'Contenuto HTML del template email',
             'placeholder' => 'Inserisci il codice HTML',
             'tooltip' => '',
         ],
         'text_template' => [
-            'label' => 'Template Testo',
+            'label' => 'Modello di solo testo',
             'helper_text' => 'Versione testuale del template email',
             'placeholder' => 'Inserisci la versione testuale',
             'tooltip' => '',
@@ -66,7 +66,7 @@ return [
         'from_name' => [
             'label' => 'Nome mittente',
             'helper_text' => 'Nome visualizzato del mittente',
-            'placeholder' => 'Nome Azienda',
+            'placeholder' => 'Nome azienda',
             'tooltip' => '',
             'description' => '',
         ],
@@ -138,7 +138,7 @@ return [
             'description' => 'Nome del template',
             'helper_text' => 'Nome descrittivo per identificare il template',
             'placeholder' => 'Es: Benvenuto, Conferma ordine, Reset password',
-            'label' => 'Nome Template',
+            'label' => 'Nome template',
             'tooltip' => '',
         ],
         'params' => [
@@ -186,7 +186,7 @@ return [
             'description' => '',
         ],
         'html_layout_path' => [
-            'label' => 'Layout HTML',
+            'label' => 'Impaginazione HTML',
             'tooltip' => '',
             'helper_text' => 'Layout HTML in cui viene inserito il contenuto del template email',
         ],
@@ -224,24 +224,24 @@ return [
         ],
         'activeLocale' => [
             'icon' => 'activeLocale',
-            'label' => 'activeLocale',
+            'label' => 'Lingua',
         ],
         'create' => [
             'icon' => 'create',
-            'label' => 'Nuovo template',
+            'label' => 'Crea modello email',
             'tooltip' => 'Nuovo template',
         ],
         'createAnother' => [
             'icon' => 'createAnother',
-            'label' => 'createAnother',
+            'label' => 'Crea e aggiungi un altro',
         ],
         'delete' => [
             'icon' => 'delete',
-            'label' => 'delete',
+            'label' => 'Elimina',
         ],
         'save' => [
             'icon' => 'save',
-            'label' => 'save',
+            'label' => 'Salva',
         ],
         'view' => [
             'icon' => 'view',
@@ -250,28 +250,28 @@ return [
             'icon' => 'edit',
         ],
         'applyTableColumnManager' => [
-            'label' => 'applyTableColumnManager',
+            'label' => 'Applica colonne',
         ],
         'openColumnManager' => [
-            'label' => 'openColumnManager',
+            'label' => 'Colonne',
         ],
         'resetColumnManager' => [
-            'label' => 'resetColumnManager',
+            'label' => 'Ripristina colonne',
         ],
         'cancel' => [
-            'label' => 'cancel',
+            'label' => 'Annulla',
         ],
         'applyFilters' => [
-            'label' => 'applyFilters',
+            'label' => 'Applica filtri',
         ],
         'resetFilters' => [
-            'label' => 'resetFilters',
+            'label' => 'Azzera filtri',
         ],
         'openFilters' => [
-            'label' => 'openFilters',
+            'label' => 'Filtri',
         ],
         'reorderRecords' => [
-            'label' => 'reorderRecords',
+            'label' => 'Riordina',
         ],
     ],
     'messages' => [
@@ -292,8 +292,8 @@ return [
         'spam' => 'Segnalata come spam',
     ],
     'model' => [
-        'label' => 'mail template.model',
+        'label' => 'Modello email',
     ],
-    'label' => 'Template email',
-    'plural_label' => 'Template email',
+    'label' => 'Modello email',
+    'plural_label' => 'Modelli email',
 ];

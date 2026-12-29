@@ -7,8 +7,8 @@ tags: [adr, notify, mailjet, eventi, agnostico]
 created: 2026-11-24
 updated: 2026-11-26
 related:
-  - ../contracts/handle-mailjet-events-action.md
-  - ../email/mailjet.md
+  - ../contracts/mail.md
+  - ../dominio/email/mailjet.md
 qmd: "mail delivery outcomes are events esiti"
 decision-makers: [team back office]
 ---
@@ -20,7 +20,7 @@ decision-makers: [team back office]
 - Un esito (consegnata, rimbalzata, spam, disiscrizione) ha senso solo nel dominio del progetto: un cliente con email non valida, una
   prenotazione la cui conferma non è arrivata.
 - Notify è condiviso tra progetti e non conosce quei modelli. `X-MJ-CustomID` e `X-MJ-EventPayload`, impostati dal Mailable, tornano
-  uguali nel webhook (`docs/email/mailjet.md`).
+  uguali nel webhook (`docs/dominio/email/mailjet.md`).
 - Domanda: dove finisce un esito ricevuto dal fornitore?
 
 ## Driver della decisione

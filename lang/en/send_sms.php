@@ -11,10 +11,10 @@ return [
         'name' => 'Invio SMS',
         'plural' => 'Invio SMS',
         'group' => [
-            'name' => 'Notifications',
+            'name' => 'Channels',
             'description' => 'Manage sending SMS notifications',
         ],
-        'label' => 'Invio SMS',
+        'label' => 'SMS',
         'icon' => 'heroicon-o-device-phone-mobile',
         'sort' => '15',
     ],
@@ -105,11 +105,11 @@ return [
         'error' => 'An error occurred while sending the SMS',
         'confirmation' => 'Are you sure you want to send this SMS?',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'SMS send test',
+    'plural_label' => 'SMS send test',
     'sections' => [
         'page' => [
-            'title' => 'SMS Sending Test',
+            'title' => 'Test message',
             'description' => 'Use this form to test sending SMS messages through different providers.',
         ],
     ],
@@ -129,4 +129,5 @@ return [
             'title' => 'SMS sending failed',
         ],
     ],
+    'title' => 'SMS send test',
 ];

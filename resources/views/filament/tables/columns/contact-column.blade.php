@@ -29,7 +29,7 @@ declare(strict_types=1);
 @endphp
 
 @if(empty($contacts))
-    <span class="text-gray-400 text-sm italic" role="status" aria-label="{{ __('notify::columns.contact.empty_state') }}">
+    <span class="text-gray-600 dark:text-gray-400 text-sm italic" role="status" aria-label="{{ __('notify::columns.contact.empty_state') }}">
         {{ __('notify::columns.contact.empty_state') }}
     </span>
 @else

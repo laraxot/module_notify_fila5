@@ -5,9 +5,9 @@ declare(strict_types=1);
 return [
     'fields' => [
         'template_id' => [
-            'label' => 'Template',
+            'label' => 'Modello',
             'placeholder' => 'Seleziona un template',
-            'helper_text' => 'Template di notifica usato per l\'invio, se presente',
+            'helper_text' => "Modello di notifica usato per l'invio, se presente",
         ],
         'notifiable_type' => [
             'label' => 'Tipo destinatario',
@@ -43,9 +43,9 @@ return [
             'helper_text' => 'Metadati tecnici del provider di invio',
         ],
         'tenant_id' => [
-            'label' => 'Tenant',
-            'placeholder' => 'ID tenant',
-            'helper_text' => 'Tenant proprietario del log',
+            'label' => 'Gestore',
+            'placeholder' => 'Identificativo del gestore',
+            'helper_text' => "Gestore a cui appartiene l'invio",
         ],
         'sent_at' => [
             'label' => 'Inviata il',
@@ -61,6 +61,24 @@ return [
         ],
         'clicked_at' => [
             'label' => 'Cliccata il',
+        ],
+    ],
+    'sections' => [
+        'recipient' => [
+            'heading' => 'Destinatario',
+            'description' => 'A chi è stato mandato il messaggio e con quale modello.',
+        ],
+        'delivery' => [
+            'heading' => 'Consegna',
+            'description' => "Canale usato, stato dell'invio e risposta del fornitore.",
+        ],
+        'timeline' => [
+            'heading' => 'Date',
+            'description' => 'Quando il messaggio è partito, arrivato, fallito, aperto o cliccato.',
+        ],
+        'technical' => [
+            'heading' => 'Dati tecnici',
+            'description' => 'Contenuto inviato e metadati, per le verifiche.',
         ],
     ],
 ];

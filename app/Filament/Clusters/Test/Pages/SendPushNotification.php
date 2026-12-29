@@ -71,7 +71,12 @@ class SendPushNotification extends XotBasePage
             'title' => TextInput::make('title')->required()->maxLength(100),
             'body' => Textarea::make('body')->required()->rows(3),
             'notification_type' => Select::make('notification_type')
-                ->options(['message' => 'Message', 'alert' => 'Alert', 'reminder' => 'Reminder', 'update' => 'Update'])
+                ->options([
+                    'message' => __('notify::send_push_notification.options.notification_type.message'),
+                    'alert' => __('notify::send_push_notification.options.notification_type.alert'),
+                    'reminder' => __('notify::send_push_notification.options.notification_type.reminder'),
+                    'update' => __('notify::send_push_notification.options.notification_type.update'),
+                ])
                 ->required(),
             'image_url' => TextInput::make('image_url')->url(),
             'high_priority' => Toggle::make('high_priority'),

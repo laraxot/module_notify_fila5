@@ -18,13 +18,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -32,13 +32,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Slack Notification',
+            'label' => 'Crea Slack notification',
         ],
         'edit' => [
-            'label' => 'Modifica Slack Notification',
+            'label' => 'Modifica Slack notification',
         ],
         'delete' => [
-            'label' => 'Elimina Slack Notification',
+            'label' => 'Elimina Slack notification',
         ],
         'save' => [
             'icon' => 'save',

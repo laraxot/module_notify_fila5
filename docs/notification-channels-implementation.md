@@ -161,8 +161,8 @@ L'implementazione dei canali di notifica  segue un'architettura coerente e ben s
 
 ## Collegamenti a Documentazione Correlata
 - [Modulo di Notifica](./index.md)
-- [Panoramica dell'Architettura](./architecture.md)
-- [Modelli di Email](./email-templates-2.md)
-- [Implementazione SMS](./sms-implementation-2.md)
+- [Panoramica dell'Architettura](wiki/argomenti/architettura.md#architecture-b82bfe7e81)
+- [Modelli di Email](wiki/argomenti/email.md#email-templates-2-6097cf1611)
+- [Implementazione SMS](wiki/argomenti/sms.md#sms-implementation-2-6d46114bc3)
 - [Risoluzione dei Problemi](wiki/reference/raccolta-interfaccia.md#troubleshooting-4fdfa57f3f)
 

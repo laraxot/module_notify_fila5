@@ -1,0 +1,262 @@
+{
+  "module": "Notify",
+  "note": "Istanza di prova locale con dati sintetici (nomi e indirizzi example.test); invii reali bloccati. Rigenerare con bin/capture-manuals.cjs Notify.",
+  "shots": [
+    {
+      "name": "notify-login",
+      "path": "/notify/admin/login",
+      "caption": "Pagina di accesso",
+      "auth": false,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:43:05.554Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 32968,
+        "sha256": "aac2f25857b39ce1df07a5dc9210aceb893850852c13ff2c44610ffb2fc34501"
+      }
+    },
+    {
+      "name": "notify-dashboard",
+      "path": "/notify/admin",
+      "caption": "Pagina iniziale del pannello",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:43:09.954Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 89430,
+        "sha256": "26f19b5ff4f77823c0f76aeb459cf203bbcd13ab578937bdcf37cd8572b9ee91"
+      }
+    },
+    {
+      "name": "notify-mail-templates",
+      "path": "/notify/admin/mail-templates",
+      "caption": "Elenco dei modelli email",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:43:12.413Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 88188,
+        "sha256": "ea22b39e52c2e681651d1d7368296364c7cc3bed82d8f00de2bf5553e4bb09a5"
+      }
+    },
+    {
+      "name": "notify-mail-template-modifica",
+      "path": "/notify/admin/mail-templates/{first}/edit",
+      "caption": "Modifica di un modello email",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:43:16.087Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 103892,
+        "sha256": "2a44c66b4df4fae14137086f4b97aa69e253b330cbeff9a9b4b088eac0001f98"
+      }
+    },
+    {
+      "name": "notify-contatti",
+      "path": "/notify/admin/contacts",
+      "caption": "Elenco dei contatti",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:43:18.542Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 94486,
+        "sha256": "90ceaf1fbf63c6d4c8aa6c39475ba9e11b94a490b6bd913d58b7bbb4f1ad5103"
+      }
+    },
+    {
+      "name": "notify-temi",
+      "path": "/notify/admin/notify-themes",
+      "caption": "Elenco dei temi di notifica",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:43:20.774Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 88760,
+        "sha256": "3271f2ca1a806615cb27adefaeb101539502a4e5ff88d3e2ca94c7926ca302d9"
+      }
+    },
+    {
+      "name": "notify-tema-crea",
+      "path": "/notify/admin/notify-themes/create",
+      "caption": "Creazione di un tema di notifica",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:43:23.893Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 132470,
+        "sha256": "b27079742171fe376ea1678c6daa2e5153e4beb8f56e2550f0bbab0af6d8ed4d"
+      }
+    },
+    {
+      "name": "notify-modelli-notifica",
+      "path": "/notify/admin/notification-templates",
+      "caption": "Elenco dei modelli di notifica",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:43:26.303Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 103712,
+        "sha256": "1144212dcdbb99010bae613e82e368fddf8cab81c363ab2c771705ede6c5621a"
+      }
+    },
+    {
+      "name": "notify-modello-notifica-crea",
+      "path": "/notify/admin/notification-templates/create",
+      "caption": "Creazione di un modello di notifica",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:43:29.449Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 142352,
+        "sha256": "ccf7e43ecb4cb708b2214e29ad1bea2420735bf5f243bca2066a4c3b259b0f2b"
+      }
+    },
+    {
+      "name": "notify-modello-notifica-anteprima",
+      "path": "/notify/admin/notification-templates/{first}/preview",
+      "caption": "Anteprima di un modello di notifica",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:43:32.864Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 81888,
+        "sha256": "fe7d0eb8737b3c979daef68d6df101f2b0a54edab647c1e1ea1287a7855c2a56"
+      }
+    },
+    {
+      "name": "notify-notifiche",
+      "path": "/notify/admin/notifications",
+      "caption": "Elenco delle notifiche",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:43:35.211Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 85356,
+        "sha256": "28a39f597109580123926d88091459ef15edf71d5fa7d4aabceda0eb395cf843"
+      }
+    },
+    {
+      "name": "notify-notifica-dettaglio",
+      "path": "/notify/admin/notifications/{first}",
+      "caption": "Dettaglio di una notifica",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:43:38.487Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 109786,
+        "sha256": "3b9bb904bffd531bfe778b1ebc8c2145b6428835085ca9f2f97c8fdc5b36f83b"
+      }
+    },
+    {
+      "name": "notify-registro-invii",
+      "path": "/notify/admin/notification-logs",
+      "caption": "Registro invii",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:49:48.759Z",
+        "status": 200,
+        "commit": "61c329d611",
+        "viewport": "1440x900@2",
+        "bytes": 92892,
+        "sha256": "7d957426ec88cb1a0ff614d87502b0132fd830dacddf61aefc8d70f96ae0935f"
+      }
+    },
+    {
+      "name": "notify-registro-dettaglio",
+      "path": "/notify/admin/notification-logs/{first}",
+      "caption": "Dettaglio di un invio registrato",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:49:51.897Z",
+        "status": 200,
+        "commit": "61c329d611",
+        "viewport": "1440x900@2",
+        "bytes": 85714,
+        "sha256": "9fad7d055dc61a1af138e8634b522f58d8443bc30709e80a4c2e60ef83af6e96"
+      }
+    },
+    {
+      "name": "notify-prova-email",
+      "path": "/notify/admin/test/send-email",
+      "caption": "Prova di invio email",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:43:46.691Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 126162,
+        "sha256": "7658e2a91b0b195128fdc16b0bb95f76d53eb6090cf7c86c9c4479353f706a7b"
+      }
+    },
+    {
+      "name": "notify-prova-sms",
+      "path": "/notify/admin/test/send-sms",
+      "caption": "Prova di invio SMS",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:43:49.011Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 104980,
+        "sha256": "034743db31abfd36ea6e62a072fa588a95863e7d6e36191133e9ad696838439f"
+      }
+    }
+  ]
+}

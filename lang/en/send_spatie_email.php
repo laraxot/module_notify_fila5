@@ -34,13 +34,7 @@ return [
     'actions' => [
         'emailFormActions' => [
             'icon' => 'emailFormActions',
-            'label' => 'emailFormActions',
-        ],
-        'logout' => [
-            'icon' => 'logout',
-        ],
-        'profile' => [
-            'icon' => 'profile',
+            'label' => 'Email Form Actions',
         ],
         'save' => [
             'icon' => 'save',

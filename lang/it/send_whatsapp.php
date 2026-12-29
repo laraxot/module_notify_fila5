@@ -11,10 +11,10 @@ return [
         'name' => 'Invio WhatsApp',
         'plural' => 'Invio WhatsApp',
         'group' => [
-            'name' => 'Notifiche',
+            'name' => 'Canali',
             'description' => 'Gestione dell\'invio di notifiche WhatsApp',
         ],
-        'label' => 'Invio WhatsApp',
+        'label' => 'WhatsApp',
         'icon' => 'heroicon-o-paper-airplane',
         'sort' => 20,
     ],
@@ -47,12 +47,13 @@ return [
         'error' => 'Si è verificato un errore durante l\'invio del messaggio WhatsApp',
         'confirmation' => 'Sei sicuro di voler inviare questo messaggio WhatsApp?',
     ],
-    'label' => 'Send Whatsapp',
-    'plural_label' => 'Send Whatsapp (Plurale)',
+    'label' => 'Prova invio WhatsApp',
+    'plural_label' => 'Prova invio WhatsApp',
     'sections' => [
         'page' => [
-            'title' => 'Test Invio WhatsApp',
-            'description' => 'Utilizza questo form per testare l\'invio di messaggi WhatsApp tramite diversi provider.',
+            'title' => 'Messaggio di prova',
+            'description' => 'Manda un solo messaggio al numero indicato, per controllare che il fornitore funzioni.',
         ],
     ],
+    'title' => 'Prova invio WhatsApp',
 ];

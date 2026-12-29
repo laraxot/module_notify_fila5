@@ -4,25 +4,25 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'label' => 'Invio Slack',
-        'group' => 'Test',
+        'label' => 'Slack',
+        'group' => 'Canali',
         'icon' => 'heroicon-o-hashtag',
     ],
-    'label' => 'Invio Slack',
+    'label' => 'Prova invio Slack',
     'sections' => [
         'page' => [
-            'title' => 'Test Invio Slack',
-            'description' => 'Messaggio di prova via Incoming Webhook (URL digitato) oppure bot token di services.slack.notifications.',
+            'title' => 'Messaggio di prova',
+            'description' => "Manda un solo messaggio a un canale Slack, con un webhook o con l'accesso già configurato.",
         ],
     ],
     'fields' => [
         'webhook_url' => [
-            'label' => 'Webhook URL',
-            'helper_text' => 'Incoming Webhook di Slack. Vuoto = bot token di config.',
+            'label' => 'Indirizzo del webhook',
+            'helper_text' => 'Webhook in entrata di Slack. Vuoto = accesso già configurato.',
         ],
         'channel' => [
             'label' => 'Canale',
-            'helper_text' => 'Solo con il bot token, es. #notifiche.',
+            'helper_text' => 'Serve solo senza webhook, es. #notifiche.',
         ],
         'text' => [
             'label' => 'Testo',
@@ -37,4 +37,6 @@ return [
             'label' => 'hidePassword',
         ],
     ],
+    'title' => 'Prova invio Slack',
+    'plural_label' => 'Prova invio Slack',
 ];

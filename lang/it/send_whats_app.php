@@ -5,13 +5,13 @@ declare(strict_types=1);
 return [
     'navigation' => [
         'label' => 'WhatsApp',
-        'group' => 'Notify',
+        'group' => 'Canali',
         'icon' => 'heroicon-o-chat-bubble-oval-left-ellipsis',
         'sort' => 10,
     ],
     'fields' => [
         'phone_number' => [
-            'label' => 'Numero Telefono',
+            'label' => 'Numero telefono',
             'placeholder' => 'Inserisci numero WhatsApp',
             'helper_text' => 'Numero di telefono per l\'invio WhatsApp',
             'tooltip' => '',
@@ -33,16 +33,16 @@ return [
             'description' => '',
         ],
         'recipient' => [
-            'label' => 'recipient',
+            'label' => 'Destinatario',
         ],
         'driver' => [
-            'label' => 'driver',
+            'label' => 'Fornitore',
         ],
         'from' => [
-            'label' => 'from',
+            'label' => 'Mittente',
         ],
         'body' => [
-            'label' => 'body',
+            'label' => 'Testo',
         ],
     ],
     'actions' => [
@@ -68,6 +68,7 @@ return [
             'icon' => 'reorder',
         ],
     ],
-    'label' => 'Send Whats App',
-    'plural_label' => 'Send Whats App (Plurale)',
+    'label' => 'Prova invio WhatsApp',
+    'plural_label' => 'Prova invio WhatsApp',
+    'title' => 'Prova invio WhatsApp',
 ];

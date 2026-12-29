@@ -13,9 +13,9 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Invia email tramite engine Duocircle (WIP).
  *
- * @see docs/contracts/send-duocircle-mail-action.md
+ * @see docs/contracts/mail.md
  *
- * @contract docs/contracts/send-duocircle-mail-action.md
+ * @contract docs/contracts/mail.md
  */
 class SendDuocircleMailAction
 {

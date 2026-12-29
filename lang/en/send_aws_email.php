@@ -68,17 +68,11 @@ return [
             'error' => 'Error while sending the email',
             'confirmation' => 'The email will be sent immediately',
         ],
-        'logout' => [
-            'icon' => 'logout',
-        ],
         'sendEmail' => [
             'icon' => 'sendEmail',
         ],
         'save' => [
             'icon' => 'save',
-        ],
-        'profile' => [
-            'icon' => 'profile',
         ],
     ],
     'messages' => [

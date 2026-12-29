@@ -39,13 +39,28 @@ return [
             'label' => 'layout',
         ],
         'view' => [
-            'label' => 'view',
+            'label' => 'Visualizza',
         ],
         'edit' => [
-            'label' => 'edit',
+            'label' => 'Modifica',
         ],
         'delete' => [
-            'label' => 'delete',
+            'label' => 'Elimina',
         ],
+    ],
+    'table' => [
+        'empty_heading' => 'Nessun invio registrato',
+        'empty_description' => 'Non ci sono notifiche inviate da mostrare: rimuovi i filtri attivi o attendi il primo invio.',
+    ],
+    'filters' => [
+        'channel' => [
+            'label' => 'Canale',
+        ],
+        'status' => [
+            'label' => 'Stato',
+        ],
+    ],
+    'navigation' => [
+        'icon' => 'heroicon-o-clipboard-document-list',
     ],
 ];

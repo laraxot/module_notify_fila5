@@ -14,13 +14,13 @@ return [
         ],
         'delete' => [
             'icon' => 'delete',
-            'label' => 'delete',
+            'label' => 'Elimina',
         ],
         'view' => [
-            'label' => 'view',
+            'label' => 'Visualizza',
         ],
         'edit' => [
-            'label' => 'edit',
+            'label' => 'Modifica',
         ],
     ],
     'fields' => [
@@ -51,5 +51,23 @@ return [
         'id' => [
             'label' => 'ID',
         ],
+    ],
+    'table' => [
+        'empty_heading' => 'Nessun modello di notifica',
+        'empty_description' => 'Non ci sono modelli di notifica da mostrare: crea il primo modello o rimuovi i filtri attivi.',
+    ],
+    'filters' => [
+        'type' => [
+            'label' => 'Tipo',
+        ],
+        'category' => [
+            'label' => 'Categoria',
+        ],
+        'is_active' => [
+            'label' => 'Attivo',
+        ],
+    ],
+    'navigation' => [
+        'icon' => 'heroicon-o-bell-alert',
     ],
 ];

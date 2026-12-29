@@ -22,7 +22,7 @@ use Spatie\Translatable\HasTranslations;
 /**
  * Database-backed template consumed by Spatie's mail-template mailable.
  *
- * @see Modules/Notify/docs/contracts/get-mail-layout-action.md
+ * @see Modules/Notify/docs/contracts/mail.md
  *
  * @property-read list<string> $translatable_columns_from
  * @property-read array<string, mixed> $variables

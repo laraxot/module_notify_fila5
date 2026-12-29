@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'group' => 'Sistema',
-        'label' => 'Contatti Notifiche',
+        'group' => 'Notifiche',
+        'label' => 'Contatti',
         'icon' => 'notify-contacts-animated',
         'sort' => 49,
         'description' => 'Gestione dei contatti per l\'invio delle notifiche',
@@ -136,34 +136,34 @@ return [
             'description' => '',
         ],
         'contact_type' => [
-            'label' => 'contact_type',
+            'label' => 'Tipo di contatto',
         ],
         'value' => [
-            'label' => 'value',
+            'label' => 'Valore',
         ],
         'first_name' => [
-            'label' => 'first_name',
+            'label' => 'Nome',
         ],
         'last_name' => [
-            'label' => 'last_name',
+            'label' => 'Cognome',
         ],
         'user_id' => [
-            'label' => 'user_id',
+            'label' => 'Utente',
         ],
         'verified_at' => [
-            'label' => 'verified_at',
+            'label' => 'Verificato il',
         ],
         'created_at' => [
-            'label' => 'created_at',
+            'label' => 'Creato il',
         ],
         'updated_at' => [
-            'label' => 'updated_at',
+            'label' => 'Aggiornato il',
         ],
         'active' => [
-            'label' => 'active',
+            'label' => 'Attivo',
         ],
         'inactive' => [
-            'label' => 'inactive',
+            'label' => 'Non attivo',
         ],
     ],
     'actions' => [
@@ -207,13 +207,13 @@ return [
         ],
         'delete' => [
             'icon' => 'delete',
-            'label' => 'delete',
+            'label' => 'Elimina',
         ],
         'view' => [
-            'label' => 'view',
+            'label' => 'Visualizza',
         ],
         'edit' => [
-            'label' => 'edit',
+            'label' => 'Modifica',
         ],
     ],
     'messages' => [
@@ -243,6 +243,12 @@ return [
         ],
     ],
     'filters' => [
+        'contact_type' => [
+            'label' => 'Tipo di contatto',
+        ],
+        'verified_at' => [
+            'label' => 'Verificato',
+        ],
         'group' => [
             'label' => 'Gruppo',
             'tooltip' => 'Filtra per gruppo di appartenenza',
@@ -260,6 +266,10 @@ return [
             'tooltip' => 'Filtra per data ultima notifica',
         ],
     ],
-    'label' => 'Contacts',
-    'plural_label' => 'Contacts (Plurale)',
+    'label' => 'Contatto',
+    'plural_label' => 'Contatti',
+    'table' => [
+        'empty_heading' => 'Nessun contatto',
+        'empty_description' => 'Non ci sono contatti da mostrare: crea il primo contatto o rimuovi i filtri attivi.',
+    ],
 ];

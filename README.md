@@ -27,8 +27,8 @@ Il modulo chiamante decide quando notificare e cosa comunicare. Notify gestisce 
 Il modulo vive in `laravel/Modules/Notify`. Controlla [dipendenze e provider](module.json), [pacchetti Composer](composer.json) e attivazione con `php artisan module:list` da `laravel/`. User gestisce i destinatari, Media gli allegati e Tenant la configurazione per cliente. Le Actions di consegna e le pagine di amministrazione Filament seguono i contratti Laraxot.
 
 - [Indice tecnico](docs/wiki/reference/raccolta-funzionalita.md#00-index-047232544f) e [canali](docs/wiki/reference/raccolta-funzionalita.md#notification-channels-implementation-b940b0b8cc)
-- [Contratti delle Actions](docs/contracts/) e [decisioni](docs/adr/)
-- [Storie BMAD](docs/stories/) e [wiki](docs/wiki/)
+- [Contratti delle Actions](../../../docs/architettura/contracts/) e [decisioni](../../../docs/architettura/adr/)
+- [Storie BMAD](../../../docs/progetto/stories/) e [wiki](docs/wiki/)
 - [Controlli prima di proporre modifiche](docs/wiki/reference/raccolta-funzionalita.md#contributing-notify-d8296fceee)
 
 I test con provider simulati verificano il comportamento locale. Consegna esterna, code e tentativi automatici richiedono una verifica separata nell’ambiente ospite.

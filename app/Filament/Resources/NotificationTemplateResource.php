@@ -6,12 +6,16 @@ namespace Modules\Notify\Filament\Resources;
 
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
+use Modules\Lang\Filament\Resources\LangBaseResource;
 use Modules\Notify\Filament\Resources\NotificationTemplateResource\Pages\PreviewNotificationTemplate;
 use Modules\Notify\Models\NotificationTemplate;
 use Modules\Xot\Actions\User\ScopeRecordsToViewerAction;
-use Modules\Xot\Filament\Resources\XotBaseResource;
 
-class NotificationTemplateResource extends XotBaseResource
+/**
+ * Modelli di notifica: oggetto e corpo sono tradotti, quindi le pagine sono quelle di LangBase*.
+ * Con le pagine semplici la modifica mostrava «[object Object]» al posto dei testi, e il salvataggio li perdeva.
+ */
+class NotificationTemplateResource extends LangBaseResource
 {
     protected static ?string $model = NotificationTemplate::class;
 

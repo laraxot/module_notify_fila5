@@ -9,8 +9,8 @@ return [
     'navigation' => [
         'name' => 'contatto',
         'plural' => 'contatti',
-        'group' => 'Sistema',
-        'label' => 'Contatto',
+        'group' => 'Notifiche',
+        'label' => 'Contatti',
         'sort' => 49,
         'icon' => 'notify-contact-animated',
         'description' => 'Gestione del singolo contatto per le notifiche',
@@ -141,7 +141,7 @@ return [
             'description' => '',
         ],
         'isActive' => [
-            'label' => 'isActive',
+            'label' => 'Attivo',
         ],
     ],
     'actions' => [
@@ -177,7 +177,7 @@ return [
         ],
         'createAnother' => [
             'icon' => 'createAnother',
-            'label' => 'createAnother',
+            'label' => 'Crea e aggiungi un altro',
         ],
         'save' => [
             'icon' => 'save',
@@ -196,33 +196,33 @@ return [
         ],
         'applyFilters' => [
             'icon' => 'applyFilters',
-            'label' => 'applyFilters',
+            'label' => 'Applica filtri',
         ],
         'openFilters' => [
             'icon' => 'openFilters',
         ],
         'resetFilters' => [
             'icon' => 'resetFilters',
-            'label' => 'resetFilters',
+            'label' => 'Azzera filtri',
         ],
         'applyTableColumnManager' => [
             'icon' => 'applyTableColumnManager',
-            'label' => 'applyTableColumnManager',
+            'label' => 'Applica colonne',
         ],
         'openColumnManager' => [
             'icon' => 'openColumnManager',
-            'label' => 'openColumnManager',
+            'label' => 'Colonne',
         ],
         'resetColumnManager' => [
             'icon' => 'resetColumnManager',
-            'label' => 'resetColumnManager',
+            'label' => 'Ripristina colonne',
         ],
         'reorderRecords' => [
             'icon' => 'reorderRecords',
-            'label' => 'reorderRecords',
+            'label' => 'Riordina',
         ],
         'cancel' => [
-            'label' => 'cancel',
+            'label' => 'Annulla',
         ],
     ],
     'messages' => [
@@ -255,6 +255,6 @@ return [
             'message' => 'Impossibile verificare il contatto: :error',
         ],
     ],
-    'label' => 'Contact',
-    'plural_label' => 'Contact (Plurale)',
+    'label' => 'Contatto',
+    'plural_label' => 'Contatti',
 ];

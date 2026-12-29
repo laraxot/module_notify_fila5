@@ -17,9 +17,9 @@ use function Safe\tempnam;
 use function Safe\unlink;
 
 /**
- * @see docs/contracts/send-gammu-sms-action.md
+ * @see docs/contracts/sms.md
  *
- * @contract docs/contracts/send-gammu-sms-action.md
+ * @contract docs/contracts/sms.md
  */
 final class SendGammuSMSAction implements SmsActionContract
 {
@@ -29,7 +29,7 @@ final class SendGammuSMSAction implements SmsActionContract
 
     private GammuData $gammuData;
 
-    /** @var array{status_code?: int|null, status_txt?: string} */
+    /** @var array{status_code?: int|null, status_txt?: string, success?: bool} */
     private array $vars = [];
 
     /**
@@ -58,7 +58,7 @@ final class SendGammuSMSAction implements SmsActionContract
      * Execute the action.
      *
      * @param  SmsData  $smsData  I dati del messaggio SMS
-     * @return array{status_code: int|null, status_txt: string} Risultato dell'operazione
+     * @return array{status_code: int|null, status_txt: string, success: bool} Risultato dell'operazione
      *
      * @throws Exception In caso di errore durante l'invio
      */
@@ -103,6 +103,8 @@ final class SendGammuSMSAction implements SmsActionContract
 
             $this->vars['status_code'] = $process->getExitCode();
             $this->vars['status_txt'] = $process->getOutput();
+            // `status_code` qui e' il codice di uscita del comando (0 = riuscito), non uno status HTTP.
+            $this->vars['success'] = true;
 
             return $this->vars;
         } catch (Exception $exception) {

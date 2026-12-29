@@ -15,8 +15,10 @@ discussions:
 
 # Wiki Notify
 
-- [Contratti del modulo](concepts/index.md) per destinatari, selezione del provider SMS e slug dei modelli email.
-- [Schema delle notifiche](concepts/notifications-database-contract.md) per le connessioni `xot` e `user`.
+**Da leggere per prima: [Notify in breve](sintesi.md)**, con decisioni, regole e contratti in una pagina.
+
+- [Contratti del modulo](reference/raccolta-conoscenza.md#index-8b9cfb3d76) per destinatari, selezione del provider SMS e slug dei modelli email.
+- [Schema delle notifiche](concepts/notifications-database-contract.md) sulla connessione `user`.
 - [Decisione sui log delle notifiche](decisions/notification-logs-migration-consolidation.md).
 - [Contratti delle azioni](../contracts/index.md).
 - [Registro delle verifiche](log.md).
@@ -28,153 +30,44 @@ Per i controlli trasversali consultare la [wiki di progetto](../../../../../docs
 Per la ricerca locale nella collezione Notify, se configurata, usare
 `qmd search "notifiable_id" -c mod-notify`.
 
-## Catalogo della wiki (aprile-maggio 2026)
+<!-- pagine:inizio -->
 
-### AI / second brain
+## Pagine per argomento
 
-- [hackernoon-ai-coding-tips-fixcity-map](../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md)
-- [bmad/architecture](../../../../docs/wiki/bmad/architecture.md)
-- [frontmatter + GitHub](../../../../docs/wiki/rules/wiki-markdown-frontmatter-mandatory.md)
-- [ai-harness-module-discipline](../../docs/wiki/concepts/ai-harness-module-discipline.md)
-- [second-brain-local-discipline](reference/raccolta-conoscenza.md#second-brain-local-discipline-3dfc91984d) → canon Xot
+- [Agenti AI](argomenti/agenti-ai.md): 18 documenti
+- [Altri argomenti](argomenti/altri-argomenti.md): 17 documenti
+- [Architettura e principi](argomenti/architettura.md): 6 documenti
+- [Dati, modelli e migrazioni](argomenti/dati.md): 3 documenti
+- [Documentazione, wiki e strumenti per agenti, parte 1](argomenti/documentazione-e-agenti-1.md): 62 documenti
+- [Documentazione, wiki e strumenti per agenti, parte 2](argomenti/documentazione-e-agenti-2.md): 77 documenti
+- [Documentazione, wiki e strumenti per agenti, parte 3](argomenti/documentazione-e-agenti-3.md): 34 documenti
+- [Email e modelli di messaggio](argomenti/email.md): 52 documenti
+- [Errori risolti](argomenti/errori-risolti.md): 17 documenti
+- [Filament](argomenti/filament.md): 21 documenti
+- [Git, sincronizzazione e conflitti](argomenti/git-e-conflitti.md): 16 documenti
+- [Integrazioni e API](argomenti/integrazioni.md): 6 documenti
+- [Interfaccia, componenti e temi](argomenti/interfaccia.md): 3 documenti
+- [Materiale di altri progetti](argomenti/materiale-altri-progetti.md): 22 documenti
+- [Notifiche](argomenti/notifiche.md): 11 documenti
+- [Prestazioni](argomenti/prestazioni.md): 3 documenti
+- [Prodotto e roadmap](argomenti/prodotto-e-roadmap.md): 56 documenti
+- [Progetto](argomenti/progetto.md): 9 documenti
+- [Qualità del codice](argomenti/qualita-del-codice.md): 56 documenti
+- [Sicurezza e privacy](argomenti/sicurezza-e-privacy.md): 3 documenti
+- [SMS](argomenti/sms.md): 23 documenti
+- [Story aperte](argomenti/storie-aperte.md): 60 documenti
+- [Story concluse](argomenti/storie-concluse.md): 9 documenti
+- [Test](argomenti/test.md): 2 documenti
+- [Traduzioni e lingue](argomenti/traduzioni.md): 7 documenti
+- [WhatsApp, Telegram e push](argomenti/whatsapp-telegram-push.md): 5 documenti
 
-> Status: bootstrap
-> Updated: 2026-04-15
+## Raccolte dei documenti storici
 
-This file indexes the compiled wiki in `docs/wiki/`. It is not a mirror of the whole `docs/` tree.
+- [Architettura](reference/raccolta-architettura.md): 359 documenti
+- [Conoscenza](reference/raccolta-conoscenza.md): 666 documenti
+- [Funzionalita](reference/raccolta-funzionalita.md): 1054 documenti
+- [Interfaccia](reference/raccolta-interfaccia.md): 522 documenti
+- [Storie e requisiti](reference/raccolta-storie-e-requisiti.md): 541 documenti
+- [Strumenti](reference/raccolta-strumenti.md): 365 documenti
 
-### Governance
-
-- [README.md](./README.md): workflow and directory rules
-- [log.md](./log.md): chronological operations log
-- [Karpathy adoption — root](../project/karpathy-llm-wiki-adoption.md): pattern originale, mapping globale
-- [Karpathy adoption — moduli/temi](../project/llm-wiki-module-adoption.md): mapping docs/=raw, docs/wiki/=wiki per ogni modulo/tema
-- [QMD local docs search](../project/qmd-local-docs-search.md): ricerca locale BM25 + vector
-
-### Tools
-
-#### QMD Search
-QMD è configurato per ricerca locale su tutto il corpus markdown (14.177+ file indicizzati):
-
-| Collezione | Path | Files | Descrizione |
-|------------|------|-------|-------------|
-| `root-docs` | `docs/` | 710 | Documentazione root progetto |
-| `mod-quaeris` | `Modules/Quaeris/docs/` | 83 | Survey, questionari, report |
-| `mod-xot` | `Modules/Xot/docs/` | 4409 | Core framework, modelli base |
-| `mod-cms` | `Modules/Cms/docs/` | 711 | Gestione contenuti, pagine |
-| `mod-user` | `Modules/User/docs/` | 1952 | Auth, profili, ruoli |
-| `mod-geo` | `Modules/Geo/docs/` | 562 | Mappe, indirizzi |
-| `mod-ui` | `Modules/UI/docs/` | 472 | Componenti interfaccia |
-| `mod-ai` | `Modules/AI/docs/` | 84 | LLM, AI integration |
-| `mod-lang` | `Modules/Lang/docs/` | 761 | Traduzioni |
-| `mod-notify` | `Modules/Notify/docs/` | 827 | Notifiche |
-| `mod-activity` | `Modules/Activity/docs/` | 430 | Log attività |
-| `mod-tenant` | `Modules/Tenant/docs/` | 231 | Multi-tenancy |
-| `mod-media` | `Modules/Media/docs/` | 252 | Gestione file |
-| `mod-blog` | `Modules/Blog/docs/` | 63 | Articoli, post |
-| `mod-gdpr` | `Modules/Gdpr/docs/` | 170 | Privacy, GDPR |
-| `mod-job` | `Modules/Job/docs/` | 176 | Code lavoro |
-| `mod-comment` | `Modules/Comment/docs/` | 35 | Commenti |
-| `mod-seo` | `Modules/Seo/docs/` | 91 | SEO |
-| `mod-rating` | `Modules/Rating/docs/` | 49 | Valutazioni |
-| `theme-sixteen` | `Themes/Sixteen/docs/` | 964 | Design Comuni Italia |
-| `theme-twentyone` | `Themes/TwentyOne/docs/` | 185 | Tema alternativo |
-| `bashscripts` | `bashscripts/docs/` | 642 | Script, automazione |
-| `agents-docs` | `.agents/docs/` | 332 | Istruzioni AI agents |
-
-**MCP Plugin**: `qmd@qmd` (installato in Claude Code via plugin)
-
-```bash
-# Ricerca keyword (BM25, veloce ~30ms)
-## AI / second brain
-
-- [hackernoon-ai-coding-tips-fixcity-map](../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md)
-- [bmad/architecture](../../../../docs/wiki/bmad/architecture.md)
-- [frontmatter + GitHub](../../../../docs/wiki/rules/wiki-markdown-frontmatter-mandatory.md)
-- [ai-harness-module-discipline](../../docs/wiki/concepts/ai-harness-module-discipline.md)
-- [second-brain-local-discipline](./concepts/second-brain-local-discipline.md) → canon Xot
-
-qmd search "wizard questionario" -c mod-quaeris -n 5
-
-# Ricerca semantica (vector, ~2s)
-qmd vsearch "come creare un questionario" -c mod-quaeris
-
-# Ricerca ibrida + reranking (migliore qualità, ~10s)
-qmd query "architettura moduli Laravel" -n 10
-
-# Ricerca in una specifica collezione
-qmd search "Bootstrap Italia header" -c theme-sixteen
-
-# Re-indicizza dopo modifiche
-qmd update
-```
-
-### Concepts
-
-- [llm-wiki-governance](./concepts/llm-wiki-governance.md): repository mapping, ingest/query/lint, and source-of-truth rules
-- [phpstan-central-config-rule](./concepts/phpstan-central-config-rule.md): always run module PHPStan via `laravel/phpstan.neon`, never via module-local config
-
-### Modules
-
-Ogni modulo ha il suo wiki locale in `laravel/Modules/<Name>/docs/wiki/`:
-
-- [ai-module](reference/raccolta-conoscenza.md#ai-module-1a3d4d6d7b): project-level routing page for the AI module and its local wiki
-
-| Modulo | Wiki index | Wiki log |
-|--------|-----------|---------|
-| Modulo | Wiki index | Compiled pages |
-|--------|-----------|----------------|
-| Xot | [wiki/index.md](../../laravel/Modules/Xot/docs/wiki/index.md) | [xot-module](../../laravel/Modules/Xot/docs/wiki/overviews/xot-module.md) |
-| Cms | [wiki/index.md](../../laravel/Modules/Cms/docs/wiki/index.md) | [cms-module](../../laravel/Modules/Cms/docs/wiki/overviews/cms-module.md) |
-| UI | [wiki/index.md](../../laravel/Modules/UI/docs/wiki/index.md) | [ui-module](../../laravel/Modules/UI/docs/wiki/overviews/ui-module.md) |
-| Lang | [wiki/index.md](../../laravel/Modules/Lang/docs/wiki/index.md) | [lang-module](../../laravel/Modules/Lang/docs/wiki/overviews/lang-module.md) |
-| AI | [wiki/index.md](../../laravel/Modules/AI/docs/wiki/index.md) | [ai-module (root)](reference/raccolta-conoscenza.md#ai-module-1a3d4d6d7b) |
-| Quaeris, Geo, User, Media, Tenant, Activity, Notify, Job, Gdpr, Chart, CloudStorage, DbForge, Limesurvey | wiki/ presenti | pending |
-
-### Themes
-
-Ogni tema ha il suo wiki locale in `laravel/Themes/<Name>/docs/wiki/`:
-
-| Tema | Wiki index | Compiled pages |
-|------|-----------|----------------|
-| Sixteen | [wiki/index.md](../../laravel/Themes/Sixteen/docs/wiki/index.md) | [sixteen-theme](../../laravel/Themes/Sixteen/docs/wiki/overviews/sixteen-theme.md) |
-| TwentyOne | [wiki/index.md](../../laravel/Themes/TwentyOne/docs/wiki/index.md) | [twentyone-theme](../../laravel/Themes/TwentyOne/docs/wiki/overviews/twentyone-theme.md) |
-
-### Bashscripts
-
-Separate git repository with shell scripts and utilities:
-
-| Repo | Wiki index | Status |
-|------|-----------|--------|
-| bashscripts | [wiki/index.md](bashscripts/wiki/index.md) | bootstrap |
-
-### Archived Queries
-
-- Pending first archived answers
-## Wiki Locale Index
-
-### Karpathy LLM Wiki Standard
-
-- [forbidden-folders-rule](../../../../docs/wiki/concepts/forbidden-folders.md): Strict structural constraints.
-- [llm-wiki-standard](../../../../docs/wiki/concepts/karpathy-wiki.md): Repository mapping and knowledge lifecycle.
-
-### Sacred Hierarchy
-
-- [concepts/](./concepts/): Architectural patterns and methodologies.
-- [entities/](./entities/): Key models and components.
-- [sources/](./sources/): Research data and external links.
-- [comparisons/](./comparisons/): Alternative implementations.
-- [decisions/](./decisions/): ADL (Architectural Decision Log).
-- [troubleshooting/](./troubleshooting/): Known issues and solutions.
-- [_archive/](./_archive/): Legacy documentation.
-- [_templates/](./_templates/): Standard templates.
-
-### Compiled Pages
-
-| Page | Type | Source | Updated |
-|------|------|--------|---------|
-| [.gitkeep](./concepts/.gitkeep) | Concept | - | 2026-04-21 |
-| [llm-wiki-governance](./concepts/llm-wiki-governance.md) | Concept | - | 2026-04-21 |
-| [module-test-location-rule](./concepts/module-test-location-rule.md) | Concept | - | 2026-04-21 |
-| [phpstan-central-config-rule](./concepts/phpstan-central-config-rule.md) | Concept | - | 2026-04-21 |
-| [xotbase-table-columns-enforcement](reference/raccolta-conoscenza.md#xotbase-table-columns-enforcement-4342b35c33) | Concept | 5 Table files populated — XotBaseResourceTable enforcement | 2026-05-07 |
+<!-- pagine:fine -->

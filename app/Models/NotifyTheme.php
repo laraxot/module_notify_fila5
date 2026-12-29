@@ -18,7 +18,7 @@ use Spatie\MediaLibrary\MediaCollections\Models\Collections\MediaCollection;
 /**
  * Modules\Notify\Models\NotifyTheme.
  *
- * @see Modules/Notify/docs/contracts/notify-theme-get.md
+ * @see Modules/Notify/docs/contracts/notify-theme.md
  *
  * @method static NotifyThemeFactory factory($count = null, $state = [])
  *

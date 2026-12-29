@@ -18,9 +18,9 @@ use Webmozart\Assert\Assert;
 /**
  * Invia una notifica push a un topic su tutte le piattaforme supportate.
  *
- * @see docs/contracts/send-push-to-topic-action.md
+ * @see docs/contracts/push.md
  *
- * @contract docs/contracts/send-push-to-topic-action.md
+ * @contract docs/contracts/push.md
  */
 class SendPushToTopicAction
 {

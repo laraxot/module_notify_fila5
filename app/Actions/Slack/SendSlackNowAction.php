@@ -13,7 +13,7 @@ use Spatie\QueueableAction\QueueableAction;
  * Invia subito un messaggio Slack: Incoming Webhook se c'e' un URL, altrimenti `chat.postMessage`
  * con il bot token di `services.slack.notifications`. Errori HTTP o `ok: false` risalgono.
  *
- * @contract docs/contracts/send-slack-now-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class SendSlackNowAction
 {

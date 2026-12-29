@@ -14,16 +14,16 @@ use Spatie\QueueableAction\QueueableAction;
  * Azione per l'invio di SMS tramite Agile Telecom.
  *
  * @see https://account.agiletelecom.com/public/resources/HTTP_POST_IT.pdf
- * @see docs/contracts/send-agiletelecom-sms-v1-action.md
+ * @see docs/contracts/sms.md
  *
- * @contract docs/contracts/send-agiletelecom-sms-v1-action.md
+ * @contract docs/contracts/sms.md
  */
 class SendAgiletelecomSMSv1Action implements SmsActionContract
 {
     use QueueableAction;
 
     /**
-     * @return array<string, mixed>
+     * @return array{status_code: int, status_txt: string}
      */
     public function execute(SmsData $data): array
     {
@@ -48,8 +48,11 @@ class SendAgiletelecomSMSv1Action implements SmsActionContract
             'timeout' => 2.0,
             'headers' => $headers]);
 
-        $client->post($url, ['form_params' => $payload]);
+        $response = $client->post($url, ['form_params' => $payload]);
 
-        return [];
+        return [
+            'status_code' => $response->getStatusCode(),
+            'status_txt' => $response->getBody()->getContents(),
+        ];
     }
 }

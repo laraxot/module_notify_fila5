@@ -49,7 +49,7 @@ return [
         'botapi' => 'Bot API',
         'laravel_telegram' => 'Laravel Telegram'],
     'actions' => [
-        'send' => 'Telegram senden',
+        'send' => 'Testnachricht senden',
         'cancel' => 'Annulla'],
     'messages' => [
         'success' => 'Messaggio Telegram inviato con successo',

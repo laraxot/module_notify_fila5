@@ -13,7 +13,7 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Invia subito (senza coda) un messaggio Telegram con il driver scelto e ritorna la risposta del provider.
  *
- * @contract docs/contracts/send-telegram-now-action.md
+ * @contract docs/contracts/telegram.md
  */
 class SendTelegramNowAction
 {

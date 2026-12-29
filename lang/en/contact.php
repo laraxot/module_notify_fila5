@@ -9,8 +9,8 @@ return [
     'navigation' => [
         'name' => 'contatto',
         'plural' => 'contatti',
-        'group' => 'Sistema',
-        'label' => 'Contact',
+        'group' => 'Notifications',
+        'label' => 'Contacts',
         'sort' => '49',
         'icon' => 'notify-contact-animated',
         'description' => 'Manage a single contact for notifications',
@@ -247,6 +247,6 @@ return [
             'message' => 'Unable to verify the contact: :error',
         ],
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Contact',
+    'plural_label' => 'Contacts',
 ];

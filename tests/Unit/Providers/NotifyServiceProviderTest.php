@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Notify\Tests\Unit\Providers;
 
+use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
 use Modules\Notify\Providers\NotifyServiceProvider;
 use Modules\Notify\Tests\TestCase;
@@ -48,4 +49,27 @@ test('notify service provider boot skips alwaysTo when fallback is missing', fun
 
     $provider = new NotifyServiceProvider(app());
     $provider->boot();
+});
+
+test('in produzione il recapito di prova si ignora e si segnala', function () {
+    config(['mail.fallback_to' => 'fallback@example.test']);
+    app()->instance(GetTenantConfigValueAction::class, new class
+    {
+        /**
+         * @param  string|int|array<string, mixed>|null  $default
+         * @return array<string, string>
+         */
+        public function execute(string $key, string|int|array|null $default = null): array
+        {
+            return ['fallback_to' => 'fallback@example.test'];
+        }
+    });
+    app()->detectEnvironment(static fn (): string => 'production');
+
+    Log::shouldReceive('critical')->once();
+    Mail::shouldReceive('extend')->zeroOrMoreTimes();
+    Mail::shouldReceive('alwaysTo')->never();
+
+    (new NotifyServiceProvider(app()))->boot();
+    app()->detectEnvironment(static fn (): string => 'testing');
 });

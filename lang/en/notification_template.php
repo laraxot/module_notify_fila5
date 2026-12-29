@@ -5,8 +5,8 @@ declare(strict_types=1);
 return [
     'navigation' => [
         'icon' => 'heroicon-o-document-text',
-        'label' => 'Notification Templates',
-        'group' => 'System',
+        'label' => 'Notification templates',
+        'group' => 'Notifications',
         'sort' => '52',
     ],
     'fields' => [
@@ -74,6 +74,7 @@ return [
         'preview' => 'Preview',
         'create' => [
             'icon' => 'create',
+            'label' => 'Create notification template',
         ],
         'createAnother' => [
             'icon' => 'createAnother',
@@ -98,6 +99,6 @@ return [
             'push' => 'Push Notification',
         ],
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Notification template',
+    'plural_label' => 'Notification templates',
 ];

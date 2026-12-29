@@ -4,14 +4,17 @@ declare(strict_types=1);
 
 return [
     'fields' => [
-        'name' => [
-            'label' => 'name',
+        'contact_type' => [
+            'label' => 'Tipo di recapito',
         ],
-        'email' => [
-            'label' => 'email',
+        'value' => [
+            'label' => 'Recapito',
         ],
-        'phone' => [
-            'label' => 'phone',
+        'first_name' => [
+            'label' => 'Nome',
+        ],
+        'last_name' => [
+            'label' => 'Cognome',
         ],
     ],
 ];
